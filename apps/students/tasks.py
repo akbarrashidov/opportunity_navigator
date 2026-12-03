@@ -43,7 +43,7 @@ def daily_message(p: StudentProfile, today=None):
 @shared_task(name="students.send_daily_tasks")
 def send_daily_tasks():
     sent = 0
-    for p in StudentProfile.objects.filter(plans__steps__done=False).distinct():
+    for p in StudentProfile.objects.filter(plans__steps__done=False, is_demo=False).distinct():
         text, buttons = daily_message(p)
         if text and _send(p.chat_id, text, buttons):
             sent += 1

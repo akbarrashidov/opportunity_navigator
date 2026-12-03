@@ -18,6 +18,8 @@ class StudentProfile(models.Model):
     preferred_countries = models.ManyToManyField(Country, blank=True)
     onboarded = models.BooleanField(default=False)
     coins = models.PositiveIntegerField(default=0)
+    is_demo = models.BooleanField(default=False, db_index=True,
+                                  help_text="Demo foydalanuvchi (seed_demo_users): xabar yuborilmaydi, haqiqiy statistikaga kirmaydi")
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
 
