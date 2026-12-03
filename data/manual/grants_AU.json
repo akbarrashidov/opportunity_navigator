@@ -1,0 +1,854 @@
+[
+ {
+  "entity": "country",
+  "iso2": "AU",
+  "attribute": "tuition_range",
+  "value_uz": "Xalqaro bakalavrlar uchun yillik o'qish to'lovi universitet va yo'nalishga qarab 27 000 dan 63 600 AUD gacha (Arts eng arzon, STEM qimmatroq); Go8 universitetlarida odatda 45 000–63 600 AUD. 2027-yilda o'rtacha ~4% oshishi kutilmoqda.",
+  "value": {
+   "value_text": "International bachelor tuition AUD 27,000-63,600 per year (Go8 ~45,000-63,600).",
+   "number_min": 27000,
+   "number_max": 63600,
+   "unit": "AUD/year",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://universityreviews.com.au/lowest-tuition-fees/",
+    "quote": "Annual tuition for bachelor degrees ranges from $27,000 to $63,600 across universities and fields.",
+    "language": "en"
+   },
+   {
+    "url": "https://monitor.icef.com/2026/10/analysis-predicts-only-moderate-university-fee-increases-for-international-students-in-australia-for-2027/",
+    "quote": "Australian public universities will raise international tuition fees by about 4%",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "Australia Awards Scholarships",
+  "name_uz": "Australia Awards stipendiyalari",
+  "provider": "Australian Government (DFAT)",
+  "website": "https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Avstraliya hukumati — Tashqi ishlar va savdo departamenti (DFAT).",
+  "value": {
+   "value_text": "Australian Government, DFAT",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/student/news/scholarship-month-australia-awards-scholarships",
+    "quote": "Students from Africa and the Indo-Pacific region can apply for the Australia Awards Scholarships",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "Australia Awards Scholarships",
+  "name_uz": "Australia Awards stipendiyalari",
+  "provider": "Australian Government (DFAT)",
+  "website": "https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovi, bir martalik borish-qaytish chiptasi, yashash xarajatlariga hissa, OSHC sug'urtasi va boshqalar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/student/news/scholarship-month-australia-awards-scholarships",
+    "quote": "The scholarship covers the full cost of tuition fees, a single return flight, a contribution to living expenses, Overseas Student Health Cover",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "Australia Awards Scholarships",
+  "name_uz": "Australia Awards stipendiyalari",
+  "provider": "Australian Government (DFAT)",
+  "website": "https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Yo'q — dastur faqat Afrika va Hind-Tinch okeani mintaqasi hamkor davlatlari uchun; O'zbekiston (Markaziy Osiyo) ishtirokchi davlatlar ro'yxatida yo'q (DFAT ro'yxatini tekshirish tavsiya etiladi).",
+  "value": {
+   "value_text": "No — only Africa and Indo-Pacific partner countries.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": false
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/student/news/scholarship-month-australia-awards-scholarships",
+    "quote": "The scholarships provide funding for students from countries in Africa and the Indo-Pacific region to study at participating universities",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "Australia Awards Scholarships",
+  "name_uz": "Australia Awards stipendiyalari",
+  "provider": "Australian Government (DFAT)",
+  "website": "https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Arizalar har yili fevral–aprelda; 2026-yil raundi 30-aprelda yopilgan.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-04-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/student/news/scholarship-month-australia-awards-scholarships",
+    "quote": "now open for applications from international students until 30 April 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "Australia Awards Scholarships",
+  "name_uz": "Australia Awards stipendiyalari",
+  "provider": "Australian Government (DFAT)",
+  "website": "https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr va magistratura (ko'pincha magistratura), ba'zi davlatlar uchun PhD.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/student/news/scholarship-month-australia-awards-scholarships",
+    "quote": "to study at participating universities and technical and further education institutions in Australia",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "Sydney International Student Award",
+  "name_uz": "Sidney universiteti xalqaro talaba mukofoti",
+  "provider": "University of Sydney",
+  "website": "https://sydney.edu.au/international-student-award",
+  "recurring": true,
+  "university": "University of Sydney",
+  "attribute": "provider",
+  "value_uz": "Sidney universiteti.",
+  "value": {
+   "value_text": "University of Sydney",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sydney.edu.au/international-student-award",
+    "quote": "Receive a 20% contribution to your tuition fees",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "Sydney International Student Award",
+  "name_uz": "Sidney universiteti xalqaro talaba mukofoti",
+  "provider": "University of Sydney",
+  "website": "https://sydney.edu.au/international-student-award",
+  "recurring": true,
+  "university": "University of Sydney",
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://sydney.edu.au/international-student-award",
+  "value": {
+   "value_text": "https://sydney.edu.au/international-student-award",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sydney.edu.au/international-student-award",
+    "quote": "Sydney International Student Award",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "Sydney International Student Award",
+  "name_uz": "Sidney universiteti xalqaro talaba mukofoti",
+  "provider": "University of Sydney",
+  "website": "https://sydney.edu.au/international-student-award",
+  "recurring": true,
+  "university": "University of Sydney",
+  "attribute": "coverage",
+  "value_uz": "Qisman: o'qish to'lovining 20% i butun kurs davomida (offer xatida chegirma sifatida).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sydney.edu.au/international-student-award",
+    "quote": "Receive a 20% contribution to your tuition fees",
+    "language": "en"
+   },
+   {
+    "url": "https://www.idp.com/scholarship/the-university-of-sydney/sydney-international-student-award/148469",
+    "quote": "Value of award: 20% of fees",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "Sydney International Student Award",
+  "name_uz": "Sidney universiteti xalqaro talaba mukofoti",
+  "provider": "University of Sydney",
+  "website": "https://sydney.edu.au/international-student-award",
+  "recurring": true,
+  "university": "University of Sydney",
+  "attribute": "amount",
+  "value_uz": "O'qish to'lovining 20% (masalan, 59 100–63 600 AUD/yil to'lovda ~11 800–12 700 AUD/yil).",
+  "value": {
+   "value_text": "20% of tuition fees for the course duration",
+   "number_min": 20,
+   "number_max": 20,
+   "unit": "% of tuition",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sydney.edu.au/international-student-award",
+    "quote": "which provides a 20% reduction in tuition fees for the duration of my course.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "Sydney International Student Award",
+  "name_uz": "Sidney universiteti xalqaro talaba mukofoti",
+  "provider": "University of Sydney",
+  "website": "https://sydney.edu.au/international-student-award",
+  "recurring": true,
+  "university": "University of Sydney",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr va magistratura (coursework), 2027-yilda boshlovchilar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sydney.edu.au/international-student-award",
+    "quote": "receive admission into a full-time undergraduate coursework or postgraduate coursework degree, commencing in 2027*",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "Sydney International Student Award",
+  "name_uz": "Sidney universiteti xalqaro talaba mukofoti",
+  "provider": "University of Sydney",
+  "website": "https://sydney.edu.au/international-student-award",
+  "recurring": true,
+  "university": "University of Sydney",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar (fan bo'yicha cheklov yo'q).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.idp.com/scholarship/the-university-of-sydney/sydney-international-student-award/148469",
+    "quote": "Course subject you are applying for: Not subject specific",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "Sydney International Student Award",
+  "name_uz": "Sidney universiteti xalqaro talaba mukofoti",
+  "provider": "University of Sydney",
+  "website": "https://sydney.edu.au/international-student-award",
+  "recurring": true,
+  "university": "University of Sydney",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — O'zbekiston 'Central Asia' guruhidagi mos davlatlar ro'yxatida.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://sydney.edu.au/international-student-award",
+    "quote": "Central Asia Afghanistan Armenia Azerbaijan Georgia Kazakhstan Kyrgyzstan Tajikistan Turkmenistan Uzbekistan",
+    "language": "en"
+   },
+   {
+    "url": "https://www.idp.com/scholarship/the-university-of-sydney/sydney-international-student-award/148469",
+    "quote": "Turkmenistan Uganda Ukraine Uruguay Uzbekistan Venezuela",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "Sydney International Student Award",
+  "name_uz": "Sidney universiteti xalqaro talaba mukofoti",
+  "provider": "University of Sydney",
+  "website": "https://sydney.edu.au/international-student-award",
+  "recurring": true,
+  "university": "University of Sydney",
+  "attribute": "selection_process",
+  "value_uz": "Shartli/shartsiz qabul taklifidan so'ng qisqa ariza; mos davlat fuqarosi va to'liq kunlik dastur sharti.",
+  "value": {
+   "value_text": "Apply after receiving an offer; eligibility-based.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sydney.edu.au/international-student-award",
+    "quote": "After receiving my conditional offer from the University of Sydney, I applied for the Sydney International Student Award",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "ANU Chancellor's International Scholarship",
+  "name_uz": "ANU kansler xalqaro stipendiyasi",
+  "provider": "Australian National University",
+  "website": "https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-chancellors-international-scholarship",
+  "recurring": true,
+  "university": "Australian National University",
+  "attribute": "provider",
+  "value_uz": "Avstraliya milliy universiteti (ANU).",
+  "value": {
+   "value_text": "Australian National University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-chancellors-international-scholarship",
+    "quote": "The scholarship is designed to attract a diverse range of high calibre international students to commence study at ANU.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "ANU Chancellor's International Scholarship",
+  "name_uz": "ANU kansler xalqaro stipendiyasi",
+  "provider": "Australian National University",
+  "website": "https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-chancellors-international-scholarship",
+  "recurring": true,
+  "university": "Australian National University",
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-chancellors-international-scholarship",
+  "value": {
+   "value_text": "https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-chancellors-international-scholarship",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-chancellors-international-scholarship",
+    "quote": "Chancellor's International Scholarship offers an opportunity for students from around the world",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "ANU Chancellor's International Scholarship",
+  "name_uz": "ANU kansler xalqaro stipendiyasi",
+  "provider": "Australian National University",
+  "website": "https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-chancellors-international-scholarship",
+  "recurring": true,
+  "university": "Australian National University",
+  "attribute": "coverage",
+  "value_uz": "Qisman: o'qish to'lovining 25% (ba'zi mintaqalar uchun 50%).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-chancellors-international-scholarship",
+    "quote": "Chancellor's International Scholarship - Undergraduate 25% Chancellor's International Scholarship - Postgraduate 25%",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "ANU Chancellor's International Scholarship",
+  "name_uz": "ANU kansler xalqaro stipendiyasi",
+  "provider": "Australian National University",
+  "website": "https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-chancellors-international-scholarship",
+  "recurring": true,
+  "university": "Australian National University",
+  "attribute": "amount",
+  "value_uz": "O'qish to'lovining 25% (O'zbekiston uchun umumiy Undergraduate/Postgraduate kategoriyasi).",
+  "value": {
+   "value_text": "25% tuition reduction",
+   "number_min": 25,
+   "number_max": 25,
+   "unit": "% of tuition",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-chancellors-international-scholarship",
+    "quote": "Chancellor's International Scholarship - Undergraduate 25%",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "ANU Chancellor's International Scholarship",
+  "name_uz": "ANU kansler xalqaro stipendiyasi",
+  "provider": "Australian National University",
+  "website": "https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-chancellors-international-scholarship",
+  "recurring": true,
+  "university": "Australian National University",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr, magistratura, graduate certificate.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-chancellors-international-scholarship",
+    "quote": "Undergraduate/Bachelor, Postgraduate/Masters, and Graduate certificate",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "ANU Chancellor's International Scholarship",
+  "name_uz": "ANU kansler xalqaro stipendiyasi",
+  "provider": "Australian National University",
+  "website": "https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-chancellors-international-scholarship",
+  "recurring": true,
+  "university": "Australian National University",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha dasturlar (MChD tibbiyot va harbiy magistraturadan tashqari).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-chancellors-international-scholarship",
+    "quote": "Any eligible program except: Doctor Of Medicine and Surgery (MChD) Master Of Military and Defence Studies",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "ANU Chancellor's International Scholarship",
+  "name_uz": "ANU kansler xalqaro stipendiyasi",
+  "provider": "Australian National University",
+  "website": "https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-chancellors-international-scholarship",
+  "recurring": true,
+  "university": "Australian National University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — kamida bitta kategoriya dunyoning istalgan davlati talabalari uchun; fuqaroligiga qarab avtomatik baholanadi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-chancellors-international-scholarship",
+    "quote": "These scholarships are distributed into 9 categories with at least one category applicable for students from anywhere in the world.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "ANU Chancellor's International Scholarship",
+  "name_uz": "ANU kansler xalqaro stipendiyasi",
+  "provider": "Australian National University",
+  "website": "https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-chancellors-international-scholarship",
+  "recurring": true,
+  "university": "Australian National University",
+  "attribute": "selection_process",
+  "value_uz": "Alohida ariza yo'q: qabul hujjatlari asosida akademik natija bo'yicha avtomatik baholanadi.",
+  "value": {
+   "value_text": "Automatic, academic merit.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-chancellors-international-scholarship",
+    "quote": "Selection is made on the basis of academic merit.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "Macquarie University Uzbekistan Early Acceptance Scholarship",
+  "name_uz": "Makkuori universiteti — O'zbekiston erta qabul stipendiyasi (10 000 AUD)",
+  "provider": "Macquarie University",
+  "website": "https://www.mq.edu.au/study/admissions-and-entry/scholarships/international/macquarie-university-10-000-early-acceptance-scholarship/",
+  "recurring": true,
+  "university": "Macquarie University",
+  "attribute": "provider",
+  "value_uz": "Makkuori universiteti (Sidney).",
+  "value": {
+   "value_text": "Macquarie University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.wemakescholars.com/scholarship/uzbekistan-early-acceptance-scholarship-at-macquarie-university",
+    "quote": "Value of Uzbekistan Early Acceptance Scholarship: AUD $10,000 per year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "Macquarie University Uzbekistan Early Acceptance Scholarship",
+  "name_uz": "Makkuori universiteti — O'zbekiston erta qabul stipendiyasi (10 000 AUD)",
+  "provider": "Macquarie University",
+  "website": "https://www.mq.edu.au/study/admissions-and-entry/scholarships/international/macquarie-university-10-000-early-acceptance-scholarship/",
+  "recurring": true,
+  "university": "Macquarie University",
+  "attribute": "coverage",
+  "value_uz": "Qisman: o'qish to'lovi hisobiga yiliga 10 000 AUD.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nomadcredit.com/scholarship/uzbekistan-early-acceptance-scholarship-at-macquarie-university",
+    "quote": "The scholarship is valued at AUD 10,000 per year, paid as AUD 5,000 per session, and is awarded for the full standard duration of the course.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "Macquarie University Uzbekistan Early Acceptance Scholarship",
+  "name_uz": "Makkuori universiteti — O'zbekiston erta qabul stipendiyasi (10 000 AUD)",
+  "provider": "Macquarie University",
+  "website": "https://www.mq.edu.au/study/admissions-and-entry/scholarships/international/macquarie-university-10-000-early-acceptance-scholarship/",
+  "recurring": true,
+  "university": "Macquarie University",
+  "attribute": "amount",
+  "value_uz": "Yiliga 10 000 AUD (har semestrga 5 000 AUD), kursning to'liq standart davomiyligida.",
+  "value": {
+   "value_text": null,
+   "number_min": 10000,
+   "number_max": 10000,
+   "unit": "AUD/year",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nomadcredit.com/scholarship/uzbekistan-early-acceptance-scholarship-at-macquarie-university",
+    "quote": "The scholarship is valued at AUD 10,000 per year, paid as AUD 5,000 per session",
+    "language": "en"
+   },
+   {
+    "url": "https://www.wemakescholars.com/scholarship/uzbekistan-early-acceptance-scholarship-at-macquarie-university",
+    "quote": "AUD $10,000 per year (credited AUD $5,000 per session)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "Macquarie University Uzbekistan Early Acceptance Scholarship",
+  "name_uz": "Makkuori universiteti — O'zbekiston erta qabul stipendiyasi (10 000 AUD)",
+  "provider": "Macquarie University",
+  "website": "https://www.mq.edu.au/study/admissions-and-entry/scholarships/international/macquarie-university-10-000-early-acceptance-scholarship/",
+  "recurring": true,
+  "university": "Macquarie University",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr va magistratura (coursework).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.wemakescholars.com/scholarship/uzbekistan-early-acceptance-scholarship-at-macquarie-university",
+    "quote": "Eligible Degrees Bachelors Masters",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "Macquarie University Uzbekistan Early Acceptance Scholarship",
+  "name_uz": "Makkuori universiteti — O'zbekiston erta qabul stipendiyasi (10 000 AUD)",
+  "provider": "Macquarie University",
+  "website": "https://www.mq.edu.au/study/admissions-and-entry/scholarships/international/macquarie-university-10-000-early-acceptance-scholarship/",
+  "recurring": true,
+  "university": "Macquarie University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — aynan O'zbekiston fuqarolari uchun mo'ljallangan.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.nomadcredit.com/scholarship/uzbekistan-early-acceptance-scholarship-at-macquarie-university",
+    "quote": "offers partial AUD 10,000 annual funding to eligible Uzbek nationals",
+    "language": "en"
+   },
+   {
+    "url": "https://www.wemakescholars.com/scholarship/uzbekistan-early-acceptance-scholarship-at-macquarie-university",
+    "quote": "Eligible Nationalities Open to Uzbek",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AU",
+  "name": "Macquarie University Uzbekistan Early Acceptance Scholarship",
+  "name_uz": "Makkuori universiteti — O'zbekiston erta qabul stipendiyasi (10 000 AUD)",
+  "provider": "Macquarie University",
+  "website": "https://www.mq.edu.au/study/admissions-and-entry/scholarships/international/macquarie-university-10-000-early-acceptance-scholarship/",
+  "recurring": true,
+  "university": "Macquarie University",
+  "attribute": "selection_process",
+  "value_uz": "Qabul arizasi bilan avtomatik ko'rib chiqiladi; taklifni qabul qilib, boshlang'ich to'lovni muddatida to'lash shart.",
+  "value": {
+   "value_text": "Automatic upon application; accept offer and pay commencement fee by deadline.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.wemakescholars.com/scholarship/uzbekistan-early-acceptance-scholarship-at-macquarie-university",
+    "quote": "Application process: Automatic consideration upon application",
+    "language": "en"
+   },
+   {
+    "url": "https://www.nomadcredit.com/scholarship/uzbekistan-early-acceptance-scholarship-at-macquarie-university",
+    "quote": "Accept their Letter of Offer and pay the commencement fee by the acceptance deadline.",
+    "language": "en"
+   }
+  ]
+ }
+]

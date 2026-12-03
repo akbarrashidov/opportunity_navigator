@@ -1,0 +1,1211 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "University of Helsinki Scholarship Programme (Tuition Fee Waivers)",
+  "name_uz": "Xelsinki universiteti stipendiya dasturi (o'qish to'lovidan ozod qilish)",
+  "provider": "University of Helsinki",
+  "website": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+  "attribute": "provider",
+  "value_uz": "Xelsinki universiteti.",
+  "value": {
+   "value_text": "University of Helsinki",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+    "quote": "University of Helsinki scholarship programme consists of tuition fee waivers, waiving the tuition fee for 50 % or 100 %.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Helsinki"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "University of Helsinki Scholarship Programme (Tuition Fee Waivers)",
+  "name_uz": "Xelsinki universiteti stipendiya dasturi (o'qish to'lovidan ozod qilish)",
+  "provider": "University of Helsinki",
+  "website": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+  "attribute": "official_url",
+  "value_uz": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+  "value": {
+   "value_text": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+    "quote": "University of Helsinki scholarship programme consists of tuition fee waivers, waiving the tuition fee for 50 % or 100 %.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Helsinki"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "University of Helsinki Scholarship Programme (Tuition Fee Waivers)",
+  "name_uz": "Xelsinki universiteti stipendiya dasturi (o'qish to'lovidan ozod qilish)",
+  "provider": "University of Helsinki",
+  "website": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+  "attribute": "coverage",
+  "value_uz": "Faqat o'qish to'lovi: 50% yoki 100% ozod qilish (ko'pchiligi 50%); yashash xarajatlari qoplanmaydi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+    "quote": "Please note that only very limited number of tuition fee waivers can be awarded and most of them cover 50 % of the tuition fee.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Helsinki"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "University of Helsinki Scholarship Programme (Tuition Fee Waivers)",
+  "name_uz": "Xelsinki universiteti stipendiya dasturi (o'qish to'lovidan ozod qilish)",
+  "provider": "University of Helsinki",
+  "website": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+  "attribute": "amount",
+  "value_uz": "O'qish to'lovining 50% yoki 100% i (magistratura to'lovi yiliga 13 000–18 000 EUR → 6 500–18 000 EUR/yil).",
+  "value": {
+   "value_text": "50% or 100% of €13,000–18,000/year tuition",
+   "number_min": 6500,
+   "number_max": 18000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+    "quote": "The fees for the University of Helsinki Master’s Programmes in English are 13,000, 15,000 and 18,000 EUR per academic year",
+    "language": "en"
+   }
+  ],
+  "university": "University of Helsinki"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "University of Helsinki Scholarship Programme (Tuition Fee Waivers)",
+  "name_uz": "Xelsinki universiteti stipendiya dasturi (o'qish to'lovidan ozod qilish)",
+  "provider": "University of Helsinki",
+  "website": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+  "attribute": "eligible_levels",
+  "value_uz": "magistratura.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+    "quote": "Scholarships are intended for excellent tuition fee-liable students from outside the EU/EEA and Switzerland who want to complete a Master's programme",
+    "language": "en"
+   }
+  ],
+  "university": "University of Helsinki"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "University of Helsinki Scholarship Programme (Tuition Fee Waivers)",
+  "name_uz": "Xelsinki universiteti stipendiya dasturi (o'qish to'lovidan ozod qilish)",
+  "provider": "University of Helsinki",
+  "website": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar (universitetning ingliz tilidagi to'lovli dasturlari).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+    "quote": "Scholarships are intended for excellent tuition fee-liable students from outside the EU/EEA and Switzerland who want to complete a Master's programme",
+    "language": "en"
+   }
+  ],
+  "university": "University of Helsinki"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "University of Helsinki Scholarship Programme (Tuition Fee Waivers)",
+  "name_uz": "Xelsinki universiteti stipendiya dasturi (o'qish to'lovidan ozod qilish)",
+  "provider": "University of Helsinki",
+  "website": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — EI/EEA/Shveytsariyadan tashqari, o'qish to'lovi to'lashi shart bo'lgan barcha fuqarolar (shu jumladan O'zbekiston) uchun.",
+  "value": {
+   "value_text": "Open to all non-EU/EEA fee-paying applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+    "quote": "tuition fee waivers in University's Scholarship programme are aimed for students from outside the EU/EEA who are liable to pay tuition fees.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Helsinki"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "University of Helsinki Scholarship Programme (Tuition Fee Waivers)",
+  "name_uz": "Xelsinki universiteti stipendiya dasturi (o'qish to'lovidan ozod qilish)",
+  "provider": "University of Helsinki",
+  "website": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+  "attribute": "deadline",
+  "value_uz": "Magistratura arizasi bilan bir xil formada, ariza davri 5–19-yanvar 2027. Har yili yanvarda.",
+  "value": {
+   "value_text": "Same form as programme application, 5–19 Jan 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-19",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+    "quote": "Apply for a tuition fee waiver with the same application form used to apply to the Master's programme.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes",
+    "quote": "The application period for studies starting in autumn 2027 is from 5 to 19 Jan 2027.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Helsinki"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "University of Helsinki Scholarship Programme (Tuition Fee Waivers)",
+  "name_uz": "Xelsinki universiteti stipendiya dasturi (o'qish to'lovidan ozod qilish)",
+  "provider": "University of Helsinki",
+  "website": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+  "attribute": "selection_process",
+  "value_uz": "Akademik natijalar bo'yicha umumiy baholash asosida eng yaxshi talabalarga beriladi; 2-yil uchun 1-yilda kamida 55 kredit kerak.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+    "quote": "Tuition fee waivers are awarded to the best students on the grounds of academic overall assessment",
+    "language": "en"
+   }
+  ],
+  "university": "University of Helsinki"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "Aalto University Excellence Scholarship",
+  "name_uz": "Aalto universiteti Excellence stipendiyasi",
+  "provider": "Aalto University",
+  "website": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+  "attribute": "provider",
+  "value_uz": "Aalto universiteti.",
+  "value": {
+   "value_text": "Aalto University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+    "quote": "Aalto University offers a limited number of scholarships in the form of tuition fee waivers to fee-paying students.",
+    "language": "en"
+   }
+  ],
+  "university": "Aalto University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "Aalto University Excellence Scholarship",
+  "name_uz": "Aalto universiteti Excellence stipendiyasi",
+  "provider": "Aalto University",
+  "website": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+  "attribute": "official_url",
+  "value_uz": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+  "value": {
+   "value_text": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+    "quote": "Aalto University offers a limited number of scholarships in the form of tuition fee waivers to fee-paying students.",
+    "language": "en"
+   }
+  ],
+  "university": "Aalto University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "Aalto University Excellence Scholarship",
+  "name_uz": "Aalto universiteti Excellence stipendiyasi",
+  "provider": "Aalto University",
+  "website": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+  "attribute": "coverage",
+  "value_uz": "Faqat o'qish to'lovi (tuition fee waiver); juda cheklangan son.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+    "quote": "Aalto University offers a limited number of scholarships in the form of tuition fee waivers to fee-paying students.",
+    "language": "en"
+   }
+  ],
+  "university": "Aalto University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "Aalto University Excellence Scholarship",
+  "name_uz": "Aalto universiteti Excellence stipendiyasi",
+  "provider": "Aalto University",
+  "website": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+  "attribute": "amount",
+  "value_uz": "O'qish to'lovidan ozod qilish: bakalavr 12 000–15 000 EUR/yil, magistratura 15 000–20 000 EUR/yil gacha.",
+  "value": {
+   "value_text": "Tuition waiver up to €12,000–20,000/year",
+   "number_min": 12000,
+   "number_max": 20000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+    "quote": "Field of Business €15 000 per academic year Fields of Art and Architecture €20 000 per academic year Field of Technology €17 000 per academic year",
+    "language": "en"
+   }
+  ],
+  "university": "Aalto University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "Aalto University Excellence Scholarship",
+  "name_uz": "Aalto universiteti Excellence stipendiyasi",
+  "provider": "Aalto University",
+  "website": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+  "attribute": "eligible_levels",
+  "value_uz": "bakalavr, magistratura.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+    "quote": "Students from outside the EU, EEA or Switzerland studying in a bachelor’s or master’s programme taught in English are liable to pay",
+    "language": "en"
+   }
+  ],
+  "university": "Aalto University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "Aalto University Excellence Scholarship",
+  "name_uz": "Aalto universiteti Excellence stipendiyasi",
+  "provider": "Aalto University",
+  "website": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar (universitetning ingliz tilidagi to'lovli dasturlari).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+    "quote": "Students from outside the EU, EEA or Switzerland studying in a bachelor’s or master’s programme taught in English are liable to pay",
+    "language": "en"
+   }
+  ],
+  "university": "Aalto University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "Aalto University Excellence Scholarship",
+  "name_uz": "Aalto universiteti Excellence stipendiyasi",
+  "provider": "Aalto University",
+  "website": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — EI/EEA/Shveytsariyadan tashqari, o'qish to'lovi to'lashi shart bo'lgan barcha fuqarolar (shu jumladan O'zbekiston) uchun.",
+  "value": {
+   "value_text": "Open to all non-EU/EEA fee-paying applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+    "quote": "Applicants liable to tuition fees can apply for a scholarship when applying to the university.",
+    "language": "en"
+   }
+  ],
+  "university": "Aalto University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "Aalto University Excellence Scholarship",
+  "name_uz": "Aalto universiteti Excellence stipendiyasi",
+  "provider": "Aalto University",
+  "website": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+  "attribute": "deadline",
+  "value_uz": "Dastur arizasi bilan birga: magistratura 7-dekabr 2026 – 5-yanvar 2027; bakalavr 7–22-yanvar 2027.",
+  "value": {
+   "value_text": "With programme application; master deadline 5 Jan 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-05",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+    "quote": "Applicants who are liable for tuition fees may apply for a scholarship (i.e., a tuition fee waiver) during the application period.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes",
+    "quote": "The application period for master’s programmes beginning in the autumn of 2027 runs from 7 December 2026 to 5 January 2027.",
+    "language": "en"
+   }
+  ],
+  "university": "Aalto University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "Aalto University Excellence Scholarship",
+  "name_uz": "Aalto universiteti Excellence stipendiyasi",
+  "provider": "Aalto University",
+  "website": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+  "attribute": "selection_process",
+  "value_uz": "Dastur baholash mezonlari asosida eng yuqori natijali abituriyentlarga, raqobat asosida.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+    "quote": "Aalto University Excellence Scholarships are merit-based and are granted on a competitive basis to the highest-achieving applicants",
+    "language": "en"
+   }
+  ],
+  "university": "Aalto University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "Tampere University Tuition Fee Scholarship",
+  "name_uz": "Tampere universiteti o'qish to'lovi stipendiyasi",
+  "provider": "Tampere University",
+  "website": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees",
+  "attribute": "provider",
+  "value_uz": "Tampere universiteti.",
+  "value": {
+   "value_text": "Tampere University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees",
+    "quote": "Tampere University offers a limited number of partial scholarships as well as an early bird discount to support fee-pay",
+    "language": "en"
+   }
+  ],
+  "university": "Tampere University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "Tampere University Tuition Fee Scholarship",
+  "name_uz": "Tampere universiteti o'qish to'lovi stipendiyasi",
+  "provider": "Tampere University",
+  "website": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees",
+  "attribute": "official_url",
+  "value_uz": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees",
+  "value": {
+   "value_text": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees",
+    "quote": "Tampere University offers a limited number of partial scholarships as well as an early bird discount to support fee-pay",
+    "language": "en"
+   }
+  ],
+  "university": "Tampere University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "Tampere University Tuition Fee Scholarship",
+  "name_uz": "Tampere universiteti o'qish to'lovi stipendiyasi",
+  "provider": "Tampere University",
+  "website": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees",
+  "attribute": "coverage",
+  "value_uz": "Faqat o'qish to'lovi: butun o'qish davrida 50%; qo'shimcha early bird — 1-yil 2 000 EUR chegirma.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees",
+    "quote": "Tampere University tuition fee scholarships awarded at admission cover 50% of the tuition fees for the programme duration.",
+    "language": "en"
+   }
+  ],
+  "university": "Tampere University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "Tampere University Tuition Fee Scholarship",
+  "name_uz": "Tampere universiteti o'qish to'lovi stipendiyasi",
+  "provider": "Tampere University",
+  "website": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees",
+  "attribute": "amount",
+  "value_uz": "50%: bakalavr 5 000 EUR/yil, magistratura 6 000 EUR/yil (to'lov 10 000/12 000 EUR).",
+  "value": {
+   "value_text": "50% of €10,000–12,000/year",
+   "number_min": 5000,
+   "number_max": 6000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees",
+    "quote": "€10,000 in all Tampere University Bachelor's programmes €12,000 in all Tampere University Master's programmes",
+    "language": "en"
+   }
+  ],
+  "university": "Tampere University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "Tampere University Tuition Fee Scholarship",
+  "name_uz": "Tampere universiteti o'qish to'lovi stipendiyasi",
+  "provider": "Tampere University",
+  "website": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees",
+  "attribute": "eligible_levels",
+  "value_uz": "bakalavr, magistratura.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees",
+    "quote": "across all bachelor's and master's programmes. Tampere University tuition fee scholarships awarded at admission cover 50%",
+    "language": "en"
+   }
+  ],
+  "university": "Tampere University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "Tampere University Tuition Fee Scholarship",
+  "name_uz": "Tampere universiteti o'qish to'lovi stipendiyasi",
+  "provider": "Tampere University",
+  "website": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar (universitetning ingliz tilidagi to'lovli dasturlari).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees",
+    "quote": "across all bachelor's and master's programmes. Tampere University tuition fee scholarships awarded at admission cover 50%",
+    "language": "en"
+   }
+  ],
+  "university": "Tampere University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "Tampere University Tuition Fee Scholarship",
+  "name_uz": "Tampere universiteti o'qish to'lovi stipendiyasi",
+  "provider": "Tampere University",
+  "website": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — EI/EEA/Shveytsariyadan tashqari, o'qish to'lovi to'lashi shart bo'lgan barcha fuqarolar (shu jumladan O'zbekiston) uchun.",
+  "value": {
+   "value_text": "Open to all non-EU/EEA fee-paying applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees",
+    "quote": "Tampere University offers a limited number of partial scholarships as well as an early bird discount to support fee-pay",
+    "language": "en"
+   }
+  ],
+  "university": "Tampere University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "Tampere University Tuition Fee Scholarship",
+  "name_uz": "Tampere universiteti o'qish to'lovi stipendiyasi",
+  "provider": "Tampere University",
+  "website": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees",
+  "attribute": "deadline",
+  "value_uz": "Qabulda beriladi — magistratura ariza davri 14-dekabr 2026 – 7-yanvar 2027.",
+  "value": {
+   "value_text": "With master application 14 Dec 2026 – 7 Jan 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-07",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tuni.fi/en/tau/masters-programmes",
+    "quote": "Submit your application between 14 December 2026 and 7 January 2027",
+    "language": "en"
+   }
+  ],
+  "university": "Tampere University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "LUT Early Bird Discount and LUT Scholarship",
+  "name_uz": "LUT Early bird chegirmasi va LUT stipendiyasi",
+  "provider": "LUT University",
+  "website": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+  "attribute": "provider",
+  "value_uz": "LUT universiteti.",
+  "value": {
+   "value_text": "LUT University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+    "quote": "If you are required to pay tuition fees, you will receive an Early bird discount of EUR 5,000.",
+    "language": "en"
+   }
+  ],
+  "university": "LUT University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "LUT Early Bird Discount and LUT Scholarship",
+  "name_uz": "LUT Early bird chegirmasi va LUT stipendiyasi",
+  "provider": "LUT University",
+  "website": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+  "attribute": "official_url",
+  "value_uz": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+  "value": {
+   "value_text": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+    "quote": "If you are required to pay tuition fees, you will receive an Early bird discount of EUR 5,000.",
+    "language": "en"
+   }
+  ],
+  "university": "LUT University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "LUT Early Bird Discount and LUT Scholarship",
+  "name_uz": "LUT Early bird chegirmasi va LUT stipendiyasi",
+  "provider": "LUT University",
+  "website": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+  "attribute": "coverage",
+  "value_uz": "Qisman o'qish to'lovi: 1-yil 5 000 EUR chegirma (early bird), 2-yil 5 000 EUR LUT stipendiyasi (60 ECTS bajarilsa). Avtomatik, barcha to'lov to'lovchilarga.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+    "quote": "Second academic year: LUT scholarship If you are required to pay tuition fees, you will receive a LUT scholarship of EUR 5,000.",
+    "language": "en"
+   }
+  ],
+  "university": "LUT University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "LUT Early Bird Discount and LUT Scholarship",
+  "name_uz": "LUT Early bird chegirmasi va LUT stipendiyasi",
+  "provider": "LUT University",
+  "website": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+  "attribute": "amount",
+  "value_uz": "Har yili 5 000 EUR (15 000 EUR to'lovdan) — jami 10 000 EUR.",
+  "value": {
+   "value_text": "€5,000 per year (2 years)",
+   "number_min": 5000,
+   "number_max": 5000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+    "quote": "accept your study place and pay the remaining first-year tuition fee of EUR 10,000 within",
+    "language": "en"
+   }
+  ],
+  "university": "LUT University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "LUT Early Bird Discount and LUT Scholarship",
+  "name_uz": "LUT Early bird chegirmasi va LUT stipendiyasi",
+  "provider": "LUT University",
+  "website": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+  "attribute": "eligible_levels",
+  "value_uz": "magistratura.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+    "quote": "Second academic year: LUT scholarship",
+    "language": "en"
+   }
+  ],
+  "university": "LUT University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "LUT Early Bird Discount and LUT Scholarship",
+  "name_uz": "LUT Early bird chegirmasi va LUT stipendiyasi",
+  "provider": "LUT University",
+  "website": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar (universitetning ingliz tilidagi to'lovli dasturlari).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+    "quote": "Second academic year: LUT scholarship",
+    "language": "en"
+   }
+  ],
+  "university": "LUT University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "LUT Early Bird Discount and LUT Scholarship",
+  "name_uz": "LUT Early bird chegirmasi va LUT stipendiyasi",
+  "provider": "LUT University",
+  "website": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — EI/EEA/Shveytsariyadan tashqari, o'qish to'lovi to'lashi shart bo'lgan barcha fuqarolar (shu jumladan O'zbekiston) uchun.",
+  "value": {
+   "value_text": "Open to all non-EU/EEA fee-paying applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+    "quote": "If you are required to pay tuition fees, you will receive an Early bird discount of EUR 5,000.",
+    "language": "en"
+   }
+  ],
+  "university": "LUT University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "LUT Early Bird Discount and LUT Scholarship",
+  "name_uz": "LUT Early bird chegirmasi va LUT stipendiyasi",
+  "provider": "LUT University",
+  "website": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+  "attribute": "deadline",
+  "value_uz": "Uzluksiz qabul 1-oktabr 2026 – 31-mart 2027; early bird uchun joyni qabul qilib, qolgan 10 000 EUR ni belgilangan muddatda to'lash kerak.",
+  "value": {
+   "value_text": "Rolling admission until 31 Mar 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies",
+    "quote": "When to apply? 1 October 2026 at 08:00 (UTC+3)-31 March 2027 at 23:59 (UTC+3)",
+    "language": "en"
+   }
+  ],
+  "university": "LUT University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "University of Oulu Tuition Fee Waiver",
+  "name_uz": "Oulu universiteti o'qish to'lovidan qisman ozod qilish",
+  "provider": "University of Oulu",
+  "website": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+  "attribute": "provider",
+  "value_uz": "Oulu universiteti.",
+  "value": {
+   "value_text": "University of Oulu",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+    "quote": "No. The University of Oulu does not offer scholarships that cover 100% of the tuition fee.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Oulu"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "University of Oulu Tuition Fee Waiver",
+  "name_uz": "Oulu universiteti o'qish to'lovidan qisman ozod qilish",
+  "provider": "University of Oulu",
+  "website": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+  "attribute": "official_url",
+  "value_uz": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+  "value": {
+   "value_text": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+    "quote": "No. The University of Oulu does not offer scholarships that cover 100% of the tuition fee.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Oulu"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "University of Oulu Tuition Fee Waiver",
+  "name_uz": "Oulu universiteti o'qish to'lovidan qisman ozod qilish",
+  "provider": "University of Oulu",
+  "website": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+  "attribute": "coverage",
+  "value_uz": "Qisman o'qish to'lovi: dasturga qarab 15–40% ozod qilish (100% yo'q).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+    "quote": "No. The University of Oulu does not offer scholarships that cover 100% of the tuition fee.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Oulu"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "University of Oulu Tuition Fee Waiver",
+  "name_uz": "Oulu universiteti o'qish to'lovidan qisman ozod qilish",
+  "provider": "University of Oulu",
+  "website": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+  "attribute": "amount",
+  "value_uz": "Masalan: bakalavr CS 10 000 → 7 000 EUR (30%); Architecture magistraturasi 14 000 → 8 400 EUR (40%).",
+  "value": {
+   "value_text": "15–40% of €10,000–14,000/year",
+   "number_min": 1500,
+   "number_max": 5600,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+    "quote": "Architecture 14 000 40 8400 Biochemistry 12 000 15 10 200",
+    "language": "en"
+   }
+  ],
+  "university": "University of Oulu"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "University of Oulu Tuition Fee Waiver",
+  "name_uz": "Oulu universiteti o'qish to'lovidan qisman ozod qilish",
+  "provider": "University of Oulu",
+  "website": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+  "attribute": "eligible_levels",
+  "value_uz": "bakalavr, magistratura.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+    "quote": "w shows the tuition fee waiver percentage available for each bachelor's programme.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Oulu"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "University of Oulu Tuition Fee Waiver",
+  "name_uz": "Oulu universiteti o'qish to'lovidan qisman ozod qilish",
+  "provider": "University of Oulu",
+  "website": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar (universitetning ingliz tilidagi to'lovli dasturlari).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+    "quote": "w shows the tuition fee waiver percentage available for each bachelor's programme.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Oulu"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "University of Oulu Tuition Fee Waiver",
+  "name_uz": "Oulu universiteti o'qish to'lovidan qisman ozod qilish",
+  "provider": "University of Oulu",
+  "website": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — EI/EEA/Shveytsariyadan tashqari, o'qish to'lovi to'lashi shart bo'lgan barcha fuqarolar (shu jumladan O'zbekiston) uchun.",
+  "value": {
+   "value_text": "Open to all non-EU/EEA fee-paying applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+    "quote": "w shows the tuition fee waiver percentage available for each master's programme.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Oulu"
+ },
+ {
+  "entity": "grant",
+  "iso2": "FI",
+  "name": "University of Oulu Tuition Fee Waiver",
+  "name_uz": "Oulu universiteti o'qish to'lovidan qisman ozod qilish",
+  "provider": "University of Oulu",
+  "website": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+  "attribute": "deadline",
+  "value_uz": "Xalqaro dasturlar arizasi bilan: 7–21-yanvar 2027.",
+  "value": {
+   "value_text": "7–21 Jan 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-21",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.oulu.fi/en/apply/international-programmes",
+    "quote": "Next application period for International Programmes will take place on 7-21 January 2027",
+    "language": "en"
+   }
+  ],
+  "university": "University of Oulu"
+ }
+]

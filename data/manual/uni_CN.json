@@ -1,0 +1,4129 @@
+[
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Tsinghua University",
+  "name_uz": "Tsinghua universiteti",
+  "city": "Beijing",
+  "website": "https://www.tsinghua.edu.cn/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: bakalavr – international.join-tsinghua.edu.cn, magistratura/PhD – yz.tsinghua.edu.cn/en (onlayn ariza: yzbm.tsinghua.edu.cn).",
+  "value": {
+   "value_text": "https://yz.tsinghua.edu.cn/en/ (graduate); https://international.join-tsinghua.edu.cn (undergraduate)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://yz.tsinghua.edu.cn/en/info/1027/1117.htm",
+    "quote": "Online application at: https://yzbm.tsinghua.edu.cn/intlLogin .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Tsinghua University",
+  "name_uz": "Tsinghua universiteti",
+  "city": "Beijing",
+  "website": "https://www.tsinghua.edu.cn/en/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun yillik to'lov: bakalavr – 26 000–30 000 yuan (san'at va tibbiyot 40 000+, ingliz tilidagi maxsus dasturlar 100 000 yuan); magistratura – 33 000 yuan (xitoy tilida), 39 000 yuan (ingliz tilida); PhD – 40 000 yuan. Ariza to'lovi 800 yuan.",
+  "value": {
+   "value_text": "Undergrad CNY 26,000–30,000/yr (arts/medicine 40,000+, English-taught 100,000); master CNY 33,000 (Chinese) / 39,000 (English); PhD CNY 40,000",
+   "number_min": 26000,
+   "number_max": 100000,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://eng.svm.tsinghua.edu.cn/info/1028/1065.htm",
+    "quote": "PhD programs: 40,000 RMB/Year Master programs (Chinese): 33,000 RMB/Year Master program (English): 39,000 RMB/Year",
+    "language": "en"
+   },
+   {
+    "url": "https://international.join-tsinghua.edu.cn/Admission1/Fees.htm",
+    "quote": "1. Economics, Finance and  Management 2. Law 3. Xinya College 4. Rixin C ollege 5. Zhishan College 26,000.00 / Per Year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Tsinghua University",
+  "name_uz": "Tsinghua universiteti",
+  "city": "Beijing",
+  "website": "https://www.tsinghua.edu.cn/en/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampusdagi talabalar yotoqxonasi: kuniga taxminan 40 yuan (oyiga ~1 200 yuan) bir kishi uchun.",
+  "value": {
+   "value_text": "About CNY 40/day per person (~1,200/month)",
+   "number_min": 1200,
+   "number_max": 1200,
+   "unit": "CNY/month",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://eng.svm.tsinghua.edu.cn/info/1028/1065.htm",
+    "quote": "Accommodation in students dormitories on Tsinghua campus: 40 RMB /day per person",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Tsinghua University",
+  "name_uz": "Tsinghua universiteti",
+  "city": "Beijing",
+  "website": "https://www.tsinghua.edu.cn/en/",
+  "attribute": "programs",
+  "value_uz": "54 fakultet/bo'limda magistratura va PhD; ulardan 40 tasi ingliz tilida. Bakalavriatda xitoy-ingliz tilidagi dasturlar (arxitektura, kompyuter fanlari, elektronika, iqtisod, huquq va b.) va ingliz tilidagi Global Talents dasturlari.",
+  "value": {
+   "value_text": "Master's/PhD in 54 schools; 40 English-taught graduate programmes; undergraduate Chinese-English and English-taught programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "40 English-taught master's/PhD programmes",
+    "Architecture",
+    "Computer Science",
+    "Electronic Information",
+    "Economics, Finance and Management",
+    "Law",
+    "Global Talents in Science and Engineering (English)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://yz.tsinghua.edu.cn/en/info/1035/1581.htm",
+    "quote": "Tsinghua University (THU) offers Master's and Doctoral degree programs to international students across its 54 schools and departments ( 2027 program catalogs ) .Among these, 40 Master's  and Doctoral degree programs are offered in English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Tsinghua University",
+  "name_uz": "Tsinghua universiteti",
+  "city": "Beijing",
+  "website": "https://www.tsinghua.edu.cn/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: kamida 18 yosh, ingliz tilidagi dasturlar uchun TOEFL/IELTS, xitoy-ingliz dasturlari uchun HSK 5 (har bo'limdan 60+), imtihon/suhbat. Magistratura – bakalavr diplomi, PhD – magistr diplomi (39 bo'lim bakalavrdan to'g'ridan-to'g'ri PhD qabul qiladi); til talablari dastur katalogida.",
+  "value": {
+   "value_text": "Undergrad: 18+, TOEFL/IELTS or HSK 5; Master: bachelor's; PhD: master's; programme-specific language requirements",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.join-tsinghua.edu.cn/Admission1/Eligibility.htm",
+    "quote": "Applicants must demonstrate Chinese language proficiency at HSK Level 5 or above, with scores above 60 in each of the following categories: Listening, Reading, and Writing.",
+    "language": "en"
+   },
+   {
+    "url": "https://yz.tsinghua.edu.cn/en/info/1035/1581.htm",
+    "quote": "Master's degree program applicants should have a Bachelor's degree or an equivalent degree to a Bachelor's degree (or above) in China.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Tsinghua University",
+  "name_uz": "Tsinghua universiteti",
+  "city": "Beijing",
+  "website": "https://www.tsinghua.edu.cn/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr 2027: 1-tur 30.09–20.11.2026, 2-tur 21.11.2026–28.02.2027. Magistratura/PhD: odatda sentabrdan fevralgacha, muddat fakultetga qarab (katalogga qarang).",
+  "value": {
+   "value_text": "Undergrad round 2 closes 28 Feb 2027; graduate Sep–Feb, department-specific",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-28",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.join-tsinghua.edu.cn/Admission1/Schedule.htm",
+    "quote": "Online application (Beijing Time): 8:00 AM November 21, 2026—5:00 PM February 28, 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://yz.tsinghua.edu.cn/en/info/1035/1581.htm",
+    "quote": "The application period is generally from September to February of the following year , but the deadline and application batches vary among different departments and schools.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Peking University",
+  "name_uz": "Pekin universiteti",
+  "city": "Beijing",
+  "website": "https://english.pku.edu.cn/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar bo'limi: www.isd.pku.edu.cn; onlayn ariza: www.studyatpku.com.",
+  "value": {
+   "value_text": "https://www.isd.pku.edu.cn/en/ ; application https://www.studyatpku.com",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.isd.pku.edu.cn/en/detail.php?id=729",
+    "quote": "Visit the International Student Service System ( https://www.studyatpku.com )",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Peking University",
+  "name_uz": "Pekin universiteti",
+  "city": "Beijing",
+  "website": "https://english.pku.edu.cn/",
+  "attribute": "tuition",
+  "value_uz": "Magistratura: odatda yiliga 33 000 yuan, PhD – 40 000 yuan (masalan, ECE fakulteti); ingliz tilidagi ayrim dasturlar (kompyuter fanlari) – yiliga 50 000 yuan. Ariza to'lovi 800 yuan.",
+  "value": {
+   "value_text": "Master CNY 33,000/yr, PhD 40,000/yr (typical); some English-taught programmes CNY 50,000/yr",
+   "number_min": 33000,
+   "number_max": 50000,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ece.pku.edu.cn/en/info/1026/1466.htm",
+    "quote": "Master's degree program: 33,000 RMB per person per year Ph.D. degree program: 40,000 RMB per person per year",
+    "language": "en"
+   },
+   {
+    "url": "https://www.isd.pku.edu.cn/en/detail.php?id=739",
+    "quote": "English-taught program: RMB 50,000 Yuan per year, and RMB 200,000 Yuan in total for four years",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Peking University",
+  "name_uz": "Pekin universiteti",
+  "city": "Beijing",
+  "website": "https://english.pku.edu.cn/",
+  "attribute": "programs",
+  "value_uz": "Falsafa, adabiyot, tarix, huquq, iqtisod, ta'lim, tabiiy fanlar, muhandislik, tibbiyot, menejment va san'at; magistratura 2–3 yil, PhD 4–5 yil. Ingliz tilidagi magistratura dasturlari mavjud (masalan, kompyuter fanlari, Yenching Academy).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Humanities",
+    "Law",
+    "Economics",
+    "Education",
+    "Science",
+    "Engineering",
+    "Medicine",
+    "Management",
+    "Arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.isd.pku.edu.cn/en/detail.php?id=729",
+    "quote": "Peking University (PKU) is a comprehensive research university with disciplines ranging from philosophy, literature, history, law, economics, and education to science, engineering, medicine, management, art, and interdisciplinary studies.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Peking University",
+  "name_uz": "Pekin universiteti",
+  "city": "Beijing",
+  "website": "https://english.pku.edu.cn/",
+  "attribute": "admission_requirements",
+  "value_uz": "Xitoy fuqarosi bo'lmagan, amaldagi pasport egasi; magistratura uchun bakalavr diplomi, PhD uchun magistr diplomi (fan va muhandislikda bakalavrdan PhD mumkin); \"ariza + imtihon\" usuli; ariza to'lovi 800 yuan.",
+  "value": {
+   "value_text": "Non-Chinese passport; bachelor's for master's, master's for PhD; application + examination",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.isd.pku.edu.cn/en/detail.php?id=729",
+    "quote": "Applicants must be non-Chinese citizens holding a valid passport.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.isd.pku.edu.cn/en/detail.php?id=729",
+    "quote": "Applicants with bachelor’s degrees may apply to doctoral programs in the sciences and engineering.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Peking University",
+  "name_uz": "Pekin universiteti",
+  "city": "Beijing",
+  "website": "https://english.pku.edu.cn/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 magistratura/PhD: onlayn ariza 26.10.2026 – 25.12.2026; oldindan qabul qilinganlar asl hujjatlarni 31.05.2027 gacha yuboradi; qabul xatlari iyun oxirida.",
+  "value": {
+   "value_text": "Graduate 2027: 26 Oct – 25 Dec 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-25",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.isd.pku.edu.cn/en/detail.php?id=729",
+    "quote": "Application Period (Beijing time) October 26, 2026 – December 25, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beihang University",
+  "name_uz": "Beihang universiteti (Pekin aviatsiya va kosmonavtika universiteti)",
+  "city": "Beijing",
+  "website": "https://ev.buaa.edu.cn/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar qabuli: https://is.buaa.edu.cn/en/ (magistratura sahifasi: is.buaa.edu.cn/en/lxsq/yjs/ssyjs.htm).",
+  "value": {
+   "value_text": "https://is.buaa.edu.cn/en/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://is.buaa.edu.cn/en/lxsq/yjs/ssyjs.htm",
+    "quote": "Please find more details about scholarships via: https://is.buaa.edu.cn/en/jxj.htm .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beihang University",
+  "name_uz": "Beihang universiteti (Pekin aviatsiya va kosmonavtika universiteti)",
+  "city": "Beijing",
+  "website": "https://ev.buaa.edu.cn/",
+  "attribute": "tuition",
+  "value_uz": "Magistratura: yiliga 35 000 yuan (Beihang Valencia Polytechnic Institute – 40 000 yuan); ariza to'lovi 400 yuan; sug'urta yiliga 800 yuan.",
+  "value": {
+   "value_text": "Master CNY 35,000/yr (Valencia institute 40,000); application fee CNY 400",
+   "number_min": 35000,
+   "number_max": 40000,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://is.buaa.edu.cn/en/lxsq/yjs/ssyjs.htm",
+    "quote": "Tuition fee: CNY 35,000 per Year (Excluding programs of the following schools) - Beihang Valencia Polytechnic Institute: CNY 40,000 per Year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beihang University",
+  "name_uz": "Beihang universiteti (Pekin aviatsiya va kosmonavtika universiteti)",
+  "city": "Beijing",
+  "website": "https://ev.buaa.edu.cn/",
+  "attribute": "dorm_cost",
+  "value_uz": "Pekin kampuslarida ikki kishilik xona: kuniga 30 yuan (~900 yuan/oy) bir o'rin uchun; Hangzhou xalqaro kampusi – yiliga 2 000 yuan.",
+  "value": {
+   "value_text": "Beijing campuses CNY 30/day per bed (~900/month)",
+   "number_min": 900,
+   "number_max": 900,
+   "unit": "CNY/month",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://is.buaa.edu.cn/en/lxsq/yjs/ssyjs.htm",
+    "quote": "Campuses in Beiing: CNY 30 per Day, per bed - Hangzhou International Campus: CNY 2,000 per Year, per bed",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beihang University",
+  "name_uz": "Beihang universiteti (Pekin aviatsiya va kosmonavtika universiteti)",
+  "city": "Beijing",
+  "website": "https://ev.buaa.edu.cn/",
+  "attribute": "programs",
+  "value_uz": "Magistratura dasturlari xitoy, ingliz, fransuz, nemis va rus tillarida; aerokosmik muhandislik, mashinasozlik, elektronika, kompyuter fanlari, materialshunoslik va b.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Aerospace engineering",
+    "Mechanical engineering",
+    "Electronic and information engineering",
+    "Computer science",
+    "Materials science",
+    "English-taught master's programmes"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://is.buaa.edu.cn/en/lxsq/yjs/ssyjs.htm",
+    "quote": "● 中文授课 Taught in Chinese ▲ 英文授课 Taught in English ◆ 法文授课 Taught in French ☐ 德语授课 Taught in German △ 俄语授课 Taught in Russian",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beihang University",
+  "name_uz": "Beihang universiteti (Pekin aviatsiya va kosmonavtika universiteti)",
+  "city": "Beijing",
+  "website": "https://ev.buaa.edu.cn/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: bakalavr diplomi; xitoy tilidagi dasturlar uchun HSK 5 (180+), ingliz tilidagi uchun IELTS 6.0 Academic / TOEFL 90 / Duolingo 105; ilmiy rahbarning qabul xati, o'qish rejasi, tavsiyanomalar.",
+  "value": {
+   "value_text": "Bachelor's; HSK 5 (180) or IELTS 6.0 / TOEFL 90 / Duolingo 105; supervisor acceptance letter",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://is.buaa.edu.cn/en/lxsq/yjs/ssyjs.htm",
+    "quote": "The minimum score for different English tests are: IELTS 6.0 Academic, TOEFL 90, Duolingo 105, within 2 years.",
+    "language": "en"
+   },
+   {
+    "url": "http://is.buaa.edu.cn/en/lxsq/yjs/ssyjs.htm",
+    "quote": "Applicants for Chinese-taught programs shall submit valid HSK reports (HSK Level 5 or above with a minimum score of 180) within 2 years.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beihang University",
+  "name_uz": "Beihang universiteti (Pekin aviatsiya va kosmonavtika universiteti)",
+  "city": "Beijing",
+  "website": "https://ev.buaa.edu.cn/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 magistratura: onlayn ariza 1-noyabr 2026 dan 30-may 2027 gacha (stipendiyalar uchun muddatlar ertaroq); o'qish sentabr 2027.",
+  "value": {
+   "value_text": "Master 2027: 1 Nov 2026 – 30 May 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-05-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://is.buaa.edu.cn/en/lxsq/yjs/ssyjs.htm",
+    "quote": "Online Application Start Date: November 1, 2026 l Application Deadline: May 30, 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beihang University",
+  "name_uz": "Beihang universiteti (Pekin aviatsiya va kosmonavtika universiteti)",
+  "city": "Beijing",
+  "website": "https://ev.buaa.edu.cn/",
+  "attribute": "university_scholarships",
+  "value_uz": "Xitoy hukumati stipendiyasi (Bilateral, High-level Postgraduate, Belt & Road), Pekin hukumati stipendiyasi va Beihang universitetining xorijiy talabalar stipendiyasi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Chinese Government Scholarship",
+    "Beijing Government Scholarship",
+    "Beihang University Foreign Students Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://is.buaa.edu.cn/en/lxsq/yjs/ssyjs.htm",
+    "quote": "Scholarships l Chinese Government Scholarship l Beijing Government Scholarship l Beihang University Foreign Students Scholarship",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beijing Institute of Technology",
+  "name_uz": "Pekin texnologiya instituti",
+  "city": "Beijing",
+  "website": "https://english.bit.edu.cn/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar ofisi: https://isc.bit.edu.cn ; onlayn ariza: http://apply.isc.bit.edu.cn",
+  "value": {
+   "value_text": "https://isc.bit.edu.cn ; http://apply.isc.bit.edu.cn",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isc.bit.edu.cn/admissionsaid/financialaid/scholarships/958501cc93dd4cf285d0e903f24432da.htm",
+    "quote": "Register at http://apply.isc.bit.edu.cn and upload re",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beijing Institute of Technology",
+  "name_uz": "Pekin texnologiya instituti",
+  "city": "Beijing",
+  "website": "https://english.bit.edu.cn/",
+  "attribute": "tuition",
+  "value_uz": "Magistratura: 32 000 yuan/yil (xitoy tilida), 36 000 yuan/yil (ingliz tilida); MBA – 49 000 yuan; PhD – 44 400 yuan/yil. Ariza to'lovi 600 yuan.",
+  "value": {
+   "value_text": "Master CNY 32,000 (Chinese) / 36,000 (English); MBA 49,000; PhD 44,400 per year",
+   "number_min": 32000,
+   "number_max": 49000,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isc.bit.edu.cn/admissionsaid/financialaid/scholarships/958501cc93dd4cf285d0e903f24432da.htm",
+    "quote": "Master’s: CNY 32,000/year (Chinese-taught); CNY 36,000/year (English-taught); MBA: CNY 49,000/year; Ph.D.: CNY 44,400/year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beijing Institute of Technology",
+  "name_uz": "Pekin texnologiya instituti",
+  "city": "Beijing",
+  "website": "https://english.bit.edu.cn/",
+  "attribute": "dorm_cost",
+  "value_uz": "Zhongguancun kampusi: 1 350 yuan/oy (2 kishilik), 1 200 (3 kishilik), 900 (4 kishilik); Liangxiang kampusi: 500–900 yuan/oy.",
+  "value": {
+   "value_text": "Zhongguancun CNY 900–1,350/month; Liangxiang 500–900",
+   "number_min": 500,
+   "number_max": 1350,
+   "unit": "CNY/month",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isc.bit.edu.cn/admissionsaid/financialaid/scholarships/958501cc93dd4cf285d0e903f24432da.htm",
+    "quote": "Beijing Zhongguancun campus: CNY 1,350/month (2 people shared room) CNY 1,200/month (3 people shared room) CNY 900/month (4 people shared room)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beijing Institute of Technology",
+  "name_uz": "Pekin texnologiya instituti",
+  "city": "Beijing",
+  "website": "https://english.bit.edu.cn/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura – bakalavr diplomi, 35 yoshgacha; PhD – magistr diplomi, 40 yoshgacha; xitoy tilidagi dasturlar uchun HSK 5 (180+), ingliz tilidagilar uchun TOEFL 85 / IELTS 6.0 / Duolingo 110; MBA uchun 1 yillik ish tajribasi.",
+  "value": {
+   "value_text": "Master: bachelor's, under 35; PhD: master's, under 40; HSK 5 (180) or IELTS 6.0/TOEFL 85/Duolingo 110",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isc.bit.edu.cn/admissionsaid/financialaid/scholarships/958501cc93dd4cf285d0e903f24432da.htm",
+    "quote": "for English-taught programs, a minimum score of 85 in TOEFL, an overall band of 6.0 in IELTS, or a score of 110 in the Duolingo English Test is required.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beijing Institute of Technology",
+  "name_uz": "Pekin texnologiya instituti",
+  "city": "Beijing",
+  "website": "https://english.bit.edu.cn/",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura/PhD (2026 qabuli misolida): stipendiya uchun 1-tur 15.10–15.02, 2-tur 16.02–15.04; o'z hisobidan o'qiydiganlar 15-iyungacha. BIT/Pekin hukumati stipendiyalari muddati – 2027-yil 1-may.",
+  "value": {
+   "value_text": "Self-funded until 15 June; scholarship rounds to 15 Feb / 15 Apr; BIT scholarships 1 May 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-05-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isc.bit.edu.cn/admissionsaid/financialaid/scholarships/958501cc93dd4cf285d0e903f24432da.htm",
+    "quote": "October 15th, 2025 to February 15th, 2026 (For scholarship applicants, first round) February 16, 2026 to April 15th, 2026 (For scholarship applicants, second round) October 15th, 2025 to June 15th, 2026 (For self-funded applicants)",
+    "language": "en"
+   },
+   {
+    "url": "https://isc.bit.edu.cn/aboutbit/faq/3714638c555d436b815ec089176975e4.htm",
+    "quote": "Application Deadline: May 1 st , 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beijing Institute of Technology",
+  "name_uz": "Pekin texnologiya instituti",
+  "city": "Beijing",
+  "website": "https://english.bit.edu.cn/",
+  "attribute": "university_scholarships",
+  "value_uz": "BIT xalqaro talabalar stipendiyasi: 1-darajali – o'qish to'lovi, yotoqxona, stipendiya va sug'urta (magistr 2 yil, PhD 4 yil); 2–4-darajalar – o'qish to'lovining 100–25 %; shuningdek CSC, Pekin hukumati va Guangdong (Zhuhai) stipendiyalari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BIT International Student Scholarship (1st–4th prize)",
+    "Chinese Government Scholarship (Type B)",
+    "Beijing Government Scholarship",
+    "Guangdong Government Scholarship (Zhuhai)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isc.bit.edu.cn/aboutbit/faq/3714638c555d436b815ec089176975e4.htm",
+    "quote": "E. BIT International Student Scholarship",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Renmin University of China",
+  "name_uz": "Xitoy Renmin universiteti",
+  "city": "Beijing",
+  "website": "https://en.ruc.edu.cn/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar ofisi: http://iso.ruc.edu.cn ; onlayn ariza: https://international.ruc.edu.cn/application",
+  "value": {
+   "value_text": "http://iso.ruc.edu.cn ; https://international.ruc.edu.cn/application",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://iso.ruc.edu.cn/docs/2026-11/3247e15003ed4afc9d0683c89686bfe3.pdf",
+    "quote": "申请人须在 2027 年 3 月 31 日 17：00（北京时间）前通过我校国际学生申 请系统（https://international.ruc.edu.cn/application）",
+    "language": "zh"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Renmin University of China",
+  "name_uz": "Xitoy Renmin universiteti",
+  "city": "Beijing",
+  "website": "https://en.ruc.edu.cn/",
+  "attribute": "tuition",
+  "value_uz": "2027 bakalavr (xitoy tilida): yiliga 24 000–26 000 yuan (moliya, huquq, iqtisod, xalqaro siyosat – 26 000; davlat boshqaruvi, xitoy tili, sotsiologiya – 24 000). Ariza to'lovi 800 yuan. Magistratura narxlari dastur katalogida.",
+  "value": {
+   "value_text": "Undergraduate 2027 (Chinese-taught) CNY 24,000–26,000/year",
+   "number_min": 24000,
+   "number_max": 26000,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://iso.ruc.edu.cn/docs/2026-11/ca6db92a269b470bab017ef192a2fb06.pdf",
+    "quote": "1 金融学 金融学、金融工程、保险学 26000元 文科中文、数学 2 财政学 财政学、税收学 26000元 文科中文、数学 3 法学院 法学 法学 26000元 文科中文、数学 4 行政管理 行政管理 24000元",
+    "language": "zh"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Renmin University of China",
+  "name_uz": "Xitoy Renmin universiteti",
+  "city": "Beijing",
+  "website": "https://en.ruc.edu.cn/",
+  "attribute": "programs",
+  "value_uz": "Xalqaro talabalar uchun 30 ta bakalavr dasturi: iqtisod, huquq, sotsiologiya, jurnalistika, falsafa, siyosatshunoslik, biznes boshqaruvi, qishloq xo'jaligi iqtisodiyoti va b.; ingliz tilidagi magistraturalar ham mavjud.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Economics",
+    "Law",
+    "Sociology",
+    "Journalism and Communication",
+    "Philosophy",
+    "Political Science",
+    "Business Administration",
+    "Agricultural Economics"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.ruc.edu.cn/2025-09/29/c_3143.htm",
+    "quote": "In 2025, RUC offers 30 undergraduate programs for international students, covering its key disciplines, including theoretical and applied economics, law, sociology, journalism and communication, philosophy, political science, business administration",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Renmin University of China",
+  "name_uz": "Xitoy Renmin universiteti",
+  "city": "Beijing",
+  "website": "https://en.ruc.edu.cn/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: xorijiy pasport, o'rta maktab diplomi, CSCA test natijasi; xitoy tili – HSK 4 (180+) xitoy filologiyasi uchun, HSK 6 (180+) boshqa gumanitar yo'nalishlar uchun, HSK 5 (210+) texnika yo'nalishlari uchun; xitoy tilida kamida 1000 belgili shaxsiy bayon.",
+  "value": {
+   "value_text": "CSCA test + HSK 4/5/6 depending on major; high school diploma",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://iso.ruc.edu.cn/docs/2026-11/3247e15003ed4afc9d0683c89686bfe3.pdf",
+    "quote": "申请汉语言本科专业的申请人汉语 水平须达到HSK四级180分（含）以上；申请其他人文社科类专业的申请人汉语 水平须达到HSK六级180分（含）以上；申请理工类专业的申请人汉语水平须达 到HSK五级210分（含）以上。",
+    "language": "zh"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Renmin University of China",
+  "name_uz": "Xitoy Renmin universiteti",
+  "city": "Beijing",
+  "website": "https://en.ruc.edu.cn/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 bakalavr: onlayn ariza 05.11.2026 – 31.03.2027; imtihonlar aprel–may, qabul may–iyun 2027. Magistratura bir necha bosqichda, natijalar mart–iyul 2027.",
+  "value": {
+   "value_text": "Undergrad 2027: 5 Nov 2026 – 31 Mar 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://iso.ruc.edu.cn/docs/2026-11/3247e15003ed4afc9d0683c89686bfe3.pdf",
+    "quote": "网上申请：2026 年 11 月 5 日 00:00—2027 年 3 月 31 日 17:00",
+    "language": "zh"
+   },
+   {
+    "url": "http://iso.ruc.edu.cn/docs/2026-11/0432928912ce44dcb2820be0252ca72d.pdf",
+    "quote": "学校拟于 2027 年 3 月至 7 月分批次发布录取结果。",
+    "language": "zh"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beijing Language and Culture University",
+  "name_uz": "Pekin til va madaniyat universiteti",
+  "city": "Beijing",
+  "website": "https://www.blcu.edu.cn/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sayti: https://admission.blcu.edu.cn/en/",
+  "value": {
+   "value_text": "https://admission.blcu.edu.cn/en/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.blcu.edu.cn/en/39/list.htm",
+    "quote": "For details, please visit https://csca.cn/home",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beijing Language and Culture University",
+  "name_uz": "Pekin til va madaniyat universiteti",
+  "city": "Beijing",
+  "website": "https://www.blcu.edu.cn/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr: xitoy tili va ko'pchilik yo'nalishlar – yiliga 25 800 yuan; ingliz tili yo'nalishlari – 27 600 yuan; ingliz tilida o'qitiladigan moliya/biznes – 39 000 yuan. Ro'yxatdan o'tish to'lovi 800 yuan.",
+  "value": {
+   "value_text": "Undergraduate CNY 25,800/yr (most majors), 27,600 (English majors), 39,000 (English-taught business)",
+   "number_min": 25800,
+   "number_max": 39000,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.blcu.edu.cn/en/39/list.htm",
+    "quote": "Chinese Language Requirements: HSK4, overall score: 180 or above ； Translation (Korean-Chinese) also needs Korean Language Proficiency Test TOPIK Level 3 or above / Native Korean Speaker 25800",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.blcu.edu.cn/en/39/list.htm",
+    "quote": "2.Pass the interview. 39000 International Economics and Trade (Taught in English)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beijing Language and Culture University",
+  "name_uz": "Pekin til va madaniyat universiteti",
+  "city": "Beijing",
+  "website": "https://www.blcu.edu.cn/",
+  "attribute": "programs",
+  "value_uz": "Xitoy tili (bir necha yo'nalish), xalqaro xitoy tili ta'limi, tarjima, xalqaro siyosat, jurnalistika, psixologiya, kompyuter fanlari, sun'iy intellekt; ingliz tilida: moliya, xalqaro iqtisod va savdo, buxgalteriya, sinologiya. Xitoy tili kurslari (no-daraja) ham.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Chinese Language",
+    "International Chinese Language Education",
+    "Translation",
+    "International Politics",
+    "Journalism",
+    "Computer Science",
+    "Finance (English-taught)",
+    "International Economics and Trade (English-taught)",
+    "Sinology (English-taught)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.blcu.edu.cn/en/39/list.htm",
+    "quote": "Business School Finance (Taught in English) 1.English language requirements:IELTS 5.5 overall and above (with no less than 5.5 in each component)/TOEFL 80/ TOEIC 650.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beijing Language and Culture University",
+  "name_uz": "Pekin til va madaniyat universiteti",
+  "city": "Beijing",
+  "website": "https://www.blcu.edu.cn/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: o'rta maktab diplomi, 18–55 yosh, xorijiy pasport; 2026 kuzidan CSCA test natijasi majburiy; xitoy tili yo'nalishi – HSK 4 (180+), boshqa yo'nalishlar HSK 5 (180–200+); ingliz tilidagi dasturlar – IELTS 5.5 / TOEFL 80 va suhbat.",
+  "value": {
+   "value_text": "High school diploma; CSCA; HSK 4–5 or IELTS 5.5/TOEFL 80",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.blcu.edu.cn/en/39/list.htm",
+    "quote": "Starting from the Fall Semester of 2026, all international applicants applying for undergraduate programs at our university are required to submit their results of the Chinese Standardized Competency Assessment (CSCA) as an essential part of the application materials.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beijing Language and Culture University",
+  "name_uz": "Pekin til va madaniyat universiteti",
+  "city": "Beijing",
+  "website": "https://www.blcu.edu.cn/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr: sentabr qabuli uchun muddat 30-iyun (2026), mart qabuli uchun 12-yanvar (2026). Har yili takrorlanadi.",
+  "value": {
+   "value_text": "September intake: 30 June; March intake: 12 January",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-06-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.blcu.edu.cn/en/39/list.htm",
+    "quote": "If enrolled in March 2026, deadline of application: January 12, 2026. If enrolled in September 2025, deadline of application: JUNE 30, 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beijing Foreign Studies University",
+  "name_uz": "Pekin xorijiy tillar universiteti",
+  "city": "Beijing",
+  "website": "https://www.bfsu.edu.cn/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar ofisi: https://osao.bfsu.edu.cn ; onlayn ariza: http://study.bfsu.edu.cn",
+  "value": {
+   "value_text": "https://osao.bfsu.edu.cn ; http://study.bfsu.edu.cn",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://osao.bfsu.edu.cn/info/2612/7182.htm",
+    "quote": "Official Website: http://study.bfsu.edu.cn , the online system supports English application filling.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beijing Foreign Studies University",
+  "name_uz": "Pekin xorijiy tillar universiteti",
+  "city": "Beijing",
+  "website": "https://www.bfsu.edu.cn/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr: xitoy tilidagi yo'nalishlar va ingliz tili/tarjima – yiliga 26 000–28 000 yuan; ingliz tilidagi biznes yo'nalishlari (xalqaro biznes, moliya, e-tijorat) – 39 900 yuan. Ariza to'lovi 800 yuan.",
+  "value": {
+   "value_text": "Undergraduate CNY 26,000–28,000/yr; English-taught business CNY 39,900",
+   "number_min": 26000,
+   "number_max": 39900,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://osao.bfsu.edu.cn/info/2612/7182.htm",
+    "quote": "International Business, Finance, International Trade, Business Administration Mathematics Spring / Autumn 39900",
+    "language": "en"
+   },
+   {
+    "url": "https://osao.bfsu.edu.cn/info/2612/6772.htm",
+    "quote": "Diplomacy 030203 Chinese (Arts), Mathematics Autumn 26000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beijing Foreign Studies University",
+  "name_uz": "Pekin xorijiy tillar universiteti",
+  "city": "Beijing",
+  "website": "https://www.bfsu.edu.cn/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: xalqaro biznes, moliya, xalqaro savdo, biznes boshqaruvi, e-tijorat, ingliz tili, diplomatik tarjima; xitoy tilida: diplomatiya, kompyuter fanlari (til intellekti), jurnalistika, xitoy tili va adabiyoti. Xitoyda eng ko'p xorijiy til yo'nalishlari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "International Business (English)",
+    "Finance (English)",
+    "E-commerce (English)",
+    "English / Diplomatic Translation",
+    "Diplomacy",
+    "Computer Science (Language Intelligence)",
+    "Journalism",
+    "Chinese Language and Literature"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://osao.bfsu.edu.cn/info/2612/6772.htm",
+    "quote": "E-commerce E-commerce 120801 Mathematics Spring, Autumn 39900 International Business School",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beijing Foreign Studies University",
+  "name_uz": "Pekin xorijiy tillar universiteti",
+  "city": "Beijing",
+  "website": "https://www.bfsu.edu.cn/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: amaldagi xorijiy pasport, sog'lik, o'rta maktab diplomi, CSCA test (yo'nalishga qarab xitoy tili va matematika); xitoy yo'nalishlari uchun HSK 4 xitoy testidan ozod qiladi; fakultet til talablari.",
+  "value": {
+   "value_text": "Foreign passport, high school diploma, CSCA (Chinese/Math), HSK 4 for Chinese majors",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://osao.bfsu.edu.cn/info/2612/7182.htm",
+    "quote": "Applicants must hold valid ordinary foreign passports and be non-Chinese citizens.",
+    "language": "en"
+   },
+   {
+    "url": "https://osao.bfsu.edu.cn/info/2612/6772.htm",
+    "quote": "Applicants for Chinese-related majors may be exempted from the Chinese test if they can provide a valid HSK Level 4 score report.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beijing Foreign Studies University",
+  "name_uz": "Pekin xorijiy tillar universiteti",
+  "city": "Beijing",
+  "website": "https://www.bfsu.edu.cn/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr: kuzgi qabul 10-mart – 15-iyun (2026), bahorgi qabul 15-oktabr – 15-dekabr 2026.",
+  "value": {
+   "value_text": "Autumn: 10 Mar – 15 Jun; Spring: 15 Oct – 15 Dec 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://osao.bfsu.edu.cn/info/2612/7182.htm",
+    "quote": "Autumn Intake: March 10, 2026 — June 15, 2026 Spring Intake: October 15, 2026 — December 15, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "University of International Business and Economics",
+  "name_uz": "Xalqaro biznes va iqtisodiyot universiteti (UIBE)",
+  "city": "Beijing",
+  "website": "http://english.uibe.edu.cn/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro ta'lim maktabi: http://sie.uibe.edu.cn (onlayn ariza shu sayt orqali).",
+  "value": {
+   "value_text": "http://sie.uibe.edu.cn",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sie.uibe.edu.cn/en/Prgr/BacDegPro/OfCh/index.htm",
+    "quote": "APPLICATION PERIOD March 20 ~ June 30 (Please visit http://sie.uibe.edu.cn and apply online)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "University of International Business and Economics",
+  "name_uz": "Xalqaro biznes va iqtisodiyot universiteti (UIBE)",
+  "city": "Beijing",
+  "website": "http://english.uibe.edu.cn/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr (xitoy tilida): yiliga 24 800 yuan (xalqaro savdo, moliya, biznes boshqaruvi, marketing, buxgalteriya, huquq, biznes xitoy tili va b.); ariza to'lovi 660 yuan, avans 4 000 yuan.",
+  "value": {
+   "value_text": "Undergraduate (Chinese-taught) CNY 24,800/year",
+   "number_min": 24800,
+   "number_max": 24800,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sie.uibe.edu.cn/en/Prgr/BacDegPro/OfCh/index.htm",
+    "quote": "International Economy and Trade 24,800 yuan/academic year (Full-year tuition for the first semester and semester-based payment thereafter)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "University of International Business and Economics",
+  "name_uz": "Xalqaro biznes va iqtisodiyot universiteti (UIBE)",
+  "city": "Beijing",
+  "website": "http://english.uibe.edu.cn/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr: xalqaro iqtisod va savdo, moliya, logistika, biznes boshqaruvi, marketing, buxgalteriya, huquq, biznes xitoy tili, e-tijorat, sug'urta, bojxona ishi va b.; ingliz tilidagi magistraturalar (MIEC, IEMBA va b.).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "International Economy and Trade",
+    "Finance",
+    "Business Administration",
+    "Marketing",
+    "Accounting",
+    "Law",
+    "Business Chinese",
+    "E-commerce",
+    "Insurance"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sie.uibe.edu.cn/en/Prgr/BacDegPro/OfCh/index.htm",
+    "quote": "UIBE offers International Undergraduate Programs of study leading to bachelor degrees in Economics, Management, Law and Arts in several majors including Economics, International Trade, Finance, Business Administration, Marketing, Accounting and East Asian Studies",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "University of International Business and Economics",
+  "name_uz": "Xalqaro biznes va iqtisodiyot universiteti (UIBE)",
+  "city": "Beijing",
+  "website": "http://english.uibe.edu.cn/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: o'rta maktab diplomi, CSCA (xitoy tili va matematika), HSK 4 (180+); biznes ingliz tili uchun TOEFL 86 / IELTS 6.0; bank hisobidan o'qish to'loviga yetarli mablag' ma'lumotnomasi.",
+  "value": {
+   "value_text": "High school diploma; CSCA; HSK 4 (180+)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sie.uibe.edu.cn/en/Prgr/BacDegPro/OfCh/index.htm",
+    "quote": "A copy of the score report of Chinese Proficiency Test (new HSK) Level 4 (minimum 180 points) or above level",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "University of International Business and Economics",
+  "name_uz": "Xalqaro biznes va iqtisodiyot universiteti (UIBE)",
+  "city": "Beijing",
+  "website": "http://english.uibe.edu.cn/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr: har yili 20-mart – 30-iyun. YES-MIEC (Xitoy hukumati stipendiyasi bilan magistratura) uchun CSC tizimida 2027-yil 15-mart.",
+  "value": {
+   "value_text": "Undergraduate: 20 March – 30 June yearly",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-06-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sie.uibe.edu.cn/en/Prgr/BacDegPro/OfCh/index.htm",
+    "quote": "APPLICATION PERIOD March 20 ~ June 30",
+    "language": "en"
+   },
+   {
+    "url": "https://sie.uibe.edu.cn/en/Newsss/NotAnn/94881a567bc4419c93bc2d4788562d13.htm",
+    "quote": "Online System Application (Deadline: March 15, 2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "China Agricultural University",
+  "name_uz": "Xitoy qishloq xo'jaligi universiteti",
+  "city": "Beijing",
+  "website": "http://www.cau.edu.cn/",
+  "attribute": "official_website",
+  "value_uz": "Ariza: http://apply.cau.edu.cn (Xalqaro aloqalar boshqarmasi).",
+  "value": {
+   "value_text": "http://apply.cau.edu.cn",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cau.edu.cn/tzgg/884440.htm",
+    "quote": "(Apply on http://apply.cau.edu.cn )",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "China Agricultural University",
+  "name_uz": "Xitoy qishloq xo'jaligi universiteti",
+  "city": "Beijing",
+  "website": "http://www.cau.edu.cn/",
+  "attribute": "tuition",
+  "value_uz": "Magistratura – yiliga 26 000 yuan, doktorantura – 30 000 yuan; ariza to'lovi 400 yuan, sug'urta 800 yuan (2023 qabuli ma'lumoti).",
+  "value": {
+   "value_text": "Master CNY 26,000/yr, PhD 30,000/yr",
+   "number_min": 26000,
+   "number_max": 30000,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cau.edu.cn/tzgg/884440.htm",
+    "quote": "Tuition Fee (Per Year) : Master's Programs: CNY 26,000 Doctoral Programs: CNY 30,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "China Agricultural University",
+  "name_uz": "Xitoy qishloq xo'jaligi universiteti",
+  "city": "Beijing",
+  "website": "http://www.cau.edu.cn/",
+  "attribute": "programs",
+  "value_uz": "Xalqaro talabalar uchun 144 magistratura va 95 doktorantura dasturi (agronomiya, oziq-ovqat, veterinariya, qishloq xo'jaligi muhandisligi, iqtisod va b.), ingliz tilidagi dasturlar mavjud.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "144 master's programmes",
+    "95 doctoral programmes",
+    "English-taught programmes",
+    "Agriculture",
+    "Food science",
+    "Veterinary medicine",
+    "Agricultural engineering"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cau.edu.cn/tzgg/884440.htm",
+    "quote": "China Agricultural University now offers 144 Master and 95 Doctoral programs to international students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "China Agricultural University",
+  "name_uz": "Xitoy qishloq xo'jaligi universiteti",
+  "city": "Beijing",
+  "website": "http://www.cau.edu.cn/",
+  "attribute": "research_strengths",
+  "value_uz": "Qishloq xo'jaligi fanlari, o'simlikshunoslik, oziq-ovqat xavfsizligi, chorvachilik va veterinariya, qishloq xo'jaligi muhandisligi – Xitoyning yetakchi agrar universiteti.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Agricultural sciences",
+    "Crop science",
+    "Food science",
+    "Veterinary medicine",
+    "Agricultural engineering"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cau.edu.cn/tzgg/884440.htm",
+    "quote": "China Agricultural University now offers 144 Master and 95 Doctoral programs to international students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "China Agricultural University",
+  "name_uz": "Xitoy qishloq xo'jaligi universiteti",
+  "city": "Beijing",
+  "website": "http://www.cau.edu.cn/",
+  "attribute": "admission_requirements",
+  "value_uz": "Xitoy fuqaroligi yo'q, amaldagi pasport; magistratura uchun bakalavr (35 yoshgacha), PhD uchun magistr (40 yoshgacha); ingliz tilidagi dasturlar uchun TOEFL iBT 90 yoki IELTS 6.0.",
+  "value": {
+   "value_text": "Bachelor's (<35) / master's (<40); TOEFL 90 or IELTS 6.0 for English programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cau.edu.cn/tzgg/884440.htm",
+    "quote": "have a bachelor's degree taught in English, or TOEFL (iBT) score of 90 points at least, or IELTS score at least 6.0.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "China Agricultural University",
+  "name_uz": "Xitoy qishloq xo'jaligi universiteti",
+  "city": "Beijing",
+  "website": "http://www.cau.edu.cn/",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura/PhD: har yili taxminan 28-fevral (2023 qabuli uchun 28.02.2023); stipendiya so'raganlar uchun stipendiya muddati amal qiladi.",
+  "value": {
+   "value_text": "Yearly around 28 February",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2023-02-28",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cau.edu.cn/tzgg/884440.htm",
+    "quote": "The deadline for the 2023 application is Feb.28th, 2023 .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Nankai University",
+  "name_uz": "Nankay universiteti",
+  "city": "Tianjin",
+  "website": "https://en.nankai.edu.cn/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro ta'lim maktabi: https://ensie.nankai.edu.cn ; ariza: https://nankai.at0086.cn/StuApplication",
+  "value": {
+   "value_text": "https://ensie.nankai.edu.cn ; https://nankai.at0086.cn/StuApplication",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ensie.nankai.edu.cn/DEGREE_PROGRAMS/GRADUATE.htm",
+    "quote": "Register and fill out the relevant information on Nankai University’s International Student Service Platform: https://nankai.at0086.cn/StuApplication.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Nankai University",
+  "name_uz": "Nankay universiteti",
+  "city": "Tianjin",
+  "website": "https://en.nankai.edu.cn/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr: yiliga 20 000–35 000 yuan (dasturga qarab); ariza to'lovi 400 yuan (bakalavr) / 600 yuan (magistratura); sug'urta 800 yuan.",
+  "value": {
+   "value_text": "Undergraduate CNY 20,000–35,000/year",
+   "number_min": 20000,
+   "number_max": 35000,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.dongzong.my/wp-content/uploads/2026/01/Undergraduate-Programs-of-Nankai-University-for-International-Students-2026.pdf",
+    "quote": "Tuition: 20,000 to 35,000RMB/year. Please refer to the program catalog for specific rates.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Nankai University",
+  "name_uz": "Nankay universiteti",
+  "city": "Tianjin",
+  "website": "https://en.nankai.edu.cn/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampus yotoqxonasi: oyiga 1 000–3 000 yuan (xona turi va kampusga qarab).",
+  "value": {
+   "value_text": null,
+   "number_min": 1000,
+   "number_max": 3000,
+   "unit": "CNY/month",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.dongzong.my/wp-content/uploads/2026/01/Undergraduate-Programs-of-Nankai-University-for-International-Students-2026.pdf",
+    "quote": "Accommodation: 1,000 to 3,000RMB/Month, varying by room type and campus.",
+    "language": "en"
+   },
+   {
+    "url": "https://ensie.nankai.edu.cn/DEGREE_PROGRAMS/GRADUATE.htm",
+    "quote": "On-campus accommodation fee for international students is 1500 RMB/student/month to 3000 RMB/student/month.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Nankai University",
+  "name_uz": "Nankay universiteti",
+  "city": "Tianjin",
+  "website": "https://en.nankai.edu.cn/",
+  "attribute": "programs",
+  "value_uz": "41 ta xitoy tilidagi bakalavr dasturi (4 yil, tibbiyot 5 yil); 173 magistratura/PhD yo'nalishi, ulardan 9 tasi ingliz tilida.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "41 Chinese-taught bachelor's programmes",
+    "173 postgraduate majors",
+    "9 English-taught postgraduate majors"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ensie.nankai.edu.cn/DEGREE_PROGRAMS/GRADUATE.htm",
+    "quote": "For 2025-2026 academic year, Nankai University offers 173 postgraduate majors to international students, 9 of which are instructed in English.",
+    "language": "en"
+   },
+   {
+    "url": "https://study.dongzong.my/wp-content/uploads/2026/01/Undergraduate-Programs-of-Nankai-University-for-International-Students-2026.pdf",
+    "quote": "Nankai University offers 41 undergraduate programs taught in Chinese, with duration of 4 years (5 years for medical programs).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Nankai University",
+  "name_uz": "Nankay universiteti",
+  "city": "Tianjin",
+  "website": "https://en.nankai.edu.cn/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: xorijiy pasport, o'rta maktab diplomi (a'lo baholar), HSK 4 (180+), suhbat. Magistratura/PhD: tegishli diplom, til sertifikati, ariza to'lovi 600 yuan.",
+  "value": {
+   "value_text": "Undergrad: high school diploma, HSK 4 (180+), interview",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.dongzong.my/wp-content/uploads/2026/01/Undergraduate-Programs-of-Nankai-University-for-International-Students-2026.pdf",
+    "quote": "Hold a senior high school diploma with excellent academic performance. 3. Chinese proficiency at HSK Level 4 (minimum score 180).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Nankai University",
+  "name_uz": "Nankay universiteti",
+  "city": "Tianjin",
+  "website": "https://en.nankai.edu.cn/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr 2026: 20.10.2025 – 30.06.2026; magistratura (2025 misolida): 25-noyabr – 15-may. Har yili shunga o'xshash.",
+  "value": {
+   "value_text": "Undergraduate until 30 June; graduate until ~15 May",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-06-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.dongzong.my/wp-content/uploads/2026/01/Undergraduate-Programs-of-Nankai-University-for-International-Students-2026.pdf",
+    "quote": "Application Period Oct. 20th , 2025 - Jun. 30th , 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://ensie.nankai.edu.cn/DEGREE_PROGRAMS/GRADUATE.htm",
+    "quote": "Application Period November 25, 2024-May 15, 2025",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Tianjin University",
+  "name_uz": "Tyanjin universiteti",
+  "city": "Tianjin",
+  "website": "https://en.tju.edu.cn/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro ta'lim maktabi: https://sie.tju.edu.cn/en/ ; onlayn ariza: tju.at0086.cn/student",
+  "value": {
+   "value_text": "https://sie.tju.edu.cn/en/ ; tju.at0086.cn/student",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sie.tju.edu.cn/en/xwxm/UNDERGRADUATE/202609/t20260930_324729.html",
+    "quote": "( tju.at0086.cn/student ) according to the application schedule.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Tianjin University",
+  "name_uz": "Tyanjin universiteti",
+  "city": "Tianjin",
+  "website": "https://en.tju.edu.cn/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr: yiliga 20 000 yuan (arxitektura va dasturiy injiniring – 26 000); magistratura: 30 000 yuan (arxitektura 31 000 / ingliz tilida 39 000, MBA 39 000). Ariza to'lovi 500 yuan.",
+  "value": {
+   "value_text": "Bachelor CNY 20,000–26,000/yr; master CNY 30,000–39,000/yr",
+   "number_min": 20000,
+   "number_max": 39000,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sie.tju.edu.cn/en/xwxm/UNDERGRADUATE/202609/t20260930_324729.html",
+    "quote": "Bachelor's general programs: 20,000 RMB/year; Other programs: 26,000 RMB/year",
+    "language": "en"
+   },
+   {
+    "url": "https://sie.tju.edu.cn/en/xwxm/MASTERPROGRAMS/202609/t20260930_324731.html",
+    "quote": "Programs in the School of Architecture: 31,000 RMB / year (in Chinese) 39,000 RMB / year (in English) MBA: 39,000 RMB / year (in English)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Tianjin University",
+  "name_uz": "Tyanjin universiteti",
+  "city": "Tianjin",
+  "website": "https://en.tju.edu.cn/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona: kuniga 15–60 yuan bir o'rin uchun (~450–1 800 yuan/oy).",
+  "value": {
+   "value_text": null,
+   "number_min": 450,
+   "number_max": 1800,
+   "unit": "CNY/month",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sie.tju.edu.cn/en/xwxm/MASTERPROGRAMS/202609/t20260930_324731.html",
+    "quote": "The rates for different types of dormitories on two campuses range from 15 to 60 RMB/bed/day.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Tianjin University",
+  "name_uz": "Tyanjin universiteti",
+  "city": "Tianjin",
+  "website": "https://en.tju.edu.cn/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: bakalavr diplomi; xitoy tilidagi dasturlar uchun HSK 5 (180+), ingliz tilidagilar uchun IELTS 6.0 / TOEFL 80 / Duolingo 110; kamida 1000 so'zli o'qish rejasi, 2 ta tavsiyanoma.",
+  "value": {
+   "value_text": "HSK 5 (180) or IELTS 6.0/TOEFL 80/Duolingo 110",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sie.tju.edu.cn/en/xwxm/MASTERPROGRAMS/202609/t20260930_324731.html",
+    "quote": "IELTS 6.0 ， TOEFL 80 or Duolingo score of 110 or above is mandatory.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Tianjin University",
+  "name_uz": "Tyanjin universiteti",
+  "city": "Tianjin",
+  "website": "https://en.tju.edu.cn/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr va magistratura/PhD (2027 qabuli): 31-may 2027 gacha.",
+  "value": {
+   "value_text": "31 May 2027 (undergraduate and graduate)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-05-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.tju.edu.cn/Admissions1.htm",
+    "quote": "Undergraduate Financial Aid> Deadline May 31st, 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Tianjin University",
+  "name_uz": "Tyanjin universiteti",
+  "city": "Tianjin",
+  "website": "https://en.tju.edu.cn/",
+  "attribute": "university_scholarships",
+  "value_uz": "Tianjin University International Student Scholarship, Peiyang Future Scholar, Qiushi stipendiyasi, Tyanjin hukumati stipendiyasi, CSC va MOFCOM stipendiyalari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Tianjin University International Student Scholarship",
+    "Peiyang Future Scholar Scholarship",
+    "Qiushi Scholarship",
+    "Tianjin Government Scholarship",
+    "Chinese Government Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.tju.edu.cn/Admissions1.htm",
+    "quote": "Three main types of scholarships are available, provided by the Government, Tianjin University and Enterprises.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Fudan University",
+  "name_uz": "Fudan universiteti",
+  "city": "Shanghai",
+  "website": "https://www.fudan.edu.cn/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar bo'limi (qabul): http://iso.fudan.edu.cn",
+  "value": {
+   "value_text": "http://iso.fudan.edu.cn",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iso.fudan.edu.cn/_upload/article/files/6b/87/c1cb39a549e58d87edd4614f856d/ea9d2f6a-44e8-47fe-acf8-3844b6f0cf33.pdf",
+    "quote": "E-mail: isoadmission@fudan.edu.cn     Website: http://iso.fudan.edu.cn",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Fudan University",
+  "name_uz": "Fudan universiteti",
+  "city": "Shanghai",
+  "website": "https://www.fudan.edu.cn/en/",
+  "attribute": "tuition",
+  "value_uz": "Magistratura (xitoy tilida): gumanitar 26 000, tabiiy fanlar 30 000, tibbiyot 48 000 yuan/yil; doktorantura: 30 000 / 37 000 / 54 000 yuan/yil. Ingliz tilidagi magistratura: yiliga 50 000 dan 269 900 yuangacha (2026).",
+  "value": {
+   "value_text": "Chinese-taught master CNY 26,000–48,000/yr, PhD 30,000–54,000/yr; English-taught master CNY 50,000–269,900/yr",
+   "number_min": 26000,
+   "number_max": 269900,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iso.fudan.edu.cn/_upload/article/files/6b/87/c1cb39a549e58d87edd4614f856d/ea9d2f6a-44e8-47fe-acf8-3844b6f0cf33.pdf",
+    "quote": "Master Programs 26000 30000 48000  Doctoral Programs 30000 37000 54000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.economia.unipd.it/en/sites/economia.unipd.it.en/files/2026%20Admission%20Information%20on%20English-taught%20Postgraduate%20Programs.pdf",
+    "quote": "From ￥50,000/year to ￥269,900/year (full-time program)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Fudan University",
+  "name_uz": "Fudan universiteti",
+  "city": "Shanghai",
+  "website": "https://www.fudan.edu.cn/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Xitoy fuqarosi bo'lmagan, oddiy pasport egasi; magistraturaga bakalavr, PhD ga magistr diplomi. Xitoy tilidagi dasturlar: HSK 5 (gumanitar 240+, tabiiy/muhandislik/tibbiyot 210+) yoki HSK 6 (180+). Ingliz tilidagi dasturlar: TOEFL/IELTS/Duolingo/PTE. Ariza to'lovi 800 yuan.",
+  "value": {
+   "value_text": "Non-Chinese citizen; bachelor's for master, master's for PhD; HSK 5 (210–240+) or HSK 6 (180+) for Chinese-taught; TOEFL/IELTS etc. for English-taught; fee CNY 800",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iso.fudan.edu.cn/_upload/article/files/6b/87/c1cb39a549e58d87edd4614f856d/ea9d2f6a-44e8-47fe-acf8-3844b6f0cf33.pdf",
+    "quote": "Bachelor’s degree or above for Master applicants; Master’s degree or above for Doctoral applicants.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.economia.unipd.it/en/sites/economia.unipd.it.en/files/2026%20Admission%20Information%20on%20English-taught%20Postgraduate%20Programs.pdf",
+    "quote": "The TOEFL, IELTS, Duolingo, PTE and HSK score must be issued within 2 years from the date of  examination.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Fudan University",
+  "name_uz": "Fudan universiteti",
+  "city": "Shanghai",
+  "website": "https://www.fudan.edu.cn/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura/PhD (sentabr qabuli): 1-bosqich 13-oktabr – 12-dekabr (stipendiyalar uchun ham), 2-bosqich 1–31-mart. 2027 qabuli uchun 1-bosqich taxminan 2026-yil 12-dekabrgacha.",
+  "value": {
+   "value_text": "Phase 1: Oct 13 – Dec 12; Phase 2: Mar 1–31 (Sept intake)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-12",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iso.fudan.edu.cn/_upload/article/files/6b/87/c1cb39a549e58d87edd4614f856d/ea9d2f6a-44e8-47fe-acf8-3844b6f0cf33.pdf",
+    "quote": "Phase One: From October 13, 2025 to December 12, 2025   Phase Two: From March 1, 2026 to March 31, 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://www.economia.unipd.it/en/sites/economia.unipd.it.en/files/2026%20Admission%20Information%20on%20English-taught%20Postgraduate%20Programs.pdf",
+    "quote": "Phase One: From October 13, 2025 to December 12, 2025   Phase Two: From March 1, 2026 to March 31, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Fudan University",
+  "name_uz": "Fudan universiteti",
+  "city": "Shanghai",
+  "website": "https://www.fudan.edu.cn/en/",
+  "attribute": "research_strengths",
+  "value_uz": "12 fan sohasi, 20 ta fan \"Double First-Class\" ro'yxatida, 21 ta fan ESI bo'yicha dunyo top 1% da; 12 ta milliy laboratoriya. QS 2026 – 30-o'rin.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine",
+    "economics",
+    "physics",
+    "chemistry",
+    "materials science",
+    "social sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iso.fudan.edu.cn/_upload/article/files/6b/87/c1cb39a549e58d87edd4614f856d/ea9d2f6a-44e8-47fe-acf8-3844b6f0cf33.pdf",
+    "quote": "while 21 disciplines rank among the top 1% of the world in the Essential Science Indicators (ESI)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Shanghai Jiao Tong University",
+  "name_uz": "Shanxay Jiao Tong universiteti",
+  "city": "Shanghai",
+  "website": "https://en.sjtu.edu.cn",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro magistratura/PhD qabuli: http://apply.sjtu.edu.cn (yo'riqnoma: en.sjtu.edu.cn).",
+  "value": {
+   "value_text": "http://apply.sjtu.edu.cn",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/270",
+    "quote": "Applicants must log in the University’s online application system for international students ( http://apply.sjtu.edu.cn )",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Shanghai Jiao Tong University",
+  "name_uz": "Shanxay Jiao Tong universiteti",
+  "city": "Shanghai",
+  "website": "https://en.sjtu.edu.cn",
+  "attribute": "tuition",
+  "value_uz": "Magistratura: yiliga taxminan 28 900 yuan; doktorantura: 45 500 yuan/yil (Tsung-Dao Lee instituti misolida; ayrim dasturlarda farq qiladi). Shanxayda yashash xarajati oyiga ~6 500 yuan.",
+  "value": {
+   "value_text": "Master CNY 28,900/yr; PhD CNY 45,500/yr (TDLI)",
+   "number_min": 28900,
+   "number_max": 45500,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tdli.sjtu.edu.cn/en/admission/10035",
+    "quote": "Doctoral Programs RMB 45,500 (approx. USD 6,600) Master's Programs RMB 28,900 (approx. USD 4,190)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Shanghai Jiao Tong University",
+  "name_uz": "Shanxay Jiao Tong universiteti",
+  "city": "Shanghai",
+  "website": "https://en.sjtu.edu.cn",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistraturaga Xitoy bakalavriga teng diplom, PhD ga magistr diplomi (ayrim dasturlarda bakalavrdan to'g'ridan-to'g'ri PhD); bitiruvchilar kutilayotgan bitiruv ma'lumotnomasi bilan topshirishi mumkin; xitoy yoki ingliz tili talablari dasturga qarab. Stipendiya uchun: magistr 35 yoshgacha, PhD 40 yoshgacha.",
+  "value": {
+   "value_text": "Bachelor-equivalent for master, master-equivalent for PhD; Chinese/English proficiency per programme",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/270",
+    "quote": "Applicants for master’s programs must hold a degree equivalent to a Chinese bachelor’s degree. Applicants for doctoral programs must hold a degree equivalent to a Chinese master’s degree.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Shanghai Jiao Tong University",
+  "name_uz": "Shanxay Jiao Tong universiteti",
+  "city": "Shanghai",
+  "website": "https://en.sjtu.edu.cn",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 kuzgi qabul (magistratura/PhD): ariza 2026-yil 5-noyabrdan; CSC stipendiyasi 1-bosqich – 15-dekabr 2026, yakuniy – 15-fevral 2027; Shanxay hukumati va SJTU stipendiyalari – 31-mart 2027; o'z hisobidan – 31-may 2027.",
+  "value": {
+   "value_text": "Fall 2027: CGS 15 Dec 2026 / 15 Feb 2027; SGS & SJTU scholarships 31 Mar 2027; self-funded 31 May 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/270",
+    "quote": "December 15, 2026: First-round application deadline for the Chinese Government Scholarship through the University. February 15, 2027: Final application deadline for the Chinese Government Scholarship through the University. March 31, 2027: Application deadline for the Shanghai Government Scholarship and SJTU Scholarships. May 31, 2027: Application deadline for self-funded applicants.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Shanghai Jiao Tong University",
+  "name_uz": "Shanxay Jiao Tong universiteti",
+  "city": "Shanghai",
+  "website": "https://en.sjtu.edu.cn",
+  "attribute": "university_scholarships",
+  "value_uz": "Magistrlar uchun: hukumat stipendiyalari (CSC, Shanxay), SJTU Scholarship, SJTU Tuition Waiver Scholarship, fakultet stipendiyalari; PhD uchun: Honorary, hukumat va SJTU stipendiyalari. TDLI instituti PhD uchun yiliga 140 000–180 000 yuan stipendiya beradi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Chinese Government Scholarship",
+    "Shanghai Government Scholarship",
+    "SJTU Scholarship",
+    "SJTU Tuition Waiver Scholarship",
+    "School Scholarships",
+    "Honorary Scholarships (PhD)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/270",
+    "quote": "Scholarships for international master’s students comprise Government Scholarships, SJTU Scholarships, SJTU Tuition Waiver Scholarships and School Scholarships.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "East China Normal University",
+  "name_uz": "Sharqiy Xitoy pedagogika universiteti",
+  "city": "Shanghai",
+  "website": "https://english.ecnu.edu.cn",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar ariza tizimi: https://lxsapply.ecnu.edu.cn (ma'lumot: lxs.ecnu.edu.cn).",
+  "value": {
+   "value_text": "https://lxsapply.ecnu.edu.cn/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://lxs.ecnu.edu.cn/en_admission_degree_programs_undergraduate_program/list.htm",
+    "quote": "Log in to the ECNU International Students online application website: https://lxsapply.ecnu.edu.cn/ .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "East China Normal University",
+  "name_uz": "Sharqiy Xitoy pedagogika universiteti",
+  "city": "Shanghai",
+  "website": "https://english.ecnu.edu.cn",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: o'rta maktab diplomi, HSK 4 (180+) yoki HSK 5 (180+) – dasturga qarab, CSCA test natijasi. Magistratura: bakalavr diplomi, 35 yoshgacha; PhD: magistr, 40 yoshgacha; ingliz tilidagi dasturlar uchun IELTS 6.0 / TOEFL 80. Ariza to'lovi 800 yuan.",
+  "value": {
+   "value_text": "Bachelor: HSK4/5 180+, CSCA; master <35, PhD <40; English-taught IELTS 6.0/TOEFL 80; fee CNY 800",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://lxs.ecnu.edu.cn/en_admission_degree_programs_undergraduate_program/list.htm",
+    "quote": "Have a valid China Scholastic Competency Assessment (CSCA) test result.",
+    "language": "en"
+   },
+   {
+    "url": "https://lxs.ecnu.edu.cn/en_scholarship_graduate_shanghai_government_scholarship/list.htm",
+    "quote": "IELTS ≥ 6.0 / TOEFL ≥ 80 (0-120 scale)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "East China Normal University",
+  "name_uz": "Sharqiy Xitoy pedagogika universiteti",
+  "city": "Shanghai",
+  "website": "https://english.ecnu.edu.cn",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 sentabr qabuli (bakalavr): Shanxay hukumati stipendiyasi bilan – 30-aprel 2027; xalqaro xitoy tili o'qituvchilari stipendiyasi – 15-may 2027; o'z hisobidan – 1-iyun 2027. Magistratura (SGS) – 30-aprel.",
+  "value": {
+   "value_text": "Fall 2027: SGS 30 Apr 2027; CLEC 15 May 2027; self-funded 1 Jun 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://lxs.ecnu.edu.cn/en_admission_degree_programs_undergraduate_program/list.htm",
+    "quote": "Shanghai Government Scholarship April 30th, 2027",
+    "language": "en"
+   },
+   {
+    "url": "http://lxs.ecnu.edu.cn/en_admission_degree_programs_undergraduate_program/list.htm",
+    "quote": "Self-funded June 1st, 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "East China Normal University",
+  "name_uz": "Sharqiy Xitoy pedagogika universiteti",
+  "city": "Shanghai",
+  "website": "https://english.ecnu.edu.cn",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilidagi magistraturalar: Xalqaro biznes (double degree), Biznes boshqaruvi, Professional buxgalteriya, Moliya, Raqamli iqtisodiyot, Ta'lim menejmenti va boshqalar; xitoy tili va pedagogika bo'yicha kuchli.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "International Business (Double Degree)",
+    "Business Administration",
+    "Professional Accounting",
+    "Finance",
+    "Digital Economy",
+    "Education Management (in English)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://lxs.ecnu.edu.cn/en_scholarship_graduate_shanghai_government_scholarship/list.htm",
+    "quote": "School of Economics and Management: Business Administration, Professional Accounting, Library and Information Studies, International Business, Finance, Digital Economy",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "East China Normal University",
+  "name_uz": "Sharqiy Xitoy pedagogika universiteti",
+  "city": "Shanghai",
+  "website": "https://english.ecnu.edu.cn",
+  "attribute": "university_scholarships",
+  "value_uz": "Shanxay hukumati stipendiyasi (A turi to'liq: o'qish, yotoqxona, 3 000/3 500 yuan oylik; B turi – o'qish va sug'urta), CSC, xalqaro xitoy tili o'qituvchilari stipendiyasi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Shanghai Government Scholarship A/B",
+    "Chinese Government Scholarship",
+    "International Chinese Language Teachers Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://lxs.ecnu.edu.cn/en_scholarship_graduate_shanghai_government_scholarship/list.htm",
+    "quote": "Shanghai Government Scholarship Type A: Full Scholarship Tuition exemption On-campus accommodation is provided",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Zhejiang University",
+  "name_uz": "Chjeczyan universiteti",
+  "city": "Hangzhou",
+  "website": "https://www.zju.edu.cn/english/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro ariza tizimi: https://intlstudent.zju.edu.cn/ (qabul sayti: iczu.zju.edu.cn/admissionsen).",
+  "value": {
+   "value_text": "https://intlstudent.zju.edu.cn/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iczu.zju.edu.cn/admissionsen/MasterAdmissions/list.htm",
+    "quote": "Website of the Online Application System : https://intlstudent.zju.edu.cn/",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Zhejiang University",
+  "name_uz": "Chjeczyan universiteti",
+  "city": "Hangzhou",
+  "website": "https://www.zju.edu.cn/english/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: bakalavr diplomi, 35 yoshgacha; PhD: magistr diplomi, 40 yoshgacha (tajribali nomzodlar uchun yosh chegarasi moslashuvchan). Til talablari dastur katalogiga ko'ra (HSK yoki TOEFL/IELTS). Bakalavr: CSCA natijasi, 800 so'zlik shaxsiy bayonot, 2 ta tavsiyanoma, video-intervyu. Ariza to'lovi 800 yuan.",
+  "value": {
+   "value_text": "Master: bachelor, <35; PhD: master, <40; bachelor: CSCA, interview; fee CNY 800",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iczu.zju.edu.cn/admissionsen/MasterAdmissions/list.htm",
+    "quote": "Applicants for master’s degree programs must be under the age of 35 and hold a bachelor’s degree. Applicants for doctoral degree programs must be under the age of 40 and hold a master’s degree.",
+    "language": "en"
+   },
+   {
+    "url": "https://iczu.zju.edu.cn/admissionsen/95565/list.htm",
+    "quote": "Score report of China Scholastic Competency Assessment (CSCA).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Zhejiang University",
+  "name_uz": "Chjeczyan universiteti",
+  "city": "Hangzhou",
+  "website": "https://www.zju.edu.cn/english/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 sentabr qabuli (magistratura/PhD): umumiy muddat – 28-fevral 2027 (ayrim dasturlar 31-may 2027); CSC B turi – 31-dekabr 2026; Zhejiang hukumati stipendiyasi va Youth of Excellence – 28-fevral 2027.",
+  "value": {
+   "value_text": "Graduate: until 28 Feb 2027 (some 31 May 2027); CSC Type B 31 Dec 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iczu.zju.edu.cn/admissionsen/MasterAdmissions/list.htm",
+    "quote": "Applications are open from the date of publication until February 28, 2027. The application deadline for certain programs is May 31, 2027.",
+    "language": "en"
+   },
+   {
+    "url": "https://iczu.zju.edu.cn/admissionsen/MasterAdmissions/list.htm",
+    "quote": "Chinese Government Scholarship- Chinese University Program (CSC Type B) December 31, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Zhejiang University",
+  "name_uz": "Chjeczyan universiteti",
+  "city": "Hangzhou",
+  "website": "https://www.zju.edu.cn/english/",
+  "attribute": "university_scholarships",
+  "value_uz": "CSC (A/B turi), Youth of Excellence Scheme, Ph.D. in China Fellowship (CLEC), Zhejiang hukumati stipendiyasi, ZJE Hai, ZIBS, Hai Scholarship (China Studies), China-ASEAN Marine Scholarship; bakalavr: MBBS va biotibbiyot muhandisligi uchun birinchi kurs stipendiyalari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "CSC Type A/B",
+    "Youth of Excellence Scheme of China",
+    "Ph.D. in China Fellowship",
+    "Zhejiang Government Scholarship",
+    "ZJE Hai Scholarship",
+    "ZIBS Scholarship",
+    "Hai Scholarship",
+    "China-ASEAN Marine Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iczu.zju.edu.cn/admissionsen/MasterAdmissions/list.htm",
+    "quote": "Zhejiang University International Campus Scholarship (ZIBS Scholarship) May 31, 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Zhejiang University",
+  "name_uz": "Chjeczyan universiteti",
+  "city": "Hangzhou",
+  "website": "https://www.zju.edu.cn/english/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilidagi bakalavriat: MBBS, Biotibbiyot muhandisligi, Global Communication and Management va b.; ingliz tilidagi magistratura: China Studies, Chinese Economy, Energy and Power Engineering, ZIBS biznes dasturlari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MBBS (English)",
+    "Biomedical Engineering (English)",
+    "Global Communication and Management (English)",
+    "China Studies (English master)",
+    "Chinese Economy (English master)",
+    "Energy and Power Engineering (English master)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iczu.zju.edu.cn/admissionsen/MasterAdmissions/list.htm",
+    "quote": "For applicants of the English-taught master’s programs in China Studies, Chinese Economy, and Energy and Power Engineering.",
+    "language": "en"
+   },
+   {
+    "url": "https://iczu.zju.edu.cn/admissionsen/95565/list.htm",
+    "quote": "Freshman Scholarship s for the program in MBBS and Biomedical Engineering ( English-taught )",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Xi'an Jiaotong-Liverpool University",
+  "name_uz": "Sian Jiaotong–Liverpul universiteti",
+  "city": "Suzhou",
+  "website": "https://www.xjtlu.edu.cn/en",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://www.xjtlu.edu.cn/en/admissions/global (ariza: xjtlu.edu.cn/en/apply).",
+  "value": {
+   "value_text": "https://www.xjtlu.edu.cn/en/admissions/global",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/global/how-to-apply",
+    "quote": "For most undergraduate programmes , the closing date for September  2027 entry is 31 May 2027 .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Xi'an Jiaotong-Liverpool University",
+  "name_uz": "Sian Jiaotong–Liverpul universiteti",
+  "city": "Suzhou",
+  "website": "https://www.xjtlu.edu.cn/en",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr (xalqaro talabalar): yiliga 99 000 yuan (o'z vaqtida topshirganlarga 10% \"early bird\" chegirma). Magistratura: dasturga qarab, masalan MRes/MSc 24 oy – 200 000 yuan (butun dastur).",
+  "value": {
+   "value_text": "Undergraduate CNY 99,000/yr; master's ~CNY 200,000 per programme (varies)",
+   "number_min": 99000,
+   "number_max": null,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/global/fees-and-scholarships",
+    "quote": "International Students: RMB 99,000 per academic year.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/master/fees-and-scholarships",
+    "quote": "Advanced Intelligent Manufacturing Technology MRes 24 months 200,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Xi'an Jiaotong-Liverpool University",
+  "name_uz": "Sian Jiaotong–Liverpul universiteti",
+  "city": "Suzhou",
+  "website": "https://www.xjtlu.edu.cn/en",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampus yotoqxonalari: Parfait Apartment – oyiga 1 800 yuan, Scholar's Garden – 2 700 yuan (90 kundan ortiq shartnoma); xususiy studiya 3 500+ yuan. Oylik umumiy xarajat 3 700–9 600 yuan.",
+  "value": {
+   "value_text": "CNY 1,800–2,700/month (university apartments)",
+   "number_min": 1800,
+   "number_max": 2700,
+   "unit": "CNY/month",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xjtlu.edu.cn/en/campus-life/suzhou-life/living-costs",
+    "quote": "Rent 1,800 (for Parfait Apartment’s over 90 days contract) 2,700 (for Scholar’s Garden’s over 90 days contract)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Xi'an Jiaotong-Liverpool University",
+  "name_uz": "Sian Jiaotong–Liverpul universiteti",
+  "city": "Suzhou",
+  "website": "https://www.xjtlu.edu.cn/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Ta'lim to'liq ingliz tilida (Liverpul universiteti diplomi). Bakalavr 1-kurs: IELTS 5.0 (har bo'lim 4.5+) yoki TOEFL 62; 2-kursga kirish: IELTS 6.5 / TOEFL 90. Kerak: diplom va baholar (ingliz tiliga tarjima), til sertifikati, pasport. Shartsiz taklifdan so'ng 10 000 yuan depozit.",
+  "value": {
+   "value_text": "English-taught; Year 1: IELTS 5.0 (4.5 each) / TOEFL 62; Year 2: IELTS 6.5 / TOEFL 90; deposit CNY 10,000",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/ug/global/entry-requirements",
+    "quote": "Year one entry IELTS: 5.0 (min 4.5 in all sections) TOEFL: 62 (iBT) Year two entry IELTS 6.5 (min 5.5 in all sections) TOEFL: 90 (iBT)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/global/how-to-apply",
+    "quote": "you are required to pay a non-refundable deposit of RMB 10,000 to secure your place at XJTLU.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Xi'an Jiaotong-Liverpool University",
+  "name_uz": "Sian Jiaotong–Liverpul universiteti",
+  "city": "Suzhou",
+  "website": "https://www.xjtlu.edu.cn/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr (2027 sentabr): 31-may 2027 (early bird – 31-mart 2027); 3-kursga ko'chish – 30-aprel 2027. Magistratura stipendiyasi: 1-noyabr 2026 (fevral qabuli) va 1-iyun 2027 (sentabr qabuli).",
+  "value": {
+   "value_text": "UG: 31 May 2027 (early bird 31 Mar 2027); master scholarships 1 Nov 2026 / 1 Jun 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-05-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/global/how-to-apply",
+    "quote": "the closing date for September  2027 entry is 31 May 2027 . The Year Three transfer application deadline is 30 April 2027 .",
+    "language": "en"
+   },
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/global/fees-and-scholarships",
+    "quote": "Submit their applications and documents by 31 March 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Xi'an Jiaotong-Liverpool University",
+  "name_uz": "Sian Jiaotong–Liverpul universiteti",
+  "city": "Suzhou",
+  "website": "https://www.xjtlu.edu.cn/en",
+  "attribute": "university_scholarships",
+  "value_uz": "Bakalavr: Entry Scholarship – o'qish to'lovining 50% gacha (akademik a'lochilarga), Progression scholarship – 10 000 / 5 000 yuan; magistratura: entry scholarship 20/30/50% yoki to'liq, \"BRI Friendship\" stipendiyasi (Belt and Road davlatlari, jumladan O'zbekiston).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Entry Scholarship (up to 50% tuition, UG)",
+    "Progression scholarship (CNY 5,000–10,000)",
+    "Master's entry scholarship (20/30/50%)",
+    "XJTLU Masters BRI Friendship scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/global/fees-and-scholarships",
+    "quote": "We offer an entry scholarship of up to 50 percent of the tuition fee per year for international and Hong Kong, Macao and Taiwan undergraduate students, based on academic excellence.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/master/fees-and-scholarships",
+    "quote": "The XJTLU Masters ‘BRI Friendship’ scholarships are offered to international students from countries on China’s Belt and Road Initiative",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Nanjing University",
+  "name_uz": "Nankin universiteti",
+  "city": "Nanjing",
+  "website": "https://www.nju.edu.cn/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar instituti: https://hwxy.nju.edu.cn/English/index.html; onlayn ariza: https://nju.17gz.org/",
+  "value": {
+   "value_text": "https://nju.17gz.org/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://hwxy.nju.edu.cn/lxnd/zsxx/ssxm/DeclarationGuide/index.html",
+    "quote": "Log in and apply at the online application system: https://nju.17gz.org/ .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Nanjing University",
+  "name_uz": "Nankin universiteti",
+  "city": "Nanjing",
+  "website": "https://www.nju.edu.cn/en/",
+  "attribute": "tuition",
+  "value_uz": "Yillik o'qish to'lovi: bakalavr – gumanitar 21 000, fan/muhandislik/biznes 24 000, tibbiyot 42 000 yuan; magistratura – 25 000 / 28 000 / 48 000; PhD – 30 000 / 35 000 / 54 000 yuan. MBA – 185 000 yuan (2,5 yil). Ariza to'lovi 600 yuan.",
+  "value": {
+   "value_text": "Bachelor CNY 21,000–42,000/yr; master CNY 25,000–48,000; PhD CNY 30,000–54,000",
+   "number_min": 21000,
+   "number_max": 54000,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://hwxy.nju.edu.cn/lxnd/xygl/xxfy/xf/index.html",
+    "quote": "Undergraduate 21000 24000 42000 Master ’s 25000 28000 48000 PhD 30000 35000 54000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Nanjing University",
+  "name_uz": "Nankin universiteti",
+  "city": "Nanjing",
+  "website": "https://www.nju.edu.cn/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: 40 yoshgacha, bakalavr diplomi. Xitoy tilida: fan/muhandislik/tibbiyot – HSK 4, gumanitar/biznes – HSK 5; ingliz tilida: IELTS 6.0 / TOEFL 85 / Duolingo 100. 2 ta tavsiyanoma, shaxsiy bayonot, tibbiy ko'rik shakli.",
+  "value": {
+   "value_text": "Master: <40, bachelor; HSK4/5 or IELTS 6.0/TOEFL 85/Duolingo 100",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://hwxy.nju.edu.cn/lxnd/zsxx/ssxm/DeclarationGuide/index.html",
+    "quote": "Applicants should be healthy non-Chinese citizens under the age of 40.",
+    "language": "en"
+   },
+   {
+    "url": "https://hwxy.nju.edu.cn/lxnd/zsxx/ssxm/DeclarationGuide/index.html",
+    "quote": "IELTS 6.0/TOEFL(0-120) 85/ TOEFL(1-6) 4.5/ TOEFL Essentials 9/Duolingo English Test 100",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Nanjing University",
+  "name_uz": "Nankin universiteti",
+  "city": "Nanjing",
+  "website": "https://www.nju.edu.cn/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura (2027 kuzgi qabul): har yili 1-mart – 20-may; natijalar may–iyun oylarida.",
+  "value": {
+   "value_text": "Master: 1 Mar – 20 May yearly",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-05-20",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://hwxy.nju.edu.cn/lxnd/zsxx/ssxm/DeclarationGuide/index.html",
+    "quote": "Application Duration: March 1 to May 20",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Nanjing University",
+  "name_uz": "Nankin universiteti",
+  "city": "Nanjing",
+  "website": "https://www.nju.edu.cn/en/",
+  "attribute": "university_scholarships",
+  "value_uz": "CSC, Nankin shahar hukumati stipendiyasi, xalqaro xitoy tili o'qituvchilari stipendiyasi, Konfutsiy \"Yangi sinologiya\" stipendiyasi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Chinese Government Scholarship",
+    "Nanjing Municipal Government Scholarship",
+    "International Chinese Language Teachers Scholarship",
+    "Confucius China Studies Program"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://hwxy.nju.edu.cn/lxnd/zsxx/ssxm/DeclarationGuide/index.html",
+    "quote": "中国政府奖学金 南京市政府奖学金 国际中文教师奖学金 孔子新汉学计划奖学金",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Huazhong University of Science and Technology",
+  "name_uz": "Xuachjun fan va texnologiya universiteti",
+  "city": "Wuhan",
+  "website": "https://english.hust.edu.cn",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul tizimi: http://admission.hust.edu.cn/ (Xalqaro talabalar bo'limi: iso.hust.edu.cn).",
+  "value": {
+   "value_text": "http://admission.hust.edu.cn/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://iso.hust.edu.cn/info/1194/4653.htm",
+    "quote": "Log in to the HUST Online Application System at http://admission.hust.edu.cn/ .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Huazhong University of Science and Technology",
+  "name_uz": "Xuachjun fan va texnologiya universiteti",
+  "city": "Wuhan",
+  "website": "https://english.hust.edu.cn",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr (xitoy tilida): muhandislik/fan/iqtisod 25 000, adabiyot/huquq 18 000, tibbiyot 33 000 yuan/yil; ingliz tilida: MBBS 40 000, muhandislik 30 000 yuan/yil. Magistratura: xitoy tilida 25 000–40 000, ingliz tilida 33 000–38 000 yuan/yil; PhD: 30 000–50 000 yuan/yil.",
+  "value": {
+   "value_text": "Bachelor CNY 18,000–40,000/yr; master CNY 25,000–40,000 (English 33,000–38,000); PhD CNY 30,000–50,000",
+   "number_min": 18000,
+   "number_max": 50000,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://iso.hust.edu.cn/info/1194/4653.htm",
+    "quote": "Master’s Programs Chinese 3 years 30,000 25,000 40,000 English 2 years 38,000 33,000 - Doctoral Programs Chinese 4years 42,000 30,000 50,000",
+    "language": "en"
+   },
+   {
+    "url": "https://iso.hust.edu.cn/info/1194/4638.htm",
+    "quote": "English Clinical Medicine（MBBS） 6 40,000 Pharmacy 4 35,000 Telecommunication Engineering 4 30,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Huazhong University of Science and Technology",
+  "name_uz": "Xuachjun fan va texnologiya universiteti",
+  "city": "Wuhan",
+  "website": "https://english.hust.edu.cn",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona: bir kishilik xona 1 200–1 400 yuan/oy, ikki kishilik 700–900 yuan/oy (bakalavrlar uchun 700–1 200 yuan/oy).",
+  "value": {
+   "value_text": "Single CNY 1,200–1,400/month; double CNY 700–900/month",
+   "number_min": 700,
+   "number_max": 1400,
+   "unit": "CNY/month",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://iso.hust.edu.cn/info/1194/4653.htm",
+    "quote": "Single Room: 1,200-1,400 CNY/month Double Room: 700-900CNY/month",
+    "language": "en"
+   },
+   {
+    "url": "https://iso.hust.edu.cn/info/1194/4638.htm",
+    "quote": "Accommodation 700-1,200 CNY/month Medical Insurance 800 CNY per year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Huazhong University of Science and Technology",
+  "name_uz": "Xuachjun fan va texnologiya universiteti",
+  "city": "Wuhan",
+  "website": "https://english.hust.edu.cn",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: bakalavr diplomi, 35 yoshgacha; PhD: magistr diplomi, 40 yoshgacha. GPA kamida 3.0/4.0 (3.75/5, 75%). Xitoy tilida: HSK 4 (180+) yoki HSK 5; ingliz tilida: TOEFL 80, IELTS 6.0 yoki GRE 310. Bakalavr: CSCA testi, ingliz dasturlari uchun IELTS 5.5/TOEFL 80. Ariza to'lovi 600 yuan; o'z hisobidan o'quvchilar uchun ≥5 000 USD bank ma'lumotnomasi.",
+  "value": {
+   "value_text": "Master: bachelor, <35; PhD: master, <40; GPA ≥3.0/4; HSK4/5 or TOEFL 80/IELTS 6.0/GRE 310; fee CNY 600",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://iso.hust.edu.cn/info/1194/4653.htm",
+    "quote": "English-medium Programs: TOEFL (≥80), IELTS (≥6.0), or GRE (≥310); Equivalent certificates are accepted.",
+    "language": "en"
+   },
+   {
+    "url": "http://iso.hust.edu.cn/info/1194/4653.htm",
+    "quote": "Grade Point Average Minimum: 3.0/4.0, 3.75/5.0, or 75%.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Huazhong University of Science and Technology",
+  "name_uz": "Xuachjun fan va texnologiya universiteti",
+  "city": "Wuhan",
+  "website": "https://english.hust.edu.cn",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura/PhD: 15-oktabr – 1-mart (2026 qabuli: 2025-yil 15-oktabr – 2026-yil 1-mart); bakalavr: 15-oktabr – 15-iyun. 2027 qabuli uchun shunga o'xshash muddat kutiladi (taxminan 2027-yil 1-mart).",
+  "value": {
+   "value_text": "Graduate: Oct 15 – Mar 1; undergraduate: Oct 15 – Jun 15",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://iso.hust.edu.cn/info/1194/4653.htm",
+    "quote": "Application Period: October 15th, 2025 to March 1st, 2026.",
+    "language": "en"
+   },
+   {
+    "url": "https://iso.hust.edu.cn/info/1194/4638.htm",
+    "quote": "Application Period: October 15, 2025 to June 15, 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Huazhong University of Science and Technology",
+  "name_uz": "Xuachjun fan va texnologiya universiteti",
+  "city": "Wuhan",
+  "website": "https://english.hust.edu.cn",
+  "attribute": "programs",
+  "value_uz": "Bakalavr ingliz tilida: Klinik tibbiyot (MBBS), Farmatsevtika, Telekommunikatsiya muhandisligi, Mexanik dizayn va avtomatlashtirish, Biotibbiyot muhandisligi; xitoy tilida barcha yo'nalishlar; magistratura/PhD ingliz va xitoy tilida.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Clinical Medicine MBBS (English)",
+    "Pharmacy (English)",
+    "Telecommunication Engineering (English)",
+    "Mechanical Design Manufacturing and Automation (English)",
+    "Biomedical Engineering (English)",
+    "English-medium master's and PhD programmes"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iso.hust.edu.cn/info/1194/4638.htm",
+    "quote": "English Clinical Medicine（MBBS） 6 40,000 Pharmacy 4 35,000 Telecommunication Engineering 4 30,000 Mechanical Design Manufacturing and Automation 4 30,000 Biomedical Engineering 4 30,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Sun Yat-sen University",
+  "name_uz": "Sun Yatsen universiteti",
+  "city": "Guangzhou",
+  "website": "https://www.sysu.edu.cn/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro ariza tizimi: http://apply.sysu.edu.cn (yo'riqnomalar: iso.sysu.edu.cn/en).",
+  "value": {
+   "value_text": "http://apply.sysu.edu.cn",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iso.sysu.edu.cn/en/application/guide/1420582.htm",
+    "quote": "Sun Yat-sen University International Student Application System: http://apply.sysu.edu.cn",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Sun Yat-sen University",
+  "name_uz": "Sun Yatsen universiteti",
+  "city": "Guangzhou",
+  "website": "https://www.sysu.edu.cn/en/",
+  "attribute": "tuition",
+  "value_uz": "2026: bakalavr – gumanitar 26 000, tabiiy/muhandislik 33 800, tibbiyot 48 000 yuan/yil; magistratura – 30 000 / 39 000 / 55 000 yuan/yil, IMBA 109 000 yuan. Ariza to'lovi 400 yuan.",
+  "value": {
+   "value_text": "Bachelor CNY 26,000–48,000/yr; master CNY 30,000–55,000/yr (IMBA 109,000)",
+   "number_min": 26000,
+   "number_max": 55000,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iso.sysu.edu.cn/en/application/guide/1420582.htm",
+    "quote": "Master RMB 30,000 RMB 39,000 RMB 55,000 IMBA RMB 109,000",
+    "language": "en"
+   },
+   {
+    "url": "https://iso.sysu.edu.cn/en/application/guide/1420575.htm",
+    "quote": "Undergraduate RMB 26,000 RMB 33,800 RMB 48,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Sun Yat-sen University",
+  "name_uz": "Sun Yatsen universiteti",
+  "city": "Guangzhou",
+  "website": "https://www.sysu.edu.cn/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: bakalavr diplomi (Xitoy bakalavriga teng), yaxshi akademik natijalar, sudlanmaganlik; hujjatlar ko'rib chiqilgach intervyu (bilim va til darajasi). Bakalavr: CSCA testi. Ariza to'lovi 400 yuan.",
+  "value": {
+   "value_text": "Master: bachelor's degree; document review + interview; fee CNY 400",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iso.sysu.edu.cn/en/application/guide/1420582.htm",
+    "quote": "s must hold a bachelor's degree or a degree equivalent to a bachelor's degree conferred by Chinese universities.",
+    "language": "en"
+   },
+   {
+    "url": "https://iso.sysu.edu.cn/en/application/guide/1420582.htm",
+    "quote": "SYSU will review the submitted application documents, and qualified applicants will be invited to attend an interview.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Sun Yat-sen University",
+  "name_uz": "Sun Yatsen universiteti",
+  "city": "Guangzhou",
+  "website": "https://www.sysu.edu.cn/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura (2026): 1-bosqich 1-yanvar – 15-fevral, 2-bosqich 16-fevral – 30-aprel. 2027 qabuli uchun ham shunga o'xshash (taxminan 2027-yil 15-fevral).",
+  "value": {
+   "value_text": "Round 1: Jan 1 – Feb 15; Round 2: Feb 16 – Apr 30",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iso.sysu.edu.cn/en/application/guide/1420582.htm",
+    "quote": "First Round: January 1-February 15, 2026 Second Round: February 16-April 30, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Sun Yat-sen University",
+  "name_uz": "Sun Yatsen universiteti",
+  "city": "Guangzhou",
+  "website": "https://www.sysu.edu.cn/en/",
+  "attribute": "university_scholarships",
+  "value_uz": "CSC (Silk Road, xalqaro xitoy tili o'qituvchilari), Guangdong hukumati a'lo talabalar stipendiyasi (magistr uchun bir martalik 20 000 yuan), Sun Yat-sen University Scholarship.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Chinese Government Scholarship",
+    "Guangdong Government Outstanding International Student Scholarship (CNY 20,000 one-off for master's)",
+    "Sun Yat-sen University Scholarship for International Students"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iso.sysu.edu.cn/en/application/guide/1420582.htm",
+    "quote": "The scholarship for students of master's programs is RMB 20,000 per student and is awarded as a one-time payment.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Central South University",
+  "name_uz": "Markaziy Janubiy universitet",
+  "city": "Changsha",
+  "website": "https://en.csu.edu.cn",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro ta'lim instituti (qabul): https://intl.csu.edu.cn",
+  "value": {
+   "value_text": "https://intl.csu.edu.cn/English/Admission.htm",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://intl.csu.edu.cn/info/1140/4042.htm",
+    "quote": "2027 Graduate  Programs in CSU.xlsx",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Central South University",
+  "name_uz": "Markaziy Janubiy universitet",
+  "city": "Changsha",
+  "website": "https://en.csu.edu.cn",
+  "attribute": "tuition",
+  "value_uz": "Magistratura: xitoy tilida 25 000–39 000, ingliz tilida 30 000–48 000 yuan/yil; PhD: xitoy tilida 32 000–49 000, ingliz tilida 37 000–55 000 yuan/yil; bakalavr (xitoy tilida) 20 000–30 000 yuan/yil. Ariza to'lovi 500 yuan.",
+  "value": {
+   "value_text": "Master CNY 25,000–48,000/yr; PhD CNY 32,000–55,000/yr; bachelor CNY 20,000–30,000/yr",
+   "number_min": 20000,
+   "number_max": 55000,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://intl.csu.edu.cn/info/1140/4042.htm",
+    "quote": "Master(Courses in English) Liberal Arts 30000 Sciences & Engineering 35000 Medicine, Art, and Physical Education 48000",
+    "language": "en"
+   },
+   {
+    "url": "https://intl.csu.edu.cn/__local/F/91/A7/D2FB07D803F73769C258909F1D8_6886C9B9_19014.pdf",
+    "quote": "本科 (中文授课) 20000 23000 30000",
+    "language": "zh"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Central South University",
+  "name_uz": "Markaziy Janubiy universitet",
+  "city": "Changsha",
+  "website": "https://en.csu.edu.cn",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona: ikki kishilik xona yiliga 3 500–5 000 yuan (o'rin uchun), bir kishilik xona 6 000–8 000 yuan/yil (~300–670 yuan/oy). Yashash xarajati oyiga ~1 500 yuan.",
+  "value": {
+   "value_text": "Double room CNY 3,500–5,000/yr per bed; single CNY 6,000–8,000/yr",
+   "number_min": 300,
+   "number_max": 670,
+   "unit": "CNY/month",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://intl.csu.edu.cn/__local/F/91/A7/D2FB07D803F73769C258909F1D8_6886C9B9_19014.pdf",
+    "quote": "双人间 3500元/铺.年",
+    "language": "zh"
+   },
+   {
+    "url": "https://intl.csu.edu.cn/__local/F/91/A7/D2FB07D803F73769C258909F1D8_6886C9B9_19014.pdf",
+    "quote": "1.单间 8000元/间.年 2.双人间 5000元/铺.年",
+    "language": "zh"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Central South University",
+  "name_uz": "Markaziy Janubiy universitet",
+  "city": "Changsha",
+  "website": "https://en.csu.edu.cn",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: bakalavr diplomi, 35 yoshgacha; PhD: magistr diplomi, 40 yoshgacha. Xitoy tilida: HSK 4 (fan/muhandislik 180+, gumanitar/tibbiyot 210+); ingliz tilida: IELTS 6.0 yoki TOEFL 85. 2 ta tavsiyanoma, tadqiqot rejasi, video-taqdimot, ilmiy rahbar roziligi.",
+  "value": {
+   "value_text": "Master: bachelor, <35; PhD: master, <40; HSK4 180/210 or IELTS 6.0/TOEFL 85",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://intl.csu.edu.cn/info/1140/4042.htm",
+    "quote": "Applicants for English-taught programs must obtain a minimum score of 6 in IELTS or 85 in TOEFL",
+    "language": "en"
+   },
+   {
+    "url": "https://intl.csu.edu.cn/info/1140/4042.htm",
+    "quote": "Applicants for master’s degrees must hold a bachelor’s degree or equivalent qualification and be under 35 years of age.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Central South University",
+  "name_uz": "Markaziy Janubiy universitet",
+  "city": "Changsha",
+  "website": "https://en.csu.edu.cn",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 qabuli (magistratura/PhD): o'z hisobidan – 31-may 2027; CSC High-Level Graduates (B turi) – 15-fevral 2027; Youth of Excellence – 29-mart 2027; xitoy tili kursi – 10-iyun 2027.",
+  "value": {
+   "value_text": "Self-funded: 31 May 2027; CSC Type B: 15 Feb 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://intl.csu.edu.cn/info/1140/4042.htm",
+    "quote": "From now on to February 15, 2027.",
+    "language": "en"
+   },
+   {
+    "url": "https://intl.csu.edu.cn/info/1140/4042.htm",
+    "quote": "Self-Sponsored None From now on to May 31, 2027 .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Central South University",
+  "name_uz": "Markaziy Janubiy universitet",
+  "city": "Changsha",
+  "website": "https://en.csu.edu.cn",
+  "attribute": "university_scholarships",
+  "value_uz": "CSC Bilateral (A), Youth of Excellence Scheme (A), High-Level Graduates (B), Silk Road (B), MOFCOM stipendiyalari – to'liq: o'qish, yotoqxona, sug'urta, oylik stipendiya.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "CSC Bilateral Program",
+    "Youth of Excellence Scheme of China",
+    "CSC High-Level Graduates Program",
+    "CSC Silk Road Program",
+    "MOFCOM Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://intl.csu.edu.cn/info/1140/4042.htm",
+    "quote": "High-Level Graduates Program （ Type B ） Full scholarship covers tuition, on-campus accommodation fees, medical insurance and a monthly stipend.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Xi'an Jiaotong University",
+  "name_uz": "Sian Jiaotong universiteti",
+  "city": "Xi'an",
+  "website": "http://en.xjtu.edu.cn",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar ariza tizimi: http://isso.xjtu.edu.cn/recruit/login (Xalqaro ta'lim maktabi: sie.xjtu.edu.cn).",
+  "value": {
+   "value_text": "http://isso.xjtu.edu.cn/recruit/login",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://sie.xjtu.edu.cn/en/info/1224/3281.htm",
+    "quote": "Online application at Xi’an Jiaotong University’s International Student Application System at http://isso.xjtu.edu.cn/recruit/login",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Xi'an Jiaotong University",
+  "name_uz": "Sian Jiaotong universiteti",
+  "city": "Xi'an",
+  "website": "http://en.xjtu.edu.cn",
+  "attribute": "tuition",
+  "value_uz": "2027 magistratura: ingliz tilida – muhandislik 39 000, biznes/gumanitar 30 000, san'at/tibbiyot/stomatologiya 50 000 yuan/yil; xitoy tilida – 34 000 / 30 000 / 50 000. Doktorantura: ingliz tilida 34 000–50 000, xitoy tilida 34 000–50 000 yuan/yil. Ariza to'lovi 500 yuan (stipendiya dasturi – 800), ro'yxatga olish 400 yuan.",
+  "value": {
+   "value_text": "Master CNY 30,000–50,000/yr; PhD CNY 34,000–50,000/yr",
+   "number_min": 30000,
+   "number_max": 50000,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://sie.xjtu.edu.cn/en/info/1224/3281.htm",
+    "quote": "Master's   Program English-taught 39,000 30,000 50,000 50,000 30,000 Chinese-taught 34,000 30,000 50,000 N/A N/A Doctoral   Program English-taught 44,000 34,000 50,000 50,000 30,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Xi'an Jiaotong University",
+  "name_uz": "Sian Jiaotong universiteti",
+  "city": "Xi'an",
+  "website": "http://en.xjtu.edu.cn",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona (Xingqing, Yanta, iHarbour kampuslari): yiliga 8 000 – 19 000 yuan (~670–1 580 yuan/oy).",
+  "value": {
+   "value_text": "CNY 8,000–19,000 per year",
+   "number_min": 670,
+   "number_max": 1580,
+   "unit": "CNY/month",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://sie.xjtu.edu.cn/en/info/1224/3281.htm",
+    "quote": "The accommodation fee varies from RMB 8,000 to 19,000 every year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Xi'an Jiaotong University",
+  "name_uz": "Sian Jiaotong universiteti",
+  "city": "Xi'an",
+  "website": "http://en.xjtu.edu.cn",
+  "attribute": "admission_requirements",
+  "value_uz": "Xitoy fuqarosi bo'lmagan, oddiy pasport; magistratura – bakalavr diplomi, 35 yoshgacha; PhD – magistr diplomi, 40 yoshgacha. Hujjatlar: tibbiy ko'rik shakli, sudlanmaganlik, notarial diplom va baholar, 2 ta professor tavsiyanomasi, til sertifikati.",
+  "value": {
+   "value_text": "Non-Chinese; master: bachelor, <35; PhD: master, <40",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://sie.xjtu.edu.cn/en/info/1224/3281.htm",
+    "quote": "Applicants for a Master's degree must have a Bachelor's degree and be under 35 years of age. Applicants for a Doctoral degree must have a Master's degree and be under 40 years of age",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Xi'an Jiaotong University",
+  "name_uz": "Sian Jiaotong universiteti",
+  "city": "Xi'an",
+  "website": "http://en.xjtu.edu.cn",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 qabuli (magistratura/PhD): stipendiya dasturlari – 31-mart 2027 soat 17:00 gacha; o'z hisobidan – 15-may 2027 gacha (Pekin vaqti).",
+  "value": {
+   "value_text": "Scholarship: 31 Mar 2027; self-funded: 15 May 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://sie.xjtu.edu.cn/en/info/1224/3281.htm",
+    "quote": "Scholarship Program: From now until 17:00 March 31, 2027 (Beijing Time); Self-funded Program: From now unt",
+    "language": "en"
+   },
+   {
+    "url": "http://sie.xjtu.edu.cn/en/info/1224/3281.htm",
+    "quote": "gram: From now until 17:00 May 15, 2027 (Beijing Time) .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Xi'an Jiaotong University",
+  "name_uz": "Sian Jiaotong universiteti",
+  "city": "Xi'an",
+  "website": "http://en.xjtu.edu.cn",
+  "attribute": "university_scholarships",
+  "value_uz": "CSC B turi (agentlik raqami 10698), Youth of Excellence Scheme of China, Atom energiyasi stipendiyasi (AES), hamkor universitetlar bilan qo'sh diplom dasturlari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Chinese Government Scholarship Type B",
+    "Youth of Excellence Scheme of China",
+    "Atomic Energy Scholarship (AES) Program of China"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://sie.xjtu.edu.cn/en/info/1224/3281.htm",
+    "quote": "Program Type: B Agency No.: 10698",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Harbin Institute of Technology",
+  "name_uz": "Xarbin texnologiya instituti",
+  "city": "Harbin",
+  "website": "https://en.hit.edu.cn",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar ariza portali: https://apply.hit.edu.cn/ (ma'lumot: studyathit.hit.edu.cn).",
+  "value": {
+   "value_text": "https://apply.hit.edu.cn/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyathit.hit.edu.cn/18359/list.htm",
+    "quote": "Complete online application via HIT International Student Application Portal: https://apply.hit.edu.cn/ .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Harbin Institute of Technology",
+  "name_uz": "Xarbin texnologiya instituti",
+  "city": "Harbin",
+  "website": "https://en.hit.edu.cn",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr: xitoy tilida 20 000, ingliz tilida 26 000 yuan/yil; magistratura: xitoy tilida 28 000, ingliz tilida 34 000 yuan/yil. Sug'urta 1 000 yuan/yil, ariza to'lovi 500 yuan (stipendiya uchun 600).",
+  "value": {
+   "value_text": "Bachelor CNY 20,000 (Chinese) / 26,000 (English); master CNY 28,000 / 34,000 per year",
+   "number_min": 20000,
+   "number_max": 34000,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyathit.hit.edu.cn/18359/list.htm",
+    "quote": "Tuition Chinese-taught CNY 28,000/year ( approximately USD 4,000 ) English-taught CNY 34,000/year ( approximately USD 5,100 )",
+    "language": "en"
+   },
+   {
+    "url": "https://studyathit.hit.edu.cn/18358/list.htm",
+    "quote": "Tuition Chinese-taught CNY 20,000/year (approximately USD 3,000) English-taught CNY 26,000/year (approximately USD 3,900)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Harbin Institute of Technology",
+  "name_uz": "Xarbin texnologiya instituti",
+  "city": "Harbin",
+  "website": "https://en.hit.edu.cn",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona: bir o'rin uchun oyiga 800–1 000 yuan (suv, elektr va internetsiz).",
+  "value": {
+   "value_text": "CNY 800–1,000/month per bed",
+   "number_min": 800,
+   "number_max": 1000,
+   "unit": "CNY/month",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyathit.hit.edu.cn/18359/list.htm",
+    "quote": "Accommodation F ee CNY 800-1,000/month/bed",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Harbin Institute of Technology",
+  "name_uz": "Xarbin texnologiya instituti",
+  "city": "Harbin",
+  "website": "https://en.hit.edu.cn",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: bakalavr diplomi, 35 yoshgacha (HIT stipendiyasi uchun 30 yoshgacha). Xitoy tilida: HSK 4 (210+); ingliz tilida: IELTS 6.0 (har bo'lim 5.5+) yoki TOEFL iBT 80. Kamida 1 500 so'zlik o'qish rejasi, 2 ta tavsiyanoma, tibbiy ko'rik, sudlanmaganlik. Bakalavr: CSCA natijasi.",
+  "value": {
+   "value_text": "Master: bachelor, <35; HSK4 210+ or IELTS 6.0 (5.5 each)/TOEFL 80; study plan 1,500 words; 2 references",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyathit.hit.edu.cn/18359/list.htm",
+    "quote": "Applicants shall be under 35 years old (HIT Scholarship applicants must be under the age of 30).",
+    "language": "en"
+   },
+   {
+    "url": "https://studyathit.hit.edu.cn/18359/list.htm",
+    "quote": "English-taught Programs: IELTS ≥ 6.0 (no individual band below 5.5), TOEFL iBT ≥ 80, or other equivalent English proficiency credentials.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Harbin Institute of Technology",
+  "name_uz": "Xarbin texnologiya instituti",
+  "city": "Harbin",
+  "website": "https://en.hit.edu.cn",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 qabuli: o'z hisobidan – 1-noyabr 2026 dan 31-may 2027 gacha; HIT stipendiyasi – 20-aprel 2027; CSC (B turi) – 20-fevral 2027.",
+  "value": {
+   "value_text": "Self-financed: 1 Nov 2026 – 31 May 2027; HIT scholarship: 20 Apr 2027; CSC: 20 Feb 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-20",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyathit.hit.edu.cn/18359/list.htm",
+    "quote": "Self-financed Application : November 1 st , 2026 - May 31 st , 2027 HIT International Students Scholarship: November 1 st , 2026 - April 20 th , 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://studyathit.hit.edu.cn/18359/list.htm",
+    "quote": "Chinese Government Scholarship: November 1 st , 2026 - February 20 th , 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Harbin Institute of Technology",
+  "name_uz": "Xarbin texnologiya instituti",
+  "city": "Harbin",
+  "website": "https://en.hit.edu.cn",
+  "attribute": "university_scholarships",
+  "value_uz": "HIT International Students Scholarship: Elite – 100%, First – 50%, Second – 30%, Third – 20% o'qish to'lovidan ozod; CSC (A/B), Youth of Excellence (MBA, transport muhandisligi), China Link.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "HIT International Students Scholarship (20–100% tuition waiver)",
+    "Chinese Government Scholarship A/B",
+    "Youth of Excellence Scheme of China",
+    "China Link Scholarship Program"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyathit.hit.edu.cn/18359/list.htm",
+    "quote": "HIT International Students Scholarship Elite 100% tuition fee waiver April 20 th , 2027 First 50% tuition fee waiver Second 30% tuition fee waiver Third 20% tuition fee waiver",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Xiamen University",
+  "name_uz": "Syamen universiteti",
+  "city": "Xiamen",
+  "website": "https://en.xmu.edu.cn",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul bo'limi: https://admissions.xmu.edu.cn",
+  "value": {
+   "value_text": "https://admissions.xmu.edu.cn",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.xmu.edu.cn/info/1061/4630.htm",
+    "quote": "Email: admissions@xmu.edu.cn Website: https://admissions.xmu.edu.cn",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Xiamen University",
+  "name_uz": "Syamen universiteti",
+  "city": "Xiamen",
+  "website": "https://en.xmu.edu.cn",
+  "attribute": "tuition",
+  "value_uz": "Magistratura (2027): xitoy tilida 26 000 (gumanitar) / 30 000 yuan; ingliz tilida 39 000 / 45 000 yuan/yil; xalqaro xitoy tili ta'limi magistraturasi 30 000 yuan. Ariza to'lovi 400 yuan.",
+  "value": {
+   "value_text": "Master: Chinese-taught CNY 26,000–30,000/yr; English-taught CNY 39,000–45,000/yr",
+   "number_min": 26000,
+   "number_max": 45000,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.xmu.edu.cn/info/1061/4630.htm",
+    "quote": "Programs Chinese 3 26000 30000 English 2 39000 45000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Xiamen University",
+  "name_uz": "Syamen universiteti",
+  "city": "Xiamen",
+  "website": "https://en.xmu.edu.cn",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona: Siming kampusi – ikki kishilik xona kuniga 35–65 yuan (~1 050–1 950 yuan/oy); Xiang'an – yiliga 1 600–4 000 yuan; Zhangzhou – yiliga 1 100–1 200 yuan. Ovqat 1 000–1 500 yuan/oy.",
+  "value": {
+   "value_text": "Siming CNY 35–65/day; Xiang'an CNY 1,600–4,000/yr; Zhangzhou CNY 1,100–1,200/yr",
+   "number_min": 100,
+   "number_max": 1950,
+   "unit": "CNY/month",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.xmu.edu.cn/Admissions/Costs.htm",
+    "quote": "The international student apartments offer 2-person rooms with daily accommodation fees per bed ranging from RMB 35 to RMB 65 on the Siming campus",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Xiamen University",
+  "name_uz": "Syamen universiteti",
+  "city": "Xiamen",
+  "website": "https://en.xmu.edu.cn",
+  "attribute": "admission_requirements",
+  "value_uz": "Xitoy tilidagi magistratura: gumanitar/iqtisod/huquq – HSK 5 (210+), fan/muhandislik/tibbiyot – HSK 4 (210+); ingliz tilidagi: TOEFL iBT 80 yoki IELTS 6.0 (yoki ingliz tilida o'qiganlik ma'lumotnomasi). Bakalavr diplomi talab qilinadi.",
+  "value": {
+   "value_text": "HSK5/HSK4 210+ for Chinese-medium; TOEFL 80 / IELTS 6.0 for English-medium",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.xmu.edu.cn/info/1061/4630.htm",
+    "quote": "Programs in Sciences, Engineering, Medicine and Physical Education : HSK 4 with a score of 210 or better",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.xmu.edu.cn/info/1061/4630.htm",
+    "quote": "OR an IELTS Academic Certificate: an overall minimum score of 6.0",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Xiamen University",
+  "name_uz": "Syamen universiteti",
+  "city": "Xiamen",
+  "website": "https://en.xmu.edu.cn",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 qabuli (onlayn tizim 2026-yil 1-dekabrdan): CSC – 20-fevral 2027; Fujian hukumati va XMU stipendiyalari – 30-aprel 2027; o'z hisobidan – 31-may 2027.",
+  "value": {
+   "value_text": "CSC 20 Feb 2027; Fujian/XMU scholarships 30 Apr 2027; self-funded 31 May 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-20",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.xmu.edu.cn/info/1061/4630.htm",
+    "quote": "Dec.   1, 2026 Feb   20, 2027 Chinese   Government Scholarships Apr.   30, 2027 Fujian   Provincial Government Scholarship",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.xmu.edu.cn/info/1061/3880.htm",
+    "quote": "Application Period: Dec. 1, 2026 to April 30, 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Xiamen University",
+  "name_uz": "Syamen universiteti",
+  "city": "Xiamen",
+  "website": "https://en.xmu.edu.cn",
+  "attribute": "university_scholarships",
+  "value_uz": "XMU yangi xalqaro talabalar stipendiyasi: 1-daraja – o'qish + oylik 2 500/3 000/3 500 yuan (bakalavr/magistr/PhD), 2-daraja – o'qish to'lovi, 3-daraja – 50%; Fujian hukumati stipendiyasi (30 000/40 000/50 000 yuan bir yilga); CSC, Tan Kah Kee, Marine Scholarship.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "XMU New International Students Scholarship (50–100% tuition + stipend)",
+    "Fujian Provincial Government Scholarship (CNY 30,000–50,000)",
+    "Chinese Government Scholarship",
+    "Xiamen Tan Kah Kee Scholarships",
+    "Marine Scholarship of China"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.xmu.edu.cn/info/1061/3880.htm",
+    "quote": "Master's program First-class Tuition fee and   living allowance (RMB 3,000/month) 5 Second-class Tuition fee 20 Third-class 50% of Tuition fee 70",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.xmu.edu.cn/info/1061/4630.htm",
+    "quote": "amounts to RMB 30,000 for undergraduates, RMB 40,000 for master’s students and RMB 50,000 for doctoral students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Wuhan University",
+  "name_uz": "Uxan universiteti",
+  "city": "Wuhan",
+  "website": "https://en.whu.edu.cn",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro ta'lim maktabi (qabul): https://admission.whu.edu.cn/index.htm",
+  "value": {
+   "value_text": "https://admission.whu.edu.cn/index.htm",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.whu.edu.cn/Admissions.htm",
+    "quote": "School of International Education Website: https://admission.whu.edu.cn/index.htm",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Wuhan University",
+  "name_uz": "Uxan universiteti",
+  "city": "Wuhan",
+  "website": "https://en.whu.edu.cn",
+  "attribute": "programs",
+  "value_uz": "Xalqaro talabalar uchun ~30 fakultetda 200 dan ortiq mutaxassislik; SIE: xitoy tili bakalavriati, xitoy tilini o'qitish (MTCSOL) magistraturasi, xalqaro huquq (WTO) magistraturasi, WTO qo'sh diplomi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Chinese Language (bachelor)",
+    "MTCSOL (master)",
+    "International Law – WTO (master)",
+    "WTO double degree"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.whu.edu.cn/Admissions.htm",
+    "quote": "a master's program in International Law (WTO international trade Constitution), a WTO double degree",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Dalian University of Technology",
+  "name_uz": "Dalyan texnologiya universiteti",
+  "city": "Dalian",
+  "website": "https://en.dlut.edu.cn",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro ta'lim maktabi (qabul): http://sie.dlut.edu.cn",
+  "value": {
+   "value_text": "http://sie.dlut.edu.cn/English/Admissions/Degree_Programs/Master_Programs1.htm",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://sie.dlut.edu.cn/info/1180/2485.htm",
+    "quote": "Admission counseling：(86)-411-84706048/84779078 Email：dutsice@dlut.edu.cn Copyright 2014 sie.dlut.edu.cn.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Dalian University of Technology",
+  "name_uz": "Dalyan texnologiya universiteti",
+  "city": "Dalian",
+  "website": "https://en.dlut.edu.cn",
+  "attribute": "tuition",
+  "value_uz": "2027 magistratura: ingliz tilida – gumanitar 28 000, fan/texnologiya/iqtisod 29 500 yuan/yil; xitoy tilida – 23 000 / 24 500 yuan (arxitektura 26 500, san'at dizayni 28 500). Ariza to'lovi 800 yuan (CSC uchun 400).",
+  "value": {
+   "value_text": "Master English-taught CNY 28,000–29,500/yr; Chinese-taught CNY 23,000–28,500/yr",
+   "number_min": 23000,
+   "number_max": 29500,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://sie.dlut.edu.cn/info/1180/2485.htm",
+    "quote": "English-taught Programs Three Years 28,000 Graduates (Sciences &  Technology, Economics & Management) English-taught Programs Three Years 29,500",
+    "language": "en"
+   },
+   {
+    "url": "http://sie.dlut.edu.cn/info/1180/2483.htm",
+    "quote": "Graduates (Chinese, Foreign Languages, Humanities & Social Sciences) Three Years 23,000 Graduates (Sciences & Technology, Economics & Management) 24,500",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Dalian University of Technology",
+  "name_uz": "Dalyan texnologiya universiteti",
+  "city": "Dalian",
+  "website": "https://en.dlut.edu.cn",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona: Nanshan – bir kishilik xona 600 yuan/oy; xalqaro yotoqxona – ikki kishilik 1 200 yuan/oy, bir kishilik 1 800 yuan/oy (bir o'rin uchun).",
+  "value": {
+   "value_text": "CNY 600–1,800/month per bed",
+   "number_min": 600,
+   "number_max": 1800,
+   "unit": "CNY/month",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://sie.dlut.edu.cn/info/1180/2485.htm",
+    "quote": "shared living room 600/Month International Student Dormitory Double Twin beds with En-suite bathroom (toilet & shower), shared kitchen, laundry room, study lounge 1200/Month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Dalian University of Technology",
+  "name_uz": "Dalyan texnologiya universiteti",
+  "city": "Dalian",
+  "website": "https://en.dlut.edu.cn",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: Xitoy fuqarosi emas, 35 yoshgacha, bakalavr diplomi; ingliz tilidagi dasturlar – TOEFL 80, IELTS 5.5 yoki Duolingo 100; xitoy tilidagi – HSK 4 (180+, texnika/iqtisod) yoki HSK 5 (gumanitar). Kamida 1000 so'zlik o'qish rejasi, 2 ta tavsiyanoma.",
+  "value": {
+   "value_text": "Non-Chinese, <35, bachelor's; TOEFL 80 / IELTS 5.5 / Duolingo 100 or HSK4 180+",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://sie.dlut.edu.cn/info/1180/2485.htm",
+    "quote": "1. Non-Chinese Citizen； 2. Age below 35 years old and in good health； 3. Bachelor Degree diploma and transcript；",
+    "language": "en"
+   },
+   {
+    "url": "http://sie.dlut.edu.cn/info/1180/2485.htm",
+    "quote": "the TOEFL score must be 80 or higher, and the IELTS score must be 5.5 or higher, and the Duolingo score must be 100 or higher.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Dalian University of Technology",
+  "name_uz": "Dalyan texnologiya universiteti",
+  "city": "Dalian",
+  "website": "https://en.dlut.edu.cn",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 qabuli: o'z hisobidan – 1-noyabr 2026 dan 30-iyun 2027 gacha; stipendiya bilan – 15-fevral 2027 gacha.",
+  "value": {
+   "value_text": "Self-funded: 1 Nov 2026 – 30 Jun 2027; scholarship: until 15 Feb 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://sie.dlut.edu.cn/info/1180/2485.htm",
+    "quote": "Self-funded Application : November 1, 2026 – June 30, 2027 20:00 (Beijing Time), Scholarship Application : November 1, 2026 – February 15, 2027 (Beijing Time)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Dalian University of Technology",
+  "name_uz": "Dalyan texnologiya universiteti",
+  "city": "Dalian",
+  "website": "https://en.dlut.edu.cn",
+  "attribute": "university_scholarships",
+  "value_uz": "DUT xalqaro talabalar Prezident stipendiyasi, Xitoy hukumati stipendiyasi, xalqaro xitoy tili o'qituvchilari stipendiyasi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "International Students Presidential Scholarship of DUT",
+    "Chinese Government Scholarship",
+    "International Chinese Language Teachers Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://sie.dlut.edu.cn/info/1180/2485.htm",
+    "quote": "International Students Presidential Scholarships of Dalian University of Technology (DUT) 800",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Shandong University",
+  "name_uz": "Shandun universiteti",
+  "city": "Jinan",
+  "website": "https://www.en.sdu.edu.cn",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar ariza tizimi: http://www.apply.sdu.edu.cn (ma'lumot: istudy.sdu.edu.cn).",
+  "value": {
+   "value_text": "http://www.apply.sdu.edu.cn",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://istudy.sdu.edu.cn/info/1291/4057.htm",
+    "quote": "Shandong University Application System for International Students: http://www.apply.sdu.edu.cn",
+    "language": "en"
+   }
+  ]
+ }
+]

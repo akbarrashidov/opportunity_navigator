@@ -1,0 +1,539 @@
+[
+ {
+  "entity": "country",
+  "iso2": "ES",
+  "attribute": "student_work_hours",
+  "value_uz": "2025-yil 20-maydan kuchga kirgan yangi Chet elliklar reglamentiga ko'ra, oliy ta'lim talabalari o'qish davomida haftasiga 30 soatgacha ishlashi mumkin (ish o'qish bilan mos bo'lishi kerak); alohida ish ruxsatnomasi talab qilinmaydi.",
+  "value": {
+   "value_text": "Up to 30 hours/week during studies (new Reglamento de Extranjería, in force 20 May 2025).",
+   "number_min": 30,
+   "number_max": 30,
+   "unit": "hours/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2025/200525-nuevo-reglamento-extranjeria.aspx",
+    "quote": "se modifica la estancia por estudios, permitiendo trabajar hasta 30 horas semanales",
+    "language": "es"
+   },
+   {
+    "url": "https://www.caixabank.es/particular/nuevos-residentes/claves-reforma-ley-extranjeria-mayo-2025-p.html",
+    "quote": "Los estudiantes procedentes de terceros países podrán trabajar hasta 30 horas semanales mientras cursan sus estudios",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ES",
+  "attribute": "part_time_wage",
+  "value_uz": "Ispaniyada eng kam ish haqi (SMI) 2026-yil: oyiga 1 221 EUR (14 to'lov) yoki yiliga 17 094 EUR; vaqtinchalik ishchilar uchun soatiga 9,55 EUR. Talabalar ishlari odatda soatiga 8–12 EUR.",
+  "value": {
+   "value_text": "SMI 2026: EUR 1,221/month ×14 (EUR 17,094/yr); EUR 9.55/hour for temporary workers; student jobs EUR 8–12/h",
+   "number_min": 9.55,
+   "number_max": 12,
+   "unit": "EUR/hour",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.iberley.es/temas/smi-10951",
+    "quote": "SMI 2026 40,70 euros 1.221 euros 1.424,50 euros 17.094 euros 57,82 euros por jornada legal 9,55 euros por hora efectivamente trabajada",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ES",
+  "attribute": "post_study_work_visa",
+  "value_uz": "O'qishni tugatgach 12 oy davomida Ispaniyada qolib, ish yoki amaliyot bilan bog'liq ruxsatnomaga murojaat qilish mumkin; malakaga mos sohada shartnoma topilsa, vataniga qaytmasdan yashash va ishlash ruxsatnomasini olish mumkin.",
+  "value": {
+   "value_text": "12 months after studies to stay for job search/internship; switch to residence & work permit without leaving Spain.",
+   "number_min": 12,
+   "number_max": 12,
+   "unit": "months",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.caixabank.es/particular/nuevos-residentes/claves-reforma-ley-extranjeria-mayo-2025-p.html",
+    "quote": "también se amplían las oportunidades para que puedan quedarse en el país 12 meses tras finalizar sus estudios, solicitando permisos de residencia vinculados a prácticas o empleo",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ES",
+  "attribute": "residence_path",
+  "value_uz": "Yo'l: talabalik (estancia por estudios) → o'qishdan keyin 12 oy ish qidirish → yashash va ishlash ruxsatnomasi (cuenta ajena) → 5 yil uzluksiz qonuniy yashagandan keyin uzoq muddatli rezidentlik (larga duración). Talabalik yillari uzoq muddatli rezidentlik uchun odatda 50% hisoblanadi.",
+  "value": {
+   "value_text": "Study stay → 12-month job search → residence & work permit → long-term residence after 5 years (study periods traditionally counted at 50%).",
+   "number_min": 5,
+   "number_max": 5,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.caixabank.es/particular/nuevos-residentes/claves-reforma-ley-extranjeria-mayo-2025-p.html",
+    "quote": "existe la posibilidad de que si consiguen un contrato en un sector relacionado con su formación, pueden obtener una autorización de residencia y trabajo sin necesidad de regresar a su país de origen",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ES",
+  "attribute": "rent_monthly",
+  "value_uz": "Talaba uchun ijara: umumiy kvartirada xona 300–600 EUR, talabalar yotoqxonasi (residencia) 500–1 200 EUR (ovqat bilan), studiya 600–1 200+ EUR. Madrid va Barselona eng qimmat.",
+  "value": {
+   "value_text": "Room in shared flat EUR 300–600; student residence EUR 500–1,200; studio EUR 600–1,200+",
+   "number_min": 300,
+   "number_max": 1200,
+   "unit": "per month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.idealista.com/en/news/erasmus-in-spain/2025/08/19/856251-living-expenses-in-spain-for-international-students",
+    "quote": "Expect to pay €300–€600/month depending on the city and quality of the",
+    "language": "en"
+   },
+   {
+    "url": "https://www.idealista.com/en/news/erasmus-in-spain/2025/08/19/856251-living-expenses-in-spain-for-international-students",
+    "quote": "Accommodation: €300–€700 Food: €200–€300 Transport: €20–€55",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/blog/es-costs-guide",
+    "quote": "shared flats €350-€600",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ES",
+  "attribute": "food_monthly",
+  "value_uz": "Oziq-ovqat: oyiga 150–300 EUR (Mercadona, Dia, Lidl kabi supermarketlar); 'menú del día' tushligi 10–14 EUR.",
+  "value": {
+   "value_text": "EUR 150–300 per month",
+   "number_min": 150,
+   "number_max": 300,
+   "unit": "per month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.idealista.com/en/news/erasmus-in-spain/2025/08/19/856251-living-expenses-in-spain-for-international-students",
+    "quote": "you can expect to spend €150–€250/month on groceries",
+    "language": "en"
+   },
+   {
+    "url": "https://www.idealista.com/en/news/erasmus-in-spain/2025/08/19/856251-living-expenses-in-spain-for-international-students",
+    "quote": "Accommodation: €300–€700 Food: €200–€300",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ES",
+  "attribute": "transport_monthly",
+  "value_uz": "Oylik transport: 20–55 EUR (shaharga qarab; Madridda 26 yoshgacha yoshlar abonementi arzon).",
+  "value": {
+   "value_text": "EUR 20–55 per month",
+   "number_min": 20,
+   "number_max": 55,
+   "unit": "per month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.idealista.com/en/news/erasmus-in-spain/2025/08/19/856251-living-expenses-in-spain-for-international-students",
+    "quote": "Transport: €20–€55",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ES",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Viza uchun moliyaviy kafolat: IPREM ning 100% — oyiga 600 EUR (12 oy uchun 7 200 EUR); turar joy oldindan to'langan bo'lsa kamayadi. Real xarajat: oyiga 800–1 200 EUR (Sevilya ~700, Barselona ~1 500).",
+  "value": {
+   "value_text": "Proof of funds: 100% IPREM = EUR 600/month (EUR 7,200/year); real cost EUR 800–1,200/month",
+   "number_min": 600,
+   "number_max": 1200,
+   "unit": "per month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uzbek.blsspainvisa.com/national_study_visa.php",
+    "quote": "The minimum amount required is equivalent to 100% of the",
+    "language": "en"
+   },
+   {
+    "url": "https://uab.cat/doc/ISS_Medios_Economicos",
+    "quote": "IPREM 2025 600 €",
+    "language": "es"
+   },
+   {
+    "url": "https://www.idealista.com/en/news/erasmus-in-spain/2025/08/19/856251-living-expenses-in-spain-for-international-students",
+    "quote": "most international students in Spain can expect to spend between €800 and €1,200 per month while living in Spain",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ES",
+  "attribute": "tuition_range",
+  "value_uz": "Davlat universitetlari: bakalavr EI fuqarolari uchun yiliga 680–1 400 EUR (kredit narxi mintaqaga qarab), EI dan tashqari talabalar uchun ko'p mintaqalarda yuqoriroq (yiliga ~1 500–5 000 EUR); magistratura EI dan tashqari talabalar uchun 6 000–10 000 EUR gacha. Xususiy universitetlar: yiliga 5 000–20 000+ EUR.",
+  "value": {
+   "value_text": "Public: EUR 680–1,400/yr (EU), ~EUR 1,500–5,000 (non-EU bachelor), up to EUR 6,000–10,000 (non-EU master); private EUR 5,000–20,000+",
+   "number_min": 680,
+   "number_max": 20000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/blog/es-costs-guide",
+    "quote": "Non-EU students pay higher fees that vary by region, typically €1,500 to €5,000 for public universities.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/blog/es-costs-guide",
+    "quote": "Private universities charge €5,000 to €20,000 per year regardless of nationality.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ES",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'zbekiston fuqarolari milliy o'quv vizasi (visado de estudios, D turi) uchun Toshkentdagi BLS Spain Visa markazi orqali topshiradi (Ispaniyaning Moskvadagi elchixonasi Uzbekistonga ham akkreditatsiya qilingan; Toshkentda elchixona idorasi bor). Hujjatlar: qabul xati, moliyaviy kafolat (IPREM ning 100% — oyiga 600 EUR), Ispaniyada faoliyat yurituvchi sug'urta kompaniyasining to'liq tibbiy sug'urtasi (kamida 1 yil), 180 kundan ortiq o'qish uchun sudlanmaganlik ma'lumotnomasi, tibbiy ma'lumotnoma. Viza yig'imi 1 400 000 so'm + BLS xizmati 260 000 so'm.",
+  "value": {
+   "value_text": "National study visa via BLS Spain Visa Centre Tashkent; funds 100% IPREM; full health insurance; criminal record for >180 days; fee UZS 1,400,000 + service UZS 260,000",
+   "number_min": 1400000,
+   "number_max": 1400000,
+   "unit": "UZS",
+   "currency": "UZS",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uzbek.blsspainvisa.com/national_study_visa.php",
+    "quote": "Study visa (national) 1,400,000 UZS",
+    "language": "en"
+   },
+   {
+    "url": "https://uzbek.blsspainvisa.com/national_study_visa.php",
+    "quote": "The insurance must be valid for a",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Spain%E2%80%93Uzbekistan_relations",
+    "quote": "Spain is accredited to Uzbekistan from its embassy in Moscow , Russia and maintains an embassy office in Tashkent .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ES",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Rad etish sabablari: moliyaviy kafolat yetarli emasligi yoki manbai noaniqligi; Ispaniyada faoliyat yurituvchi kompaniya sug'urtasi emasligi yoki to'liq qoplamasligi; sudlanmaganlik ma'lumotnomasi/apostil yo'qligi; qabul xati to'liq kunduzgi dastur uchun emasligi; hujjatlar tarjima qilinmagani.",
+  "value": {
+   "value_text": "Insufficient/unclear funds, non-compliant insurance, missing criminal record/apostille, non-full-time programme, untranslated documents.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "insufficient funds",
+    "non-compliant health insurance",
+    "missing criminal record certificate",
+    "programme not full-time",
+    "untranslated/unlegalised documents"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uzbek.blsspainvisa.com/national_study_visa.php",
+    "quote": "The insurance must cover all the risks insured by the public health system in Spain.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ES",
+  "attribute": "hidden_costs",
+  "value_uz": "Qo'shimcha xarajatlar: viza yig'imi 1 400 000 so'm + BLS xizmati 260 000 so'm + logistika ~25 USD; xususiy tibbiy sug'urta (oyiga 30–80 EUR); TIE karta (yashash guvohnomasi) bojlari; hujjatlar tarjimasi va apostili; ijara garovi (1–2 oylik); kommunal va internet (oyiga 100–150 EUR).",
+  "value": {
+   "value_text": "Visa UZS 1.4m + BLS UZS 260k + ~USD 25 logistics; health insurance EUR 30–80/month; TIE fee; translations/apostille; rental deposit",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "visa fee UZS 1,400,000",
+    "BLS service UZS 260,000",
+    "logistics ~USD 25",
+    "private health insurance",
+    "TIE residence card fee",
+    "translations and apostille",
+    "rental deposit"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uzbek.blsspainvisa.com/national_study_visa.php",
+    "quote": "There is a service charge of 260,000 UZS/- (inclusive of VAT) per",
+    "language": "en"
+   },
+   {
+    "url": "https://uzbek.blsspainvisa.com/national_study_visa.php",
+    "quote": "Applicants are requested to pay logistic charges equivalent to USD 25 in local currency at the",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ES",
+  "attribute": "healthcare_students",
+  "value_uz": "Viza uchun Ispaniyada faoliyat yurituvchi kompaniyaning davlat tizimi qoplaydigan barcha xavflarni qoplovchi, kamida 1 yillik (yoki butun o'qish davri) tibbiy sug'urtasi majburiy; odatda oyiga 30–80 EUR.",
+  "value": {
+   "value_text": "Private health insurance from a company authorised in Spain covering all public-system risks, ≥1 year",
+   "number_min": 30,
+   "number_max": 80,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uzbek.blsspainvisa.com/national_study_visa.php",
+    "quote": "The insurance must cover all the risks insured by the public health system in Spain.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ES",
+  "attribute": "graduate_job_market",
+  "value_uz": "Bitiruvchilar 12 oy qolishi va malakaga mos ish topsa, qaytmasdan ishlash ruxsatnomasiga o'tishi mumkin. Ishsizlik darajasi Yevropada yuqori; IT, muhandislik, turizm, biznes sohalarida talab bor; ispan tili deyarli har doim kerak. Madrid va Barselona asosiy mehnat bozorlari.",
+  "value": {
+   "value_text": "12-month stay; switch to work permit; high unemployment; IT, engineering, tourism; Spanish needed",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "IT",
+    "engineering",
+    "tourism",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.caixabank.es/particular/nuevos-residentes/claves-reforma-ley-extranjeria-mayo-2025-p.html",
+    "quote": "pueden obtener una autorización de residencia y trabajo sin necesidad de regresar a su país de origen",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ES",
+  "attribute": "safety",
+  "value_uz": "Ispaniya xavfsiz davlat: 2026-yil Global tinchlik indeksida 27-o'rin; yirik shaharlarda (Barselona, Madrid) cho'ntakkesarlikdan ehtiyot bo'lish kerak.",
+  "value": {
+   "value_text": "Global Peace Index 2026: rank 27",
+   "number_min": 27,
+   "number_max": 27,
+   "unit": "GPI rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+    "quote": "26 Bulgaria 1.628 4 27 Spain 1.654",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ES",
+  "attribute": "uzbek_community",
+  "value_uz": "Madridda O'zbekiston Respublikasining elchixonasi (2007-yildan) va Madrid hamda Barselonada faxriy konsulliklar bor. Ispaniya Uzbekistonga Moskvadagi elchixonasi orqali akkreditatsiya qilingan, Toshkentda elchixona idorasi ishlaydi.",
+  "value": {
+   "value_text": "Embassy of Uzbekistan in Madrid; honorary consulates in Madrid and Barcelona; Spanish embassy office in Tashkent",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Embassy of Uzbekistan in Madrid",
+    "Honorary consulates in Madrid and Barcelona"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Spain%E2%80%93Uzbekistan_relations",
+    "quote": "Uzbekistan has an embassy in Madrid [ 1 ] and honorary consulates in Madrid and Barcelona.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ES",
+  "attribute": "language_requirements",
+  "value_uz": "Ispan (yoki Kataloniyada katalan) tilidagi dasturlar uchun odatda ispan tili B2 (DELE yoki SIELE) talab qilinadi; DELE imtihoni 130–220 EUR. Ingliz tilidagi dasturlar (masalan, UPF International Business Economics, IE University, UC3M ikki tilli dasturlari, ko'plab magistraturalar) uchun IELTS/TOEFL (odatda B2–C1).",
+  "value": {
+   "value_text": "Spanish B2 (DELE/SIELE) for Spanish-taught; IELTS/TOEFL B2–C1 for English-taught",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Spanish B2 (DELE/SIELE)",
+    "English B2–C1 (IELTS/TOEFL) for English-taught programmes"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/blog/es-costs-guide",
+    "quote": "The DELE is the internationally recognised certificate of Spanish proficiency.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.upf.edu/web/graus/preus",
+    "quote": "International Business Economics (en anglès) 1.202,32 € 6.800,32 €",
+    "language": "ca"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ES",
+  "attribute": "top_universities_by_field",
+  "value_uz": "Yetakchilar: umumiy/tibbiyot/tabiiy fanlar — Barselona universiteti (QS 160), UAB, Komplutense, UAM; iqtisod va biznes — UPF, UC3M, IE University, ESADE; muhandislik — UPC, UPM, UPV; gumanitar va til — Salamanka, Granada.",
+  "value": {
+   "value_text": "UB, UAB, UCM, UAM (general/medicine/science); UPF, UC3M, IE (economics/business); UPC, UPM, UPV (engineering); Salamanca, Granada (humanities)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "General/medicine: University of Barcelona, UAB, Complutense, UAM",
+    "Economics & business: UPF, UC3M, IE University",
+    "Engineering: UPC, UPM, UPV",
+    "Humanities & Spanish: Salamanca, Granada"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Barcelona",
+    "quote": "QS World [ 15 ] 160 (2026)",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Charles_III_University_of_Madrid",
+    "quote": "a strong reputation in business subjects, in particular economics",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ES",
+  "attribute": "country_scholarships",
+  "value_uz": "Ispaniyada o'zbeklar uchun hukumat stipendiyalari kam: MAEC-AECID (asosan Lotin Amerikasi/Afrika; Diplomatiya maktabi dasturi Osiyo davlat xizmatchilari uchun ham), Fundación Carolina — faqat Lotin Amerikasi fuqarolari uchun (o'zbeklar uchun emas). Asosiy imkoniyatlar: \"la Caixa\" INPhINIT (PhD, har qanday fuqarolik), universitet grantlari (UC3M, IE Foundation va b.), Erasmus Mundus qo'shma magistraturalari.",
+  "value": {
+   "value_text": "MAEC-AECID (limited), \"la Caixa\" INPhINIT (PhD, any nationality), university grants (UC3M, IE Foundation); Fundación Carolina is Latin America only",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MAEC-AECID (Diplomatic School programme)",
+    "\"la Caixa\" INPhINIT doctoral fellowships",
+    "UC3M master's tuition grants",
+    "IE Foundation scholarships"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.crg.eu/es/node/23039",
+    "quote": "”la Caixa” Foundation grants 30 fellowships for researchers of any nationality",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uam.es/uam/oficinasolidaria/convocatorias-externas/maec-aecid-becas-26-27",
+    "quote": "Las becas están dirigidas a jóvenes españoles, profesionales del sector público de países socios y personas creadoras e investigadoras de España, Iberoamérica y la Unión Europea",
+    "language": "es"
+   }
+  ]
+ }
+]

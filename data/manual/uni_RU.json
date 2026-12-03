@@ -1,0 +1,2337 @@
+[
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "HSE University (Higher School of Economics)",
+  "name_uz": "Oliy iqtisodiyot maktabi (HSE)",
+  "city": "Moscow",
+  "website": "https://www.hse.ru/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar sahifasi: https://admissions.hse.ru/en/",
+  "value": {
+   "value_text": "https://admissions.hse.ru/en/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.hse.ru/en/undergraduate-apply/",
+    "quote": "International Admissions Bachelor's Degree Bachelor degree: full scholarship admissions start",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "HSE University (Higher School of Economics)",
+  "name_uz": "Oliy iqtisodiyot maktabi (HSE)",
+  "city": "Moscow",
+  "website": "https://www.hse.ru/en/",
+  "attribute": "tuition",
+  "value_uz": "Pullik ta'lim: bakalavr va magistratura yiliga 200 000 rubldan boshlab (dasturga qarab). Bepul (kvota/olimpiada) o'rinlar ham bor.",
+  "value": {
+   "value_text": "Fee-paying from 200,000 RUB/year (bachelor and master)",
+   "number_min": 200000,
+   "number_max": null,
+   "unit": "RUB/year",
+   "currency": "RUB",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.hse.ru/en/undergraduate-apply/",
+    "quote": "Fee-Paying Studies Tuition from 200,000 RUB per year 55+ programs in Russian or English",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.hse.ru/en/graduate-apply/",
+    "quote": "Paid tuition Tuition from 200,000 RUB per year 120+ programmes available in Russian or English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "HSE University (Higher School of Economics)",
+  "name_uz": "Oliy iqtisodiyot maktabi (HSE)",
+  "city": "Moscow",
+  "website": "https://www.hse.ru/en/",
+  "attribute": "programs",
+  "value_uz": "55+ bakalavr va 120+ magistratura dasturi rus va ingliz tillarida; PhD (aspirantura) va 1 yillik tayyorlov kursi. Iqtisodiyot, menejment, IT/SI, xalqaro munosabatlar, dizayn va boshqalar.",
+  "value": {
+   "value_text": "55+ bachelor and 120+ master programmes in Russian/English",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Economics",
+    "Management",
+    "Computer Science / AI",
+    "International Relations",
+    "Design",
+    "Master's programmes in English (120+)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hse.ru/en/admissions/",
+    "quote": "Bachelor's degree 4–5 years First higher education programmes for international applicants. 55+ programmes Free / paid In Russian / English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "HSE University (Higher School of Economics)",
+  "name_uz": "Oliy iqtisodiyot maktabi (HSE)",
+  "city": "Moscow",
+  "website": "https://www.hse.ru/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bepul o'rinlar uchun: HSE xalqaro olimpiadasi, Rossotrudnichestvo kvotasi yoki Open Doors orqali; Sodrujestvo platformasida ro'yxatdan o'tib, olimpiada sinovlarini topshirish (har fan bir marta). Magistraturada portfolio tanlovi. Pullik o'rinlar uchun ham ichki imtihon/portfolio.",
+  "value": {
+   "value_text": "Olympiad/quota/Open Doors tracks; register on Sodruzhestvo platform; tests or portfolio",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.hse.ru/en/undergraduate-apply/",
+    "quote": "3 admission tracks available: Based on qualifying events: HSE University International Olympiad International Olympiad MOM Rossotrudnichestvo Open Doors Russian Scholarship",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.hse.ru/en/undergraduate-apply/basteps/",
+    "quote": "Register on the “ Sodrujestvo ” platform.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "HSE University (Higher School of Economics)",
+  "name_uz": "Oliy iqtisodiyot maktabi (HSE)",
+  "city": "Moscow",
+  "website": "https://www.hse.ru/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil qabuli (bakalavr va magistr): olimpiadaga ro'yxatdan o'tish 01.11.2026 – 02.02.2027; sinovlar 25.01–12.02.2027; natijalar 15–18.02.2027; hujjat yig'ish 19.02–23.03.2027; o'qish 01.09.2027.",
+  "value": {
+   "value_text": "Olympiad registration 1 Nov 2026 – 2 Feb 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-02",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.hse.ru/en/undergraduate-apply/",
+    "quote": "Olympiad Registration November 1, 2026 – February 2, 2027 Completing tasks (testing) January 25 – February 12, 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.hse.ru/en/graduate-apply/",
+    "quote": "Olympiad Registration November 1, 2026 – February 2, 2027 Portfolio Competition January 25 – February 12, 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "NUST MISIS (National University of Science and Technology MISIS)",
+  "name_uz": "MISIS milliy tadqiqot texnologiya universiteti",
+  "city": "Moscow",
+  "website": "https://en.misis.ru/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar: https://en.misis.ru/applicants/",
+  "value": {
+   "value_text": "https://en.misis.ru/applicants/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.misis.ru/applicants/",
+    "quote": "We offer 8 Master’s English-taught programs in the field of science and technology",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "NUST MISIS (National University of Science and Technology MISIS)",
+  "name_uz": "MISIS milliy tadqiqot texnologiya universiteti",
+  "city": "Moscow",
+  "website": "https://en.misis.ru/",
+  "attribute": "tuition",
+  "value_uz": "Pullik ta'lim yiliga taxminan 3 350–4 900 AQSh dollari (dasturga qarab). Kvota bo'yicha bepul, oylik stipendiya 2 110–14 770 rubl.",
+  "value": {
+   "value_text": "$3,350–4,900 per year",
+   "number_min": 3350,
+   "number_max": 4900,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.misis.ru/applicants/welcome/",
+    "quote": "$3 350 — $4 900 The world-top education in the heart of Moscow at a reasonable price",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "NUST MISIS (National University of Science and Technology MISIS)",
+  "name_uz": "MISIS milliy tadqiqot texnologiya universiteti",
+  "city": "Moscow",
+  "website": "https://en.misis.ru/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona barcha qabul qilinganlarga beriladi: oyiga 2 439–6 604 rubl; kvota (byudjet) talabalari uchun 2 439–3 769 rubl.",
+  "value": {
+   "value_text": "2,439–6,604 RUB/month",
+   "number_min": 2439,
+   "number_max": 6604,
+   "unit": "RUB/month",
+   "currency": "RUB",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.misis.ru/applicants/welcome/",
+    "quote": "Granted to all enrolled 2,439-6,604 RUB per month",
+    "language": "en"
+   },
+   {
+    "url": "https://en.misis.ru/applicants/scholarships/quota/",
+    "quote": "Accommodation costs for students admitted under the quota range from RUB 2,439 to RUB 3,769 per month.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "NUST MISIS (National University of Science and Technology MISIS)",
+  "name_uz": "MISIS milliy tadqiqot texnologiya universiteti",
+  "city": "Moscow",
+  "website": "https://en.misis.ru/",
+  "attribute": "programs",
+  "value_uz": "Materialshunoslik, metallurgiya, kon ishi, kvant fizikasi, IT; 8 ta ingliz tilidagi magistratura dasturi (ilg'or materiallar, kvant fizikasi, UX/UI dizayn, marketing, kommunikatsiya).",
+  "value": {
+   "value_text": "8 English-taught master's programmes in science & technology",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Advanced materials science (EN)",
+    "Quantum physics (EN)",
+    "UX/UI design (EN)",
+    "Marketing / communication (EN)",
+    "Metallurgy",
+    "Mining",
+    "IT"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.misis.ru/applicants/",
+    "quote": "We offer 8 Master’s English-taught programs in the field of science and technology, where you can acquire knowledge in in advanced materials science , quantum physics , UX/UI design , marketing or communication .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "NUST MISIS (National University of Science and Technology MISIS)",
+  "name_uz": "MISIS milliy tadqiqot texnologiya universiteti",
+  "city": "Moscow",
+  "website": "https://en.misis.ru/",
+  "attribute": "research_strengths",
+  "value_uz": "Yangi materiallar, metallurgiya, o'ta o'tkazgichli kvant texnologiyalari, biotibbiy nanomateriallar, additiv texnologiyalar.",
+  "value": {
+   "value_text": "Materials science, quantum technologies, nanomaterials",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Materials science",
+    "Superconducting quantum technologies",
+    "Biomedical nanomaterials",
+    "Additive manufacturing"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.misis.ru/applicants/welcome/",
+    "quote": "Laboratory of Superconductor Quantum Technologies Laboratory of Biomedical Nanomaterials Laboratory of Hybrid Additive Technologies",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "NUST MISIS (National University of Science and Technology MISIS)",
+  "name_uz": "MISIS milliy tadqiqot texnologiya universiteti",
+  "city": "Moscow",
+  "website": "https://en.misis.ru/",
+  "attribute": "university_scholarships",
+  "value_uz": "Kvota: bepul o'qish + oylik stipendiya 2 110–14 770 rubl; a'lochilar uchun turli stipendiyalar oyiga 40 000 rublgacha; Open Doors g'oliblari bepul o'qiydi.",
+  "value": {
+   "value_text": "Quota stipend; merit scholarships up to 40,000 RUB/month",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Russian Government quota",
+    "Academic excellence scholarships up to 40,000 RUB/month",
+    "Open Doors winners"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.misis.ru/applicants/welcome/",
+    "quote": "Up to RUB 40,000 monthly The variety of scholarships awarded to students demonstrating academic excellence",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "NUST MISIS (National University of Science and Technology MISIS)",
+  "name_uz": "MISIS milliy tadqiqot texnologiya universiteti",
+  "city": "Moscow",
+  "website": "https://en.misis.ru/",
+  "attribute": "admission_requirements",
+  "value_uz": "Pasport, legallashtirilgan attestat/diplom va ilovasi, ularning notarial tasdiqlangan rus tilidagi tarjimalari; ichki kirish imtihonlari. Kelganda: original hujjatlar, tibbiy ma'lumotnomalar (OIV, 086u), 6 ta foto.",
+  "value": {
+   "value_text": "Passport, legalized diploma + notarized Russian translations, entrance exams",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.misis.ru/applicants/algorithm/",
+    "quote": "Attach color scans of original copies of the following documents: Passport. A certificate or diploma with the supplement to the diploma ( the document must be legalized according to the legislation of the Russian Federation).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "NUST MISIS (National University of Science and Technology MISIS)",
+  "name_uz": "MISIS milliy tadqiqot texnologiya universiteti",
+  "city": "Moscow",
+  "website": "https://en.misis.ru/",
+  "attribute": "application_deadlines",
+  "value_uz": "Kvota: 15.09.2026 – 15.12.2026 (MDH davlatlari, jumladan O'zbekiston), boshqalar uchun 15.01.2027. Pullik qabul (2026 misolida): 20-iyundan; bakalavr 31-iyulgacha (imtihon orqali), magistratura 10-avgustgacha, aspirantura 17-avgustgacha.",
+  "value": {
+   "value_text": "Quota: 15 Dec 2026 for CIS; paid: bachelor 31 Jul, master 10 Aug",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.misis.ru/applicants/algorithm/",
+    "quote": "From September 15th 2026 to December 15th 2026 (for the CIS countries, Abkhazia, Ukraine and South Ossetia) and to January 15th, 2027 (all other countries)",
+    "language": "en"
+   },
+   {
+    "url": "https://en.misis.ru/applicants/algorithm/",
+    "quote": "The deadline for applications for master’s degrees and specialized higher education programs is August 10th",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "ITMO University",
+  "name_uz": "ITMO universiteti",
+  "city": "Saint Petersburg",
+  "website": "https://en.itmo.ru/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://int.itmo.ru/en/",
+  "value": {
+   "value_text": "https://int.itmo.ru/en/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://int.itmo.ru/en/masters_programs",
+    "quote": "ITMO University offers more than a hundred of innovative Master’s programs in a wide range of contemporary scientific research fields.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "ITMO University",
+  "name_uz": "ITMO universiteti",
+  "city": "Saint Petersburg",
+  "website": "https://en.itmo.ru/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun to'lov yiliga taxminan 3 684 AQSh dollaridan boshlanadi; aniq narx har bir dastur sahifasida.",
+  "value": {
+   "value_text": "From ~US$3,684/year",
+   "number_min": 3684,
+   "number_max": null,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinternational.com/news/best-russian-universities/",
+    "quote": "Tuition for international students starts around US$3,684 a year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "ITMO University",
+  "name_uz": "ITMO universiteti",
+  "city": "Saint Petersburg",
+  "website": "https://en.itmo.ru/",
+  "attribute": "programs",
+  "value_uz": "25 ta bakalavr yo'nalishi (rus tilida) va 100 dan ortiq magistratura dasturi (ingliz tilidagi xalqaro magistratura ham bor): IT, dasturlash, robototexnika, fotonika, biotexnologiya.",
+  "value": {
+   "value_text": "25 bachelor majors (Russian), 100+ master's incl. English-taught",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "IT & Programming",
+    "Robotics",
+    "Photonics",
+    "Biotechnology",
+    "International Master's (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://int.itmo.ru/en/bachelors_programs",
+    "quote": "ITMO University offers 25 innovative Bachelor’s majors in a wide range of contemporary scientific research fields.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinternational.com/news/best-russian-universities/",
+    "quote": "It’s known for information technology, photonics, and robotics",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "ITMO University",
+  "name_uz": "ITMO universiteti",
+  "city": "Saint Petersburg",
+  "website": "https://en.itmo.ru/",
+  "attribute": "research_strengths",
+  "value_uz": "Axborot texnologiyalari, fotonika, robototexnika.",
+  "value": {
+   "value_text": "IT, photonics, robotics",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "IT",
+    "Photonics",
+    "Robotics"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinternational.com/news/best-russian-universities/",
+    "quote": "It’s known for information technology, photonics, and robotics",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "ITMO University",
+  "name_uz": "ITMO universiteti",
+  "city": "Saint Petersburg",
+  "website": "https://en.itmo.ru/",
+  "attribute": "admission_requirements",
+  "value_uz": "Pasport nusxasi va uning notarial rus tarjimasi, ta'lim hujjati va baholar ilovasi (legallashtirilgan, notarial rus tarjimasi bilan). Bakalavr dasturlari rus tilida — kirish imtihoni rus tilida (Foundation Program tavsiya etiladi). Magistratura: onlayn kirish imtihonlari (2025-yilda minimal ball 50).",
+  "value": {
+   "value_text": "Passport + translation, legalized diploma + translation; online entrance exams",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://int.itmo.ru/en/masters_programs",
+    "quote": "a copy of the document certifying your identity and citizenship (the one you plan to use to enter the country in case of admission); a copy of a notarized Russian translation of your identity document",
+    "language": "en"
+   },
+   {
+    "url": "https://int.itmo.ru/en/masters_programs",
+    "quote": "In 2025, the minimum score required for prospective Master’s students applying on the basis of ITMO University’s entrance exams is 50 points.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "ITMO University",
+  "name_uz": "ITMO universiteti",
+  "city": "Saint Petersburg",
+  "website": "https://en.itmo.ru/",
+  "attribute": "application_deadlines",
+  "value_uz": "2026-yil misolida: bakalavr pullik o'rinlar — 18-avgustgacha; magistratura — 20-iyundan 20-avgustgacha (bepul), 28-avgustgacha (pullik). Kvota orqali — education-in-russia.com muddatlari (MDH uchun dekabr).",
+  "value": {
+   "value_text": "Bachelor fee-based until 18 Aug; master 28 Aug (fee-based)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-08-18",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://int.itmo.ru/en/masters_programs",
+    "quote": "In 2026, the application period will start on June 20 and end on: August 20 – for tuition-free applicants; August 28 – for tuition-based applicants.",
+    "language": "en"
+   },
+   {
+    "url": "https://int.itmo.ru/en/bachelors_programs",
+    "quote": "Applications for fee-based studies can be submitted until August 18 .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Kazan Federal University",
+  "name_uz": "Qozon federal universiteti",
+  "city": "Kazan",
+  "website": "https://eng.kpfu.ru/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://eng.kpfu.ru/ (ariza: https://admissions.kpfu.ru)",
+  "value": {
+   "value_text": "https://admissions.kpfu.ru",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://eng.kpfu.ru/bachelor-specialist/programs-and-tuition-fees/",
+    "quote": "Foreign applicants and stateless persons have several way to get the right to receive higher education",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Kazan Federal University",
+  "name_uz": "Qozon federal universiteti",
+  "city": "Kazan",
+  "website": "https://eng.kpfu.ru/",
+  "attribute": "tuition",
+  "value_uz": "Ingliz tilidagi dasturlar (2026–2027, yiliga): Umumiy tibbiyot va Stomatologiya — 653 400 rubl; Xalqaro biznes (bakalavr) — 396 000; Software Engineering (bakalavr) — 379 452; magistratura 341 220–580 800; PhD 405 600 rubl. Vizasiz MDH davlatlari (O'zbekiston) fuqarolari uchun narx Rossiya fuqarolari bilan bir xil (odatda arzonroq).",
+  "value": {
+   "value_text": "EN programmes 341,220–653,400 RUB/year; CIS visa-free applicants pay Russian-citizen rates",
+   "number_min": 341220,
+   "number_max": 653400,
+   "unit": "RUB/year",
+   "currency": "RUB",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://eng.kpfu.ru/english-taught-programs/programs-and-tuition-fees/",
+    "quote": "General Medicine Specialist degree 6 years 653 400 RUB",
+    "language": "en"
+   },
+   {
+    "url": "https://eng.kpfu.ru/english-taught-programs/programs-and-tuition-fees/",
+    "quote": "International Business Bachelor degree 4 years 396 000 RUB",
+    "language": "en"
+   },
+   {
+    "url": "https://eng.kpfu.ru/bachelor-specialist/programs-and-tuition-fees/",
+    "quote": "Applicants from the «visa-free» CIS countries are admitted to the KFU on special financial terms. tuition fee for them is the same as for citizens of the Russian Federation.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Kazan Federal University",
+  "name_uz": "Qozon federal universiteti",
+  "city": "Kazan",
+  "website": "https://eng.kpfu.ru/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: Umumiy tibbiyot, Stomatologiya, Xalqaro biznes, Software Engineering (bakalavr); Neft muhandisligi, Geologiya, Strategik menejment, SI (magistratura); PhD. Rus tilida yuzlab dasturlar. O'zbekistonda (Jizzax) filiali bor.",
+  "value": {
+   "value_text": "English-taught medicine, business, software, petroleum; Jizzakh branch",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "General Medicine (EN)",
+    "Dentistry (EN)",
+    "International Business (EN)",
+    "Software Engineering (EN)",
+    "Petroleum Engineering MSc (EN)",
+    "Strategic Management MSc (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://eng.kpfu.ru/english-taught-programs/programs-and-tuition-fees/",
+    "quote": "Institute of information technology and intelligent systems Software Engineering (Digital Product Development) Bachelor degree 4 years 379 452 RUB",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Kazan Federal University",
+  "name_uz": "Qozon federal universiteti",
+  "city": "Kazan",
+  "website": "https://eng.kpfu.ru/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: ichki kirish imtihonlari (onlayn, bir marta; tibbiyot yo'nalishlari Qozonda offline). Ariza Gosuslugi/RUID yoki newlk.kpfu.ru orqali. Kvota bo'yicha — newlk.kpfu.ru.",
+  "value": {
+   "value_text": "Internal entrance exams (online); apply via Gosuslugi/RUID",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://eng.kpfu.ru/bachelor-specialist/step-1-applying/",
+    "quote": "For admission to undergraduate programs, applicants must pass internal entrance examinations. All applicants can take entrance exams only once.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Kazan Federal University",
+  "name_uz": "Qozon federal universiteti",
+  "city": "Kazan",
+  "website": "https://eng.kpfu.ru/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr/mutaxassislik (byudjet, MDH vizasiz davlatlar): ariza 20-iyun – 25-iyul; roziligini 3-avgustgacha topshirish. 2027-yil uchun taxminan shu sanalar.",
+  "value": {
+   "value_text": "Bachelor: 20 June – 25 July",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-07-25",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://eng.kpfu.ru/bachelor-specialist/programs-and-tuition-fees/",
+    "quote": "Bachelor and Specialist Program Budget-funded studies Notes Electronic Documents Admission June 20 – July 25",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Saint Petersburg State University",
+  "name_uz": "Sankt-Peterburg davlat universiteti",
+  "city": "Saint Petersburg",
+  "website": "https://english.spbu.ru/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://english.spbu.ru/admission",
+  "value": {
+   "value_text": "https://english.spbu.ru/admission",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.spbu.ru/admission/tuition",
+    "quote": "International applicants may apply to bachelor’s degree/specialist’s degree/master’s degree/doctoral degree programmes at SPbU on a fee-paying (contractual) basis.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Saint Petersburg State University",
+  "name_uz": "Sankt-Peterburg davlat universiteti",
+  "city": "Saint Petersburg",
+  "website": "https://english.spbu.ru/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bepul (kvota) o'rinlar uchun Ochiq xalqaro olimpiadalar: Sodrujestvo platformasida ro'yxatdan o'tish, 3 tagacha fan olimpiadasi, hujjatlarni onlayn yuklash, til bo'yicha onlayn baholash. Hujjatlar: pasport va uning tasdiqlangan rus tarjimasi, ta'lim hujjati va ilovasi (tarjima bilan).",
+  "value": {
+   "value_text": "Open International Olympiads (Sodruzhestvo); passport, diploma + Russian translations",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.spbu.ru/admissions-procedure",
+    "quote": "Register on the Sodruzhestvo platform Participate in up to three subject Olympiads Submit the required documents online Participate in an online evaluation of language ability",
+    "language": "en"
+   },
+   {
+    "url": "https://english.spbu.ru/admissions-procedure/documents-required",
+    "quote": "Copy of identity document Russian translation of the identity document, certified in accordance with Russian law",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Saint Petersburg State University",
+  "name_uz": "Sankt-Peterburg davlat universiteti",
+  "city": "Saint Petersburg",
+  "website": "https://english.spbu.ru/",
+  "attribute": "application_deadlines",
+  "value_uz": "Ochiq xalqaro olimpiadalar (kvota o'rinlariga): 02.11.2026 – 05.02.2027. Pullik qabul 2027 muddatlari keyinroq e'lon qilinadi.",
+  "value": {
+   "value_text": "Olympiads 2 Nov 2026 – 5 Feb 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-05",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.spbu.ru/admissions-procedure",
+    "quote": "Timeframe for applying to the Open International Olympiads: 2 November 2026 – 5 February 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Saint Petersburg State University",
+  "name_uz": "Sankt-Peterburg davlat universiteti",
+  "city": "Saint Petersburg",
+  "website": "https://english.spbu.ru/",
+  "attribute": "university_scholarships",
+  "value_uz": "Rossiya hukumati stipendiyasi (kvota): o'qish to'liq bepul, oylik stipendiya va arzonlashtirilgan yotoqxona; Ochiq xalqaro olimpiada g'oliblari kvota o'rinlariga tavsiya etiladi.",
+  "value": {
+   "value_text": "Government scholarship via Open International Olympiads",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Russian Government Scholarship (via Olympiad)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.spbu.ru/admission/tuition",
+    "quote": "There is an opportunity for international applicants to apply for the Government Scholarship of the Russian Federation that fully covers tuition fees and provides a monthly academic allowance and reduced dormitory fees.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "RUDN University (Peoples' Friendship University of Russia)",
+  "name_uz": "Rossiya xalqlar do'stligi universiteti (RUDN)",
+  "city": "Moscow",
+  "website": "https://eng.rudn.ru/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://international.rudn.ru/",
+  "value": {
+   "value_text": "https://international.rudn.ru/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.rudn.ru/undergraduate/kontrakt/",
+    "quote": "Foreign citizens may apply for fee-paying (contract) studies",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "RUDN University (Peoples' Friendship University of Russia)",
+  "name_uz": "Rossiya xalqlar do'stligi universiteti (RUDN)",
+  "city": "Moscow",
+  "website": "https://eng.rudn.ru/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ta'lim hujjati nusxasi va rus tarjimasi, pasport skani va tarjimasi, yutuqlarni tasdiqlovchi hujjatlar, shaxsiy ma'lumotlarga rozilik, tibbiy ma'lumotnoma (OIV yo'qligi), 1 foto; magistratura uchun motivatsion xat va portfolio. Kirish imtihonlari/tanlov.",
+  "value": {
+   "value_text": "Diploma + translation, passport, achievements, medical certificate, photo; master: motivation letter",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.rudn.ru/undergraduate/kontrakt/",
+    "quote": "A scanned copy of the passport or other identity and citizenship document, along with a translation into Russian (if required); Documents confirming the applicant's individual achievements; Consent to the processing of personal data;",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "RUDN University (Peoples' Friendship University of Russia)",
+  "name_uz": "Rossiya xalqlar do'stligi universiteti (RUDN)",
+  "city": "Moscow",
+  "website": "https://eng.rudn.ru/",
+  "attribute": "application_deadlines",
+  "value_uz": "Pullik (kontrakt) qabul: kunduzgi dasturlar 20-iyundan 10-avgustgacha (2026). 2027 uchun taxminan shu muddat.",
+  "value": {
+   "value_text": "Contract admission 20 June – 10 August",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-08-10",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.rudn.ru/undergraduate/kontrakt/",
+    "quote": "Full-time programs from June 20 to August 10, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "RUDN University (Peoples' Friendship University of Russia)",
+  "name_uz": "Rossiya xalqlar do'stligi universiteti (RUDN)",
+  "city": "Moscow",
+  "website": "https://eng.rudn.ru/",
+  "attribute": "university_scholarships",
+  "value_uz": "RUDN BRILLIANT STUDENTS: RUDN Ochiq olimpiadasi yoki Open Doors g'oliblari uchun 21 ta stipendiya, har biri 25 000 rubl.",
+  "value": {
+   "value_text": "RUDN Brilliant Students: 21 × 25,000 RUB",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "RUDN Brilliant Students (25,000 RUB)",
+    "RUDN Open Olympiad → quota"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.rudn.ru/master/stypendy_masters/",
+    "quote": "RUDN BRILLIANT STUDENTS – for international students 21 scholarships of 25,000 RUB each",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gw2ru.com/education/246624-how-a-foreigner-can-enroll-in-a-russian-university",
+    "quote": "Its winners receive a quota for study and also the opportunity to participate in a competition for a special stipend of 25,000 rubles",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Peter the Great St. Petersburg Polytechnic University",
+  "name_uz": "Buyuk Pyotr nomidagi Sankt-Peterburg politexnika universiteti (SPbPU)",
+  "city": "Saint Petersburg",
+  "website": "https://english.spbstu.ru/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://english.spbstu.ru/education/admissions/",
+  "value": {
+   "value_text": "https://english.spbstu.ru/education/admissions/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.spbstu.ru/education/admissions/admission-procedure/",
+    "quote": "ADMISSION PROCEDURE FOR SELF-FUNDED STUDENTS",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Peter the Great St. Petersburg Polytechnic University",
+  "name_uz": "Buyuk Pyotr nomidagi Sankt-Peterburg politexnika universiteti (SPbPU)",
+  "city": "Saint Petersburg",
+  "website": "https://english.spbstu.ru/",
+  "attribute": "tuition",
+  "value_uz": "2026–2027: bakalavr yiliga 322 000 rubldan (vizasiz davlatlar, jumladan O'zbekiston uchun), dizayn kabi talabgir yo'nalishlarda 664 000 rublgacha.",
+  "value": {
+   "value_text": "Bachelor from 322,000 RUB/year (visa-free countries) up to 664,000",
+   "number_min": 322000,
+   "number_max": 664000,
+   "unit": "RUB/year",
+   "currency": "RUB",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinternational.com/news/best-russian-universities/",
+    "quote": "Undergraduate tuition for international students for the 2026-2027 academic year starts from ₽322,000 (roughly US4,112) a year for non-visa regime countries, rising to ₽664,000 (US$8,480) for Design and other high-demand fields.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Peter the Great St. Petersburg Polytechnic University",
+  "name_uz": "Buyuk Pyotr nomidagi Sankt-Peterburg politexnika universiteti (SPbPU)",
+  "city": "Saint Petersburg",
+  "website": "https://english.spbstu.ru/",
+  "attribute": "dorm_cost",
+  "value_uz": "Universitet yotoqxonasida joy: oyiga 5 000–7 000 rubl.",
+  "value": {
+   "value_text": "5,000–7,000 RUB/month",
+   "number_min": 5000,
+   "number_max": 7000,
+   "unit": "RUB/month",
+   "currency": "RUB",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.spbstu.ru/education/students-life/living-costs/",
+    "quote": "a bed  in an apartment at SPbPU’s dormitory 5000 – 7000₽ per month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Peter the Great St. Petersburg Polytechnic University",
+  "name_uz": "Buyuk Pyotr nomidagi Sankt-Peterburg politexnika universiteti (SPbPU)",
+  "city": "Saint Petersburg",
+  "website": "https://english.spbstu.ru/",
+  "attribute": "programs",
+  "value_uz": "4 ta to'liq ingliz tilidagi bakalavr va 25 ta magistratura dasturi, 48 ta qo'sh diplom dasturi; muhandislik, IT, energetika, dizayn.",
+  "value": {
+   "value_text": "4 English bachelor's, 25 English master's, 48 double degrees",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Engineering",
+    "IT",
+    "Energy",
+    "Design",
+    "English-taught master's (25)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinternational.com/news/best-russian-universities/",
+    "quote": "The university runs four Bachelor’s and 25 Master’s programmes taught fully in English, plus 48 double degree programmes",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Peter the Great St. Petersburg Polytechnic University",
+  "name_uz": "Buyuk Pyotr nomidagi Sankt-Peterburg politexnika universiteti (SPbPU)",
+  "city": "Saint Petersburg",
+  "website": "https://english.spbstu.ru/",
+  "attribute": "admission_requirements",
+  "value_uz": "2026-yildan ariza 20-iyundan Gosuslugi portali (RUid ilovasi) orqali topshiriladi. Pasport kelish sanasidan keyin 18 oy amal qilishi kerak; ta'lim hujjatlari legallashtirilgan/apostil va notarial rus tarjimasi bilan; ichki kirish imtihonlari.",
+  "value": {
+   "value_text": "Apply via Gosuslugi (RUid) from 20 June; legalized documents",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.spbstu.ru/education/admissions/admission-procedure/",
+    "quote": "you must submit your application via the \"Gosuslugi \" portal. To do this, download the RUid app",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Peter the Great St. Petersburg Polytechnic University",
+  "name_uz": "Buyuk Pyotr nomidagi Sankt-Peterburg politexnika universiteti (SPbPU)",
+  "city": "Saint Petersburg",
+  "website": "https://english.spbstu.ru/",
+  "attribute": "application_deadlines",
+  "value_uz": "Pullik qabul har yili 20-iyundan Gosuslugi orqali boshlanadi (yakuniy sana dasturga qarab, odatda avgust). Kvota orqali — education-in-russia.com (MDH uchun dekabr).",
+  "value": {
+   "value_text": "Applications open 20 June",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.spbstu.ru/education/admissions/admission-procedure/",
+    "quote": "From June 20, 2026 , you must submit your application via the \"Gosuslugi \" portal.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Sechenov University (I.M. Sechenov First Moscow State Medical University)",
+  "name_uz": "I.M. Sechenov nomidagi Birinchi Moskva davlat tibbiyot universiteti",
+  "city": "Moscow",
+  "website": "https://www.sechenov.ru/eng/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://www.sechenov.ru/eng/education-study/admission/ (ariza: abiturient.sechenov.ru)",
+  "value": {
+   "value_text": "https://www.sechenov.ru/eng/education-study/admission/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sechenov.ru/eng/education-study/admission/",
+    "quote": "The documents may be submitted via the applicant's personal account at abiturient.sechenov.ru",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Sechenov University (I.M. Sechenov First Moscow State Medical University)",
+  "name_uz": "I.M. Sechenov nomidagi Birinchi Moskva davlat tibbiyot universiteti",
+  "city": "Moscow",
+  "website": "https://www.sechenov.ru/eng/",
+  "attribute": "tuition",
+  "value_uz": "Ingliz tilidagi tibbiyot dasturi yiliga taxminan 9 300 AQSh dollari. Tayyorlov kursi (12 oy) — 362 000 rubl.",
+  "value": {
+   "value_text": "~US$9,300/year (MBBS)",
+   "number_min": 9300,
+   "number_max": null,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinternational.com/news/best-russian-universities/",
+    "quote": "For only US$9,300 a year, you’ll have access to research-based training",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sechenov.ru/eng/education-study/admission/",
+    "quote": "Pre-University Training (for foreign citizens with no or very limited knowledge of Russian) 12 months On-campus 36 2,00 0 ₽",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Sechenov University (I.M. Sechenov First Moscow State Medical University)",
+  "name_uz": "I.M. Sechenov nomidagi Birinchi Moskva davlat tibbiyot universiteti",
+  "city": "Moscow",
+  "website": "https://www.sechenov.ru/eng/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: Umumiy tibbiyot (6 yil), Stomatologiya (5 yil), Farmatsiya (5 yil); rus tilida pediatriya va boshqalar; magistratura, ordinatura, PhD (rus tilida).",
+  "value": {
+   "value_text": "English-taught General Medicine, Dentistry, Pharmacy",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "General Medicine (EN)",
+    "Dentistry (EN)",
+    "Pharmacy (EN)",
+    "Pediatrics (RU)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sechenov.ru/eng/education-study/admission/",
+    "quote": "General Medicine Specialist/Medical doctor 6 years Full-time Dentistry Specialist/Dental doctor 5 years Full-time Pharmacy Specialist/Pharmacist 5 years Full-time",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Sechenov University (I.M. Sechenov First Moscow State Medical University)",
+  "name_uz": "I.M. Sechenov nomidagi Birinchi Moskva davlat tibbiyot universiteti",
+  "city": "Moscow",
+  "website": "https://www.sechenov.ru/eng/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ichki kirish imtihonlari (kimyo, biologiya va b.; kompyuter test); mutaxassislik dasturlarida imtihon tilini (rus yoki ingliz) tanlash mumkin. Hujjatlar ruID/Gosuslugi, shaxsiy kabinet, pochta yoki shaxsan. Universitetning o'z grantlari yo'q — faqat kvota yoki Open Doors.",
+  "value": {
+   "value_text": "Internal entrance exams in Russian or English; no university scholarships",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sechenov.ru/eng/education-study/admission/",
+    "quote": "An applicant going to specialist program is allowed to choose the language of the examination – Russian or English.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sechenov.ru/eng/education-study/admission/",
+    "quote": "There're only government scholarships, the university itself doesn't provide scholarships",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Sechenov University (I.M. Sechenov First Moscow State Medical University)",
+  "name_uz": "I.M. Sechenov nomidagi Birinchi Moskva davlat tibbiyot universiteti",
+  "city": "Moscow",
+  "website": "https://www.sechenov.ru/eng/",
+  "attribute": "application_deadlines",
+  "value_uz": "2026 qo'shimcha qabul (tibbiyot, stomatologiya, farmatsiya): hujjatlar 30.09.2026 dan; imtihon topshiradiganlar uchun oxirgi kun 19.10.2026; shartnoma 28.10.2026 gacha. Asosiy 2027 qabuli yozda (iyun–iyul).",
+  "value": {
+   "value_text": "Additional intake deadline 19 Oct 2026; main intake summer",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-10-19",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sechenov.ru/eng/education-study/admission/",
+    "quote": "October 19, 2026 — final date for the submission of documents for applicants who are required to take entrance examinations",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Pirogov Russian National Research Medical University",
+  "name_uz": "N.I. Pirogov nomidagi Rossiya milliy tadqiqot tibbiyot universiteti",
+  "city": "Moscow",
+  "website": "https://pirogov-university.com/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar: https://pirogov-university.com/admission/how-to-apply",
+  "value": {
+   "value_text": "https://pirogov-university.com/admission/how-to-apply",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://pirogov-university.com/admission/how-to-apply",
+    "quote": "Submit your admission request through the International Applicant`s Profile.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Pirogov Russian National Research Medical University",
+  "name_uz": "N.I. Pirogov nomidagi Rossiya milliy tadqiqot tibbiyot universiteti",
+  "city": "Moscow",
+  "website": "https://pirogov-university.com/",
+  "attribute": "tuition",
+  "value_uz": "2026–2027 (yiliga): ingliz tilida Umumiy tibbiyot — 1 200 000 rubl, Stomatologiya — 1 300 000, Farmatsiya — 900 000; rus tilida pediatriya 800 000, klinik psixologiya 700 000 rubl.",
+  "value": {
+   "value_text": "General Medicine (EN) 1,200,000 RUB/year; Dentistry 1,300,000; Pharmacy 900,000",
+   "number_min": 700000,
+   "number_max": 1300000,
+   "unit": "RUB/year",
+   "currency": "RUB",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://pirogov-university.com/admission/tuition-fees",
+    "quote": "31.05.03 Dentistry (profile: “Dentistry”) using an intermediary language (for foreign citizens and stateless persons) 75 1,300,000 RUB",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinternational.com/news/best-russian-universities/",
+    "quote": "For the 2026-2027 academic year, tuition for foreign students in the English-taught General Medicine programme is ₽1,200,000 a year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Pirogov Russian National Research Medical University",
+  "name_uz": "N.I. Pirogov nomidagi Rossiya milliy tadqiqot tibbiyot universiteti",
+  "city": "Moscow",
+  "website": "https://pirogov-university.com/",
+  "attribute": "dorm_cost",
+  "value_uz": "Talabalar yotoqxonasi: oyiga 2 468 rubl (2–3 kishilik xonalar bloki).",
+  "value": {
+   "value_text": "2,468 RUB/month",
+   "number_min": 2468,
+   "number_max": 2468,
+   "unit": "RUB/month",
+   "currency": "RUB",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://pirogov-university.com/admission/accommodation",
+    "quote": "Cost of living in a student dormitory - 2468 rubles per month.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Pirogov Russian National Research Medical University",
+  "name_uz": "N.I. Pirogov nomidagi Rossiya milliy tadqiqot tibbiyot universiteti",
+  "city": "Moscow",
+  "website": "https://pirogov-university.com/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ichki kirish imtihonlari (biologiya, kimyo; ingliz yoki rus tilida); ariza Xalqaro abituriyent profili orqali. Faqat rasmiy saytlardan foydalaning (soxta saytlar haqida ogohlantirish).",
+  "value": {
+   "value_text": "Entrance exams in biology & chemistry (EN/RU)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://pirogov-university.com/admission/how-to-apply",
+    "quote": "The entrance examination results are now available Biology, 16.07.2026 Chemistry, 14.07.2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Pirogov Russian National Research Medical University",
+  "name_uz": "N.I. Pirogov nomidagi Rossiya milliy tadqiqot tibbiyot universiteti",
+  "city": "Moscow",
+  "website": "https://pirogov-university.com/",
+  "attribute": "application_deadlines",
+  "value_uz": "Kirish imtihonlari har yili iyul o'rtasida (2026: kimyo 14.07, biologiya 16.07); hujjatlar undan oldin. Qo'shimcha qabul ham e'lon qilinadi. 2027 uchun aniq sana hali e'lon qilinmagan.",
+  "value": {
+   "value_text": "Entrance exams mid-July",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://pirogov-university.com/admission/how-to-apply",
+    "quote": "The entrance examination results are now available Biology, 16.07.2026 Chemistry, 14.07.2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Kazan State Medical University",
+  "name_uz": "Qozon davlat tibbiyot universiteti",
+  "city": "Kazan",
+  "website": "https://kazangmu.ru/",
+  "attribute": "tuition",
+  "value_uz": "2026–2027: ingliz tilida Umumiy tibbiyot — yiliga 636 000 rubl, Stomatologiya — 720 000, Farmatsiya — 312 000; MDH davlatlari abituriyentlari uchun arzonroq narx.",
+  "value": {
+   "value_text": "General Medicine (EN) 636,000 RUB/year; lower for CIS",
+   "number_min": 312000,
+   "number_max": 720000,
+   "unit": "RUB/year",
+   "currency": "RUB",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinternational.com/news/best-russian-universities/",
+    "quote": "For the 2026-2027 academic year, tuition for international students in the English-taught General Medicine programme is ₽636,000 (US$8,122) a year, with Dentistry at ₽720,000 (US$9,195) and Pharmacy at ₽312,000 (US$3,984)— with lower rates available for applicants from CIS countries",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Kazan State Medical University",
+  "name_uz": "Qozon davlat tibbiyot universiteti",
+  "city": "Kazan",
+  "website": "https://kazangmu.ru/",
+  "attribute": "programs",
+  "value_uz": "Umumiy tibbiyot, stomatologiya, farmatsiya (ingliz tilida), pediatriya, profilaktik tibbiyot, hamshiralik; 9 fakultet.",
+  "value": {
+   "value_text": "Medicine, dentistry, pharmacy (EN); 9 faculties",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "General Medicine (EN)",
+    "Dentistry (EN)",
+    "Pharmacy (EN)",
+    "Pediatrics",
+    "Preventive Medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinternational.com/news/best-russian-universities/",
+    "quote": "you can choose to pursue speciality and postgraduate programmes across nine faculties, spanning Clinical Medicine, Preventive Medicine, Pediatrics, Nursing, and Social Work.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Novosibirsk State University",
+  "name_uz": "Novosibirsk davlat universiteti",
+  "city": "Novosibirsk",
+  "website": "https://english.nsu.ru/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://english.nsu.ru/admission/",
+  "value": {
+   "value_text": "https://english.nsu.ru/admission/apply/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.nsu.ru/admission/apply/",
+    "quote": "Fees and financial support 2024—2025 Tuition fees USA dollars (without VAT)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Novosibirsk State University",
+  "name_uz": "Novosibirsk davlat universiteti",
+  "city": "Novosibirsk",
+  "website": "https://english.nsu.ru/",
+  "attribute": "tuition",
+  "value_uz": "2024–2025 (yiliga, AQSh dollarida): bakalavr 4 500, mutaxassislik (tibbiyot) 6 500, magistratura 3 600–6 500, PhD 5 500, ordinatura 12 000.",
+  "value": {
+   "value_text": "Bachelor $4,500; Medicine $6,500; Master $3,600–6,500; PhD $5,500",
+   "number_min": 3600,
+   "number_max": 6500,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.nsu.ru/admission/apply/",
+    "quote": "Bachelor’s degree programs 4500 Specialist’s degree programs 6500 Master’s programs 3600 - 6500 PhD programs, internships 5500",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinternational.com/news/best-russian-universities/",
+    "quote": "Fees are US$6,500 a year for six academic years",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Novosibirsk State University",
+  "name_uz": "Novosibirsk davlat universiteti",
+  "city": "Novosibirsk",
+  "website": "https://english.nsu.ru/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona (ikki kishilik xonada bir joy): oyiga taxminan 1 200 rubl (~20 AQSh dollari).",
+  "value": {
+   "value_text": "~1,200 RUB/month",
+   "number_min": 1200,
+   "number_max": 1200,
+   "unit": "RUB/month",
+   "currency": "RUB",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.nsu.ru/admission/new-students/living-costs/",
+    "quote": "Dormitory (one bed in a double room in a block of two rooms) 1,200 rub. (about 20 USD)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Novosibirsk State University",
+  "name_uz": "Novosibirsk davlat universiteti",
+  "city": "Novosibirsk",
+  "website": "https://english.nsu.ru/",
+  "attribute": "programs",
+  "value_uz": "Bakalavriat (rus tilida), magistratura va PhD (ingliz va rus tilida), ingliz tilida Tibbiyot (mutaxassislik), xalqaro qo'sh diplom dasturlari. Matematika, fizika, IT kuchli.",
+  "value": {
+   "value_text": "English-taught master's, PhD, Medicine",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Master's (EN)",
+    "PhD (EN)",
+    "Medicine (EN)",
+    "Mathematics",
+    "Physics",
+    "IT"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.nsu.ru/admission/programs/",
+    "quote": "Bachelor’s degree programs taught in Russian Master’s degree programs taught in English Master’s degree programs taught in Russian PhD programs taught in English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Novosibirsk State University",
+  "name_uz": "Novosibirsk davlat universiteti",
+  "city": "Novosibirsk",
+  "website": "https://english.nsu.ru/",
+  "attribute": "research_strengths",
+  "value_uz": "O'qituvchilarning 80% Rossiya Fanlar akademiyasi Sibir bo'limi olimlari; tabiiy fanlar va texnologiyalar.",
+  "value": {
+   "value_text": "Siberian Branch of RAS scientists",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Physics",
+    "Mathematics",
+    "Chemistry",
+    "Biology"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinternational.com/news/best-russian-universities/",
+    "quote": "As many as 80% of NSU teachers are scientists from the Siberian Branch of the Russian Academy of Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Novosibirsk State University",
+  "name_uz": "Novosibirsk davlat universiteti",
+  "city": "Novosibirsk",
+  "website": "https://english.nsu.ru/",
+  "attribute": "admission_requirements",
+  "value_uz": "Onlayn ariza; komissiya 2 hafta ichida ko'radi. Qabul qilingach ta'lim hujjatlari legallashtiriladi (O'zbekiston hujjatlari legallashtirishsiz qabul qilinadi), rus tiliga tarjima qilinib notarial tasdiqlanadi; so'ng viza taklifnomasi va shartnoma.",
+  "value": {
+   "value_text": "Online application; documents translated & notarized (Uzbek documents need no legalization)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.nsu.ru/admission/admission-procedure/",
+    "quote": "Uzbekistan (Republic of Uzbekistan); Yemen, South (People's Democratic Republic of Yemen). 3. Legalized education documents have to be translated into Russian and notarized.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Skolkovo Institute of Science and Technology (Skoltech)",
+  "name_uz": "Skolkovo fan va texnologiyalar instituti (Skoltech)",
+  "city": "Moscow",
+  "website": "https://www.skoltech.ru/en",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://www.skoltech.ru/en/admissions",
+  "value": {
+   "value_text": "https://www.skoltech.ru/en/admissions",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.skoltech.ru/en/admissions",
+    "quote": "The application period for Skoltech master's and PhD programs is now closed.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Skolkovo Institute of Science and Technology (Skoltech)",
+  "name_uz": "Skolkovo fan va texnologiyalar instituti (Skoltech)",
+  "city": "Moscow",
+  "website": "https://www.skoltech.ru/en",
+  "attribute": "programs",
+  "value_uz": "Faqat magistratura (2 yil, 120 ECTS, ingliz tilida) va PhD: SI robototexnika, hisoblash mexanikasi, fotonika va kvant materiallari, aerokosmik muhandislik, neft muhandisligi, nazariy fizika, hayot fanlari, materialshunoslik.",
+  "value": {
+   "value_text": "English-taught MSc/PhD in STEM",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "AI Robotics",
+    "Applied Computational Mechanics",
+    "Photonics & Quantum Materials",
+    "Engineering Systems",
+    "Petroleum Engineering",
+    "Life Sciences",
+    "Materials Science"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.skoltech.ru/en/msc-studies",
+    "quote": "Each of Skoltech’s two-year Master’s programs comprise 120 ECTS credits.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Skolkovo Institute of Science and Technology (Skoltech)",
+  "name_uz": "Skolkovo fan va texnologiyalar instituti (Skoltech)",
+  "city": "Moscow",
+  "website": "https://www.skoltech.ru/en",
+  "attribute": "university_scholarships",
+  "value_uz": "Tanlov natijalari bo'yicha barcha talabalarga oylik stipendiya: magistrantlar oyiga 40 000 rubldan, doktorantlar 75 000 rubldan; xalqaro talabalar sug'urtalanadi.",
+  "value": {
+   "value_text": "Monthly stipend from 40,000 RUB (MSc) / 75,000 RUB (PhD)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc stipend 40,000+ RUB/month",
+    "PhD stipend 75,000+ RUB/month",
+    "Health insurance"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.skoltech.ru/en/admissions",
+    "quote": "for MSc students: starting at 40,000 rub/month; for PhD students: starting at 75,000 rub/month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Skolkovo Institute of Science and Technology (Skoltech)",
+  "name_uz": "Skolkovo fan va texnologiyalar instituti (Skoltech)",
+  "city": "Moscow",
+  "website": "https://www.skoltech.ru/en",
+  "attribute": "application_deadlines",
+  "value_uz": "2026 yilgi qabul yopilgan; 2027-yil boshlanishi uchun ariza kuzda (2026) ochiladi — saytni kuzating.",
+  "value": {
+   "value_text": "2027 intake applications open in autumn",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.skoltech.ru/en/admissions",
+    "quote": "To apply for the 2027 start, check back in autumn or subscribe to receive notification.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Financial University under the Government of the Russian Federation",
+  "name_uz": "Rossiya Federatsiyasi hukumati huzuridagi Moliya universiteti",
+  "city": "Moscow",
+  "website": "https://www.fa.ru/en/",
+  "attribute": "official_website",
+  "value_uz": "Abituriyentlar: https://www.fa.ru/en/for-applicants/",
+  "value": {
+   "value_text": "https://www.fa.ru/en/for-applicants/bachelor-specialist/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.fa.ru/en/for-applicants/bachelor-specialist/",
+    "quote": "Application Deadlines for Paid Tuition Places",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Financial University under the Government of the Russian Federation",
+  "name_uz": "Rossiya Federatsiyasi hukumati huzuridagi Moliya universiteti",
+  "city": "Moscow",
+  "website": "https://www.fa.ru/en/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr (yiliga, 1–2 kurs): Raqamli innovatsiyalar menejmenti 390 000 rubl, Moliyaviy menejment 520 000, BBA (ingliz tilida) 590 000 rubl; 3–4 kurslarda biroz qimmatroq (430 000–640 000).",
+  "value": {
+   "value_text": "Bachelor 390,000–590,000 RUB/year (years 1–2)",
+   "number_min": 390000,
+   "number_max": 640000,
+   "unit": "RUB/year",
+   "currency": "RUB",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.fa.ru/en/for-applicants/bachelor-specialist/",
+    "quote": "Bachelor of Business Administration (BBA) (Taught in English) 590000 640000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.fa.ru/en/for-applicants/bachelor-specialist/",
+    "quote": "Management of Digital Innovations Full Time 390000 430000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Financial University under the Government of the Russian Federation",
+  "name_uz": "Rossiya Federatsiyasi hukumati huzuridagi Moliya universiteti",
+  "city": "Moscow",
+  "website": "https://www.fa.ru/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Kirish imtihonlari: matematika, rus tili va yo'nalishga qarab informatika/tarix/ijtimoiy fanlar/chet tili.",
+  "value": {
+   "value_text": "Entrance exams: maths, Russian + one subject",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.fa.ru/en/for-applicants/bachelor-specialist/",
+    "quote": "Financial Management 520000 580000 - 20 100 1.      Mathematics 2.      Russian Language 3.      Informatics or History or Social Studies or Foreign Language",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Financial University under the Government of the Russian Federation",
+  "name_uz": "Rossiya Federatsiyasi hukumati huzuridagi Moliya universiteti",
+  "city": "Moscow",
+  "website": "https://www.fa.ru/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Pullik o'rinlar: hujjatlar 20-iyundan 20-sentabrgacha, imtihonlar 22-iyul – 20-sentabr, shartnoma 30-sentabrgacha. Bepul o'rinlar: hujjatlar 20-iyun – 16-iyul.",
+  "value": {
+   "value_text": "Paid places: documents until 20 Sep; free places until 16 Jul",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-09-20",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.fa.ru/en/for-applicants/bachelor-specialist/",
+    "quote": "Step 1 Start of Document Submission June 20 Step 2 Entrance Examinations July 22 – September 20 Step 3 End of Document Submission September 20",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Saint Petersburg Electrotechnical University LETI",
+  "name_uz": "Sankt-Peterburg elektrotexnika universiteti LETI",
+  "city": "Saint Petersburg",
+  "website": "https://etu.ru/en",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://etu.ru/en/admission/",
+  "value": {
+   "value_text": "https://etu.ru/en/admission/important-dates",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://etu.ru/en/admission/important-dates",
+    "quote": "Admission to full-time programs. Admission to short-time programs – please check relevant program.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Saint Petersburg Electrotechnical University LETI",
+  "name_uz": "Sankt-Peterburg elektrotexnika universiteti LETI",
+  "city": "Saint Petersburg",
+  "website": "https://etu.ru/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr uchun: Rossiyada va o'z mamlakatida oliy ta'limga kirish uchun yetarli bo'lgan umumiy o'rta ta'lim attestati; tayyorlov fakulteti ham mavjud.",
+  "value": {
+   "value_text": "Secondary school certificate; preparatory course available",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://etu.ru/en/admission/required-documents",
+    "quote": "To apply for Bachelor Degree one must have a certificate of general secondary education",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Saint Petersburg Electrotechnical University LETI",
+  "name_uz": "Sankt-Peterburg elektrotexnika universiteti LETI",
+  "city": "Saint Petersburg",
+  "website": "https://etu.ru/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Kunduzgi dasturlarga qabul har yili 20-iyun – 15-avgust; o'qish 1-sentabrda.",
+  "value": {
+   "value_text": "20 June – 15 August",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-08-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://etu.ru/en/admission/important-dates",
+    "quote": "June 20 - August 15 Admission to full-time programs.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Ural Federal University",
+  "name_uz": "Ural federal universiteti",
+  "city": "Yekaterinburg",
+  "website": "https://urfu.ru/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://urfu.ru/en/admission/ (hujjatlar: admission@urfu.ru)",
+  "value": {
+   "value_text": "https://urfu.ru/en/admission/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://urfu.ru/en/admission/",
+    "quote": "To apply for Bachelor's/ Master's programs send your documents to admission@urfu.ru",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Ural Federal University",
+  "name_uz": "Ural federal universiteti",
+  "city": "Yekaterinburg",
+  "website": "https://urfu.ru/en/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona: oyiga 2 500 rubldan; yangi kampus — oyiga 2 500–11 500 rubl.",
+  "value": {
+   "value_text": "From 2,500 RUB/month; new campus 2,500–11,500",
+   "number_min": 2500,
+   "number_max": 11500,
+   "unit": "RUB/month",
+   "currency": "RUB",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://urfu.ru/en/current-students/accommodation/",
+    "quote": "The accommodation fee is from 2,500 RUB (~31,3 USD; 27,4 EUR) a month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Ural Federal University",
+  "name_uz": "Ural federal universiteti",
+  "city": "Yekaterinburg",
+  "website": "https://urfu.ru/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Pasport skani va notarial rus tarjimasi, ta'lim hujjati va baholar varaqasi (legallashtirilgan/apostil, notarial rus tarjimasi bilan); magistratura uchun dastur rahbari bilan onlayn suhbat, ta'lim tili B1–B2.",
+  "value": {
+   "value_text": "Passport + translation, legalized diploma + transcript; master: online interview, B1–B2",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://urfu.ru/en/admission/",
+    "quote": "Entrance exam: Online interview with the Program Administrator Required level of language of instruction (Russian / English): B1-B2",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Ural Federal University",
+  "name_uz": "Ural federal universiteti",
+  "city": "Yekaterinburg",
+  "website": "https://urfu.ru/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr va magistratura uchun ariza davri: 20-iyun – 20-avgust.",
+  "value": {
+   "value_text": "20 June – 20 August",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-08-20",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://urfu.ru/en/admission/",
+    "quote": "Deadlines Application period: June 20 to August 20",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Lomonosov Moscow State University",
+  "name_uz": "M.V. Lomonosov nomidagi Moskva davlat universiteti (MDU)",
+  "city": "Moscow",
+  "website": "https://www.msu.ru/en/",
+  "attribute": "programs",
+  "value_uz": "Keng ko'lamdagi tabiiy, gumanitar va tibbiyot fanlari; 4 000 dan ortiq xalqaro talaba, ingliz tilidagi dasturlar mavjud.",
+  "value": {
+   "value_text": "Broad range incl. English programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Natural sciences",
+    "Humanities",
+    "Medicine",
+    "Mathematics & CS"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinternational.com/news/best-russian-universities/",
+    "quote": "The university is home to over 4,000 international students, offering a vast array of English programmes",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Lomonosov Moscow State University",
+  "name_uz": "M.V. Lomonosov nomidagi Moskva davlat universiteti (MDU)",
+  "city": "Moscow",
+  "website": "https://www.msu.ru/en/",
+  "attribute": "tuition",
+  "value_uz": "Tibbiyot dasturlari yiliga taxminan 7 000 AQSh dollaridan boshlanadi (boshqa dasturlar narxi fakultetga qarab).",
+  "value": {
+   "value_text": "Medicine from ~US$7,000/year",
+   "number_min": 7000,
+   "number_max": null,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinternational.com/news/best-russian-universities/",
+    "quote": "Fees start from US$7,000 a year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Lomonosov Moscow State University",
+  "name_uz": "M.V. Lomonosov nomidagi Moskva davlat universiteti (MDU)",
+  "city": "Moscow",
+  "website": "https://www.msu.ru/en/",
+  "attribute": "research_strengths",
+  "value_uz": "Rossiyadagi eng yuqori reytingli universitet (QS #115): ilmiy park, 15 tadqiqot markazi, dunyodagi eng yirik kutubxonalardan biri.",
+  "value": {
+   "value_text": "Top-ranked Russian university; science park, 15 research centres",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Mathematics",
+    "Physics",
+    "Chemistry",
+    "Biology"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinternational.com/news/best-russian-universities/",
+    "quote": "the university is home to a science park, four museums, 15 research centres, a publishing house, and one of the largest libraries in the world.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Bauman Moscow State Technical University",
+  "name_uz": "N.E. Bauman nomidagi Moskva davlat texnika universiteti",
+  "city": "Moscow",
+  "website": "https://bmstu.ru/",
+  "attribute": "research_strengths",
+  "value_uz": "Rossiyaning eng qadimgi va eng yirik texnika universiteti, muhandislik bo'yicha yetakchi; bitiruvchilari yirik kompaniyalarda talabgir. Toshkentda filiali bor.",
+  "value": {
+   "value_text": "Oldest and largest Russian technical university; engineering",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Mechanical engineering",
+    "Aerospace",
+    "Robotics",
+    "IT"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinternational.com/news/best-russian-universities/",
+    "quote": "is the oldest and largest Russian technical university in the country",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Tomsk State University",
+  "name_uz": "Tomsk davlat universiteti",
+  "city": "Tomsk",
+  "website": "https://en.tsu.ru/",
+  "attribute": "research_strengths",
+  "value_uz": "Rossiyaning Osiyo qismidagi eng yirik klassik universitet; Fanlar akademiyasi bilan bog'liq kuchli ilmiy salohiyat; muhandislik va tibbiyot yo'nalishlari.",
+  "value": {
+   "value_text": "Largest classical university in Asian Russia",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Physics",
+    "Engineering",
+    "IT",
+    "Biology"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinternational.com/news/best-russian-universities/",
+    "quote": "Tomsk State University (TSU) is the largest classical university in Russia’s Asian region",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Tomsk State University",
+  "name_uz": "Tomsk davlat universiteti",
+  "city": "Tomsk",
+  "website": "https://en.tsu.ru/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr, mutaxassislik, magistratura va PhD; 70 davlatdan 3 000 dan ortiq xalqaro talaba.",
+  "value": {
+   "value_text": "Bachelor to PhD; 3,000+ international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor",
+    "Specialist",
+    "Master",
+    "PhD"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinternational.com/news/best-russian-universities/",
+    "quote": "Students can pursue various levels of education here, ranging from a bachelor’s degree, a specialist degree, a master’s degree, and a PhD.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Tomsk Polytechnic University",
+  "name_uz": "Tomsk politexnika universiteti",
+  "city": "Tomsk",
+  "website": "https://tpu.ru/en",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://abiturient.tpu.ru/en/",
+  "value": {
+   "value_text": "https://tpu.ru/en/education/admission",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tpu.ru/en/education/admission",
+    "quote": "TPU is a master's and postgraduate university that educates the top engineers of Russia, the CIS countries, and the world.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Tomsk Polytechnic University",
+  "name_uz": "Tomsk politexnika universiteti",
+  "city": "Tomsk",
+  "website": "https://tpu.ru/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Ariza onlayn; qabul xati va viza taklifnomasi 2 oy ichida. Kelganda: legallashtirilgan ta'lim hujjatlari (rus tiliga notarial tarjima), pasport, 12 ta foto, OIV-manfiy tibbiy ma'lumotnoma, sog'liq ma'lumotnomasi; birinchi yil to'lovini to'lash. Tayyorlov kursi yiliga 200 000–220 000 rubl.",
+  "value": {
+   "value_text": "Online application; legalized documents, medical certificates; prep course 200–220k RUB",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tpu.ru/en/education/admission",
+    "quote": "submit all the necessary educational documents legalized in a proper way (see B. Section of the Policy), an international passport, 12 recent color photos (3 x 4), an original medical certificate that proves HIV-negative result",
+    "language": "en"
+   },
+   {
+    "url": "https://abiturient.tpu.ru/applicants/preuniversity/",
+    "quote": "Accommodation is provided to all international students Tuition fee: 200 000 RUB",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,719 @@
+[
+ {
+  "entity": "country",
+  "iso2": "US",
+  "attribute": "student_work_hours",
+  "value_uz": "F-1 talabalar o'qish davrida haftasiga 20 soatgacha faqat kampus ichida ishlashi mumkin; ta'til paytida to'liq stavkada. Kampusdan tashqarida ishlash (CPT/OPT, iqtisodiy qiyinchilik) faqat DSO/USCIS ruxsati bilan.",
+  "value": {
+   "value_text": "F-1: up to 20 h/week on-campus while school is in session; full-time during breaks/vacation. Off-campus work only with DSO/USCIS authorization (CPT, OPT, economic hardship).",
+   "number_min": 20,
+   "number_max": 20,
+   "unit": "h/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ice.gov/sevis/employment",
+    "quote": "May work up to 20 hours per week while school is in session (full-time during those periods when school is not in session or during the annual vacation)",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinthestates.dhs.gov/students/work/working-in-the-united-states",
+    "quote": "If you participate in on-campus employment, you may not work more than 20 hours per week when school is in session.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students",
+    "quote": "Eligible students can apply to receive up to 12 months of OPT employment authorization before completing their academic studies (pre-completion) and/or after completing their academic studies (post-completion).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "US",
+  "attribute": "part_time_wage",
+  "value_uz": "Federal eng kam ish haqi soatiga 7,25 USD (2009-yildan beri); ko'p shtatlarda yuqoriroq (masalan, Delaverda 15 USD). Talabalar ko'p ishlaydigan kassir va ovqatlanish xizmati ishlarida median maosh soatiga ~15,2–15,8 USD (2025-yil may, BLS).",
+  "value": {
+   "value_text": "Federal minimum wage $7.25/hour; many states higher (e.g. Delaware $15.00). Typical student-type jobs: median $15.24/h food & beverage serving, $15.81/h cashiers (May 2025, BLS).",
+   "number_min": 7.25,
+   "number_max": 15.81,
+   "unit": "per hour",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.dol.gov/agencies/whd/minimum-wage",
+    "quote": "The federal minimum wage is $7.25 per hour effective July 24, 2009. Many states also have minimum wage laws.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.usa.gov/minimum-wage",
+    "quote": "The federal minimum wage is $7.25 per hour.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+    "quote": "Delaware Basic Minimum Rate (per hour): $15.00",
+    "language": "en"
+   },
+   {
+    "url": "https://www.bls.gov/ooh/sales/cashiers.htm",
+    "quote": "The median hourly wage for cashiers was $15.81 in May 2025.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.bls.gov/ooh/food-preparation-and-serving/food-and-beverage-serving-and-related-workers.htm",
+    "quote": "The median hourly wage for food and beverage serving and related workers was $15.24 in May 2025.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "US",
+  "attribute": "post_study_work_visa",
+  "value_uz": "OPT (Optional Practical Training): har bir ta'lim darajasi uchun 12 oygacha mutaxassislik bo'yicha ishlash ruxsati (EAD, I-765 orqali). STEM bitiruvchilari uchun qo'shimcha 24 oylik STEM OPT uzaytmasi (E-Verify ish beruvchi, I-983 reja).",
+  "value": {
+   "value_text": "Optional Practical Training (OPT): up to 12 months per degree level of work related to the major (EAD via Form I-765); STEM graduates can add a 24-month STEM OPT extension (E-Verify employer, Form I-983).",
+   "number_min": 12,
+   "number_max": 36,
+   "unit": "months",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ice.gov/sevis/practical-training",
+    "quote": "You can apply for 12 months of OPT at each education level, (i.e., you may have 12 months of OPT at the bachelor",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students",
+    "quote": "you may apply for a 24-month extension of your post-completion OPT employment authorization",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinthestates.dhs.gov/stem-opt-hub",
+    "quote": "may apply for a 24-month STEM OPT extension. Interested F-1 students must apply for and receive an Employment Authorization Document (EAD)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "US",
+  "attribute": "residence_path",
+  "value_uz": "Odatiy yo'l: F-1 → OPT → H-1B ish vizasi (3 yil + 3 yil, jami 6 yil) → ish beruvchi orqali PERM mehnat sertifikati (DOL) → I-140 → I-485 (EB-1/EB-2/EB-3 green card). Green card olgandan 5 yil keyin fuqarolikka ariza berish mumkin.",
+  "value": {
+   "value_text": "Typical path: F-1 → OPT → H-1B (up to 3+3 = 6 years) → employer-sponsored PERM labor certification (DOL) → Form I-140 → Form I-485 adjustment to permanent residence (EB-1/EB-2/EB-3). Naturalization possible after 5 years as a permanent resident.",
+   "number_min": 5,
+   "number_max": null,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations",
+    "quote": "you may generally be admitted for a period of up to 3 years. This initial period of admission may generally be extended for an additional period of up to 3 years, for a total period of admission of 6 years.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-employment-based-immigrants",
+    "quote": "Second preference (EB-2) – aliens who are members of the professions holding advanced degrees or who have exceptional ability",
+    "language": "en"
+   },
+   {
+    "url": "https://www.dol.gov/agencies/eta/foreign-labor/programs/permanent",
+    "quote": "A permanent labor certification issued by the Department of Labor (DOL) allows an employer to hire a foreign worker to work permanently in the United States.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uscis.gov/citizenship/learn-about-citizenship/citizenship-and-naturalization",
+    "quote": "Naturalization is the process by which U.S. citizenship is granted to a lawful permanent resident after meeting the requirements established by Congress",
+    "language": "en"
+   },
+   {
+    "url": "https://www.law.cornell.edu/uscode/text/8/1427",
+    "quote": "has resided continuously, after being lawfully admitted for permanent residence , within the United States for at least five years",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "US",
+  "attribute": "rent_monthly",
+  "value_uz": "Yotoqxona (ikki kishilik xona): semestriga taxminan 2 600–3 500 USD (oyiga ~650–800 USD, 2026/27). Xususiy kvartira: AQSh bo'yicha median ijara (kommunal bilan) oyiga 1 487 USD (2024); masalan, Merilendda talaba byudjetida ijara oyiga 1 650 USD.",
+  "value": {
+   "value_text": "Dorm double room ~$2,600–3,500 per semester (~$650–800/month, 2026/27); off-campus: US median gross rent $1,487/month (2024), student budgets e.g. $1,650/month (Maryland).",
+   "number_min": 650,
+   "number_max": 1650,
+   "unit": "per month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.umt.edu/housing/rh/rates_deadlines/rates/26-27_rates.php",
+    "quote": "Aber Hall Double Room $3,106 $6,212",
+    "language": "en"
+   },
+   {
+    "url": "https://www.etsu.edu/students/housing/ratesamenities.php",
+    "quote": "First-Year Communities (per person, per semester) Governors Hall $3,415",
+    "language": "en"
+   },
+   {
+    "url": "https://census.gov/newsroom/press-releases/2025/acs-1-year-estimates.html",
+    "quote": "median gross rent (rent plus the cost of utilities) increased 2.7% from $1,448 in 2023 (adjusted for inflation) to $1,487 in 2024",
+    "language": "en"
+   },
+   {
+    "url": "https://www.umaryland.edu/fin/cost-of-attendance/",
+    "quote": "Component Off Campus At Home w/ Parents Rent $1,650 $400",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "US",
+  "attribute": "food_monthly",
+  "value_uz": "Talaba uchun oziq-ovqat oyiga taxminan 425–650 USD (2026/27 universitet byudjetlari bo'yicha); kampusdagi ovqatlanish rejasi semestriga ~2 270 USD.",
+  "value": {
+   "value_text": "Food about $425–650/month for a student (2026/27 university cost-of-attendance budgets); campus meal plan ~$2,270/semester.",
+   "number_min": 425,
+   "number_max": 650,
+   "unit": "per month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.umaryland.edu/fin/cost-of-attendance/",
+    "quote": "Food $650 $400",
+    "language": "en"
+   },
+   {
+    "url": "https://www.cincinnatistate.edu/wp-content/uploads/2026/04/2026-2027-COA-04282026.pdf",
+    "quote": "Food $3,834.00 $426.00 $3,834.00 $426.00",
+    "language": "en"
+   },
+   {
+    "url": "https://www.etsu.edu/students/housing/ratesamenities.php",
+    "quote": "Fall 2026-Spring 2027 Rate: $2,270 per semester",
+    "language": "en"
+   },
+   {
+    "url": "https://www.wcupa.edu/financialAid/coa-26-27.aspx",
+    "quote": "Housing $11,026 Food $4,728",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "US",
+  "attribute": "transport_monthly",
+  "value_uz": "Oylik jamoat transporti abonementi: Chikago (CTA) 30 kunlik – 75 USD, Boston (MBTA) – 90 USD; universitet byudjetlarida transport oyiga ~90–200 USD.",
+  "value": {
+   "value_text": "Monthly transit pass: Chicago CTA 30-day $75, Boston MBTA Monthly LinkPass $90; university budgets allow ~$90–200/month for transport.",
+   "number_min": 75,
+   "number_max": 200,
+   "unit": "per month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.transitchicago.com/fares/",
+    "quote": "30-Day CTA/Pace Pass 75 $35",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mbta.com/fares/subway-fares",
+    "quote": "Monthly LinkPass $90.00",
+    "language": "en"
+   },
+   {
+    "url": "https://www.cincinnatistate.edu/wp-content/uploads/2026/04/2026-2027-COA-04282026.pdf",
+    "quote": "Transportation $1,800.00 $200.00 $1,800.00 $200.00",
+    "language": "en"
+   },
+   {
+    "url": "https://www.pdx.edu/undergraduate-admissions/international/financial-documentation",
+    "quote": "Transportation $276/quarter 3 quarters $828",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "US",
+  "attribute": "monthly_cost_total",
+  "value_uz": "I-20 uchun universitetlar talab qiladigan yashash xarajatlari (o'qish to'lovisiz): 9 oyga ~18 700–26 000 USD, ya'ni oyiga taxminan 2 000–2 900 USD (2026/27). Bu summani bank hujjati bilan isbotlash kerak.",
+  "value": {
+   "value_text": "Living expenses required for the I-20 (excl. tuition), 2026/27: ~$18,700–26,000 per 9-month academic year, i.e. about $2,000–2,900/month; must be documented for the I-20/visa.",
+   "number_min": 2000,
+   "number_max": 2900,
+   "unit": "per month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.buffalo.edu/international-student-services/immigration-visa/estimated-expenses.html",
+    "quote": "F-1/J-1 Living Expense Estimates Academic Year (9 months) Fall (4 months) Spring (5 months) Summer (3 months) Living Expenses $18,700",
+    "language": "en"
+   },
+   {
+    "url": "https://www.pdx.edu/undergraduate-admissions/international/financial-documentation",
+    "quote": "Total Estimated Living Expenses for 9 Months $20,406",
+    "language": "en"
+   },
+   {
+    "url": "https://www.bu.edu/isso/undergraduate-estimate-of-expenses/",
+    "quote": "Room and Board $20,969 Books and Supplies $1,045 Incidentals 3 $4,992",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinthestates.dhs.gov/students/work/working-in-the-united-states",
+    "quote": "F-1 students must prove they have the financial ability (e.g., present bank statements) to pay for tuition and living expenses while studying.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "US",
+  "attribute": "tuition_range",
+  "value_uz": "2026/27 o'rtacha yillik o'qish to'lovi (bakalavr): davlat universitetlari shtatdan tashqari (xalqaro talabalar odatda shu stavkani to'laydi) – 32 730 USD; xususiy notijorat universitetlar – 46 350 USD; ikki yillik kollejlar – ~4 210 USD (shtat ichidagi) dan. Yirik xususiy universitetlarda 73 000 USD gacha (masalan, BU).",
+  "value": {
+   "value_text": "Average 2026-27 published tuition & fees (undergraduate): public 4-year out-of-state $32,730; private nonprofit 4-year $46,350; public 2-year in-district $4,210; top private universities up to ~$73,000 (e.g. Boston University).",
+   "number_min": 4210,
+   "number_max": 73364,
+   "unit": "per year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://research.collegeboard.org/trends/college-pricing/highlights",
+    "quote": "Public four-year out-of-state: $32,730, $1,110 higher than in 2025-26",
+    "language": "en"
+   },
+   {
+    "url": "https://research.collegeboard.org/trends/college-pricing/highlights",
+    "quote": "Private nonprofit four-year: $46,350, $1,640 higher than in 2025-26",
+    "language": "en"
+   },
+   {
+    "url": "https://nces.ed.gov/fastfacts/display.asp?id=76",
+    "quote": "At 4-year institutions, average tuition and fees in 2022–23 were $9,800 for public institutions",
+    "language": "en"
+   },
+   {
+    "url": "https://www.bu.edu/isso/undergraduate-estimate-of-expenses/",
+    "quote": "TOTAL $105,666 9 Months I-20 estimate Tuition (see exceptions below) $73,364",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "US",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "F-1 talaba vizasi. Bosqichlar: SEVP sertifikatlangan universitetdan qabul va I-20 olish → I-901 SEVIS to'lovi (350 USD) → DS-160 anketasi → viza to'lovini to'lash va Toshkentdagi AQSh elchixonasida suhbatga yozilish. Hujjatlar: kamida 6 oy amal qiladigan pasport, I-20, qabul xati, DS-160 tasdig'i, foto, to'lov kvitansiyalari, o'qish va yashash xarajatlarini qoplaydigan moliyaviy hujjatlar, vatanga qaytish niyatini isbotlovchi hujjatlar. 2025-yil iyundan F/M/J arizachilari ijtimoiy tarmoq akkauntlarini ochiq (public) qilishi shart. Viza o'qish boshlanishidan 365 kun oldin berilishi mumkin; AQShga 30 kun oldin kirish mumkin.",
+  "value": {
+   "value_text": "F-1 visa: admission + Form I-20 from an SEVP-certified school → pay I-901 SEVIS fee ($350) → DS-160 → pay visa fee and interview at US Embassy Tashkent. Documents: passport valid 6+ months, I-20, admission letter, DS-160 confirmation, photo, fee receipts, proof of funds for tuition and living costs, proof of home ties. Since June 2025 F/M/J applicants from Uzbekistan must set social media to public. Visa can be issued up to 365 days before program start; entry up to 30 days before.",
+   "number_min": 350,
+   "number_max": null,
+   "unit": null,
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.utoledo.edu/cisp/international/Nonimmigrantvisa.html",
+    "quote": "Pay the $350 SEVIS Fee at USCIS's I-901 Fee site",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ice.gov/sevis/i901",
+    "quote": "I-901 SEVIS Fee F or M visa applicants (full payment) $350",
+    "language": "en"
+   },
+   {
+    "url": "https://kun.uz/en/news/2025/06/21/us-embassy-tightens-visa-checks-for-students-from-uzbekistan-requires-them-to-make-their-social-media-accounts-public",
+    "quote": "all applicants for nonimmigrant F, M, or J visas are now required to set the privacy settings of their social media accounts to “public”",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinthestates.dhs.gov/students/prepare/students-and-the-form-i-20",
+    "quote": "F-1 and M-1 student visas can be issued up to 365 days in advance of your course of study start date.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "US",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Asosiy rad etish sabablari: 214(b) – konsul talabaning o'qishdan keyin vataniga qaytishiga ishonmasligi (vatan bilan aloqalar zaif); moliyaviy imkoniyatni yetarli isbotlay olmaslik; 221(g) – hujjatlar to'liq emas; 212(a) – sog'liq, jinoyat, xavfsizlik yoki immigratsiya qoidabuzarliklari; ijtimoiy tarmoq ma'lumotlarini ko'rsatmaslik yoki yopiq qoldirish.",
+  "value": {
+   "value_text": "Main refusal grounds: INA 214(b) – officer not convinced of intent to return home (weak home ties); insufficient proof of funds; 221(g) – incomplete application/missing documents; 212(a) – health, criminal, security or immigration violations; failure to disclose/public social media accounts.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "214(b): not convinced applicant will return home after studies",
+    "Insufficient proof of funds for tuition and living expenses",
+    "221(g): incomplete application or missing documentation",
+    "212(a): health, criminal, security or immigration violations",
+    "Not disclosing social media / accounts not set to public (since June 2025)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.adelphi.edu/international-services/travel-visas/visa-denials/",
+    "quote": "Section 214(b): The officer was not convinced that you intend to return to your home country after completing your studies (nonimmigrant intent).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.adelphi.edu/international-services/travel-visas/visa-denials/",
+    "quote": "Section 221(g): Your application is incomplete or requires additional documentation to establish eligibility.",
+    "language": "en"
+   },
+   {
+    "url": "https://kun.uz/en/news/2025/06/21/us-embassy-tightens-visa-checks-for-students-from-uzbekistan-requires-them-to-make-their-social-media-accounts-public",
+    "quote": "Failure to include social media details may result in the denial of the visa and even future ineligibility to apply.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.utoledo.edu/cisp/international/Nonimmigrantvisa.html",
+    "quote": "Financial evidence that shows you have sufficient funds to cover tuition and living",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "US",
+  "attribute": "language_requirements",
+  "value_uz": "Ingliz tili: odatda IELTS 6.0–6.5 (bakalavr), TOEFL iBT 61–80 (21-yanvar 2026-yildan yangi 1–6 shkala bo'yicha 3.5–4.5), Duolingo 95–110; ba'zi universitetlar SAT/ACT ingliz bo'limini ham qabul qiladi. Talablar universitetga qarab farq qiladi.",
+  "value": {
+   "value_text": "English proficiency: typically IELTS 6.0–6.5 (undergraduate), TOEFL iBT ~61–80 (new 1–6 scale from 21 Jan 2026: ~3.5–4.5), Duolingo ~95–110; some accept SAT/ACT English scores. Varies by university.",
+   "number_min": 6.0,
+   "number_max": 6.5,
+   "unit": "IELTS band",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mtu.edu/admissions/apply/international/english/",
+    "quote": "International English Language Testing System (IELTS) : minimum 6.5 overall band score",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.web.baylor.edu/english-proficiency-documentation",
+    "quote": "For exams taken before January 21, 2026: We require a minimum TOEFL iBT score of 80. For exams taken on or after January 21, 2026: We require a minimum TOEFL iBT score of 4.0 .",
+    "language": "en"
+   },
+   {
+    "url": "https://sjsu.edu/admissions/international-freshman/admission-requirements/english-proficiency.php",
+    "quote": "IELTS: Undergraduate, except Engineering 6.0 IELTS: Engineering 6.5",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "US",
+  "attribute": "hidden_costs",
+  "value_uz": "Majburiy qo'shimcha xarajatlar: I-901 SEVIS to'lovi 350 USD; viza ariza to'lovi; talabalar tibbiy sug'urtasi yiliga ~1 100–3 700 USD (ko'p universitetlarda majburiy); universitet yig'imlari (student services, texnologiya va h.k.) yiliga ~1 500–3 500 USD; OPT uchun I-765 ariza to'lovi; kitob va o'quv qurollari yiliga ~750–1 300 USD.",
+  "value": {
+   "value_text": "Mandatory extras: I-901 SEVIS fee $350; visa application fee; student health insurance ~$1,100–3,700/year (required by most universities); university fees ~$1,500–3,500/year; I-765 filing fee for OPT; books ~$750–1,300/year.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "I-901 SEVIS fee: $350",
+    "Visa application (MRV) fee",
+    "Student health insurance: ~$1,100–3,700/year",
+    "University/student services fees: ~$1,500–3,500/year",
+    "Form I-765 filing fee for OPT/STEM OPT",
+    "Books and supplies: ~$750–1,300/year"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ice.gov/sevis/i901",
+    "quote": "I-901 SEVIS Fee F or M visa applicants (full payment) $350",
+    "language": "en"
+   },
+   {
+    "url": "https://www.bu.edu/isso/undergraduate-estimate-of-expenses/",
+    "quote": "University Fees 1 $1,577 Health Insurance 2 $3,715",
+    "language": "en"
+   },
+   {
+    "url": "https://www.pdx.edu/undergraduate-admissions/international/financial-documentation",
+    "quote": "Students are required to pay $1,189 for health insurance in fall, winter and spring when registered for one or more credits.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ice.gov/sevis/practical-training",
+    "quote": "you must mail a completed Form I-765, “Application for Employment Authorization,” to U.S. Citizenship and Immigration Services (USCIS) and pay a filing fee.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "US",
+  "attribute": "healthcare_students",
+  "value_uz": "AQShda bepul davlat tibbiyoti yo'q; xalqaro talabalar universitet talabalar sug'urta rejasidan foydalanadi (ko'p universitetlarda majburiy, yiliga ~1 100–3 700 USD). J-1 talabalar uchun qonuniy minimum: har bir kasallik/baxtsiz hodisa uchun kamida 100 000 USD, repatriatsiya 25 000 USD.",
+  "value": {
+   "value_text": "No free public healthcare for students; international students use university student health insurance plans (mandatory at most universities, ~$1,100–3,700/year). J-1 regulation requires min. $100,000 medical coverage per accident/illness and $25,000 repatriation.",
+   "number_min": 1100,
+   "number_max": 3700,
+   "unit": "per year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bu.edu/isso/undergraduate-estimate-of-expenses/",
+    "quote": "Health insurance is required for all international students.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.pdx.edu/undergraduate-admissions/international/financial-documentation",
+    "quote": "Health insurance is required for international students in the state of Oregon.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-J/part-62/subpart-A/section-62.14",
+    "quote": "Medical benefits of at least $100,000 per accident or illness",
+    "language": "en"
+   },
+   {
+    "url": "https://www.law.cornell.edu/cfr/text/22/62.14",
+    "quote": "Sponsors must require that all exchange visitors have insurance in effect that covers the exchange visitors for sickness or accidents",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "US",
+  "attribute": "graduate_job_market",
+  "value_uz": "BLS prognozi (2025–2035): eng ko'p yangi ish o'rinlari sog'liqni saqlash va ijtimoiy yordam sohasida (+2,2 mln), kommunal xizmatlar eng tez o'sadi (AI uchun elektr energiyasi talabi). Dasturchilar soni 10% o'sadi, median maosh 135 980 USD (2025). Kompyuter fanlari magistrlari uchun o'rtacha boshlang'ich maosh ~94 212 USD (2026 bitiruvchilari). Ish uchun ingliz tili shart; OPT/H-1B homiyligi kerak.",
+  "value": {
+   "value_text": "BLS 2025–35: healthcare & social assistance adds most jobs (+2.2M); utilities fastest-growing (AI power demand). Software developers +10%, median wage $135,980 (May 2025). Computer science master's grads projected average starting salary $94,212 (Class of 2026). English required; OPT/H-1B sponsorship needed.",
+   "number_min": 94212,
+   "number_max": 135980,
+   "unit": "per year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bls.gov/news.release/ecopro.nr0.htm",
+    "quote": "The private healthcare and social assistance (+9.5 percent) major industry sector is projected",
+    "language": "en"
+   },
+   {
+    "url": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm",
+    "quote": "The median annual wage for software developers was $135,980 in May 2025.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.naceweb.org/job-market/compensation/",
+    "quote": "With a projected overall average salary of $94,212, computer sciences graduates are expected to be the top earners among Class of 2026 master’s degree grads.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "US",
+  "attribute": "top_universities_by_field",
+  "value_uz": "Ilmiy-tadqiqot xarajatlari bo'yicha (NSF HERD, 2024-moliya yili): umumiy – Johns Hopkins, Pennsylvania, UC San Francisco, Michigan, Wisconsin-Madison, UCLA, UC San Diego, Stanford; muhandislik – Johns Hopkins, Georgia Tech, Texas A&M, Penn State, UT Austin, MIT, Purdue, Michigan, Illinois Urbana-Champaign; ijtimoiy-gumanitar (non-S&E) – Arizona State, Pennsylvania.",
+  "value": {
+   "value_text": "By R&D expenditure (NSF HERD FY2024): overall – Johns Hopkins, U Penn, UC San Francisco, U Michigan, UW-Madison, UCLA, UC San Diego, Stanford; engineering – Johns Hopkins, Georgia Tech, Texas A&M, Penn State, UT Austin, MIT, Purdue, U Michigan, UIUC; non-S&E fields – Arizona State, U Penn.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Overall R&D: Johns Hopkins, U Pennsylvania, UC San Francisco, U Michigan, UW-Madison, UCLA, UC San Diego, Stanford",
+    "Engineering: Johns Hopkins, Georgia Tech, Texas A&M, Penn State, UT Austin, MIT, Purdue, U Michigan, UIUC",
+    "Non-S&E (business, education, humanities, law): Arizona State, U Pennsylvania"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsf26305/assets/universities-report-8-1-growth-in-r-d-expenditures-in-fy-2024-reaching-over-117-billion/tables/nsf26305-tab004.pdf",
+    "quote": "Johns Hopkins U.a 1 3,420 3,802 4,129 8.6",
+    "language": "en"
+   },
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsf26304/assets/data-tables/tables/nsf26304-tab022.pdf",
+    "quote": "Georgia Institute of Technology 2 935,632 1,061,402 1,134,820",
+    "language": "en"
+   },
+   {
+    "url": "https://ncses.nsf.gov/pubs/nsf26304/assets/data-tables/tables/nsf26304-tab023.pdf",
+    "quote": "Arizona State U. 1 128,398 163,241 195,560",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "US",
+  "attribute": "country_scholarships",
+  "value_uz": "Fulbright Foreign Student Program – AQSh hukumatining magistratura/tadqiqot uchun grant dasturi (160+ mamlakat, har yili ~4 000 talaba); O'zbekistonda AQSh elchixonasi orqali topshiriladi (foreign.fulbrightonline.org). Hubert H. Humphrey Fellowship – tajribali mutaxassislar uchun Fulbright almashinuv dasturi (humphreyfellowship.org).",
+  "value": {
+   "value_text": "Fulbright Foreign Student Program – US government grants for graduate study/research (160+ countries, ~4,000 grantees/year), applied for via the US Embassy in the home country (foreign.fulbrightonline.org). Hubert H. Humphrey Fellowship – Fulbright exchange for mid-career professionals (humphreyfellowship.org).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Fulbright Foreign Student Program – https://foreign.fulbrightonline.org",
+    "Hubert H. Humphrey Fellowship Program – https://www.humphreyfellowship.org"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://foreign.fulbrightonline.org/about/foreign-student-program",
+    "quote": "The Fulbright Foreign Student Program enables graduate students, young professionals and artists from abroad to study and conduct research in the United States.",
+    "language": "en"
+   },
+   {
+    "url": "https://foreign.fulbrightonline.org/about/foreign-student-program",
+    "quote": "Approximately 4,000 foreign students receive Fulbright scholarships each year.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.humphreyfellowship.org/program-overview/",
+    "quote": "The Humphrey Fellowship Program , a Fulbright Exchange,",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "US",
+  "attribute": "uzbek_community",
+  "value_uz": "2024/25 o'quv yilida AQShda 1 310 nafar o'zbekistonlik talaba o'qigan (2023/24 da 1 219; Open Doors). Ko'pchiligi Florida, Arizona, Nyu-York, Pensilvaniya, Ogayo shtatlarida. O'zbekiston elchixonasi – Vashington (1746 Massachusetts Ave NW), Bosh konsullik – Nyu-York; Chikago, San-Fransisko va Vashington shtatida yangi konsulliklar ochilmoqda. AQShda o'zbek muhojirlarining uchinchi avlodi yashamoqda.",
+  "value": {
+   "value_text": "1,310 Uzbek students in the US in 2024/25 (1,219 in 2023/24; Open Doors); top states Florida, Arizona, New York, Pennsylvania, Ohio. Embassy of Uzbekistan in Washington DC, Consulate General in New York; new consulates planned in Chicago, San Francisco and Washington state. Third generation of Uzbek migrants in the US.",
+   "number_min": 1310,
+   "number_max": 1310,
+   "unit": "students",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://opendoorsdata.org/wp-content/uploads/2026/01/OD_Uzbekistan_Fact-Sheet-2025.pdf",
+    "quote": "2024/25 1,310 N u ll",
+    "language": "en"
+   },
+   {
+    "url": "https://kun.uz/en/news/2024/11/21/number-of-uzbek-students-in-us-higher-education-hits-new-high",
+    "quote": "The number of Uzbek students pursuing higher education in the United States increased by 11.9% in the 2023-2024 academic year, reaching 1,219",
+    "language": "en"
+   },
+   {
+    "url": "https://kun.uz/news/2026/01/20/ozbekiston-aqshda-uchta-yangi-konsullik-ochadi-elchi",
+    "quote": "Vaşingtonda elçixonamiz va Nyu-Yorkda boş konsulligimiz faoliyat yuritib keldi",
+    "language": "uz"
+   },
+   {
+    "url": "https://gov.uz/oz/mfa/sections/view/54975",
+    "quote": "Nyu-York shahridagi Bosh konsulxonaning konsullik okrugiga",
+    "language": "uz"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "US",
+  "attribute": "safety",
+  "value_uz": "AQShda jinoyatchilik 2024-yilda kamaydi: zo'ravonlik jinoyatlari 4,5% ga, mulkiy jinoyatlar 8% ga, qotilliklar ~15% ga kamaydi (FBI). Kampuslarda 24/7 universitet politsiyasi ishlaydi. Xalqaro talabalarga asosiy xavf – firibgarlik (soxta ish takliflari, telefon/email firibgarligi); xavfsizlik shahar va hududga qarab keskin farq qiladi.",
+  "value": {
+   "value_text": "Crime fell in 2024: violent crime −4.5%, property crime −8%, murders ~−15% (FBI). Universities have 24/7 campus police. Key risk for international students: scams (fake job offers, fraudulent calls/emails); safety varies strongly by city/neighbourhood.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.pbs.org/newshour/nation/murders-dropped-nearly-15-last-year-fbi-data-shows",
+    "quote": "Violent crime in the United States fell 4.5% last year, according to a new FBI report, which also shows an 8% drop in property crime from the year before.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.buffalo.edu/international-student-services/life-in-buffalo/scams.html",
+    "quote": "UB students are being targeted by fake job offer scams, putting them in financial and legal risk.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.buffalo.edu/international-student-services/life-in-buffalo/safety.html",
+    "quote": "UB’s University Police department patrols our campus 24 hours a day",
+    "language": "en"
+   }
+  ]
+ }
+]

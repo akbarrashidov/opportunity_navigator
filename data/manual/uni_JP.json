@@ -1,0 +1,2305 @@
+[
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "The University of Tokyo",
+  "name_uz": "Tokio universiteti",
+  "city": "Tokyo",
+  "website": "https://www.u-tokyo.ac.jp/en/",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://www.u-tokyo.ac.jp/en/prospective-students/ (bakalavr ingliz tilida — UTokyo College of Design: https://design.adm.u-tokyo.ac.jp/).",
+  "value": {
+   "value_text": "https://www.u-tokyo.ac.jp/en/prospective-students/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://design.adm.u-tokyo.ac.jp/?p=177",
+    "quote": "Overview of the UTokyo College of Design (Scheduled to Launch in September 2027) Admissions for 2027 Enrollment",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "The University of Tokyo",
+  "name_uz": "Tokio universiteti",
+  "city": "Tokyo",
+  "website": "https://www.u-tokyo.ac.jp/en/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr: yiliga 642 960 iyen (2025-yildan), magistratura/doktorantura: 535 800 iyen, huquq maktabi: 804 000 iyen; kirish to'lovi 282 000 iyen (bir martalik).",
+  "value": {
+   "value_text": "Undergraduate ¥642,960/yr; graduate ¥535,800/yr; admission fee ¥282,000",
+   "number_min": 535800,
+   "number_max": 642960,
+   "unit": "JPY/year",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.u-tokyo.ac.jp/en/prospective-students/tuition_fees.html",
+    "quote": "Admission fee ¥282,000 ¥282,000 ¥282,000 Tuition fee (annual) ¥642,960 ¥535,800 ¥520,800 ¥804,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "The University of Tokyo",
+  "name_uz": "Tokio universiteti",
+  "city": "Tokyo",
+  "website": "https://www.u-tokyo.ac.jp/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tilidagi bakalavr (College of Design, 2027-yil sentyabr): 12 yillik ta'lim, Route B — IB/A-Level/SAT kabi standart test natijalari, ingliz tili sertifikati (TOEFL iBT 80+ yoki IELTS), hujjatlar ko'rigi va onlayn suhbat. Magistratura/PhD: har bir aspirantura maktabining talablariga ko'ra.",
+  "value": {
+   "value_text": "12 years of schooling; standardized test (IB/A-Level/SAT) for Route B; English test (TOEFL iBT >80 / IELTS); documents + online interview",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://design.adm.u-tokyo.ac.jp/?p=177",
+    "quote": "Complete one of the standardized tests designated by the University of Tokyo and submit results by the end of the application period.",
+    "language": "en"
+   },
+   {
+    "url": "https://design.adm.u-tokyo.ac.jp/?p=177",
+    "quote": "Applicants must submit the result of one of the English proficiency tests designated by the University of Tokyo by the end of the application period.",
+    "language": "en"
+   },
+   {
+    "url": "https://design.adm.u-tokyo.ac.jp/?p=177",
+    "quote": "Route B: Online interview (conducted in English)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "The University of Tokyo",
+  "name_uz": "Tokio universiteti",
+  "city": "Tokyo",
+  "website": "https://www.u-tokyo.ac.jp/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "UTokyo College of Design (sentyabr 2027 qabuli): ariza 2026-yil 15-oktyabrdan 5-noyabrgacha (17:00 JST); video topshiriq 13–16-noyabr 2026. Aspirantura dasturlari muddatlari har bir fakultetda alohida (odatda dekabr–fevral).",
+  "value": {
+   "value_text": "College of Design: 15 Oct – 5 Nov 2026 (Sept 2027 entry)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-05",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://design.adm.u-tokyo.ac.jp/?p=177",
+    "quote": "From October 15 at 9:00 AM to November 5 at 5:00 PM, 2026 (JST)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "The University of Tokyo",
+  "name_uz": "Tokio universiteti",
+  "city": "Tokyo",
+  "website": "https://www.u-tokyo.ac.jp/en/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: UTokyo College of Design (bakalavr, 2027-yildan, 100 o'rin — 50 xalqaro), ko'plab ingliz tilidagi magistratura va PhD dasturlari (GSP, IST va b.). Yapon tilida barcha fakultetlar.",
+  "value": {
+   "value_text": "English-taught: College of Design (BA, from 2027), many English graduate programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "UTokyo College of Design (English)",
+    "Graduate Program on Global Society (English)",
+    "English-taught graduate programmes"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://design.adm.u-tokyo.ac.jp/?p=177",
+    "quote": "100 Students (Route A: 50 students, Route B: 50 students)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Kyoto University",
+  "name_uz": "Kioto universiteti",
+  "city": "Kyoto",
+  "website": "https://www.kyoto-u.ac.jp/en",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro bakalavriat (Kyoto iUP): https://www.iup.kyoto-u.ac.jp/apply",
+  "value": {
+   "value_text": "https://www.iup.kyoto-u.ac.jp/apply",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.iup.kyoto-u.ac.jp/apply",
+    "quote": "Applications must be submitted through the Online Application System",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Kyoto University",
+  "name_uz": "Kioto universiteti",
+  "city": "Kyoto",
+  "website": "https://www.kyoto-u.ac.jp/en",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr va magistratura/PhD: yiliga 535 800 iyen (yarim yilga 267 900), huquq maktabi 804 000 iyen; kirish to'lovi 282 000 iyen; imtihon to'lovi 17 000 (bakalavr) / 30 000 (aspirantura) iyen.",
+  "value": {
+   "value_text": "¥535,800/yr (undergrad & grad), admission ¥282,000",
+   "number_min": 535800,
+   "number_max": 535800,
+   "unit": "JPY/year",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kyoto-u.ac.jp/en/current/how-to/tuition/tuition-and-fees",
+    "quote": "Undergraduate students 535,800 267,900 282,000 17,000 Graduate students 535,800 267,900 282,000 30,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Kyoto University",
+  "name_uz": "Kioto universiteti",
+  "city": "Kyoto",
+  "website": "https://www.kyoto-u.ac.jp/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Kyoto iUP: 12 yillik ta'lim, standart test natijalari, ingliz tili (TOEFL/IELTS; minimal ball yo'q, muvaffaqiyatli nomzodlarda odatda TOEFL iBT 90 / IELTS 6.5), insho, tavsiyanoma; hujjatlar ko'rigi va onlayn suhbat (ingliz tilida). Yapon tili talab qilinmaydi (6 oylik tayyorlov kursi).",
+  "value": {
+   "value_text": "Documents (transcripts, test scores, essay, evaluation), TOEFL/IELTS (typical 90/6.5), online interview",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.iup.kyoto-u.ac.jp/faq/english-language-proficiency",
+    "quote": "There are no minimum score requirements for English proficiency tests. Applicants are expected to have adequate English proficiency.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.iup.kyoto-u.ac.jp/faq/english-language-proficiency",
+    "quote": "TOEFL iBT: 90 IELTS Academic: 6.5",
+    "language": "en"
+   },
+   {
+    "url": "https://www.iup.kyoto-u.ac.jp/faq/selection",
+    "quote": "The interview will be held online.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Kyoto University",
+  "name_uz": "Kioto universiteti",
+  "city": "Kyoto",
+  "website": "https://www.kyoto-u.ac.jp/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Kyoto iUP (2027-yil oktyabr qabuli): onlayn ariza 2026-yil 2-noyabr – 3-dekabr (17:00 JST). Har yili noyabr–dekabr.",
+  "value": {
+   "value_text": "Kyoto iUP: 2 Nov – 3 Dec 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-03",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.iup.kyoto-u.ac.jp/apply",
+    "quote": "The system will be available from November 2 until December 3, 2026 (5 p.m. Japan Standard Time )",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Kyoto University",
+  "name_uz": "Kioto universiteti",
+  "city": "Kyoto",
+  "website": "https://www.kyoto-u.ac.jp/en",
+  "attribute": "university_scholarships",
+  "value_uz": "Kyoto iUP stipendiyasi: kirish to'lovidan to'liq ozod, 4,5 yil davomida o'qish to'lovidan to'liq yoki qisman ozod, tayyorlov kursida oyiga 120 000 iyengacha nafaqa.",
+  "value": {
+   "value_text": "Kyoto iUP scholarship: full admission fee waiver, full/partial tuition waiver, up to ¥120,000/month in prep course",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Kyoto iUP Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.iup.kyoto-u.ac.jp/faq/financial-support",
+    "quote": "Scholarships that include full admission fee waivers and full or partial tuition fee waivers for four-and-a-half years are available for all Kyoto iUP students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "The University of Osaka",
+  "name_uz": "Osaka universiteti",
+  "city": "Suita",
+  "website": "https://www.osaka-u.ac.jp/en",
+  "attribute": "official_website",
+  "value_uz": "Ingliz tilidagi bakalavr (IUPS — fan): https://www.sci.osaka-u.ac.jp/en/iups/",
+  "value": {
+   "value_text": "https://www.sci.osaka-u.ac.jp/en/iups/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sci.osaka-u.ac.jp/en/iups/pdf/Application-Guidelines-for-the-Special%20Entrance-Examination-for-the-IUPS_April-2027-Enrollment.pdf",
+    "quote": "Application Period: December 1(Mon.), 2025 – January 9 (Fri.), 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "The University of Osaka",
+  "name_uz": "Osaka universiteti",
+  "city": "Suita",
+  "website": "https://www.osaka-u.ac.jp/en",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr va aspirantura: yiliga 535 800 iyen; huquq aspiranturasi 804 000 iyen; kirish to'lovi 282 000 iyen.",
+  "value": {
+   "value_text": "¥535,800/yr; enrollment fee ¥282,000",
+   "number_min": 535800,
+   "number_max": 535800,
+   "unit": "JPY/year",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.osaka-u.ac.jp/en/campus/tuition/tuition.html",
+    "quote": "Undergraduate Student ¥535,800 ¥267,900 ¥282,000 ¥17,000 Graduate Student ¥535,800 ¥267,900 ¥282,000 ¥30,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.osaka-u.ac.jp/en/international/inbound/Scholarships/tokutai",
+    "quote": "Annual amount of tuition: 535,800 JPY (as of FY2025)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "The University of Osaka",
+  "name_uz": "Osaka universiteti",
+  "city": "Suita",
+  "website": "https://www.osaka-u.ac.jp/en",
+  "attribute": "admission_requirements",
+  "value_uz": "IUPS (ingliz tilida fan bakalavriati): 12 yillik ta'lim, TOEFL iBT kamida 85 yoki IELTS Academic kamida 6.5, hujjatlar (ariza, attestat, standart test natijalari).",
+  "value": {
+   "value_text": "TOEFL iBT 85+ or IELTS 6.5+, eligibility documents",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sci.osaka-u.ac.jp/en/iups/pdf/Application-Guidelines-for-the-Special%20Entrance-Examination-for-the-IUPS_April-2027-Enrollment.pdf",
+    "quote": "TOEFL iBT, TOEFL iBT Home Edition, TOEFL ITP Plus for China A minimum score of 85 is required.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sci.osaka-u.ac.jp/en/iups/pdf/Application-Guidelines-for-the-Special%20Entrance-Examination-for-the-IUPS_April-2027-Enrollment.pdf",
+    "quote": "IELTS Academic Module, IELTS Indicator A minimum score of 6.5 is required.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "The University of Osaka",
+  "name_uz": "Osaka universiteti",
+  "city": "Suita",
+  "website": "https://www.osaka-u.ac.jp/en",
+  "attribute": "application_deadlines",
+  "value_uz": "IUPS (2027-yil aprel qabuli): ariza 2025-yil 1-dekabr – 2026-yil 9-yanvar. Keyingi (2028) qabul odatda dekabr–yanvarda.",
+  "value": {
+   "value_text": "IUPS: 1 Dec 2025 – 9 Jan 2026 (April 2027 entry)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-01-09",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sci.osaka-u.ac.jp/en/iups/pdf/Application-Guidelines-for-the-Special%20Entrance-Examination-for-the-IUPS_April-2027-Enrollment.pdf",
+    "quote": "Application Period: December 1(Mon.), 2025 – January 9 (Fri.), 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "The University of Osaka",
+  "name_uz": "Osaka universiteti",
+  "city": "Suita",
+  "website": "https://www.osaka-u.ac.jp/en",
+  "attribute": "university_scholarships",
+  "value_uz": "International Honors Students: aspirantura kirish imtihonida a'lo natija ko'rsatgan o'z hisobidan o'quvchi xorijliklar uchun o'qish to'lovidan to'liq ozod qilish.",
+  "value": {
+   "value_text": "Tuition Fee Exemption for International Honors Students (full tuition, graduate)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Tuition Fee Exemption for International Honors Students"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.osaka-u.ac.jp/en/international/inbound/Scholarships/tokutai",
+    "quote": "Full tuition exemption * Annual amount of tuition: 535,800 JPY (as of FY2025)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Tohoku University",
+  "name_uz": "Tohoku universiteti",
+  "city": "Sendai",
+  "website": "https://www.tohoku.ac.jp/en/",
+  "attribute": "official_website",
+  "value_uz": "Ingliz tilidagi bakalavr (FGL): https://www.insc.tohoku.ac.jp/english/?p=72467",
+  "value": {
+   "value_text": "https://www.insc.tohoku.ac.jp/english/?p=72467",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.insc.tohoku.ac.jp/english/?p=72467",
+    "quote": "Official English Test Score TOEFL iBT®(including Home Edition): 79+, or IELTS™ Academic 6.0+",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Tohoku University",
+  "name_uz": "Tohoku universiteti",
+  "city": "Sendai",
+  "website": "https://www.tohoku.ac.jp/en/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr va aspirantura: yiliga 535 800 iyen; kirish to'lovi 282 000 iyen; ariza to'lovi 17 000 / 30 000 iyen.",
+  "value": {
+   "value_text": "¥535,800/yr; admission fee ¥282,000",
+   "number_min": 535800,
+   "number_max": 535800,
+   "unit": "JPY/year",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tohoku.ac.jp/en/admissions/tuition_fees.html",
+    "quote": "Undergraduate 17,000 yen 282,000 yen 535,800 yen (per year) Graduate 30,000 yen 282,000 yen 535,800 yen (per year)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.insc.tohoku.ac.jp/english/?p=72467",
+    "quote": "Entrance Fee (Admission Fee) JPY 282,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Tohoku University",
+  "name_uz": "Tohoku universiteti",
+  "city": "Sendai",
+  "website": "https://www.tohoku.ac.jp/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "FGL (ingliz tilidagi bakalavr): A-Level, IB, ACT, AP yoki EJU kabi standart test natijalari; TOEFL iBT 79+ yoki IELTS Academic 6.0+.",
+  "value": {
+   "value_text": "Standardized test (A-Level/IB/ACT/AP/EJU) + TOEFL iBT 79 / IELTS 6.0",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.insc.tohoku.ac.jp/english/?p=72467",
+    "quote": "Choose from GCE A-Levels, IB, ACT with/without Writing, AP, EJU or other national standardized examinations.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.insc.tohoku.ac.jp/english/?p=72467",
+    "quote": "Official English Test Score TOEFL iBT®(including Home Edition): 79+, or IELTS™ Academic 6.0+",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Tohoku University",
+  "name_uz": "Tohoku universiteti",
+  "city": "Sendai",
+  "website": "https://www.tohoku.ac.jp/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "FGL (2026-yil oktyabr qabuli): ariza 2026-yil 6–15-yanvar. 2027-yildan FGL o'rniga \"Gateway College\" ochilmoqda — yangi muddatlarni rasmiy saytdan tekshiring.",
+  "value": {
+   "value_text": "FGL Oct 2026 intake: 6–15 Jan 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.insc.tohoku.ac.jp/english/wp-content/uploads/2025/05/FGL-Application-Guide_20260501-1.pdf",
+    "quote": "Application Submission Period Noon (JST) 2026.1.6 (Tue.) to Noon (JST) 1.15 (Thu.)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Nagoya University",
+  "name_uz": "Nagoya universiteti",
+  "city": "Nagoya",
+  "website": "https://en.nagoya-u.ac.jp/",
+  "attribute": "official_website",
+  "value_uz": "G30 xalqaro dasturlar qabuli: https://admissions.g30.nagoya-u.ac.jp/",
+  "value": {
+   "value_text": "https://admissions.g30.nagoya-u.ac.jp/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.g30.nagoya-u.ac.jp/upload/2027_admission_requirements_en.pdf",
+    "quote": "Nagoya University invites students (foreign nationals, Japanese nationals, and permanent residents of Japan) to apply for its Global 30 International Programs",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Nagoya University",
+  "name_uz": "Nagoya universiteti",
+  "city": "Nagoya",
+  "website": "https://en.nagoya-u.ac.jp/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr va aspirantura: semestriga 267 900 iyen (yiliga 535 800 iyen); huquq maktabi semestriga 402 000 iyen.",
+  "value": {
+   "value_text": "¥267,900/semester (¥535,800/yr)",
+   "number_min": 535800,
+   "number_max": 535800,
+   "unit": "JPY/year",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.nagoya-u.ac.jp/admissions/financial/tuition/",
+    "quote": "Undergraduate students ¥267,900 per semester Graduate students ¥267,900 per semester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Nagoya University",
+  "name_uz": "Nagoya universiteti",
+  "city": "Nagoya",
+  "website": "https://en.nagoya-u.ac.jp/",
+  "attribute": "admission_requirements",
+  "value_uz": "G30 (ingliz tilidagi bakalavr, 2027-yil oktyabr): 30-sentyabr 2027 gacha 12 yillik ta'limni tugatish, standart test natijalari, ingliz tili sertifikati (2024-yil dekabridan keyin topshirilgan), tavsiyanoma; hujjatlar ko'rigi va suhbat.",
+  "value": {
+   "value_text": "12-year education, standardized exam scores, English test, reference letter, interview",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.g30.nagoya-u.ac.jp/upload/2027_admission_requirements_en.pdf",
+    "quote": "The applicant has completed, or is expected to complete, a 12-year curriculum by September 30, 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.g30.nagoya-u.ac.jp/upload/2027_admission_requirements_en.pdf",
+    "quote": "The submitted English Proficiency Test was taken in December 2024 or later.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Nagoya University",
+  "name_uz": "Nagoya universiteti",
+  "city": "Nagoya",
+  "website": "https://en.nagoya-u.ac.jp/",
+  "attribute": "application_deadlines",
+  "value_uz": "G30 bakalavr (2027-yil oktyabr): 1-tur — 2026-yil 19-noyabr (12:00 JST); 2-tur — 2027-yil 21-yanvar (ayrim dasturlar).",
+  "value": {
+   "value_text": "1st round 19 Nov 2026; 2nd round 21 Jan 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-19",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.g30.nagoya-u.ac.jp/upload/2027_admission_requirements_en.pdf",
+    "quote": "First Round Deadline: November 19 (12:00 noon JST), 2026) (Second Round Deadline: January 21 (12:00 noon JST), 2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Nagoya University",
+  "name_uz": "Nagoya universiteti",
+  "city": "Nagoya",
+  "website": "https://en.nagoya-u.ac.jp/",
+  "attribute": "programs",
+  "value_uz": "G30: 10 ta bakalavr va 19 ta magistratura/PhD dasturi to'liq ingliz tilida (avtomobilsozlik, fizika, kimyo, biologiya, iqtisod, huquq, xalqaro ijtimoiy fanlar va b.).",
+  "value": {
+   "value_text": "G30 English-taught undergraduate and graduate programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "G30 International Programs (English)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.g30.nagoya-u.ac.jp/upload/2027_admission_requirements_en.pdf",
+    "quote": "full degree undergraduate programs with English as a medium of instruction",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Waseda University",
+  "name_uz": "Vaseda universiteti",
+  "city": "Tokyo",
+  "website": "https://www.waseda.jp/top/en/",
+  "attribute": "official_website",
+  "value_uz": "Ingliz tilidagi bakalavr dasturlari qabuli: https://www.waseda.jp/inst/admission/en/undergraduate/english/",
+  "value": {
+   "value_text": "https://www.waseda.jp/inst/admission/en/undergraduate/english/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.waseda.jp/inst/admission/en/undergraduate/english/",
+    "quote": "English-based Undergraduate Programs Program Information",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Waseda University",
+  "name_uz": "Vaseda universiteti",
+  "city": "Tokyo",
+  "website": "https://www.waseda.jp/top/en/",
+  "attribute": "tuition",
+  "value_uz": "2027 o'quv yili (ingliz tilidagi bakalavr): xalqaro liberal fanlar maktabi (SILS) — o'qish 1 490 000 iyen/yil + 200 000 iyen ro'yxatga olish (1-yil jami 1 693 000); siyosat va iqtisod — 1 081 000; ijtimoiy fanlar — 1 051 000; fundamental fan va muhandislik — 1 584 000 iyen/yil.",
+  "value": {
+   "value_text": "AY2027: SILS ¥1,490,000/yr tuition + ¥200,000 registration; PSE ¥1,081,000; science & engineering ¥1,584,000",
+   "number_min": 1051000,
+   "number_max": 1584000,
+   "unit": "JPY/year",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.waseda.jp/inst/admission/assets/uploads/2026/08/Waseda_EDP_Tuition_AY2027.pdf",
+    "quote": "School of International Liberal Studies 200,000 1,490,000 3,000 1,693,000 1,690,000 1,690,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.waseda.jp/inst/admission/assets/uploads/2026/08/Waseda_EDP_Tuition_AY2027.pdf",
+    "quote": "School of Political Science and Economics 200,000 1,081,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Waseda University",
+  "name_uz": "Vaseda universiteti",
+  "city": "Tokyo",
+  "website": "https://www.waseda.jp/top/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "SILS sentyabr qabuli (AO): 2027-yil 21-sentyabrgacha 12 yillik ta'limni tugatish; hujjatlar (attestat, SAT/IB/A-Level kabi test natijalari, ingliz tili sertifikati, insho); kerak bo'lsa suhbat. 150 o'rin (barcha millatlar uchun).",
+  "value": {
+   "value_text": "12-year education by 21 Sept 2027; documents, test scores, English proficiency; 150 places (Sept AO)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.waseda.jp/fire/sils/en/applicants/admission/",
+    "quote": "Students who have completed or will complete a 12-year education curriculum by September 21, 2027.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.waseda.jp/fire/sils/en/applicants/admission/",
+    "quote": "Number of Students to be admitted 150 students of all nationalities",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Waseda University",
+  "name_uz": "Vaseda universiteti",
+  "city": "Tokyo",
+  "website": "https://www.waseda.jp/top/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "SILS sentyabr 2027: erta qabul 7–12-yanvar 2027, oddiy qabul 13–28-yanvar 2027 (17:00). SILS aprel (chet eldan) 2027: 19-avgust – 8-sentyabr 2026 (yopilgan).",
+  "value": {
+   "value_text": "SILS Sept 2027: early 7–12 Jan 2027; regular until 28 Jan 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-28",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.waseda.jp/fire/sils/en/applicants/admission/",
+    "quote": "Early Admission: 10:00 AM, January 7 – 11:59 PM, January 12, 2027 Regular Admission: January 13 – 5:00 PM, January 28, 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Waseda University",
+  "name_uz": "Vaseda universiteti",
+  "city": "Tokyo",
+  "website": "https://www.waseda.jp/top/en/",
+  "attribute": "university_scholarships",
+  "value_uz": "Qabul qilinganlarga merit asosidagi oldindan (reserved) stipendiyalar; Vaseda stipendiyalari qaytarilmaydigan grant shaklida.",
+  "value": {
+   "value_text": "Pre-enrollment (reserved) merit scholarships; Waseda-funded grants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Pre-enrollment (reserved) Scholarships"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.waseda.jp/inst/admission/en/undergraduate/english/",
+    "quote": "Waseda University offers pre-enrollment scholarships, which are merit-based, to successful applicants who meet the conditions for the specific scholarships.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Keio University",
+  "name_uz": "Keio universiteti",
+  "city": "Tokyo",
+  "website": "https://www.keio.ac.jp/en/",
+  "attribute": "official_website",
+  "value_uz": "PEARL (iqtisod, ingliz tilida): https://www.keio.ac.jp/en/admissions/undergraduate/pearl/",
+  "value": {
+   "value_text": "https://www.keio.ac.jp/en/admissions/undergraduate/pearl/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.keio.ac.jp/en/admissions/undergraduate/pearl/",
+    "quote": "Application Schedule for September 2027 Entry",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Keio University",
+  "name_uz": "Keio universiteti",
+  "city": "Tokyo",
+  "website": "https://www.keio.ac.jp/en/",
+  "attribute": "tuition",
+  "value_uz": "2027 o'quv yili: iqtisod/huquq/biznes fakultetlari — o'qish 1 040 000 iyen + muassasa to'lovi 240 000 + ro'yxat 70 000 iyen; 1-yil jami ~1 558 350 iyen (kirish to'lovi 200 000 bilan). Fan va texnologiya — o'qish 1 500 000 iyen.",
+  "value": {
+   "value_text": "AY2027 Economics: 1st year total ¥1,558,350 (tuition ¥1,040,000 + facilities ¥240,000 + registration ¥70,000 + admission ¥200,000)",
+   "number_min": 1358250,
+   "number_max": 1558350,
+   "unit": "JPY/year",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.keio.ac.jp/files/205040b020633e222afad11fab1e0b3800a16113863f41a4a6b1886882d5ff5b",
+    "quote": "経済学部 / Faculty of Economics 2027 1 200,000 70,000 1,040,000 240,000 － 5,000 750 2,600 1,558,350",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Keio University",
+  "name_uz": "Keio universiteti",
+  "city": "Tokyo",
+  "website": "https://www.keio.ac.jp/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "PEARL: IB diplomi (yoki bashorat qilingan baholar) yoki SAT, hamda TOEFL iBT yoki IELTS Academic natijasi; faqat hujjatlar asosida (suhbatsiz); ~100 o'rin, 4 yil ingliz tilida.",
+  "value": {
+   "value_text": "IB or SAT + TOEFL iBT/IELTS; document screening only, ~100 places",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.keio.ac.jp/en/admissions/undergraduate/pearl/",
+    "quote": "Based solely on an evaluation of submitted materials. No interview is required.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.keio.ac.jp/en/admissions/undergraduate/pearl/",
+    "quote": "All applicants must submit either (or both) of the following as well: d. TOEFL iBT® scores e. IELTS Academic Module scores",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Keio University",
+  "name_uz": "Keio universiteti",
+  "city": "Tokyo",
+  "website": "https://www.keio.ac.jp/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "PEARL sentyabr 2027: I davr 21-okt – 2-dek 2026; II davr 4-dek 2026 – 27-yan 2027; III davr 24-fev – 7-apr 2027 (15:00 JST).",
+  "value": {
+   "value_text": "PEARL 2027: I until 2 Dec 2026; II until 27 Jan 2027; III until 7 Apr 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-02",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.keio.ac.jp/en/admissions/undergraduate/pearl/",
+    "quote": "I 10:00 a.m. on October 21, 2026 - 3:00 p.m. on December 2, 2026 (JST)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.keio.ac.jp/en/admissions/undergraduate/pearl/",
+    "quote": "II 10:00 a.m. on December 4, 2026 - 3:00 p.m. on January 27, 2027 (JST)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Keio University",
+  "name_uz": "Keio universiteti",
+  "city": "Tokyo",
+  "website": "https://www.keio.ac.jp/en/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: PEARL (iqtisod), GIGA (siyosat boshqaruvi/atrof-muhit), shuningdek ingliz tilidagi magistratura dasturlari; yapon tilida 10 fakultet.",
+  "value": {
+   "value_text": "English-taught: PEARL (Economics) and other English programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "PEARL – Economics (English)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.keio.ac.jp/en/admissions/undergraduate/pearl/",
+    "quote": "Language of Instruction English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Ritsumeikan Asia Pacific University",
+  "name_uz": "Ritsumeikan Osiyo-Tinch okeani universiteti (APU)",
+  "city": "Beppu",
+  "website": "https://en.apu.ac.jp/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar: https://en.apu.ac.jp/home/admissions/",
+  "value": {
+   "value_text": "https://en.apu.ac.jp/home/admissions/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.apu.ac.jp/home/admissions/",
+    "quote": "International: Applicants who do not hold Japanese nationality.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Ritsumeikan Asia Pacific University",
+  "name_uz": "Ritsumeikan Osiyo-Tinch okeani universiteti (APU)",
+  "city": "Beppu",
+  "website": "https://en.apu.ac.jp/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr (2027-yildan): 1-yil 1 455 000 iyen, 2–4-yillar 1 655 000 iyen/yil, kirish to'lovi 200 000 iyen. Magistratura (Osiyo-Tinch okeani tadqiqotlari): semestriga 727 500–827 500 iyen (2 yil jami 3 110 000).",
+  "value": {
+   "value_text": "Undergrad ¥1,455,000 (yr1) – ¥1,655,000/yr; admission ¥200,000",
+   "number_min": 1455000,
+   "number_max": 1655000,
+   "unit": "JPY/year",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.apu.ac.jp/home/life/content9/Tuition_Fees_Enrolled_SinceAY2027_260904_E.pdf",
+    "quote": "Total (1 year) ¥1,455,000 ¥1,655,000 ¥1,655,000 ¥1,655,000",
+    "language": "en"
+   },
+   {
+    "url": "https://en.apu.ac.jp/home/life/content32/",
+    "quote": "total 3,110,000JPY 3,110,000JPY 3,110,000JPY",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Ritsumeikan Asia Pacific University",
+  "name_uz": "Ritsumeikan Osiyo-Tinch okeani universiteti (APU)",
+  "city": "Beppu",
+  "website": "https://en.apu.ac.jp/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz yoki yapon tilida o'qish mumkin. Magistratura/PhD (MEXT UR misolida): GPA kamida 2.30/3.00, IELTS 6.5 yoki ekvivalent; bakalavr — onlayn ariza, hujjatlar va suhbat (ingliz tilida).",
+  "value": {
+   "value_text": "Graduate: GPA ≥2.30/3.00, IELTS 6.5 (MEXT UR track)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://talimxabarlari.uz/54045/",
+    "quote": "O‘rtacha o‘zlashtirish ko‘rsatkichi (GPA) 3.00 tizimda kamida 2.30 bo‘lishi kerak",
+    "language": "uz"
+   },
+   {
+    "url": "https://talimxabarlari.uz/54045/",
+    "quote": "kamida IELTS 6.5 yoki unga tenglashtirilgan natija",
+    "language": "uz"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Ritsumeikan Asia Pacific University",
+  "name_uz": "Ritsumeikan Osiyo-Tinch okeani universiteti (APU)",
+  "city": "Beppu",
+  "website": "https://en.apu.ac.jp/",
+  "attribute": "application_deadlines",
+  "value_uz": "APU yiliga bir necha qabul bosqichiga ega (aprel va sentyabr qabuli; ariza muddatlari oktyabrdan martgacha). Magistratura + MEXT stipendiyasi uchun: 2026-yil qabuli — 2025-yil 12-noyabrgacha.",
+  "value": {
+   "value_text": "Multiple rounds; graduate MEXT track: 12 Nov 2025 for 2026 entry",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2025-11-12",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://talimxabarlari.uz/54045/",
+    "quote": "2026-yilda o‘qishni boshlash uchun ariza 2025-yil 12-noyabrgacha topshirilishi kerak",
+    "language": "uz"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Ritsumeikan Asia Pacific University",
+  "name_uz": "Ritsumeikan Osiyo-Tinch okeani universiteti (APU)",
+  "city": "Beppu",
+  "website": "https://en.apu.ac.jp/",
+  "attribute": "university_scholarships",
+  "value_uz": "APU Tuition Reduction Scholarship (xalqaro bakalavrlar): o'qish to'lovining 100%, 80%, 65%, 50% yoki 30% qismini qoplaydi; qabulgacha tanlanadi. MEXT (universitet tavsiyasi) — magistratura/PhD uchun.",
+  "value": {
+   "value_text": "APU Tuition Reduction Scholarship 30–100%; MEXT university recommendation",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "APU Tuition Reduction Scholarship (30–100%)",
+    "MEXT Scholarship (University Recommendation)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.apu.ac.jp/studentsupport/scholarship_tuition/international/exemption_Undergraduate/",
+    "quote": "Type Tuition Reduction of 100%,・80%,・65%,・50% or・30%",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Kyushu University",
+  "name_uz": "Kyushu universiteti",
+  "city": "Fukuoka",
+  "website": "https://www.kyushu-u.ac.jp/en/",
+  "attribute": "official_website",
+  "value_uz": "Ingliz tilidagi bakalavr qabuli: https://www.kyushu-u.ac.jp/en/admission/faculty/foreign/foreign10/",
+  "value": {
+   "value_text": "https://www.kyushu-u.ac.jp/en/admission/faculty/foreign/foreign10/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kyushu-u.ac.jp/en/admission/faculty/foreign/foreign10/",
+    "quote": "This online application system will only be available during the application period.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Kyushu University",
+  "name_uz": "Kyushu universiteti",
+  "city": "Fukuoka",
+  "website": "https://www.kyushu-u.ac.jp/en/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr va aspirantura: yiliga 535 800 iyen (semestriga 267 900), kirish to'lovi 282 000 iyen (bir martalik), imtihon to'lovi 17 000 (bakalavr) / 30 000 (aspirantura) iyen.",
+  "value": {
+   "value_text": "¥535,800/yr; admission fee ¥282,000",
+   "number_min": 535800,
+   "number_max": 535800,
+   "unit": "JPY/year",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kyushu-u.ac.jp/en/admission/fees/expenses",
+    "quote": "School / Graduate school 267,900 Yen 535,800 Yen",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kyushu-u.ac.jp/en/admission/fees/expenses",
+    "quote": "School 282,000 Yen Graduate school 282,000 Yen",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Kyushu University",
+  "name_uz": "Kyushu universiteti",
+  "city": "Fukuoka",
+  "website": "https://www.kyushu-u.ac.jp/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Muhandislik xalqaro bakalavr dasturi (2027-yil oktyabr): standart test natijasi (majburiy), TOEFL iBT kamida 80 (yangi shkala bo'yicha 4.0) yoki ekvivalent, hujjatlar pochta orqali; 2 bosqichli tanlov.",
+  "value": {
+   "value_text": "Standardized test score required; TOEFL iBT ≥80 (4.0 new scale)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kyushu-u.ac.jp/f/66827/ENG_2027_Application%20Instruction.pdf",
+    "quote": "No application is accepted without the score report of a standardized test.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kyushu-u.ac.jp/f/66827/ENG_2027_Application%20Instruction.pdf",
+    "quote": "TOEFL iBT the minimum overall score: 4.0. *When submitting a score on the previous 120-point scale, the minimum score is 80.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Kyushu University",
+  "name_uz": "Kyushu universiteti",
+  "city": "Fukuoka",
+  "website": "https://www.kyushu-u.ac.jp/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Muhandislik IUP (2027-yil oktyabr): onlayn ariza 7–11-dekabr 2026 (17:00), hujjatlar 17-dekabr 2026 gacha yetib kelishi kerak; natija 23-mart 2027.",
+  "value": {
+   "value_text": "Online 7–11 Dec 2026; documents by 17 Dec 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-17",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kyushu-u.ac.jp/f/66827/ENG_2027_Application%20Instruction.pdf",
+    "quote": "Online Application Period December 7, 2026–December 11, 2026, 5 p.m. Application Period December 7–17, 2026, 5 p.m.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Kyushu University",
+  "name_uz": "Kyushu universiteti",
+  "city": "Fukuoka",
+  "website": "https://www.kyushu-u.ac.jp/en/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida bakalavr: elektrotexnika va informatika, amaliy kimyo, mexanika, qurilish muhandisligi (IUP), shuningdek ISI va boshqa xalqaro dasturlar; ko'plab ingliz tilidagi magistratura.",
+  "value": {
+   "value_text": "English-taught IUP Engineering: EECS, Applied Chemistry, Mechanical, Civil",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Electrical Engineering and Computer Science (English)",
+    "Applied Chemistry (English)",
+    "Mechanical Engineering (English)",
+    "Civil Engineering (English)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kyushu-u.ac.jp/f/66827/ENG_2027_Application%20Instruction.pdf",
+    "quote": "The School of Engineering offers four programs for admission, namely Electrical Engineering and Computer Science, Applied Chemistry, Civil Engineering, and Mechanical Engineering.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Hokkaido University",
+  "name_uz": "Xokkaydo universiteti",
+  "city": "Sapporo",
+  "website": "https://www.global.hokudai.ac.jp/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://www.global.hokudai.ac.jp/admissions/undergraduate-admissions-overview/ ; ISP: https://www.oia.hokudai.ac.jp/isp/",
+  "value": {
+   "value_text": "https://www.oia.hokudai.ac.jp/isp/prospective-students/how-to-apply/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.oia.hokudai.ac.jp/isp/prospective-students/how-to-apply/",
+    "quote": "Schedule for 2027 Enrollment",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Hokkaido University",
+  "name_uz": "Xokkaydo universiteti",
+  "city": "Sapporo",
+  "website": "https://www.global.hokudai.ac.jp/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr va aspirantura: yiliga 535 800 iyen (semestriga 267 900), kirish to'lovi 282 000 iyen (bir martalik), imtihon to'lovi 17 000 (bakalavr) / 30 000 (aspirantura) iyen. Huquq maktabi 804 000 iyen.",
+  "value": {
+   "value_text": "¥535,800/yr; admission fee ¥282,000",
+   "number_min": 535800,
+   "number_max": 535800,
+   "unit": "JPY/year",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.global.hokudai.ac.jp/admissions/student-fees/",
+    "quote": "Undergraduate Students ¥17,000 Transfer Students: ¥30,000 ¥282,000 ¥535,800/year Graduate Students ¥30,000 ¥282,000 ¥535,800/year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Hokkaido University",
+  "name_uz": "Xokkaydo universiteti",
+  "city": "Sapporo",
+  "website": "https://www.global.hokudai.ac.jp/",
+  "attribute": "admission_requirements",
+  "value_uz": "Integrated Science Program (ISP, ingliz tilida fizika/kimyo/biologiya/matematika): onlayn ro'yxatdan o'tish, ariza shakllari, tavsiyanoma; 1-bosqich hujjatlar, 2-bosqich onlayn suhbat.",
+  "value": {
+   "value_text": "Online registration, forms, recommendation letter; document screening + online interview",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.oia.hokudai.ac.jp/isp/prospective-students/how-to-apply/",
+    "quote": "Deadline for Arrival of Letter of Recommendation 5:00 pm, Dec. 4, 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://www.oia.hokudai.ac.jp/isp/prospective-students/how-to-apply/",
+    "quote": "Second Stage Selection (online interview) Feb. 16 – Mar. 2, 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Hokkaido University",
+  "name_uz": "Xokkaydo universiteti",
+  "city": "Sapporo",
+  "website": "https://www.global.hokudai.ac.jp/",
+  "attribute": "application_deadlines",
+  "value_uz": "ISP (2027-yil oktyabr): onlayn ro'yxat 12–20-noyabr 2026, tavsiyanoma 4-dekabr 2026 gacha; natija 23-mart 2027.",
+  "value": {
+   "value_text": "ISP: online registration until 20 Nov 2026; recommendation by 4 Dec 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-20",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.oia.hokudai.ac.jp/isp/prospective-students/how-to-apply/",
+    "quote": "Online Registration Period 10:00 am, Nov. 12 – 5:00 pm, Nov. 20, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Hokkaido University",
+  "name_uz": "Xokkaydo universiteti",
+  "city": "Sapporo",
+  "website": "https://www.global.hokudai.ac.jp/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida bakalavr: Integrated Science Program (fizika, kimyo, biologiya, matematika), Modern Japanese Studies Program; ko'plab ingliz tilidagi aspirantura dasturlari.",
+  "value": {
+   "value_text": "ISP (Physics, Chemistry, Biology, Mathematics), MJSP",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Integrated Science Program (English)",
+    "Modern Japanese Studies Program"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.global.hokudai.ac.jp/admissions/integrated-science/",
+    "quote": "where the students will be affiliated with one of the university’s prestigious graduate schools",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Hiroshima University",
+  "name_uz": "Xirosima universiteti",
+  "city": "Higashihiroshima",
+  "website": "https://www.hiroshima-u.ac.jp/en",
+  "attribute": "official_website",
+  "value_uz": "IGS (ingliz tilidagi bakalavr) qabuli: https://www.hiroshima-u.ac.jp/en/igs/admissions_2027",
+  "value": {
+   "value_text": "https://www.hiroshima-u.ac.jp/en/igs/admissions_2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hiroshima-u.ac.jp/en/igs/admissions_2027",
+    "quote": "Date of Admission: April 1, 2027 IGS does not have September/October admission.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Hiroshima University",
+  "name_uz": "Xirosima universiteti",
+  "city": "Higashihiroshima",
+  "website": "https://www.hiroshima-u.ac.jp/en",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr: ariza 17 000, kirish 282 000, o'qish 535 800 iyen/yil.",
+  "value": {
+   "value_text": "¥535,800/yr; admission fee ¥282,000",
+   "number_min": 535800,
+   "number_max": 535800,
+   "unit": "JPY/year",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hiroshima-u.ac.jp/en/igs/fees-scholarships",
+    "quote": "JPY 17,000 JPY 282,000 JPY 535,800 (per year)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Hiroshima University",
+  "name_uz": "Xirosima universiteti",
+  "city": "Higashihiroshima",
+  "website": "https://www.hiroshima-u.ac.jp/en",
+  "attribute": "admission_requirements",
+  "value_uz": "IGS (2027-yil aprel): 2027-yil martigacha 12 yillik ta'lim; ingliz tili: IELTS Academic 5.5+ yoki TOEFL iBT 72+ (A, B, D tizimlari); shaxsiy bayonot, ta'lim ma'lumotlari; ingliz tilida suhbat (A/B — onlayn).",
+  "value": {
+   "value_text": "12 years schooling; IELTS 5.5 / TOEFL iBT 72; personal statement; interview in English",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hiroshima-u.ac.jp/en/igs/admissions_2027",
+    "quote": "IELTS TM (Academic Module) 5.5 or above 4.0 or above",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hiroshima-u.ac.jp/en/igs/admissions_2027",
+    "quote": "TOEFL iBT® 72 or above (0-120 scale)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hiroshima-u.ac.jp/en/igs/admissions_2027",
+    "quote": "The applicants are requested to take the online interview in English.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Hiroshima University",
+  "name_uz": "Xirosima universiteti",
+  "city": "Higashihiroshima",
+  "website": "https://www.hiroshima-u.ac.jp/en",
+  "attribute": "application_deadlines",
+  "value_uz": "IGS 2027-yil aprel qabuli: A tizimi — ariza iyunda; B va C — oktyabrda (suhbat noyabrda); D — dekabr–yanvar (suhbat fevralda). Har yili takrorlanadi.",
+  "value": {
+   "value_text": "IGS: June (A), October (B/C), December–January (D)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hiroshima-u.ac.jp/en/igs/howto2027",
+    "quote": "Application： October Interview Examination： November Result Notification： December",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hiroshima-u.ac.jp/en/igs/admissions_2027",
+    "quote": "Application: December - January Document Screening: January Interview Examination: February Result Notification: March",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Hiroshima University",
+  "name_uz": "Xirosima universiteti",
+  "city": "Higashihiroshima",
+  "website": "https://www.hiroshima-u.ac.jp/en",
+  "attribute": "university_scholarships",
+  "value_uz": "IGS stipendiyalari: MEXT (universitet tavsiyasi) — oyiga 117 000 iyen, 4 yil; JASSO Honors (oldindan qabul) — oyiga 48 000 iyen, 1 yil; IGS Scholarship — 1-kurs xalqaro talabalar uchun.",
+  "value": {
+   "value_text": "MEXT ¥117,000/month (4 yrs); JASSO ¥48,000/month; IGS Scholarship",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MEXT (University Recommendation)",
+    "JASSO Honors Scholarship (pre-arrival)",
+    "IGS Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hiroshima-u.ac.jp/en/igs/fees-scholarships",
+    "quote": "Type Government (MEXT) Award Monthly allowance of JPY 117,000 (As of March, 2025) Term Four years",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Kobe University",
+  "name_uz": "Kobe universiteti",
+  "city": "Kobe",
+  "website": "https://www.kobe-u.ac.jp/en/",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://www.kobe-u.ac.jp/en/academics/admissions/ (GSICS ingliz tilidagi magistratura: https://www.gsics.kobe-u.ac.jp/en/prospective/master.html)",
+  "value": {
+   "value_text": "https://www.gsics.kobe-u.ac.jp/en/prospective/master.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gsics.kobe-u.ac.jp/en/prospective/master.html",
+    "quote": "Master's Application Guidelines (AY 2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Kobe University",
+  "name_uz": "Kobe universiteti",
+  "city": "Kobe",
+  "website": "https://www.kobe-u.ac.jp/en/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr va aspirantura: yiliga 535 800 iyen (semestriga 267 900), kirish to'lovi 282 000 iyen (bir martalik), imtihon to'lovi 17 000 (bakalavr) / 30 000 (aspirantura) iyen.",
+  "value": {
+   "value_text": "¥535,800/yr; admission fee ¥282,000",
+   "number_min": 535800,
+   "number_max": 535800,
+   "unit": "JPY/year",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kobe-u.ac.jp/en/campus-life/tuition/about/",
+    "quote": "Undergraduates ￥17,000 ￥282,000 ￥535,800 / year Graduates ￥30,000 ￥282,000 ￥535,800 / year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Kobe University",
+  "name_uz": "Kobe universiteti",
+  "city": "Kobe",
+  "website": "https://www.kobe-u.ac.jp/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "GSICS (xalqaro hamkorlik aspiranturasi) ingliz tilidagi magistratura: onlayn ariza, barcha hujjatlarni yuklash; 2027-yildan rozilik xati (Letter of Consent) faqat ADB-JSP nomzodlaridan talab qilinadi; stipendiyali qabul mavjud.",
+  "value": {
+   "value_text": "Online application with uploaded documents; scholarship-based admission available",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gsics.kobe-u.ac.jp/en/prospective/master.html",
+    "quote": "Complete your application via the online application website. Upload all required documents by the deadline.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gsics.kobe-u.ac.jp/en/prospective/master.html",
+    "quote": "a Letter of Consent will no longer be required, except for ADB-JSP applicants",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Kobe University",
+  "name_uz": "Kobe universiteti",
+  "city": "Kobe",
+  "website": "https://www.kobe-u.ac.jp/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "GSICS ingliz tilidagi magistratura (2027-yil oktyabr): ariza 2027-yil 26-mart – 6-aprel.",
+  "value": {
+   "value_text": "GSICS master's: 26 Mar – 6 Apr 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-06",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gsics.kobe-u.ac.jp/en/prospective/master.html",
+    "quote": "March 26 - April 6, 2027 *Complete your application via the online application website.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "University of Tsukuba",
+  "name_uz": "Tsukuba universiteti",
+  "city": "Tsukuba",
+  "website": "https://www.tsukuba.ac.jp/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar: https://www.tsukuba.ac.jp/en/admissions/ ; bakalavr qabuli: https://ac.tsukuba.ac.jp/en/",
+  "value": {
+   "value_text": "https://www.tsukuba.ac.jp/en/admissions/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ac.tsukuba.ac.jp/en/",
+    "quote": "University of Tsukuba is offering bachelor's degree programs taught in English or Japanese for international students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "University of Tsukuba",
+  "name_uz": "Tsukuba universiteti",
+  "city": "Tsukuba",
+  "website": "https://www.tsukuba.ac.jp/en/",
+  "attribute": "tuition",
+  "value_uz": "2026 o'quv yili: bakalavr va aspirantura — yiliga 535 800 iyen, kirish to'lovi 282 000 iyen. DIQQAT: 2027-yil 1-apreldan keyin o'qishga kiradigan xalqaro talabalar uchun to'lov oshiriladi (yangi miqdorni rasmiy saytdan tekshiring).",
+  "value": {
+   "value_text": "AY2026 ¥535,800/yr + ¥282,000 admission; to be revised for international students entering from AY2027",
+   "number_min": 535800,
+   "number_max": null,
+   "unit": "JPY/year",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tsukuba.ac.jp/en/admissions/fees-tuition/",
+    "quote": "Undergraduate and graduate students ¥282,000 Annual: ¥535,800",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tsukuba.ac.jp/en/news/20260324175132.html",
+    "quote": "we will revise the tuition for international students enrolling on and after AY 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "University of Tsukuba",
+  "name_uz": "Tsukuba universiteti",
+  "city": "Tsukuba",
+  "website": "https://www.tsukuba.ac.jp/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz yoki yapon tilidagi bakalavr dasturlari (global masalalar, fanlararo muhandislik, Japan-Expert va b.) hamda ko'plab ingliz tilidagi magistratura/PhD; talablar har bir dastur yo'riqnomasida.",
+  "value": {
+   "value_text": "Programme-specific; English- and Japanese-taught bachelor's programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ac.tsukuba.ac.jp/en/",
+    "quote": "University of Tsukuba is offering bachelor's degree programs taught in English or Japanese for international students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "National Graduate Institute for Policy Studies (GRIPS)",
+  "name_uz": "Milliy siyosatshunoslik aspiranturasi (GRIPS)",
+  "city": "Tokyo",
+  "website": "https://www.grips.ac.jp/en/",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://www.grips.ac.jp/en/admissions/apply/",
+  "value": {
+   "value_text": "https://www.grips.ac.jp/en/admissions/apply/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.grips.ac.jp/en/admissions/apply/",
+    "quote": "We are accepting applications for admission to GRIPS for 2027-2028.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "National Graduate Institute for Policy Studies (GRIPS)",
+  "name_uz": "Milliy siyosatshunoslik aspiranturasi (GRIPS)",
+  "city": "Tokyo",
+  "website": "https://www.grips.ac.jp/en/",
+  "attribute": "tuition",
+  "value_uz": "O'qish: yiliga 642 960 iyen (ikki bo'lib to'lanadi), kirish to'lovi 282 000 iyen, ariza 30 000 iyen. Ko'plab to'liq stipendiyalar (YLP-MEXT, JDS va b.) mavjud.",
+  "value": {
+   "value_text": "¥642,960/yr; admission ¥282,000; application ¥30,000",
+   "number_min": 642960,
+   "number_max": 642960,
+   "unit": "JPY/year",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.grips.ac.jp/en/admissions/expenses/",
+    "quote": "Admission Fee 282,000 yen Once / At the time of enrollment Tuition 642,960 yen Yearly",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "National Graduate Institute for Policy Studies (GRIPS)",
+  "name_uz": "Milliy siyosatshunoslik aspiranturasi (GRIPS)",
+  "city": "Tokyo",
+  "website": "https://www.grips.ac.jp/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura va 5 yillik PhD: bakalavr darajasi; 3 yillik PhD: magistr darajasi; davlat xizmatchilari uchun siyosat dasturlari ingliz tilida. Ariza onlayn, moliyaviy holat hujjati talab qilinadi.",
+  "value": {
+   "value_text": "Bachelor's (master's/5-yr PhD) or master's (3-yr PhD); online application",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.grips.ac.jp/en/admissions/apply/",
+    "quote": "Master's Programs and Five-year Ph.D. Programs Bachelor's degree or equivalent Three-year Ph.D. Programs Master's degree or equivalent",
+    "language": "en"
+   },
+   {
+    "url": "https://www.grips.ac.jp/en/admissions/expenses/",
+    "quote": "You are required to provide a financial statement at the time of application.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "National Graduate Institute for Policy Studies (GRIPS)",
+  "name_uz": "Milliy siyosatshunoslik aspiranturasi (GRIPS)",
+  "city": "Tokyo",
+  "website": "https://www.grips.ac.jp/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027–2028 qabuli: muddatlar dastur va moliyalash turiga qarab farq qiladi; 20-noyabr muddatli dasturlar uchun 2026-yil 24-noyabrgacha uzaytirildi (odatda noyabr–yanvar).",
+  "value": {
+   "value_text": "Program/funding-specific; Nov 20 deadline extended to 24 Nov 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-24",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.grips.ac.jp/en/admissions/apply/",
+    "quote": "For programs with an application deadline of November 20, the application period has been extended to November 24, 2026, 9:00 (JST).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.grips.ac.jp/en/admissions/deadline/",
+    "quote": "Deadlines differ by program so please check which deadline is applicable to you",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "National Graduate Institute for Policy Studies (GRIPS)",
+  "name_uz": "Milliy siyosatshunoslik aspiranturasi (GRIPS)",
+  "city": "Tokyo",
+  "website": "https://www.grips.ac.jp/en/",
+  "attribute": "university_scholarships",
+  "value_uz": "YLP-MEXT, JDS, ADB-JSP, IMF va boshqa to'liq stipendiyalar; ba'zilari bevosita GRIPSga ariza orqali.",
+  "value": {
+   "value_text": "Full scholarships incl. YLP-MEXT, JDS, ADB-JSP",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Young Leaders Program (YLP-MEXT)",
+    "JDS",
+    "ADB-JSP"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.grips.ac.jp/en/admissions/expenses/",
+    "quote": "We have a number of scholarships for which prospective GRIPS international students may apply; some of these full scholarships are available for outstanding applicants.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "International University of Japan",
+  "name_uz": "Yaponiya xalqaro universiteti (IUJ)",
+  "city": "Minamiuonuma",
+  "website": "https://www.iuj.ac.jp/",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://www.iuj.ac.jp/admissions/",
+  "value": {
+   "value_text": "https://www.iuj.ac.jp/admissions/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.iuj.ac.jp/admissions/",
+    "quote": "September 2027 Admission Schedule for International Applicants",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "International University of Japan",
+  "name_uz": "Yaponiya xalqaro universiteti (IUJ)",
+  "city": "Minamiuonuma",
+  "website": "https://www.iuj.ac.jp/",
+  "attribute": "tuition",
+  "value_uz": "Ingliz tilidagi magistratura (xalqaro munosabatlar, MBA): 2 yillik dastur — yiliga 3 200 000 iyen, 1 yillik — 3 900 000 iyen; kirish to'lovi 300 000 iyen. Ko'p talabalar stipendiya (JDS, ADB va b.) bilan o'qiydi.",
+  "value": {
+   "value_text": "¥3,200,000/yr (2-yr programs); admission ¥300,000",
+   "number_min": 3200000,
+   "number_max": 3900000,
+   "unit": "JPY/year",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.iuj.ac.jp/admissions/cost/",
+    "quote": "Admissions Fee 300,000 yen (one time payment) Tuition Two years program: 3,200,000 yen / academic year One year program: 3,900,000 yen / academic year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "International University of Japan",
+  "name_uz": "Yaponiya xalqaro universiteti (IUJ)",
+  "city": "Minamiuonuma",
+  "website": "https://www.iuj.ac.jp/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampus yotoqxonasi: oyiga 32 000–39 000 iyen (yiliga 384 000–468 000), kommunal ~5 000 iyen/oy.",
+  "value": {
+   "value_text": "¥32,000–39,000/month",
+   "number_min": 32000,
+   "number_max": 39000,
+   "unit": "JPY/month",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.iuj.ac.jp/admissions/cost/",
+    "quote": "Dormitory fees (32,000 to 39,000 x 12 months) 384,000 – 468,000 yen / year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "International University of Japan",
+  "name_uz": "Yaponiya xalqaro universiteti (IUJ)",
+  "city": "Minamiuonuma",
+  "website": "https://www.iuj.ac.jp/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr darajasi, ingliz tili sertifikati (TOEFL/IELTS), MBA uchun GMAT/GRE (ixtiyoriy — topshirilsa suhbatdan ozod); GSIM uchun onlayn suhbat.",
+  "value": {
+   "value_text": "Bachelor's, English test, optional GMAT/GRE, online interview (GSIM)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.iuj.ac.jp/admissions/",
+    "quote": "Those who submit a GMAT/GRE score report will NOT be interviewed.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "International University of Japan",
+  "name_uz": "Yaponiya xalqaro universiteti (IUJ)",
+  "city": "Minamiuonuma",
+  "website": "https://www.iuj.ac.jp/",
+  "attribute": "application_deadlines",
+  "value_uz": "Sentyabr 2027 qabuli (xalqaro): 1-tur 10-dekabr 2026, 2-tur 11-fevral 2027, 3-tur 14-aprel 2027.",
+  "value": {
+   "value_text": "1st round 10 Dec 2026; 2nd 11 Feb 2027; 3rd 14 Apr 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-10",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.iuj.ac.jp/admissions/",
+    "quote": "Application Deadline Dec. 10 (Thu), 2026 Feb. 11 (Thu) Apr. 14 (Wed)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "International Christian University",
+  "name_uz": "Xalqaro xristian universiteti (ICU)",
+  "city": "Mitaka",
+  "website": "https://www.icu.ac.jp/en/",
+  "attribute": "official_website",
+  "value_uz": "Ingliz tilida qabul (ELBA): https://www.icu.ac.jp/en/admissions/undergraduate/engdoc/",
+  "value": {
+   "value_text": "https://www.icu.ac.jp/en/admissions/undergraduate/engdoc/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.icu.ac.jp/en/admissions/undergraduate/engdoc/",
+    "quote": "In this admission route, hereafter referred to \"ELBA (or English Language Based Admissions)\", the entire process is conducted in English.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "International Christian University",
+  "name_uz": "Xalqaro xristian universiteti (ICU)",
+  "city": "Mitaka",
+  "website": "https://www.icu.ac.jp/en/",
+  "attribute": "tuition",
+  "value_uz": "2027 o'quv yili: o'qish 1 203 000 + muassasa to'lovi 354 000 = yiliga 1 557 000 iyen; matrikulyatsiya to'lovi 300 000 iyen.",
+  "value": {
+   "value_text": "AY2027 ¥1,557,000/yr (tuition ¥1,203,000 + facilities ¥354,000); matriculation ¥300,000",
+   "number_min": 1557000,
+   "number_max": 1557000,
+   "unit": "JPY/year",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.icu.ac.jp/en/admissions/tuition/",
+    "quote": "AY2027 Per year ¥1,203,000 ¥354,000 ¥1,557,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.icu.ac.jp/en/admissions/tuition/",
+    "quote": "Matriculation Fee Regular Students: ¥300,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "International Christian University",
+  "name_uz": "Xalqaro xristian universiteti (ICU)",
+  "city": "Mitaka",
+  "website": "https://www.icu.ac.jp/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "ELBA: minimal IELTS 6.5 yoki TOEFL iBT 79 (yangi shkala 4.5); yapon tili talab qilinmaydi (o'qishda yapon tili kursi majburiy).",
+  "value": {
+   "value_text": "IELTS 6.5 / TOEFL iBT 79 minimum; no Japanese required at application",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.icu.ac.jp/en/admissions/undergraduate/engdoc/",
+    "quote": "No Japanese language proficiency is required at the time of application",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "International Christian University",
+  "name_uz": "Xalqaro xristian universiteti (ICU)",
+  "city": "Mitaka",
+  "website": "https://www.icu.ac.jp/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Aprel 2027 qabuli: 2026-yil 8-oktyabr (23:59 JST); sentyabr 2027 qabuli uchun ariza 2027-yil yanvarida ochiladi.",
+  "value": {
+   "value_text": "April 2027 entry: 8 Oct 2026; Sept 2027 entry opens Jan 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-10-08",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.icu.ac.jp/en/admissions/undergraduate/engdoc/",
+    "quote": "April 2027 Entry: Now Open (Deadline: Oct. 8, 2026, 23:59 JST) *September 2027 Entry opens in January 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "International Christian University",
+  "name_uz": "Xalqaro xristian universiteti (ICU)",
+  "city": "Mitaka",
+  "website": "https://www.icu.ac.jp/en/",
+  "attribute": "university_scholarships",
+  "value_uz": "ICU stipendiyalari: 4 yillik o'qish to'lovini kamaytirish, ehtiyojga asoslangan grantlar (qaytarilmaydi); talabalarning ~1/3 qismi moliyaviy yordam oladi.",
+  "value": {
+   "value_text": "Tuition reduction scholarships over four years; ~1/3 of students receive aid",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "ICU tuition reduction scholarships"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.icu.ac.jp/en/admissions/finance/",
+    "quote": "Annually, about 1/3 of students receive financial support from ICU and our listed external scholarships.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Ritsumeikan University",
+  "name_uz": "Ritsumeikan universiteti",
+  "city": "Kyoto",
+  "website": "https://en.ritsumei.ac.jp/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://en.ritsumei.ac.jp/admissions-e/",
+  "value": {
+   "value_text": "https://en.ritsumei.ac.jp/admissions-e/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.ritsumei.ac.jp/admissions-e/adb-jsp",
+    "quote": "Application guidelines and forms for September 2027 enrollment are now online!",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Ritsumeikan University",
+  "name_uz": "Ritsumeikan universiteti",
+  "city": "Kyoto",
+  "website": "https://en.ritsumei.ac.jp/",
+  "attribute": "admission_requirements",
+  "value_uz": "Iqtisodiy rivojlanish magistraturasi (ADB-JSP yo'nalishi): ADB qarz oluvchi davlat fuqarosi (O'zbekiston), hujjatlar ko'rigi, ariza to'lovi yo'q; JDS dasturida ham sanoat rivoji yo'nalishi bo'yicha qabul qiladi.",
+  "value": {
+   "value_text": "ADB-JSP-based admission to Master's in Economic Development; no application fee",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.ritsumei.ac.jp/admissions-e/adb-jsp",
+    "quote": "No application fee is required when applying via these procedures.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.ritsumei.ac.jp/admissions-e/adb-jsp",
+    "quote": "Must be a national of an ADB borrowing member country",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Ritsumeikan University",
+  "name_uz": "Ritsumeikan universiteti",
+  "city": "Kyoto",
+  "website": "https://en.ritsumei.ac.jp/",
+  "attribute": "application_deadlines",
+  "value_uz": "Iqtisodiy rivojlanish magistraturasi (ADB-JSP, sentyabr 2027): ariza 2026-yil 19-noyabr – 10-dekabr.",
+  "value": {
+   "value_text": "ADB-JSP track: 19 Nov – 10 Dec 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-10",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.ritsumei.ac.jp/admissions-e/adb-jsp",
+    "quote": "APPLICATION PERIOD: November 19 ~ December 10, 2026",
+    "language": "en"
+   }
+  ]
+ }
+]

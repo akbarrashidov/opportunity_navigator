@@ -1,0 +1,1838 @@
+[
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Helsinki",
+  "name_uz": "Xelsinki universiteti",
+  "city": "Helsinki",
+  "website": "https://www.helsinki.fi/en",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes",
+  "value": {
+   "value_text": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes",
+    "quote": "At the University of Helsinki, you can study in nearly 40 multidisciplinary Master's programmes with English as the language of instruction.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Helsinki",
+  "name_uz": "Xelsinki universiteti",
+  "city": "Helsinki",
+  "website": "https://www.helsinki.fi/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2025 reytingida 117-o'rin (ARWU 2024: 99).",
+  "value": {
+   "value_text": "QS 2025",
+   "number_min": 117,
+   "number_max": 117,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Helsinki",
+    "quote": "QS World [ 12 ] 117 (2025)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Helsinki",
+  "name_uz": "Xelsinki universiteti",
+  "city": "Helsinki",
+  "website": "https://www.helsinki.fi/en",
+  "attribute": "fields_offered",
+  "value_uz": "tabiiy fanlar, IT/informatika, tibbiyot, qishloq xo'jaligi, ijtimoiy fanlar, gumanitar fanlar, huquq, pedagogika, biznes/iqtisodiyot.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "it",
+    "medicine",
+    "agriculture",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/what-can-you-study-us",
+    "quote": "Master’s Programme in Agricultural Sciences",
+    "language": "en"
+   },
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/what-can-you-study-us",
+    "quote": "Master's Programme in Law and Contemporary Governance",
+    "language": "en"
+   },
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/what-can-you-study-us",
+    "quote": "Master’s Programme in Changing Education",
+    "language": "en"
+   },
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/what-can-you-study-us",
+    "quote": "Master's Programme in Translational Medicine",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Helsinki",
+  "name_uz": "Xelsinki universiteti",
+  "city": "Helsinki",
+  "website": "https://www.helsinki.fi/en",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Science; Liberal Arts and Sciences. Magistratura (~40 ta, ingliz tilida): Computer Science, Data Science, Economics, Agricultural Sciences, Food Sciences, Forest Sciences, Neuroscience, Translational Medicine, Mathematics and Statistics, Environmental Change and Global Sustainability, Global Politics and Communication, Law and Contemporary Governance, Russian Eurasian and Eastern European Studies.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Science (EN)",
+    "BA Liberal Arts and Sciences (EN)",
+    "MSc Computer Science (EN)",
+    "MSc Data Science (EN)",
+    "MSc Economics (EN)",
+    "MSc Agricultural Sciences (EN)",
+    "MSc Food Sciences (EN)",
+    "MSc Forest Sciences (EN)",
+    "MSc Neuroscience (EN)",
+    "MSc Translational Medicine (EN)",
+    "MSc Mathematics and Statistics (EN)",
+    "MSc Environmental Change and Global Sustainability (EN)",
+    "MA Global Politics and Communication (EN)",
+    "LLM Law and Contemporary Governance (EN)",
+    "MA Russian, Eurasian and Eastern European Studies (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/what-can-you-study-us",
+    "quote": "Master's Programme in Computer Science",
+    "language": "en"
+   },
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/what-can-you-study-us",
+    "quote": "Master’s Programme in Data Science",
+    "language": "en"
+   },
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/what-can-you-study-us",
+    "quote": "Master’s Programme in Russian, Eurasian, and Eastern European Studies",
+    "language": "en"
+   },
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-bachelors-programmes",
+    "quote": "Bachelor's programmes with teaching in English: Liberal Arts and Sciences and Science.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Helsinki",
+  "name_uz": "Xelsinki universiteti",
+  "city": "Helsinki",
+  "website": "https://www.helsinki.fi/en",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari: magistratura yiliga 13 000, 15 000 yoki 18 000 EUR (dasturga qarab); ingliz tilidagi bakalavr — yiliga 13 000 EUR. Ariza to'lovi 100 EUR.",
+  "value": {
+   "value_text": "Master's €13,000/15,000/18,000 per year; bachelor's €13,000/year.",
+   "number_min": 13000,
+   "number_max": 18000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+    "quote": "The fees for the University of Helsinki Master’s Programmes in English are 13,000, 15,000 and 18,000 EUR per academic year, depending on the programme. The fee for the English-language bachelor's programmes is 13,000 EUR per academic year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Helsinki",
+  "name_uz": "Xelsinki universiteti",
+  "city": "Helsinki",
+  "website": "https://www.helsinki.fi/en",
+  "attribute": "university_scholarships",
+  "value_uz": "Helsinki universiteti stipendiya dasturi: magistraturada o'qish to'lovining 50% yoki 100% idan ozod qilish (ko'pchiligi 50%); yashash xarajatlari qoplanmaydi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "University of Helsinki tuition fee waiver 50%",
+    "University of Helsinki tuition fee waiver 100%"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+    "quote": "University of Helsinki scholarship programme consists of tuition fee waivers, waiving the tuition fee for 50 % or 100 %.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Helsinki",
+  "name_uz": "Xelsinki universiteti",
+  "city": "Helsinki",
+  "website": "https://www.helsinki.fi/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: bakalavr darajasi + dasturga xos talablar + ingliz tili sertifikati (IELTS/TOEFL va b.). Bakalavr: attestat/IB va h.k.; ikki qabul guruhi.",
+  "value": {
+   "value_text": "Bachelor's degree for master's; programme-specific criteria; English test.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinfinland.fi/admissions/bachelors-and-masters-admissions",
+    "quote": "Master’s Programmes: A bachelor’s degree is required.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Helsinki",
+  "name_uz": "Xelsinki universiteti",
+  "city": "Helsinki",
+  "website": "https://www.helsinki.fi/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuz 2027: magistratura va bakalavr (1-guruh) ariza 5–19-yanvar 2027; bakalavr (2-guruh) 9–23-mart 2027. Har yili yanvarda.",
+  "value": {
+   "value_text": "Master's 5–19 Jan 2027; bachelor group 2: 9–23 Mar 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-19",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes",
+    "quote": "The application period for studies starting in autumn 2027 is from 5 to 19 Jan 2027.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-bachelors-programmes",
+    "quote": "For studies starting in autumn 2027, there are two separate admission processes with different application periods: 5–19 Jan 2027 (Admission group 1) OR 9–23 March 2027 (Admission group 2).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Helsinki",
+  "name_uz": "Xelsinki universiteti",
+  "city": "Helsinki",
+  "website": "https://www.helsinki.fi/en",
+  "attribute": "dorm_cost",
+  "value_uz": "Xelsinkida talabalar uyida ijara oyiga odatda 450–800 EUR.",
+  "value": {
+   "value_text": "Student housing €450–800/month.",
+   "number_min": 450,
+   "number_max": 800,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/international-students/student-life-helsinki/cost-living-and-financial-matters",
+    "quote": "one month's rent in student housing is normally 450-800 euros",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "Aalto University",
+  "name_uz": "Aalto universiteti",
+  "city": "Espoo",
+  "website": "https://www.aalto.fi/en",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://www.aalto.fi/en/admissions",
+  "value": {
+   "value_text": "https://www.aalto.fi/en/admissions",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes",
+    "quote": "The application period for master’s programmes beginning in the autumn of 2027 runs from 7 December 2026 to 5 January 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "Aalto University",
+  "name_uz": "Aalto universiteti",
+  "city": "Espoo",
+  "website": "https://www.aalto.fi/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2025 reytingida 113-o'rin.",
+  "value": {
+   "value_text": "QS 2025",
+   "number_min": 113,
+   "number_max": 113,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Aalto_University",
+    "quote": "QS World [ 16 ] 113 (2025)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "Aalto University",
+  "name_uz": "Aalto universiteti",
+  "city": "Espoo",
+  "website": "https://www.aalto.fi/en",
+  "attribute": "fields_offered",
+  "value_uz": "muhandislik, IT/informatika, tabiiy fanlar, biznes/iqtisodiyot, san'at/dizayn (texnologiya, biznes, san'at, dizayn va arxitektura).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+    "quote": "Field of Business €15 000 per academic year Fields of Art and Architecture €20 000 per academic year Field of Technology €17 000 per academic year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "Aalto University",
+  "name_uz": "Aalto universiteti",
+  "city": "Espoo",
+  "website": "https://www.aalto.fi/en",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Science and Technology (Data Science, Computer Engineering, Digital Systems and Design, Quantum Technology, Chemical Engineering, Mechanical and Civil Engineering), Technology Business and Design, Economics, Finance, International Business. Magistratura (2 yil): texnologiya, biznes, san'at/dizayn yo'nalishlari, masalan Creative Sustainability, Urban Studies and Planning.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Data Science (EN)",
+    "BSc Computer Engineering (EN)",
+    "BSc Digital Systems and Design (EN)",
+    "BSc Quantum Technology (EN)",
+    "BSc Chemical Engineering (EN)",
+    "BSc Mechanical and Civil Engineering (EN)",
+    "BSc Technology, Business and Design (EN)",
+    "BSc Economics (EN)",
+    "BSc Finance (EN)",
+    "BSc International Business (EN)",
+    "MSc Creative Sustainability (EN)",
+    "MSc Urban Studies and Planning (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aalto.fi/en/admission-services/apply-to-bachelors-programmes-in-english",
+    "quote": "Science and Technology, majors/study options: Chemical Engineering Computer Engineering Data Science Digital Systems and Design Mechanical and Civil Engineering Quantum Technology",
+    "language": "en"
+   },
+   {
+    "url": "https://www.aalto.fi/en/admission-services/apply-to-bachelors-programmes-in-english",
+    "quote": "Economics Finance International Business Chemical Engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+    "quote": "Master's Programme in Creative Sustainability",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "Aalto University",
+  "name_uz": "Aalto universiteti",
+  "city": "Espoo",
+  "website": "https://www.aalto.fi/en",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari (2025-08-01 dan boshlanganlar): bakalavr — biznes/texnologiya 12 000 EUR, san'at/arxitektura 15 000 EUR/yil; magistratura — biznes 15 000, texnologiya 17 000, san'at/arxitektura 20 000 EUR/yil.",
+  "value": {
+   "value_text": "Bachelor €12,000–15,000/yr; master €15,000–20,000/yr.",
+   "number_min": 12000,
+   "number_max": 20000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+    "quote": "Field of Business €12 000 per academic year Fields of Art and Architecture €15 000 per academic year Field of Technology €12 000 per academic year",
+    "language": "en"
+   },
+   {
+    "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+    "quote": "Field of Business €15 000 per academic year Fields of Art and Architecture €20 000 per academic year Field of Technology €17 000 per academic year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "Aalto University",
+  "name_uz": "Aalto universiteti",
+  "city": "Espoo",
+  "website": "https://www.aalto.fi/en",
+  "attribute": "university_scholarships",
+  "value_uz": "Aalto University Excellence Scholarships — eng yaxshi to'lov to'lovchi abituriyentlarga o'qish to'lovidan ozod qilish (juda cheklangan, raqobatli); ariza bilan bir vaqtda so'raladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Aalto University Excellence Scholarship (tuition fee waiver)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+    "quote": "Aalto University Excellence Scholarships are merit-based and are granted on a competitive basis to the highest-achieving applicants",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "Aalto University",
+  "name_uz": "Aalto universiteti",
+  "city": "Espoo",
+  "website": "https://www.aalto.fi/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: bakalavr darajasi, dasturga xos baholash (san'at/arxitektura — ikki bosqichli), ingliz tili sertifikati; bakalavr: IB, attestat va h.k. (A yoki B qabul raundi).",
+  "value": {
+   "value_text": "Bachelor's degree + programme evaluation + English test.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinfinland.fi/admissions/bachelors-and-masters-admissions",
+    "quote": "Master’s Programmes: A bachelor’s degree is required.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes",
+    "quote": "First-stage results for the two-stage evaluation in the fields of art and design, and architecture",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "Aalto University",
+  "name_uz": "Aalto universiteti",
+  "city": "Espoo",
+  "website": "https://www.aalto.fi/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura (kuz 2027): 7-dekabr 2026 – 5-yanvar 2027, hujjatlar 12-yanvar 2027 gacha, natijalar 30-mart 2027. Bakalavr (ingliz tilida): 7–22-yanvar 2027.",
+  "value": {
+   "value_text": "Master's 7 Dec 2026 – 5 Jan 2027; bachelor's 7–22 Jan 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-05",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes",
+    "quote": "The application period for master’s programmes beginning in the autumn of 2027 runs from 7 December 2026 to 5 January 2027.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.aalto.fi/en/admission-services/apply-to-bachelors-programmes-in-english",
+    "quote": "The application period for both rounds is from 7 to 22 January 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "Aalto University",
+  "name_uz": "Aalto universiteti",
+  "city": "Espoo",
+  "website": "https://www.aalto.fi/en",
+  "attribute": "dorm_cost",
+  "value_uz": "HOAS va AYY talabalar uylari: oyiga taxminan 300–600 EUR.",
+  "value": {
+   "value_text": "€300–600/month (HOAS/AYY).",
+   "number_min": 300,
+   "number_max": 600,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aalto.fi/en/study-at-aalto/student-benefits-and-cost-of-living",
+    "quote": "The main student housing providers for Aalto students are HOAS and AYY, and the rental prices range roughly between 300 and 600 euros.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "Tampere University",
+  "name_uz": "Tampere universiteti",
+  "city": "Tampere",
+  "website": "https://www.tuni.fi/en",
+  "attribute": "official_website",
+  "value_uz": "Magistratura: https://www.tuni.fi/en/tau/masters-programmes",
+  "value": {
+   "value_text": "https://www.tuni.fi/en/tau/masters-programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tuni.fi/en/tau/masters-programmes",
+    "quote": "Explore our master's programmes taught in English and discover opportunities in technology, health and society.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "Tampere University",
+  "name_uz": "Tampere universiteti",
+  "city": "Tampere",
+  "website": "https://www.tuni.fi/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida =423-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 423,
+   "number_max": 423,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tampere_University",
+    "quote": "QS World [ 11 ] =423 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "Tampere University",
+  "name_uz": "Tampere universiteti",
+  "city": "Tampere",
+  "website": "https://www.tuni.fi/en",
+  "attribute": "fields_offered",
+  "value_uz": "muhandislik, IT/informatika, tabiiy fanlar, tibbiyot, pedagogika, ijtimoiy fanlar, san'at/dizayn.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "education",
+    "social_sciences",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tuni.fi/en/tau/masters-programmes",
+    "quote": "Explore our master's programmes taught in English and discover opportunities in technology, health and society.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tuni.fi/en/tau/masters-programmes",
+    "quote": "Faculty of Education and Culture Teaching, Learning and Media Education , Master of Arts (Education)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "Tampere University",
+  "name_uz": "Tampere universiteti",
+  "city": "Tampere",
+  "website": "https://www.tuni.fi/en",
+  "attribute": "programs",
+  "value_uz": "Magistratura (2 yil, ingliz tilida): AI-native Software, Data Science, Communication Systems and Networks, Electrical Energy Engineering, Embedded Systems, Materials Science and Engineering, AI in Civil Engineering, Urban Systems Engineering, Sustainable Architecture, Teaching Learning and Media Education.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc AI-native Software (EN)",
+    "MSc Data Science (EN)",
+    "MSc Communication Systems and Networks (EN)",
+    "MSc Electrical Energy Engineering (EN)",
+    "MSc Embedded Systems (EN)",
+    "MSc Materials Science and Engineering (EN)",
+    "MSc AI in Civil Engineering (EN)",
+    "MSc Urban Systems Engineering (EN)",
+    "MSc Sustainable Architecture (EN)",
+    "MA Teaching, Learning and Media Education (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tuni.fi/en/tau/masters-programmes",
+    "quote": "Faculty of Built Environment Civil Engineering: AI in Civil Engineering , Master of Science (Technology) Urban Systems Engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tuni.fi/en/tau/masters-programmes",
+    "quote": "Computing Sciences and Electrical Engineering: Accessible and Sustainable Digital Services , Master of Science AI-native Software , Master of Science Communication Systems and Networks",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "Tampere University",
+  "name_uz": "Tampere universiteti",
+  "city": "Tampere",
+  "website": "https://www.tuni.fi/en",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari (2027 qabul): bakalavr — yiliga 10 000 EUR, magistratura — yiliga 12 000 EUR. Early bird: 1-yil to'lovidan 2 000 EUR chegirma.",
+  "value": {
+   "value_text": "Bachelor €10,000/yr; master €12,000/yr (2027 intake); early bird −€2,000.",
+   "number_min": 10000,
+   "number_max": 12000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees",
+    "quote": "€10,000 in all Tampere University Bachelor's programmes €12,000 in all Tampere University Master's programmes",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "Tampere University",
+  "name_uz": "Tampere universiteti",
+  "city": "Tampere",
+  "website": "https://www.tuni.fi/en",
+  "attribute": "university_scholarships",
+  "value_uz": "Qabulda: Tampere universiteti stipendiyasi — butun o'qish davri uchun o'qish to'lovining 50% i (cheklangan son); Early bird — 1-yil 2 000 EUR chegirma.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Tampere University tuition fee scholarship (50%)",
+    "Early bird discount €2,000"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees",
+    "quote": "Tampere University tuition fee scholarships awarded at admission cover 50% of the tuition fees for the programme duration.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees",
+    "quote": "The early bird offer gives a €2,000 reduction on the programme tuition fee during the first year of studies.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "Tampere University",
+  "name_uz": "Tampere universiteti",
+  "city": "Tampere",
+  "website": "https://www.tuni.fi/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: bakalavr darajasi, dasturga xos mezonlar, ingliz tili sertifikati; ariza studyinfo.fi orqali.",
+  "value": {
+   "value_text": "Bachelor's degree + specific criteria + English test.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinfinland.fi/admissions/bachelors-and-masters-admissions",
+    "quote": "Master’s Programmes: A bachelor’s degree is required.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "Tampere University",
+  "name_uz": "Tampere universiteti",
+  "city": "Tampere",
+  "website": "https://www.tuni.fi/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura (kuz 2027): ariza 14-dekabr 2026 – 7-yanvar 2027.",
+  "value": {
+   "value_text": "14 Dec 2026 – 7 Jan 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-07",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tuni.fi/en/tau/masters-programmes",
+    "quote": "Submit your application between 14 December 2026 and 7 January 2027 to begin your master's studies in autumn 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Turku",
+  "name_uz": "Turku universiteti",
+  "city": "Turku",
+  "website": "https://www.utu.fi/en",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro dasturlar: https://www.utu.fi/en/study-at-utu/bachelors-and-masters-degree-programmes",
+  "value": {
+   "value_text": "https://www.utu.fi/en/study-at-utu/bachelors-and-masters-degree-programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.utu.fi/en/study-at-utu/bachelors-and-masters-degree-programmes",
+    "quote": "Discover the international degree programmes of the University of Turku!",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Turku",
+  "name_uz": "Turku universiteti",
+  "city": "Turku",
+  "website": "https://www.utu.fi/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 366-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 366,
+   "number_max": 366,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Turku",
+    "quote": "QS World [ 11 ] 366 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Turku",
+  "name_uz": "Turku universiteti",
+  "city": "Turku",
+  "website": "https://www.utu.fi/en",
+  "attribute": "fields_offered",
+  "value_uz": "muhandislik, IT/informatika, tabiiy fanlar, tibbiyot, biznes/iqtisodiyot, pedagogika, huquq, gumanitar fanlar, ijtimoiy fanlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "education",
+    "law",
+    "humanities",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.utu.fi/en/study-at-utu/bachelors-and-masters-degree-programmes",
+    "quote": "Master's Degree Programmes ECONOMICS AND BUSINESS ADMINISTRATION MDP in Futures Studies MDP in Global Innovation Management EDUCATION MDP in Education and Learning HEALTH AND BIOMEDICAL SCIENCES",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Turku",
+  "name_uz": "Turku universiteti",
+  "city": "Turku",
+  "website": "https://www.utu.fi/en",
+  "attribute": "programs",
+  "value_uz": "Bakalavr: ICT (3+2 yil), Sustainable and Social Entrepreneurship. Magistratura: ICT (Cryptography, Cyber Security, Data Analytics, Software Engineering), Drug Discovery and Development, Biomedical Imaging, Health Technology, Materials Engineering, Mechanical Engineering, Futures Studies, Global Innovation Management, Education and Learning, Peace Justice and Strong Institutions (huquq).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Information and Communication Technology (EN, 3+2)",
+    "BBA Sustainable and Social Entrepreneurship (EN)",
+    "MSc Information and Communication Technology: Cyber Security / Data Analytics / Software Engineering (EN)",
+    "MSc Drug Discovery and Development (EN)",
+    "MSc Biomedical Imaging (EN)",
+    "MSc Health Technology (EN)",
+    "MSc Materials Engineering (EN)",
+    "MSc Mechanical Engineering (EN)",
+    "MSc Futures Studies (EN)",
+    "MSc Global Innovation Management (EN)",
+    "MA Education and Learning (EN)",
+    "LLM Peace, Justice and Strong Institutions (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.utu.fi/en/study-at-utu/bachelors-and-masters-degree-programmes",
+    "quote": "MDP in Information and Communication Technology: Cryptography Cyber Security Data Analytics Robotics and Autonomous Systems Software Engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://www.utu.fi/en/study-at-utu/bachelors-and-masters-degree-programmes",
+    "quote": "BDP in Sustainable and Social Entrepreneurship",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Turku",
+  "name_uz": "Turku universiteti",
+  "city": "Turku",
+  "website": "https://www.utu.fi/en",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari: bakalavr yiliga 10 000 EUR, magistratura yiliga 12 000 EUR. Birinchi yil uchun stipendiya yo'q.",
+  "value": {
+   "value_text": "Bachelor €10,000/yr; master €12,000/yr.",
+   "number_min": 10000,
+   "number_max": 12000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.utu.fi/en/study-at-utu/bachelors-degree-programme-in-information-and-communication-technology",
+    "quote": "for citizens of non-EU/EEA countries €10,000/academic year for Bachelor's and €12,000/academic year for Master's",
+    "language": "en"
+   },
+   {
+    "url": "https://www.utu.fi/en/study-at-utu/apply-to-masters-programmes",
+    "quote": "scholarships are not available for the first year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Turku",
+  "name_uz": "Turku universiteti",
+  "city": "Turku",
+  "website": "https://www.utu.fi/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: kamida 180 ECTS (3 yil) bakalavr darajasi, u o'z mamlakatida magistraturaga kirish huquqini berishi kerak; ingliz tili; 100 EUR ariza to'lovi.",
+  "value": {
+   "value_text": "Bachelor's ≥180 ECTS + English; €100 fee.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.utu.fi/en/study-at-utu/apply-to-masters-programmes",
+    "quote": "your degree corresponds to at least 180 ECTS (European credits) or to three years of full-time study",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Turku",
+  "name_uz": "Turku universiteti",
+  "city": "Turku",
+  "website": "https://www.utu.fi/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuz 2027: ariza 7–21-yanvar 2027 (15:00 Fin vaqti), hujjatlar 28-yanvar 2027 gacha.",
+  "value": {
+   "value_text": "7–21 Jan 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-21",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.utu.fi/en/study-at-utu/bachelors-and-masters-degree-programmes",
+    "quote": "The next application round will be 7–21 January 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Oulu",
+  "name_uz": "Oulu universiteti",
+  "city": "Oulu",
+  "website": "https://www.oulu.fi/en",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro dasturlar: https://www.oulu.fi/en/apply/international-programmes",
+  "value": {
+   "value_text": "https://www.oulu.fi/en/apply/international-programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.oulu.fi/en/apply/international-programmes",
+    "quote": "Looking for a bachelor's or master´s degree taught in English?",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Oulu",
+  "name_uz": "Oulu universiteti",
+  "city": "Oulu",
+  "website": "https://www.oulu.fi/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 342-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 342,
+   "number_max": 342,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Oulu",
+    "quote": "QS World [ 18 ] 342 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Oulu",
+  "name_uz": "Oulu universiteti",
+  "city": "Oulu",
+  "website": "https://www.oulu.fi/en",
+  "attribute": "fields_offered",
+  "value_uz": "muhandislik, IT/informatika, biznes/iqtisodiyot, tabiiy fanlar, tibbiyot (6G/ICT, konchilik, biotibbiyot muhandisligi).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "business",
+    "natural_sciences",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.oulu.fi/en/apply/international-programmes",
+    "quote": "University of Oulu is the home for 6G research and innovation and worldwide known for its research in AI and electronics.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.oulu.fi/en/apply/international-programmes",
+    "quote": "Master's programmes Biomedical Engineering (2 years) Computer Science and Engineering (2 years) Electronics (2 years) Environmental Engineering (2 years)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Oulu",
+  "name_uz": "Oulu universiteti",
+  "city": "Oulu",
+  "website": "https://www.oulu.fi/en",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (3+2): Computer Science and Engineering, Electronics and Communications Engineering, Software Engineering and Information Systems, International Business Management. Magistratura: Wireless Communications Engineering, Computer Science and Engineering, Electronics, Biomedical Engineering, Mining Engineering, Business Analytics, Finance va b.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Computer Science and Engineering (EN, 3+2)",
+    "BSc Electronics and Communications Engineering (EN, 3+2)",
+    "BSc Software Engineering and Information Systems (EN, 3+2)",
+    "BBA International Business Management (EN, 3+2)",
+    "MSc Wireless Communications Engineering (EN)",
+    "MSc Computer Science and Engineering (EN)",
+    "MSc Electronics (EN)",
+    "MSc Biomedical Engineering (EN)",
+    "MSc Mining Engineering, Mineral Processing and Geophysics (EN)",
+    "MSc Business Analytics (EN)",
+    "MSc Finance (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.oulu.fi/en/apply/international-programmes",
+    "quote": "Bachelor's programmes Computer Science and Engineering (3+2 years) Electronics and Communications Engineering (3+2 years) Software Engineering and Information Systems (3+2 years)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.oulu.fi/en/apply/international-programmes",
+    "quote": "Mining Engineering, Mineral Processing and Geophysics (2 years) Sustainable and Autonomous Systems (2 years) Wireless Communications Engineering (2 years)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Oulu",
+  "name_uz": "Oulu universiteti",
+  "city": "Oulu",
+  "website": "https://www.oulu.fi/en",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari: bakalavr yiliga 10 000 EUR (early bird 30% chegirma bilan 7 000 EUR); magistratura yiliga 12 000–14 000 EUR (masalan, Biochemistry 12 000, Architecture 14 000), dasturga qarab 15–40% waiver.",
+  "value": {
+   "value_text": "Bachelor €10,000/yr; master €12,000–14,000/yr; waivers 15–40%.",
+   "number_min": 10000,
+   "number_max": 14000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+    "quote": "Computer Science and Engineering 10 000 30% 7000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+    "quote": "Architecture 14 000 30 9800 Biochemistry 12 000 15 10 200",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Oulu",
+  "name_uz": "Oulu universiteti",
+  "city": "Oulu",
+  "website": "https://www.oulu.fi/en",
+  "attribute": "university_scholarships",
+  "value_uz": "Oulu universiteti: early bird chegirmasi va o'qish to'lovidan qisman ozod qilish (15–40%); 100% stipendiya yo'q. Nokia stipendiyasi — 3 000 EUR (ayrim dasturlar).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Tuition fee waiver 15–40%",
+    "Early bird discount",
+    "Nokia Scholarship €3,000"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+    "quote": "No. The University of Oulu does not offer scholarships that cover 100% of the tuition fee.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+    "quote": "can apply for a limited number of Nokia Scholarships of 3,000 euros each.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Oulu",
+  "name_uz": "Oulu universiteti",
+  "city": "Oulu",
+  "website": "https://www.oulu.fi/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: bakalavr darajasi + dasturga xos talablar + ingliz tili; ariza studyinfo.fi orqali.",
+  "value": {
+   "value_text": "Bachelor's + specific + English.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinfinland.fi/admissions/bachelors-and-masters-admissions",
+    "quote": "Master’s Programmes: A bachelor’s degree is required.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Oulu",
+  "name_uz": "Oulu universiteti",
+  "city": "Oulu",
+  "website": "https://www.oulu.fi/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuz 2027 xalqaro dasturlar: ariza 7–21-yanvar 2027 (studyinfo.fi).",
+  "value": {
+   "value_text": "7–21 Jan 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-21",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.oulu.fi/en/apply/international-programmes",
+    "quote": "Next application period for International Programmes will take place on 7-21 January 2027 for studies starting in autumn 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Jyväskylä",
+  "name_uz": "Yuvyaskulya universiteti",
+  "city": "Jyväskylä",
+  "website": "https://www.jyu.fi/en",
+  "attribute": "official_website",
+  "value_uz": "Magistratura: https://www.jyu.fi/en/study-with-us/masters-degree-programmes",
+  "value": {
+   "value_text": "https://www.jyu.fi/en/study-with-us/masters-degree-programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.jyu.fi/en/study-with-us/masters-degree-programmes",
+    "quote": "Our master’s degree programmes are open for applications from 7 to 21 January 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Jyväskylä",
+  "name_uz": "Yuvyaskulya universiteti",
+  "city": "Jyväskylä",
+  "website": "https://www.jyu.fi/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 498-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 498,
+   "number_max": 498,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Jyv%C3%A4skyl%C3%A4",
+    "quote": "QS World [ 11 ] 498 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Jyväskylä",
+  "name_uz": "Yuvyaskulya universiteti",
+  "city": "Jyväskylä",
+  "website": "https://www.jyu.fi/en",
+  "attribute": "fields_offered",
+  "value_uz": "biznes/iqtisodiyot, pedagogika, gumanitar fanlar, ijtimoiy fanlar, IT/informatika, tabiiy fanlar, san'at/dizayn (pedagogika va sport fanlari ayniqsa kuchli).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "education",
+    "humanities",
+    "social_sciences",
+    "it",
+    "natural_sciences",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
+    "quote": "Faculty of Education and Psychology Educational Sciences €12,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
+    "quote": "Faculty of Information Technology Artificial Intelligence €12,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Jyväskylä",
+  "name_uz": "Yuvyaskulya universiteti",
+  "city": "Jyväskylä",
+  "website": "https://www.jyu.fi/en",
+  "attribute": "programs",
+  "value_uz": "Bakalavr: Early Childhood Education, Immersive Software Engineering and AI, Business Innovation and Sustainability. Magistratura: Artificial Intelligence, Information Systems, High-performance Computing, Educational Sciences, Development Education and International Cooperation, Banking and International Finance, International Business and Entrepreneurship, Digital Marketing, Game Studies, Aquatic Sciences.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Artificial Intelligence (EN)",
+    "MSc Information Systems (EN)",
+    "MSc High-performance Computing (EN)",
+    "MA Educational Sciences (EN)",
+    "MA Development, Education and International Cooperation (EN)",
+    "MSc Banking and International Finance (EN)",
+    "MSc International Business and Entrepreneurship (EN)",
+    "MSc Digital Marketing and Corporate Communication (EN)",
+    "MA Game Studies (EN)",
+    "MSc Aquatic Sciences (EN)",
+    "BA Early Childhood Education (EN)",
+    "BSc Immersive Software Engineering and AI (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
+    "quote": "Faculty of Information Technology Artificial Intelligence €12,000 High-performance Computing* €12,000 Information Systems €12,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
+    "quote": "Jyväskylä School of Business and Economics Banking and International Finance €12,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
+    "quote": "Faculty of Information Technology Immersive Software Engineering and AI €16,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Jyväskylä",
+  "name_uz": "Yuvyaskulya universiteti",
+  "city": "Jyväskylä",
+  "website": "https://www.jyu.fi/en",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari: magistratura yiliga 10 000–14 000 EUR (biznes/IT 12 000, tabiiy fanlar 14 000); bakalavr 10 000–16 000 EUR. 2-yil uchun JYU Scholarship (1-yilda ≥55 ECTS bo'lsa).",
+  "value": {
+   "value_text": "Master's €10,000–14,000/yr; bachelor's €10,000–16,000/yr.",
+   "number_min": 10000,
+   "number_max": 16000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
+    "quote": "Faculty of Mathematics and Science Aquatic Sciences €14,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
+    "quote": "Business Innovation and Sustainability €10,000 Faculty of Information Technology Immersive Software Engineering and AI €16,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Jyväskylä",
+  "name_uz": "Yuvyaskulya universiteti",
+  "city": "Jyväskylä",
+  "website": "https://www.jyu.fi/en",
+  "attribute": "university_scholarships",
+  "value_uz": "JYU Scholarship — faqat 2-o'quv yili uchun, 1-yilda kamida 55 ECTS to'plaganlarga; 1-yil uchun universitet stipendiyasi yo'q.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "JYU Scholarship (2nd year, partial tuition)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
+    "quote": "for their second year of studies, a student should complete at least 55 ECTS credits of degree studies during their first year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Jyväskylä",
+  "name_uz": "Yuvyaskulya universiteti",
+  "city": "Jyväskylä",
+  "website": "https://www.jyu.fi/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: bakalavr darajasi, dasturga xos mezonlar, ingliz tili; onlayn intervyu (ayrim dasturlar).",
+  "value": {
+   "value_text": "Bachelor's + specific + English; online interviews for some.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinfinland.fi/admissions/bachelors-and-masters-admissions",
+    "quote": "Master’s Programmes: A bachelor’s degree is required.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.jyu.fi/en/study-with-us/masters-degree-programmes/how-to-apply-for-masters-programmes",
+    "quote": "Online interviews (if applicable) 17–24 March 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Jyväskylä",
+  "name_uz": "Yuvyaskulya universiteti",
+  "city": "Jyväskylä",
+  "website": "https://www.jyu.fi/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuz 2027 magistratura: ariza 7–21-yanvar 2027, ilovalar 28-yanvargacha, natijalar 8-aprelgacha.",
+  "value": {
+   "value_text": "7–21 Jan 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-21",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.jyu.fi/en/study-with-us/masters-degree-programmes/how-to-apply-for-masters-programmes",
+    "quote": "Timetable for master’s degree admissions Application period opens 7 January 2027 8:00 a.m. UTC+2 Deadline for submitting the application 21 January 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "University of Jyväskylä",
+  "name_uz": "Yuvyaskulya universiteti",
+  "city": "Jyväskylä",
+  "website": "https://www.jyu.fi/en",
+  "attribute": "dorm_cost",
+  "value_uz": "Talabalar uyida (KOAS/Soihtu) umumiy kvartirada xona oyiga 280–420 EUR, studiya 350–650 EUR.",
+  "value": {
+   "value_text": "Shared flat €280–420/month; studio €350–650.",
+   "number_min": 280,
+   "number_max": 650,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.jyu.fi/en/story/how-to-budget-for-student-life-in-finland",
+    "quote": "pical rent for a shared flat from a student accommodation provider in Jyväskylä (Soihtu or KOAS) is between 280 and 420 Euros",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "LUT University",
+  "name_uz": "LUT universiteti (Lappeenranta-Lahti texnologiya universiteti)",
+  "city": "Lappeenranta",
+  "website": "https://www.lut.fi/en",
+  "attribute": "official_website",
+  "value_uz": "Magistratura qabuli: https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes",
+  "value": {
+   "value_text": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/tuition-fees",
+    "quote": "The tuition fee for our international master's programmes is EUR 15,000 per each academic year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "LUT University",
+  "name_uz": "LUT universiteti (Lappeenranta-Lahti texnologiya universiteti)",
+  "city": "Lappeenranta",
+  "website": "https://www.lut.fi/en",
+  "attribute": "fields_offered",
+  "value_uz": "muhandislik, IT/informatika, biznes/iqtisodiyot, tabiiy fanlar, ijtimoiy fanlar (energetika, yashil texnologiyalar).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "business",
+    "natural_sciences",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/LUT_University",
+    "quote": "The university is ranked second in Finland in the fields of Physical Sciences and Business",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "LUT University",
+  "name_uz": "LUT universiteti (Lappeenranta-Lahti texnologiya universiteti)",
+  "city": "Lappeenranta",
+  "website": "https://www.lut.fi/en",
+  "attribute": "programs",
+  "value_uz": "Magistratura: Software Engineering, Data-Centric Engineering, Electrical Engineering, Energy Conversion, Sustainable Energy Systems, Nuclear Engineering, Mechanical Engineering, Circular Economy, Business Analytics, Supply Management. Bakalavr: Computational Science and AI, Energy Technology va b.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Software Engineering (EN)",
+    "MSc Data-Centric Engineering (EN)",
+    "MSc Electrical Engineering (EN)",
+    "MSc Energy Conversion (EN)",
+    "MSc Sustainable Energy Systems (EN)",
+    "MSc Nuclear Engineering (EN)",
+    "MSc Mechanical Engineering (EN)",
+    "MSc Circular Economy (EN)",
+    "MSc Business Analytics (EN)",
+    "MSc Supply Management (EN)",
+    "BSc Computational Science and Artificial Intelligence (EN)",
+    "BSc Energy Technology (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/tuition-fees",
+    "quote": "Master's Programme in Business Analytics Master's Programme in International Marketing Management",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "LUT University",
+  "name_uz": "LUT universiteti (Lappeenranta-Lahti texnologiya universiteti)",
+  "city": "Lappeenranta",
+  "website": "https://www.lut.fi/en",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari magistratura: yiliga 15 000 EUR; Early bird chegirmasi 5 000 EUR (1-yil 10 000 EUR) va 2-yil uchun LUT stipendiyasi 5 000 EUR (60 ECTS bajarilsa).",
+  "value": {
+   "value_text": "Master's €15,000/yr; effectively €10,000/yr with early bird + LUT scholarship.",
+   "number_min": 10000,
+   "number_max": 15000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/tuition-fees",
+    "quote": "The tuition fee for our international master's programmes is EUR 15,000 per each academic year",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+    "quote": "If you are required to pay tuition fees, you will receive an Early bird discount of EUR 5,000.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "LUT University",
+  "name_uz": "LUT universiteti (Lappeenranta-Lahti texnologiya universiteti)",
+  "city": "Lappeenranta",
+  "website": "https://www.lut.fi/en",
+  "attribute": "university_scholarships",
+  "value_uz": "Early bird chegirmasi 5 000 EUR (1-yil) va LUT scholarship 5 000 EUR (2-yil, 1-yilda kamida 60 ECTS).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Early bird discount €5,000",
+    "LUT scholarship €5,000 (2nd year)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+    "quote": "Second academic year: LUT scholarship If you are required to pay tuition fees, you will receive a LUT scholarship of EUR 5,000.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "LUT University",
+  "name_uz": "LUT universiteti (Lappeenranta-Lahti texnologiya universiteti)",
+  "city": "Lappeenranta",
+  "website": "https://www.lut.fi/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr darajasi + dasturga xos mezonlar; ingliz tili: IELTS Academic kamida 6.5 (yoki TOEFL iBT ekvivalenti).",
+  "value": {
+   "value_text": "Bachelor's + IELTS Academic 6.5.",
+   "number_min": 6.5,
+   "number_max": 6.5,
+   "unit": "IELTS",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/english-proficiency-for-masters-programmes",
+    "quote": "Only the following tests with at least the minimum required scores are accepted. IELTS Academic 6.5",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "LUT University",
+  "name_uz": "LUT universiteti (Lappeenranta-Lahti texnologiya universiteti)",
+  "city": "Lappeenranta",
+  "website": "https://www.lut.fi/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Uzluksiz (rolling) qabul: 1-oktabr 2026 – 31-mart 2027, joylar tugaguncha; tasdiqlangan hujjatlar 31-may 2027 gacha; o'qish avgust oxirida.",
+  "value": {
+   "value_text": "Rolling: 1 Oct 2026 – 31 Mar 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies",
+    "quote": "When to apply? 1 October 2026 at 08:00 (UTC+3)-31 March 2027 at 23:59 (UTC+3)",
+    "language": "en"
+   }
+  ]
+ }
+]

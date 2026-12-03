@@ -1,0 +1,981 @@
+[
+ {
+  "iso2": "EG",
+  "name": "American University in Cairo",
+  "name_uz": "Qohiradagi Amerika universiteti (AUC)",
+  "city": "New Cairo",
+  "website": "https://www.aucegypt.edu/",
+  "entity": "university",
+  "attribute": "official_website",
+  "value_uz": "Bakalavr qabuli sahifasi: https://www.aucegypt.edu/admissions/undergraduate",
+  "value": {
+   "value_text": "https://www.aucegypt.edu/admissions/undergraduate",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aucegypt.edu/admissions/undergraduate",
+    "quote": "Submit the online application form . Application is available online only.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "American University in Cairo",
+  "name_uz": "Qohiradagi Amerika universiteti (AUC)",
+  "city": "New Cairo",
+  "website": "https://www.aucegypt.edu/",
+  "entity": "university",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2021 reytingida 411-o'rin (Arab mintaqasida 9-o'rin); keyingi yillar uchun manba topilmadi.",
+  "value": {
+   "value_text": "QS 2021",
+   "number_min": 411,
+   "number_max": 411,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/American_University_in_Cairo",
+    "quote": "AUC is ranked 411th university globally and 9th in the \"Arab Region\" by QS World University Rankings in their 2021 rankings",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "American University in Cairo",
+  "name_uz": "Qohiradagi Amerika universiteti (AUC)",
+  "city": "New Cairo",
+  "website": "https://www.aucegypt.edu/",
+  "entity": "university",
+  "attribute": "fields_offered",
+  "value_uz": "Biznes, muhandislik, tabiiy fanlar, it, gumanitar fanlar, ijtimoiy fanlar, san'at.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "engineering",
+    "natural_sciences",
+    "it",
+    "humanities",
+    "social_sciences",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/programs-and-universities/",
+    "quote": "It is strong across business, engineering, the humanities, journalism, political science, and Arabic and Islamic civilisations.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/American_University_in_Cairo",
+    "quote": "business, global affairs and public policy, humanities and social sciences, and the school of sciences and engineering.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "American University in Cairo",
+  "name_uz": "Qohiradagi Amerika universiteti (AUC)",
+  "city": "New Cairo",
+  "website": "https://www.aucegypt.edu/",
+  "entity": "university",
+  "attribute": "programs",
+  "value_uz": "Hammasi ingliz tilida (36 bakalavr, 46 magistratura dasturi). Bakalavr: Computer Science (BS), Mechanical / Electronics & Communications / Construction Engineering (BS), Architecture (BArch), Business Administration (BBA), Economics, Political Science, Journalism & Mass Communication. Magistratura: MBA, MA International Relations, MPP Public Policy, MSc Engineering, LLM.",
+  "value": {
+   "value_text": "All English-taught: 36 undergraduate and 46 graduate programmes across business, global affairs & public policy, humanities & social sciences, sciences & engineering.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS Computer Science (EN)",
+    "BS Mechanical Engineering (EN)",
+    "BS Electronics and Communications Engineering (EN)",
+    "BS Construction Engineering (EN)",
+    "BArch Architecture (EN)",
+    "BBA Business Administration (EN)",
+    "BA Economics (EN)",
+    "BA Political Science (EN)",
+    "BA Journalism and Mass Communication (EN)",
+    "MBA (EN)",
+    "MA International Relations (EN)",
+    "MPP Public Policy (EN)",
+    "LLM (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/American_University_in_Cairo",
+    "quote": "The two campuses together host 36 undergraduate programs and 46 graduate programs.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/American_University_in_Cairo",
+    "quote": "AUC's engineering programs are accredited by ABET",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "American University in Cairo",
+  "name_uz": "Qohiradagi Amerika universiteti (AUC)",
+  "city": "New Cairo",
+  "website": "https://www.aucegypt.edu/",
+  "entity": "university",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun kredit-soat narxi 735 USD (magistratura, EMBA dan tashqari; bakalavr ham xuddi shu xalqaro tarif asosida); yiliga ~25 000–40 000 USD. To'lov faqat AQSh dollarida, har semestrda.",
+  "value": {
+   "value_text": "International flat rate USD 735 per credit hour; roughly USD 25,000–40,000/year; paid in USD each semester.",
+   "number_min": 25000,
+   "number_max": 40000,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aucegypt.edu/admissions/graduate/tuition-and-financial-support",
+    "quote": "International students, except for students enrolled in EMBA: the flat rate is $735 per credit hour.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/programs-and-universities/",
+    "quote": "Tuition is roughly USD 25,000-40,000 per year depending on program",
+    "language": "en"
+   },
+   {
+    "url": "https://www.aucegypt.edu/admissions/tuition-and-fees/payment-methods",
+    "quote": "International students must pay tuition and fees in US dollars.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "American University in Cairo",
+  "name_uz": "Qohiradagi Amerika universiteti (AUC)",
+  "city": "New Cairo",
+  "website": "https://www.aucegypt.edu/",
+  "entity": "university",
+  "attribute": "admission_requirements",
+  "value_uz": "Onlayn ariza; maktab attestati AUC minimal talablariga mos bo'lishi kerak; ingliz tili darajasi TOEFL, Academic IELTS yoki Duolingo bo'yicha aniqlanadi (testlar semestr boshlanishidan 2 yil ichida topshirilgan bo'lishi kerak). Ko'chirish uchun GPA kamida 2.0/4.0.",
+  "value": {
+   "value_text": "Online application; school certificate meeting AUC minimums; English placement via TOEFL, Academic IELTS or Duolingo (within 2 years); transfer GPA ≥2.0/4.0.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aucegypt.edu/admissions/undergraduate",
+    "quote": "English placement depends on your International TOEFL, Academic IELTS or Duolingo test scores. All tests should be completed no more than two years prior to the first day of the semester applied for.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.aucegypt.edu/admissions/undergraduate",
+    "quote": "The applicant's GPA should not be less than 2.0 on a scale of 4.0 for admission consideration.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "American University in Cairo",
+  "name_uz": "Qohiradagi Amerika universiteti (AUC)",
+  "city": "New Cairo",
+  "website": "https://www.aucegypt.edu/",
+  "entity": "university",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr muddatlari: Bahor 2027 — 1-noyabr (o'tgan); Kuz 2027 erta qabul — 1-fevral 2027; Kuz 2027 oddiy qabul — 1-iyun 2027. Har yili takrorlanadi.",
+  "value": {
+   "value_text": "Spring 2027: 1 Nov; Fall 2027 early admission: 1 Feb 2027; Fall 2027 regular admission: 1 Jun 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aucegypt.edu/admissions/undergraduate",
+    "quote": "Spring 2027 1 Feb ... Fall 2027 Early Admission 1 Jun ... Fall 2027 Regular Admission",
+    "language": "en"
+   },
+   {
+    "url": "https://www.aucegypt.edu/admissions/scholarships/excellence-program",
+    "quote": "Early Admission : February 1, 2027 Regular Admission : June 1, 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "German University in Cairo",
+  "name_uz": "Qohiradagi Nemis universiteti (GUC)",
+  "city": "New Cairo",
+  "website": "https://guc.edu.eg/",
+  "entity": "university",
+  "attribute": "official_website",
+  "value_uz": "Bakalavr qabuli: https://guc.edu.eg/en/admission/undergraduate/",
+  "value": {
+   "value_text": "https://guc.edu.eg/en/admission/undergraduate/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://guc.edu.eg/en/admission/undergraduate/",
+    "quote": "GUC Admission Evaluation includes: English Language Test Reasoning Test",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "German University in Cairo",
+  "name_uz": "Qohiradagi Nemis universiteti (GUC)",
+  "city": "New Cairo",
+  "website": "https://guc.edu.eg/",
+  "entity": "university",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, biznes, tabiiy fanlar, tibbiyot, huquq, san'at, it.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "business",
+    "natural_sciences",
+    "medicine",
+    "law",
+    "arts",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/programs-and-universities/",
+    "quote": "It is best known for engineering and business , with strong industrial links and an option for some students to study a semester or year in Germany.",
+    "language": "en"
+   },
+   {
+    "url": "https://guc.edu.eg/en/admission/undergraduate/tuition_fees",
+    "quote": "Faculties of  Engineering Faculty of Management Technology Faculty of Pharmacy and Biotechnology Faculty of Law and Legal Studies",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "German University in Cairo",
+  "name_uz": "Qohiradagi Nemis universiteti (GUC)",
+  "city": "New Cairo",
+  "website": "https://guc.edu.eg/",
+  "entity": "university",
+  "attribute": "programs",
+  "value_uz": "Hammasi ingliz tilida (nemis tili kurslari bilan). Bakalavr: Engineering (Media Engineering & Technology / IET / Mechatronics / Materials / Civil / Architecture), Management Technology (BBA), Pharmacy & Biotechnology, Law and Legal Studies, Applied Sciences and Arts, Dentistry. Magistratura, PhD, MBA dasturlari; Berlin kampusi.",
+  "value": {
+   "value_text": "English-taught: Engineering, Management Technology, Pharmacy & Biotechnology, Law & Legal Studies, Applied Sciences & Arts, Dentistry; master, PhD, MBA; GUC Berlin.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Engineering (Media Eng./IET/Mechatronics/Civil/Architecture) (EN)",
+    "BSc Management Technology (EN)",
+    "BSc Pharmacy and Biotechnology (EN)",
+    "LLB Law and Legal Studies (EN)",
+    "BA Applied Sciences and Arts (EN)",
+    "BDS Dentistry (EN)",
+    "Master programmes (EN)",
+    "MBA (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://guc.edu.eg/en/admission/undergraduate/tuition_fees",
+    "quote": "Faculties of  Engineering Faculty of Management Technology Faculty of Pharmacy and Biotechnology Faculty of Law and Legal Studies EUR 3,800 EUR 4,500 EUR 5,150 Faculty of Applied Sciences and Arts EUR 4,050 Faculty of Dentistry",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/programs-and-universities/",
+    "quote": "GUC , founded in 2003 in partnership with German technical universities, teaches in English with a German-influenced curriculum.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "German University in Cairo",
+  "name_uz": "Qohiradagi Nemis universiteti (GUC)",
+  "city": "New Cairo",
+  "website": "https://guc.edu.eg/",
+  "entity": "university",
+  "attribute": "tuition",
+  "value_uz": "Xorijiy talabalar uchun (2026/2027 yangi qabul) semestriga: muhandislik, menejment, farmatsiya, huquq 3 800 / 4 500 / 5 150 EUR (A/B/C toifalar), amaliy fanlar va san'at 4 050 EUR, stomatologiya 5 000–7 000 EUR. Yiliga ~7 600–14 000 EUR. Qo'shimcha: 420 EUR laboratoriya depoziti (qaytariladi).",
+  "value": {
+   "value_text": "Foreign students per semester (2026/27): Engineering/Management/Pharmacy/Law EUR 3,800–5,150; Applied Sciences & Arts EUR 4,050; Dentistry EUR 5,000–7,000 → ~EUR 7,600–14,000/year.",
+   "number_min": 7600,
+   "number_max": 14000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://guc.edu.eg/en/admission/undergraduate/tuition_fees",
+    "quote": "GUC Tuition Fees for Foreign Students  (per semester)  - for the New Comers starting in the Academic Year 2026-2027",
+    "language": "en"
+   },
+   {
+    "url": "https://guc.edu.eg/en/admission/undergraduate/tuition_fees",
+    "quote": "Faculty of Applied Sciences and Arts EUR 4,050 Faculty of Dentistry EUR 5,000 EUR 6,000 EUR 7,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "German University in Cairo",
+  "name_uz": "Qohiradagi Nemis universiteti (GUC)",
+  "city": "New Cairo",
+  "website": "https://guc.edu.eg/",
+  "entity": "university",
+  "attribute": "admission_requirements",
+  "value_uz": "Misr Thanaweya Amma, xalqaro sertifikatlar (IB, Fransuz sertifikati va boshqa ekvivalentlar) qabul qilinadi; baholardan tashqari GUC ingliz tili testi va mantiqiy fikrlash testi topshiriladi. Ariza baholash testi to'lovi 1 200 EGP.",
+  "value": {
+   "value_text": "Secondary certificates (Thanaweya Amma, IB and equivalents accredited by the Supreme Council of Universities); GUC English test + reasoning test; EGP 1,200 test fee.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://guc.edu.eg/en/admission/undergraduate/",
+    "quote": "the International Baccalaureate and other Equivalent Certificates accredited by the Supreme Council of Egyptian Universities and other concerned authorities.",
+    "language": "en"
+   },
+   {
+    "url": "https://guc.edu.eg/en/admission/undergraduate/tuition_fees",
+    "quote": "A non-refundable GUC evaluation tests fees of 1200 EGP to be paid at the time of submitting applications during Early and Regular Admission.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "British University in Egypt",
+  "name_uz": "Misrdagi Britaniya universiteti (BUE)",
+  "city": "El Shorouk",
+  "website": "https://www.bue.edu.eg/",
+  "entity": "university",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.bue.edu.eg/ (ta'lim tili ingliz).",
+  "value": {
+   "value_text": "https://www.bue.edu.eg/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/British_University_in_Egypt",
+    "quote": "Language English Colours Apricot White Blond Website bue.edu.eg",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "British University in Egypt",
+  "name_uz": "Misrdagi Britaniya universiteti (BUE)",
+  "city": "El Shorouk",
+  "website": "https://www.bue.edu.eg/",
+  "entity": "university",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2024 reytingida 1201–1400-o'rinlar.",
+  "value": {
+   "value_text": "QS 2024",
+   "number_min": 1201,
+   "number_max": 1400,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/British_University_in_Egypt",
+    "quote": "QS World [ 5 ] 1201–1400 (2024)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "British University in Egypt",
+  "name_uz": "Misrdagi Britaniya universiteti (BUE)",
+  "city": "El Shorouk",
+  "website": "https://www.bue.edu.eg/",
+  "entity": "university",
+  "attribute": "fields_offered",
+  "value_uz": "Biznes, muhandislik, it, tibbiyot, huquq, san'at, gumanitar fanlar, ijtimoiy fanlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "engineering",
+    "it",
+    "medicine",
+    "law",
+    "arts",
+    "humanities",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/programs-and-universities/",
+    "quote": "Strong in business, engineering, IT, dentistry, and pharmacy, all taught in English.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "British University in Egypt",
+  "name_uz": "Misrdagi Britaniya universiteti (BUE)",
+  "city": "El Shorouk",
+  "website": "https://www.bue.edu.eg/",
+  "entity": "university",
+  "attribute": "programs",
+  "value_uz": "Hammasi ingliz tilida, Misr va Buyuk Britaniya (validatsiya qilingan) diplomlari. Bakalavr: Engineering, Energy & Environmental Engineering, Information & Computer Science, Business Administration/Economics/Political Science, Dentistry, Pharmacy, Medicine, Nursing, Physiotherapy, Law, Mass Communication, Arts & Design.",
+  "value": {
+   "value_text": "English-taught, UK-validated: 12 faculties incl. Engineering, Energy & Environmental Eng., Information & Computer Science, Business/Economics/Political Science, Dentistry, Pharmacy, Medicine, Nursing, Physiotherapy, Law, Mass Communication, Arts & Design.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BEng Engineering (EN)",
+    "BEng Energy and Environmental Engineering (EN)",
+    "BSc Information and Computer Science (EN)",
+    "BSc Business Administration (EN)",
+    "BSc Economics / Political Science (EN)",
+    "BDS Dentistry (EN)",
+    "BPharm Pharmacy (EN)",
+    "MBBCh Medicine (EN)",
+    "BSc Nursing (EN)",
+    "LLB Law (EN)",
+    "BA Mass Communication (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/British_University_in_Egypt",
+    "quote": "Faculty of Energy and Environmental Engineering Faculty of Information & Computer Science Faculty of Law Faculty of Mass Communication Faculty of Nursing Faculty of Pharmacy Faculty of Physiotherapy Faculty of medicine",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/programs-and-universities/",
+    "quote": "BUE in El Shorouk runs programs validated by British university partners , awarding both an Egyptian and a UK-validated qualification.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "British University in Egypt",
+  "name_uz": "Misrdagi Britaniya universiteti (BUE)",
+  "city": "El Shorouk",
+  "website": "https://www.bue.edu.eg/",
+  "entity": "university",
+  "attribute": "tuition",
+  "value_uz": "Ingliz tilli xususiy universitetlar (GUC, BUE, MUST, MIU) uchun xalqaro tarif yiliga ~5 000–15 000+ USD, tibbiyot/stomatologiya/farmatsiya 12 000–20 000+ USD. BUE ning rasmiy xorijiy talabalar narx jadvali topilmadi.",
+  "value": {
+   "value_text": "English-medium private (incl. BUE): ~USD 5,000–15,000+/year; medicine/dentistry/pharmacy USD 12,000–20,000+.",
+   "number_min": 5000,
+   "number_max": 20000,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/costs-and-funding/",
+    "quote": "Most subjects USD 5,000-15,000+ Medicine / dentistry / pharmacy Higher (often USD 12,000-20,000+) GUC, BUE, MUST, MIU, Heliopolis, Future University",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "British University in Egypt",
+  "name_uz": "Misrdagi Britaniya universiteti (BUE)",
+  "city": "El Shorouk",
+  "website": "https://www.bue.edu.eg/",
+  "entity": "university",
+  "attribute": "admission_requirements",
+  "value_uz": "Maktab attestati (A-Level, IB, AQSh diplomi yoki ekvivalent) va fan talablari; ingliz tili: IELTS Academic 6.0–6.5 yoki TOEFL iBT 79–95 (ingliz tilida o'qiganlar uchun istisno mumkin). Ariza to'g'ridan-to'g'ri universitetning xalqaro qabul bo'limiga.",
+  "value": {
+   "value_text": "Secondary qualification + subject requirements; IELTS 6.0–6.5 / TOEFL 79–95; apply directly to BUE international admissions.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/admissions-and-application/",
+    "quote": "AUC, GUC, BUE, MUST, MIU, Heliopolis, and Future University all have dedicated international admissions teams",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/admissions-and-application/",
+    "quote": "Language requirement Test Typical minimum IELTS Academic 6.0-6.5 (AUC at the higher end) TOEFL iBT 79-95",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Al-Azhar University",
+  "name_uz": "Al-Azhar universiteti",
+  "city": "Cairo",
+  "website": "https://www.azhar.edu.eg/",
+  "entity": "university",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.azhar.edu.eg/ . O'zbekiston fuqarolari 2021-yildan faqat Vazirlar Mahkamasi huzuridagi Din ishlari qo'mitasi tavsiyasi bilan qabul qilinadi.",
+  "value": {
+   "value_text": "https://www.azhar.edu.eg/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Al-Azhar_University",
+    "quote": "Campus Urban Website azhar .edu .eg",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Al-Azhar University",
+  "name_uz": "Al-Azhar universiteti",
+  "city": "Cairo",
+  "website": "https://www.azhar.edu.eg/",
+  "entity": "university",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 1001–1200-o'rinlar.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 1001,
+   "number_max": 1200,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Al-Azhar_University",
+    "quote": "QS World [ 1 ] 1001-1200 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Al-Azhar University",
+  "name_uz": "Al-Azhar universiteti",
+  "city": "Cairo",
+  "website": "https://www.azhar.edu.eg/",
+  "entity": "university",
+  "attribute": "fields_offered",
+  "value_uz": "Gumanitar fanlar, huquq, tibbiyot, muhandislik, qishloq xo'jaligi, tabiiy fanlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "law",
+    "medicine",
+    "engineering",
+    "agriculture",
+    "natural_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/programs-and-universities/",
+    "quote": "Islamic theology (Usul al-Din) and Sharia Arabic language and literature Da'wa (Islamic outreach) and Islamic studies But the university also runs modern faculties in medicine, engineering, agriculture, pharmacy, and the sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Al-Azhar University",
+  "name_uz": "Al-Azhar universiteti",
+  "city": "Cairo",
+  "website": "https://www.azhar.edu.eg/",
+  "entity": "university",
+  "attribute": "programs",
+  "value_uz": "Asosan arab tilida. Bakalavr: Usul ad-Din (islom aqidasi), Shariat va huquq, Arab tili va adabiyoti, Da'vat va islomshunoslik, shuningdek Tibbiyot, Muhandislik, Farmatsiya, Qishloq xo'jaligi, Fanlar (zamonaviy fakultetlarda majburiy islomshunoslik kurslari bilan). Magistratura va PhD: islomshunoslik, arab tili.",
+  "value": {
+   "value_text": "Mostly Arabic: Usul al-Din, Sharia & Law, Arabic Language & Literature, Da'wa, plus Medicine, Engineering, Pharmacy, Agriculture, Sciences.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BA Usul al-Din / Islamic Theology (AR)",
+    "BA Sharia and Law (AR)",
+    "BA Arabic Language and Literature (AR)",
+    "BA Da'wa and Islamic Studies (AR)",
+    "MBBCh Medicine (AR)",
+    "BSc Engineering (AR)",
+    "BPharm Pharmacy (AR)",
+    "BSc Agriculture (AR)",
+    "MA/PhD Islamic Studies (AR)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/programs-and-universities/",
+    "quote": "students at these faculties combine the modern curriculum with required Islamic studies coursework.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Al-Azhar University",
+  "name_uz": "Al-Azhar universiteti",
+  "city": "Cairo",
+  "website": "https://www.azhar.edu.eg/",
+  "entity": "university",
+  "attribute": "tuition",
+  "value_uz": "Ko'plab musulmon xorijiy talabalar uchun Misr hukumati ko'magida o'qish bepul, ko'pincha yotoqxona va kichik stipendiya bilan.",
+  "value": {
+   "value_text": "Free for many Muslim international students (Egyptian government support), often with accommodation and a modest stipend.",
+   "number_min": 0,
+   "number_max": 0,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/costs-and-funding/",
+    "quote": "Al-Azhar is free for many Muslim international students under long-running Egyptian government support, often including accommodation and a modest stipend.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Al-Azhar University",
+  "name_uz": "Al-Azhar universiteti",
+  "city": "Cairo",
+  "website": "https://www.azhar.edu.eg/",
+  "entity": "university",
+  "attribute": "admission_requirements",
+  "value_uz": "O'zbekiston fuqarolari Din ishlari qo'mitasi qoshidagi Maslahat kengashiga hujjat topshiradi: ariza, pasport/ID nusxasi, 11-sinf attestati (yoki o'rta maxsus/oliy ma'lumot hujjati), shaxsiy ma'lumotlar va tarjimai hol. Ro'yxat Al-Azharga yuboriladi. Arab tili bilimi talab qilinadi.",
+  "value": {
+   "value_text": "Uzbek citizens apply via the Religious Affairs Committee's Advisory Board: application, passport/ID, secondary (11th grade) certificate, personal details and biography; Arabic required.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kun.uz/en/news/2021/06/24/citizens-of-uzbekistan-to-be-admitted-to-al-azhar-institutions-only-on-recommendation-of-the-committee-on-religious-affairs",
+    "quote": "Citizens of Uzbekistan wishing to study at Al-Azhar must submit copies of the following documents to the Advisory Board: Application (sample form); Copy of passport or ID card;",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/programs-and-universities/",
+    "quote": "Many students apply through religious or government channels in their home country in addition to Al-Azhar itself.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Al-Azhar University",
+  "name_uz": "Al-Azhar universiteti",
+  "city": "Cairo",
+  "website": "https://www.azhar.edu.eg/",
+  "entity": "university",
+  "attribute": "application_deadlines",
+  "value_uz": "O'zbekiston fuqarolari uchun Din ishlari qo'mitasining Maslahat kengashi arizalarni yil davomida, 1-avgustdan 30-iyungacha qabul qiladi (2021-yilgi tartib bo'yicha). Keyingi muddat: 2027-06-30 (tasdiqlang).",
+  "value": {
+   "value_text": "Uzbek applications to the Advisory Board accepted 1 Aug – 30 Jun (per 2021 procedure).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-06-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kun.uz/en/news/2021/06/24/citizens-of-uzbekistan-to-be-admitted-to-al-azhar-institutions-only-on-recommendation-of-the-committee-on-religious-affairs",
+    "quote": "Applications of Uzbek citizens for admission to the educational complex next year will be accepted by the Advisory Board during the year – from August 1, 2021 to June 30, 2022.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Egypt-Japan University of Science and Technology",
+  "name_uz": "Misr-Yaponiya fan va texnologiya universiteti (E-JUST)",
+  "city": "New Borg El Arab",
+  "website": "https://ejust.edu.eg/",
+  "entity": "university",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://ejust.edu.eg/ (ta'lim tili ingliz).",
+  "value": {
+   "value_text": "https://ejust.edu.eg/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Egypt-Japan_University_of_Science_and_Technology",
+    "quote": "Language English Website ejust .edu .eg",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Egypt-Japan University of Science and Technology",
+  "name_uz": "Misr-Yaponiya fan va texnologiya universiteti (E-JUST)",
+  "city": "New Borg El Arab",
+  "website": "https://ejust.edu.eg/",
+  "entity": "university",
+  "attribute": "world_ranking",
+  "value_uz": "THE 2024 reytingida 601–800-o'rinlar (QS da yo'q); Misrda THE Impact bo'yicha 1-o'rin.",
+  "value": {
+   "value_text": "THE 2024",
+   "number_min": 601,
+   "number_max": 800,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Egypt-Japan_University_of_Science_and_Technology",
+    "quote": "Year THE World University Rankings THE Impact Rankings Egypt Rank 2024 [ 7 ] 601–800th --- 1st",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Egypt-Japan University of Science and Technology",
+  "name_uz": "Misr-Yaponiya fan va texnologiya universiteti (E-JUST)",
+  "city": "New Borg El Arab",
+  "website": "https://ejust.edu.eg/",
+  "entity": "university",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, it, tabiiy fanlar, biznes, gumanitar fanlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business",
+    "humanities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Egypt-Japan_University_of_Science_and_Technology",
+    "quote": "School of Electronics, Communications and Computer Engineering (ECCE): Electrical Power Engineering Program. Electronics & Communications Engineering Program. Computer Science & Engineering Program.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Egypt-Japan University of Science and Technology",
+  "name_uz": "Misr-Yaponiya fan va texnologiya universiteti (E-JUST)",
+  "city": "New Borg El Arab",
+  "website": "https://ejust.edu.eg/",
+  "entity": "university",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida (yapon hamkorligi). Bakalavr/Magistratura/PhD: Electrical Power Engineering, Electronics & Communications Engineering, Computer Science & Engineering, Biomedical & Bioinformatics Engineering, Industrial & Manufacturing, Mechatronics & Robotics, Materials Science, Chemicals & Petrochemicals, Energy Resources, Environmental Engineering; Basic and Applied Sciences.",
+  "value": {
+   "value_text": "English-taught engineering & sciences (BSc/MSc/PhD).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc/MSc Computer Science and Engineering (EN)",
+    "BSc/MSc Electronics and Communications Engineering (EN)",
+    "BSc Electrical Power Engineering (EN)",
+    "BSc Biomedical and Bioinformatics Engineering (EN)",
+    "BSc/MSc Mechatronics and Robotics Engineering (EN)",
+    "BSc Industrial and Manufacturing Engineering (EN)",
+    "BSc/MSc Materials Science and Engineering (EN)",
+    "BSc Chemicals and Petrochemicals Engineering (EN)",
+    "MSc/PhD Energy Resources Engineering (EN)",
+    "MSc/PhD Environmental Engineering (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Egypt-Japan_University_of_Science_and_Technology",
+    "quote": "School of Innovative Design Engineering (IDE): Industrial & Manufacturing Engineering Program. Mechatronics and Robotics Engineering Program. Materials Science & Engineering Program.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Egypt-Japan_University_of_Science_and_Technology",
+    "quote": "Chemicals and Petrochemicals Engineering Program. Energy Resources Engineering Program. Environmental Engineering Program.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "EG",
+  "name": "American University in Cairo",
+  "name_uz": "Qohiradagi Amerika universiteti (AUC)",
+  "city": "New Cairo",
+  "website": "https://www.aucegypt.edu/",
+  "attribute": "university_scholarships",
+  "value_uz": "AUC Excellence Scholarship Program: o'qish to'lovining 20–100% i (akademik yutuq, International Diversity — xalqaro talabalar uchun 30% gacha, iste'dod, yetakchilik/jamoat ishi, liberal arts mutaxassisliklari toifalari).",
+  "value": {
+   "value_text": "Excellence Scholarship Program: 20–100% tuition; International Diversity category up to 30%.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Excellence Scholarship – Academic Achievement (20–100%)",
+    "International Diversity (up to 30%)",
+    "Talents (up to 30%)",
+    "Leadership & Community Service (up to 30%)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aucegypt.edu/admissions/scholarships/excellence-program",
+    "quote": "may provide tuition coverage from 20% to 100% in total, for the very best students eligible in the various categories.",
+    "language": "en"
+   }
+  ]
+ }
+]

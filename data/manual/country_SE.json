@@ -1,0 +1,556 @@
+[
+ {
+  "entity": "country",
+  "iso2": "SE",
+  "attribute": "safety",
+  "value_uz": "Shvetsiya umuman xavfsiz, ammo Kanada hukumati terrorizm tahdidi sababli 'yuqori ehtiyotkorlik' darajasini beradi (2026). Stokgolm, Gyoteborg va Malmyoda guruhlar (banda) bilan bog'liq zo'ravonlik uchraydi; gavjum joylarda cho'ntakkesarlik bor.",
+  "value": {
+   "value_text": "Generally safe; Canada: 'exercise a high degree of caution' due to terrorism threat (2026). Gang-related violence in Stockholm, Gothenburg, Malmö; pickpocketing in crowded places.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://travel.gc.ca/destinations/sweden",
+    "quote": "Exercise a high degree of caution in Sweden due to the threat of terrorism.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/sweden/safety-and-security",
+    "quote": "Take particular care of your belongings in major cities as pickpockets often target tourists for passports and cash. Violent crime does occur. Gang-related crime, including knife crime, shootings and explosions, has been reported in Malmö, Stockholm and Gothenburg.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SE",
+  "attribute": "student_work_hours",
+  "value_uz": "2026-yil 11-iyundan keyin berilgan talaba yashash ruxsatnomasi bilan (bakalavr/magistr) semestr davomida haftasiga ko'pi bilan 15 soat ishlash mumkin; iyun, iyul, avgustda cheklov yo'q. Ta'lim tarkibidagi amaliyot va universitetdagi tadqiqot ishi cheklovga kirmaydi. Oshirib yuborilsa ruxsatnoma bekor qilinishi yoki uzaytirilmasligi mumkin. Alohida ish ruxsatnomasi kerak emas.",
+  "value": {
+   "value_text": "Since 11 June 2026: max 15 h/week during semesters for bachelor/master students on a study permit; unlimited in June–August; exceptions for education-related work. Exceeding may lead to withdrawal/refusal of extension.",
+   "number_min": 15,
+   "number_max": 15,
+   "unit": "h/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+    "quote": "If you are studying at bachelor's or master's level, you may work a maximum of 15 hours per week in Sweden. This applies if your residence permit was granted on or after 11 June 2026. Your residence permit may be withdrawn if you work more than 15 hours per week.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinsweden.se/news/new-rules-for-residence-permits-for-studies/",
+    "quote": "You may work up to 15 hours per week during the semester. There are no limitations to working hours during the summer months of June, July, and August.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinsweden.se/moving-to-sweden/work-internships/",
+    "quote": "If you are a fee-paying student, you can work up to 15 hours a week alongside your studies.",
+    "language": "en"
+   },
+   {
+    "url": "https://newlandchase.com/sweden-improves-pathways-for-researchers-and-doctoral-candidates-tightens-conditions-for-higher-education-students-ahead-of-graduates-recruitment/",
+    "quote": "Student-permit holders may work a maximum of 15 hours per week during semesters. Work during June, July, and August is uncapped.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SE",
+  "attribute": "part_time_wage",
+  "value_uz": "Shvetsiyada qonuniy eng kam ish haqi yo'q — u jamoaviy shartnomalar bilan belgilanadi. 2026-yilda kirish darajasidagi ish haqi: mehmonxona/restoran ~25 000–26 000 SEK/oy, savdo ~25 500–27 000 SEK/oy (yalpi, to'liq stavka); umuman 24 000–31 000 SEK/oy. Bu taxminan soatiga 145–185 SEK ga to'g'ri keladi.",
+  "value": {
+   "value_text": "No statutory minimum wage; collective agreements set entry-level floors of about SEK 24,000–31,000/month gross (2026); hotel & restaurant ~25,000–26,000, retail ~25,500–27,000.",
+   "number_min": 24000,
+   "number_max": 31000,
+   "unit": "SEK/month (full-time gross)",
+   "currency": "SEK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://employsome.com/?p=6988",
+    "quote": "Sweden has no minimum wage set by law. Instead, about 700 collective agreements set pay floors for roughly 90% of employees. Entry-level rates for adults run from about SEK 24,000 to SEK 31,000 a month, by sector.",
+    "language": "en"
+   },
+   {
+    "url": "https://employsome.com/?p=6988",
+    "quote": "Hotel and restaurant (Visita/HRF) About 25,000 to 26,000 About 2,170 to 2,260 Retail trade (Svensk Handel/Handels) About 25,500 to 27,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SE",
+  "attribute": "post_study_work_visa",
+  "value_uz": "O'qishni tugatgach (bakalavr yoki magistr) ish qidirish yoki biznes ochish uchun 1 yilgacha yashash ruxsatnomasi berilishi mumkin (doktorantlar uchun 1 yildan 18 oygacha). Ariza joriy ruxsatnoma tugashidan oldin topshirilishi kerak. Ish topilsa — ish ruxsatnomasiga o'tiladi (kamida 2 semestr o'qigan bo'lish kerak).",
+  "value": {
+   "value_text": "Residence permit to look for work/start a business after studies: up to 1 year after bachelor/master, 1 year–18 months after PhD; apply before current permit expires; then switch to work permit.",
+   "number_min": 12,
+   "number_max": 12,
+   "unit": "months",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.migrationsverket.se/en/you-want-to-extend/study/look-for-work-after-completing-your-studies-in-sweden.html",
+    "quote": "After completing bachelor’s or master’s level studies, you can be granted a residence permit for up to one year. After completing doctoral studies, you can be granted a residence permit for between one year and 18 months.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinsweden.se/moving-to-sweden/permits-visas/",
+    "quote": "Want to work in Sweden after your studies? You can apply to extend your residence permit for an extra 12 months. During this time you can search for jobs or start a company .",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinsweden.se/moving-to-sweden/work-internships/",
+    "quote": "Did you know that you can apply to extend your residence permit for an extra 12 months to find a job or start a company?",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SE",
+  "attribute": "residence_path",
+  "value_uz": "Yo'l: talaba ruxsatnomasi → ish qidirish ruxsatnomasi (1 yil) → ish ruxsatnomasi (2026-yil 1-iyundan maosh median maoshning kamida 90% i, ya'ni ~34 470 SEK/oy; talabadan to'g'ridan-to'g'ri o'tganda talab qo'llanmaydi) → ish ruxsatnomasi bilan 4 yil ishlagach doimiy yashash ruxsatnomasi (o'zini ta'minlash va tartibli hayot talabi bilan).",
+  "value": {
+   "value_text": "Study permit → job-seeker permit (≤1 yr) → work permit (salary ≥90% of median, SEK 34,470/month from June 2026; students switching are exempt initially) → permanent residence after 4 years with a work permit.",
+   "number_min": 4,
+   "number_max": 4,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.migrationsverket.se/en/you-want-to-extend/work/employee-or-self-employed/employees.html",
+    "quote": "If you have worked in Sweden with a permit for work for at least four years, you can also choose to apply for a permanent residence permit at the same time.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.migrationsverket.se/en/you-want-to-extend/work/employee-or-self-employed/employees.html",
+    "quote": "To meet the salary requirement, you must have a monthly salary/wages of at least SEK 34,470 . This corresponds to 90 percent of the current median salary",
+    "language": "en"
+   },
+   {
+    "url": "https://www.migrationsverket.se/en/you-want-to-apply/work/employee-or-self-employed/students-who-have-found-work.html",
+    "quote": "If you hold a residence permit as a student or researcher in Sweden when you apply for a work permit, you are exempt from the salary requirement for work permits.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SE",
+  "attribute": "rent_monthly",
+  "value_uz": "Ijara oyiga odatda 3 000–7 000 SEK (Stokgolm/Gyoteborgda qimmatroq). Talabalar byudjetida turar joy 4 900 SEK/oy. KTH misollari (2026): koridor xonasi 3 800, umumiy kvartira 4 350, KTH yotoqxonasi 8 200 SEK/oy.",
+  "value": {
+   "value_text": "Typical student rent SEK 3,000–7,000/month (budget SEK 4,900); KTH 2026 examples SEK 3,800–8,200.",
+   "number_min": 3000,
+   "number_max": 7000,
+   "unit": "SEK/month",
+   "currency": "SEK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinsweden.se/moving-to-sweden/accommodation-budget/",
+    "quote": "Your monthly rent will probably cost between SEK 3,000 – 7,000 SEK.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinsweden.se/moving-to-sweden/accommodation-budget/",
+    "quote": "Food: SEK 2,716 Accommodation: SEK 4,900 Local travel: SEK 650",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kth.se/en/studies/student-life/cost-of-living-and-student-budget-1.1341975",
+    "quote": "Monthly cost in SEK (2026) Zi- Cing Alexandra Runze Housing 3 800 (Corridor room) 4 350 (Shared apartment) 8 200 (KTH Housing)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SE",
+  "attribute": "food_monthly",
+  "value_uz": "Oziq-ovqat: oyiga taxminan 2 716 SEK (Study in Sweden byudjeti); KTH talabalari 2 000–3 000 SEK sarflaydi (2026).",
+  "value": {
+   "value_text": "Food about SEK 2,716/month (official budget); KTH students 2026: SEK 2,000–3,000.",
+   "number_min": 2000,
+   "number_max": 3000,
+   "unit": "SEK/month",
+   "currency": "SEK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinsweden.se/plan-your-studies/fees-costs/",
+    "quote": "Food: SEK 2,716 Accommodation: SEK 4,900 Local travel: SEK 650",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kth.se/en/studies/student-life/cost-of-living-and-student-budget-1.1341975",
+    "quote": "Food 2 500 2 000 3 000 Transport 650* 650* 300",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SE",
+  "attribute": "transport_monthly",
+  "value_uz": "Mahalliy transport: oyiga ~650 SEK (Stokgolm SL talaba oylik chiptasi chegirmali narxi, 2026).",
+  "value": {
+   "value_text": "Local transport ~SEK 650/month (SL discounted student monthly ticket, Stockholm 2026).",
+   "number_min": 650,
+   "number_max": 650,
+   "unit": "SEK/month",
+   "currency": "SEK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinsweden.se/moving-to-sweden/accommodation-budget/",
+    "quote": "Food: SEK 2,716 Accommodation: SEK 4,900 Local travel: SEK 650",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kth.se/en/studies/student-life/cost-of-living-and-student-budget-1.1341975",
+    "quote": "Transport 650* 650* 300 Insurance 0** 0** 0** Hobbies 900 3 000 1 500 Total 7 850 10 000 13 000 *Discounted student monthly ticket via Stockholm's public transport, SL .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SE",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Migratsiya agentligi talabi (2026-yil arizalari): oyiga kamida 10 656 SEK (~980 EUR) — butun o'qish davri uchun moliyaviy ta'minotni ko'rsatish kerak. Bepul turar joy bo'lsa 4 736 SEK, bepul ovqat bo'lsa 2 960 SEK kamaytiriladi.",
+  "value": {
+   "value_text": "Maintenance requirement (2026 applications): at least SEK 10,656/month for the whole study period (~€980).",
+   "number_min": 10656,
+   "number_max": 10656,
+   "unit": "SEK/month",
+   "currency": "SEK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+    "quote": "The maintenance requirement is at least SEK 10,656 per month, if you applied in 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinsweden.se/moving-to-sweden/accommodation-budget/",
+    "quote": "You’ll need a minimum of SEK 10,656 per month to cover your living costs.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.migrationsverket.se/en/you-want-to-extend/study/look-for-work-after-completing-your-studies-in-sweden.html",
+    "quote": "The maintenance requirement is at least SEK 10,656 per month, if you applied in 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SE",
+  "attribute": "tuition_range",
+  "value_uz": "EI/EEA dan tashqari talabalar uchun o'qish to'lovi yiliga taxminan 80 000–320 000 SEK (o'rtacha ~160 000 SEK): ijtimoiy/gumanitar 80 000–135 000, texnika/tabiiy fanlar 140 000–185 000, arxitektura/dizayn 210 000–320 000 SEK. Ariza to'lovi 900 SEK.",
+  "value": {
+   "value_text": "Non-EU tuition about SEK 80,000–320,000 per academic year (average ~SEK 160,000).",
+   "number_min": 80000,
+   "number_max": 320000,
+   "unit": "SEK/year",
+   "currency": "SEK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinsweden.se/plan-your-studies/fees-costs/",
+    "quote": "On average, tuition fees are around SEK 160,000 per academic year. But the total can be lower or higher depending on what and where you study. In general, tuition fees range from about SEK 80,000 to SEK 320,000 per academic year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SE",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'zbekiston fuqarolari 3 oydan ortiq o'qish uchun Migratsiya agentligi (Migrationsverket) orqali onlayn yashash ruxsatnomasiga (residence permit for higher education) ariza topshiradi. Shartlar: amaldagi pasport; to'liq kunlik o'qishga yakuniy qabul; birinchi o'qish to'lovi oldindan to'langan bo'lishi; oyiga kamida 10 656 SEK moliyaviy ta'minot (bank ko'chirmasi 4 oydan eski emas); 1 yildan kam o'qish bo'lsa — tibbiy sug'urta. Davlat boji 1 500 SEK (SI stipendiatlari ozod). Pasportni ko'rsatish va barmoq izi Shvetsiya elchixonasi/konsulligida (O'zbekiston uchun mintaqaviy — Istanbul/Moskva; arizada elchixonani tanlaysiz). Ko'rib chiqish: arizalarning 75% i 3 oy ichida.",
+  "value": {
+   "value_text": "Residence permit for higher education via Migrationsverket e-service: valid passport, final admission to full-time studies, first tuition instalment paid, maintenance ≥SEK 10,656/month, health insurance if <1 year; fee SEK 1,500; passport check/fingerprints at a Swedish embassy; 75% decided within 3 months.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+    "quote": "You must have paid any tuition fees before applying You are only considered to be finally admitted once you have paid your tuition fee.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+    "quote": "Adults: SEK 1,500 Children under 18 years of age: SEK 750 You will not receive a refund if your application is rejected.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+    "quote": "75% of recently decided cases have been decided within: 3 months",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinsweden.se/moving-to-sweden/permits-visas/",
+    "quote": "But first, you must be admitted to full-time accredited university studies in Sweden and have paid your first tuition fee instalment.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SE",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Asosiy rad etish sabablari (talablar bajarilmasa): yetarli mablag' yo'q (oyiga 10 656 SEK), o'qish to'lovi to'lanmagan/yakuniy qabul yo'q, sug'urta yo'q, pasport muddati qisqa; uzaytirishda — 2026-yildan o'qish natijalari yetarli emas (1-yil 37,5 kredit, keyin 45 kredit) yoki haftasiga 15 soatdan ortiq ishlash.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Insufficient funds (< SEK 10,656/month)",
+    "Tuition fee not paid / not finally admitted",
+    "No comprehensive health insurance (<1 year studies)",
+    "Passport validity",
+    "Extensions: insufficient study progress (37.5 credits in year 1, 45 later)",
+    "Extensions: working more than 15 h/week"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+    "quote": "You must have paid any tuition fees before applying You are only considered to be finally admitted once you have paid your tuition fee.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+    "quote": "Your application for an extended residence permit may also be refused if you have worked more than 15 hours per week.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinsweden.se/news/new-rules-for-residence-permits-for-studies/",
+    "quote": "You will need to show that you have completed 37.5 credits during year 1. You will need to show that you have completed 45 credits from your second year and onwards.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SE",
+  "attribute": "language_requirements",
+  "value_uz": "Ingliz tilidagi bakalavr va ko'pchilik magistratura dasturlari uchun umumiy talab — Shvetsiya 'English 6' darajasi (odatda IELTS Academic 6.5, har bo'lim kamida 5.5). Faqat IELTS Academic/Online/UKVI qabul qilinadi, General Training qabul qilinmaydi.",
+  "value": {
+   "value_text": "General requirement English 6/English Level 2 for bachelor and most master programmes (≈ IELTS Academic 6.5, no band <5.5); IELTS General Training not accepted.",
+   "number_min": 6.5,
+   "number_max": 6.5,
+   "unit": "IELTS",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+    "quote": "For courses and programmes at the bachelor's level, the general entry requirement for English is studies equivalent to the Swedish upper secondary course English 6/English Level 2*.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+    "quote": "We only accept IELTS Academic, IELTS Online, IELTS UKVI (Academic) and IELTS One Skill Retake (Academic). Please note that we do not accept IELTS General Training or IELTS Indicator.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SE",
+  "attribute": "hidden_costs",
+  "value_uz": "Majburiy/qo'shimcha xarajatlar: universityadmissions.se ariza to'lovi 900 SEK; yashash ruxsatnomasi boji 1 500 SEK; 1 yildan kam o'qishda tibbiy sug'urta; o'qish to'lovi oldindan (1-to'lov) to'lanadi; darsliklar ~750 SEK/oy; talabalar ittifoqi a'zoligi 50–350 SEK; uy navbatiga yozilish to'lovi; shifokor qabuli 250–400 SEK.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Application fee SEK 900",
+    "Residence permit fee SEK 1,500",
+    "Health insurance if <1 year",
+    "First tuition instalment before permit",
+    "Textbooks ~SEK 750/month",
+    "Student union SEK 50–350",
+    "Doctor visit SEK 250–400"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinsweden.se/plan-your-studies/fees-costs/",
+    "quote": "The fee is SEK 900, regardless of how many programmes you apply for.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+    "quote": "Adults: SEK 1,500 Children under 18 years of age: SEK 750",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinsweden.se/plan-your-studies/fees-costs/",
+    "quote": "You might need to spend SEK 750 per month on course textbooks.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinsweden.se/plan-your-studies/fees-costs/",
+    "quote": "Want to join the student union? Your membership fee could range from SEK 50 – 350.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SE",
+  "attribute": "healthcare_students",
+  "value_uz": "1 yildan ortiq o'qisangiz Aholi reestriga yozilib, personnummer olasiz va shvedlar bilan bir xil sharoitda tibbiy xizmatdan foydalanasiz (shifokor qabuli ~250–400 SEK). 1 yildan kam bo'lsa — sug'urtani o'zingiz yoki universitet (Kammarkollegiet sug'urtasi) orqali olasiz. Tish davolash juda qimmat.",
+  "value": {
+   "value_text": "Stay >1 year: register in population register, personnummer → same access/fees as Swedes (~SEK 250–400 per doctor visit). <1 year: own insurance or university's Kammarkollegiet plan.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinsweden.se/moving-to-sweden/health-insurance/",
+    "quote": "With it you’ll have access to the same health benefits – and pay the same patient fees – as Swedes. And might pay around SEK 250 – 400 for a doctor’s appointment, depending on where you live.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinsweden.se/moving-to-sweden/health-insurance/",
+    "quote": "Many universities offer health insurance coverage through the Swedish State Insurance Agency’s (Kammarkollegiet) plan.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SE",
+  "attribute": "graduate_job_market",
+  "value_uz": "Mehnat bozori: STEM mutaxassislari — muhandislar, dasturchilar, texnik mutaxassislarga talab katta (energetika, IT, ilg'or ishlab chiqarish). Mijozlar bilan ishlash bo'yicha yarim stavka ishlarda ko'pincha shved tili talab qilinadi. Ish ruxsatnomasi uchun maosh median maoshning 90% i (2026: 34 470 SEK/oy).",
+  "value": {
+   "value_text": "Strong demand for STEM: engineers, software developers, tech specialists (energy, IT, advanced manufacturing); Swedish often required for customer-facing jobs.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinsweden.se/after-your-studies/",
+    "quote": "We’re in big need of STEM professionals.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinsweden.se/after-your-studies/",
+    "quote": "Now, we’re looking for engineers, software developers, and tech specialists like you to help us shape the future. Your skills are especially needed in fast-growing sectors like energy, IT, and advanced manufacturing.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinsweden.se/moving-to-sweden/work-internships/",
+    "quote": "And this means that speaking Swedish might be a requirement for many customer-facing roles.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SE",
+  "attribute": "country_scholarships",
+  "value_uz": "Asosiy davlat stipendiyasi — Shvetsiya instituti (SI) 'Scholarship for Global Professionals': to'liq o'qish to'lovi, oyiga 12 000 SEK, 15 000 SEK yo'l granti; magistratura uchun; O'zbekiston ro'yxatda (34 davlat). Bundan tashqari universitetlarning o'qish to'lovini qoplovchi stipendiyalari bor.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Swedish Institute Scholarship for Global Professionals (full tuition + SEK 12,000/month + SEK 15,000 travel; master's; Uzbekistan eligible) – https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+    "University tuition-fee scholarships (KTH, Lund, Uppsala, Chalmers etc.)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+    "quote": "Full tuition fee coverage. The fee is paid directly by SI to your Swedish university each semester. A monthly allowance of SEK 12,000 to cover your living expenses throughout the study period.",
+    "language": "en"
+   },
+   {
+    "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+    "quote": "Uganda, Ukraine, Uzbekistan, Vietnam, Zambia You must be a citizen of one of the 34 eligible countries to be eligible to apply.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinsweden.se/plan-your-studies/fees-costs/",
+    "quote": "But there are loads of available scholarships in Sweden too. Most of them will cover the cost of your tuition.",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1340 @@
+[
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "University of Auckland",
+  "name_uz": "Oklend universiteti",
+  "city": "Auckland",
+  "website": "https://www.auckland.ac.nz/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.auckland.ac.nz/; xalqaro qabul sahifasi: https://www.auckland.ac.nz/en/study/international-students.html",
+  "value": {
+   "value_text": "https://www.auckland.ac.nz/en/study/international-students.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Auckland",
+    "quote": "Website auckland .ac .nz",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "University of Auckland",
+  "name_uz": "Oklend universiteti",
+  "city": "Auckland",
+  "website": "https://www.auckland.ac.nz/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 67-o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 67,
+   "number_max": 67,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Auckland",
+    "quote": "QS World [ 104 ] 67 (2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "University of Auckland",
+  "name_uz": "Oklend universiteti",
+  "city": "Auckland",
+  "website": "https://www.auckland.ac.nz/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, IT/kompyuter fanlari, tabiiy fanlar, tibbiyot, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, pedagogika, san'at.",
+  "value": {
+   "value_text": "Fields: engineering, it, natural_sciences, medicine, business, social_sciences, humanities, law, education, arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/undergraduate-international-fees.html",
+    "quote": "Bachelor of Engineering (Honours) NZ$60,909",
+    "language": "en"
+   },
+   {
+    "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/undergraduate-international-fees.html",
+    "quote": "Bachelor of Laws NZ$49,578",
+    "language": "en"
+   },
+   {
+    "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/undergraduate-international-fees.html",
+    "quote": "Bachelor of Education (Teaching) NZ$42,520",
+    "language": "en"
+   },
+   {
+    "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/undergraduate-international-fees.html",
+    "quote": "Bachelor of Fine Arts NZ$47,221",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "University of Auckland",
+  "name_uz": "Oklend universiteti",
+  "city": "Auckland",
+  "website": "https://www.auckland.ac.nz/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Bachelor of Engineering (Honours) (EN); Bachelor of Commerce (EN); Bachelor of Science (EN); Bachelor of Arts (EN); Bachelor of Laws (EN); Bachelor of Biomedical Science (EN); Bachelor of Health Sciences (EN); Bachelor of Architectural Studies (EN); Bachelor of Design (EN); Bachelor of Global Studies (EN); Bachelor of Education (Teaching) (EN); Bachelor of Fine Arts (EN).",
+  "value": {
+   "value_text": "Undergraduate (EN): Bachelor of Engineering (Honours) (EN); Bachelor of Commerce (EN); Bachelor of Science (EN); Bachelor of Arts (EN); Bachelor of Laws (EN); Bachelor of Biomedical Science (EN); Bachelor of Health Sciences (EN); Bachelor of Architectural Studies (EN); Bachelor of Design (EN); Bachelor of Global Studies (EN); Bachelor of Education (Teaching) (EN); Bachelor of Fine Arts (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Engineering (Honours) (EN)",
+    "Bachelor of Commerce (EN)",
+    "Bachelor of Science (EN)",
+    "Bachelor of Arts (EN)",
+    "Bachelor of Laws (EN)",
+    "Bachelor of Biomedical Science (EN)",
+    "Bachelor of Health Sciences (EN)",
+    "Bachelor of Architectural Studies (EN)",
+    "Bachelor of Design (EN)",
+    "Bachelor of Global Studies (EN)",
+    "Bachelor of Education (Teaching) (EN)",
+    "Bachelor of Fine Arts (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/undergraduate-international-fees.html",
+    "quote": "Bachelor of Commerce NZ$51,020",
+    "language": "en"
+   },
+   {
+    "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/undergraduate-international-fees.html",
+    "quote": "Bachelor of Biomedical Science NZ$47,270",
+    "language": "en"
+   },
+   {
+    "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/undergraduate-international-fees.html",
+    "quote": "Bachelor of Global Studies NZ$54,754",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "University of Auckland",
+  "name_uz": "Oklend universiteti",
+  "city": "Auckland",
+  "website": "https://www.auckland.ac.nz/",
+  "attribute": "tuition",
+  "value_uz": "2027-yil xalqaro bakalavrlar uchun taxminiy yillik o'qish to'lovi (120 ball): Arts 42 236 NZD, Education 42 520, Health Sciences 44 959, Commerce 51 020, Science 49 582–60 9xx, Engineering (Honours) 60 909 NZD; qo'shimcha Student Services Fee ~1 158 NZD.",
+  "value": {
+   "value_text": "2027 international undergraduate estimates (120 points): NZD 42,236 (BA) to 60,909 (BE Hons); BCom 51,020.",
+   "number_min": 42236,
+   "number_max": 60909,
+   "unit": "NZD/year",
+   "currency": "NZD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/undergraduate-international-fees.html",
+    "quote": "Bachelor of Arts (except performance and science-based courses) NZ$42,236.40",
+    "language": "en"
+   },
+   {
+    "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/undergraduate-international-fees.html",
+    "quote": "Bachelor of Engineering (Honours) NZ$60,909",
+    "language": "en"
+   },
+   {
+    "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/undergraduate-international-fees.html",
+    "quote": "The table below shows the estimated tuition fees for 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "University of Auckland",
+  "name_uz": "Oklend universiteti",
+  "city": "Auckland",
+  "website": "https://www.auckland.ac.nz/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil 1-semestr (fevral) uchun ko'p bakalavr dasturlari bo'yicha ariza muddati 2026-yil 8-dekabr (Commerce, Engineering, Science, Arts). Xalqaro talabalar viza uchun erta topshirishi tavsiya etiladi. 2-semestr — iyul.",
+  "value": {
+   "value_text": "Semester One 2027: most undergraduate programmes close 8 Dec 2026.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-08",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/undergraduate-application-closing-dates.html",
+    "quote": "Bachelor of Commerce 8 December 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/undergraduate-application-closing-dates.html",
+    "quote": "Bachelor of Engineering (Honours) 8 December 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "University of Auckland",
+  "name_uz": "Oklend universiteti",
+  "city": "Auckland",
+  "website": "https://www.auckland.ac.nz/",
+  "attribute": "admission_requirements",
+  "value_uz": "Onlayn ariza; xorijiy maktab attestati/diplom bo'yicha dasturga xos minimal ball (ko'pincha O'zbekiston attestati bilan to'g'ridan-to'g'ri bakalavrga emas, foundation (fondatsiya) yoki birinchi kurs universitet tahsilidan keyin qabul); ingliz tili IELTS Academic odatda 6.0 (har bo'lim 5.5) dan; ba'zi dasturlar (muhandislik, dizayn, sog'liq) qo'shimcha talablar qo'yadi. 2027 Student Services Fee alohida.",
+  "value": {
+   "value_text": "Online application; programme-specific entry score; foundation pathway often needed; English (IELTS) required.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/undergraduate-application-closing-dates.html",
+    "quote": "Bachelor of Arts 8 December 2026 Bachelor of Global Studies 8 December 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "University of Canterbury",
+  "name_uz": "Kenterberi universiteti",
+  "city": "Christchurch",
+  "website": "https://www.canterbury.ac.nz/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.canterbury.ac.nz/; xalqaro qabul sahifasi: https://www.canterbury.ac.nz/study/international-students",
+  "value": {
+   "value_text": "https://www.canterbury.ac.nz/study/international-students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Canterbury",
+    "quote": "Website www .canterbury .ac .nz",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "University of Canterbury",
+  "name_uz": "Kenterberi universiteti",
+  "city": "Christchurch",
+  "website": "https://www.canterbury.ac.nz/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 261-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 261,
+   "number_max": 261,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Canterbury",
+    "quote": "QS World [ 123 ] 261 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "University of Canterbury",
+  "name_uz": "Kenterberi universiteti",
+  "city": "Christchurch",
+  "website": "https://www.canterbury.ac.nz/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, IT/kompyuter fanlari, tabiiy fanlar, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, pedagogika, san'at.",
+  "value": {
+   "value_text": "Fields: engineering, it, natural_sciences, business, social_sciences, humanities, law, education, arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Canterbury",
+    "quote": "faculties of Arts, Science, Commerce, and Law in 1921",
+    "language": "en"
+   },
+   {
+    "url": "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/international-tuition-fee-estimates-by-qualification-ug",
+    "quote": "Bachelor of Engineering with Honours (BE(Hons))",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "University of Canterbury",
+  "name_uz": "Kenterberi universiteti",
+  "city": "Christchurch",
+  "website": "https://www.canterbury.ac.nz/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Bachelor of Engineering with Honours (EN); Bachelor of Commerce (EN); Bachelor of Science (EN); Bachelor of Arts (EN); Bachelor of Laws (EN); Bachelor of Health (EN); Bachelor of Data Science (EN); Bachelor of Product Design (EN).",
+  "value": {
+   "value_text": "Undergraduate (EN): Bachelor of Engineering with Honours (EN); Bachelor of Commerce (EN); Bachelor of Science (EN); Bachelor of Arts (EN); Bachelor of Laws (EN); Bachelor of Health (EN); Bachelor of Data Science (EN); Bachelor of Product Design (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Engineering with Honours (EN)",
+    "Bachelor of Commerce (EN)",
+    "Bachelor of Science (EN)",
+    "Bachelor of Arts (EN)",
+    "Bachelor of Laws (EN)",
+    "Bachelor of Health (EN)",
+    "Bachelor of Data Science (EN)",
+    "Bachelor of Product Design (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/international-tuition-fee-estimates-by-qualification-ug",
+    "quote": "Bachelor of Commerce (BCom)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/international-tuition-fee-estimates-by-qualification-ug",
+    "quote": "Bachelor of Science (BSc)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/international-tuition-fee-estimates-by-qualification-ug",
+    "quote": "Bachelor of Engineering with Honours (BE(Hons))",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "University of Canterbury",
+  "name_uz": "Kenterberi universiteti",
+  "city": "Christchurch",
+  "website": "https://www.canterbury.ac.nz/",
+  "attribute": "tuition",
+  "value_uz": "2027-yil xalqaro bakalavrlar uchun taxminiy yillik to'lov (120 ball): BCom 39 590 NZD, BSc 44 980 NZD, BE(Hons) 1-kurs 49 540 NZD (keyingi kurslar qimmatroq).",
+  "value": {
+   "value_text": "2027 international estimates: BCom NZD 39,590; BSc 44,980; BE(Hons) first year 49,540 per 120 points.",
+   "number_min": 39590,
+   "number_max": 49540,
+   "unit": "NZD/year",
+   "currency": "NZD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/international-tuition-fee-estimates-by-qualification-ug",
+    "quote": "2026 tuition fee estimate: $37,920 per 120 points 2027 tuition fee estimate: $39,590",
+    "language": "en"
+   },
+   {
+    "url": "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/international-tuition-fee-estimates-by-qualification-ug",
+    "quote": "First Year 2026 tuition fee estimate: $47,450 per 120 points 2027 tuition fee estimate: $49,540 per 120 points",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "Massey University",
+  "name_uz": "Massi universiteti",
+  "city": "Palmerston North",
+  "website": "https://www.massey.ac.nz/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.massey.ac.nz/; xalqaro qabul sahifasi: https://www.massey.ac.nz/study/international-students/",
+  "value": {
+   "value_text": "https://www.massey.ac.nz/study/international-students/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Massey_University",
+    "quote": "Website massey.ac.nz",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "Massey University",
+  "name_uz": "Massi universiteti",
+  "city": "Palmerston North",
+  "website": "https://www.massey.ac.nz/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 230-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 230,
+   "number_max": 230,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Massey_University",
+    "quote": "QS World [ 84 ] =230 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "Massey University",
+  "name_uz": "Massi universiteti",
+  "city": "Palmerston North",
+  "website": "https://www.massey.ac.nz/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: qishloq xo'jaligi, tabiiy fanlar, IT/kompyuter fanlari, muhandislik, biznes, ijtimoiy fanlar, gumanitar fanlar, pedagogika, san'at.",
+  "value": {
+   "value_text": "Fields: agriculture, natural_sciences, it, engineering, business, social_sciences, humanities, education, arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "agriculture",
+    "natural_sciences",
+    "it",
+    "engineering",
+    "business",
+    "social_sciences",
+    "humanities",
+    "education",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Massey_University",
+    "quote": "faculties included agriculture, veterinary science (unique among NZ universities), technology, science, humanities, social sciences, business, education, and maths/information science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "Massey University",
+  "name_uz": "Massi universiteti",
+  "city": "Palmerston North",
+  "website": "https://www.massey.ac.nz/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Bachelor of Business (EN); Bachelor of Accountancy (EN); Bachelor of Agribusiness (EN); Bachelor of Agricultural Science (EN); Bachelor of Science (EN); Bachelor of Veterinary Science (EN); Bachelor of Aviation (EN); Bachelor of Engineering with Honours (EN); Bachelor of Information Sciences (EN); Bachelor of Commercial Music (EN); Bachelor of Screen Arts (EN).",
+  "value": {
+   "value_text": "Undergraduate (EN): Bachelor of Business (EN); Bachelor of Accountancy (EN); Bachelor of Agribusiness (EN); Bachelor of Agricultural Science (EN); Bachelor of Science (EN); Bachelor of Veterinary Science (EN); Bachelor of Aviation (EN); Bachelor of Engineering with Honours (EN); Bachelor of Information Sciences (EN); Bachelor of Commercial Music (EN); Bachelor of Screen Arts (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Business (EN)",
+    "Bachelor of Accountancy (EN)",
+    "Bachelor of Agribusiness (EN)",
+    "Bachelor of Agricultural Science (EN)",
+    "Bachelor of Science (EN)",
+    "Bachelor of Veterinary Science (EN)",
+    "Bachelor of Aviation (EN)",
+    "Bachelor of Engineering with Honours (EN)",
+    "Bachelor of Information Sciences (EN)",
+    "Bachelor of Commercial Music (EN)",
+    "Bachelor of Screen Arts (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.massey.ac.nz/study/fees-and-funding/tuition-fees-for-domestic-and-international-students/tuition-fees-for-international-students",
+    "quote": "Bachelor of Accountancy Estimate of fees for 2027 $39,230",
+    "language": "en"
+   },
+   {
+    "url": "https://www.massey.ac.nz/study/fees-and-funding/tuition-fees-for-domestic-and-international-students/tuition-fees-for-international-students",
+    "quote": "Bachelor of Agricultural Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "Massey University",
+  "name_uz": "Massi universiteti",
+  "city": "Palmerston North",
+  "website": "https://www.massey.ac.nz/",
+  "attribute": "tuition",
+  "value_uz": "2027-yil xalqaro bakalavrlar uchun taxminiy yillik to'lov (120 kredit): Business/Accountancy 39 230 NZD, Agribusiness 39 230–43 570, Science 35 250–43 570, Commercial Music 43 380–47 490 NZD.",
+  "value": {
+   "value_text": "2027 international estimates per year: Business NZD 39,230; Science 35,250-43,570; Commercial Music 43,380-47,490.",
+   "number_min": 35250,
+   "number_max": 47490,
+   "unit": "NZD/year",
+   "currency": "NZD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.massey.ac.nz/study/fees-and-funding/tuition-fees-for-domestic-and-international-students/tuition-fees-for-international-students",
+    "quote": "Bachelor of Business Estimate of fees for 2027 $39,230",
+    "language": "en"
+   },
+   {
+    "url": "https://www.massey.ac.nz/study/fees-and-funding/tuition-fees-for-domestic-and-international-students/tuition-fees-for-international-students",
+    "quote": "Bachelor of Science Estimate of fees for 2027 $35,250 – $43,570",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "Massey University",
+  "name_uz": "Massi universiteti",
+  "city": "Palmerston North",
+  "website": "https://www.massey.ac.nz/",
+  "attribute": "application_deadlines",
+  "value_uz": "Yangi xalqaro talabalar uchun 2027-yil 1-semestr (fevral) arizasi 2026-yil 31-oktabrgacha (keyin joy bo'lsa ko'rib chiqiladi); 2-semestr — iyul qabuli.",
+  "value": {
+   "value_text": "Semester One 2027 for new international students: 31 Oct 2026 (later if places).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-10-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.massey.ac.nz/study/admission-and-enrolment/key-admission-and-course-enrolment-dates/admission-application-due-dates/",
+    "quote": "Semester One and Double Semester New international students 31 October 2026*",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "Massey University",
+  "name_uz": "Massi universiteti",
+  "city": "Palmerston North",
+  "website": "https://www.massey.ac.nz/",
+  "attribute": "admission_requirements",
+  "value_uz": "Onlayn ariza; xalqaro attestat va ingliz tili natijasi; ko'pchilik dasturlar fevral va iyulda boshlanadi. O'zbek attestati bilan odatda Foundation Certificate (2027: 32 800 NZD/yil) orqali kirish mumkin.",
+  "value": {
+   "value_text": "Online application; foundation pathway (Certificate in Foundation Studies NZD 32,800 for 2027) for many international school-leavers.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.massey.ac.nz/study/fees-and-funding/tuition-fees-for-domestic-and-international-students/tuition-fees-for-international-students",
+    "quote": "Certificate in Foundation Studies Length of study 1 year Estimate of total tuition fees for 2027 $32,800",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "University of Waikato",
+  "name_uz": "Vaykato universiteti",
+  "city": "Hamilton",
+  "website": "https://www.waikato.ac.nz/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.waikato.ac.nz/; xalqaro qabul sahifasi: https://www.waikato.ac.nz/int/",
+  "value": {
+   "value_text": "https://www.waikato.ac.nz/int/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Waikato",
+    "quote": "Website www .waikato .ac .nz",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "University of Waikato",
+  "name_uz": "Vaykato universiteti",
+  "city": "Hamilton",
+  "website": "https://www.waikato.ac.nz/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 281-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 281,
+   "number_max": 281,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Waikato",
+    "quote": "QS World [ 34 ] =281 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "University of Waikato",
+  "name_uz": "Vaykato universiteti",
+  "city": "Hamilton",
+  "website": "https://www.waikato.ac.nz/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, IT/kompyuter fanlari, tabiiy fanlar, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, pedagogika, san'at.",
+  "value": {
+   "value_text": "Fields: engineering, it, natural_sciences, business, social_sciences, humanities, law, education, arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.waikato.ac.nz/int/study/fees-costs/international-tuition-costs/",
+    "quote": "Bachelor of Computer Science (BCompSc) $41,910 $44,006",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Waikato",
+    "quote": "Division of Arts, Law, Psychology and Social Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "University of Waikato",
+  "name_uz": "Vaykato universiteti",
+  "city": "Hamilton",
+  "website": "https://www.waikato.ac.nz/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Bachelor of Computer Science (EN); Bachelor of Business (EN); Bachelor of Engineering with Honours (EN); Bachelor of Design (EN); Bachelor of Science (EN); Bachelor of Laws (EN); Bachelor of Arts (EN); Bachelor of Cyber Security (EN); shuningdek International Diploma of Business.",
+  "value": {
+   "value_text": "Undergraduate (EN): Bachelor of Computer Science (EN); Bachelor of Business (EN); Bachelor of Engineering with Honours (EN); Bachelor of Design (EN); Bachelor of Science (EN); Bachelor of Laws (EN); Bachelor of Arts (EN); Bachelor of Cyber Security (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Computer Science (EN)",
+    "Bachelor of Business (EN)",
+    "Bachelor of Engineering with Honours (EN)",
+    "Bachelor of Design (EN)",
+    "Bachelor of Science (EN)",
+    "Bachelor of Laws (EN)",
+    "Bachelor of Arts (EN)",
+    "Bachelor of Cyber Security (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.waikato.ac.nz/int/study/fees-costs/international-tuition-costs/",
+    "quote": "Bachelor of Computer Science (BCompSc) $41,910 $44,006 Bachelor of Design (BDes)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.waikato.ac.nz/int/study/fees-costs/international-tuition-costs/",
+    "quote": "Bachelor of Engineering with Honours (BE(Hons)) All major subjects, years 1-3: Chemical and Process Engineering, Civil Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "University of Waikato",
+  "name_uz": "Vaykato universiteti",
+  "city": "Hamilton",
+  "website": "https://www.waikato.ac.nz/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun taxminiy yillik to'lov (2026 / 2027): Computer Science 41 910 / 44 006 NZD; Business (Tourism and Hospitality Management) 38 252 / 40 165 NZD; Foundation 28 092 / 29 497 NZD.",
+  "value": {
+   "value_text": "International estimates 2027: BCompSc NZD 44,006; BBus ~40,165; foundation 29,497.",
+   "number_min": 40165,
+   "number_max": 44006,
+   "unit": "NZD/year",
+   "currency": "NZD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.waikato.ac.nz/int/study/fees-costs/international-tuition-costs/",
+    "quote": "Bachelor of Computer Science (BCompSc) $41,910 $44,006",
+    "language": "en"
+   },
+   {
+    "url": "https://www.waikato.ac.nz/int/study/fees-costs/international-tuition-costs/",
+    "quote": "Tourism and Hospitality Management $38,252 $40,165",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "University of Waikato",
+  "name_uz": "Vaykato universiteti",
+  "city": "Hamilton",
+  "website": "https://www.waikato.ac.nz/",
+  "attribute": "dorm_cost",
+  "value_uz": "Hamiltondagi talabalar yotoqxonasi (Halls of Residence): to'liq ovqatli haftasiga 446–510 NZD, o'zi ovqat tayyorlaydigan — 276–332 NZD.",
+  "value": {
+   "value_text": "Halls in Hamilton: fully catered NZD 446-510/week; self-catered 276-332/week (~1,200-2,200/month).",
+   "number_min": 1195,
+   "number_max": 2210,
+   "unit": "NZD/month",
+   "currency": "NZD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.waikato.ac.nz/int/study/international/preparing-to-come-to-new-zealand/cost-of-living/",
+    "quote": "Halls of Residence accommodation in Hamilton Fully catered: $446 - $510 Self-catered: $276 - $332",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "University of Otago",
+  "name_uz": "Otago universiteti",
+  "city": "Dunedin",
+  "website": "https://www.otago.ac.nz/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.otago.ac.nz/; xalqaro qabul sahifasi: https://www.otago.ac.nz/international",
+  "value": {
+   "value_text": "https://www.otago.ac.nz/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Otago",
+    "quote": "Website otago .ac .nz",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "University of Otago",
+  "name_uz": "Otago universiteti",
+  "city": "Dunedin",
+  "website": "https://www.otago.ac.nz/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 197-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 197,
+   "number_max": 197,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Otago",
+    "quote": "QS World [ 83 ] =197 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "University of Otago",
+  "name_uz": "Otago universiteti",
+  "city": "Dunedin",
+  "website": "https://www.otago.ac.nz/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: tibbiyot, tabiiy fanlar, gumanitar fanlar, biznes, ijtimoiy fanlar, huquq, IT/kompyuter fanlari, pedagogika.",
+  "value": {
+   "value_text": "Fields: medicine, natural_sciences, humanities, business, social_sciences, law, it, education",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine",
+    "natural_sciences",
+    "humanities",
+    "business",
+    "social_sciences",
+    "law",
+    "it",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Otago",
+    "quote": "Division of Humanities Division of Health Sciences Division of Sciences Otago Business School (Division of Commerce)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "University of Otago",
+  "name_uz": "Otago universiteti",
+  "city": "Dunedin",
+  "website": "https://www.otago.ac.nz/",
+  "attribute": "programs",
+  "value_uz": "Asosiy bakalavr dasturlari (fakultetlar bo'yicha, ingliz tilida): Bachelor of Health Sciences / First Year Health Sciences (EN); Bachelor of Biomedical Sciences (EN); Bachelor of Science (EN); Bachelor of Commerce (EN); Bachelor of Arts (EN); Bachelor of Laws (EN); Bachelor of Dental Surgery (EN); Bachelor of Pharmacy (EN).",
+  "value": {
+   "value_text": "Main undergraduate programmes (EN): Bachelor of Health Sciences / First Year Health Sciences (EN); Bachelor of Biomedical Sciences (EN); Bachelor of Science (EN); Bachelor of Commerce (EN); Bachelor of Arts (EN); Bachelor of Laws (EN); Bachelor of Dental Surgery (EN); Bachelor of Pharmacy (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Health Sciences / First Year Health Sciences (EN)",
+    "Bachelor of Biomedical Sciences (EN)",
+    "Bachelor of Science (EN)",
+    "Bachelor of Commerce (EN)",
+    "Bachelor of Arts (EN)",
+    "Bachelor of Laws (EN)",
+    "Bachelor of Dental Surgery (EN)",
+    "Bachelor of Pharmacy (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Otago",
+    "quote": "Division of Humanities Division of Health Sciences Division of Sciences Otago Business School (Division of Commerce)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "Victoria University of Wellington",
+  "name_uz": "Vellington Viktoriya universiteti",
+  "city": "Wellington",
+  "website": "https://www.wgtn.ac.nz/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.wgtn.ac.nz/; xalqaro qabul sahifasi: https://www.wgtn.ac.nz/international",
+  "value": {
+   "value_text": "https://www.wgtn.ac.nz/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Victoria_University_of_Wellington",
+    "quote": "Website wgtn.ac.nz",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "Victoria University of Wellington",
+  "name_uz": "Vellington Viktoriya universiteti",
+  "city": "Wellington",
+  "website": "https://www.wgtn.ac.nz/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 240-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 240,
+   "number_max": 240,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Victoria_University_of_Wellington",
+    "quote": "QS World [ 67 ] =240 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "Victoria University of Wellington",
+  "name_uz": "Vellington Viktoriya universiteti",
+  "city": "Wellington",
+  "website": "https://www.wgtn.ac.nz/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: huquq, biznes, san'at, gumanitar fanlar, ijtimoiy fanlar, tabiiy fanlar, muhandislik, IT/kompyuter fanlari.",
+  "value": {
+   "value_text": "Fields: law, business, arts, humanities, social_sciences, natural_sciences, engineering, it",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "law",
+    "business",
+    "arts",
+    "humanities",
+    "social_sciences",
+    "natural_sciences",
+    "engineering",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Victoria_University_of_Wellington",
+    "quote": "campuses in Te Aro (Faculty of Architecture and Design), and Pipitea (opposite Parliament , housing the Faculty of Law and Victoria Business School)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "Victoria University of Wellington",
+  "name_uz": "Vellington Viktoriya universiteti",
+  "city": "Wellington",
+  "website": "https://www.wgtn.ac.nz/",
+  "attribute": "programs",
+  "value_uz": "Asosiy bakalavr dasturlari (fakultetlar bo'yicha, ingliz tilida): Bachelor of Laws (EN); Bachelor of Commerce (EN); Bachelor of Architectural Studies (EN); Bachelor of Design Innovation (EN); Bachelor of Arts (EN); Bachelor of Science (EN); Bachelor of Engineering with Honours (EN).",
+  "value": {
+   "value_text": "Main undergraduate programmes (EN): Bachelor of Laws (EN); Bachelor of Commerce (EN); Bachelor of Architectural Studies (EN); Bachelor of Design Innovation (EN); Bachelor of Arts (EN); Bachelor of Science (EN); Bachelor of Engineering with Honours (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Laws (EN)",
+    "Bachelor of Commerce (EN)",
+    "Bachelor of Architectural Studies (EN)",
+    "Bachelor of Design Innovation (EN)",
+    "Bachelor of Arts (EN)",
+    "Bachelor of Science (EN)",
+    "Bachelor of Engineering with Honours (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Victoria_University_of_Wellington",
+    "quote": "campuses in Te Aro (Faculty of Architecture and Design), and Pipitea (opposite Parliament , housing the Faculty of Law and Victoria Business School)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "Lincoln University",
+  "name_uz": "Linkoln universiteti",
+  "city": "Lincoln",
+  "website": "https://www.lincoln.ac.nz/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.lincoln.ac.nz/; xalqaro qabul sahifasi: https://www.lincoln.ac.nz/international",
+  "value": {
+   "value_text": "https://www.lincoln.ac.nz/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Lincoln_University_(New_Zealand)",
+    "quote": "Website www.lincoln.ac.nz",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "Lincoln University",
+  "name_uz": "Linkoln universiteti",
+  "city": "Lincoln",
+  "website": "https://www.lincoln.ac.nz/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 407-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 407,
+   "number_max": 407,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Lincoln_University_(New_Zealand)",
+    "quote": "QS World [ 25 ] 407 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "Lincoln University",
+  "name_uz": "Linkoln universiteti",
+  "city": "Lincoln",
+  "website": "https://www.lincoln.ac.nz/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: qishloq xo'jaligi, biznes, tabiiy fanlar.",
+  "value": {
+   "value_text": "Fields: agriculture, business, natural_sciences",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "agriculture",
+    "business",
+    "natural_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Lincoln_University_(New_Zealand)",
+    "quote": "Faculty of Agribusiness and Commerce: accounting, business management, economics, farm management, finance, marketing and property studies.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "Lincoln University",
+  "name_uz": "Linkoln universiteti",
+  "city": "Lincoln",
+  "website": "https://www.lincoln.ac.nz/",
+  "attribute": "programs",
+  "value_uz": "Asosiy bakalavr dasturlari (fakultetlar bo'yicha, ingliz tilida): Bachelor of Agricultural Science (EN); Bachelor of Agribusiness and Food Marketing (EN); Bachelor of Commerce (EN); Bachelor of Land and Property Management (EN); Bachelor of Environment and Society (EN); Bachelor of Science (EN).",
+  "value": {
+   "value_text": "Main undergraduate programmes (EN): Bachelor of Agricultural Science (EN); Bachelor of Agribusiness and Food Marketing (EN); Bachelor of Commerce (EN); Bachelor of Land and Property Management (EN); Bachelor of Environment and Society (EN); Bachelor of Science (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Agricultural Science (EN)",
+    "Bachelor of Agribusiness and Food Marketing (EN)",
+    "Bachelor of Commerce (EN)",
+    "Bachelor of Land and Property Management (EN)",
+    "Bachelor of Environment and Society (EN)",
+    "Bachelor of Science (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Lincoln_University_(New_Zealand)",
+    "quote": "Faculty of Agribusiness and Commerce: accounting, business management, economics, farm management, finance, marketing and property studies.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "Auckland University of Technology",
+  "name_uz": "Oklend texnologiya universiteti (AUT)",
+  "city": "Auckland",
+  "website": "https://www.aut.ac.nz/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.aut.ac.nz/; xalqaro qabul sahifasi: https://www.aut.ac.nz/international",
+  "value": {
+   "value_text": "https://www.aut.ac.nz/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Auckland_University_of_Technology",
+    "quote": "Website www .aut .ac .nz",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "Auckland University of Technology",
+  "name_uz": "Oklend texnologiya universiteti (AUT)",
+  "city": "Auckland",
+  "website": "https://www.aut.ac.nz/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 410-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 410,
+   "number_max": 410,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Auckland_University_of_Technology",
+    "quote": "QS World [ 74 ] =410 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "Auckland University of Technology",
+  "name_uz": "Oklend texnologiya universiteti (AUT)",
+  "city": "Auckland",
+  "website": "https://www.aut.ac.nz/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: biznes, huquq, muhandislik, IT/kompyuter fanlari, san'at, ijtimoiy fanlar, tabiiy fanlar.",
+  "value": {
+   "value_text": "Fields: business, law, engineering, it, arts, social_sciences, natural_sciences",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "law",
+    "engineering",
+    "it",
+    "arts",
+    "social_sciences",
+    "natural_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Auckland_University_of_Technology",
+    "quote": "Business, Economics and Law, Design and Creative Technologies, Culture and Society",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NZ",
+  "name": "Auckland University of Technology",
+  "name_uz": "Oklend texnologiya universiteti (AUT)",
+  "city": "Auckland",
+  "website": "https://www.aut.ac.nz/",
+  "attribute": "programs",
+  "value_uz": "Asosiy bakalavr dasturlari (fakultetlar bo'yicha, ingliz tilida): Bachelor of Business (EN); Bachelor of Laws (EN); Bachelor of Computer and Information Sciences (EN); Bachelor of Engineering (Honours) (EN); Bachelor of Design (EN); Bachelor of Communication Studies (EN); Bachelor of Health Science (EN).",
+  "value": {
+   "value_text": "Main undergraduate programmes (EN): Bachelor of Business (EN); Bachelor of Laws (EN); Bachelor of Computer and Information Sciences (EN); Bachelor of Engineering (Honours) (EN); Bachelor of Design (EN); Bachelor of Communication Studies (EN); Bachelor of Health Science (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Business (EN)",
+    "Bachelor of Laws (EN)",
+    "Bachelor of Computer and Information Sciences (EN)",
+    "Bachelor of Engineering (Honours) (EN)",
+    "Bachelor of Design (EN)",
+    "Bachelor of Communication Studies (EN)",
+    "Bachelor of Health Science (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Auckland_University_of_Technology",
+    "quote": "Business, Economics and Law, Design and Creative Technologies, Culture and Society",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,477 @@
+[
+ {
+  "entity": "country",
+  "iso2": "HU",
+  "attribute": "safety",
+  "value_uz": "Vengriya xalqaro talabalar uchun umuman xavfsiz: Kanada hukumati 'odatiy xavfsizlik choralarini ko'ring' (eng past xavf darajasi) deb baholaydi. Asosiy xavf – mayda jinoyatlar: Budapesht va boshqa shaharlarda, gavjum transport, vokzal va bozorlarda sumka tortib olish va cho'ntakkesarlik keng tarqalgan.",
+  "value": {
+   "value_text": "Generally safe; Canada: 'Take normal security precautions'. Main risk is petty crime (pickpocketing, bag-snatching), especially in Budapest on crowded transport, stations and markets.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://travel.gc.ca/destinations/hungary",
+    "quote": "Take normal security precautions in Hungary.",
+    "language": "en"
+   },
+   {
+    "url": "https://travel.gc.ca/destinations/hungary",
+    "quote": "Petty crime, such as pickpocketing and bag snatching, occurs. Thieves target tourists.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security",
+    "quote": "Bag-snatching and pickpocketing are common, especially in Budapest and other cities.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "HU",
+  "attribute": "part_time_wage",
+  "value_uz": "Vengriyada 2026-yil 1-yanvardan eng kam ish haqi: soatiga brutto 1 856 HUF (netto taxminan 1 234 HUF), oyiga brutto 322 800 HUF. Malakali ishchilar uchun kafolatlangan minimum soatiga 2 145 HUF. Talabalarning yarim stavka ishi uchun soatbay haq bundan kam bo'lishi mumkin emas.",
+  "value": {
+   "value_text": "Statutory minimum wage from 1 Jan 2026: HUF 1,856 gross per hour (≈HUF 1,234 net); HUF 322,800 gross per month; guaranteed minimum for skilled jobs HUF 2,145/hour.",
+   "number_min": 1856,
+   "number_max": 2145,
+   "unit": "per hour",
+   "currency": "HUF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://njt.jog.gov.hu/jogszabaly/2025-426-20-22",
+    "quote": "2026. január 1-jétől havibér alkalmazása esetén 322 800 forint ... órabér alkalmazása esetén 1856 forint",
+    "language": "hu"
+   },
+   {
+    "url": "https://net.jogtar.hu/jogszabaly?docid=a2500426.kor",
+    "quote": "2026. január 1-jétől havibér alkalmazása esetén 322 800 forint ... órabér alkalmazása esetén 1856 forint",
+    "language": "hu"
+   },
+   {
+    "url": "https://www.forvismazars.com/hu/en/insights/articles/minimum-wage-and-guaranteed-wage-minimum-in-2026",
+    "quote": "Minimum wage hourly rate: gross HUF 1,856, net HUF 1,234 Guaranteed wage minimum hourly rate: gross HUF 2,145, net HUF 1,426",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "HU",
+  "attribute": "post_study_work_visa",
+  "value_uz": "Ish izlash yoki biznes boshlash uchun yashash ruxsatnomasi ('study-to-work'): Vengriyada o'qishni tamomlagan, amaldagi talaba ruxsatnomasiga ega uchinchi davlat fuqarolari uchun; ariza Vengriya ichidan, Enter Hungary orqali talaba ruxsatnomasi tugashidan kamida 15 kun oldin topshiriladi. Muddati – eng ko'pi 9 oy, uzaytirilmaydi; shu davrda ish topilsa EU Blue Card yoki boshqa ish ruxsatnomasiga o'tish mumkin.",
+  "value": {
+   "value_text": "Residence permit for seeking a job or starting a business ('study-to-work'): for graduates holding a valid Hungarian student permit; apply in Hungary via Enter Hungary at least 15 days before the student permit expires; valid up to 9 months, not extendable; can switch to EU Blue Card/other work permit.",
+   "number_min": null,
+   "number_max": 9,
+   "unit": "months",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.uni-mate.hu/job-seeking",
+    "quote": "The permit is valid for up to 9 months and cannot be extended.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.uni-mate.hu/job-seeking",
+    "quote": "You should apply at least 15 days before your current student/research permit expires via the Enter Hungary electronic platform.",
+    "language": "en"
+   },
+   {
+    "url": "https://international.pte.hu/stay-hungary-after-you-graduate-study-work-residence-permit",
+    "quote": "permit allows applicants to stay another 9 months in Hungary after graduation",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ibs-b.hu/i18n/en/2482/",
+    "quote": "Graduating non-EEA students looking for a job in Hungary may apply for a Job-searching residence permit for maximum 9 months",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "HU",
+  "attribute": "residence_path",
+  "value_uz": "Vengriyada uzoq muddatli yashash: Milliy yashash kartasi (National Residence Card) – 3 yil qonuniy va uzluksiz yashashdan keyin; EU Residence Card (EI uzoq muddatli rezidenti) – 5 yildan keyin. Talabalik davri EI kartasi uchun yarim hisoblanadi, milliy karta uchun esa hisoblanmaydi. Odatiy yo'l: talaba ruxsatnomasi → 9 oylik ish izlash ruxsatnomasi → ish/EU Blue Card asosidagi ruxsatnoma → doimiy karta. 2025-yildan milliy karta uchun odatda venger tilida madaniyat bo'yicha imtihon talab etiladi.",
+  "value": {
+   "value_text": "National Residence Card after 3 years and EU Residence Card after 5 years of legal, uninterrupted stay. Student residence counts half only towards the EU (EC) permanent permit, not the national one. Path: study permit → 9-month job-search permit → work/EU Blue Card permit → permanent card.",
+   "number_min": 3,
+   "number_max": 5,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kpmg.com/hu/en/insights/2024/03/taxalert-2024-03-06.html",
+    "quote": "The National Residence Card can be applied for after three years and the EU Residence Card after five years of legal and uninterrupted stay in Hungary.",
+    "language": "en"
+   },
+   {
+    "url": "https://helpers.hu/?p=35238",
+    "quote": "it is a common misconception that time spent in Hungary on student residency counts by half toward permanent residency. This is true only for the EC permanent residence permit",
+    "language": "en"
+   },
+   {
+    "url": "https://vialtopartners.com/regional-alerts/hungary-immigration-application-for-residence-card-without-the-need-to-pass-the-cultural-knowledge-exam-in-hungarian-the-deadline-is-coming",
+    "quote": "Third-country nationals are eligible for a National Residence Card – among other requirements – if they have resided lawfully and continuously in the territory of Hungary for at least 3 years immediately preceding the submission of the application",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "HU",
+  "attribute": "food_monthly",
+  "value_uz": "Talabaning oylik oziq-ovqat xarajati: Debretsenda taxminan 50 000–80 000 HUF, Budapeshtda 90 000–100 000 HUF (o'zi xarid qilib pishirsa); Budapeshtda taxminan 185 EUR/oy. Universitet oshxonasida bir mahal ovqat 2 500–3 500 HUF.",
+  "value": {
+   "value_text": "About HUF 50,000–80,000/month in Debrecen and HUF 90,000–100,000/month in Budapest (groceries); ~€185/month in Budapest.",
+   "number_min": 50000,
+   "number_max": 100000,
+   "unit": "per month",
+   "currency": "HUF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ppke.hu/en/monthly-budget-in-budapest-16",
+    "quote": "Other costs of food (local shopping etc.): 90 - 100 000 HUF per month",
+    "language": "en"
+   },
+   {
+    "url": "https://southasia.edu.unideb.hu/blog/blog-details/Cost-of-Living-in-Debrecen-Budgeting-Tips-for-International-Students/",
+    "quote": "Food 50,000–80,000 HUF",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/blog/hu-costs-guide/",
+    "quote": "Food and groceries: €2,200/year (€185/month)",
+    "language": "en"
+   },
+   {
+    "url": "https://international.pte.hu/cost_living",
+    "quote": "a meal in the university canteen 2,500 - 3,500",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "HU",
+  "attribute": "transport_monthly",
+  "value_uz": "Budapesht: oliy ta'lim talabalari uchun oylik Budapest-bérlet – 3 450 HUF (to'liq narx 9 500 HUF). Muhim: Vengriya talaba guvohnomasi (magyar diákigazolvány) bilan har qanday fuqaro foydalana oladi; 2026-yil 15-iyundan xorijiy/ISIC guvohnoma bilan faqat EI fuqarolari va Vengriyada ro'yxatdan o'tgan manzil bilan. Pechda talabalar oylik avtobus chiptasi 4 100 HUF.",
+  "value": {
+   "value_text": "Budapest monthly student pass HUF 3,450 (full price HUF 9,500). Valid with a Hungarian student card regardless of citizenship; foreign/ISIC cards only for EU/EEA citizens with a Hungarian address from 15 June 2026. Pécs student monthly pass HUF 4,100.",
+   "number_min": 3450,
+   "number_max": 4100,
+   "unit": "per month",
+   "currency": "HUF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://bkk.hu/hirek/2026/06/valtoznak-a-kulfoldi-diakok-altal-vasarolhato-berletek-feltetelei-a-bkk-jaratain.16751/",
+    "quote": "csak azok használhatják a kedvezményes diák Budapest-bérletet (3450 forint), akik rendelkeznek magyarországi lakcímmel is",
+    "language": "hu"
+   },
+   {
+    "url": "https://bkk.hu/jegyek-es-berletek/arak/havi-budapest-berlet-felsooktatasban-tanuloknak/",
+    "quote": "Magyar diákigazolvány bármilyen állampolgársággal használható.",
+    "language": "hu"
+   },
+   {
+    "url": "https://eduline.hu/campus_life/20250108_bkk_berletek_diakoknak_valtozas_megszunes_kozoktatas_felsooktatas",
+    "quote": "Továbbá megmarad a havi Budapest-bérlet is a közoktatásban és a felsőoktatásban tanulók számára egyaránt. Ennek ára mindkét esetben 3450 forint.",
+    "language": "hu"
+   },
+   {
+    "url": "https://ppke.hu/en/monthly-budget-in-budapest-16",
+    "quote": "3 450 HUF per month Transport pass: 9 500 HUF",
+    "language": "en"
+   },
+   {
+    "url": "https://english.kre.hu/index.php/living-costs-in-hungary.html",
+    "quote": "Monthly pass for students 3.450 Ft",
+    "language": "en"
+   },
+   {
+    "url": "https://international.pte.hu/cost_living",
+    "quote": "a monthly bus pass for students 4,100",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "HU",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Talabaning oylik umumiy yashash xarajati (o'qish to'lovisiz): eng tejamkor variantda 160 000–200 000 HUF, odatda 240 000–250 000 HUF (taxminan 600–700 EUR); Debretsenda o'rtacha taxminan 800 USD. Vengriya immigratsiya organi qat'iy summani belgilamaydi – yetarli mablag'ni isbotlash talab etiladi.",
+  "value": {
+   "value_text": "Typical student budget HUF 160,000–250,000/month excluding tuition (≈EUR 420–700); University of Debrecen: ~USD 800/month. Immigration authority requires proof of sufficient means but no fixed amount was found.",
+   "number_min": 160000,
+   "number_max": 250000,
+   "unit": "per month",
+   "currency": "HUF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.pte.hu/cost_living",
+    "quote": "To be able to pay your rent, buy proper food, and afford an occasional evening out, you need a minimum of HUF 250,000 (EUR 700) per month.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ibs-b.hu/i18n/en/474/",
+    "quote": "IBS estimates that the monthly budget of students requires about 240,000 HUF ~ approx. 600 euros",
+    "language": "en"
+   },
+   {
+    "url": "https://english.kre.hu/index.php/living-costs-in-hungary.html",
+    "quote": "might need around 160.000-200.000 Ft/month (416-520 EUR) for living",
+    "language": "en"
+   },
+   {
+    "url": "https://edu.unideb.hu/page.php?id=171",
+    "quote": "On average, students living and studying in Debrecen spend about 800 USD per month.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "HU",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Vengriya talaba vizasi/yashash ruxsatnomasi rad etilishining asosiy sabablari: yetarli moliyaviy mablag' (yashash va qaytish uchun) isbotlanmasligi; safar maqsadi va shartlari isbotlanmasligi; soxta hujjat yoki yolg'on ma'lumot berish; haqiqiy yashash joyi ko'rsatilmasligi; xavfsizlikka tahdid, chiqarib yuborish/kirish taqiqi yoki SIS ogohlantirishi; uzaytirishda – keyingi semestrda passiv status.",
+  "value": {
+   "value_text": "Common refusal grounds: insufficient means of subsistence for stay and return; purpose/conditions of stay not proven; false/forged documents or false information; no genuine accommodation reported; public/national security threat, expulsion order, entry ban or SIS alert; for extensions – passive student status.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Insufficient proof of financial means",
+    "Purpose of stay not proven",
+    "False/forged documents or false information",
+    "No genuine accommodation",
+    "Security threat, entry ban or SIS alert",
+    "Passive student status (extension)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sofia.mfa.gov.hu/en/refusal-of-the-visa-application",
+    "quote": "does not certify, that he has sufficient means of subsistence, both for the duration of the intended stay, and for the return to his country of origin or residence.",
+    "language": "en"
+   },
+   {
+    "url": "https://sofia.mfa.gov.hu/en/refusal-of-the-visa-application",
+    "quote": "presents a false, counterfeit or forged travel document does not prove the purpose and conditions of the intended stay.",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.sze.hu/images/orientation/2024/Residence%20Permit%20presentation.pdf",
+    "quote": "if you failed to report the particulars of a genuine place of accommodation in",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.sze.hu/images/orientation/2024/Residence%20Permit%20presentation.pdf",
+    "quote": "if your status of the upcoming semester is passive",
+    "language": "en"
+   },
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-hungary_en",
+    "quote": "being the subject of an expulsion order, entry ban or alert in the Schengen Information System.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "HU",
+  "attribute": "hidden_costs",
+  "value_uz": "Majburiy qo'shimcha xarajatlar: yashash ruxsatnomasi uchun to'lov – elchixonada 110 EUR, Vengriyada shaxsan 39 000 HUF, Enter Hungary orqali 24 000 HUF, uzaytirish 23 000 HUF; tibbiy sug'urta – xususiy talaba sug'urtasi yiliga taxminan 105 000 HUF (2024), yoki NEAK davlat sug'urtasi uchun oyiga 87 240 HUF badal (2025); rad etishga apellyatsiya 47 000 HUF.",
+  "value": {
+   "value_text": "Residence permit fee EUR 110 at consulate / HUF 39,000 in person in Hungary / HUF 24,000 via Enter Hungary; extension HUF 23,000. Health insurance: private student policy ~HUF 105,000/year (2024) or NEAK public coverage HUF 87,240/month (2025). Appeal fee HUF 47,000.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Residence permit: EUR 110 (consulate), HUF 39,000 in person / HUF 24,000 online; extension HUF 23,000",
+    "Private health insurance ~HUF 105,000/year (2024)",
+    "NEAK public insurance contribution HUF 87,240/month (2025)",
+    "Appeal fee HUF 47,000"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-hungary_en",
+    "quote": "the administrative service fee charged for the procedure for issuing a residence permit is EUR 110",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uniduna.hu/en/for-students/health-insurance",
+    "quote": "The basic charge for the health insurance for one year is 105.000 HUF (as of 2024).",
+    "language": "en"
+   },
+   {
+    "url": "https://uni-bge.hu/en/admission/health-insurance",
+    "quote": "For foreign nationals studying full-time at a Hungarian educational institution, a monthly contribution of 87,240 HUF is required.",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.sze.hu/images/orientation/2024/Residence%20Permit%20presentation.pdf",
+    "quote": "The administrative service fee for the appeal is HUF 47 000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "HU",
+  "attribute": "graduate_job_market",
+  "value_uz": "Vengriya mehnat bozori: ishsizlik past (2024-yilda EI o'rtachasidan 1,4 foiz punkt past), bandlik darajasi 81,1%. Tanqis kasblar: qurilish va hunarmandlar, xizmat ko'rsatish, ishlab chiqarish; oliy ma'lumotli IT (AKT) mutaxassislari ham tanqis. O'rtacha brutto oylik 2024-yilda 1 740 EUR (netto 1 157 EUR). Ishchi kuchining atigi 1,3% uchinchi davlatlardan – ko'p ishlar uchun venger tili kerak.",
+  "value": {
+   "value_text": "Low unemployment (1.4 pp below EU27 in 2024), employment rate 81.1%. Shortages in building trades, personal services, manufacturing/transport labourers; ICT professionals with tertiary education are in shortage. Average gross earnings EUR 1,740/month (net EUR 1,157) in 2024. Only 1.3% of workforce from third countries.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://eures.europa.eu/living-and-working/labour-market-information/labour-market-information-hungary_en",
+    "quote": "In 2024, in Hungary, the occupational groups with the highest occurrence of shortage occupations were: Building and Related Trades Workers (excluding Electricians), Personal Service Workers and Labourers in Mining, Construction, Manufacturing and Transport.",
+    "language": "en"
+   },
+   {
+    "url": "https://eures.europa.eu/living-and-working/labour-market-information/labour-market-information-hungary_en",
+    "quote": "In 2024, the gross average earnings of a single person stood at EUR 1740, while the EU27 average was EUR 3 603. The equivalent net wage was EUR 1 157 in Hungary",
+    "language": "en"
+   },
+   {
+    "url": "https://eures.europa.eu/living-and-working/labour-market-information/labour-market-information-hungary_en",
+    "quote": "In 2024, 96.6% of the active workforce were from Hungary, 2.1% from other EU Member States and 1.3 from third countries.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.cedefop.europa.eu/en/node/118656",
+    "quote": "ICT professionals belong to high shortage occupations for Hungary.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "HU",
+  "attribute": "top_universities_by_field",
+  "value_uz": "Yo'nalishlar bo'yicha yetakchi universitetlar: Tibbiyot – Semmelweis universiteti (Budapesht, 1769), Debretsen universiteti (tibbiyot va muhandislik ingliz tilida); Muhandislik/texnika – BME (Budapesht texnologiya va iqtisodiyot universiteti); Iqtisod va biznes – Korvinus universiteti; Tabiiy va gumanitar fanlar – ELTE; Ko'p tarmoqli tadqiqot – Seged universiteti.",
+  "value": {
+   "value_text": "Medicine: Semmelweis University, University of Debrecen; Engineering: Budapest University of Technology and Economics (BME); Economics/business: Corvinus University of Budapest; Sciences/humanities: Eötvös Loránd University (ELTE); comprehensive research: University of Szeged.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Medicine: Semmelweis University",
+    "Medicine/Engineering (English-taught): University of Debrecen",
+    "Engineering/Technology: BME",
+    "Economics & Business: Corvinus University of Budapest",
+    "Sciences & Humanities: ELTE",
+    "Comprehensive research: University of Szeged"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Semmelweis_University",
+    "quote": "is a research-led medical school in Budapest , Hungary , founded in 1769.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Budapest_University_of_Technology_and_Economics",
+    "quote": "It is the most significant university of technology in the country",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Corvinus_University_of_Budapest",
+    "quote": "with a primary focus on business administration , economics , and social sciences",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/E%C3%B6tv%C3%B6s_Lor%C3%A1nd_University",
+    "quote": "ELTE is affiliated with 7 Nobel laureates",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Debrecen",
+    "quote": "The university has a well established programme in the English language for international students, particularly in the Medical and Engineering field",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "HU",
+  "attribute": "uzbek_community",
+  "value_uz": "Vengriyada o'zbek talabalari asosan 'Stipendium Hungaricum' orqali o'qiydi: 2019/2020-o'quv yilidan beri 533 nafar o'zbekistonlik ushbu stipendiyani olgan, 2026/2027-yilda 110 nafar; kvotani yiliga 200 taga yetkazish rejalashtirilgan. Budapeshtda O'zbekiston elchixonasi faoliyat yuritadi va vatandoshlar hamda talabalar bilan uchrashuvlar o'tkazadi.",
+  "value": {
+   "value_text": "Uzbek students in Hungary mainly via Stipendium Hungaricum: 533 Uzbek recipients since 2019/2020, 110 in 2026/2027, quota planned to rise to 200/year. Embassy of Uzbekistan in Budapest holds meetings with diaspora and students.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gov.uz/oz/edu/news/view/207779",
+    "quote": "110 nafar o‘zbekistonlik yosh Vengriyaning nufuzli oliy ta’lim muassasalarida tahsil olish imkoniyatini qo‘lga kiritdi",
+    "language": "uz"
+   },
+   {
+    "url": "https://gov.uz/oz/edu/news/view/207779",
+    "quote": "2019/2020-o‘quv yilidan buyon 533 nafar yosh ushbu stipendiya sohibiga aylandi",
+    "language": "uz"
+   },
+   {
+    "url": "https://dunyo.info/news/v-budapeshte-sostoyalas-vstrecha-s-grazhdanami-uzbekistana",
+    "quote": "Unda Vengriyada doimiy va vaqtincha istiqomat qilayotgan vatandoshlar hamda ushbu mamlakatda tahsil olayotgan o‘zbekistonlik talabalar ishtirok etdi.",
+    "language": "uz"
+   }
+  ]
+ }
+]

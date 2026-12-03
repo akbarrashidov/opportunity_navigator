@@ -1,0 +1,2458 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – Research Students (Embassy Recommendation)",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – tadqiqotchi talabalar (elchixona tavsiyasi)",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Yaponiya Ta'lim, madaniyat, sport, fan va texnologiyalar vazirligi (MEXT); arizalar O'zbekistondagi Yaponiya elchixonasi orqali qabul qilinadi.",
+  "value": {
+   "value_text": "MEXT; first screening by the Japanese embassy in the applicant's country",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+    "quote": "The Ministry of Education, Culture, Sports, Science and Technology (MEXT) of Japan offers scholarships to international students who wish to study in graduate courses at Japanese universities as Research Students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – Research Students (Embassy Recommendation)",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – tadqiqotchi talabalar (elchixona tavsiyasi)",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa (Study in Japan): https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html — yo'riqnoma va ariza shakllari shu yerda.",
+  "value": {
+   "value_text": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "quote": "There are two ways to apply for a Japanese Government Scholarship: by applying to the Ministry of Education, Culture, Sports, Science and Technology (MEXT) with a recommendation from a Japanese embassy",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – Research Students (Embassy Recommendation)",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – tadqiqotchi talabalar (elchixona tavsiyasi)",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq grant: kirish imtihoni, matrikulyatsiya va o'qish to'lovlari to'liq qoplanadi, oylik stipendiya va Yaponiyaga borish-qaytish aviachiptasi beriladi.",
+  "value": {
+   "value_text": "Full: entrance/matriculation/tuition fees waived, monthly allowance, round-trip airfare",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+    "quote": "Fees for the entrance examination, matriculation, and tuition at universities are waivered.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "quote": "Tuition Exempted Travel allowance Round-trip travel expenses (airfare) provided",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – Research Students (Embassy Recommendation)",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – tadqiqotchi talabalar (elchixona tavsiyasi)",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oylik stipendiya (2027-yil yo'riqnomasi): tayyorlov/noregulyar talabalar — 143 000 iyen, magistratura — 144 000 iyen, doktorantura — 145 000 iyen oyiga; ayrim hududlarda +2 000–3 000 iyen qo'shimcha.",
+  "value": {
+   "value_text": "143,000–145,000 JPY per month (non-regular 143k, master's 144k, doctoral 145k)",
+   "number_min": 143000,
+   "number_max": 145000,
+   "unit": "JPY/month",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+    "quote": "Regular students enrolled in master’s or professional degree courses: 144,000 yen per month",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+    "quote": "Students receiving the preparatory education and non-regular students: 143,000 yen per month",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "quote": "Scholarship ¥143,000～145,000 per month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – Research Students (Embassy Recommendation)",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – tadqiqotchi talabalar (elchixona tavsiyasi)",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura, doktorantura (PhD) va noregulyar tadqiqotchi talaba (kenkyusei) sifatida.",
+  "value": {
+   "value_text": "Master's, doctoral, non-degree research students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+    "quote": "Those who are enrolled in a master’s course, a doctoral course, or a professional graduate course at a graduate school",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – Research Students (Embassy Recommendation)",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – tadqiqotchi talabalar (elchixona tavsiyasi)",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar (bakalavrda o'qigan yoki unga yaqin soha); kabuki kabi an'anaviy san'at va zavod amaliyoti talab qilinadigan yo'nalishlar bundan mustasno.",
+  "value": {
+   "value_text": "All fields related to the applicant's previous major",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+    "quote": "Applicants should apply for the field of study they majored in at university or its related field(s).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – Research Students (Embassy Recommendation)",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – tadqiqotchi talabalar (elchixona tavsiyasi)",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha. Yaponiya bilan diplomatik aloqaga ega davlat fuqarolari (O'zbekiston ham) ariza bera oladi; birinchi bosqich Toshkentdagi Yaponiya elchixonasida o'tkaziladi. 2027 yil uchun yosh: 1992-yil 2-apreldan keyin tug'ilganlar.",
+  "value": {
+   "value_text": "Yes – nationals of countries with diplomatic relations with Japan (incl. Uzbekistan)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+    "quote": "Applicants must have the nationality of a country that has diplomatic relations with Japan.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/MEXT_Scholarship",
+    "quote": "Over 65,000 students from approximately 160 countries and regions around the world have studied in Japan under this Scholarship program",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – Research Students (Embassy Recommendation)",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – tadqiqotchi talabalar (elchixona tavsiyasi)",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Har yili aprel–may oylarida elchixona e'lon qiladi (muddat har bir elchixonada alohida). 2027-yilgi tanlov: e'lon aprel o'rtasida, birinchi bosqich may–iyul 2026. Keyingi (2028) tanlov taxminan 2027-yil aprel–mayda; aniq sanani Toshkentdagi Yaponiya elchixonasidan tekshiring.",
+  "value": {
+   "value_text": "Set by each Japanese embassy; call opens around mid-April, first screening early May–late July (yearly)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+    "quote": "The deadline for submission of application documents varies according to each Japanese diplomatic mission.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – Research Students (Embassy Recommendation)",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – tadqiqotchi talabalar (elchixona tavsiyasi)",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "Ariza shakli, joylashuv istaklari formasi, tadqiqot rejasi, barcha kurslar baholari (transkript), diplom yoki bitirish haqida ma'lumotnoma, rektor/dekan yoki ilmiy rahbar tavsiyanomasi, tibbiy ma'lumotnoma; ixtiyoriy: maqolalar tezislari, til sertifikati (JLPT/IELTS/TOEFL), ish joyidan tavsiyanoma.",
+  "value": {
+   "value_text": "Application form, placement preference form, field of study & research plan, transcripts, degree certificate, recommendation letter, medical certificate; optional theses abstracts, language certificates",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Application Form",
+    "Placement Preference Application Form",
+    "Field of Study and Research Plan",
+    "Academic transcript",
+    "Degree certificate",
+    "Recommendation letter",
+    "Medical certificate",
+    "Language certificate (optional)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+    "quote": "Application Form ○ ○ Use the 2027 Application Form.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+    "quote": "Field of Study and Research Plan ○ ○ Use the 2027 form.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – Research Students (Embassy Recommendation)",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – tadqiqotchi talabalar (elchixona tavsiyasi)",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "1-bosqich (elchixona): hujjatlar ko'rigi, yapon va ingliz tillaridan yozma imtihon, suhbat. So'ng nomzod yapon universitetidan dastlabki qabul (provisional acceptance) oladi; 2-bosqich MEXTda (noyabrdan), natijalar 2027 yanvar–mart.",
+  "value": {
+   "value_text": "Document screening, written Japanese & English tests and interview at embassy; provisional university acceptance; MEXT second screening",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+    "quote": "The Japanese diplomatic missions will conduct the First Screening of applicants by means of examination of submitted application documents, written examinations of language proficiency and interviews.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – Undergraduate Students (Embassy Recommendation)",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – bakalavriat (elchixona tavsiyasi)",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-undergraduate.html",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Yaponiya MEXT vazirligi; tanlov O'zbekistondagi Yaponiya elchixonasi orqali.",
+  "value": {
+   "value_text": "MEXT via Japanese embassy",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/2027_Guidelines_Undergraduate_E.pdf",
+    "quote": "The Ministry of Education, Culture, Sports, Science and Technology (MEXT) of Japan offers scholarships to international students who wish to study at Japanese national universities as Undergraduate Students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – Undergraduate Students (Embassy Recommendation)",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – bakalavriat (elchixona tavsiyasi)",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-undergraduate.html",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://www.studyinjapan.go.jp/en/smap-stopj-applications-undergraduate.html",
+  "value": {
+   "value_text": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-undergraduate.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "quote": "Undergraduate students You must be under 25 years of age and have completed 12 years of school education",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – Undergraduate Students (Embassy Recommendation)",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – bakalavriat (elchixona tavsiyasi)",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-undergraduate.html",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq grant: o'qish, kirish va matrikulyatsiya to'lovlari qoplanadi, oylik stipendiya va aviachipta beriladi; 1 yillik yapon tili tayyorlov kursi ham kiradi (jami 5 yil, tibbiyot 7 yil).",
+  "value": {
+   "value_text": "Full: tuition/entrance fees waived + monthly allowance + airfare",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/2027_Guidelines_Undergraduate_E.pdf",
+    "quote": "Fees for the entrance examination, matriculation, and tuition at universities will be waived.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "quote": "Tuition Exempted Travel allowance Round-trip travel expenses (airfare) provided",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – Undergraduate Students (Embassy Recommendation)",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – bakalavriat (elchixona tavsiyasi)",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-undergraduate.html",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oyiga 117 000 iyen (2027-yil yo'riqnomasi), ayrim hududlarda +2 000–3 000 iyen.",
+  "value": {
+   "value_text": "117,000 JPY per month",
+   "number_min": 117000,
+   "number_max": null,
+   "unit": "JPY/month",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/2027_Guidelines_Undergraduate_E.pdf",
+    "quote": "Allowance: 117,000 yen per month.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "quote": "¥117,000 per month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – Undergraduate Students (Embassy Recommendation)",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – bakalavriat (elchixona tavsiyasi)",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-undergraduate.html",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat (Yaponiya davlat universitetlari), yapon tili tayyorlov yili bilan.",
+  "value": {
+   "value_text": "Bachelor's",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/2027_Guidelines_Undergraduate_E.pdf",
+    "quote": "Those who are enrolled in an undergraduate course at a university, or who are receiving preparatory education in the Japanese language",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – Undergraduate Students (Embassy Recommendation)",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – bakalavriat (elchixona tavsiyasi)",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-undergraduate.html",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha asosiy yo'nalishlar: ijtimoiy-gumanitar fanlar (A, B) va tabiiy fanlar (A, B, C — muhandislik, tibbiyot, qishloq xo'jaligi va h.k.).",
+  "value": {
+   "value_text": "Social Sciences & Humanities and Natural Sciences (all major groups)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/2027_Guidelines_Undergraduate_E.pdf",
+    "quote": "(1) Social Sciences and Humanities",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/2027_Guidelines_Undergraduate_E.pdf",
+    "quote": "(2) Natural Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – Undergraduate Students (Embassy Recommendation)",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – bakalavriat (elchixona tavsiyasi)",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-undergraduate.html",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — Yaponiya bilan diplomatik aloqasi bor davlatlar fuqarolari, jumladan O'zbekiston; yosh: 2002-yil 2-apreldan keyin tug'ilgan, 12 yillik ta'limni tugatgan.",
+  "value": {
+   "value_text": "Yes – nationals of countries with diplomatic relations with Japan",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/2027_Guidelines_Undergraduate_E.pdf",
+    "quote": "Applicants must have the nationality of a country that has diplomatic relations with Japan.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/MEXT_Scholarship",
+    "quote": "Over 65,000 students from approximately 160 countries and regions around the world have studied in Japan under this Scholarship program",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – Undergraduate Students (Embassy Recommendation)",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – bakalavriat (elchixona tavsiyasi)",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-undergraduate.html",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Har yili aprel–may oylarida (elchixona belgilaydi). 2028-yilgi o'qish uchun tanlov taxminan 2027-yil aprel–mayda; Toshkentdagi Yaponiya elchixonasi e'lonini kuzating.",
+  "value": {
+   "value_text": "Embassy-specific, usually April–May each year",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+    "quote": "The deadline for submission of application documents varies according to each Japanese diplomatic mission.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – Undergraduate Students (Embassy Recommendation)",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – bakalavriat (elchixona tavsiyasi)",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-undergraduate.html",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Elchixonada hujjatlar ko'rigi, yozma imtihonlar (yapon, ingliz tili, matematika; tabiiy fanlar uchun fizika/kimyo/biologiya) va suhbat; keyin MEXT tomonidan yakuniy tanlov va universitetga joylashtirish.",
+  "value": {
+   "value_text": "Documents, written exams (Japanese, English, Math, sciences), interview",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/2027_Guidelines_Undergraduate_E.pdf",
+    "quote": "The Japanese diplomatic missions will conduct the First Screening of applicants through examination of submitted application documents, written academic examinations and interviews.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "quote": "Undergraduate students Japanese, English, mathematics, science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – University Recommendation",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – universitet tavsiyasi",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "MEXT; nomzodlarni Yaponiya universitetlari (kvotasi bor) tanlab MEXTga tavsiya qiladi.",
+  "value": {
+   "value_text": "MEXT, nominated by Japanese universities",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "quote": "University recommendation is a scheme in which Japanese universities etc. recruit scholarship candidates based on their student-exchange agreements with schools overseas.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – University Recommendation",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – universitet tavsiyasi",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/ (shartlar har bir universitet sahifasida).",
+  "value": {
+   "value_text": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "quote": "Only a select number of universities approved by the MEXT can make recommendations to the MEXT",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – University Recommendation",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – universitet tavsiyasi",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovi 100% qoplanadi, oylik stipendiya, borish-qaytish aviachiptasi.",
+  "value": {
+   "value_text": "Full: tuition, monthly stipend, airfare",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://talimxabarlari.uz/54045/",
+    "quote": "Grant sohiblari nafaqat o‘qish to‘lovlaridan to‘liq ozod etiladi, balki ularga oylik stipendiya hamda borish-kelish xarajatlari uchun aviachiptalar taqdim etiladi",
+    "language": "uz"
+   },
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "quote": "Tuition Exempted Travel allowance Round-trip travel expenses (airfare) provided",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – University Recommendation",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – universitet tavsiyasi",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Magistratura/PhD: oyiga taxminan 143 000–145 000 iyen (masalan, APU: 144 000 iyen); bakalavr: 117 000 iyen.",
+  "value": {
+   "value_text": "~144,000 JPY/month (graduate); 117,000 JPY (undergraduate)",
+   "number_min": 117000,
+   "number_max": 145000,
+   "unit": "JPY/month",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://talimxabarlari.uz/54045/",
+    "quote": "yashash xarajatlari uchun oyiga 144 000 yapon iyenasi",
+    "language": "uz"
+   },
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "quote": "Scholarship ¥143,000～145,000 per month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – University Recommendation",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – universitet tavsiyasi",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat, magistratura, doktorantura (universitet kvotasiga qarab).",
+  "value": {
+   "value_text": "Bachelor, master, PhD",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "quote": "Programs offered within this scheme are Research students, Undergraduate students, Japanese and Japanese culture students, as well as College of Technology.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – University Recommendation",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – universitet tavsiyasi",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Universitet kvotasidagi barcha yo'nalishlar.",
+  "value": {
+   "value_text": "Depends on university programme",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "quote": "Application requirements and academic standards vary depending on the accepting university.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – University Recommendation",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – universitet tavsiyasi",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — O'zbekiston fuqarolari ham ariza bera oladi (masalan, APU orqali MEXT UR).",
+  "value": {
+   "value_text": "Yes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://talimxabarlari.uz/54045/",
+    "quote": "Yaponiya bilan diplomatik aloqalar o‘rnatgan barcha mamlakat fuqarolari (shu jumladan, O‘zbekiston fuqarolari) APU universitetiga o‘qishga qabul qilingan taqdirda ushbu stipendiyaga ariza topshirish huquqiga ega",
+    "language": "uz"
+   },
+   {
+    "url": "https://talimxabarlari.uz/47023/",
+    "quote": "Oʻzbekiston ushbu roʻyxatda mavjud",
+    "language": "uz"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – University Recommendation",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – universitet tavsiyasi",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+  "recurring": true,
+  "attribute": "min_ielts",
+  "value_uz": "Universitetga bog'liq; masalan APU (magistratura/PhD) uchun kamida IELTS 6.5.",
+  "value": {
+   "value_text": "Varies; e.g. APU requires IELTS 6.5",
+   "number_min": 6.5,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://talimxabarlari.uz/54045/",
+    "quote": "kamida IELTS 6.5 yoki unga tenglashtirilgan natija",
+    "language": "uz"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – University Recommendation",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – universitet tavsiyasi",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Har bir universitet o'z muddatini belgilaydi (odatda kuz yoki qish, oktyabrda/sentyabrda boshlanadigan o'qish uchun). Masalan, APU: 2026-yil o'qishi uchun 2025-yil 12-noyabrgacha.",
+  "value": {
+   "value_text": "University-specific; e.g. APU 12 Nov 2025 for 2026 entry",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2025-11-12",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://talimxabarlari.uz/54045/",
+    "quote": "2026-yilda o‘qishni boshlash uchun ariza 2025-yil 12-noyabrgacha topshirilishi kerak",
+    "language": "uz"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Japanese Government (MEXT) Scholarship – University Recommendation",
+  "name_uz": "Yaponiya hukumati (MEXT) stipendiyasi – universitet tavsiyasi",
+  "provider": "MEXT (Ministry of Education, Culture, Sports, Science and Technology, Japan)",
+  "website": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Universitet arizalarni ko'rib chiqadi, eng yaxshilarini MEXTga tavsiya qiladi; MEXT yakuniy qaror qabul qiladi. Odatda sentyabr/oktyabrda (ba'zan aprel) Yaponiyaga kelinadi.",
+  "value": {
+   "value_text": "University screening and nomination; MEXT final approval",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "quote": "After a screening of candidates, universities recommend them to Japanese Ministry of Education, Culture, Sports, Science and Technology (MEXT) as potential recipients.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Monbukagakusho Honors Scholarship for Privately-Financed International Students (JASSO)",
+  "name_uz": "JASSO – o'z hisobidan o'qiyotgan xorijiy talabalar uchun Monbukagakusho Honors stipendiyasi",
+  "provider": "JASSO (Japan Student Services Organization)",
+  "website": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "JASSO (Yaponiya talabalarga xizmat ko'rsatish tashkiloti), MEXT mablag'i hisobidan.",
+  "value": {
+   "value_text": "JASSO",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
+    "quote": "Graduate/undergraduate level : 48,000 yen per month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Monbukagakusho Honors Scholarship for Privately-Financed International Students (JASSO)",
+  "name_uz": "JASSO – o'z hisobidan o'qiyotgan xorijiy talabalar uchun Monbukagakusho Honors stipendiyasi",
+  "provider": "JASSO (Japan Student Services Organization)",
+  "website": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
+  "value": {
+   "value_text": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
+    "quote": "Japanese language institutes : 30,000 yen per month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Monbukagakusho Honors Scholarship for Privately-Financed International Students (JASSO)",
+  "name_uz": "JASSO – o'z hisobidan o'qiyotgan xorijiy talabalar uchun Monbukagakusho Honors stipendiyasi",
+  "provider": "JASSO (Japan Student Services Organization)",
+  "website": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Qisman: faqat oylik stipendiya (o'qish to'lovini qoplamaydi), o'z hisobidan o'qiyotgan talabalar uchun.",
+  "value": {
+   "value_text": "Partial – monthly stipend only",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+    "quote": "To apply, such students must be outstanding in both academic achievement and character, while encountering financial difficulties in pursuing their studies.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Monbukagakusho Honors Scholarship for Privately-Financed International Students (JASSO)",
+  "name_uz": "JASSO – o'z hisobidan o'qiyotgan xorijiy talabalar uchun Monbukagakusho Honors stipendiyasi",
+  "provider": "JASSO (Japan Student Services Organization)",
+  "website": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oyiga 48 000 iyen (bakalavr/magistr/PhD), yapon tili maktablarida 30 000 iyen; odatda 1 yil (apreldan martgacha) yoki 6 oy.",
+  "value": {
+   "value_text": "48,000 JPY per month (30,000 at language schools)",
+   "number_min": 48000,
+   "number_max": null,
+   "unit": "JPY/month",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
+    "quote": "Graduate/undergraduate level : 48,000 yen per month",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+    "quote": "University preparatory courses 48,000 yen In general, one year from April to March of the following year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Monbukagakusho Honors Scholarship for Privately-Financed International Students (JASSO)",
+  "name_uz": "JASSO – o'z hisobidan o'qiyotgan xorijiy talabalar uchun Monbukagakusho Honors stipendiyasi",
+  "provider": "JASSO (Japan Student Services Organization)",
+  "website": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat, magistratura, doktorantura, tadqiqotchi talabalar (Yaponiyada \"Student\" vizasida o'qiyotganlar).",
+  "value": {
+   "value_text": "Undergraduate, master's, doctoral, research students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
+    "quote": "The candidate is either enrolled as a full-time student in a graduate school in Japan or has an undergraduate degree, at the least, and is enrolled as a research student at the graduate level.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Monbukagakusho Honors Scholarship for Privately-Financed International Students (JASSO)",
+  "name_uz": "JASSO – o'z hisobidan o'qiyotgan xorijiy talabalar uchun Monbukagakusho Honors stipendiyasi",
+  "provider": "JASSO (Japan Student Services Organization)",
+  "website": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": "All fields",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
+    "quote": "The candidate is enrolled as a full-time student in an undergraduate school, junior college, college of technology (3rd year or above) or specialized course in a specialized training college in Japan.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Monbukagakusho Honors Scholarship for Privately-Financed International Students (JASSO)",
+  "name_uz": "JASSO – o'z hisobidan o'qiyotgan xorijiy talabalar uchun Monbukagakusho Honors stipendiyasi",
+  "provider": "JASSO (Japan Student Services Organization)",
+  "website": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — millatidan qat'i nazar, Yaponiyada \"Student\" maqomida o'z hisobidan o'qiyotgan xorijiy talabalar (O'zbekiston fuqarolari ham) ariza bera oladi.",
+  "value": {
+   "value_text": "Yes – any privately financed international student with Student status",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+    "quote": "This program offers scholarships to privately financed international students enrolled in universities, graduate schools, junior colleges",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Monbukagakusho Honors Scholarship for Privately-Financed International Students (JASSO)",
+  "name_uz": "JASSO – o'z hisobidan o'qiyotgan xorijiy talabalar uchun Monbukagakusho Honors stipendiyasi",
+  "provider": "JASSO (Japan Student Services Organization)",
+  "website": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
+  "recurring": true,
+  "attribute": "min_ielts",
+  "value_uz": "Til talabi: JLPT N2 yoki EJU yapon tili 200+ ball, yoki ingliz tili CEFR B2 (taxminan IELTS 5.5–6.5).",
+  "value": {
+   "value_text": "CEFR B2 English (≈IELTS 5.5) or JLPT N2",
+   "number_min": 5.5,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+    "quote": "English proficiency: B2 level or above in the CEFR",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Monbukagakusho Honors Scholarship for Privately-Financed International Students (JASSO)",
+  "name_uz": "JASSO – o'z hisobidan o'qiyotgan xorijiy talabalar uchun Monbukagakusho Honors stipendiyasi",
+  "provider": "JASSO (Japan Student Services Organization)",
+  "website": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Yaponiyaga kelgach universitet orqali ariza beriladi (universitet JASSOga tavsiya qiladi); oldindan: EJU imtihonida yuqori ball olganlar \"Reservation Program\" orqali tanlanadi. Oldingi yil GPA kamida 2.30 (JASSO 3 ballik tizimi), oylik pul o'tkazmalari 90 000 iyendan kam bo'lishi kerak.",
+  "value": {
+   "value_text": "Apply via university after enrolment, or EJU-based reservation programme; GPA ≥2.30 (3-pt), remittance <90,000 JPY",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+    "quote": "Applicants must earn grade point averages at least of 2.30 for the previous year",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+    "quote": "Privately financed international students achieving excellent results in the Examination for Japanese University Admission for International Students (EJU)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "JASSO Student Exchange Support Program (Scholarship for Study in Japan under Agreement)",
+  "name_uz": "JASSO talabalar almashinuvi stipendiyasi (shartnoma asosida qisqa muddatli o'qish)",
+  "provider": "JASSO (Japan Student Services Organization)",
+  "website": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "JASSO",
+  "value": {
+   "value_text": "JASSO",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+    "quote": "JASSO offers scholarships for qualified international students who are accepted by a Japanese university",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "JASSO Student Exchange Support Program (Scholarship for Study in Japan under Agreement)",
+  "name_uz": "JASSO talabalar almashinuvi stipendiyasi (shartnoma asosida qisqa muddatli o'qish)",
+  "provider": "JASSO (Japan Student Services Organization)",
+  "website": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+  "value": {
+   "value_text": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+    "quote": "Student Exchange Support Program (Scholarship for Study in Japan under Agreement)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "JASSO Student Exchange Support Program (Scholarship for Study in Japan under Agreement)",
+  "name_uz": "JASSO talabalar almashinuvi stipendiyasi (shartnoma asosida qisqa muddatli o'qish)",
+  "provider": "JASSO (Japan Student Services Organization)",
+  "website": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Qisman: oylik stipendiya; o'qish to'lovi odatda universitetlararo almashinuv shartnomasi bo'yicha olinmaydi.",
+  "value": {
+   "value_text": "Partial – monthly stipend for exchange students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+    "quote": "Individuals who are unable to participate in the inbound program solely at their own expense for financial reasons",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "JASSO Student Exchange Support Program (Scholarship for Study in Japan under Agreement)",
+  "name_uz": "JASSO talabalar almashinuvi stipendiyasi (shartnoma asosida qisqa muddatli o'qish)",
+  "provider": "JASSO (Japan Student Services Organization)",
+  "website": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oyiga 80 000 iyen, 8 kundan 1 yilgacha.",
+  "value": {
+   "value_text": "80,000 JPY per month, 8 days–1 year",
+   "number_min": 80000,
+   "number_max": null,
+   "unit": "JPY/month",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+    "quote": "Countries with diplomatic relations with Japan (However, Taiwan and Palestine are eligible) 80,000 yen From 8 days to 1 year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "JASSO Student Exchange Support Program (Scholarship for Study in Japan under Agreement)",
+  "name_uz": "JASSO talabalar almashinuvi stipendiyasi (shartnoma asosida qisqa muddatli o'qish)",
+  "provider": "JASSO (Japan Student Services Organization)",
+  "website": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Qisqa muddatli almashinuv (o'z universitetida o'qishni davom ettiruvchi talabalar).",
+  "value": {
+   "value_text": "Short-term exchange",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "short"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+    "quote": "under a short-term (from 8 days to 1 year) student exchange agreement or other student exchange arrangement between a Japanese school and their home higher educational institution",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "JASSO Student Exchange Support Program (Scholarship for Study in Japan under Agreement)",
+  "name_uz": "JASSO talabalar almashinuvi stipendiyasi (shartnoma asosida qisqa muddatli o'qish)",
+  "provider": "JASSO (Japan Student Services Organization)",
+  "website": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": "All",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+    "quote": "Individuals with excellent academic performance and character at their home higher educational institution",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "JASSO Student Exchange Support Program (Scholarship for Study in Japan under Agreement)",
+  "name_uz": "JASSO talabalar almashinuvi stipendiyasi (shartnoma asosida qisqa muddatli o'qish)",
+  "provider": "JASSO (Japan Student Services Organization)",
+  "website": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — Yaponiya bilan diplomatik aloqasi bor barcha davlatlar (O'zbekiston ham); o'z universitetingiz yapon universiteti bilan almashinuv shartnomasiga ega bo'lishi kerak.",
+  "value": {
+   "value_text": "Yes – countries with diplomatic relations with Japan",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+    "quote": "Countries with diplomatic relations with Japan (However, Taiwan and Palestine are eligible)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "JASSO Student Exchange Support Program (Scholarship for Study in Japan under Agreement)",
+  "name_uz": "JASSO talabalar almashinuvi stipendiyasi (shartnoma asosida qisqa muddatli o'qish)",
+  "provider": "JASSO (Japan Student Services Organization)",
+  "website": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "O'z universitetingiz va qabul qiluvchi yapon universiteti o'rtasidagi almashinuv shartnomasi asosida; ariza yapon universiteti orqali.",
+  "value": {
+   "value_text": "Via host university under exchange agreement",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+    "quote": "Please contact the university you are currently enrolled at for information on applying for this program",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "JDS – Project for Human Resource Development Scholarship (Uzbekistan)",
+  "name_uz": "JDS – Yaponiya hukumatining kadrlar salohiyatini rivojlantirish stipendiyasi (O'zbekiston)",
+  "provider": "JICA / JICE (Government of Japan grant aid)",
+  "website": "https://jds-scholarship.org/country/uzbekistan/",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Yaponiya hukumati grant yordami (JICA), dasturni JICE boshqaradi; O'zbekistonda 1999-yildan beri, jami 461 stipendiat.",
+  "value": {
+   "value_text": "Government of Japan (JICA), administered by JICE",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://jds-scholarship.org/country/uzbekistan/",
+    "quote": "The Project for Human Resource Development Scholarship has been started in Uzbekistan since 1999. Up to the present, total of 461 Fellows have been sent to Japan.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "JDS – Project for Human Resource Development Scholarship (Uzbekistan)",
+  "name_uz": "JDS – Yaponiya hukumatining kadrlar salohiyatini rivojlantirish stipendiyasi (O'zbekiston)",
+  "provider": "JICA / JICE (Government of Japan grant aid)",
+  "website": "https://jds-scholarship.org/country/uzbekistan/",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://jds-scholarship.org/country/uzbekistan/",
+  "value": {
+   "value_text": "https://jds-scholarship.org/country/uzbekistan/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://jds-scholarship.org/country/uzbekistan/",
+    "quote": "JDS is now inviting potential applicants who understand its aims and are interested in 2 year master degree program at Japanese accepting universities for the academic year 2027-2029.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "JDS – Project for Human Resource Development Scholarship (Uzbekistan)",
+  "name_uz": "JDS – Yaponiya hukumatining kadrlar salohiyatini rivojlantirish stipendiyasi (O'zbekiston)",
+  "provider": "JICA / JICE (Government of Japan grant aid)",
+  "website": "https://jds-scholarship.org/country/uzbekistan/",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq grant: Yaponiyada o'qish bilan bog'liq barcha xarajatlar (o'qish, yashash, aviachipta, viza) JDS tomonidan qoplanadi.",
+  "value": {
+   "value_text": "Full scholarship – all study costs covered",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://jds-scholarship.org/aboutjds/QA.html",
+    "quote": "Is JDS a full scholarship? A YES. All the costs to study in Japan will be fully covered by JDS.",
+    "language": "en"
+   },
+   {
+    "url": "https://jds-scholarship.org/aboutjds/QA.html",
+    "quote": "Fellows' air-ticket and visa to enter Japan will be arranged by JICE.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "JDS – Project for Human Resource Development Scholarship (Uzbekistan)",
+  "name_uz": "JDS – Yaponiya hukumatining kadrlar salohiyatini rivojlantirish stipendiyasi (O'zbekiston)",
+  "provider": "JICA / JICE (Government of Japan grant aid)",
+  "website": "https://jds-scholarship.org/country/uzbekistan/",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat 2 yillik magistratura (ingliz tilida).",
+  "value": {
+   "value_text": "Master's (2 years, English)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://jds-scholarship.org/country/uzbekistan/",
+    "quote": "The program will be instructed in English . The number of dispatches is 18 per year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "JDS – Project for Human Resource Development Scholarship (Uzbekistan)",
+  "name_uz": "JDS – Yaponiya hukumatining kadrlar salohiyatini rivojlantirish stipendiyasi (O'zbekiston)",
+  "provider": "JICA / JICE (Government of Japan grant aid)",
+  "website": "https://jds-scholarship.org/country/uzbekistan/",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Xalqaro davlat siyosati (IUJ, ICU), huquq (Nagoya universiteti, Nagoya iqtisodiyot universiteti), sanoat rivoji (Ritsumeikan, IUJ MBA), davlat boshqaruvi (IUJ).",
+  "value": {
+   "value_text": "Public policy, law, economics/industrial development, public management",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "social_sciences",
+    "law",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://jds-scholarship.org/country/uzbekistan/framework.html",
+    "quote": "1-1. International Public Policy [PDF] International University of Japan GS of International Relations (International Relations Program) 2 International Christian University GS of Arts and Sciences 2 1-2. Rule of Law/Building Legal Order",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "JDS – Project for Human Resource Development Scholarship (Uzbekistan)",
+  "name_uz": "JDS – Yaponiya hukumatining kadrlar salohiyatini rivojlantirish stipendiyasi (O'zbekiston)",
+  "provider": "JICA / JICE (Government of Japan grant aid)",
+  "website": "https://jds-scholarship.org/country/uzbekistan/",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — faqat O'zbekiston fuqarolari uchun; yosh 25–40 (2027-yil 1-aprel holatiga), maqsadli davlat tashkilotida kamida 2 yil to'liq stavkada ishlash talab qilinadi.",
+  "value": {
+   "value_text": "Yes – Uzbekistan citizens only (employees of target organizations)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://jds-scholarship.org/country/uzbekistan/",
+    "quote": "Nationality Citizens of Uzbekistan Age Between 25 and 40 years old as of 1st April 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "JDS – Project for Human Resource Development Scholarship (Uzbekistan)",
+  "name_uz": "JDS – Yaponiya hukumatining kadrlar salohiyatini rivojlantirish stipendiyasi (O'zbekiston)",
+  "provider": "JICA / JICE (Government of Japan grant aid)",
+  "website": "https://jds-scholarship.org/country/uzbekistan/",
+  "recurring": true,
+  "attribute": "min_ielts",
+  "value_uz": "Kamida IELTS 5.0 (sertifikat bo'lmasa, JDS ofisi Toshkentda test tashkil qiladi).",
+  "value": {
+   "value_text": "IELTS 5.0 minimum",
+   "number_min": 5.0,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://jds-scholarship.org/country/uzbekistan/",
+    "quote": "Have a good command of both written and spoken English. (Minimum IELTS 5.0 is required.)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "JDS – Project for Human Resource Development Scholarship (Uzbekistan)",
+  "name_uz": "JDS – Yaponiya hukumatining kadrlar salohiyatini rivojlantirish stipendiyasi (O'zbekiston)",
+  "provider": "JICA / JICE (Government of Japan grant aid)",
+  "website": "https://jds-scholarship.org/country/uzbekistan/",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2027–2029 o'quv yili uchun ariza muddati: 2026-yil 20-dekabr. Har yili oktyabr–dekabrda qabul qilinadi.",
+  "value": {
+   "value_text": "20 December 2026 (yearly, Oct–Dec)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-20",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://jds-scholarship.org/country/uzbekistan/",
+    "quote": "Deadline for Application : December 20 (Sunday), 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "JDS – Project for Human Resource Development Scholarship (Uzbekistan)",
+  "name_uz": "JDS – Yaponiya hukumatining kadrlar salohiyatini rivojlantirish stipendiyasi (O'zbekiston)",
+  "provider": "JICA / JICE (Government of Japan grant aid)",
+  "website": "https://jds-scholarship.org/country/uzbekistan/",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Yanvar: IELTS va matematika testi (Toshkent); fevral: universitetlar hujjat ko'rigi; mart: texnik suhbat va tibbiy ko'rik; aprel: Boshqaruv qo'mitasi bilan yakuniy suhbat; avgust 2027: Yaponiyaga jo'nash.",
+  "value": {
+   "value_text": "IELTS+math test (Jan), document screening (Feb), technical interview (Mar), comprehensive interview (Apr), departure Aug",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://jds-scholarship.org/country/uzbekistan/",
+    "quote": "Mid Jan, 2027 Academic aptitude test English (IELTS) and Math tests",
+    "language": "en"
+   },
+   {
+    "url": "https://jds-scholarship.org/country/uzbekistan/",
+    "quote": "April, 2027 3rd Selection Comprehensive Interview",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "JDS – Project for Human Resource Development Scholarship (Uzbekistan)",
+  "name_uz": "JDS – Yaponiya hukumatining kadrlar salohiyatini rivojlantirish stipendiyasi (O'zbekiston)",
+  "provider": "JICA / JICE (Government of Japan grant aid)",
+  "website": "https://jds-scholarship.org/country/uzbekistan/",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "Onlayn ariza, qisqa esselar, tadqiqot rejasi, tavsiyanoma, maqsadli tashkilotning tavsiya ro'yxatida bo'lish (tashkilot 6-dekabrgacha ro'yxat topshiradi), IELTS natijasi (bo'lsa).",
+  "value": {
+   "value_text": "Online application, short essays, research plan, reference letter, organization nomination",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Short Essays",
+    "Research Plan",
+    "Reference Letter",
+    "Nomination by target organization",
+    "IELTS score (if any)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://jds-scholarship.org/country/uzbekistan/",
+    "quote": "Short Essays Research Plan Reference Letter STEP 2 Prepare the required documents",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "ADB–Japan Scholarship Program (ADB-JSP)",
+  "name_uz": "Osiyo taraqqiyot banki – Yaponiya stipendiya dasturi (ADB-JSP)",
+  "provider": "Asian Development Bank (funded by the Government of Japan)",
+  "website": "https://www.adb.org/work-with-us/careers/japan-scholarship-program",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Osiyo taraqqiyot banki (ADB), Yaponiya hukumati moliyalashtiradi.",
+  "value": {
+   "value_text": "Asian Development Bank",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gsm.kyoto-u.ac.jp/en/wp-content/uploads/ADB-JSP-Application-guideline-for-2026.pdf",
+    "quote": "The Asian Development Bank’s Japan Scholarship Program (ADB-JSP) provides opportunities for qualified citizens of the ADB member countries to pursue postgraduate studies in development-related fields.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "ADB–Japan Scholarship Program (ADB-JSP)",
+  "name_uz": "Osiyo taraqqiyot banki – Yaponiya stipendiya dasturi (ADB-JSP)",
+  "provider": "Asian Development Bank (funded by the Government of Japan)",
+  "website": "https://www.adb.org/work-with-us/careers/japan-scholarship-program",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://www.adb.org/work-with-us/careers/japan-scholarship-program",
+  "value": {
+   "value_text": "https://www.adb.org/work-with-us/careers/japan-scholarship-program",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gsm.kyoto-u.ac.jp/en/wp-content/uploads/ADB-JSP-Application-guideline-for-2026.pdf",
+    "quote": "For more details about ADB scholarship, please see the following link",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "ADB–Japan Scholarship Program (ADB-JSP)",
+  "name_uz": "Osiyo taraqqiyot banki – Yaponiya stipendiya dasturi (ADB-JSP)",
+  "provider": "Asian Development Bank (funded by the Government of Japan)",
+  "website": "https://www.adb.org/work-with-us/careers/japan-scholarship-program",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: ariza/kirish/o'qish to'lovlari, yo'l xarajatlari, oylik yashash nafaqasi, tibbiy sug'urta, kitob va tadqiqot xarajatlari.",
+  "value": {
+   "value_text": "Full: tuition, travel, subsistence, insurance, books",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gsm.kyoto-u.ac.jp/en/wp-content/uploads/ADB-JSP-Application-guideline-for-2026.pdf",
+    "quote": "The ADB-JSP will cover; 1) application/admission/tuition fees, 2) travel expenses, 3) subsistence allowance",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "ADB–Japan Scholarship Program (ADB-JSP)",
+  "name_uz": "Osiyo taraqqiyot banki – Yaponiya stipendiya dasturi (ADB-JSP)",
+  "provider": "Asian Development Bank (funded by the Government of Japan)",
+  "website": "https://www.adb.org/work-with-us/careers/japan-scholarship-program",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Yashash nafaqasi oyiga taxminan 147 000 iyen (Kioto universiteti misolida).",
+  "value": {
+   "value_text": "~147,000 JPY/month subsistence",
+   "number_min": 147000,
+   "number_max": null,
+   "unit": "JPY/month",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gsm.kyoto-u.ac.jp/en/wp-content/uploads/ADB-JSP-Application-guideline-for-2026.pdf",
+    "quote": "subsistence allowance of approximately 147,000 yen/month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "ADB–Japan Scholarship Program (ADB-JSP)",
+  "name_uz": "Osiyo taraqqiyot banki – Yaponiya stipendiya dasturi (ADB-JSP)",
+  "provider": "Asian Development Bank (funded by the Government of Japan)",
+  "website": "https://www.adb.org/work-with-us/careers/japan-scholarship-program",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat magistratura/aspirantura (bakalavr, masofaviy va qisqa kurslar moliyalashtirilmaydi).",
+  "value": {
+   "value_text": "Postgraduate (master's)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gsm.kyoto-u.ac.jp/en/wp-content/uploads/ADB-JSP-Application-guideline-for-2026.pdf",
+    "quote": "ADB-JSP does not sponsor undergraduate studies, distance learning programs, short-term training",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "ADB–Japan Scholarship Program (ADB-JSP)",
+  "name_uz": "Osiyo taraqqiyot banki – Yaponiya stipendiya dasturi (ADB-JSP)",
+  "provider": "Asian Development Bank (funded by the Government of Japan)",
+  "website": "https://www.adb.org/work-with-us/careers/japan-scholarship-program",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Rivojlanish bilan bog'liq yo'nalishlar: iqtisodiyot, boshqaruv/MBA, davlat siyosati, muhandislik, ekologiya va h.k. (har bir universitetning tasdiqlangan yo'nalishlari).",
+  "value": {
+   "value_text": "Development-related fields",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "social_sciences",
+    "engineering",
+    "natural_sciences",
+    "agriculture"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gsm.kyoto-u.ac.jp/en/wp-content/uploads/ADB-JSP-Application-guideline-for-2026.pdf",
+    "quote": "pursue postgraduate studies in development-related fields",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "ADB–Japan Scholarship Program (ADB-JSP)",
+  "name_uz": "Osiyo taraqqiyot banki – Yaponiya stipendiya dasturi (ADB-JSP)",
+  "provider": "Asian Development Bank (funded by the Government of Japan)",
+  "website": "https://www.adb.org/work-with-us/careers/japan-scholarship-program",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — O'zbekiston ADB qarz oluvchi a'zo davlatlar ro'yxatida. Talablar: 35 yoshgacha (Kiotoda), bakalavrdan keyin kamida 2 yil ish tajribasi.",
+  "value": {
+   "value_text": "Yes – Uzbekistan is an ADB borrowing member",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.gsm.kyoto-u.ac.jp/en/wp-content/uploads/ADB-JSP-Application-guideline-for-2026.pdf",
+    "quote": "Tonga / Turkmenistan / Tuvalu / Uzbekistan / Vanuatu / Vietnam",
+    "language": "en"
+   },
+   {
+    "url": "https://en.ritsumei.ac.jp/admissions-e/adb-jsp",
+    "quote": "Must be a national of an ADB borrowing member country",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "ADB–Japan Scholarship Program (ADB-JSP)",
+  "name_uz": "Osiyo taraqqiyot banki – Yaponiya stipendiya dasturi (ADB-JSP)",
+  "provider": "Asian Development Bank (funded by the Government of Japan)",
+  "website": "https://www.adb.org/work-with-us/careers/japan-scholarship-program",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Har bir universitet o'z muddatini belgilaydi, odatda har yili kuzda. Masalan, Ritsumeikan universiteti (iqtisodiy rivojlanish magistraturasi, sentyabr 2027): 2026-yil 19-noyabr – 10-dekabr; Kioto universiteti i-MBA: 2025-yil 18-avgust – 5-sentyabr.",
+  "value": {
+   "value_text": "Institution-specific; e.g. Ritsumeikan 19 Nov–10 Dec 2026; Kyoto GSM Aug–Sep",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-10",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.ritsumei.ac.jp/admissions-e/adb-jsp",
+    "quote": "APPLICATION PERIOD: November 19 ~ December 10, 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gsm.kyoto-u.ac.jp/en/wp-content/uploads/ADB-JSP-Application-guideline-for-2026.pdf",
+    "quote": "during the application period (Aug.18-Sep.5, 2025)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "ADB–Japan Scholarship Program (ADB-JSP)",
+  "name_uz": "Osiyo taraqqiyot banki – Yaponiya stipendiya dasturi (ADB-JSP)",
+  "provider": "Asian Development Bank (funded by the Government of Japan)",
+  "website": "https://www.adb.org/work-with-us/careers/japan-scholarship-program",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Avval ADB-JSP ishtirokchi universitetiga (masalan, Kioto, Tokio universitetlari, GRIPS) qabul qilinish kerak; universitet nomzodlarni ADBga tavsiya qiladi. Daromadi pastroq va ilgari chet elda o'qimaganlarga ustunlik beriladi.",
+  "value": {
+   "value_text": "Admission to participating institution, then nomination to ADB",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gsm.kyoto-u.ac.jp/en/wp-content/uploads/ADB-JSP-Application-guideline-for-2026.pdf",
+    "quote": "Gained admission to an approved i-MBA course at Kyoto University.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gsm.kyoto-u.ac.jp/en/wp-content/uploads/ADB-JSP-Application-guideline-for-2026.pdf",
+    "quote": "Preference to applicants with lesser financial capacity.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Kyoto iUP Scholarship (Kyoto University International Undergraduate Program)",
+  "name_uz": "Kyoto iUP stipendiyasi (Kioto universiteti)",
+  "provider": "Kyoto University",
+  "website": "https://www.iup.kyoto-u.ac.jp/apply",
+  "university": "Kyoto University",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Kioto universiteti (Kyoto iUP dasturi).",
+  "value": {
+   "value_text": "Kyoto University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.iup.kyoto-u.ac.jp/faq/financial-support",
+    "quote": "I would like to know about the financial support provided by Kyoto iUP.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Kyoto iUP Scholarship (Kyoto University International Undergraduate Program)",
+  "name_uz": "Kyoto iUP stipendiyasi (Kioto universiteti)",
+  "provider": "Kyoto University",
+  "website": "https://www.iup.kyoto-u.ac.jp/apply",
+  "university": "Kyoto University",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://www.iup.kyoto-u.ac.jp/apply",
+  "value": {
+   "value_text": "https://www.iup.kyoto-u.ac.jp/apply",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.iup.kyoto-u.ac.jp/apply",
+    "quote": "Applications must be submitted through the Online Application System",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Kyoto iUP Scholarship (Kyoto University International Undergraduate Program)",
+  "name_uz": "Kyoto iUP stipendiyasi (Kioto universiteti)",
+  "provider": "Kyoto University",
+  "website": "https://www.iup.kyoto-u.ac.jp/apply",
+  "university": "Kyoto University",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Kirish to'lovidan to'liq ozod, o'qish to'lovidan to'liq yoki qisman ozod (4,5 yil), tayyorlov kursida oylik nafaqa; bakalavrda kompaniyalar stipendiyalari.",
+  "value": {
+   "value_text": "Full admission fee waiver + full/partial tuition waiver + stipend during prep course",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.iup.kyoto-u.ac.jp/faq/financial-support",
+    "quote": "Scholarships that include full admission fee waivers and full or partial tuition fee waivers for four-and-a-half years are available for all Kyoto iUP students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Kyoto iUP Scholarship (Kyoto University International Undergraduate Program)",
+  "name_uz": "Kyoto iUP stipendiyasi (Kioto universiteti)",
+  "provider": "Kyoto University",
+  "website": "https://www.iup.kyoto-u.ac.jp/apply",
+  "university": "Kyoto University",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "6 oylik tayyorlov kursida oyiga 120 000 iyengacha nafaqa; o'qish to'lovi (535 800 iyen/yil) to'liq yoki qisman qoplanadi.",
+  "value": {
+   "value_text": "Up to ¥120,000/month during prep course + tuition waiver",
+   "number_min": null,
+   "number_max": 120000,
+   "unit": "JPY/month",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.iup.kyoto-u.ac.jp/faq/financial-support",
+    "quote": "a monthly allowance of up to JPY 120,000 per month is provided to all Kyoto iUP students during the six-month preparatory course",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Kyoto iUP Scholarship (Kyoto University International Undergraduate Program)",
+  "name_uz": "Kyoto iUP stipendiyasi (Kioto universiteti)",
+  "provider": "Kyoto University",
+  "website": "https://www.iup.kyoto-u.ac.jp/apply",
+  "university": "Kyoto University",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat.",
+  "value": {
+   "value_text": "Bachelor",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.iup.kyoto-u.ac.jp/faq/financial-support",
+    "quote": "After enrolling in the undergraduate course, merit-based monthly allowances from a variety of supporting companies and organizations are available",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Kyoto iUP Scholarship (Kyoto University International Undergraduate Program)",
+  "name_uz": "Kyoto iUP stipendiyasi (Kioto universiteti)",
+  "provider": "Kyoto University",
+  "website": "https://www.iup.kyoto-u.ac.jp/apply",
+  "university": "Kyoto University",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Kyoto iUP fakultetlari (iqtisod, huquq, ta'lim, muhandislik, qishloq xo'jaligi, fan va b.).",
+  "value": {
+   "value_text": "All Kyoto iUP faculties",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.iup.kyoto-u.ac.jp/faq/financial-support",
+    "quote": "available for all Kyoto iUP students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Kyoto iUP Scholarship (Kyoto University International Undergraduate Program)",
+  "name_uz": "Kyoto iUP stipendiyasi (Kioto universiteti)",
+  "provider": "Kyoto University",
+  "website": "https://www.iup.kyoto-u.ac.jp/apply",
+  "university": "Kyoto University",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — xalqaro abituriyentlar uchun, millat cheklovi yo'q.",
+  "value": {
+   "value_text": "Yes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.iup.kyoto-u.ac.jp/faq/financial-support",
+    "quote": "Scholarships that include full admission fee waivers and full or partial tuition fee waivers for four-and-a-half years are available for all Kyoto iUP students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "Kyoto iUP Scholarship (Kyoto University International Undergraduate Program)",
+  "name_uz": "Kyoto iUP stipendiyasi (Kioto universiteti)",
+  "provider": "Kyoto University",
+  "website": "https://www.iup.kyoto-u.ac.jp/apply",
+  "university": "Kyoto University",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Alohida ariza shart emas — Kyoto iUP arizasi bilan birga (2026-yil 3-dekabrgacha).",
+  "value": {
+   "value_text": "With Kyoto iUP application: 3 Dec 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-03",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.iup.kyoto-u.ac.jp/apply",
+    "quote": "The system will be available from November 2 until December 3, 2026 (5 p.m. Japan Standard Time )",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "APU Tuition Reduction Scholarship for International Students (Undergraduate)",
+  "name_uz": "APU xalqaro talabalar uchun o'qish to'lovini kamaytirish stipendiyasi (bakalavr)",
+  "provider": "Ritsumeikan Asia Pacific University",
+  "website": "https://en.apu.ac.jp/studentsupport/scholarship_tuition/international/exemption_Undergraduate/",
+  "university": "Ritsumeikan Asia Pacific University",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Ritsumeikan Osiyo-Tinch okeani universiteti (APU), homiylar va MEXT mablag'lari hisobidan.",
+  "value": {
+   "value_text": "APU",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.apu.ac.jp/studentsupport/scholarship_tuition/international/exemption_Undergraduate/",
+    "quote": "This scholarship is made available by the financial contributions of domestic and international companies and individuals that support the ideals of APU",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "APU Tuition Reduction Scholarship for International Students (Undergraduate)",
+  "name_uz": "APU xalqaro talabalar uchun o'qish to'lovini kamaytirish stipendiyasi (bakalavr)",
+  "provider": "Ritsumeikan Asia Pacific University",
+  "website": "https://en.apu.ac.jp/studentsupport/scholarship_tuition/international/exemption_Undergraduate/",
+  "university": "Ritsumeikan Asia Pacific University",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://en.apu.ac.jp/studentsupport/scholarship_tuition/international/exemption_Undergraduate/",
+  "value": {
+   "value_text": "https://en.apu.ac.jp/studentsupport/scholarship_tuition/international/exemption_Undergraduate/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.apu.ac.jp/studentsupport/scholarship_tuition/international/exemption_Undergraduate/",
+    "quote": "APU Tuition Reduction Scholarship for International Students (Undergraduate) aims to reduce the financial burden on international students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "APU Tuition Reduction Scholarship for International Students (Undergraduate)",
+  "name_uz": "APU xalqaro talabalar uchun o'qish to'lovini kamaytirish stipendiyasi (bakalavr)",
+  "provider": "Ritsumeikan Asia Pacific University",
+  "website": "https://en.apu.ac.jp/studentsupport/scholarship_tuition/international/exemption_Undergraduate/",
+  "university": "Ritsumeikan Asia Pacific University",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Faqat o'qish to'lovi: 30%, 50%, 65%, 80% yoki 100% chegirma (yashash xarajatlari kirmaydi).",
+  "value": {
+   "value_text": "Tuition reduction 30–100%",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.apu.ac.jp/studentsupport/scholarship_tuition/international/exemption_Undergraduate/",
+    "quote": "Type Tuition Reduction of 100%,・80%,・65%,・50% or・30%",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "APU Tuition Reduction Scholarship for International Students (Undergraduate)",
+  "name_uz": "APU xalqaro talabalar uchun o'qish to'lovini kamaytirish stipendiyasi (bakalavr)",
+  "provider": "Ritsumeikan Asia Pacific University",
+  "website": "https://en.apu.ac.jp/studentsupport/scholarship_tuition/international/exemption_Undergraduate/",
+  "university": "Ritsumeikan Asia Pacific University",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "O'qish to'lovining 30–100% qismi (yiliga taxminan 436 500 – 1 655 000 iyen).",
+  "value": {
+   "value_text": "30–100% of tuition (¥1,455,000–1,655,000/yr)",
+   "number_min": 436500,
+   "number_max": 1655000,
+   "unit": "JPY/year",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.apu.ac.jp/studentsupport/scholarship_tuition/international/exemption_Undergraduate/",
+    "quote": "Type Tuition Reduction of 100%,・80%,・65%,・50% or・30%",
+    "language": "en"
+   },
+   {
+    "url": "https://en.apu.ac.jp/home/life/content9/Tuition_Fees_Enrolled_SinceAY2027_260904_E.pdf",
+    "quote": "Total (1 year) ¥1,455,000 ¥1,655,000 ¥1,655,000 ¥1,655,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "APU Tuition Reduction Scholarship for International Students (Undergraduate)",
+  "name_uz": "APU xalqaro talabalar uchun o'qish to'lovini kamaytirish stipendiyasi (bakalavr)",
+  "provider": "Ritsumeikan Asia Pacific University",
+  "website": "https://en.apu.ac.jp/studentsupport/scholarship_tuition/international/exemption_Undergraduate/",
+  "university": "Ritsumeikan Asia Pacific University",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat.",
+  "value": {
+   "value_text": "Bachelor",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.apu.ac.jp/studentsupport/scholarship_tuition/international/exemption_Undergraduate/",
+    "quote": "APU Tuition Reduction Scholarship for International Students (Undergraduate)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "APU Tuition Reduction Scholarship for International Students (Undergraduate)",
+  "name_uz": "APU xalqaro talabalar uchun o'qish to'lovini kamaytirish stipendiyasi (bakalavr)",
+  "provider": "Ritsumeikan Asia Pacific University",
+  "website": "https://en.apu.ac.jp/studentsupport/scholarship_tuition/international/exemption_Undergraduate/",
+  "university": "Ritsumeikan Asia Pacific University",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "APU barcha bakalavr yo'nalishlari (Osiyo-Tinch okeani tadqiqotlari, xalqaro menejment, turizm, ijtimoiy fanlar va b.).",
+  "value": {
+   "value_text": "All APU undergraduate colleges",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.apu.ac.jp/studentsupport/scholarship_tuition/international/exemption_Undergraduate/",
+    "quote": "aims to reduce the financial burden on international students and help them continue their studies",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "APU Tuition Reduction Scholarship for International Students (Undergraduate)",
+  "name_uz": "APU xalqaro talabalar uchun o'qish to'lovini kamaytirish stipendiyasi (bakalavr)",
+  "provider": "Ritsumeikan Asia Pacific University",
+  "website": "https://en.apu.ac.jp/studentsupport/scholarship_tuition/international/exemption_Undergraduate/",
+  "university": "Ritsumeikan Asia Pacific University",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — \"student\" vizasi bilan o'qiydigan barcha xalqaro talabalar (O'zbekiston ham).",
+  "value": {
+   "value_text": "Yes – international students with Student visa",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://en.apu.ac.jp/studentsupport/scholarship_tuition/international/exemption_Undergraduate/",
+    "quote": "This scholarship is only available to students with a \"student\" residence status (student visa).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "JP",
+  "name": "APU Tuition Reduction Scholarship for International Students (Undergraduate)",
+  "name_uz": "APU xalqaro talabalar uchun o'qish to'lovini kamaytirish stipendiyasi (bakalavr)",
+  "provider": "Ritsumeikan Asia Pacific University",
+  "website": "https://en.apu.ac.jp/studentsupport/scholarship_tuition/international/exemption_Undergraduate/",
+  "university": "Ritsumeikan Asia Pacific University",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Qabulgacha akademik natijalar va moliyaviy ehtiyoj asosida tanlanadi; o'qishga kirgandan keyin ariza berib bo'lmaydi va chegirma darajasi o'zgarmaydi.",
+  "value": {
+   "value_text": "Pre-enrollment selection on academic ability and financial need",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.apu.ac.jp/studentsupport/scholarship_tuition/international/exemption_Undergraduate/",
+    "quote": "The selection for the scholarship will be conducted before enrollment based on academic ability and financial need. Students can’t apply after enrollment.",
+    "language": "en"
+   }
+  ]
+ }
+]

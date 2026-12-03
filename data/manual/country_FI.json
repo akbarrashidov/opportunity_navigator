@@ -1,0 +1,504 @@
+[
+ {
+  "entity": "country",
+  "iso2": "FI",
+  "attribute": "safety",
+  "value_uz": "Finlyandiya juda xavfsiz: Kanada hukumati 'oddiy xavfsizlik choralari' darajasini beradi. Turistik mavsumda gavjum joylarda cho'ntakkesarlik bo'lishi mumkin.",
+  "value": {
+   "value_text": "Very safe: Canada 'take normal security precautions'; pickpocketing in crowded tourist areas.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://travel.gc.ca/destinations/finland",
+    "quote": "Take normal security precautions in Finland.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/finland/safety-and-security",
+    "quote": "Pickpockets may target tourists in the tourist season in crowded areas.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FI",
+  "attribute": "student_work_hours",
+  "value_uz": "O'quv yili davomida haftasiga o'rtacha 30 soatgacha ishlash mumkin (haftalik emas, o'rtacha hisoblanadi), ta'tillarda — cheklovsiz. Ammo fin/shved tilisiz ish topish qiyin, ish haqi o'qish va yashash xarajatlarini qoplamaydi.",
+  "value": {
+   "value_text": "Up to 30 h/week on average during the academic year; full-time during holidays.",
+   "number_min": 30,
+   "number_max": 30,
+   "unit": "h/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinfinland.fi/funding-your-studies/fees-and-cost-living",
+    "quote": "As an international student you are allowed to work part-time up to 30 hours per week on average during the academic year and full-time during holidays.",
+    "language": "en"
+   },
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-finland_en",
+    "quote": "The number of working hours is not restricted on a weekly level.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FI",
+  "attribute": "part_time_wage",
+  "value_uz": "Finlyandiyada qonuniy eng kam ish haqi yo'q — u sohaviy jamoaviy shartnomalarda belgilanadi; kirish darajasidagi ish haqi taxminan oyiga 1 800–2 200 EUR (to'liq stavka, yalpi), ya'ni soatiga ~11–14 EUR.",
+  "value": {
+   "value_text": "No statutory minimum wage; collective agreements; entry-level about €1,800–2,200/month gross.",
+   "number_min": 1800,
+   "number_max": 2200,
+   "unit": "EUR/month (full-time gross)",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://employsome.com/?p=6988",
+    "quote": "Sweden is one of five EU countries without a statutory minimum, alongside Denmark, Finland, Austria and Italy.",
+    "language": "en"
+   },
+   {
+    "url": "https://employsome.com/?p=6988",
+    "quote": "Finland No (agreements) About 1,800 to 2,200",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FI",
+  "attribute": "post_study_work_visa",
+  "value_uz": "O'qishni tugatgach ish qidirish yoki biznes ochish uchun 2 yillik yashash ruxsatnomasi berilishi mumkin (Migri orqali).",
+  "value": {
+   "value_text": "2-year post-study permit to look for work or start a business.",
+   "number_min": 24,
+   "number_max": 24,
+   "unit": "months",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinfinland.fi/life-in-finland/opportunities-after-graduation",
+    "quote": "Finland offers a two-year post-study permit which allows you to look for work or start a business.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinfinland.fi/admissions/student-residence-permit",
+    "quote": "After graduation, you can apply for a two-year permit to seek work or start a business.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FI",
+  "attribute": "residence_path",
+  "value_uz": "Talaba ruxsatnomasi (B, vaqtinchalik) → 2 yillik ish qidirish ruxsatnomasi → ish ruxsatnomasi (A, uzluksiz) → uzluksiz ruxsatnoma bilan 4 yil yashagach doimiy yashash (o'qish davri ham hisobga olinishi mumkin, ayniqsa bitirgach ishlasangiz).",
+  "value": {
+   "value_text": "Study permit → 2-year job-seeker permit → work permit → permanent residence after 4 years on continuous permit (study period may count).",
+   "number_min": 4,
+   "number_max": 4,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinfinland.fi/admissions/student-residence-permit",
+    "quote": "Permanent residence is possible after four years on a continuous residence permit, including your study period, especially if you are employed post-graduation.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FI",
+  "attribute": "rent_monthly",
+  "value_uz": "Talabalar uyida (shared flat) bitta xona odatda oyiga 200–380 EUR; Xelsinkida talaba uyi 450–800 EUR; Aalto (HOAS/AYY) 300–600 EUR; Turku 300–500 EUR.",
+  "value": {
+   "value_text": "Student housing room €200–380/month nationally; Helsinki €450–800; Aalto €300–600.",
+   "number_min": 200,
+   "number_max": 800,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinfinland.fi/life-in-finland/accommodation",
+    "quote": "In student housing, a single room in a shared flat typically costs approximately €200–€380 per month.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/international-students/student-life-helsinki/cost-living-and-financial-matters",
+    "quote": "one month's rent in student housing is normally 450-800 euros",
+    "language": "en"
+   },
+   {
+    "url": "https://www.aalto.fi/en/study-at-aalto/student-benefits-and-cost-of-living",
+    "quote": "The main student housing providers for Aalto students are HOAS and AYY, and the rental prices range roughly between 300 and 600 euros.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FI",
+  "attribute": "food_monthly",
+  "value_uz": "Oziq-ovqat: oyiga taxminan 250–300 EUR; talabalar oshxonasida tushlik ~3 EUR (Kela subsidiyasi).",
+  "value": {
+   "value_text": "Food €250–300/month; subsidised student lunch ~€3.",
+   "number_min": 250,
+   "number_max": 300,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.utu.fi/en/study-at-utu/accepted-exchange-students/finances",
+    "quote": "exchange students should budget approximately €250-300 per month for food and groceries",
+    "language": "en"
+   },
+   {
+    "url": "https://www.aalto.fi/en/study-at-aalto/student-benefits-and-cost-of-living",
+    "quote": "priced at around 3 euros per meal",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FI",
+  "attribute": "transport_monthly",
+  "value_uz": "Mahalliy transport: oyiga ~40 EUR (Turku); Xelsinkida HSL talaba chegirmasi bor (zonaga qarab qimmatroq).",
+  "value": {
+   "value_text": "Local transport about €40/month (Turku estimate).",
+   "number_min": 40,
+   "number_max": 40,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.utu.fi/en/study-at-utu/accepted-exchange-students/finances",
+    "quote": "Student housing 300-500 € Food and groceries 250-300 € Local transportation 40 €",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FI",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Migri talabi: oyiga kamida 800 EUR (yiliga 9 600 EUR) mablag' ko'rsatish kerak; amalda 900–1 200 EUR/oy (Xelsinkida 1 000–1 300 EUR) tavsiya etiladi.",
+  "value": {
+   "value_text": "Migri minimum €800/month (€9,600/year); recommended €900–1,200.",
+   "number_min": 800,
+   "number_max": 800,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinfinland.fi/funding-your-studies/fees-and-cost-living",
+    "quote": "the official minimum requirement set by Finnish Immigration Service Migri is €800 per month (€9,600 per year)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.helsinki.fi/en/admissions-and-education/international-students/student-life-helsinki/cost-living-and-financial-matters",
+    "quote": "although 9600 euros per year is considered sufficient funds for receiving a residence permit",
+    "language": "en"
+   },
+   {
+    "url": "https://www.utu.fi/en/study-at-utu/accepted-exchange-students/finances",
+    "quote": "Currently, you must have access to at least €800 per month to cover accommodation, food and other everyday expenses.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FI",
+  "attribute": "tuition_range",
+  "value_uz": "EI/EEA dan tashqari talabalar uchun ingliz tilidagi bakalavr va magistratura: yiliga odatda 9 000–20 000 EUR. Fin/shved tilidagi dasturlar va doktorantura bepul. Ariza to'lovi 100 EUR.",
+  "value": {
+   "value_text": "€9,000–20,000/year for English-taught bachelor/master (non-EU); Finnish/Swedish-taught and PhD free.",
+   "number_min": 9000,
+   "number_max": 20000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinfinland.fi/funding-your-studies/fees-and-cost-living",
+    "quote": "Tuition fees typically range from €9,000 to €20,000 per year, depending on the university and programme.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FI",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'zbekiston fuqarolari o'qishga qabul qilingach Migrining Enter Finland portalida talaba yashash ruxsatnomasiga onlayn ariza topshiradi. Shartlar: qabul xati, o'qish to'lovi to'langanligi yoki stipendiya hujjati, oyiga kamida 800 EUR mablag', tibbiy sug'urta (2 yilgacha o'qishda 120 000 EUR gacha qoplama), amaldagi pasport. Finlyandiyaning O'zbekistonda elchixonasi yo'q — shaxsni tasdiqlash/barmoq izi Ostonadagi Finlyandiya elchixonasi yoki Ostonadagi VFS Global markazida (O'zbekiston fuqarolarini qabul qiladi). Ruxsatnoma 2 yilgacha (B turi) beriladi.",
+  "value": {
+   "value_text": "Student residence permit via Enter Finland; admission letter, tuition paid/scholarship, €800/month funds, insurance; identity verification at Embassy of Finland in Astana / VFS Astana (no Finnish mission in Uzbekistan).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://finlandabroad.fi/web/uzb/frontpage",
+    "quote": "Finland does not have a mission in Uzbekistan A roving ambassador based in Helsinki serves as Finland's diplomatic representative in the country. Residence permit and visa services are provided by the Embassy of Finland in Astana .",
+    "language": "en"
+   },
+   {
+    "url": "https://www.vfsglobal.com/one-pager/finland/Kazakhstan/residencepermit/english",
+    "quote": "The application centre in Astana can receive applications from citizens of Kazakhstan, Kyrgystan, Tajikistan and Uzbekistan.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinfinland.fi/admissions/student-residence-permit",
+    "quote": "You must show that you have enough funds for your studies and living costs in Finland. You must also have valid insurance.",
+    "language": "en"
+   },
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-finland_en",
+    "quote": "Certificate of acceptance/attendance from your educational institution in Finland Clarification of income Health insurance Documentation of paid tuition fee or documentation of scholarship",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FI",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Asosiy rad etish sabablari: yetarli mablag' ko'rsatilmagan (oyiga 800 EUR), o'qish to'lovi to'lanmagan/stipendiya hujjati yo'q, talabga javob bermaydigan sug'urta, qabul hujjatlari to'liq emas.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Insufficient funds (<€800/month)",
+    "Tuition fee not paid / no scholarship proof",
+    "Insufficient health insurance",
+    "Incomplete documents"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-finland_en",
+    "quote": "Documentation of paid tuition fee or documentation of scholarship",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinfinland.fi/funding-your-studies/fees-and-cost-living",
+    "quote": "You must prove sufficient finances and insurance when applying for a student residence permit .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FI",
+  "attribute": "language_requirements",
+  "value_uz": "Ingliz tilidagi dasturlar uchun IELTS/TOEFL/PTE/Cambridge qabul qilinadi; minimal ball universitet va dasturga bog'liq (odatda IELTS 6.5, ayrimlarida 6.0–7.0). Ayrim hollarda oldingi ta'lim ingliz tilida bo'lsa ozod qilinadi.",
+  "value": {
+   "value_text": "IELTS/TOEFL/PTE/Cambridge accepted; minimum varies (commonly IELTS 6.5).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinfinland.fi/admissions/bachelors-and-masters-admissions",
+    "quote": "Commonly accepted tests include IELTS , TOEFL , PTE or Cambridge English qualifications, but some applicants may qualify through other evidence or exemptions.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FI",
+  "attribute": "hidden_costs",
+  "value_uz": "Qo'shimcha xarajatlar: ariza to'lovi 100 EUR; yashash ruxsatnomasi boji (EU portal bo'yicha onlayn 300 EUR); talabalar ittifoqi badali yiliga ~50–76 EUR; FSHS tibbiy to'lovi ~35 EUR/semestr (~70 EUR/yil); xususiy tibbiy sug'urta; ijara depoziti.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Application fee €100",
+    "Residence permit fee (online €300 per EU portal)",
+    "Student union fee €50–76/year",
+    "FSHS healthcare fee ~€35/term",
+    "Private health insurance"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinfinland.fi/funding-your-studies/fees-and-cost-living",
+    "quote": "Applicants from outside the EU/EEA or Switzerland also need to pay the €100 application fee .",
+    "language": "en"
+   },
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-finland_en",
+    "quote": "Processing fee (EUR): online 300, paper application 360",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinfinland.fi/funding-your-studies/fees-and-cost-living",
+    "quote": "currently around €35 per term (that's about €70 per year)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.jyu.fi/en/story/how-to-budget-for-student-life-in-finland",
+    "quote": "full academic year 2025-2026: 76,00 Euros",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FI",
+  "attribute": "healthcare_students",
+  "value_uz": "Bakalavr/magistratura talabalari FSHS (Finlyandiya talabalar sog'liqni saqlash xizmati) dan foydalanadi — semestriga ~35 EUR to'lov. Ruxsatnoma uchun xususiy sug'urta majburiy: o'qish 2 yilgacha bo'lsa 120 000 EUR gacha qoplama, 2 yildan ortiq bo'lsa 40 000 EUR yetarli (davlat tibbiyotiga kirish huquqi paydo bo'ladi).",
+  "value": {
+   "value_text": "FSHS student healthcare (~€35/term) + mandatory private insurance (€120,000 cover if ≤2 years; €40,000 if >2 years).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinfinland.fi/funding-your-studies/fees-and-cost-living",
+    "quote": "in order to use the services of the Finnish Student Health Service FSHS , you'll be required to pay an annual student healthcare fee",
+    "language": "en"
+   },
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-finland_en",
+    "quote": "You must prove you have insurance to cover healthcare of up to 120,000 EUR if your studies do not exceed two years.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FI",
+  "attribute": "graduate_job_market",
+  "value_uz": "Finlyandiya dunyodagi eng innovatsion 10 davlat qatorida; IT, startaplar, texnologiya sohalarida imkoniyat bor, ammo o'z sohangizda darhol ish topish oson emas — fin yoki shved tilini o'rganish imkoniyatni oshiradi; universitet karyera xizmatlari va amaliyotlardan foydalaning.",
+  "value": {
+   "value_text": "Innovative economy (top-10), startup ecosystem; finding a job in own field not always easy; Finnish/Swedish helps.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinfinland.fi/life-in-finland/opportunities-after-graduation",
+    "quote": "Finland is listed among the top 10 most innovative nations globally.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinfinland.fi/life-in-finland/opportunities-after-graduation",
+    "quote": "Finding employment in your own field right after graduation is not always easy",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinfinland.fi/life-in-finland/opportunities-after-graduation",
+    "quote": "Learning Finnish or Swedish is always recommended - knowledge of the local language can improve your chances of finding employment!",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FI",
+  "attribute": "country_scholarships",
+  "value_uz": "Finlyandiyada xalqaro talabalar uchun davlat stipendiya dasturi YO'Q. Stipendiya va o'qish to'lovidan ozod qilish (tuition fee waiver) faqat universitetlar tomonidan beriladi va odatda faqat o'qish to'lovini (qisman yoki to'liq) qoplaydi; yashash xarajatlari qoplanmaydi. 'Hukumatning to'liq moliyalashtirilgan stipendiyasi' haqidagi e'lonlar — yolg'on.",
+  "value": {
+   "value_text": "No governmental scholarship programmes; only university scholarships/tuition waivers covering tuition (partly or fully), not living costs.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinfinland.fi/funding-your-studies/bachelors-and-masters-scholarships",
+    "quote": "Scholarships and tuition fee waivers in Finland are offered by individual universities. There are no governmental scholarship programmes available .",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinfinland.fi/funding-your-studies/bachelors-and-masters-scholarships",
+    "quote": "You may have seen posts and ads promoting “Fully funded Finland government scholarships” that would cover everything from university tuition fees to travel and living costs in Finland. Be cautious - those claims are misleading.",
+    "language": "en"
+   }
+  ]
+ }
+]

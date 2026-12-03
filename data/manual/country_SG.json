@@ -1,0 +1,440 @@
+[
+ {
+  "entity": "country",
+  "iso2": "SG",
+  "attribute": "safety",
+  "value_uz": "Singapur juda xavfsiz: Kanada hukumati 'oddiy ehtiyot choralari' darajasini beradi (2026). Zo'ravon jinoyat va o'g'irlik kam uchraydi; aeroport va jamoat transportida cho'ntakkesarlik bo'lishi mumkin. Telefon va onlayn firibgarlik (o'zini amaldor yoki bank xodimi deb tanishtirish) keng tarqalgan. Qonunlar qattiq (giyohvandlik uchun og'ir jazolar).",
+  "value": {
+   "value_text": "Very safe: Canada 'take normal security precautions' (2026); violent crime and theft rare; petty theft at airports/transport; phone and online scams common; terrorism cannot be ruled out.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://travel.gc.ca/destinations/singapore",
+    "quote": "Singapore - Take normal security precautions Take normal security precautions in Singapore.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/singapore/safety-and-security",
+    "quote": "Violent crime and theft are rare in Singapore.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/singapore/safety-and-security",
+    "quote": "Online scams and phone scams are common and may involve individuals pretending to be officials or bank employees.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SG",
+  "attribute": "student_work_hours",
+  "value_uz": "Student's Pass egasi faqat MOM ro'yxatidagi oliygohlarda (NUS, NTU, SMU, SUTD, SIT, SUSS va b.) kunduzgi o'qiyotgan bo'lsa ishlashi mumkin: o'quv davrida haftasiga ko'pi bilan 16 soat (yoki universitet amaliyoti/stajirovkasi doirasida), ta'tilda esa cheklovsiz, alohida ish ruxsatnomasisiz. O'qish tugagach ishlash uchun ish vizasi (work pass) kerak.",
+  "value": {
+   "value_text": "Term time: max 16 h/week without work pass (only at listed institutions, full-time, Student's Pass); vacation: unlimited.",
+   "number_min": 16,
+   "number_max": null,
+   "unit": "h/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mom.gov.sg/passes-and-permits/work-pass-exemption-for-foreign-students",
+    "quote": "It is for a maximum of 16 hours a week.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mom.gov.sg/passes-and-permits/work-pass-exemption-for-foreign-students",
+    "quote": "You can work during your vacation without a work pass if you meet all of the following criteria: You are a full-time matriculated or registered student in one of the following institutions.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SG",
+  "attribute": "post_study_work_visa",
+  "value_uz": "Singapurda alohida 'o'qishdan keyingi ish vizasi' yo'q. Bitiruvchi Student's Pass tugagach ish izlash uchun Long-Term Visit Pass (LTVP) so'rashi mumkin (homiy kerak emas, ICA ro'yxatidagi IHL bitiruvchilari uchun). Ishlash uchun ish beruvchi Employment Pass (EP) olishi kerak: 23 yoshgacha minimal oylik 5 600 SGD (2027-yil 1-yanvardan yangi arizalar uchun 6 000 SGD), so'ng COMPASS ball tizimi.",
+  "value": {
+   "value_text": "No dedicated PSW visa. IHL graduates may apply for an LTVP to seek employment (no sponsor). Work requires an Employment Pass: qualifying salary S$5,600/month at age ≤23 (S$6,000 from 1 Jan 2027) + COMPASS.",
+   "number_min": 5600,
+   "number_max": 6000,
+   "unit": "SGD/month",
+   "currency": "SGD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ica.gov.sg/reside/LTVP",
+    "quote": "Graduate from an Institute of Higher Learning (IHL) Seeking employment in Singapore View the list of approved IHLs No sponsor required",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+    "quote": "23 or below $5,600 $6,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mom.gov.sg/passes-and-permits/work-pass-exemption-for-foreign-students",
+    "quote": "Once you have completed your studies and your Student's Pass expires, you will need to get a work pass to work in Singapore. Your employer will need to apply for your work pass.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SG",
+  "attribute": "residence_path",
+  "value_uz": "Doimiy yashash (PR) uchun to'g'ridan-to'g'ri talaba yo'li yo'q (faqat Singapur milliy imtihonlarini topshirgan maktab o'quvchilari). Odatiy yo'l: bitirgach Employment Pass yoki S Pass bilan ishlash, so'ng PR arizasi (homiy shart emas). ICA oilaviy aloqalar, iqtisodiy hissa, malaka, yosh va yashash muddatini baholaydi; aniq yil talabi yo'q.",
+  "value": {
+   "value_text": "Student → Employment Pass/S Pass holder → PR application (no sponsor); ICA assesses family ties, economic contribution, qualifications, age, length of residency. No fixed number of years.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ica.gov.sg/reside/PR/apply",
+    "quote": "Holder of an Employment Pass or S Pass No sponsor required",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ica.gov.sg/reside/PR/apply",
+    "quote": "ICA considers factors such as the individual's family ties to Singaporeans, economic contributions, qualifications, age, family profile, and length of residency",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SG",
+  "attribute": "rent_monthly",
+  "value_uz": "Universitet yotoqxonasi oyiga taxminan 400–600 SGD (NTU aspirantlar yotoqxonasi 400–600 SGD); yotoqxonada joy topish qiyin. Kampusdan tashqari talabalar turar joyi (PBSA, alohida xona/studiya) oyiga 1 855–3 100 SGD.",
+  "value": {
+   "value_text": "On-campus hall S$400–600/month; private purpose-built student housing S$1,855–3,100/month.",
+   "number_min": 400,
+   "number_max": 3100,
+   "unit": "SGD/month",
+   "currency": "SGD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/eee/admissions/programmes/graduate-programmes/international-students",
+    "quote": "On-Campus Graduate Housing $400 - $600",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hotcoursesabroad.com/study-in-singapore/student-finances/student-living-costs-in-singapore/",
+    "quote": "the average monthly rent ranges from SGD 450 to SGD 600 . Many students opt for off-campus housing",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hotcoursesabroad.com/study-in-singapore/student-finances/student-living-costs-in-singapore/",
+    "quote": "will cost you an average of SGD 1,855 to SGD 3,100 per month if you stay in an ensuite/studio room",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SG",
+  "attribute": "food_monthly",
+  "value_uz": "Ovqatlanish oyiga taxminan 450–630 SGD (NTU talabalari bahosi); SUTD kuniga ~15 SGD hisoblaydi (oyiga ~450 SGD).",
+  "value": {
+   "value_text": "Meals S$450–630/month (NTU estimate); SUTD ~S$15/day.",
+   "number_min": 450,
+   "number_max": 630,
+   "unit": "SGD/month",
+   "currency": "SGD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/eee/admissions/programmes/graduate-programmes/international-students",
+    "quote": "Meals $450 - $630",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sutd.edu.sg/admissions/undergraduate/education-expenses/financial-estimates/",
+    "quote": "Meals (Approximately S$15 a day)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SG",
+  "attribute": "transport_monthly",
+  "value_uz": "Bakalavr talabalari uchun oylik imtiyozli abonement: avtobus 55,50 SGD, metro 48 SGD, gibrid (avtobus+metro) 90,50 SGD. NTU baho: oyiga 150–250 SGD.",
+  "value": {
+   "value_text": "Undergraduate monthly concession: hybrid bus+train S$90.50 (bus S$55.50, train S$48); NTU estimate S$150–250.",
+   "number_min": 90.5,
+   "number_max": 250,
+   "unit": "SGD/month",
+   "currency": "SGD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hotcoursesabroad.com/study-in-singapore/student-finances/student-living-costs-in-singapore/",
+    "quote": "Bus Concession Pass: SGD 55.50 Train Concession Pass: SGD 48 Hybrid Concession Pass (valid on both trains and buses): SGD 90.50",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/eee/admissions/programmes/graduate-programmes/international-students",
+    "quote": "Transport for travel within Singapore $150 - $250",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SG",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Talabaning oylik umumiy xarajati taxminan 1 300–1 600 SGD (NTU: yotoqxona, ovqat, shaxsiy xarajat, transport, aloqa). ICA aniq moliyaviy kafolat summasini e'lon qilmaydi, lekin arizada moliyaviy manba ko'rsatiladi.",
+  "value": {
+   "value_text": "Approx. S$1,300–1,600/month (NTU estimate incl. on-campus housing). ICA publishes no fixed proof-of-funds amount.",
+   "number_min": 1300,
+   "number_max": 1600,
+   "unit": "SGD/month",
+   "currency": "SGD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/eee/admissions/programmes/graduate-programmes/international-students",
+    "quote": "TOTAL $1,300 - $1,600",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ica.gov.sg/reside/STP/apply/ihl",
+    "quote": "Your personal information, including the list of countries/places you have previously resided in, your educational background, employment history and financial support",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SG",
+  "attribute": "tuition_range",
+  "value_uz": "Xalqaro (ASEAN bo'lmagan) talabalar uchun davlat universitetlari bakalavr narxi (2026-yil qabul, GST bilan): MOE Tuition Grant olinsa yiliga ~21 400–30 450 SGD (tibbiyot ~87 800 SGD); grant olinmasa ~33 400–45 600 SGD (tibbiyot/stomatologiya 190 150 SGD). Grant olganlar 3 yil Singapurda ishlash majburiyatini oladi.",
+  "value": {
+   "value_text": "Public universities, non-ASEAN international, bachelor (2026 intake): with MOE Tuition Grant ~S$21,400–30,450/yr; without grant ~S$33,400–45,600/yr; medicine/dentistry much higher.",
+   "number_min": 21400,
+   "number_max": 45600,
+   "unit": "SGD/year",
+   "currency": "SGD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees/accepted-programme-offer-in-2026",
+    "quote": "All Programmes (except for those listed below) $ 8,300 $ 11,600 $ 18,050 $ 21,400 $ 40,600 $ 36,350",
+    "language": "en"
+   },
+   {
+    "url": "https://nus.edu.sg/registrar/docs/default-source/administrative-policies-procedures/ugtuitioncurrent.pdf",
+    "quote": "Computing 8,300 11,600 18,050 21,400 39,700",
+    "language": "en"
+   },
+   {
+    "url": "https://nus.edu.sg/registrar/docs/default-source/administrative-policies-procedures/ugtuitioncurrent.pdf",
+    "quote": "Law 12,750 17,800 27,750 30,450 44,450",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SG",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'zbekiston fuqarolari Singapurga kirish uchun viza talab qilinadigan davlatlar ro'yxatida. Kunduzgi o'qish uchun Student's Pass (ICA) kerak: universitet qabul qilgach, kursdan 2–3 oy oldin onlayn (SOLAR) ariza; to'lov 45 SGD (qaytarilmaydi); ko'rib chiqish – viza talab qilinadiganlar uchun 2 hafta ichida. Hujjatlar: pasport, tug'ilganlik guvohnomasi, ta'lim/ish tarixi va moliyaviy manba, ota-ona ma'lumotlari, 3 oy ichidagi rangli surat; ingliz tilida bo'lmagan hujjatlarning notarial tarjimasi. Tasdiqlangach IPA xati bilan kiriladi.",
+  "value": {
+   "value_text": "Uzbekistan is visa-required. Student's Pass via ICA, apply 2–3 months before course; S$45 fee; processing within 2 weeks if visa required; IPA letter for entry.",
+   "number_min": 45,
+   "number_max": null,
+   "unit": "SGD",
+   "currency": "SGD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+    "quote": "Tunisia Turkmenistan Ukraine Uzbekistan Yemen",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ica.gov.sg/reside/STP/apply/ihl",
+    "quote": "When to apply: 2 to 3 months before the course begins.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ica.gov.sg/reside/STP/apply/ihl",
+    "quote": "You must pay a non-refundable S$45 processing fee.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ica.gov.sg/reside/STP/apply/ihl",
+    "quote": "New Within 1 week (Within 2 weeks if Visa is required)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SG",
+  "attribute": "hidden_costs",
+  "value_uz": "Qo'shimcha majburiy xarajatlar: Student's Pass arizasi 45 SGD; xalqaro talabalar o'qish to'loviga 9% GST qo'shiladi; universitet yig'imlari (SUTD: semestrga ~232 SGD); kitob va o'quv materiallari yiliga 200–500 SGD; xususiy tibbiy sug'urta yiliga 920–5 020 SGD; xususiy turar joyda kommunal to'lovlar.",
+  "value": {
+   "value_text": "Student's Pass S$45; 9% GST on tuition; misc fees (~S$232/term SUTD); textbooks S$200–500/yr; private health insurance S$920–5,020/yr.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": "SGD",
+   "date": null,
+   "items": [
+    "Student's Pass fee S$45",
+    "9% GST on international tuition",
+    "Miscellaneous university fees",
+    "Textbooks S$200–500/year",
+    "Health insurance"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ica.gov.sg/reside/STP/apply/ihl",
+    "quote": "You must pay a non-refundable S$45 processing fee.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees/accepted-programme-offer-in-2026",
+    "quote": "the fee amounts quoted are inclusive of 9% GST. GST on the tuition fee is to be borne by students.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sutd.edu.sg/admissions/undergraduate/education-expenses/financial-estimates/",
+    "quote": "Compulsory Miscellaneous Fees* S$165.00 S$165.00 S$232.00",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/eee/admissions/programmes/graduate-programmes/international-students",
+    "quote": "Textbooks and Course material $200 - $500 per academic year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SG",
+  "attribute": "healthcare_students",
+  "value_uz": "Xalqaro talabalar tibbiy xizmatdan sug'urta orqali foydalanadi; universitetlar odatda guruh sug'urtasini kiritadi. Chet elliklar uchun xususiy sug'urta yiliga 920–5 020 SGD.",
+  "value": {
+   "value_text": "Healthcare via (university group or private) insurance; private plans for foreigners S$920–5,020/yr.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hotcoursesabroad.com/study-in-singapore/student-finances/student-living-costs-in-singapore/",
+    "quote": "The annual cost of health insurance for foreigners in Singapore ranges from SGD 920 to SGD 5,020 .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SG",
+  "attribute": "country_scholarships",
+  "value_uz": "Asosiy davlat yordami – MOE Tuition Grant: davlat universitetlarida o'qish narxining katta qismini qoplaydi (masalan NTU'da 40 600 o'rniga 21 400 SGD), evaziga bitirgach 3 yil Singapur kompaniyasida ishlash majburiyati. Doktorantura uchun A*STAR SINGA granti. ASEAN Undergraduate Scholarship faqat ASEAN fuqarolari uchun (O'zbekiston kirmaydi).",
+  "value": {
+   "value_text": "MOE Tuition Grant (3-year Singapore work bond); A*STAR SINGA (PhD); ASEAN scholarships only for ASEAN citizens.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MOE Tuition Grant",
+    "Singapore International Graduate Award (SINGA)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/financial-matters/tuition-grants",
+    "quote": "Permanent Residents and international students who accept the MOE tuition grant are required to sign the Tuition Grant Agreement, which obliges you to work for a Singapore entity for three (3) years upon graduation.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SG",
+  "attribute": "top_universities_by_field",
+  "value_uz": "Singapurda 6 avtonom universitet: NUS va NTU – keng yo'nalishli tadqiqot universitetlari (har birida 30 000+ talaba); SMU – biznes, iqtisod, huquq; SUTD – muhandislik va dizayn; SIT – amaliy muhandislik; SUSS – ijtimoiy fanlar.",
+  "value": {
+   "value_text": "NUS, NTU (comprehensive research), SMU (business/law), SUTD (engineering/design), SIT (applied), SUSS (social sciences).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "NUS",
+    "NTU",
+    "SMU",
+    "SUTD",
+    "SIT",
+    "SUSS"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Education_in_Singapore",
+    "quote": "Singapore has six autonomous universities, namely the National University of Singapore , Nanyang Technological University , Singapore Management University , Singapore University of Technology & Design , Singapore Institute of Technology and Singapore University of Social Sciences .",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Education_in_Singapore",
+    "quote": "have over 30,000 students each and provide a wide range of undergraduate and postgraduate degree programmes including doctoral degrees",
+    "language": "en"
+   }
+  ]
+ }
+]

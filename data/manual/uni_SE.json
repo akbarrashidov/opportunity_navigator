@@ -1,0 +1,829 @@
+[
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "KTH Royal Institute of Technology",
+  "name_uz": "KTH Qirollik texnologiya instituti",
+  "city": "Stockholm",
+  "website": "https://www.kth.se/en",
+  "attribute": "official_website",
+  "value_uz": "Magistratura qabuli: https://www.kth.se/en/studies/master (ariza universityadmissions.se orqali).",
+  "value": {
+   "value_text": "https://www.kth.se/en/studies/master/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kth.se/en/studies/master/kth-a-top-100-university-1.1077201",
+    "quote": "KTH Royal Institute of Technology is ranked as the 78th university worldwide in the QS World University Rankings 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "KTH Royal Institute of Technology",
+  "name_uz": "KTH Qirollik texnologiya instituti",
+  "city": "Stockholm",
+  "website": "https://www.kth.se/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 78-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 78,
+   "number_max": 78,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kth.se/en/studies/master/kth-a-top-100-university-1.1077201",
+    "quote": "KTH Royal Institute of Technology is ranked as the 78th university worldwide in the QS World University Rankings 2026.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/KTH_Royal_Institute_of_Technology",
+    "quote": "QS World [ 16 ] 78 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "KTH Royal Institute of Technology",
+  "name_uz": "KTH Qirollik texnologiya instituti",
+  "city": "Stockholm",
+  "website": "https://www.kth.se/en",
+  "attribute": "fields_offered",
+  "value_uz": "muhandislik, IT/informatika, tabiiy fanlar, tibbiyot, biznes/iqtisodiyot, san'at/dizayn (arxitektura, tibbiy muhandislik, sanoat menejmenti).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kth.se/en/studies/master/programmes/list-of-master-s-programmes-1.8311",
+    "quote": "Architecture and the Built Environment Architectural Lighting Design (One year) Architecture Civil and Architectural Engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinsweden.se/university/kth-royal-institute-of-technology",
+    "quote": "covering fields such as engineering, computer science, artificial intelligence, sustainable energy, natural sciences, architecture, and urban planning",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "KTH Royal Institute of Technology",
+  "name_uz": "KTH Qirollik texnologiya instituti",
+  "city": "Stockholm",
+  "website": "https://www.kth.se/en",
+  "attribute": "programs",
+  "value_uz": "Bakalavr: Information and Communication Technology (3 yil, ingliz tilida). Magistratura (60 dan ortiq, ingliz tilida, 2 yil): Computer Science, Machine Learning, Cybersecurity, Embedded Systems, Systems Control and Robotics, Aerospace Engineering, Vehicle Engineering, Engineering Physics, Applied and Computational Mathematics, Medical Engineering, Sustainable Energy Engineering, Industrial Management, Architecture, Sustainable Urban Planning and Design.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Information and Communication Technology (EN)",
+    "MSc Computer Science (EN)",
+    "MSc Machine Learning (EN)",
+    "MSc Cybersecurity (EN)",
+    "MSc Embedded Systems (EN)",
+    "MSc Systems, Control and Robotics (EN)",
+    "MSc Aerospace Engineering (EN)",
+    "MSc Vehicle Engineering (EN)",
+    "MSc Engineering Physics (EN)",
+    "MSc Applied and Computational Mathematics (EN)",
+    "MSc Medical Engineering (EN)",
+    "MSc Sustainable Energy Engineering (EN)",
+    "MSc Industrial Management (EN)",
+    "MSc Architecture (EN)",
+    "MSc Sustainable Urban Planning and Design (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kth.se/en/studies/master/programmes/list-of-master-s-programmes-1.8311",
+    "quote": "KTH offers 60 MSc programmes taught in English",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kth.se/en/studies/master/programmes/list-of-master-s-programmes-1.8311",
+    "quote": "Electrical Engineering and Computer Science Advanced Energy Systems and AI (Joint InnoEnergy) Computer Science Cybersecurity",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kth.se/en/studies/master/programmes/list-of-master-s-programmes-1.8311",
+    "quote": "Engineering Sciences Aerospace Engineering Applied and Computational Mathematics",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kth.se/en/studies/bachelor",
+    "quote": "It is a three-year programme in Information and Communication Technology.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "KTH Royal Institute of Technology",
+  "name_uz": "KTH Qirollik texnologiya instituti",
+  "city": "Stockholm",
+  "website": "https://www.kth.se/en",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari talabalar: 2 yillik magistratura ko'pchilik dasturlar uchun jami 385 000 SEK (~192 500 SEK/yil), dasturga qarab farq qiladi; har semestr oldindan to'lanadi. Ariza to'lovi 900 SEK.",
+  "value": {
+   "value_text": "Most 2-year MSc: SEK 385,000 total (~SEK 192,500/year); varies by programme.",
+   "number_min": 192500,
+   "number_max": 192500,
+   "unit": "SEK/year",
+   "currency": "SEK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kth.se/en/studies/master/admissions/application-and-tuition-fees-for-master-s-studies-1.65817",
+    "quote": "The full tuition fee for most two-year programmes with both years spent at KTH is SEK 385,000, but it varies between the programmes.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "KTH Royal Institute of Technology",
+  "name_uz": "KTH Qirollik texnologiya instituti",
+  "city": "Stockholm",
+  "website": "https://www.kth.se/en",
+  "attribute": "dorm_cost",
+  "value_uz": "KTH Housing xonasi taxminan 8 200 SEK/oy (2026 talabalar byudjeti misoli); koridor xonasi 3 800 SEK dan.",
+  "value": {
+   "value_text": "KTH Housing example SEK 8,200/month (2026).",
+   "number_min": 3800,
+   "number_max": 8200,
+   "unit": "SEK/month",
+   "currency": "SEK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kth.se/en/studies/student-life/cost-of-living-and-student-budget-1.1341975",
+    "quote": "Housing 3 800 (Corridor room) 4 350 (Shared apartment) 8 200 (KTH Housing)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "KTH Royal Institute of Technology",
+  "name_uz": "KTH Qirollik texnologiya instituti",
+  "city": "Stockholm",
+  "website": "https://www.kth.se/en",
+  "attribute": "university_scholarships",
+  "value_uz": "KTH Scholarship — 1 yoki 2 yillik magistratura o'qish to'lovini qoplaydi (barcha to'lov to'lovchi abituriyentlar uchun); KTH One-Year Scholarship — 2-yil to'lovi; SI Global Professionals — to'lov + yashash xarajatlari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "KTH Scholarship (tuition, 1–2 years)",
+    "KTH One-Year Scholarship (2nd-year tuition)",
+    "KTH Joint Programme Scholarship",
+    "SI Scholarship for Global Professionals (external)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kth.se/en/studies/master/admissions/scholarships",
+    "quote": "The KTH Scholarship covers the tuition fee of a one or two year master’s programme.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "KTH Royal Institute of Technology",
+  "name_uz": "KTH Qirollik texnologiya instituti",
+  "city": "Stockholm",
+  "website": "https://www.kth.se/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr darajasi (Shvetsiya bakalavriga ekvivalent; oxirgi kursda ham ariza berish mumkin), dasturga xos talablar, ingliz tili — English 6 (IELTS umumiy 6.5 yoki TOEFL ekvivalenti). Hujjatlar universityadmissions.se ga yuklanadi.",
+  "value": {
+   "value_text": "Bachelor's degree (final-year students may apply), programme-specific requirements, English 6 (IELTS 6.5 overall).",
+   "number_min": 6.5,
+   "number_max": 6.5,
+   "unit": "IELTS",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kth.se/en/studies/master/admissions/entry-requirements-for-master-s-studies-1.6915",
+    "quote": "Academic qualifications from an internationally recognised university equivalent to a Swedish bachelor's degree. You can meet the requirement if you are in the final year of your bachelor's studies.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kth.se/en/studies/master/admissions/entry-requirements-for-master-s-studies-1.6915",
+    "quote": "You can meet the requirement with an English test, for example an overall IELTS score of 6.5",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "KTH Royal Institute of Technology",
+  "name_uz": "KTH Qirollik texnologiya instituti",
+  "city": "Stockholm",
+  "website": "https://www.kth.se/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Asosiy qabul (avgust 2027 boshlanishi): universityadmissions.se orqali ariza 16-oktabr 2026 da ochiladi, muddat — 15-yanvar 2027; hujjatlar va 900 SEK ariza to'lovi 1-fevralgacha. Yiliga bir marta takrorlanadi.",
+  "value": {
+   "value_text": "Autumn 2027 intake: 16 Oct 2026 – 15 Jan 2027 via universityadmissions.se",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+    "quote": "16 October 2026 Application round opens 15 January 2027 Application deadline",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Lund University",
+  "name_uz": "Lund universiteti",
+  "city": "Lund",
+  "website": "https://www.lunduniversity.lu.se/",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://www.lunduniversity.lu.se/study/admission-degree-studies",
+  "value": {
+   "value_text": "https://www.lunduniversity.lu.se/study/admission-degree-studies",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lunduniversity.lu.se/study/study-opportunities-lund-university/masters-degree-studies",
+    "quote": "We offer over 130 Master's programmes taught in English across a wide range of subjects.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Lund University",
+  "name_uz": "Lund universiteti",
+  "city": "Lund",
+  "website": "https://www.lunduniversity.lu.se/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 72-o'rin (Shvetsiyadagi eng yuqori o'rindagi klassik universitet).",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 72,
+   "number_max": 72,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Lund_University",
+    "quote": "Lund was ranked 72nd in the world in the 2026 QS World University Rankings, making it the top ranked comprehensive university in Sweden.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Lund University",
+  "name_uz": "Lund universiteti",
+  "city": "Lund",
+  "website": "https://www.lunduniversity.lu.se/",
+  "attribute": "fields_offered",
+  "value_uz": "muhandislik, IT/informatika, tabiiy fanlar, tibbiyot, biznes/iqtisodiyot, ijtimoiy fanlar, gumanitar fanlar, huquq, san'at/dizayn.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lunduniversity.lu.se/study/study-opportunities-lund-university/masters-degree-studies",
+    "quote": "Applied Cultural Analysis (for those with a humanities or social science major) Asian Studies",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lth.se/english/study-at-lth/masters-programmes-in-english/",
+    "quote": "Biomedical Engineering, MSc Biotechnology, MSc Digital Architecture and Emergent Futures, MSc",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lunduniversity.lu.se/study/study-opportunities-lund-university/masters-degree-studies",
+    "quote": "Management (for those with a non-business major) Politics and Society of the Contemporary Middle East Public Health",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Lund University",
+  "name_uz": "Lund universiteti",
+  "city": "Lund",
+  "website": "https://www.lunduniversity.lu.se/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (130 dan ortiq ingliz tilidagi dastur): Machine Learning, Systems and Control; Computational Science; Wireless Communications; Embedded Electronics Engineering; Biomedical Engineering; Sustainable Energy Engineering; Nanoscience; Photonics; Logistics and Supply Chain Management; Water Resources Engineering; Disaster Risk Management; Entrepreneurship and Innovation; Management; Public Health; GIS; International Development and Management; Architecture.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Machine Learning, Systems and Control (EN)",
+    "MSc Computational Science (EN)",
+    "MSc Wireless Communications (EN)",
+    "MSc Embedded Electronics Engineering (EN)",
+    "MSc Biomedical Engineering (EN)",
+    "MSc Sustainable Energy Engineering (EN)",
+    "MSc Nanoscience (EN)",
+    "MSc Photonics (EN)",
+    "MSc Logistics and Supply Chain Management (EN)",
+    "MSc Water Resources Engineering (EN)",
+    "MSc Disaster Risk Management and Climate Change Adaptation (EN)",
+    "MSc Entrepreneurship and Innovation (EN)",
+    "MSc Management (EN)",
+    "MSc Public Health (EN)",
+    "MSc Geographical Information Systems (EN)",
+    "MSc International Development and Management (EN)",
+    "MSc Architecture (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lth.se/english/study-at-lth/masters-programmes-in-english/",
+    "quote": "Logistics and Supply Chain Management, MSc Machine Learning, Systems and Control, MSc Nanoscience, MSc",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lth.se/english/study-at-lth/masters-programmes-in-english/",
+    "quote": "Water Resources Engineering, MSc Wireless Communications, MSc",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lunduniversity.lu.se/study/study-opportunities-lund-university/masters-degree-studies",
+    "quote": "Entrepreneurship and Innovation Environmental Studies and Sustainability Science Environmental Management and Policy Geographical Information Systems Innovation and Societal Change International Development and Management",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Lund University",
+  "name_uz": "Lund universiteti",
+  "city": "Lund",
+  "website": "https://www.lunduniversity.lu.se/",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari: dasturga bog'liq; masalan MSc Computational Science — jami 370 000 SEK (2 yil, ~185 000 SEK/yil), birinchi to'lov 92 500 SEK; har semestr oldindan to'lanadi.",
+  "value": {
+   "value_text": "E.g. MSc Computational Science: SEK 370,000 total (2 years), first payment SEK 92,500.",
+   "number_min": 185000,
+   "number_max": 185000,
+   "unit": "SEK/year",
+   "currency": "SEK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lunduniversity.lu.se/study/computational-science-scientific-computing-master-programme-NABER-BEMA",
+    "quote": "Full programme/course tuition fee: SEK 370,000 First payment: SEK 92,500",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Lund University",
+  "name_uz": "Lund universiteti",
+  "city": "Lund",
+  "website": "https://www.lunduniversity.lu.se/",
+  "attribute": "university_scholarships",
+  "value_uz": "Lund University Global Scholarship — EI dan tashqari a'lo talabalar uchun o'qish to'lovining bir qismi yoki to'liq qismini qoplaydi (faqat to'lov, yashash xarajati emas); yiliga ~26 mln SEK; ariza fevralda (2026: 16-fevral).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Lund University Global Scholarship (partial or full tuition)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+    "quote": "Grants may cover part or all of the tuition fees.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Lund University",
+  "name_uz": "Lund universiteti",
+  "city": "Lund",
+  "website": "https://www.lunduniversity.lu.se/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: tan olingan universitetning bakalavr darajasi + dasturga xos talablar; ingliz tili English 6 = IELTS 6.5 (har bo'lim ≥5.5) yoki TOEFL 90.",
+  "value": {
+   "value_text": "Bachelor's degree + specific requirements; English 6 = IELTS 6.5 (no section <5.5) / TOEFL 90.",
+   "number_min": 6.5,
+   "number_max": 6.5,
+   "unit": "IELTS",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/entry-requirements",
+    "quote": "Most programmes and courses at Lund University require at least English 6 (advanced level) language proficiency which is the equivalent of IELTS 6.5 (no section less than 5.5) or TOEFL 90.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Lund University",
+  "name_uz": "Lund universiteti",
+  "city": "Lund",
+  "website": "https://www.lunduniversity.lu.se/",
+  "attribute": "application_deadlines",
+  "value_uz": "Asosiy qabul (avgust 2027 boshlanishi): universityadmissions.se orqali ariza 16-oktabr 2026 da ochiladi, muddat — 15-yanvar 2027; hujjatlar va 900 SEK ariza to'lovi 1-fevralgacha. Yiliga bir marta takrorlanadi.",
+  "value": {
+   "value_text": "Autumn 2027 intake: 16 Oct 2026 – 15 Jan 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+    "quote": "16 October 2026 Application round opens 15 January 2027 Application deadline",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Chalmers University of Technology",
+  "name_uz": "Chalmers texnologiya universiteti",
+  "city": "Gothenburg",
+  "website": "https://www.chalmers.se/en/",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://www.chalmers.se/en/education/application-and-admission/",
+  "value": {
+   "value_text": "https://www.chalmers.se/en/education/application-and-admission/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.chalmers.se/en/education/find-masters-programme/",
+    "quote": "Chalmers University of Technology offers two-year Master's programmes taught entirely in English.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Chalmers University of Technology",
+  "name_uz": "Chalmers texnologiya universiteti",
+  "city": "Gothenburg",
+  "website": "https://www.chalmers.se/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 165-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 165,
+   "number_max": 165,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Chalmers_University_of_Technology",
+    "quote": "QS World [ 6 ] 165 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Chalmers University of Technology",
+  "name_uz": "Chalmers texnologiya universiteti",
+  "city": "Gothenburg",
+  "website": "https://www.chalmers.se/en/",
+  "attribute": "fields_offered",
+  "value_uz": "muhandislik, IT/informatika, tabiiy fanlar, biznes/iqtisodiyot, san'at/dizayn (arxitektura, texnologiya menejmenti).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.chalmers.se/en/education/find-masters-programme/",
+    "quote": "Upon successful completion, students are awarded a Master of Science (MSc) degree.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chalmers_University_of_Technology",
+    "quote": "Architecture and Civil Engineering Chemistry and Chemical Engineering Communication and Learning in Science Computer Science and Engineering Electrical Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Chalmers University of Technology",
+  "name_uz": "Chalmers texnologiya universiteti",
+  "city": "Gothenburg",
+  "website": "https://www.chalmers.se/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (2 yil, 120 kredit, faqat ingliz tilida; 2027-yildan yangilangan portfel): Computing Systems, Software Engineering and Technology, Mathematics Statistics and Data Science, Systems Learning and Control, Physics, Materials Science and Engineering, Space Technology (yangi), Human-Centred Design and Engineering, Architectural Design, Urban Design.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Computing Systems (EN)",
+    "MSc Software Engineering and Technology (EN)",
+    "MSc Mathematics, Statistics and Data Science (EN)",
+    "MSc Systems, Learning and Control (EN)",
+    "MSc Physics (EN)",
+    "MSc Materials Science and Engineering (EN)",
+    "MSc Space Technology (EN, from 2027)",
+    "MSc Human-Centred Design and Engineering (EN)",
+    "MSc Architectural Design (EN)",
+    "MSc Urban Design (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.chalmers.se/en/education/find-masters-programme/computing-systems-msc/",
+    "quote": "Computing Systems, MSc",
+    "language": "en"
+   },
+   {
+    "url": "https://www.chalmers.se/en/current/news/discover-our-new-master-s-programmes/",
+    "quote": "Among the new additions is a master’s programme in space technology with a focus on NewSpace",
+    "language": "en"
+   },
+   {
+    "url": "https://www.chalmers.se/en/education/fees-finance",
+    "quote": "Master's programmes: Architectural Design Urban Design Human-Centred Design and Engineering SEK 105,000 per semester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Chalmers University of Technology",
+  "name_uz": "Chalmers texnologiya universiteti",
+  "city": "Gothenburg",
+  "website": "https://www.chalmers.se/en/",
+  "attribute": "tuition",
+  "value_uz": "2027/28 o'quv yilidan: ko'pchilik magistratura — semestriga 95 000 SEK (yiliga 190 000; 2 yilga 380 000 SEK); Architectural Design, Urban Design, Human-Centred Design — semestriga 135 000 SEK (2 yilga 540 000). To'lovga yotoqxona taklifi, sug'urta, talabalar ittifoqi kiradi.",
+  "value": {
+   "value_text": "From 2027/28: SEK 95,000/semester (SEK 380,000 for 2-year MSc); architecture/design SEK 135,000/semester.",
+   "number_min": 190000,
+   "number_max": 270000,
+   "unit": "SEK/year",
+   "currency": "SEK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.chalmers.se/en/education/fees-finance",
+    "quote": "All other Master's programmes SEK 80,000 per semester SEK 320,000 for a two-year master’s SEK 95,000 per semester SEK 380,000 for a two-year master’s",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Chalmers University of Technology",
+  "name_uz": "Chalmers texnologiya universiteti",
+  "city": "Gothenburg",
+  "website": "https://www.chalmers.se/en/",
+  "attribute": "university_scholarships",
+  "value_uz": "Chalmers to'lov to'lovchi talabalar uchun stipendiyalar (o'qish to'lovini qisman qoplaydi; 2027 raundi ma'lumoti keyinroq e'lon qilinadi; muddat dastur arizasi muddati bilan bir xil).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Chalmers scholarships for fee-paying students (tuition)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+    "quote": "Scholarships can help cover tuition fees for prospective Master’s students.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+    "quote": "Please note that the scholarship deadline aligns with the programme application deadline",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Chalmers University of Technology",
+  "name_uz": "Chalmers texnologiya universiteti",
+  "city": "Gothenburg",
+  "website": "https://www.chalmers.se/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Shvetsiya bakalavriga ekvivalent daraja (kamida 3 yil, 180 kredit) fan, muhandislik, texnologiya yoki arxitektura bo'yicha + dasturga xos talablar + ingliz tili (English 6, odatda IELTS 6.5).",
+  "value": {
+   "value_text": "Bachelor's (≥3 years/180 credits) in Science, Engineering, Technology or Architecture + specific + English requirements.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.chalmers.se/en/education/application-and-admission/apply-for-masters-programmes/",
+    "quote": "the prospective student must hold a degree that is equivalent to a Swedish Bachelor's degree (minimum 3 years, 180 Swedish higher education credits) in either Science, Engineering, Technology or Architecture.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Chalmers University of Technology",
+  "name_uz": "Chalmers texnologiya universiteti",
+  "city": "Gothenburg",
+  "website": "https://www.chalmers.se/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Asosiy qabul (avgust 2027 boshlanishi): universityadmissions.se orqali ariza 16-oktabr 2026 da ochiladi, muddat — 15-yanvar 2027; hujjatlar va 900 SEK ariza to'lovi 1-fevralgacha. Yiliga bir marta takrorlanadi.",
+  "value": {
+   "value_text": "Autumn 2027: mid-October 2026 – 15 Jan 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+    "quote": "16 October 2026 Application round opens 15 January 2027 Application deadline",
+    "language": "en"
+   },
+   {
+    "url": "https://www.chalmers.se/en/education/find-masters-programme/",
+    "quote": "The application period is Mid-October – Mid-January.",
+    "language": "en"
+   }
+  ]
+ }
+]

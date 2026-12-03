@@ -1,0 +1,873 @@
+[
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "University of Konstanz",
+  "name_uz": "Konstanz universiteti",
+  "city": "Konstanz",
+  "website": "https://www.uni-konstanz.de/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar uchun sahifa: https://www.uni-konstanz.de/en/study/international/",
+  "value": {
+   "value_text": "https://www.uni-konstanz.de/en/study/international/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-konstanz.de/en/international-office/study-in-konstanz/degree-studies/study-programmes/",
+    "quote": "We offer several master's programmes where English is the primary language of instruction.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "University of Konstanz",
+  "name_uz": "Konstanz universiteti",
+  "city": "Konstanz",
+  "website": "https://www.uni-konstanz.de/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 425-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 425,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Konstanz",
+    "quote": "QS World 2026 [ 26 ] 425",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "University of Konstanz",
+  "name_uz": "Konstanz universiteti",
+  "city": "Konstanz",
+  "website": "https://www.uni-konstanz.de/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: tabiiy fanlar, IT/informatika, ijtimoiy fanlar, gumanitar fanlar, huquq, biznes.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "it",
+    "social_sciences",
+    "humanities",
+    "law",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-konstanz.de/en/international-office/master-and-doctoral-studies-in-konstanz/masters-degree/international-study-programmes/",
+    "quote": "Master's programmes in English Booklet Master's programmes in English (PDF) Biological Sciences - Master of Science Computer and Information Science - Master of Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "University of Konstanz",
+  "name_uz": "Konstanz universiteti",
+  "city": "Konstanz",
+  "website": "https://www.uni-konstanz.de/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): Biologiya, Kompyuter va axborot fanlari, Sanoat va biznes uchun informatika, Kimyo, Iqtisodiyot, Hayot fanlari, Nanofan, Siyosat va davlat boshqaruvi, Siyosiy iqtisod, Ijtimoiy-iqtisodiy ma'lumotlar fani, Lingvistika. Bakalavr dasturlari faqat nemis tilida.",
+  "value": {
+   "value_text": "MSc Biological Sciences (EN); MSc Computer and Information Science (EN); MSc Computer Science for Industry and Business (EN); MSc Chemistry (EN); MSc Economics (EN); MSc Life Science (EN); MSc Nanoscience (EN); MA Politics and Public Administration (EN); MSc Political Economy (EN); MSc Social and Economic Data Science (EN); MA Linguistics (EN); MA Speech and Language Processing (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Biological Sciences (EN)",
+    "MSc Computer and Information Science (EN)",
+    "MSc Computer Science for Industry and Business (EN)",
+    "MSc Chemistry (EN)",
+    "MSc Economics (EN)",
+    "MSc Life Science (EN)",
+    "MSc Nanoscience (EN)",
+    "MA Politics and Public Administration (EN)",
+    "MSc Political Economy (EN)",
+    "MSc Social and Economic Data Science (EN)",
+    "MA Linguistics (EN)",
+    "MA Speech and Language Processing (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-konstanz.de/en/international-office/master-and-doctoral-studies-in-konstanz/masters-degree/international-study-programmes/",
+    "quote": "Chemistry - Master of Science Economics - Master of Science Life Science - Master of Science Linguistics - Master of Arts",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-konstanz.de/en/international-office/master-and-doctoral-studies-in-konstanz/masters-degree/international-study-programmes/",
+    "quote": "Nanoscience - Master of Science Philosophy - Master of Arts Politics and Public Administration - Master of Arts Political Economy - Master of Science Social and Economic Data Science - Master of Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "University of Konstanz",
+  "name_uz": "Konstanz universiteti",
+  "city": "Konstanz",
+  "website": "https://www.uni-konstanz.de/en/",
+  "attribute": "tuition",
+  "value_uz": "Yevropa Ittifoqidan tashqari xalqaro talabalar uchun o'qish haqi: semestriga 1 709 EUR (yiliga ~3 418 EUR) + semestr to'lovi 209 EUR (2026-yil yozgi semestridan).",
+  "value": {
+   "value_text": "Non-EU tuition EUR 1,709/semester + semester fee EUR 209 (from summer semester 2026)",
+   "number_min": 3418,
+   "number_max": 3836,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-konstanz.de/en/international-office/study-in-konstanz/degree-studies/fees-and-scholarships/",
+    "quote": "Degree-seeking students / free-movers (semester fees) 209 euros/semester Exchange students (semester fees) 129 euros/semester Tuition fees for international Non-EU/EEA students 1.709 euros/semester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "University of Konstanz",
+  "name_uz": "Konstanz universiteti",
+  "city": "Konstanz",
+  "website": "https://www.uni-konstanz.de/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: tegishli bakalavr diplomi; ingliz tilidagi dasturlar uchun kamida yuqori B2 – IELTS Academic 6.0 yoki TOEFL 90 (masalan, MSc Computer and Information Science). Bakalavr dasturlari nemis tilida – nemis tili talab qilinadi.",
+  "value": {
+   "value_text": "Master: relevant bachelor; English high B2 (IELTS 6.0 / TOEFL 90) for e.g. MSc Computer and Information Science; bachelor programmes German-only",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-konstanz.de/en/study/before-you-study/study-programmes/detail/computer-and-information-science/",
+    "quote": "IELTS ( academic test ): minimum score: 6",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-konstanz.de/en/study/before-you-study/study-programmes/detail/computer-and-information-science/",
+    "quote": "TOEFL: minimum score: 90",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-konstanz.de/en/international-office/study-in-konstanz/degree-studies/study-programmes/",
+    "quote": "German is the language of instruction in all bachelor's programmes.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "University of Konstanz",
+  "name_uz": "Konstanz universiteti",
+  "city": "Konstanz",
+  "website": "https://www.uni-konstanz.de/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Muddatlar dasturga qarab farqlanadi. Masalan, MSc Computer and Information Science: qishki semestr uchun viza talab qilinadigan abituriyentlar (O'zbekiston fuqarolari) – 18-martdan 15-aprelgacha (keyingi: 2027-yil 15-aprel); yozgi semestr – 25-noyabrdan 15-yanvargacha.",
+  "value": {
+   "value_text": "Varies by programme; e.g. MSc CIS winter semester: 18 Mar–15 Apr for applicants requiring a visa; summer semester 25 Nov–15 Jan",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-konstanz.de/en/study/before-you-study/study-programmes/detail/computer-and-information-science/",
+    "quote": "Winter semester 18.03. - 15.04.: Applicants with visa requirement",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "Saarland University",
+  "name_uz": "Saarland universiteti",
+  "city": "Saarbrücken",
+  "website": "https://www.uni-saarland.de/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar sahifasi: https://www.uni-saarland.de/en/international/coming/study.html",
+  "value": {
+   "value_text": "https://www.uni-saarland.de/en/international/coming/study.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-saarland.de/en/study/programmes/master/cybersecurity.html",
+    "quote": "Saarland University provides one of the world's best ecosystems for students who wish to study computer science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "Saarland University",
+  "name_uz": "Saarland universiteti",
+  "city": "Saarbrücken",
+  "website": "https://www.uni-saarland.de/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2024 reytingida 600-o'rin",
+  "value": {
+   "value_text": "QS 2024",
+   "number_min": 600,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Saarland_University",
+    "quote": "QS World 2024 [ 19 ] 600",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "Saarland University",
+  "name_uz": "Saarland universiteti",
+  "city": "Saarbrücken",
+  "website": "https://www.uni-saarland.de/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: IT/informatika, tabiiy fanlar, muhandislik, biznes, gumanitar fanlar, ijtimoiy fanlar, tibbiyot, huquq, ta'lim.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "it",
+    "natural_sciences",
+    "engineering",
+    "business",
+    "humanities",
+    "social_sciences",
+    "medicine",
+    "law",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-saarland.de/en/study/programmes/master.html",
+    "quote": "Advanced Materials Science and Engineering AMASE (M.Sc.) General and Comparative Literature Studies (M.A.)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-saarland.de/en/study/programmes/master.html",
+    "quote": "Business Administration (M.Sc.) Bioinformatics (M.Sc.)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-saarland.de/en/study/programmes/master.html",
+    "quote": "Educational Technology (M.Sc.) Embedded Systems (M.Sc.)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "Saarland University",
+  "name_uz": "Saarland universiteti",
+  "city": "Saarbrücken",
+  "website": "https://www.uni-saarland.de/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): Kiberxavfsizlik, Kompyuter fanlari, Data Science and Artificial Intelligence, Embedded Systems, Bioinformatika, Language Science and Technology, Advanced Materials Science and Engineering (AMASE). Bakalavr dasturlari asosan nemis tilida.",
+  "value": {
+   "value_text": "MSc Cybersecurity (EN); MSc Computer Science (EN); MSc Data Science and Artificial Intelligence (EN); MSc Embedded Systems (EN); MSc Bioinformatics (EN); MSc Language Science and Technology (EN); MSc Advanced Materials Science and Engineering AMASE (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Cybersecurity (EN)",
+    "MSc Computer Science (EN)",
+    "MSc Data Science and Artificial Intelligence (EN)",
+    "MSc Embedded Systems (EN)",
+    "MSc Bioinformatics (EN)",
+    "MSc Language Science and Technology (EN)",
+    "MSc Advanced Materials Science and Engineering AMASE (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-saarland.de/en/study/programmes/master.html",
+    "quote": "Cybersecurity (M.Sc.) Data Science and Artificial Intelligence (M.Sc.)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-saarland.de/en/study/programmes/master.html",
+    "quote": "Language Science and Technology (M.Sc.)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-saarland.de/en/study/programmes/master/cybersecurity.html",
+    "quote": "English language requirements CEFR: C1",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "Saarland University",
+  "name_uz": "Saarland universiteti",
+  "city": "Saarbrücken",
+  "website": "https://www.uni-saarland.de/en/",
+  "attribute": "tuition",
+  "value_uz": "O'qish haqi yo'q (masalan, MSc Cybersecurity). Barcha talabalar semestr to'lovini to'laydi: 412,30 EUR (2027 yozgi semestri; Germaniya bo'ylab talabalar transport chiptasi bilan), ya'ni yiliga ~825 EUR.",
+  "value": {
+   "value_text": "No tuition fees; semester fee EUR 412.30 (summer semester 2027, incl. Deutschlandticket)",
+   "number_min": 0,
+   "number_max": 825,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-saarland.de/en/study/programmes/master/cybersecurity.html",
+    "quote": "Tuition fees None",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-saarland.de/en/study/organisation/fees/semester-fee.html",
+    "quote": "all students must currently pay a semester fee of €412,30",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "Saarland University",
+  "name_uz": "Saarland universiteti",
+  "city": "Saarbrücken",
+  "website": "https://www.uni-saarland.de/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura (masalan, Kiberxavfsizlik): informatika yoki yaqin sohada bakalavr; ingliz tili C1 (MOI qabul qilinmaydi); Saarland informatika asosiy kursiga teng bilim. Ko'p dasturlarda kirish cheklovi yo'q.",
+  "value": {
+   "value_text": "Master (e.g. Cybersecurity): bachelor in comparable subject; English C1 (MOI not accepted); no restricted entry",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-saarland.de/en/study/programmes/master/cybersecurity.html",
+    "quote": "English language requirements CEFR: C1 (a MOI (Medium of Instruction) is not accepted, see FAQ ) Restricted entry No",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "Saarland University",
+  "name_uz": "Saarland universiteti",
+  "city": "Saarbrücken",
+  "website": "https://www.uni-saarland.de/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "MSc Kiberxavfsizlik: qishki semestr uchun erta muddat 15-noyabr (javob fevralgacha), kech muddat 15-may; yozgi semestr uchun erta muddat 15-may, kech 15-noyabr. Keyingi: 2027-yil 15-may.",
+  "value": {
+   "value_text": "MSc Cybersecurity: winter semester early 15 Nov / late 15 May; summer semester early 15 May / late 15 Nov",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-05-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-saarland.de/en/study/programmes/master/cybersecurity.html",
+    "quote": "Application deadline for the winter semester Early deadline: Nov 15 (positive decision: notification at the lastest in February of the following year) Late deadline: May 15",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "Paderborn University",
+  "name_uz": "Paderborn universiteti",
+  "city": "Paderborn",
+  "website": "https://www.uni-paderborn.de/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar: https://www.uni-paderborn.de/en/studies/international-office",
+  "value": {
+   "value_text": "https://www.uni-paderborn.de/en/studies/international-office",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-paderborn.de/en/studies/international-office/degree-students/warum-paderborn",
+    "quote": "At Paderborn University no tuition fees are charged for degree programs.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "Paderborn University",
+  "name_uz": "Paderborn universiteti",
+  "city": "Paderborn",
+  "website": "https://www.uni-paderborn.de/en/",
+  "attribute": "world_ranking",
+  "value_uz": "THE 2027 reytingida 601–650-o'rinlar oralig'ida",
+  "value": {
+   "value_text": "THE 2027",
+   "number_min": 601,
+   "number_max": 650,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/world-university-rankings/paderborn-university",
+    "quote": "Ranked Paderborn, Germany 601–650 th in World University Rankings 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "Paderborn University",
+  "name_uz": "Paderborn universiteti",
+  "city": "Paderborn",
+  "website": "https://www.uni-paderborn.de/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: IT/informatika, muhandislik, biznes, tabiiy fanlar, gumanitar fanlar, ijtimoiy fanlar, ta'lim.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "it",
+    "engineering",
+    "business",
+    "natural_sciences",
+    "humanities",
+    "social_sciences",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-paderborn.de/en/studyoffer",
+    "quote": "M.Sc. Computer Science Master-Program Master of Science (M.Sc.) | Summer and Winter Semester",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-paderborn.de/en/studyoffer",
+    "quote": "M.Sc. International Economics and Management Master-Program Master of Science (M.Sc.)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "Paderborn University",
+  "name_uz": "Paderborn universiteti",
+  "city": "Paderborn",
+  "website": "https://www.uni-paderborn.de/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): Computer Science, Computer Engineering, Electrical Systems Engineering, International Economics and Management, Management Information Systems, English and American Literary and Cultural Studies. Bakalavr dasturlari asosan nemis tilida.",
+  "value": {
+   "value_text": "MSc Computer Science (EN); MSc Computer Engineering (EN); MSc Electrical Systems Engineering (EN); MSc International Economics and Management (EN); MSc Management Information Systems (EN); MA English and American Literary and Cultural Studies (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Computer Science (EN)",
+    "MSc Computer Engineering (EN)",
+    "MSc Electrical Systems Engineering (EN)",
+    "MSc International Economics and Management (EN)",
+    "MSc Management Information Systems (EN)",
+    "MA English and American Literary and Cultural Studies (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-paderborn.de/en/studyoffer",
+    "quote": "M.A. Electrical Systems Engineering Master-Program Master of Science (M.Sc.)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-paderborn.de/en/studyoffer",
+    "quote": "M.Sc. Management Information Systems Master-Program Master of Science (M.Sc.)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-paderborn.de/en/studyoffer",
+    "quote": "M.A. English and American Literary and Cultural Studies",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "Paderborn University",
+  "name_uz": "Paderborn universiteti",
+  "city": "Paderborn",
+  "website": "https://www.uni-paderborn.de/en/",
+  "attribute": "tuition",
+  "value_uz": "O'qish haqi yo'q. Faqat semestr to'lovi: 2026/27 qishki semestri – 351,15 EUR (talabalar xizmati va jamoat transporti chiptasi), yiliga ~700 EUR.",
+  "value": {
+   "value_text": "No tuition fees; semester fee EUR 351.15 (winter 2026/27)",
+   "number_min": 0,
+   "number_max": 703,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-paderborn.de/en/studies/international-office/degree-students/warum-paderborn",
+    "quote": "At Paderborn University no tuition fees are charged for degree programs.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-paderborn.de/en/studies/international-office/degree-students/formalities-and-services/immatrikulation",
+    "quote": "Winter semester 2026/27: €351.15",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "Paderborn University",
+  "name_uz": "Paderborn universiteti",
+  "city": "Paderborn",
+  "website": "https://www.uni-paderborn.de/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ariza uni-assist orqali yoki to'g'ridan-to'g'ri (abituriyent guruhiga qarab); uni-assist arizasi uchun dastlabki tekshiruv hisobotisiz (VPD) ariza berib bo'lmaydi. Ingliz tilidagi magistratura uchun tegishli bakalavr va ingliz tili sertifikati.",
+  "value": {
+   "value_text": "Apply via uni-assist or directly depending on applicant group; preliminary examination report required",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-paderborn.de/en/studies/international-office/degree-students/application-for-admission-terms/application-deadlines",
+    "quote": "It is not possible to apply without the preliminary examination report.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "Paderborn University",
+  "name_uz": "Paderborn universiteti",
+  "city": "Paderborn",
+  "website": "https://www.uni-paderborn.de/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "uni-assist orqali: ingliz tilidagi magistratura – qishki semestr (oktyabr) uchun 31-maygacha, yozgi semestr (aprel) uchun 30-noyabrgacha; nemis tilidagi dasturlar – 31-may / 15-yanvar. Keyingi: 2027-yil 31-may.",
+  "value": {
+   "value_text": "via uni-assist: English-taught Master WS 31 May, SS 30 Nov; German-taught WS 31 May, SS 15 Jan",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-05-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-paderborn.de/en/studies/international-office/degree-students/application-for-admission-terms/application-deadlines",
+    "quote": "English taught Master programs Winter semester (starting in October) until 31 May Summer semester (starting in April) until 30 November.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "TH Köln – University of Applied Sciences",
+  "name_uz": "Kyoln texnika universiteti (TH Köln, amaliy fanlar universiteti)",
+  "city": "Cologne",
+  "website": "https://www.th-koeln.de/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar: https://www.th-koeln.de/en/academics/international-prospective-students_138074.php",
+  "value": {
+   "value_text": "https://www.th-koeln.de/en/academics/international-prospective-students_138074.php",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.th-koeln.de/en/international_office/finances_51052.php",
+    "quote": "TH Köln charges a semester fee of approx. 320 € per semester.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "TH Köln – University of Applied Sciences",
+  "name_uz": "Kyoln texnika universiteti (TH Köln, amaliy fanlar universiteti)",
+  "city": "Cologne",
+  "website": "https://www.th-koeln.de/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, IT/informatika, biznes, san'at, tabiiy fanlar, ijtimoiy fanlar.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "business",
+    "arts",
+    "natural_sciences",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.th-koeln.de/en/academics/programs_5797.php",
+    "quote": "Process Engineering, Energy and Mechanical Systems Spatial Development and Infrastructure Systems Language of instruction English German",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "TH Köln – University of Applied Sciences",
+  "name_uz": "Kyoln texnika universiteti (TH Köln, amaliy fanlar universiteti)",
+  "city": "Cologne",
+  "website": "https://www.th-koeln.de/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): Automation & IT, Renewable Energy Management, Communication Systems and Networks, Digital Sciences, International Business and Global Transformation, Integrated Design Research. Bakalavr dasturlari asosan nemis tilida.",
+  "value": {
+   "value_text": "MEng Automation & IT (EN); MSc Renewable Energy Management (EN); MEng Communication Systems and Networks (EN); MSc Digital Sciences (EN); MA International Business and Global Transformation (EN); MA Integrated Design Research (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MEng Automation & IT (EN)",
+    "MSc Renewable Energy Management (EN)",
+    "MEng Communication Systems and Networks (EN)",
+    "MSc Digital Sciences (EN)",
+    "MA International Business and Global Transformation (EN)",
+    "MA Integrated Design Research (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.th-koeln.de/en/academics/automation--it-master--how-to-apply_6812.php",
+    "quote": "Automation & IT (Master's Program) – How to Apply - TH Köln",
+    "language": "en"
+   },
+   {
+    "url": "https://www.th-koeln.de/en/academics/renewable-energy-management-masters-program---how-to-apply_9501.php",
+    "quote": "Renewable Energy Management (Master's program) - How to Apply",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "TH Köln – University of Applied Sciences",
+  "name_uz": "Kyoln texnika universiteti (TH Köln, amaliy fanlar universiteti)",
+  "city": "Cologne",
+  "website": "https://www.th-koeln.de/en/",
+  "attribute": "tuition",
+  "value_uz": "O'qish haqi yo'q (faqat uzluksiz ta'lim magistraturalari pullik). Semestr to'lovi taxminan 320 EUR (yiliga ~640 EUR).",
+  "value": {
+   "value_text": "No tuition (except continuing-education masters); semester fee approx. EUR 320",
+   "number_min": 0,
+   "number_max": 640,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.th-koeln.de/en/international_office/finances_51052.php",
+    "quote": "TH Köln charges a semester fee of approx. 320 € per semester. Tuition fees generally only have to be paid for continuing education masters .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "TH Köln – University of Applied Sciences",
+  "name_uz": "Kyoln texnika universiteti (TH Köln, amaliy fanlar universiteti)",
+  "city": "Cologne",
+  "website": "https://www.th-koeln.de/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Chet el bakalavr diplomi bilan – uni-assist orqali ariza. Ingliz tili (masalan, Automation & IT): IELTS Academic 6.0 (har bo'limdan 5.5) yoki TOEFL iBT 80.",
+  "value": {
+   "value_text": "Foreign bachelor: apply via uni-assist; e.g. Automation & IT: IELTS 6.0 (5.5 each) / TOEFL iBT 80",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.th-koeln.de/en/academics/automation--it-master--how-to-apply_6812.php",
+    "quote": "IELTS Academic: band 6.0 (at least 5.5 in each part)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.th-koeln.de/en/academics/automation--it-master--how-to-apply_6812.php",
+    "quote": "You are required to apply to uni-assist.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "TH Köln – University of Applied Sciences",
+  "name_uz": "Kyoln texnika universiteti (TH Köln, amaliy fanlar universiteti)",
+  "city": "Cologne",
+  "website": "https://www.th-koeln.de/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Qishki semestr (uni-assist, chet el diplomi): Automation & IT – mart boshidan 30-aprelgacha; Renewable Energy Management – fevral boshidan 31-martgacha (2026 sanalari; har yili takrorlanadi). Keyingi: taxminan 2027-yil 31-mart / 30-aprel.",
+  "value": {
+   "value_text": "Winter intake via uni-assist: Automation & IT early Mar–30 Apr; REM early Feb–31 Mar (2026 dates, yearly)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-04-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.th-koeln.de/en/academics/automation--it-master--how-to-apply_6812.php",
+    "quote": "uni-assist Application period: Early March - April 30, 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://www.th-koeln.de/en/academics/renewable-energy-management-masters-program---how-to-apply_9501.php",
+    "quote": "uni-assist Application period: Early February – March 31, 2026",
+    "language": "en"
+   }
+  ]
+ }
+]

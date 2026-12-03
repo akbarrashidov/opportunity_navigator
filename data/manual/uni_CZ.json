@@ -1,0 +1,1628 @@
+[
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Charles University",
+  "name_uz": "Karl universiteti",
+  "website": "https://cuni.cz/UKEN-1.html",
+  "city": "Prague",
+  "attribute": "official_website",
+  "value_uz": "Qabul sahifasi: https://cuni.cz/UKEN-329.html (ariza muddatlari: https://cuni.cz/UKEN-1632.html)",
+  "value": {
+   "value_text": "https://cuni.cz/UKEN-329.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cuni.cz/UKEN-1632.html",
+    "quote": "Since we do not have rolling admissions , majority of our study programmes are open for admission in late January/early February .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Charles University",
+  "name_uz": "Karl universiteti",
+  "website": "https://cuni.cz/UKEN-1.html",
+  "city": "Prague",
+  "attribute": "tuition",
+  "value_uz": "Chex tilidagi dasturlar bepul. Ingliz (va boshqa xorijiy) tilidagi dasturlar pullik: yiliga 40 EUR dan 30 620 EUR gacha, dasturga qarab (masalan, 1-tibbiyot fakultetida General Medicine/Dentistry — yiliga 24 250 EUR).",
+  "value": {
+   "value_text": "Czech-taught: free; foreign-language programmes EUR 40-30,620/year (e.g. Medicine 1st Faculty EUR 24,250)",
+   "number_min": 40,
+   "number_max": 30620,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cuni.cz/UKEN-372.html",
+    "quote": "Studies in English and other foreign languages (German, French, or Russian) are subject to tuition fees. These range from EUR 40 up to EUR 30,620 per year, depending on the chosen study programme.",
+    "language": "en"
+   },
+   {
+    "url": "https://cuni.cz/UKEN-372.html",
+    "quote": "Studies in Czech are free of charge.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.lf1.cuni.cz/admission-20262027",
+    "quote": "Annual tuition fee 24,250 EUR 24,250 EUR",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Charles University",
+  "name_uz": "Karl universiteti",
+  "website": "https://cuni.cz/UKEN-1.html",
+  "city": "Prague",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr/uzluksiz magistratura uchun — tugallangan o'rta ta'lim; magistratura uchun — bakalavr diplomi; doktorantura uchun — tegishli sohadagi magistr diplomi. Fakultetlar kirish imtihoni o'tkazishi mumkin (masalan, tibbiyotda kimyo/biologiya/fizika testi; ingliz tili imtihon davomida baholanadi). Xorijiy diplom tan olinishi (nostrifikatsiya) kerak.",
+  "value": {
+   "value_text": "Completed secondary education (Bachelor), Bachelor's (Master), Master's (PhD); faculty entrance exams; recognition of foreign diploma",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cuni.cz/UKEN-1634.html",
+    "quote": "A completed secondary education before entering the first year of a Bachelor's or a long-cycle Master's degree programme. A completed Bachelor's degree before entering the first year of a follow-up Master's degree programme.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.lf1.cuni.cz/admission-20262027",
+    "quote": "The only academic qualification required for admission is a completed secondary school education , documented by an appropriate school-leaving diploma.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Charles University",
+  "name_uz": "Karl universiteti",
+  "website": "https://cuni.cz/UKEN-1.html",
+  "city": "Prague",
+  "attribute": "application_deadlines",
+  "value_uz": "Ingliz tilidagi bakalavr/magistratura: fakultetga qarab fevraldan iyun/iyulgacha (masalan, 1-tibbiyot fakulteti 2027/28 uchun: 2026-yil 1-noyabrdan 2027-yil 30-aprelgacha). Chex tilidagi dasturlar: 28-fevral yoki 31-mart. Doktorantura: 30-aprel (oktyabr qabuli).",
+  "value": {
+   "value_text": "English-taught: Feb-Jun/Jul by faculty (e.g. 1st Faculty of Medicine 30 Apr 2027); Czech-taught: 28 Feb or 31 Mar; PhD 30 Apr",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cuni.cz/UKEN-1632.html",
+    "quote": "Application deadlines for Bachelor's and Master's programmes vary for each faculty (from February till June/July) .",
+    "language": "en"
+   },
+   {
+    "url": "https://en.lf1.cuni.cz/admission-20262027",
+    "quote": "Applications deadline April 30, 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Charles University",
+  "name_uz": "Karl universiteti",
+  "website": "https://cuni.cz/UKEN-1.html",
+  "city": "Prague",
+  "attribute": "university_scholarships",
+  "value_uz": "Václav Havel stipendiyasi (repressiyaga uchragan talabalar uchun); Matematika-fizika fakultetining xalqaro talabalar uchun stipendiyalari; Tabiiy fanlar fakultetining STARS (PhD); FSV UK SCHOLARS; ko'p fakultetlarda a'lochilar uchun stipendiya va o'qish to'lovini kamaytirish. Kunduzgi PhD talabalari kamida 1,2 x minimal ish haqi miqdorida daromad oladi.",
+  "value": {
+   "value_text": "Václav Havel Bursary; MFF scholarships; STARS (PhD, Science); FSV UK SCHOLARS; merit scholarships/fee waivers; PhD income ≥1.2x minimum wage",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Václav Havel Bursary",
+    "Faculty of Mathematics and Physics scholarships",
+    "STARS (Faculty of Science, PhD)",
+    "FSV UK SCHOLARS",
+    "merit-based scholarships and tuition fee waivers"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cuni.cz/UKEN-1617.html",
+    "quote": "Faculty of Science offers the STARS scholarship to talented PhD students. Faculty of Social Sciences offers its 'FSV UK SCHOLARS' programme",
+    "language": "en"
+   },
+   {
+    "url": "https://cuni.cz/UKEN-1617.html",
+    "quote": "you receive a doctoral study income in a guaranteed minimum amount of 1.2 times the minimum wage in Czechia during the standard length of your studies (4 years).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Charles University",
+  "name_uz": "Karl universiteti",
+  "website": "https://cuni.cz/UKEN-1.html",
+  "city": "Prague",
+  "attribute": "research_strengths",
+  "value_uz": "Chexiyaning eng katta va eng qadimgi universiteti: 17 fakultet, QS reytingida 273-o'rin, 15 soha TOP-200 da; tibbiyot, tabiiy fanlar, matematika-fizika, ijtimoiy fanlar, huquq.",
+  "value": {
+   "value_text": "17 faculties; QS #273; 15 fields in QS top 200; medicine, sciences, maths & physics, social sciences, law",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine",
+    "natural sciences",
+    "mathematics and physics",
+    "social sciences",
+    "law",
+    "humanities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cuni.cz/UKEN-109.html",
+    "quote": "273rd in global comparison 92nd among the best European universities 15 fields in the TOP 200",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Czech Technical University in Prague",
+  "name_uz": "Praga Chex texnika universiteti",
+  "website": "https://www.cvut.cz/en",
+  "city": "Prague",
+  "attribute": "official_website",
+  "value_uz": "Qabul (Elektrotexnika fakulteti misolida): https://fel.cvut.cz/en/admissions/how-to-apply-degree.html",
+  "value": {
+   "value_text": "https://fel.cvut.cz/en/admissions/how-to-apply-degree.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://fel.cvut.cz/en/admissions/how-to-apply-degree.html",
+    "quote": "This procedure applies to bachelor's, master's and doctoral study programmes.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Czech Technical University in Prague",
+  "name_uz": "Praga Chex texnika universiteti",
+  "website": "https://www.cvut.cz/en",
+  "city": "Prague",
+  "attribute": "tuition",
+  "value_uz": "Ingliz tilidagi dasturlar pullik (fakultetga qarab). Mashinasozlik fakulteti: bakalavr yiliga 110 000 CZK, magistratura yiliga 132 000 CZK. Chex tilida o'qish bepul. Ariza to'lovi ~1 050 CZK.",
+  "value": {
+   "value_text": "English-taught (Mechanical Eng.): Bachelor CZK 110,000/yr, Master CZK 132,000/yr",
+   "number_min": 110000,
+   "number_max": 132000,
+   "unit": "CZK/year",
+   "currency": "CZK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://fs.cvut.cz/en/prospective-students/application-process/basic-information/",
+    "quote": "Bachelor Degree – TUITION FEE (PER YEAR) CZK 110 000",
+    "language": "en"
+   },
+   {
+    "url": "https://fs.cvut.cz/en/prospective-students/application-process/basic-information/",
+    "quote": "Master Degree – TUITION FEE (PER YEAR) CZK 132 000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Czech Technical University in Prague",
+  "name_uz": "Praga Chex texnika universiteti",
+  "website": "https://www.cvut.cz/en",
+  "city": "Prague",
+  "attribute": "admission_requirements",
+  "value_uz": "Ariza shakli, baholar varaqasi (transcript), motivatsion xat, ingliz tili sertifikati (TOEFL iBT 70 / IELTS 6 / TOEIC 800; Duolingo qabul qilinmaydi), komissiya bilan onlayn suhbat. Bakalavr uchun o'rta ta'lim attestatini tasdiqlatish (apostil/legalizatsiya, nostrifikatsiya) shart.",
+  "value": {
+   "value_text": "Application form, transcript, motivation letter, English certificate (TOEFL iBT 70 / IELTS 6 / TOEIC 800), online interview; diploma recognition",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://fel.cvut.cz/en/admissions/how-to-apply-degree.html",
+    "quote": "This can be proven either by certificates such as TOEFL iBT 70 / IELTS 6 / TOEIC 800. We do not accept the DUOLINGO test.",
+    "language": "en"
+   },
+   {
+    "url": "https://fs.cvut.cz/en/prospective-students/application-process/basic-information/",
+    "quote": "To be admitted as a Bachelor student the applicant must provide documents confirming their high school education (final report)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Czech Technical University in Prague",
+  "name_uz": "Praga Chex texnika universiteti",
+  "website": "https://www.cvut.cz/en",
+  "city": "Prague",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/2028 o'quv yili uchun (Elektrotexnika fakulteti): ariza va barcha hujjatlar 2027-yil 31-martgacha. Boshqa fakultetlarda muddatlar o'xshash (mart–aprel); hujjatlar 30-iyungacha.",
+  "value": {
+   "value_text": "FEE CTU: 31 March 2027 for 2027/28",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://fel.cvut.cz/en/admissions/how-to-apply-degree.html",
+    "quote": "The deadline for enrolment (the application form together with all required documents) for the academic year 2027/2028 is 31st of March 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Masaryk University",
+  "name_uz": "Masaryk universiteti",
+  "website": "https://www.muni.cz/en",
+  "city": "Brno",
+  "attribute": "official_website",
+  "value_uz": "Qabul sahifasi: https://www.muni.cz/en/admissions/bachelors-and-masters-studies/how-to-apply",
+  "value": {
+   "value_text": "https://www.muni.cz/en/admissions/bachelors-and-masters-studies/how-to-apply",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.muni.cz/en/admissions/bachelors-and-masters-studies/how-to-apply",
+    "quote": "The academic year at MU starts in September and it consists of two semesters: autumn and spring semester.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Masaryk University",
+  "name_uz": "Masaryk universiteti",
+  "website": "https://www.muni.cz/en",
+  "city": "Brno",
+  "attribute": "tuition",
+  "value_uz": "Chex tilida bepul. Ingliz tilidagi dasturlar (yiliga): Informatika 4 500 EUR; Tabiiy fanlar 3 200–14 000 EUR; Ijtimoiy fanlar 3 000–3 500 EUR; Iqtisodiyot 100 000–120 000 CZK; Gumanitar fanlar 19 000–76 000 CZK; Farmatsiya 7 500 EUR; Tibbiyot 380 000 CZK (stomatologiya 400 000 CZK).",
+  "value": {
+   "value_text": "English-taught: approx. EUR 3,000-14,000/yr; Medicine CZK 380,000-400,000/yr; Czech-taught free",
+   "number_min": 3000,
+   "number_max": 14000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.muni.cz/en/admissions/bachelors-and-masters-studies/tuition-fees-and-financial-aid",
+    "quote": "Faculty of Informatics 4,500 EUR Faculty of Social Studies 3,000 EUR (studies starting in Sep 2026)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.muni.cz/en/admissions/bachelors-and-masters-studies/tuition-fees-and-financial-aid",
+    "quote": "Faculty of Medicine 380,000 CZK (General Medicine) 400,000 CZK (Dentistry)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.muni.cz/en/admissions/bachelors-and-masters-studies/tuition-fees-and-financial-aid",
+    "quote": "programmes taught in Czech are completely tuition free",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Masaryk University",
+  "name_uz": "Masaryk universiteti",
+  "website": "https://www.muni.cz/en",
+  "city": "Brno",
+  "attribute": "admission_requirements",
+  "value_uz": "Fakultetga qarab: tibbiyot — kimyo, biologiya, fizika bo'yicha yozma imtihon; gumanitar va boshqa fakultetlar — motivatsion xat, ingliz tili sertifikati, attestat/diplom va baholar, pasport, ayrimlarida esse/tavsiyanoma va onlayn suhbat.",
+  "value": {
+   "value_text": "Faculty-specific: written exam (Medicine), or statement of purpose, English proof, transcripts, interview",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.muni.cz/en/admissions/bachelors-and-masters-studies/how-to-apply",
+    "quote": "Applicants are admitted on the basis of a written entrance examination which consists of: separate tests of chemistry, biology, and physics",
+    "language": "en"
+   },
+   {
+    "url": "https://www.muni.cz/en/admissions/bachelors-and-masters-studies/how-to-apply",
+    "quote": "statement of purpose in English a document demonstrating English-language skills transcript of secondary school studies secondary school certificate ID or passport copy",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Masaryk University",
+  "name_uz": "Masaryk universiteti",
+  "website": "https://www.muni.cz/en",
+  "city": "Brno",
+  "attribute": "application_deadlines",
+  "value_uz": "Sentabr qabuli: Tabiiy fanlar — 28-fevral; Ta'lim — 31-mart; Gumanitar, Iqtisodiyot, Informatika — 30-aprel; Ijtimoiy fanlar — 15-may; Farmatsiya (EI dan tashqari) — 31-may; Tibbiyot — 31-iyul. Fevral qabuli: 30–31-oktabr. Har yili takrorlanadi; keyingi asosiy muddat 2027-yil 28-fevral.",
+  "value": {
+   "value_text": "Science 28 Feb; Education 31 Mar; Arts/Economics/Informatics 30 Apr; Social Studies 15 May; Medicine 31 Jul",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-28",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.muni.cz/en/admissions/bachelors-and-masters-studies/how-to-apply",
+    "quote": "Faculty of Medicine 31 July Faculty of Science 28 February Faculty of Arts September intake: 30 April",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Masaryk University",
+  "name_uz": "Masaryk universiteti",
+  "website": "https://www.muni.cz/en",
+  "city": "Brno",
+  "attribute": "university_scholarships",
+  "value_uz": "Universitetning turar joy granti (har semestrda, kunduzgi birinchi daraja talabalariga); fakultet stipendiyalari (Tibbiyot, Ijtimoiy fanlar, Gumanitar, Iqtisodiyot, Informatika); Chexiya hukumati stipendiyalari; Visegrad fondi.",
+  "value": {
+   "value_text": "MU accommodation scholarship; faculty scholarships; government scholarships; Visegrad Fund",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Accommodation scholarship (each semester)",
+    "Faculty scholarships",
+    "Czech Government scholarship",
+    "International Visegrad Fund"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.muni.cz/en/admissions/bachelors-and-masters-studies/tuition-fees-and-financial-aid",
+    "quote": "Masaryk University provides a financial grant to help students offset their accommodation costs. It is awarded each semester to students who meet all the required criteria.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Brno University of Technology",
+  "name_uz": "Brno texnologiya universiteti",
+  "website": "https://www.vut.cz/en/",
+  "city": "Brno",
+  "attribute": "official_website",
+  "value_uz": "Ingliz tilidagi dasturlarga qabul: https://vut.cz/en/study-options/degree-studies-en/study-info",
+  "value": {
+   "value_text": "https://vut.cz/en/study-options/degree-studies-en/study-info",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://vut.cz/en/study-options/degree-studies-en/study-info",
+    "quote": "Brno University of Technology offers a wide range of study programmes in English across all levels of study - Bachelor's, Master's, Doctoral.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Brno University of Technology",
+  "name_uz": "Brno texnologiya universiteti",
+  "website": "https://www.vut.cz/en/",
+  "city": "Brno",
+  "attribute": "tuition",
+  "value_uz": "Ingliz tilidagi barcha dasturlar pullik. Elektrotexnika va kommunikatsiya fakulteti (2027/28): EI dan tashqari talabalar uchun yiliga 4 500 EUR (EI/Ukraina — 1 000 EUR). Boshqa fakultetlarda ~3 000–5 000 EUR. Chex tilida bepul. Ariza to'lovi 700 CZK / 28 EUR.",
+  "value": {
+   "value_text": "English programmes paid; FEEC 2027/28: EUR 4,500/yr non-EU (EUR 1,000 EU)",
+   "number_min": 4500,
+   "number_max": 4500,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.fekt.vut.cz/en/applicants/studies_in_english/fees",
+    "quote": "The tuition fee per year is EUR 1,000 for EU and Ukrainian students and EUR 4,500 for non-EU students,",
+    "language": "en"
+   },
+   {
+    "url": "https://vut.cz/en/study-options/degree-studies-en/study-info",
+    "quote": "All English programmes at BUT are paid.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Brno University of Technology",
+  "name_uz": "Brno texnologiya universiteti",
+  "website": "https://www.vut.cz/en/",
+  "city": "Brno",
+  "attribute": "admission_requirements",
+  "value_uz": "Fakultet va dasturga qarab: kirish imtihoni va ingliz tili imtihoni yoki diplom/til sertifikatlari asosida. Elektron ariza; xorijiy ta'limni tan olish sertifikati talab qilinishi mumkin; o'qishga yozilishdan oldin attestat/diplom tasdiqlanadi. Barcha davlatlar fuqarolariga ochiq.",
+  "value": {
+   "value_text": "Entrance exam + English exam or diplomas/language certificates; recognition of foreign education",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://vut.cz/en/students/admission-office/faq",
+    "quote": "During the admission procedure , you are either going through an Entrance exam and English language exam or you are providing relevant diplomas/language certificates/other documents (again, different for each programme).",
+    "language": "en"
+   },
+   {
+    "url": "https://vut.cz/en/study-options/degree-studies-en/study-info",
+    "quote": "Study in English degree programmes at the BUT is open to applicants from all countries.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Brno University of Technology",
+  "name_uz": "Brno texnologiya universiteti",
+  "website": "https://www.vut.cz/en/",
+  "city": "Brno",
+  "attribute": "application_deadlines",
+  "value_uz": "Umumiy muddat — har yili 31-mart (ba'zi fakultetlarda 30-aprel). Keyingi: 2027-yil 31-mart.",
+  "value": {
+   "value_text": "General deadline 31 March (some faculties 30 April)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://vut.cz/en/students/admission-office/faq",
+    "quote": "General deadline is on the 31st of March, but it can vary between different study programmes, check the deadline at your specific programme.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Prague University of Economics and Business",
+  "name_uz": "Praga iqtisodiyot va biznes universiteti (VŠE)",
+  "website": "https://www.vse.cz/english/",
+  "city": "Prague",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro dasturlarga qabul: https://admissions.vse.cz/admission-procedure/",
+  "value": {
+   "value_text": "https://admissions.vse.cz/admission-procedure/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.vse.cz/admission-procedure/",
+    "quote": "The application process's starting date for the Academic year 2027/28 is 1st November 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Prague University of Economics and Business",
+  "name_uz": "Praga iqtisodiyot va biznes universiteti (VŠE)",
+  "website": "https://www.vse.cz/english/",
+  "city": "Prague",
+  "attribute": "tuition",
+  "value_uz": "Ingliz tilidagi bakalavr va magistratura: yiliga 6 000 EUR (semestriga 3 000 EUR); 2027/28 dan oldin qabul qilinganlar uchun 5 000 EUR. PhD: yiliga 500 EUR. Ariza to'lovi 100 EUR. Chex tilida bepul.",
+  "value": {
+   "value_text": "English-taught Bachelor/Master EUR 6,000/year; PhD EUR 500/year; application fee EUR 100",
+   "number_min": 6000,
+   "number_max": 6000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.vse.cz/admission-procedure/",
+    "quote": "Bachelor programmes – 6,000 EUR/academic year (3,000 EUR/semester)*, * * Master programmes – 6,000 EUR/academic year (3,000 EUR/semester)*",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Prague University of Economics and Business",
+  "name_uz": "Praga iqtisodiyot va biznes universiteti (VŠE)",
+  "website": "https://www.vse.cz/english/",
+  "city": "Prague",
+  "attribute": "admission_requirements",
+  "value_uz": "Dasturga qarab kirish imtihonlari. Bakalavr: o'rta maktab attestati va uni bakalavriatga kirish huquqini berishini tasdiqlovchi hujjat (yoki o'qish haqida ma'lumotnoma va joriy baholar). Magistratura: bakalavr diplomi va ilovasi. Oldingi ta'limni tan olish InSIS tizimidagi ariza ichida amalga oshiriladi.",
+  "value": {
+   "value_text": "Entrance exams per programme; secondary certificate (Bachelor) or Bachelor diploma + supplement (Master); recognition of previous education in InSIS",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.vse.cz/admission-procedure/",
+    "quote": "In order to be admitted at VŠE, the entrance exams has to be passed successfully. These exams have various requirements depending on a specific programme.",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.vse.cz/admission-procedure/",
+    "quote": "your secondary school leaving certificate (diploma) a certificate confirming that your diploma allows you to apply for a bachelor's degree in your country",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Prague University of Economics and Business",
+  "name_uz": "Praga iqtisodiyot va biznes universiteti (VŠE)",
+  "website": "https://www.vse.cz/english/",
+  "city": "Prague",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/28 o'quv yili uchun ariza qabul qilish 2026-yil 1-noyabrda boshlanadi; yakuniy muddatlar har bir dastur sahifasida e'lon qilinadi (o'quv yili 1-sentabrda boshlanadi).",
+  "value": {
+   "value_text": "Applications for 2027/28 open 1 Nov 2026; programme-specific closing dates",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.vse.cz/admission-procedure/",
+    "quote": "The application process's starting date for the Academic year 2027/28 is 1st November 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Prague University of Economics and Business",
+  "name_uz": "Praga iqtisodiyot va biznes universiteti (VŠE)",
+  "website": "https://www.vse.cz/english/",
+  "city": "Prague",
+  "attribute": "dorm_cost",
+  "value_uz": "Barcha xalqaro talabalarga muddatida ariza bersa yotoqxona kafolatlanadi (Jarov hududi). Pragada yashash xarajatlari oyiga taxminan 550–800 EUR (turar joy bilan).",
+  "value": {
+   "value_text": "Guaranteed dorm for international students; living costs in Prague approx. EUR 550-800/month",
+   "number_min": 550,
+   "number_max": 800,
+   "unit": "EUR/month (living costs incl. housing)",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.vse.cz/admission-procedure/",
+    "quote": "The estimated living costs in Prague are around 7,000 EUR per academic year (approximately 550–800 EUR per month )",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.vse.cz/admission-procedure/",
+    "quote": "All international students are guaranteed to obtain university accommodation if they apply within the deadline.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Prague University of Economics and Business",
+  "name_uz": "Praga iqtisodiyot va biznes universiteti (VŠE)",
+  "website": "https://www.vse.cz/english/",
+  "city": "Prague",
+  "attribute": "university_scholarships",
+  "value_uz": "VŠE faqat a'lochilar uchun (merit-based) stipendiya beradi; boshqa moliyaviy yordam yo'q. Tashqi: Chexiya hukumati stipendiyasi (13 davlat uchun, O'zbekiston kirmaydi), Visegrad fondi.",
+  "value": {
+   "value_text": "Merit-based scholarships only; external: Czech Government scholarship (13 countries), Visegrad Fund",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "merit-based scholarships"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.vse.cz/admission-procedure/",
+    "quote": "VŠE does not offer any scholarships nor financial assistance – apart from merit-based scholarships .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Prague University of Economics and Business",
+  "name_uz": "Praga iqtisodiyot va biznes universiteti (VŠE)",
+  "website": "https://www.vse.cz/english/",
+  "city": "Prague",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilidagi dasturlar — bakalavr: Moliya va buxgalteriya, Xalqaro biznes, Xalqaro va diplomatik tadqiqotlar, Biznes boshqaruvi, Iqtisodiy ma'lumotlar fani, Biznes axborot tizimlari va informatika, Iqtisodiyot; magistratura: CEMS MIM, Moliya va buxgalteriya, Menejment, Barqarorlik menejmenti, Axborot tizimlari menejmenti, Iqtisodiy ma'lumotlar tahlili va boshqalar.",
+  "value": {
+   "value_text": "English-taught BSc/MSc in finance, business, economics, data science, IS, diplomacy; CEMS MIM",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Finance and Accounting",
+    "Bachelor of International Business",
+    "Bachelor of International and Diplomatic Studies",
+    "Bachelor of Business Administration",
+    "Bachelor of Economic Data Science",
+    "Business Information Systems and Computer Science",
+    "International Management CEMS MIM",
+    "Master in Finance and Accounting",
+    "Master in Management",
+    "Master in Information Systems Management"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.vse.cz/bachelors-programmes/",
+    "quote": "Three-year (six-semester) full-time Bachelor's program International and Diplomatic Studies (IDS) taught in English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Czech University of Life Sciences Prague",
+  "name_uz": "Praga Chexiya hayot fanlari universiteti (CZU)",
+  "website": "https://www.czu.cz/en",
+  "city": "Prague",
+  "attribute": "official_website",
+  "value_uz": "Qabul sahifasi: https://study.czu.cz/admission/",
+  "value": {
+   "value_text": "https://study.czu.cz/admission/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.czu.cz/admission/",
+    "quote": "At CZU, the application can be submitted only electronically through the University Information System.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Czech University of Life Sciences Prague",
+  "name_uz": "Praga Chexiya hayot fanlari universiteti (CZU)",
+  "website": "https://www.czu.cz/en",
+  "city": "Prague",
+  "attribute": "tuition",
+  "value_uz": "Ingliz tilidagi dasturlar (EI dan tashqari talabalar, yiliga): masalan, Iqtisodiyot va menejment (bakalavr) 2 000 EUR, Biznes boshqaruvi 2 600 EUR, Informatika (magistratura) 3 200 EUR, ba'zi xalqaro magistraturalar 6 000 EUR gacha. To'lov CZK da. Ariza to'lovi 850 CZK. Chex tilida bepul.",
+  "value": {
+   "value_text": "English programmes EUR 2,000-6,000/year for non-EU (paid in CZK)",
+   "number_min": 2000,
+   "number_max": 6000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.czu.cz/programmes/economics-and-management/",
+    "quote": "Tuition fee € 2,000 per year*",
+    "language": "en"
+   },
+   {
+    "url": "https://study.czu.cz/programmes/informatics-2/",
+    "quote": "Tuition fee € 3,200 per year*",
+    "language": "en"
+   },
+   {
+    "url": "https://study.czu.cz/programmes/danube-agrifood-master/",
+    "quote": "Tuition fee € 6,000 per year*",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Czech University of Life Sciences Prague",
+  "name_uz": "Praga Chexiya hayot fanlari universiteti (CZU)",
+  "website": "https://www.czu.cz/en",
+  "city": "Prague",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: o'rta maktab attestati + onlayn umumiy akademik test (matematika va ingliz tili, yanvar – aprel o'rtasi, faqat bir urinish). Magistratura: bakalavr diplomi + sohaviy onlayn test (masalan, Informatika). Ariza faqat elektron.",
+  "value": {
+   "value_text": "Bachelor: secondary certificate + online test (maths & English); Master: Bachelor's + online subject test",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.czu.cz/programmes/economics-and-management/",
+    "quote": "Entrance exam: Online General Academic Prerequisites Test from Mathematics and English language (between January and mid-April) Required document: High-school leaving certificate or equivalent",
+    "language": "en"
+   },
+   {
+    "url": "https://study.czu.cz/programmes/informatics-2/",
+    "quote": "Required documents: Completed Bachelor's degree (completed undergraduate study)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Czech University of Life Sciences Prague",
+  "name_uz": "Praga Chexiya hayot fanlari universiteti (CZU)",
+  "website": "https://www.czu.cz/en",
+  "city": "Prague",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/28 qabuli: ariza 2026-yil 15-sentabrdan 2027-yil 31-martgacha (1-tur sentabr–dekabr, 2-tur yanvar–mart). O'qish 2027-yil 27-sentabrda boshlanadi.",
+  "value": {
+   "value_text": "15 Sep 2026 - 31 Mar 2027; study starts 27 Sep 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.czu.cz/programmes/economics-and-management/",
+    "quote": "Applications end 31 March, 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://study.czu.cz/admission/",
+    "quote": "The first round of applications goes from September to December. The second round is then from January to March.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Czech University of Life Sciences Prague",
+  "name_uz": "Praga Chexiya hayot fanlari universiteti (CZU)",
+  "website": "https://www.czu.cz/en",
+  "city": "Prague",
+  "attribute": "programs",
+  "value_uz": "170+ dastur, 6 fakultet: iqtisodiyot va menejment, oziq-ovqat, muhandislik, qishloq xo'jaligi, o'rmonchilik, tabiiy fanlar. Ingliz tilida: Economics and Management, Business Administration, Informatics, Agricultural Engineering, Environmental Data Science, Tropical Crop Management, International Trade and Business va boshqalar.",
+  "value": {
+   "value_text": "170+ programmes in economics, food, engineering, agriculture, forestry, natural sciences; many in English",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Economics and Management",
+    "Business Administration",
+    "Informatics",
+    "Agricultural Engineering",
+    "Environmental Data Science",
+    "Tropical Crop Management and Ecology",
+    "International Trade and Business",
+    "Forestry"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.czu.cz/admission/",
+    "quote": "We offer more than 170 study programmes focused on economics and management, food processing, engineering, agriculture, forestry and natural sciences at our 6 faculties and 1 institute.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "University of Chemistry and Technology, Prague",
+  "name_uz": "Praga kimyo va texnologiya universiteti (VŠChT)",
+  "website": "https://www.vscht.cz/?jazyk=en",
+  "city": "Prague",
+  "attribute": "official_website",
+  "value_uz": "Qabul sahifasi: https://study.vscht.cz/admission-proceedings",
+  "value": {
+   "value_text": "https://study.vscht.cz/admission-proceedings",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.vscht.cz/admission-proceedings",
+    "quote": "The portal opens on December 1 at 0:00 and closes on January 31 at 23:59 CET.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "University of Chemistry and Technology, Prague",
+  "name_uz": "Praga kimyo va texnologiya universiteti (VŠChT)",
+  "website": "https://www.vscht.cz/?jazyk=en",
+  "city": "Prague",
+  "attribute": "tuition",
+  "value_uz": "2026/27 ingliz tilidagi bakalavr/magistratura: Kimyo — yiliga 84 500 CZK (~3 500 EUR); Iqtisodiyot — 110 000 CZK (~4 530 EUR); Fuel Cells and Hydrogen Engineering — 6 000 EUR; doktorantura bepul. Ariza to'lovi 3 000 CZK.",
+  "value": {
+   "value_text": "Chemistry CZK 84,500/yr (~EUR 3,500); Economics CZK 110,000/yr; PhD free",
+   "number_min": 84500,
+   "number_max": 110000,
+   "unit": "CZK/year",
+   "currency": "CZK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.vscht.cz/studying-at-uct/tuition-fees",
+    "quote": "Chemistry 84 500,- CZK / year (approx. 3 500,- EUR / year)",
+    "language": "en"
+   },
+   {
+    "url": "https://study.vscht.cz/studying-at-uct/tuition-fees",
+    "quote": "Bachelor and Master degree programmes – Economics 110 000,- CZK / year (approx. 4 530,- EUR / year) Doctoral degree programmes Free of charge",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "University of Chemistry and Technology, Prague",
+  "name_uz": "Praga kimyo va texnologiya universiteti (VŠChT)",
+  "website": "https://www.vscht.cz/?jazyk=en",
+  "city": "Prague",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: matematika va kimyo bo'yicha onlayn kirish imtihoni + onlayn suhbat (Chemistry and Technology uchun 1-kurs fevralgacha 18 yosh). Magistratura: onlayn tanlov suhbati. Ariza to'lovi 3 000 CZK.",
+  "value": {
+   "value_text": "Bachelor: online maths & chemistry exam + interview; Master: online selection interview",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.vscht.cz/admission-proceedings",
+    "quote": "Applicants to the Bachelor's programme are required to take an online Entrance Exam in Mathematics and Chemistry, followed by an online Selection Interview.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "University of Chemistry and Technology, Prague",
+  "name_uz": "Praga kimyo va texnologiya universiteti (VŠChT)",
+  "website": "https://www.vscht.cz/?jazyk=en",
+  "city": "Prague",
+  "attribute": "application_deadlines",
+  "value_uz": "Kimyo bakalavr va magistratura (ingliz tilida): har yili 1-dekabr – 31-yanvar, bitta qabul (sentabrda boshlanadi). Keyingi muddat: 2027-yil 31-yanvar. Economics and Management — yil davomida.",
+  "value": {
+   "value_text": "Chemistry BSc/MSc: 1 Dec - 31 Jan; next 31 Jan 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.vscht.cz/admission-proceedings",
+    "quote": "Bachelor & Master Chemistry Programmes Application Period: December 1 – January 31",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "University of Chemistry and Technology, Prague",
+  "name_uz": "Praga kimyo va texnologiya universiteti (VŠChT)",
+  "website": "https://www.vscht.cz/?jazyk=en",
+  "city": "Prague",
+  "attribute": "university_scholarships",
+  "value_uz": "Ingliz tilidagi dastur talabalari uchun a'lochilik stipendiyasi (o'rtacha ball 1,00–1,80, semestrda ≥25 kredit); Miroslav Vlček stipendiyasi; Visegrad, AKTION, Barrande, Fulbright.",
+  "value": {
+   "value_text": "Merit-based scholarship (GPA 1.00-1.80, ≥25 credits); Miroslav Vlček Scholarship",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Merit-based Scholarship",
+    "Miroslav Vlček Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.vscht.cz/studying-at-uct/scholarship",
+    "quote": "Full-time students enrolled in degree study programmes taught in the English language can apply for the merit-based scholarship.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Palacký University Olomouc",
+  "name_uz": "Olomouts Palatskiy universiteti",
+  "website": "https://www.upol.cz/en/",
+  "city": "Olomouc",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul bo'limi: https://international.upol.cz/en/admissions-office/",
+  "value": {
+   "value_text": "https://international.upol.cz/en/admissions-office/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.upol.cz/en/admissions-office/",
+    "quote": "Palacký University offers various degree programmes at three levels - Bachelor's, Master's and Doctoral, in English and other languages.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Palacký University Olomouc",
+  "name_uz": "Olomouts Palatskiy universiteti",
+  "website": "https://www.upol.cz/en/",
+  "city": "Olomouc",
+  "attribute": "tuition",
+  "value_uz": "Tibbiyot fakulteti (ingliz tilida): General Medicine — yiliga 12 500 EUR, Stomatologiya — yiliga 14 000 EUR. Ariza to'lovi 80 EUR. Boshqa ingliz tilidagi dasturlar narxi katalogda; chex tilida bepul.",
+  "value": {
+   "value_text": "Medicine EUR 12,500/yr, Dentistry EUR 14,000/yr",
+   "number_min": 12500,
+   "number_max": 14000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lf.upol.cz/en/studyat-our-faculty/general-medicine-mudr/",
+    "quote": "Our tuition fees are EUR 12,500 per year for General Medicine programme of study and EUR 14,000 per year for Dentistry programme of study.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Palacký University Olomouc",
+  "name_uz": "Olomouts Palatskiy universiteti",
+  "website": "https://www.upol.cz/en/",
+  "city": "Olomouc",
+  "attribute": "admission_requirements",
+  "value_uz": "Onlayn ariza, hujjatlar yuklash va ariza to'lovi; chet elda olingan ta'limni tan olish majburiy, hujjatlar legalizatsiya qilinadi. Tibbiyot uchun: o'rta ma'lumot (uchta fan bo'yicha A-level yoki ekvivalenti) va onlayn kirish imtihoni.",
+  "value": {
+   "value_text": "Online application + fee; recognition of foreign education mandatory; Medicine: secondary education + online entrance exam",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.upol.cz/en/admissions-office/",
+    "quote": "Applicants who have completed their previous education outside the Czech Republic must prove their prior education abroad. This is an obligatory requirement for admission to study at Palacký University Olomouc.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lf.upol.cz/en/studyat-our-faculty/admissions/",
+    "quote": "The programme is open for qualified high school graduates (no prior university study required) Apply by 31 July 2027 to enrol in September 2027 Entrance exam done online",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Palacký University Olomouc",
+  "name_uz": "Olomouts Palatskiy universiteti",
+  "website": "https://www.upol.cz/en/",
+  "city": "Olomouc",
+  "attribute": "application_deadlines",
+  "value_uz": "Tibbiyot/Stomatologiya (2027-yil sentabr qabuli): ariza 2026-yil 1-noyabrdan 2027-yil 31-iyulgacha (tanlangan imtihon sanasidan 2 hafta oldin). Boshqa dasturlar muddatlari katalogda.",
+  "value": {
+   "value_text": "Medicine/Dentistry: 1 Nov 2026 - 31 Jul 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-07-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lf.upol.cz/en/studyat-our-faculty/admissions/",
+    "quote": "Apply by 31 July 2027 to enrol in September 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lf.upol.cz/en/studyat-our-faculty/general-medicine-mudr/",
+    "quote": "anytime between 1 November 2026 and 31 July 2027. Application deadline: two weeks before the selected entrance examination date.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Palacký University Olomouc",
+  "name_uz": "Olomouts Palatskiy universiteti",
+  "website": "https://www.upol.cz/en/",
+  "city": "Olomouc",
+  "attribute": "dorm_cost",
+  "value_uz": "Xalqaro talabalarga butun o'qish davomida yotoqxona kafolatlanadi (7 ta yotoqxona, odatda 2 kishilik xona). Narx sahifada ko'rsatilmagan.",
+  "value": {
+   "value_text": "Housing guaranteed for international students in 7 halls of residence",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lf.upol.cz/en/studyat-our-faculty/general-medicine-mudr/",
+    "quote": "Housing is guaranteed for all international students throughout their entire period of studies at the faculty.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "VSB - Technical University of Ostrava",
+  "name_uz": "Ostrava texnika universiteti (VŠB-TUO)",
+  "website": "https://www.vsb.cz/en",
+  "city": "Ostrava",
+  "attribute": "official_website",
+  "value_uz": "Qabul sahifasi: https://www.vsb.cz/en/study/admissions/application-dates/",
+  "value": {
+   "value_text": "https://www.vsb.cz/en/study/admissions/application-dates/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.vsb.cz/en/study/admissions/application-dates/",
+    "quote": "The dates to submit applications to VSB - Technical University of Ostrava may vary by Faculty.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "VSB - Technical University of Ostrava",
+  "name_uz": "Ostrava texnika universiteti (VŠB-TUO)",
+  "website": "https://www.vsb.cz/en",
+  "city": "Ostrava",
+  "attribute": "tuition",
+  "value_uz": "2026/27 dan ingliz tilidagi bakalavr va magistratura: semestriga 50 000 CZK (yiliga ~4 000 EUR); doktorantura bepul. To'lov ikki qismda CZK da.",
+  "value": {
+   "value_text": "English Bachelor/Master CZK 50,000/semester (~EUR 4,000/year); PhD free",
+   "number_min": 100000,
+   "number_max": 100000,
+   "unit": "CZK/year",
+   "currency": "CZK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.vsb.cz/en/study/admissions/tuition-fees/",
+    "quote": "Bachelor's degree study programmes: CZK 50,000 per semester (approx. EUR 4,000 per academic year)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "VSB - Technical University of Ostrava",
+  "name_uz": "Ostrava texnika universiteti (VŠB-TUO)",
+  "website": "https://www.vsb.cz/en",
+  "city": "Ostrava",
+  "attribute": "admission_requirements",
+  "value_uz": "Fakultetga qarab kirish imtihonlari: ingliz tili testi (2027-yil 15–19-fevral), ba'zi fakultetlarda Milliy qiyosiy matematika imtihoni; oldingi ta'lim hujjatlarini nostrifikatsiya qilish (masalan, 2027-yil 31-yanvargacha).",
+  "value": {
+   "value_text": "Entrance exams (English test, maths for some faculties); nostrification of previous education",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.vsb.cz/en/study/admissions/application-dates/",
+    "quote": "Entrance exam period : English language test: 15. – 19. 02. 2027, National Comparative Examination in Mathematics: 30. 01. 2027 or 20. 02. 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "VSB - Technical University of Ostrava",
+  "name_uz": "Ostrava texnika universiteti (VŠB-TUO)",
+  "website": "https://www.vsb.cz/en",
+  "city": "Ostrava",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/28 ingliz tilidagi bakalavr va magistratura (1-tur): 2026-yil 1-oktabr – 2027-yil 31-yanvar (Kon-geologiya, Materialshunoslik, Iqtisodiyot fakultetlari; Mashinasozlik magistraturasi ham 31-yanvar). Chex tilidagi dasturlar: 2026-yil 1-dekabr – 2027-yil 31-mart.",
+  "value": {
+   "value_text": "English-taught 2027/28: 1 Oct 2026 - 31 Jan 2027; Czech-taught: 1 Dec 2026 - 31 Mar 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.vsb.cz/en/study/admissions/application-dates/",
+    "quote": "Bachelor English 2027/2028 01. 10. 2026 - 31. 01. 2027 1 st round Follow-up Master Czech",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Mendel University in Brno",
+  "name_uz": "Brno Mendel universiteti",
+  "website": "https://mendelu.cz/en/",
+  "city": "Brno",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://mendelu.cz/en/admissions/degree-programmes/ (Biznes va iqtisodiyot fakulteti: https://pef.mendelu.cz/en/faculty-of-business-and-economics/admissions/admission-process/)",
+  "value": {
+   "value_text": "https://mendelu.cz/en/admissions/degree-programmes/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://mendelu.cz/en/admissions/degree-programmes/",
+    "quote": "Admission requirements differ for each faculty . The general admission process is as follows: Select your programme.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Mendel University in Brno",
+  "name_uz": "Brno Mendel universiteti",
+  "website": "https://mendelu.cz/en/",
+  "city": "Brno",
+  "attribute": "tuition",
+  "value_uz": "Biznes va iqtisodiyot fakulteti (ingliz tilida): Economics and Management (bakalavr/magistratura) va Open Informatics (magistratura) — yiliga 80 000 CZK (~3 200 EUR); PhD bepul. Chex tilida bepul. Ariza to'lovi 1 000 CZK.",
+  "value": {
+   "value_text": "English programmes (FBE) CZK 80,000/year (~EUR 3,200); Czech-taught free",
+   "number_min": 80000,
+   "number_max": 80000,
+   "unit": "CZK/year",
+   "currency": "CZK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://pef.mendelu.cz/en/faculty-of-business-and-economics/student/tuition-fees/",
+    "quote": "Economics and Management bachelor 3 years 80 000 CZK / approximately 3 200 EUR",
+    "language": "en"
+   },
+   {
+    "url": "https://mendelu.cz/en/admissions/degree-programmes/",
+    "quote": "All degree programmes taught in Czech and completed within the standard length of study are free of charge for all accepted students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Mendel University in Brno",
+  "name_uz": "Brno Mendel universiteti",
+  "website": "https://mendelu.cz/en/",
+  "city": "Brno",
+  "attribute": "admission_requirements",
+  "value_uz": "Onlayn ariza, ingliz tilida motivatsion xat (≤4 000 belgi), 1 000 CZK ariza to'lovi; bakalavr — universitet kirish testi (≥60/100) yoki SCIO GAP testi; magistratura — sohaviy onlayn test (≥60/100); jami kamida 120 ball; ba'zilarga onlayn suhbat. Keyin nostrifikatsiya, shartnoma va to'lov.",
+  "value": {
+   "value_text": "Online application, motivation letter, entrance test or SCIO GAP (Bachelor), min 120 points total; nostrification",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://pef.mendelu.cz/en/faculty-of-business-and-economics/admissions/admission-process/",
+    "quote": "You must achieve at least 120 points in total from the entrance examination (or SCIO test) and motivation letter, with a minimum of 60 points in each",
+    "language": "en"
+   },
+   {
+    "url": "https://mendelu.cz/en/admissions/degree-programmes/",
+    "quote": "Provide certified documents: certified copies of original certificates and transcript of records, proof of English proficiency, copy of passport.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Mendel University in Brno",
+  "name_uz": "Brno Mendel universiteti",
+  "website": "https://mendelu.cz/en/",
+  "city": "Brno",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/28 qabuli 2026-yil 15-oktabrda ochiladi. Sentabr qabuli uchun (O'zbekiston kabi \"boshqa davlatlar\"): o'qish shartnomasi eng kechi 31-mayda beriladi, to'lov 10-iyungacha. PhD arizasi 31-maygacha.",
+  "value": {
+   "value_text": "Opens 15 Oct 2026; September intake: study contract by 31 May, payment by 10 June 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-05-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://pef.mendelu.cz/en/faculty-of-business-and-economics/admissions/admission-process/",
+    "quote": "The admission process for the 2027/2028 academic year opens on 15 October 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://pef.mendelu.cz/en/faculty-of-business-and-economics/admissions/admission-process/",
+    "quote": "Other countries Study contract issued latest 15 th November, payment has to be done by 30 th November Study contract issued latest 31 st May, payment has to be done by 10 th June",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Tomas Bata University in Zlín",
+  "name_uz": "Zlin Tomash Bata universiteti",
+  "website": "https://www.utb.cz/en/",
+  "city": "Zlín",
+  "attribute": "official_website",
+  "value_uz": "Ingliz tilidagi dasturlarga qabul: https://www.utb.cz/en/admissions/study-in-english/degree-studies/",
+  "value": {
+   "value_text": "https://www.utb.cz/en/admissions/study-in-english/degree-studies/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.utb.cz/en/admissions/study-in-english/degree-studies/",
+    "quote": "Go to our application website , choose your preferred study program, and apply!",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Tomas Bata University in Zlín",
+  "name_uz": "Zlin Tomash Bata universiteti",
+  "website": "https://www.utb.cz/en/",
+  "city": "Zlín",
+  "attribute": "tuition",
+  "value_uz": "Menejment va iqtisodiyot fakulteti (ingliz tilida): bakalavr va magistratura — yiliga 54 000 CZK (~2 200 EUR); kunduzgi PhD — 270 000 CZK (oyiga ~27 000 CZK stipendiya kafolatlangan). Ariza to'lovi 790 CZK (32 EUR).",
+  "value": {
+   "value_text": "FaME English Bachelor/Master CZK 54,000/year",
+   "number_min": 54000,
+   "number_max": 54000,
+   "unit": "CZK/year",
+   "currency": "CZK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://fame.utb.cz/en/study/application/tuition-fee/",
+    "quote": "Bachelor's programmes – Tuition fee – payment details The tuition fee in the amount of CZK 54,000 is due within 30 days after the enrolment for study.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Tomas Bata University in Zlín",
+  "name_uz": "Zlin Tomash Bata universiteti",
+  "website": "https://www.utb.cz/en/",
+  "city": "Zlín",
+  "attribute": "admission_requirements",
+  "value_uz": "Onlayn ariza (790 CZK), ingliz tili kamida B2 (yoki oldingi ta'lim ingliz tilida bo'lganini tasdiqlovchi hujjat), chet el ta'limini tan olish (nostrifikatsiya); FaME bakalavriati uchun ingliz tilida 2 500–3 000 so'zlik esse.",
+  "value": {
+   "value_text": "Online application, English B2, recognition of foreign education; essay for FaME Bachelor",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.utb.cz/en/university/international/students/degree-studies/practical-information/english-proficiency/",
+    "quote": "The minimum required level is B2 .",
+    "language": "en"
+   },
+   {
+    "url": "https://fame.utb.cz/en/study/admission-requirements/deadlines/",
+    "quote": "An applicant submits a processed essay approximately 2 500 – 3 000 words long in the English lan",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Tomas Bata University in Zlín",
+  "name_uz": "Zlin Tomash Bata universiteti",
+  "website": "https://www.utb.cz/en/",
+  "city": "Zlín",
+  "attribute": "application_deadlines",
+  "value_uz": "FaME bakalavr dasturlari (2027/28): ariza 2026-yil noyabrdan 2027-yil 30-aprelgacha; komissiya har oy yig'iladi.",
+  "value": {
+   "value_text": "FaME 2027/28: Nov 2026 - 30 Apr 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://fame.utb.cz/en/study/admission-requirements/deadlines/",
+    "quote": "Commencement of admissions procedure: November 2026 Deadline for applications: 30 April 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Tomas Bata University in Zlín",
+  "name_uz": "Zlin Tomash Bata universiteti",
+  "website": "https://www.utb.cz/en/",
+  "city": "Zlín",
+  "attribute": "dorm_cost",
+  "value_uz": "TBU yotoqxonalari: oyiga 4 200 CZK (~170 EUR) dan 7 290 CZK (~290 EUR) gacha (kommunal va internet bilan); band qilish depoziti 4 500 CZK.",
+  "value": {
+   "value_text": "CZK 4,200-7,290 per month incl. utilities",
+   "number_min": 4200,
+   "number_max": 7290,
+   "unit": "CZK/month",
+   "currency": "CZK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.utb.cz/en/university/international/students/degree-studies/practical-information/accommodation/",
+    "quote": "The price of accommodation ranges from CZK 4,200 (approx. EUR 170; USD 180) to CZK 7,290 (approx. EUR 290; USD 315) per month per person",
+    "language": "en"
+   }
+  ]
+ }
+]

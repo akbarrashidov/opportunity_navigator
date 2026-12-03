@@ -1,0 +1,556 @@
+[
+ {
+  "entity": "country",
+  "iso2": "CA",
+  "attribute": "student_work_hours",
+  "value_uz": "O'qish davrida kampusdan tashqarida haftasiga 24 soatgacha ishlash mumkin (alohida ish ruxsatnomasi kerak emas, faqat to'liq kunlik talaba va SIN raqami). Rejalashtirilgan ta'tillarda (yozgi/qishki) cheklovsiz ishlash mumkin.",
+  "value": {
+   "value_text": "Off-campus work up to 24 hours/week during regular terms; unlimited during scheduled breaks; no separate work permit needed for full-time DLI students.",
+   "number_min": 24,
+   "number_max": 24,
+   "unit": "hours/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html",
+    "quote": "During regular school terms or semesters You can work up to 24 hours per week .",
+    "language": "en"
+   },
+   {
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html",
+    "quote": "If you’re working during a break scheduled by your DLI, such as summer and winter holidays, or a reading week, you can work unlimited hours off campus",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CA",
+  "attribute": "part_time_wage",
+  "value_uz": "Minimal ish haqi provinsiyaga bog'liq. Ontarioda 2026-yil 1-oktabrdan umumiy minimal ish haqi soatiga 17,95 CAD (talabalar uchun maxsus stavka 16,90 CAD — 18 yoshgacha bo'lgan o'quvchilarga tegishli). Odatda talabalar soatiga 17–20 CAD topadi.",
+  "value": {
+   "value_text": "Ontario general minimum wage CAD 17.95/hour from 1 Oct 2026 (student minimum wage CAD 16.90 applies to under-18 students).",
+   "number_min": 17.95,
+   "number_max": 17.95,
+   "unit": "CAD/hour",
+   "currency": "CAD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/minimum-wage",
+    "quote": "General minimum wage $17.95 per hour $17.60 per hour $17.20 per hour $16.55 per hour",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CA",
+  "attribute": "post_study_work_visa",
+  "value_uz": "Post-Graduation Work Permit (PGWP): magistratura (kamida 8 oy) bitiruvchilariga 3 yilgacha; boshqa dasturlarda — dastur davomiyligicha (2 yil va undan uzun dasturlar uchun 3 yil). 2024-yil 1-noyabrdan ko'pchilik arizachilar til natijasini ham taqdim etishi shart. Faqat PGWPga mos DLI va dasturlar.",
+  "value": {
+   "value_text": "Post-Graduation Work Permit (PGWP): up to 3 years (3 years for master's of 8+ months or programs of 2+ years; otherwise same length as program). Language test results required for most applicants since 1 Nov 2024.",
+   "number_min": 0.67,
+   "number_max": 3,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/about.html",
+    "quote": "For master’s degree programs as of February 15, 2024 You can apply for a 3-year PGWP, even if your master’s program was less than 2 years, as long as your program was at least 8 months",
+    "language": "en"
+   },
+   {
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/about.html",
+    "quote": "As of November 1, 2024, the eligibility requirements for a PGWP changed. Most PGWP applicants now need to give proof of language results when they apply.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CA",
+  "attribute": "residence_path",
+  "value_uz": "Odatiy yo'l: o'qish (study permit) → PGWP bilan Kanadada ishlash → kamida 1 yil (1 560 soat) malakali ish tajribasidan so'ng Express Entry (Canadian Experience Class) orqali doimiy yashash (PR). Provinsiya dasturlari (PNP) ham bor. Odatda o'qish tugagach 1–3 yilda PR olish mumkin.",
+  "value": {
+   "value_text": "Study permit -> PGWP -> at least 1 year (1,560 h) skilled Canadian work in last 3 years -> Express Entry Canadian Experience Class (or PNP) -> permanent residence.",
+   "number_min": 1,
+   "number_max": 3,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/canadian-experience-class.html",
+    "quote": "total at least 1 year of work or 1,560 hours total (30 hours per week) in the 3 years before you apply",
+    "language": "en"
+   },
+   {
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/about.html",
+    "quote": "The post-graduation work permit (PGWP) allows students who have graduated from eligible designated learning institutions (DLIs) to gain valuable Canadian work experience.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CA",
+  "attribute": "rent_monthly",
+  "value_uz": "Ijara: rasmiy EduCanada bahosi oyiga 500–2 000 CAD. Ontario (Kitchener-Waterloo) da umumiy kvartirada xona o'rtacha 750 CAD, 1 xonali kvartira ~1 425 CAD; Torontoda xona/kvartira 1 000–2 100 CAD.",
+  "value": {
+   "value_text": "CAD 500-2,000/month (EduCanada); shared-room ~CAD 750 (Kitchener-Waterloo), Toronto CAD 1,000-2,100.",
+   "number_min": 500,
+   "number_max": 2100,
+   "unit": "CAD/month",
+   "currency": "CAD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.educanada.ca/live-work-vivre-travailler/prepare-budget-preparer.aspx?lang=eng",
+    "quote": "Housing and accommodation $500 - $2,000 per month",
+    "language": "en"
+   },
+   {
+    "url": "https://www.conestogac.on.ca/international/student-support/cost-of-living",
+    "quote": "Housing $750 Average monthly cost per person for a private room in an apartment or house with shared bathroom, living room, and kitchen facilities",
+    "language": "en"
+   },
+   {
+    "url": "https://www.centennialcollege.ca/international-education/international-students/settling-in-canada/cost-of-living/",
+    "quote": "Rent $1000 - $2100 Rent can vary based on neighbourhood and the space.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CA",
+  "attribute": "food_monthly",
+  "value_uz": "Oziq-ovqat: oyiga taxminan 240–480 CAD (EduCanada); kollejlar 200–350 CAD yoki 300+ CAD deb baholaydi.",
+  "value": {
+   "value_text": "Food/groceries CAD 240-480/month.",
+   "number_min": 240,
+   "number_max": 480,
+   "unit": "CAD/month",
+   "currency": "CAD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.educanada.ca/live-work-vivre-travailler/prepare-budget-preparer.aspx?lang=eng",
+    "quote": "Food and groceries $240 - $480 per month",
+    "language": "en"
+   },
+   {
+    "url": "https://www.centennialcollege.ca/international-education/international-students/settling-in-canada/cost-of-living/",
+    "quote": "Food $200 - $350 Food costs will vary based on how often you eat out",
+    "language": "en"
+   },
+   {
+    "url": "https://www.conestogac.on.ca/international/student-support/cost-of-living",
+    "quote": "Groceries $300+ Grocery costs vary depending on where you shop",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CA",
+  "attribute": "transport_monthly",
+  "value_uz": "Transport: oylik yo'l kartasi 80–156 CAD (EduCanada). Torontoda (TTC) oliy o'quv yurti talabalari uchun oylik pass 128,15 CAD. Ko'p universitetlarda U-Pass to'lovlarga kiritilgan.",
+  "value": {
+   "value_text": "Monthly transit pass CAD 80-156; Toronto TTC post-secondary monthly pass CAD 128.15.",
+   "number_min": 80,
+   "number_max": 156,
+   "unit": "CAD/month",
+   "currency": "CAD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.educanada.ca/live-work-vivre-travailler/prepare-budget-preparer.aspx?lang=eng",
+    "quote": "Transportation $80 - $156 per month for a transportation pass",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ttc.ca/Fares-and-passes",
+    "quote": "Post-secondary student $128.15 N/A",
+    "language": "en"
+   },
+   {
+    "url": "https://www.centennialcollege.ca/international-education/international-students/settling-in-canada/cost-of-living/",
+    "quote": "Transportation $128.15 TTC Post Secondary Student Metropass",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CA",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Study permit uchun moliyaviy kafolat (Kvebekdan tashqari): bitta talabaga o'qish va yo'l xarajatlaridan tashqari yiliga 22 895 CAD (~1 908 CAD/oy) ko'rsatish kerak. Kvebek uchun alohida summa.",
+  "value": {
+   "value_text": "Proof of funds (outside Quebec): CAD 22,895 per year for 1 person, excluding tuition and travel (~CAD 1,908/month).",
+   "number_min": 1908,
+   "number_max": 22895,
+   "unit": "CAD/year",
+   "currency": "CAD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html",
+    "quote": "Amount required per year (excluding tuition and transportation costs) (in CAN$) 1 $22,895",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CA",
+  "attribute": "tuition_range",
+  "value_uz": "Xalqaro talabalar uchun o'rtacha o'qish narxi (2025/26, StatCan): bakalavr yiliga ~41 746 CAD, magistratura ~24 028 CAD. Universitet va yo'nalishga qarab ~20 000 dan 70 000+ CAD gacha (tibbiyot, muhandislik qimmatroq).",
+  "value": {
+   "value_text": "Average international tuition 2025/26: undergraduate CAD 41,746/yr; graduate CAD 24,028/yr.",
+   "number_min": 24028,
+   "number_max": 41746,
+   "unit": "CAD/year",
+   "currency": "CAD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gofarglobal.com/news/tuition-fees-canadian-universities-international-2026",
+    "quote": "The national average for an international undergraduate is CAD $42,062 for 2026/27",
+    "language": "en"
+   },
+   {
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/250910/dq250910d-eng.htm",
+    "quote": "international students' undergraduate fees are expected to rise by an average of 2.5% to $41,746 per year, while their graduate fees should increase by 1.5% on average to $24,028.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CA",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'zbekiston fuqarolari study permit (o'qish ruxsatnomasi) va vaqtinchalik rezident vizasini IRCC sayti orqali onlayn so'raydi. Kerak: DLI qabul xati (LOA), ko'p hollarda provinsiya attestatsiya xati (PAL/TAL — odatda o'qish to'lovi to'langandan keyin), yiliga 22 895 CAD + o'qish to'lovi miqdorida moliyaviy kafolat, pasport, biometrika (85 CAD, VAC markazida). Study permit to'lovi 150 CAD.",
+  "value": {
+   "value_text": "Study permit applied online with IRCC (plus visitor visa issued with it): Letter of acceptance from a DLI, PAL/TAL (in most cases), proof of funds (CAD 22,895/yr + tuition), passport, biometrics (CAD 85). Fee CAD 150.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents.html",
+    "quote": "Your school will give you a letter of acceptance. Upload this to your online application.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents.html",
+    "quote": "Get a provincial or territorial attestation letter (PAL/TAL) from your school. In most cases, you need to accept your offer and pay your tuition fees, either in part or in full, to get your PAL/TAL.",
+    "language": "en"
+   },
+   {
+    "url": "https://ircc.canada.ca/english/information/fees/fees.asp",
+    "quote": "Study permit (including extensions) – per person 150.00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CA",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Asosiy rad etish sabablari: ofitser talaba o'qishdan keyin Kanadani tark etishiga ishonch hosil qilmagan (sayohat tarixi, oilaviy aloqalar, moliyaviy holat) — 2025-yilda rad etishlarning 79%; yashash va o'qish uchun mablag' yetarli emasligi; mablag' manbai noaniqligi; o'qish rejasi maqsadga mos emasligi.",
+  "value": {
+   "value_text": "Officer not satisfied applicant will leave Canada (travel history, ties, assets) — 79% of refusals in 2025; insufficient funds for living/tuition; unclear source of funds; weak study plan.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "not satisfied applicant will leave Canada",
+    "insufficient funds",
+    "source of funds unclear",
+    "purpose of study"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.applyboard.com/applyinsights-article/canadian-student-visa-refusal-reasons-25-26",
+    "quote": "The most common reason for study permit refusal in 2025 and early 2026 was that the officer wasn’t convinced the applicant would leave Canada after graduation.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CA",
+  "attribute": "language_requirements",
+  "value_uz": "Ingliz tilida o'qish uchun odatda IELTS Academic 6.5 (har bo'lim kamida 6.0) yoki TOEFL iBT ~89–100; frantsuz tilidagi universitetlar (Kvebek) frantsuz tilini talab qiladi. Masalan, Toronto universiteti: IELTS 6.5, hech bir bo'lim 6.0 dan past emas.",
+  "value": {
+   "value_text": "Typically IELTS Academic 6.5 (no band below 6.0) or TOEFL equivalent for English-taught universities; French for francophone universities.",
+   "number_min": 6.5,
+   "number_max": 6.5,
+   "unit": "IELTS",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://future.utoronto.ca/apply/english-language-requirements/",
+    "quote": "The minimum requirement is an overall band of 6.5, with no band below 6.0.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CA",
+  "attribute": "hidden_costs",
+  "value_uz": "Qo'shimcha majburiy xarajatlar: study permit 150 CAD, biometrika 85 CAD, tibbiy sug'urta oyiga 75–120 CAD (masalan, Ontarioda UHIP), universitetga ariza to'lovi (~100–200 CAD), PAL olish uchun o'qish to'lovining bir qismini oldindan to'lash, ijara uchun birinchi va oxirgi oy to'lovi, kommunal (100+ CAD/oy), telefon (60+ CAD/oy).",
+  "value": {
+   "value_text": "Study permit CAD 150, biometrics CAD 85, health insurance CAD 75-120/month, application fees, tuition deposit for PAL, first+last month rent, utilities CAD 100+/month.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "study permit fee CAD 150",
+    "biometrics CAD 85",
+    "health insurance CAD 75-120/month",
+    "first and last month rent deposit",
+    "utilities CAD 100+/month"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ircc.canada.ca/english/information/fees/fees.asp",
+    "quote": "Biometrics – per individual 85.00",
+    "language": "en"
+   },
+   {
+    "url": "https://www.educanada.ca/live-work-vivre-travailler/prepare-budget-preparer.aspx?lang=eng",
+    "quote": "Health Insurance $75 - $120 per month",
+    "language": "en"
+   },
+   {
+    "url": "https://www.conestogac.on.ca/international/student-support/cost-of-living",
+    "quote": "Most landlords require you to pay your first an",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CA",
+  "attribute": "healthcare_students",
+  "value_uz": "Xalqaro talabalar provinsiyaga qarab davlat sug'urtasiga (masalan, BC — MSP, Alberta) yoki universitet sug'urtasiga (Ontario — UHIP) yoziladi; sug'urta oyiga taxminan 75–120 CAD.",
+  "value": {
+   "value_text": "Depends on province: provincial plan (e.g. BC MSP, Alberta) or university plan (Ontario UHIP); approx CAD 75-120/month.",
+   "number_min": 75,
+   "number_max": 120,
+   "unit": "CAD/month",
+   "currency": "CAD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.educanada.ca/live-work-vivre-travailler/prepare-budget-preparer.aspx?lang=eng",
+    "quote": "Health Insurance $75 - $120 per month In Canada, each province and territory provide health care to its citizens. As an international student, you need to determine whether your",
+    "language": "en"
+   },
+   {
+    "url": "https://uhip.ca/",
+    "quote": "Health insurance for international students, employees, and visitors.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CA",
+  "attribute": "graduate_job_market",
+  "value_uz": "Talab yuqori sohalar (Express Entry kategoriyalari): sog'liqni saqlash va ijtimoiy xizmatlar, STEM (IT, muhandislik), hunarmandchilik (trades), ta'lim, transport, frantsuz tilini biluvchilar. PGWP bitiruvchilarga 3 yilgacha ishlash imkonini beradi.",
+  "value": {
+   "value_text": "In-demand: healthcare & social services, STEM, trades, education, transport, French speakers (Express Entry categories).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "healthcare",
+    "STEM",
+    "trades",
+    "education",
+    "transport",
+    "French-language"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html",
+    "quote": "Current categories French-language proficiency Healthcare and social services occupations Science, Technology, Engineering and Math (STEM) occupations Trade occupations Education occupations Transport occupations",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CA",
+  "attribute": "top_universities_by_field",
+  "value_uz": "Kanadaning yetakchi tadqiqot universitetlari (U15): Toronto, UBC, McGill, McMaster, Alberta, Waterloo (muhandislik/IT), Montréal, Calgary, Ottawa, Western, Queen's, Dalhousie, Laval, Manitoba, Saskatchewan.",
+  "value": {
+   "value_text": "U15 research universities: Dalhousie, McGill, McMaster, Queen's, Alberta, UBC, Calgary, Manitoba, Ottawa, Saskatchewan, Toronto, Waterloo, Western, Montréal, Laval.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "University of Toronto",
+    "University of British Columbia",
+    "McGill University",
+    "McMaster University",
+    "University of Alberta",
+    "University of Waterloo",
+    "Université de Montréal",
+    "University of Calgary",
+    "University of Ottawa",
+    "Western University",
+    "Queen's University",
+    "Dalhousie University",
+    "Université Laval",
+    "University of Manitoba",
+    "University of Saskatchewan"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/U15_Group_of_Canadian_Research_Universities",
+    "quote": "Members 15 universities Dalhousie University , McGill University , McMaster University , Queen's University , University of Alberta , University of British Columbia , University of Calgary , University of Manitoba , University of Ottawa , University of Saskatchewan , University of Toronto , University of Waterloo , University of Western Ontario , Université de Montréal , Université Laval",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CA",
+  "attribute": "country_scholarships",
+  "value_uz": "Kanadada xalqaro talabalar uchun keng davlat bakalavr/magistr stipendiyasi yo'q. Federal: Canada Graduate Research Scholarship – Doctoral (CGRS D, sobiq Vanier/CGS D o'rnida) — yiliga 40 000 CAD, 36 oy, mukofotlarning 15% gacha xalqaro doktorantlarga. Asosiy imkoniyatlar — universitet stipendiyalari (Lester B. Pearson, UBC IMES va h.k.) va Mastercard Foundation (Afrika uchun).",
+  "value": {
+   "value_text": "No broad federal bachelor/master scholarship for internationals; CGRS D doctoral (CAD 40,000/yr, 36 months, up to 15% to international applicants); main options are university awards.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+    "University entrance scholarships"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nserc-crsng.gc.ca/students-etudiants/pg-cs/cgsd-bescd_eng.asp",
+    "quote": "Value $40,000 per year Duration 36 months",
+    "language": "en"
+   },
+   {
+    "url": "https://www.nserc-crsng.gc.ca/students-etudiants/pg-cs/cgsd-bescd_eng.asp",
+    "quote": "Up to 15% of awards will be available to international applicants.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CA",
+  "attribute": "uzbek_community",
+  "value_uz": "O'zbek diasporasi kichik: 2016-yilgi aholi ro'yxatiga ko'ra o'zbek kelib chiqishli 3 920 kishi, asosan Ontario va Kvebekda (Toronto, Monreal). O'zbekiston elchixonasi Kanadani Vashingtondan qamrab oladi.",
+  "value": {
+   "value_text": "Small: 3,920 people of Uzbek ancestry (2016 Census), mainly Ontario and Quebec.",
+   "number_min": 3920,
+   "number_max": 3920,
+   "unit": "people",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Uzbek_Canadians",
+    "quote": "Total population 3,920 (by ancestry, 2016 Census ) [ 1 ] Regions with significant populations Ontario and Quebec",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CA",
+  "attribute": "safety",
+  "value_uz": "Kanada juda xavfsiz davlat: 2026 Global Peace Index reytingida 14-o'rin. Asosiy xavflar — qattiq qish, yirik shaharlarda mayda o'g'rilik; firibgarlik (soxta immigratsiya qo'ng'iroqlari).",
+  "value": {
+   "value_text": "Very safe; 14th in Global Peace Index 2026.",
+   "number_min": 14,
+   "number_max": 14,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+    "quote": "13 Czech Republic 1.517 1 14 Canada 1.525",
+    "language": "en"
+   }
+  ]
+ }
+]

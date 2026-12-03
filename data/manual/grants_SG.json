@@ -1,0 +1,1453 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "MOE Tuition Grant (Singapore)",
+  "name_uz": "Singapur Ta'lim vazirligining o'qish granti (MOE Tuition Grant)",
+  "provider": "Ministry of Education Singapore",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/financial-matters/tuition-grants",
+  "attribute": "provider",
+  "value_uz": "Singapur Ta'lim vazirligi (MOE); grant davlat universitetlari (NUS, NTU, SMU, SUTD va b.) orqali beriladi.",
+  "value": {
+   "value_text": "Ministry of Education (MOE), Singapore",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/financial-matters/tuition-grants",
+    "quote": "Singapore’s Ministry of Education (MOE) provides a tuition grant that covers a substantial portion of the full tuition fees to eligible students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "MOE Tuition Grant (Singapore)",
+  "name_uz": "Singapur Ta'lim vazirligining o'qish granti (MOE Tuition Grant)",
+  "provider": "Ministry of Education Singapore",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/financial-matters/tuition-grants",
+  "attribute": "official_url",
+  "value_uz": "Rasmiy ma'lumot (NTU sahifasi): https://www.ntu.edu.sg/admissions/undergraduate/financial-matters/tuition-grants",
+  "value": {
+   "value_text": "https://www.ntu.edu.sg/admissions/undergraduate/financial-matters/tuition-grants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/financial-matters/tuition-grants",
+    "quote": "Local and international full-time undergraduate students who gain admission to NTU on a subsidised fee basi​s are eligible for a tuition grant",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "MOE Tuition Grant (Singapore)",
+  "name_uz": "Singapur Ta'lim vazirligining o'qish granti (MOE Tuition Grant)",
+  "provider": "Ministry of Education Singapore",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/financial-matters/tuition-grants",
+  "attribute": "coverage",
+  "value_uz": "Faqat o'qish to'lovining katta qismini qoplaydi (yashash xarajatlari yo'q): talaba faqat subsidiyalangan narxni to'laydi.",
+  "value": {
+   "value_text": "Tuition only (partial subsidy of full fee)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/financial-matters/tuition-grants",
+    "quote": "If you are eligible, you will only pay the subsidised tuition fee.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "MOE Tuition Grant (Singapore)",
+  "name_uz": "Singapur Ta'lim vazirligining o'qish granti (MOE Tuition Grant)",
+  "provider": "Ministry of Education Singapore",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/financial-matters/tuition-grants",
+  "attribute": "amount",
+  "value_uz": "Chegirma miqdori: NTU'da ko'pchilik dasturlar uchun 40 600 SGD (grantsiz) o'rniga 21 400 SGD (grant bilan) – yiliga ~19 200 SGD tejash; NUS Computing 39 700 o'rniga 21 400 SGD.",
+  "value": {
+   "value_text": "Saves ~S$15,000–19,000/yr (e.g. NTU S$40,600 → S$21,400).",
+   "number_min": 15000,
+   "number_max": 19200,
+   "unit": "SGD/year",
+   "currency": "SGD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees/accepted-programme-offer-in-2026",
+    "quote": "All Programmes (except for those listed below) $ 8,300 $ 11,600 $ 18,050 $ 21,400 $ 40,600 $ 36,350",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "MOE Tuition Grant (Singapore)",
+  "name_uz": "Singapur Ta'lim vazirligining o'qish granti (MOE Tuition Grant)",
+  "provider": "Ministry of Education Singapore",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/financial-matters/tuition-grants",
+  "attribute": "eligible_levels",
+  "value_uz": "Kunduzgi bakalavriat (shuningdek ayrim magistratura/tadqiqot dasturlari subsidiyalangan narxda).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/financial-matters/tuition-grants",
+    "quote": "Local and international full-time undergraduate students who gain admission to NTU on a subsidised fee basi​s are eligible for a tuition grant",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "MOE Tuition Grant (Singapore)",
+  "name_uz": "Singapur Ta'lim vazirligining o'qish granti (MOE Tuition Grant)",
+  "provider": "Ministry of Education Singapore",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/financial-matters/tuition-grants",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/financial-matters/tuition-grants",
+    "quote": "The grant covers the normal duration of a degree programme.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "MOE Tuition Grant (Singapore)",
+  "name_uz": "Singapur Ta'lim vazirligining o'qish granti (MOE Tuition Grant)",
+  "provider": "Ministry of Education Singapore",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/financial-matters/tuition-grants",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – xalqaro talabalar (shu jumladan O'zbekiston fuqarolari) subsidiyalangan asosda qabul qilinsa grant oladi; evaziga bitirgach 3 yil Singapur kompaniyasida ishlash majburiyati (Tuition Grant Agreement).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/financial-matters/tuition-grants",
+    "quote": "Permanent Residents and international students who accept the MOE tuition grant are required to sign the Tuition Grant Agreement, which obliges you to work for a Singapore entity for three (3) years upon graduation.",
+    "language": "en"
+   },
+   {
+    "url": "https://nus.edu.sg/oam/docs/default-source/application-guide/international-qualifications-application-guide.pdf",
+    "quote": "For Singapore Permanent Residents and International Students who have accepted an NUS offer with TG, you will pay subsidised fees and are required to work for a Singapore entity for three years upon graduation.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "MOE Tuition Grant (Singapore)",
+  "name_uz": "Singapur Ta'lim vazirligining o'qish granti (MOE Tuition Grant)",
+  "provider": "Ministry of Education Singapore",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/financial-matters/tuition-grants",
+  "attribute": "deadline",
+  "value_uz": "Alohida muddat yo'q – universitetga ariza bilan birga; NTU 2027 qabuli uchun xalqaro attestatlar oynasi 2027-yil 19-martgacha (har yili).",
+  "value": {
+   "value_text": "Applied with admission; NTU window to 19 Mar 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-19",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/undergraduate/admissions",
+    "quote": "International qualifications Application window: 15 October to 19 March 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "MOE Tuition Grant (Singapore)",
+  "name_uz": "Singapur Ta'lim vazirligining o'qish granti (MOE Tuition Grant)",
+  "provider": "Ministry of Education Singapore",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/financial-matters/tuition-grants",
+  "attribute": "selection_process",
+  "value_uz": "Universitet talabani subsidiyalangan asosda qabul qilsa grant beriladi; qabul taklifini olgach, matrikulyatsiya raqami, Student's Pass va Singpass bilan onlayn grant arizasi va Tuition Grant Agreement imzolanadi.",
+  "value": {
+   "value_text": "Granted with subsidised-basis admission; sign Tuition Grant Agreement after matriculation.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/financial-matters/tuition-grants",
+    "quote": "tuition grant after you have obtained your matriculation number, International Student Pass and Singpass.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "Singapore International Graduate Award (SINGA)",
+  "name_uz": "Singapur xalqaro aspirantura mukofoti (SINGA)",
+  "provider": "A*STAR",
+  "website": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa",
+  "attribute": "provider",
+  "value_uz": "A*STAR (Fan, texnologiya va tadqiqotlar agentligi) NTU, NUS, SMU va SUTD bilan hamkorlikda.",
+  "value": {
+   "value_text": "A*STAR with NTU, NUS, SMU, SUTD",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.intl.kit.edu/img/content/E-BROCHURE_SINGA_2024.pdf",
+    "quote": "Singapore Management University (SMU), and Singapore University of Technology and Design (SUTD), international candidates can earn a PhD degree",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "Singapore International Graduate Award (SINGA)",
+  "name_uz": "Singapur xalqaro aspirantura mukofoti (SINGA)",
+  "provider": "A*STAR",
+  "website": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa",
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: a-star.edu.sg/SINGA; ariza: sms-applicant-app.a-star.edu.sg",
+  "value": {
+   "value_text": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.intl.kit.edu/img/content/E-BROCHURE_SINGA_2024.pdf",
+    "quote": "Apply Now! sms-applicant-app.a-star.edu.sg Find Out More! a-star.edu.sg/SINGA",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "Singapore International Graduate Award (SINGA)",
+  "name_uz": "Singapur xalqaro aspirantura mukofoti (SINGA)",
+  "provider": "A*STAR",
+  "website": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa",
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovi 100%, oylik stipendiya, bir martalik aviabilet granti va joylashish nafaqasi – 4 yilgacha.",
+  "value": {
+   "value_text": "Full: tuition, monthly stipend, airfare grant, settling-in allowance; up to 4 years",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.intl.kit.edu/img/content/E-BROCHURE_SINGA_2024.pdf",
+    "quote": "Full coverage of tuition fees Monthly stipend One-time airfare grant One-time settling-in allowance",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "Singapore International Graduate Award (SINGA)",
+  "name_uz": "Singapur xalqaro aspirantura mukofoti (SINGA)",
+  "provider": "A*STAR",
+  "website": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa",
+  "attribute": "amount",
+  "value_uz": "Oylik stipendiya 2 200 SGD, malaka imtihonidan keyin 2 700 SGD (2024-yil e'loniga ko'ra; keyingi yillarda oshirilgan bo'lishi mumkin); aviabilet 1 500 SGD gacha, joylashish 1 000 SGD.",
+  "value": {
+   "value_text": "S$2,200/month, S$2,700 after QE (2024 figures); airfare up to S$1,500; settling-in S$1,000.",
+   "number_min": 2200,
+   "number_max": 2700,
+   "unit": "SGD/month",
+   "currency": "SGD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://opportunitydesk.org/?p=141802",
+    "quote": "Monthly stipend of S$2,200 which will be increased to S$2,700 after the passing of the Qualifying Examination",
+    "language": "en"
+   },
+   {
+    "url": "https://www.scholars4dev.com/singapore-international-graduate-award/",
+    "quote": "a one-time settling-in allowance of S$1,000 • a one-time airfare grant of up to S$1,500",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "Singapore International Graduate Award (SINGA)",
+  "name_uz": "Singapur xalqaro aspirantura mukofoti (SINGA)",
+  "provider": "A*STAR",
+  "website": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa",
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat PhD (bakalavr yoki magistr diplomi bilan to'g'ridan-to'g'ri PhD).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.intl.kit.edu/img/content/E-BROCHURE_SINGA_2024.pdf",
+    "quote": "A unique award to pursue a PhD in Science and Engineering in Singapore",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "Singapore International Graduate Award (SINGA)",
+  "name_uz": "Singapur xalqaro aspirantura mukofoti (SINGA)",
+  "provider": "A*STAR",
+  "website": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa",
+  "attribute": "eligible_fields",
+  "value_uz": "Fan va muhandislik: biotibbiyot fanlari, fizika fanlari, muhandislik va texnologiya, kompyuter fanlari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.intl.kit.edu/img/content/E-BROCHURE_SINGA_2024.pdf",
+    "quote": "Engineering and Technology Biomedical Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "Singapore International Graduate Award (SINGA)",
+  "name_uz": "Singapur xalqaro aspirantura mukofoti (SINGA)",
+  "provider": "A*STAR",
+  "website": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – barcha xalqaro bakalavr/magistr bitiruvchilariga ochiq (Singapur fuqarolari/PR va Singapurda o'qiganlar bundan mustasno).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.intl.kit.edu/img/content/E-BROCHURE_SINGA_2024.pdf",
+    "quote": "Open to all international BSc/MSc students and graduates",
+    "language": "en"
+   },
+   {
+    "url": "https://opportunitydesk.org/?p=141802",
+    "quote": "Open for application to all international graduates with a passion for research",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "Singapore International Graduate Award (SINGA)",
+  "name_uz": "Singapur xalqaro aspirantura mukofoti (SINGA)",
+  "provider": "A*STAR",
+  "website": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa",
+  "attribute": "deadline",
+  "value_uz": "Yiliga ikki marta: 1-iyun (keyingi yil yanvar qabuli, faqat A*STAR va NTU) va 1-dekabr (keyingi yil avgust qabuli). Keyingi muddat – 2026-yil 1-dekabr (2027-yil avgust).",
+  "value": {
+   "value_text": "1 Dec 2026 for Aug 2027 intake; 1 June for January intake (yearly).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.intl.kit.edu/img/content/E-BROCHURE_SINGA_2024.pdf",
+    "quote": "1 June : For January intake (the following year) – A*STAR and NTU only 1 December : For August intake (the following year)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.scholars4dev.com/singapore-international-graduate-award/",
+    "quote": "The next deadline is 1 December 2026 (23:59 Singapore time) for the August 2027 intake.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "Singapore International Graduate Award (SINGA)",
+  "name_uz": "Singapur xalqaro aspirantura mukofoti (SINGA)",
+  "provider": "A*STAR",
+  "website": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa",
+  "attribute": "min_ielts",
+  "value_uz": "Ingliz tilini yaxshi bilish talab qilinadi (minimal ball universitet tomonidan belgilanadi).",
+  "value": {
+   "value_text": "Good written and spoken English; no fixed minimum stated.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.intl.kit.edu/img/content/E-BROCHURE_SINGA_2024.pdf",
+    "quote": "Proficient​in​written​and​ spoken English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "Singapore International Graduate Award (SINGA)",
+  "name_uz": "Singapur xalqaro aspirantura mukofoti (SINGA)",
+  "provider": "A*STAR",
+  "website": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa",
+  "attribute": "selection_process",
+  "value_uz": "A*STAR portalida onlayn ariza (qog'oz hujjat yuborilmaydi); tavsiyanoma beruvchilar hisobotini muddatgacha onlayn yuboradi; faqat saralanganlar bilan bog'laniladi (intervyu).",
+  "value": {
+   "value_text": "Online application; referee reports online; only shortlisted contacted.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/singapore-international-graduate-award/",
+    "quote": "Your referees must submit their reports online before the deadline, and only shortlisted applicants are contacted.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "Singapore International Graduate Award (SINGA)",
+  "name_uz": "Singapur xalqaro aspirantura mukofoti (SINGA)",
+  "provider": "A*STAR",
+  "website": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa",
+  "attribute": "required_documents",
+  "value_uz": "Onlayn ariza, akademik transkriptlar, ingliz tili natijasi, akademik tavsiyanomalar (referee reports), tadqiqot qiziqishlari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Online application",
+    "Transcripts",
+    "English proficiency evidence",
+    "Academic referee reports"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.intl.kit.edu/img/content/E-BROCHURE_SINGA_2024.pdf",
+    "quote": "Strong academic references",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "NTU Nanyang Scholarship",
+  "name_uz": "NTU Nanyang stipendiyasi",
+  "provider": "Nanyang Technological University",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/nanyang-scholarship",
+  "university": "Nanyang Technological University",
+  "attribute": "provider",
+  "value_uz": "Nanyang texnologiya universiteti (NTU).",
+  "value": {
+   "value_text": "Nanyang Technological University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/nanyang-scholarship",
+    "quote": "Open to all nationalities. Successful awardees should read a full-time undergraduate degree programme.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "NTU Nanyang Scholarship",
+  "name_uz": "NTU Nanyang stipendiyasi",
+  "provider": "Nanyang Technological University",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/nanyang-scholarship",
+  "university": "Nanyang Technological University",
+  "attribute": "official_url",
+  "value_uz": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/nanyang-scholarship",
+  "value": {
+   "value_text": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/nanyang-scholarship",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/nanyang-scholarship",
+    "quote": "Open to all nationalities.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "NTU Nanyang Scholarship",
+  "name_uz": "NTU Nanyang stipendiyasi",
+  "provider": "Nanyang Technological University",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/nanyang-scholarship",
+  "university": "Nanyang Technological University",
+  "attribute": "coverage",
+  "value_uz": "To'liq: subsidiyalangan o'qish to'lovi (Tuition Grant'dan keyin) to'liq + yashash va yotoqxona nafaqasi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/nanyang-scholarship",
+    "quote": "Full coverage of subsidised tuition fees (after Tuition Grant). Living allowance of S$6,500 per academic year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "NTU Nanyang Scholarship",
+  "name_uz": "NTU Nanyang stipendiyasi",
+  "provider": "Nanyang Technological University",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/nanyang-scholarship",
+  "university": "Nanyang Technological University",
+  "attribute": "amount",
+  "value_uz": "Yiliga 6 500 SGD yashash nafaqasi + 2 000 SGD gacha yotoqxona nafaqasi + 8 000 SGD gacha xorijiy dastur granti + 2 000 SGD kompyuter nafaqasi.",
+  "value": {
+   "value_text": "S$6,500/yr living + up to S$2,000/yr accommodation + up to S$8,000 travel + S$2,000 computer.",
+   "number_min": 6500,
+   "number_max": 8500,
+   "unit": "SGD/year",
+   "currency": "SGD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/nanyang-scholarship",
+    "quote": "Living allowance of S$6,500 per academic year. Accommodation allowance of up to S$2,000 per academic year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "NTU Nanyang Scholarship",
+  "name_uz": "NTU Nanyang stipendiyasi",
+  "provider": "Nanyang Technological University",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/nanyang-scholarship",
+  "university": "Nanyang Technological University",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat (kunduzgi).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/nanyang-scholarship",
+    "quote": "Successful awardees should read a full-time undergraduate degree programme.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "NTU Nanyang Scholarship",
+  "name_uz": "NTU Nanyang stipendiyasi",
+  "provider": "Nanyang Technological University",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/nanyang-scholarship",
+  "university": "Nanyang Technological University",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/nanyang-scholarship",
+    "quote": "The scholarship will cover the years of study at NTU.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "NTU Nanyang Scholarship",
+  "name_uz": "NTU Nanyang stipendiyasi",
+  "provider": "Nanyang Technological University",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/nanyang-scholarship",
+  "university": "Nanyang Technological University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – barcha millatlar uchun ochiq. Tuition Grant olgan xalqaro talabalar uchun 3 yillik Singapurda ishlash majburiyati amal qiladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/nanyang-scholarship",
+    "quote": "Open to all nationalities.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "NTU Nanyang Scholarship",
+  "name_uz": "NTU Nanyang stipendiyasi",
+  "provider": "Nanyang Technological University",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/nanyang-scholarship",
+  "university": "Nanyang Technological University",
+  "attribute": "deadline",
+  "value_uz": "Stipendiya arizasi qabul oynasi bilan bir vaqtda: xalqaro attestatlar uchun 2027-yil 19-martgacha (har yili mart).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-19",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships",
+    "quote": "Our scholarship application window follows the same timeline as the admissions application window",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/undergraduate/admissions",
+    "quote": "International qualifications Application window: 15 October to 19 March 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "NTU Nanyang Scholarship",
+  "name_uz": "NTU Nanyang stipendiyasi",
+  "provider": "Nanyang Technological University",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/nanyang-scholarship",
+  "university": "Nanyang Technological University",
+  "attribute": "selection_process",
+  "value_uz": "Avval qabul arizasi, keyin stipendiya arizasi (esse bilan); 12-sinf ekvivalent attestatlar uchun taklif berilgandan keyin 2 oy ichida saralash intervyusi.",
+  "value": {
+   "value_text": "Admission application, then scholarship form + essay; interview for shortlisted.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/nanyang-scholarship",
+    "quote": "Applicants are required to submit their application for admission before submitting their application for scholarship.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/nanyang-scholarship",
+    "quote": "Scholarship selection interviews will take place within 2 months from the date the NTU programme offer is released to successful students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "NTU College Scholarship",
+  "name_uz": "NTU kollej stipendiyasi",
+  "provider": "Nanyang Technological University",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/college-scholarship",
+  "university": "Nanyang Technological University",
+  "attribute": "provider",
+  "value_uz": "Nanyang texnologiya universiteti (NTU).",
+  "value": {
+   "value_text": "Nanyang Technological University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/college-scholarship",
+    "quote": "Open to all nationalities.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "NTU College Scholarship",
+  "name_uz": "NTU kollej stipendiyasi",
+  "provider": "Nanyang Technological University",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/college-scholarship",
+  "university": "Nanyang Technological University",
+  "attribute": "coverage",
+  "value_uz": "To'liq: subsidiyalangan o'qish to'lovi to'liq + yillik yashash nafaqasi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/college-scholarship",
+    "quote": "Full coverage of subsidised tuition fees (after Tuition Grant)​​. Living allowance of S$5,000 per academic year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "NTU College Scholarship",
+  "name_uz": "NTU kollej stipendiyasi",
+  "provider": "Nanyang Technological University",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/college-scholarship",
+  "university": "Nanyang Technological University",
+  "attribute": "amount",
+  "value_uz": "Yiliga 5 000 SGD yashash nafaqasi + bir martalik 4 000 SGD sayohat granti.",
+  "value": {
+   "value_text": "S$5,000/yr living + S$4,000 one-off travel grant.",
+   "number_min": 5000,
+   "number_max": null,
+   "unit": "SGD/year",
+   "currency": "SGD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/college-scholarship",
+    "quote": "Living allowance of S$5,000 per academic year. $4000 Travel Grant (one-off)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "NTU College Scholarship",
+  "name_uz": "NTU kollej stipendiyasi",
+  "provider": "Nanyang Technological University",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/college-scholarship",
+  "university": "Nanyang Technological University",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/college-scholarship",
+    "quote": "cholarship is awarded to outstanding freshmen pursuing full-time undergraduate programmes in NTU.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "NTU College Scholarship",
+  "name_uz": "NTU kollej stipendiyasi",
+  "provider": "Nanyang Technological University",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/college-scholarship",
+  "university": "Nanyang Technological University",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/college-scholarship",
+    "quote": "cholarship is awarded to outstanding freshmen pursuing full-time undergraduate programmes in NTU.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "NTU College Scholarship",
+  "name_uz": "NTU kollej stipendiyasi",
+  "provider": "Nanyang Technological University",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/college-scholarship",
+  "university": "Nanyang Technological University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – barcha millatlar uchun ochiq.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/college-scholarship",
+    "quote": "Open to all nationalities.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "NTU College Scholarship",
+  "name_uz": "NTU kollej stipendiyasi",
+  "provider": "Nanyang Technological University",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/college-scholarship",
+  "university": "Nanyang Technological University",
+  "attribute": "deadline",
+  "value_uz": "Qabul oynasi bilan bir vaqtda: 2027-yil 19-martgacha (har yili).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-19",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships",
+    "quote": "Our scholarship application window follows the same timeline as the admissions application window",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/undergraduate/admissions",
+    "quote": "International qualifications Application window: 15 October to 19 March 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "SMU Global Impact Scholarship",
+  "name_uz": "SMU Global Impact stipendiyasi",
+  "provider": "Singapore Management University",
+  "website": "https://admissions.smu.edu.sg/scholarships",
+  "university": "Singapore Management University",
+  "attribute": "provider",
+  "value_uz": "Singapur menejment universiteti (SMU).",
+  "value": {
+   "value_text": "Singapore Management University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.smu.edu.sg/sites/admissions.smu.edu.sg/files/brochures/2026/SMU%20Scholarships%20Brochure%202026.pdf",
+    "quote": "SMU GLOBAL IMPACT SCHOLARSHIP AWARD",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "SMU Global Impact Scholarship",
+  "name_uz": "SMU Global Impact stipendiyasi",
+  "provider": "Singapore Management University",
+  "website": "https://admissions.smu.edu.sg/scholarships",
+  "university": "Singapore Management University",
+  "attribute": "coverage",
+  "value_uz": "To'liq: Tuition Grant'dan keyingi o'qish to'lovidan ozod + yashash nafaqasi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.smu.edu.sg/sites/admissions.smu.edu.sg/files/brochures/2026/SMU%20Scholarships%20Brochure%202026.pdf",
+    "quote": "Tuition fee waiver (after MOE Tuition Grant Subsidy) BENEFITS S$5,000 annual living allowance",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "SMU Global Impact Scholarship",
+  "name_uz": "SMU Global Impact stipendiyasi",
+  "provider": "Singapore Management University",
+  "website": "https://admissions.smu.edu.sg/scholarships",
+  "university": "Singapore Management University",
+  "attribute": "amount",
+  "value_uz": "Yiliga 5 000 SGD yashash nafaqasi + 9 000 SGD moslashuvchan grant (yotoqxona/almashinuv); umumiy qiymat 130 800 SGD (huquq 135 600 SGD).",
+  "value": {
+   "value_text": "S$5,000/yr + S$9,000 flexibility grant; total S$130,800 (Law S$135,600).",
+   "number_min": 5000,
+   "number_max": 130800,
+   "unit": "SGD",
+   "currency": "SGD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.smu.edu.sg/sites/admissions.smu.edu.sg/files/brochures/2026/SMU%20Scholarships%20Brochure%202026.pdf",
+    "quote": "Total scholarship value: S$130,800 (non-Law) and S$135,600 (Law)*",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "SMU Global Impact Scholarship",
+  "name_uz": "SMU Global Impact stipendiyasi",
+  "provider": "Singapore Management University",
+  "website": "https://admissions.smu.edu.sg/scholarships",
+  "university": "Singapore Management University",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.smu.edu.sg/sites/admissions.smu.edu.sg/files/brochures/2026/International%20Leaflet%202026%20Web.pdf",
+    "quote": "There is only one freshman intake a year, starting in August.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "SMU Global Impact Scholarship",
+  "name_uz": "SMU Global Impact stipendiyasi",
+  "provider": "Singapore Management University",
+  "website": "https://admissions.smu.edu.sg/scholarships",
+  "university": "Singapore Management University",
+  "attribute": "eligible_fields",
+  "value_uz": "SMU'ning barcha bakalavr yo'nalishlari (biznes, IT, iqtisod, huquq, ijtimoiy fanlar).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "it",
+    "social_sciences",
+    "law"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.smu.edu.sg/sites/admissions.smu.edu.sg/files/brochures/2026/SMU%20Scholarships%20Brochure%202026.pdf",
+    "quote": "Total scholarship value: S$130,800 (non-Law) and S$135,600 (Law)*",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "SMU Global Impact Scholarship",
+  "name_uz": "SMU Global Impact stipendiyasi",
+  "provider": "Singapore Management University",
+  "website": "https://admissions.smu.edu.sg/scholarships",
+  "university": "Singapore Management University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – Singapur fuqarolari, PR va xalqaro talabalar uchun ochiq.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://admissions.smu.edu.sg/sites/admissions.smu.edu.sg/files/brochures/2026/SMU%20Scholarships%20Brochure%202026.pdf",
+    "quote": "Eligible applicants: Singapore Citizens, Singapore Permanent Residents, International Students S$9,000 Enhanced Flexibility Grant",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "SMU Global Impact Scholarship",
+  "name_uz": "SMU Global Impact stipendiyasi",
+  "provider": "Singapore Management University",
+  "website": "https://admissions.smu.edu.sg/scholarships",
+  "university": "Singapore Management University",
+  "attribute": "deadline",
+  "value_uz": "SMU qabul arizasi bilan: ariza noyabrda ochilib martda yopiladi (har yili).",
+  "value": {
+   "value_text": "With admission: November–March, yearly.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.smu.edu.sg/sites/admissions.smu.edu.sg/files/brochures/2026/International%20Leaflet%202026%20Web.pdf",
+    "quote": "Applications open in November and close in March of the following year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "NTU ASEAN Undergraduate Scholarship",
+  "name_uz": "NTU ASEAN bakalavriat stipendiyasi",
+  "provider": "Nanyang Technological University",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/asean-undergraduate-scholarship",
+  "university": "Nanyang Technological University",
+  "attribute": "provider",
+  "value_uz": "Nanyang texnologiya universiteti (NTU).",
+  "value": {
+   "value_text": "Nanyang Technological University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/asean-undergraduate-scholarship",
+    "quote": "The ASEAN Undergraduate Scholarship is offered by the Nanyang Technological University (NTU)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "NTU ASEAN Undergraduate Scholarship",
+  "name_uz": "NTU ASEAN bakalavriat stipendiyasi",
+  "provider": "Nanyang Technological University",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/asean-undergraduate-scholarship",
+  "university": "Nanyang Technological University",
+  "attribute": "coverage",
+  "value_uz": "To'liq: subsidiyalangan o'qish to'lovi + yashash va yotoqxona nafaqasi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www3.ntu.edu.sg/oad2/pdfs/TnC_ASEAN.pdf",
+    "quote": "Subsidised tuition fees (after Tuition Grant) ii. Living allowance of S$5,800.00 per academic year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "NTU ASEAN Undergraduate Scholarship",
+  "name_uz": "NTU ASEAN bakalavriat stipendiyasi",
+  "provider": "Nanyang Technological University",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/asean-undergraduate-scholarship",
+  "university": "Nanyang Technological University",
+  "attribute": "amount",
+  "value_uz": "Yiliga 5 800 SGD yashash + 3 000 SGD yotoqxona nafaqasi + 1 750 SGD kompyuter.",
+  "value": {
+   "value_text": "S$5,800/yr living + S$3,000/yr accommodation.",
+   "number_min": 5800,
+   "number_max": 8800,
+   "unit": "SGD/year",
+   "currency": "SGD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/asean-undergraduate-scholarship",
+    "quote": "Living allowance of S$5,800 per academic year. Accommodation allowance of S$3,000 per academic year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "NTU ASEAN Undergraduate Scholarship",
+  "name_uz": "NTU ASEAN bakalavriat stipendiyasi",
+  "provider": "Nanyang Technological University",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/asean-undergraduate-scholarship",
+  "university": "Nanyang Technological University",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/asean-undergraduate-scholarship",
+    "quote": "Full coverage of subsidised tuition fees (after Tuition Grant​).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SG",
+  "recurring": true,
+  "name": "NTU ASEAN Undergraduate Scholarship",
+  "name_uz": "NTU ASEAN bakalavriat stipendiyasi",
+  "provider": "Nanyang Technological University",
+  "website": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/asean-undergraduate-scholarship",
+  "university": "Nanyang Technological University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Yo'q – faqat ASEAN davlatlari (Singapurdan tashqari) fuqarolari yoki PR uchun. O'zbekiston ASEAN a'zosi emas, shuning uchun o'zbek abituriyentlar bu stipendiyaga (NUS, NTU, SUTD ASEAN stipendiyalariga ham) da'vogar bo'la olmaydi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": false
+  },
+  "sources": [
+   {
+    "url": "https://www3.ntu.edu.sg/oad2/pdfs/TnC_ASEAN.pdf",
+    "quote": "Scholarship recipients must be citizens or permanent residents from the Association of South East Asian Nations (ASEAN), except Singapore.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/asean-undergraduate-scholarship",
+    "quote": "for citizens or permanent residents from the Association of South East Asian Nations (ASEAN), except Singapore.",
+    "language": "en"
+   }
+  ]
+ }
+]

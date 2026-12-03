@@ -1,0 +1,367 @@
+[
+ {
+  "entity": "country",
+  "iso2": "IE",
+  "attribute": "student_work_hours",
+  "value_uz": "Stamp 2 talabalari ish ruxsatnomasisiz o'qish davrida haftasiga 20 soat, ta'til davrida (odatda iyun–sentyabr va 15-dekabr – 15-yanvar) haftasiga 40 soatgacha ishlashi mumkin. O'z-o'zini band qilish (self-employed) mumkin emas.",
+  "value": {
+   "value_text": "Stamp 2: 20 h/week in term, 40 h/week in vacation.",
+   "number_min": 20,
+   "number_max": 40,
+   "unit": "hours/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/frequently-asked-questions-for-students/",
+    "quote": "The non-EEA national student is registered on Stamp 2 student conditions and has concession to work 20 hours per week (without an employment permit) during term-time and 40 hours per week during vacation time.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/frequently-asked-questions-for-students/",
+    "quote": "Yes, you can work up to 20 hours per week during term time.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IE",
+  "attribute": "part_time_wage",
+  "value_uz": "Irlandiya milliy minimal ish haqi: 2026-yil 1-yanvardan soatiga 14,15 EUR (20 yosh va undan katta); keyingi oshirishda 14,94 EUR.",
+  "value": {
+   "value_text": "National minimum wage EUR 14.15/hour since 1 Jan 2026 (to rise to EUR 14.94).",
+   "number_min": 14.15,
+   "number_max": 14.94,
+   "unit": "EUR/hour",
+   "currency": "EUR",
+   "date": "2026-01-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/pay-and-employment/minimum-wage/",
+    "quote": "Since 1 January 2026, the national minimum wage is €14.15 per hour.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IE",
+  "attribute": "post_study_work_visa",
+  "value_uz": "Third Level Graduate Programme (Stamp 1G): Irlandiyada 8-darajali (bakalavr honours) diplom egalari — 12 oy; 9-daraja (magistr) va undan yuqori — 24 oy (2×12 oy). Bu davrda haftasiga 40 soat ish ruxsatnomasisiz ishlash va Employment Permit asosidagi ish qidirish mumkin. Talabalik yo'lida jami 7 yil (8-daraja) / 8 yil (9-daraja) chegarasi bor.",
+  "value": {
+   "value_text": "Stamp 1G: 12 months (level 8), 24 months (level 9+), full-time work allowed.",
+   "number_min": 12,
+   "number_max": 24,
+   "unit": "months",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/frequently-asked-questions-for-students/",
+    "quote": "The Third Level Graduate Programme allows graduates with a level eight (8) qualification (awarded in Ireland) to get a 12-month extension to their residence permission on Stamp 1G",
+    "language": "en"
+   },
+   {
+    "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/frequently-asked-questions-for-students/",
+    "quote": "Graduates with qualifications at level nine (9) or above may get a 24-month extension (two blocks of 12-months) to their permission",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IE",
+  "attribute": "residence_path",
+  "value_uz": "Talabalik (Stamp 2) yillari fuqarolik uchun 'reckonable residence' hisoblanmaydi. Yo'l: o'qish → Stamp 1G → ish ruxsatnomasi (Critical Skills / General Employment Permit, Stamp 1) → Stamp 4 → naturalizatsiya: oxirgi 9 yildan 5 yil hisoblanadigan yashash (arizadan oldin 1 yil uzluksiz).",
+  "value": {
+   "value_text": "Student years not reckonable; naturalisation needs 5 years reckonable residence out of last 9 (employment permit, Stamp 4).",
+   "number_min": 5,
+   "number_max": 5,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.citizensinformation.ie/en/moving-country/irish-citizenship/becoming-an-irish-citizen-through-naturalisation/",
+    "quote": "Altogether you must have 5 years reckonable residence out of the last 9 years.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.citizensinformation.ie/en/moving-country/irish-citizenship/becoming-an-irish-citizen-through-naturalisation/",
+    "quote": "Time spent in Ireland on an employment permit (usually with a Stamp 1 Irish Residence Permit) Time spent on a Stamp 4",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IE",
+  "attribute": "rent_monthly",
+  "value_uz": "Dublinda turar joy oyiga 830–2 250 EUR (median 1 200 EUR; UCD, 2026-aprel). Garov: UCD yotoqxonasi 750 EUR yoki xususiyda 1 oylik ijara. Boshqa shaharlarda (Galway, Cork, Limerick) arzonroq.",
+  "value": {
+   "value_text": "Dublin accommodation EUR 830-2,250/month (median EUR 1,200).",
+   "number_min": 830,
+   "number_max": 2250,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/livingcosts",
+    "quote": "Accommodation €830 €1200 €2250",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IE",
+  "attribute": "food_monthly",
+  "value_uz": "Oziq-ovqat: oyiga 350–670 EUR (median 490 EUR, UCD); TCD: yiliga 3 000–5 000 EUR.",
+  "value": {
+   "value_text": "Food EUR 350-670/month (UCD); EUR 3,000-5,000/year (TCD).",
+   "number_min": 350,
+   "number_max": 670,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/livingcosts",
+    "quote": "Food €350 €490 €670",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tcd.ie/study/international/welcome/cost-of-living/",
+    "quote": "Meals €3,000 – €5,000 Groceries and occasional eating out.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IE",
+  "attribute": "transport_monthly",
+  "value_uz": "Dublinda Leap Card bilan mahalliy transport oyiga 60–120 EUR (median 75 EUR); TCD: yiliga ~1 000 EUR.",
+  "value": {
+   "value_text": "EUR 60-120/month (Leap Card).",
+   "number_min": 60,
+   "number_max": 120,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/livingcosts",
+    "quote": "Local Travel (Leap Card) €60 €75 €120",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tcd.ie/study/international/welcome/cost-of-living/",
+    "quote": "Commuting €1,000 Public transport in and around Dublin.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IE",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Immigratsiya talabi: 8 oydan uzun kurslar uchun kelish vaqtida kamida 10 000 EUR ga bevosita kirish (keyingi har yil uchun ham 10 000 EUR + o'qish to'lovi); 8 oygacha — oyiga 833 EUR. Real xarajat Dublinda oyiga 1 735–4 035 EUR (median 2 445 EUR).",
+  "value": {
+   "value_text": "Proof of funds EUR 10,000/year (~EUR 833/month); Dublin real cost EUR 1,735-4,035/month.",
+   "number_min": 833,
+   "number_max": 2445,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/information-on-student-finances/",
+    "quote": "€10,000 for courses resulting in residence of greater than 8 months €833 per month or €6,665 (in total) for courses resulting in residence of 8 months or less.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/livingcosts",
+    "quote": "Total (last updated April 2026) €1,735 €2,445 €4,035",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tcd.ie/study/international/welcome/cost-of-living/",
+    "quote": "Student type Estimated annual living costs (€) Notes Undergraduate €19,937 – €29,050",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IE",
+  "attribute": "tuition_range",
+  "value_uz": "EI dan tashqari talabalar: bakalavr odatda yiliga ~16 900–29 570 EUR (TCD 22 580–29 570, UCD 22 600–29 500, Galway 19 390–28 340, UCC 18 500–27 000, DCU 16 900–17 900); tibbiyot 50 000–65 000 EUR. Magistratura ~15 800–29 500 EUR.",
+  "value": {
+   "value_text": "Non-EU UG ~EUR 16,900-29,570; medicine EUR 50,000-65,000; master ~EUR 15,800-29,500.",
+   "number_min": 16900,
+   "number_max": 29570,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hotcoursesabroad.com/study-in-ireland/student-finances/tuition-fees-in-ireland/",
+    "quote": "Trinity College Dublin 22,580 – 29,570 University College Dublin 22,600 – 29,500 University of Galway 19,390 – 28,340 University College Cork 18,500 – 27,000 Dublin City University 16,900 – 17,900",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IE",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'zbekiston fuqarolari Irlandiyaga viza talab qiladi (D Study visa). Talablar: akkreditatsiyalangan to'liq kunlik kursga qabul xati, to'lov to'langanligi, 10 000 EUR ga bevosita kirish isboti (vizada tekshiriladi), xususiy tibbiy sug'urta, ingliz tili. Arizalar AVATS orqali onlayn, hujjatlar Moskvadagi Irlandiya elchixonasi viza bo'limiga (VFS orqali) topshiriladi. Kelgach immigratsiya idorasida ro'yxatdan o'tish (IRP, 300 EUR).",
+  "value": {
+   "value_text": "Visa required; online AVATS + Embassy in Moscow (VFS); EUR 10,000 funds; private medical insurance; IRP EUR 300.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/information-on-student-finances/",
+    "quote": "For all academic courses due to begin after 1 July 2023, you must show evidence that you have immediate access to at least €10,000 .",
+    "language": "en"
+   },
+   {
+    "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/frequently-asked-questions-for-students/",
+    "quote": "Yes, the registration fee is €300.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/frequently-asked-questions-for-students/",
+    "quote": "Yes all non-EEA students coming to Ireland need to have private medical insurance.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IE",
+  "attribute": "hidden_costs",
+  "value_uz": "Majburiy qo'shimcha xarajatlar: IRP (Irish Residence Permit) 300 EUR/yil; xususiy tibbiy sug'urta ~690 EUR/yil gacha; ijara garovi (UCD 750 EUR yoki 1 oylik ijara); ariza to'lovi (TCD 55 EUR); viza yig'imi; noutbuk va kitoblar.",
+  "value": {
+   "value_text": "IRP EUR 300; health insurance up to EUR 690; rent deposit; application fee EUR 55 (TCD).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "IRP EUR 300/year",
+    "Private medical insurance ~EUR 690/year",
+    "Rent deposit (EUR 750 UCD or 1 month)",
+    "Application fee (e.g. EUR 55 TCD)",
+    "Visa fee"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/livingcosts",
+    "quote": "Irish Residence Permit (Non-EU/EEA/UK/Swiss)* €300 Health Insurance €690",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tcd.ie/study/international/welcome/cost-of-living/",
+    "quote": "There is also an online application fee of €55 per course .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IE",
+  "attribute": "healthcare_students",
+  "value_uz": "Barcha EEA dan tashqari talabalar xususiy tibbiy sug'urtaga ega bo'lishi shart; IRP ro'yxatida isbot so'raladi. Narxi kurs muddatiga qarab yiliga ~690 EUR gacha.",
+  "value": {
+   "value_text": "Private medical insurance mandatory for non-EEA students.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/frequently-asked-questions-for-students/",
+    "quote": "Yes all non-EEA students coming to Ireland need to have private medical insurance. When you register your permission you will be asked to show proof of medical insurance.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/livingcosts",
+    "quote": "This can cost range, up to €690 per year depending on the duration of your course.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IE",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Asosiy sabablar: 10 000 EUR ga bevosita kirish isbotlanmagani (kredit karta qabul qilinmaydi; omonat hisobi uchun bank xati kerak), tibbiy sug'urta yo'qligi, kurs/qabul hujjatlari to'liq emasligi, ingliz tili kursida davomat/imtihon talabiga rioya qilmaslik (uzaytirish rad etiladi).",
+  "value": {
+   "value_text": "Insufficient accessible funds; no insurance; attendance failures.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Insufficient/inaccessible funds (EUR 10,000)",
+    "No private medical insurance",
+    "Incomplete course/admission documents",
+    "Poor attendance (English language students)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/frequently-asked-questions-for-students/",
+    "quote": "If an English language student does not achieve this attendance level or sit the exam they may be refused further immigration permission.",
+    "language": "en"
+   }
+  ]
+ }
+]

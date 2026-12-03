@@ -1,0 +1,694 @@
+[
+ {
+  "entity": "country",
+  "iso2": "MY",
+  "attribute": "safety",
+  "value_uz": "Malayziya umuman xavfsiz: Kanada hukumati 'oddiy ehtiyot choralari' darajasini beradi (2026). Zo'ravon jinoyat chet elliklarga nisbatan kam, lekin sumka tortib olish (mototsikldagi o'g'rilar), cho'ntakkesarlik va karta firibgarligi keng tarqalgan; Sharqiy Sabah qirg'oq hududlarida o'g'irlash xavfi bor.",
+  "value": {
+   "value_text": "Generally safe: Canada advises 'take normal security precautions' (2026). Violent crime against foreigners uncommon; bag-snatching by motorcyclists, pickpocketing and card fraud common in cities; kidnap threat in coastal eastern Sabah; terrorism cannot be ruled out.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://travel.gc.ca/destinations/malaysia",
+    "quote": "Violent crime against foreigners is not common. Petty crime, however, such as pickpocketing, purse snatching, and snatch-and-grab incidents is prevalent, especially in tourist areas and at the airport.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/malaysia/safety-and-security",
+    "quote": "Bag-snatching is common, particularly in major cities. Thieves on motorbikes can target tourists.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/malaysia/safety-and-security",
+    "quote": "In Malaysia, there is a threat to foreigners of kidnapping in coastal areas of eastern Sabah from terrorist groups.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "MY",
+  "attribute": "student_work_hours",
+  "value_uz": "Faqat semestr ta'tillarida yoki 7 kundan uzun bayramlarda haftasiga 20 soatgacha; o'quv davrida ishlash mumkin emas. Faqat ruxsat etilgan joylar: restoran, yoqilg'i shoxobchasi, minimarket, mehmonxona, universitet hududi. Immigratsiya departamentidan oldindan ruxsat (universitet orqali) kerak; kassir bo'lib ishlash taqiqlangan.",
+  "value": {
+   "value_text": "Max 20 hours/week, only during semester breaks or holidays of more than 7 days; no term-time work. Only approved sectors (restaurants, petrol kiosks, mini markets, hotels, campus). Prior Immigration approval via the institution required.",
+   "number_min": 20,
+   "number_max": 20,
+   "unit": "h/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://educationmalaysia.gov.my/Get-In-Touch/FAQ",
+    "quote": "All international students studying at public or private higher education institutions are allowed to work part-time for a maximum of 20 hours per week ONLY during semester breaks or holidays of more than 7 days at restaurants, petrol kiosks, mini markets and hotels as long as their student passes remain valid. Please note that prior approval from the Department of Immigration is required.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.imi.gov.my/index.php/en/main-services/pass/long-term-social-visit-pass/student-pass/",
+    "quote": "Student Pass holders are allowed to work part-time during their study period, limited to 20 hours per week, only at approved locations",
+    "language": "en"
+   },
+   {
+    "url": "https://nottingham.edu.my/International/LifeinMalaysia/Working/index.aspx",
+    "quote": "For a maximum of 20 hours per week, International students are allowed to work on a part-time basis during semester breaks only.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-malaysia/work-and-career/",
+    "quote": "A maximum of 20 hours per week Only during semester breaks or holidays longer than seven days — not during term time",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "MY",
+  "attribute": "part_time_wage",
+  "value_uz": "Eng kam ish haqi (Minimum Wages Order 2024): oyiga RM1,700 yoki soatiga RM8.72; 2025-yil 1-avgustdan barcha ish beruvchilarga, shu jumladan chet el fuqarolariga ham amal qiladi. Talabalar odatda shu stavka atrofida (restoran, mehmonxona, minimarket) ishlaydi.",
+  "value": {
+   "value_text": "Statutory minimum wage RM1,700/month = RM8.72/hour (Minimum Wages Order 2024, all employers from 1 Aug 2025, incl. non-citizens). Student jobs (restaurants, hotels, mini markets) typically pay around this rate.",
+   "number_min": 8.72,
+   "number_max": 8.72,
+   "unit": "per hour",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.skrine.com/insights/alerts/july-2025/minimum-wage-throughout-malaysia-aligned-from-1-au",
+    "quote": "Minimum Wages Rate Monthly Daily Hourly RM1,700 Number of working days in a week RM8.72",
+    "language": "en"
+   },
+   {
+    "url": "https://newswav.com/article/malaysia-s-minimum-wages-order-2024-what-employers-and-employees-need-to-kn-A2507_TYZyzq",
+    "quote": "Daily (4-day week) RM 98.08 Hourly RM 8.72",
+    "language": "en"
+   },
+   {
+    "url": "https://www.malaysiakini.com/news/749765",
+    "quote": "must comply with the RM1,700 monthly minimum wage order. “This includes non-citizen employees and contract apprentices, but does not apply to domestic workers,”",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "MY",
+  "attribute": "post_study_work_visa",
+  "value_uz": "Graduate Pass (Long-Term Social Visit Pass for Graduates): bakalavr va undan yuqori darajani Malayziyada tamomlaganlar uchun 12 oy, to'lov RM600; ish qidirish va ruxsat etilgan sohalarda yarim stavka ishlash mumkin, uzaytirilmaydi. MUHIM: faqat 32 davlat fuqarolariga ochiq — O'zbekiston ro'yxatda YO'Q. Shuning uchun o'zbek bitiruvchilari uchun yagona yo'l — ish beruvchi homiyligidagi Employment Pass.",
+  "value": {
+   "value_text": "Graduate Pass (Long-Term Social Visit Pass for Graduates): 12 months, RM600, bachelor+ graduates of Malaysian HEIs, allows job search and part-time work in permitted sectors, not extendable. Open only to 32 nationalities — Uzbekistan is NOT eligible; Uzbek graduates need an employer-sponsored Employment Pass.",
+   "number_min": 12,
+   "number_max": 12,
+   "unit": "months",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.imi.gov.my/index.php/en/contact-us/frequently-ask-question/faq-graduate-social-visit-pass/",
+    "quote": "It is open to citizens of 32 countries:",
+    "language": "en"
+   },
+   {
+    "url": "https://www.imi.gov.my/index.php/en/contact-us/frequently-ask-question/faq-graduate-social-visit-pass/",
+    "quote": "The fee is RM600 for the applicant and RM600 for each dependent, plus the Multiple Entry Visa (MEV) rate, which varies by country.",
+    "language": "en"
+   },
+   {
+    "url": "https://educationmalaysia.gov.my/Get-In-Touch/FAQ",
+    "quote": "The Graduate Pass is a Long-Term Visit Pass that allows international students to stay in Malaysia for up to one (1) year after graduation.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-malaysia/work-and-career/",
+    "quote": "Malaysia has no broad post-study work visa — there is no equivalent of the UK Graduate Route or Australia's post-study work stream that lets you stay on for a year or two to job-hunt freely.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "MY",
+  "attribute": "residence_path",
+  "value_uz": "Talabalikdan to'g'ridan-to'g'ri doimiy yashashga yo'l yo'q (Graduate Pass egalari Residence Pass/Entry Permit so'ray olmaydi). Yo'l: ish beruvchi homiyligida Employment Pass (2026-yil 1-iyundan minimal maosh RM5,000+) → kamida 3 yil ketma-ket EP, oyiga RM15,000 asosiy maosh, 5 yil tajriba → Residence Pass-Talent (10 yil, ish beruvchidan mustaqil). Doimiy yashash (Entry Permit) asosan Malayziya fuqarosining oila a'zolari va 'to'liq chet el fuqarosi' toifalariga beriladi va juda qiyin.",
+  "value": {
+   "value_text": "No direct student-to-PR route (Graduate Pass holders cannot apply for Residence Pass/Entry Permit). Path: employer-sponsored Employment Pass → after ≥3 consecutive years on EP with RM15,000/month basic salary → Residence Pass-Talent (10 years, employer-independent). Permanent residence (Entry Permit) is discretionary and mainly for family of citizens; very hard.",
+   "number_min": 3,
+   "number_max": null,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.imi.gov.my/index.php/en/contact-us/frequently-ask-question/faq-graduate-social-visit-pass/",
+    "quote": "Are pass holders eligible to apply for a Resident Pass/Entry Permit? No",
+    "language": "en"
+   },
+   {
+    "url": "https://emerhub.com/malaysia/visas/long-term/residence-pass-talent-rpt-malaysia/",
+    "quote": "It is for people already working in Malaysia on an Employment Pass, with at least three years behind them, who want to put down longer roots.",
+    "language": "en"
+   },
+   {
+    "url": "https://emerhub.com/malaysia/visas/long-term/residence-pass-talent-rpt-malaysia/",
+    "quote": "Basic salary of RM15,000 a month RM180,000 a year.",
+    "language": "en"
+   },
+   {
+    "url": "https://malaysia.ahk.de/en/why-malaysia/immigration/residency-permits",
+    "quote": "A Residence Pass-Talent (short RP-T) is a work and residence permit with a Multiple-Entry Visa which is employer-independent for highly qualified expatriates to continue residing and working in Malaysia for up to ten (10) years.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.imi.gov.my/?p=4716",
+    "quote": "CATEGORIES OF PERMANENT RESIDENCE APPLICATIONS: Wife of a Malaysian Citizen; Husband of a Malaysian Citizen; Child (under 18 years old) of a Malaysian Citizen; and Fully Foreign National.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "MY",
+  "attribute": "rent_monthly",
+  "value_uz": "Universitet yotoqxonasi oyiga taxminan RM200–700; ijaraga bo'lingan xona RM450–1,400; Kuala-Lumpurda xona RM800–1,500 (2025/2026).",
+  "value": {
+   "value_text": "On-campus housing approx. RM200–700/month; shared private accommodation RM450–1,400/month; KL room RM800–1,500 (2025/26 estimates).",
+   "number_min": 200,
+   "number_max": 1400,
+   "unit": "per month",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.idp.com/blog/complete-guide-cost-of-studying-and-living-in-malaysia",
+    "quote": "On-campus housing RM 200– 700 50–180 Shared accommodation RM 450-1400 110-360",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-malaysia/costs-and-funding/",
+    "quote": "Room in shared flat / student housing 800-1,500",
+    "language": "en"
+   },
+   {
+    "url": "https://studymalaysia.com/international/why-study-in-malaysia/a-university-students-cost-of-living-in-malaysia",
+    "quote": "You should estimate about RM300 (US$75) to RM600 (US$150) for your accommodation per month.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.nottingham.edu.my/International/LifeinMalaysia/Finance",
+    "quote": "Off-campus accommodation RM300 - RM900 per month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "MY",
+  "attribute": "food_monthly",
+  "value_uz": "Oziq-ovqat oyiga taxminan RM400–900 (uyda pishirish va arzon mahalliy ovqatlanish aralash bo'lsa RM400–800).",
+  "value": {
+   "value_text": "Food approx. RM400–900/month (RM400–800 with mix of cooking and local eateries).",
+   "number_min": 400,
+   "number_max": 900,
+   "unit": "per month",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.idp.com/blog/complete-guide-cost-of-studying-and-living-in-malaysia",
+    "quote": "This balance helps keep monthly food expenses within RM 400–800 (USD 100-200)",
+    "language": "en"
+   },
+   {
+    "url": "https://studymalaysia.com/education/international-students/cost-of-studying-and-living-in-malaysia",
+    "quote": "Food RM600–RM900",
+    "language": "en"
+   },
+   {
+    "url": "https://www.nottingham.edu.my/International/LifeinMalaysia/Finance",
+    "quote": "Food RM500 - RM700 per month",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unitar.my/guides/living-costs-and-budgeting-tips-for-international-students-in-malaysia/",
+    "quote": "Food and Dining 500–750",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "MY",
+  "attribute": "transport_monthly",
+  "value_uz": "Jamoat transporti oylik abonementi taxminan RM50–150 (Kuala-Lumpurda Grab bilan birga RM100–200).",
+  "value": {
+   "value_text": "Public transport monthly pass approx. RM50–150 (KL incl. ride-hailing RM100–200).",
+   "number_min": 50,
+   "number_max": 150,
+   "unit": "per month",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.idp.com/blog/complete-guide-cost-of-studying-and-living-in-malaysia",
+    "quote": "Public transport pass RM 50-150",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unitar.my/guides/living-costs-and-budgeting-tips-for-international-students-in-malaysia/",
+    "quote": "Public Transport: Monthly passes cost approximately RM100–RM150 (USD 22–33) .",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-malaysia/costs-and-funding/",
+    "quote": "Transport (MRT/LRT, Grab) 100-200",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "MY",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Talaba uchun oylik umumiy xarajat taxminan RM1,500–2,500 (Kuala-Lumpurda yuqoriroq; Penang/Johor RM1,200–2,000). Talaba vizasi uchun rasmiy belgilangan minimal summa yo'q.",
+  "value": {
+   "value_text": "Total living cost approx. RM1,500–2,500/month (KL upper end; Penang/Johor RM1,200–2,000).",
+   "number_min": 1500,
+   "number_max": 2500,
+   "unit": "per month",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studymalaysia.com/education/international-students/cost-of-studying-and-living-in-malaysia",
+    "quote": "On average, an international student should budget RM1,500–RM2,500",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unitar.my/guides/living-costs-and-budgeting-tips-for-international-students-in-malaysia/",
+    "quote": "The average monthly cost of living for an international student in Malaysia ranges between RM1,500–RM2,500 (USD 320–530)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-malaysia/costs-and-funding/",
+    "quote": "Personal, social, leisure 400-600 Total ~1,500-2,500",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "MY",
+  "attribute": "tuition_range",
+  "value_uz": "Yillik o'qish narxi (xalqaro talabalar): davlat universitetlari bakalavr RM10,000–30,000 (tibbiyot RM40,000+), xususiy universitetlar RM30,000–60,000, xorijiy filial kampuslar RM40,000–90,000; magistratura odatda RM30,000–75,000 (2025/2026).",
+  "value": {
+   "value_text": "Annual tuition: public universities RM10,000–30,000 (medicine RM40,000+); private RM30,000–60,000; foreign branch campuses RM40,000–90,000; master's approx. RM30,000–75,000/year.",
+   "number_min": 10000,
+   "number_max": 90000,
+   "unit": "per year",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-malaysia/costs-and-funding/",
+    "quote": "Budget your studies in Malaysia — public tuition of RM 10,000-30,000, private and branch-campus fees of RM 30,000-90,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.idp.com/blog/complete-guide-cost-of-studying-and-living-in-malaysia",
+    "quote": "Bachelor’s 25,000 – 55,000 6,300 – 14,000 Master’s 30,000 – 75,000 7,600 – 19,000",
+    "language": "en"
+   },
+   {
+    "url": "https://studymalaysia.com/education/international-students/cost-of-studying-and-living-in-malaysia",
+    "quote": "Master of Business Administration (MBA) 1–1.5 years RM30,000–RM50,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "MY",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "Student Pass: universitetdan taklif xati olingach EMGS portali (yoki universitet STARS tizimi) orqali onlayn ariza; hujjatlar: oq fonli foto, pasport (kamida 18 oy amal qilishi), taklif xati, sog'liq deklaratsiyasi, diplom va transkriptlar. EMGS akademik tekshiruvdan so'ng Immigratsiya eVAL beradi (mijoz xartiyasi — 14 ish kuni, eVAL 6 oy amal qiladi). O'zbekiston fuqarolari SEV ro'yxatida — kirishdan oldin malaysiavisa.imi.gov.my orqali Single Entry Visa olish shart. Kelgach 7 kun ichida tibbiy ko'rik, 12 oylik sug'urta; Student Pass yig'imi RM60. UM misolida O'zbekiston uchun 1 yillik umumiy viza to'lovi RM5,451.",
+  "value": {
+   "value_text": "Student Pass via EMGS (online/STARS) after offer letter; docs: photo, passport ≥18 months validity, offer letter, health declaration, academic certificates. EMGS screening → eVAL (14 working days charter, valid 6 months). Uzbekistan is on the SEV list: Single Entry Visa via malaysiavisa.imi.gov.my before travel. Post-arrival medical within 7 days, 12-month insurance, Student Pass fee RM60. Example: UM total processing fee for Uzbekistan RM5,451 (1-year).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://visa.educationmalaysia.gov.my/guidelines/sev-required-countries",
+    "quote": "Ukraine United Arab Emirates Uruguay Uzbekistan Vatican City",
+    "language": "en"
+   },
+   {
+    "url": "https://educationmalaysia.gov.my/Get-In-Touch/FAQ",
+    "quote": "The client charter is 14 working days for a complete application.",
+    "language": "en"
+   },
+   {
+    "url": "https://educationmalaysia.gov.my/Get-In-Touch/FAQ",
+    "quote": "The following documents are required for submission: i. Passport-sized photograph ii. Passport biodata page iii. Offer Letter iv. Health Declaration Form v. Academic certificates and transcripts",
+    "language": "en"
+   },
+   {
+    "url": "https://www.imi.gov.my/index.php/en/main-services/pass/long-term-social-visit-pass/student-pass/",
+    "quote": "Upon arrival in Malaysia, students must undergo a Post-Arrival Medical Examination within 7 days.",
+    "language": "en"
+   },
+   {
+    "url": "https://study.um.edu.my/doc/VISA SERVICES/International Student Processing Fees by Country - Updated 10 July 2026 2026.pdf",
+    "quote": "Uzbekistan 20.00 5451.00 N/A 6151.00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "MY",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Asosiy rad sabablari: to'liq bo'lmagan yoki sifatsiz hujjatlar; moliyaviy imkoniyatni yetarli isbotlamaslik; soxta/o'zgartirilgan hujjatlar; turistik viza bilan kirib, Student Passga o'tishga urinish; kelgandan keyingi tibbiy ko'rikdan o'tolmaslik; uzaytirishda CGPA 2.0 dan past yoki davomat 80% dan kam bo'lishi.",
+  "value": {
+   "value_text": "Incomplete/low-quality documents; insufficient proof of funds; fraudulent documents; entering on tourist/social visit pass; failing post-arrival medical screening; for renewals CGPA below 2.0 or attendance below 80%.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Incomplete or low-quality documents",
+    "Insufficient proof of funds",
+    "Fraudulent or altered documents",
+    "Entering Malaysia on a tourist/social visit pass instead of eVAL",
+    "Failed post-arrival medical screening",
+    "Renewal: CGPA < 2.0 or attendance < 80%"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni2study.com/articles/emgs-student-visa-application-malaysia",
+    "quote": "The most common reason for rejection is submitting incomplete or low-quality documents.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni2study.com/articles/emgs-student-visa-application-malaysia",
+    "quote": "Insufficient funds or inability to provide credible proof results in rejection.",
+    "language": "en"
+   },
+   {
+    "url": "https://study.um.edu.my/doc/VISA SERVICES/Frequently Asked Questions - eVAL.pdf",
+    "quote": "being rejected by the Immigration Department of Malaysia.",
+    "language": "en"
+   },
+   {
+    "url": "https://visa.educationmalaysia.gov.my/guidelines/required-documents",
+    "quote": "Note: You must achieve a CGPA of at least 2.0 in order to renew your student pass. Your overall attendance must also be at least 80% in order to renew your student pass.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "MY",
+  "attribute": "language_requirements",
+  "value_uz": "Ta'lim ingliz tilida. Xalqaro talabalar uchun Oliy ta'lim vazirligi qoidasiga ko'ra bakalavr uchun odatda IELTS 5.0 (yoki MUET 3.5, TOEFL iBT 40, PTE 47); diplom/foundation uchun IELTS 4.0–4.5. Talab bajarilmasa shartli viza bilan kelib, 12 oy ichida ingliz tili kursini o'tash mumkin. Ingliz tilida ta'lim olganlar ozod qilinishi mumkin.",
+  "value": {
+   "value_text": "Instruction mostly in English. Typical minimum for bachelor: IELTS 5.0 (MUET Band 3.5 / TOEFL iBT 40 / PTE 47); foundation/diploma IELTS 4.0–4.5. Students below the requirement may enter conditionally and must reach it within 12 months via an English programme.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ic.umt.edu.my/wp-content/uploads/2026/02/English-Requirement-Undergraduate.pdf",
+    "quote": "All international students must meet at least one of the following requirements:-",
+    "language": "en"
+   },
+   {
+    "url": "https://apu.edu.my/english-requirements",
+    "quote": "Students who are unable to obtain the required level of English Competency during the maximum 12 months’ period, will not be allowed to pursue their studies in the main programme and will have to return to their home country.",
+    "language": "en"
+   },
+   {
+    "url": "https://apu.edu.my/english-requirements",
+    "quote": "Requirements IELTS : 5.0 TOEFL IBT : 40 Pearson (PTE) : 47",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mmu.edu.my/wp-content/uploads/2026/08/English-Requirement-for-International-Students.pdf",
+    "quote": "All international students are required to meet academic entry requirements as well as a standard of English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "MY",
+  "attribute": "hidden_costs",
+  "value_uz": "Majburiy qo'shimcha xarajatlar: EMGS ishlov berish yig'imi RM1,600 (6–12 oy, +8% soliq), eVAL RM150, i-Kad RM50, tibbiy ko'rik RM250, tibbiy sug'urta yiliga RM468–978, Student Pass stikeri RM60, ko'p martalik viza ~RM20, shaxsiy kafolat puli (personal bond) universitet orqali; UM misolida O'zbekiston uchun jami RM5,451 (1 yil).",
+  "value": {
+   "value_text": "EMGS processing RM1,600 (+8% SST), eVAL RM150, iKad RM50, medical screening RM250, insurance RM468–978/year, Student Pass sticker RM60, MEV ~RM20, personal bond deposit via institution; UM total for Uzbek applicants RM5,451 (1-year).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "EMGS new student processing fee RM1,600 (+8% service tax)",
+    "eVAL fee RM150",
+    "iKad RM50",
+    "Medical screening RM250",
+    "Medical insurance RM468–978/year",
+    "Student Pass sticker RM60",
+    "Multiple Entry Visa ~RM20",
+    "Personal bond deposit (refundable)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://visa.educationmalaysia.gov.my/media/cms_upload/Schedule_fees_for_student_dependant_pass_app_28.10.2025.pdf",
+    "quote": "New Student Processing Fee 800 1600 250",
+    "language": "en"
+   },
+   {
+    "url": "https://visa.educationmalaysia.gov.my/media/cms_upload/Schedule_fees_for_student_dependant_pass_app_28.10.2025.pdf",
+    "quote": "Etiqa Plan 1 ≥ 18 ≤ 64 20,000 Pro-rated 468 468",
+    "language": "en"
+   },
+   {
+    "url": "https://www.imi.gov.my/index.php/en/main-services/pass/long-term-social-visit-pass/student-pass/",
+    "quote": "Student Pass – RM60.00",
+    "language": "en"
+   },
+   {
+    "url": "https://visa.educationmalaysia.gov.my/guidelines/required-documents",
+    "quote": "The Immigration Department requires all education institutions in Malaysia to sign a personal bond on behalf of the candidate, binding the university for a specified sum.",
+    "language": "en"
+   },
+   {
+    "url": "https://study.um.edu.my/doc/VISA SERVICES/International Student Processing Fees by Country - Updated 10 July 2026 2026.pdf",
+    "quote": "Uzbekistan 20.00 5451.00 N/A 6151.00",
+    "language": "en"
+   },
+   {
+    "url": "https://www.idp.com/blog/complete-guide-cost-of-studying-and-living-in-malaysia",
+    "quote": "A medical plan would cost between RM 400 and RM 1,500 (approximately USD 100–380) annually.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "MY",
+  "attribute": "graduate_job_market",
+  "value_uz": "Talab yuqori sohalar: muhandislik (elektronika va yarimo'tkazgichlar), IT va raqamli iqtisodiyot, moliya (islom moliyasi), neft-gaz. Chet ellik bitiruvchi ishlashi uchun ish beruvchi Employment Pass olishi kerak; 2026-yil 1-iyundan EP minimal maoshi: III toifa RM5,000–9,999, II toifa RM10,000–19,999, I toifa RM20,000+. Ish beruvchi mahalliy nomzod o'rniga chet ellikni olishni asoslashi kerak — raqobat yuqori.",
+  "value": {
+   "value_text": "In demand: engineering (electronics/semiconductors), IT/digital economy, finance incl. Islamic finance, oil & gas. Foreign graduates need an employer-sponsored Employment Pass; from 1 June 2026 minimum salary Cat III RM5,000–9,999, Cat II RM10,000–19,999, Cat I RM20,000+.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-malaysia/work-and-career/",
+    "quote": "Demand is strongest in: Engineering — including the large electronics and semiconductor industry Information technology and the growing digital economy Finance , including Islamic finance , where Malaysia is a global centre Oil and gas and related technical fields",
+    "language": "en"
+   },
+   {
+    "url": "https://xpatnova.com.my/irda/announcements/library/NEW+EXPATRIATE+EMPLOYMENT+POLICY",
+    "quote": "Category III RM3,000 – RM4,999 RM5,000 – RM9,999 Up to 5 years (with succession plan)",
+    "language": "en"
+   },
+   {
+    "url": "https://mdec.my/expats/announcement/revision-to-employment-pass-ep-minimum-salary-requirements-for-expatriates",
+    "quote": "All new and renewal Employment Pass applications submitted from 1 June 2026 onwards must comply with the revised minimum salary requirements.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "MY",
+  "attribute": "top_universities_by_field",
+  "value_uz": "Malayziyaning 5 ta 'tadqiqot universiteti' (Research University maqomi): Universiti Malaya (UM), Universiti Putra Malaysia (UPM), Universiti Kebangsaan Malaysia (UKM), Universiti Sains Malaysia (USM), Universiti Teknologi Malaysia (UTM, muhandislik/texnologiya). Xususiy: Taylor's, UCSI, Universiti Teknologi Petronas.",
+  "value": {
+   "value_text": "Five designated research universities: UM, UPM, UKM, USM, UTM; leading private: Taylor's University, UCSI University, Universiti Teknologi Petronas.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Universiti Malaya (UM)",
+    "Universiti Putra Malaysia (UPM)",
+    "Universiti Kebangsaan Malaysia (UKM)",
+    "Universiti Sains Malaysia (USM)",
+    "Universiti Teknologi Malaysia (UTM)",
+    "Taylor's University",
+    "UCSI University",
+    "Universiti Teknologi Petronas"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studymalaysia.com/education/private-education-routes/universities-in-malaysia",
+    "quote": "Public universities can be divided into five research universities, 11 comprehensive universities and four specialised technical universities (MTUN).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.bernama.com/en/general/news.php?id=1849910",
+    "quote": "The five universities are Universiti Malaya (UM), Universiti Putra Malaysia (UPM), Universiti Kebangsaan Malaysia (UKM), Universiti Sains Malaysia (USM) and Universiti Teknologi Malaysia (UTM).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "MY",
+  "attribute": "country_scholarships",
+  "value_uz": "Malaysia International Scholarship (MIS) — Oliy ta'lim vazirligi, magistratura/doktorantura uchun (2026/2027 qabul yopilgan); MTCP Scholarship — Tashqi ishlar vazirligi, rivojlanayotgan davlatlar fuqarolari uchun magistratura (24–36 oy), o'qish to'lovi, nafaqa va aviachipta qoplanadi, 45 yoshgacha, CGPA 3.00, IELTS 6.0. Rasmiy sahifalar: biasiswa.mohe.gov.my/INTER, mtcp.kln.gov.my/scholarship.",
+  "value": {
+   "value_text": "Malaysia International Scholarship (MIS, MOHE, postgraduate; biasiswa.mohe.gov.my/INTER); MTCP Scholarship (MoFA, master's 24–36 months for developing countries; tuition, allowances, return ticket; ≤45 y, CGPA 3.00, IELTS 6.0; mtcp.kln.gov.my/scholarship).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Malaysia International Scholarship (MIS) – postgraduate – https://biasiswa.mohe.gov.my/INTER/",
+    "MTCP Scholarship – master's, developing countries – https://mtcp.kln.gov.my/scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://biasiswa.mohe.gov.my/INTER/",
+    "quote": "Malaysia International Scholarship (MIS) is an initiative by the Malaysian Government to attract top talents from around the world to pursue postgraduate studies in Malaysia.",
+    "language": "en"
+   },
+   {
+    "url": "https://mtcp.kln.gov.my/scholarship",
+    "quote": "This Scholarship covers tuition fees and other allowances. Return economy-class airline ticket.",
+    "language": "en"
+   },
+   {
+    "url": "https://mtcp.kln.gov.my/scholarship",
+    "quote": "The duration of the award is between 24 to 36 months for Master's Degree Programme",
+    "language": "en"
+   },
+   {
+    "url": "https://educationmalaysia.gov.my/Get-In-Touch/FAQ",
+    "quote": "The Malaysian government also offers scholarship opportunities to talented students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "MY",
+  "attribute": "uzbek_community",
+  "value_uz": "2025-yil mart holatiga Malayziya OTMlarida 600 dan ortiq o'zbek talaba o'qigan; O'zbekiston elchixonasi ma'lumotiga ko'ra 2026-yil boshida bu son 1,000 dan oshgan. Kuala-Lumpurda O'zbekiston elchixonasi mavjud, talabalar bilan muntazam uchrashuvlar o'tkazadi; Jahon o'zbek yoshlari assotsiatsiyasining Malayziya bo'limi faol. Toshkent–Kuala-Lumpur to'g'ridan-to'g'ri reyslari haftasiga 8 marta.",
+  "value": {
+   "value_text": ">600 Uzbek students as of March 2025; >1,000 per Uzbek Embassy (2026). Embassy of Uzbekistan in Kuala Lumpur holds student events; World Association of Youth of Uzbekistan has a Malaysia branch; 8 direct Tashkent–KL flights/week.",
+   "number_min": 600,
+   "number_max": 1000,
+   "unit": "students",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://bernama.com/en/news.php?id=2509724",
+    "quote": "Ilham Tuah noted that as of March 2025, more than 600 Uzbek students were enrolled in public and private higher education institutions in Malaysia",
+    "language": "en"
+   },
+   {
+    "url": "https://bernama.com/en/news.php?id=2509724",
+    "quote": "According to the Embassy of Uzbekistan in Malaysia, the number has now grown to over 1,000",
+    "language": "en"
+   },
+   {
+    "url": "https://dunyo.info/en/sootechestvenniki--/diplomaty-uzbekistana-proveli-v-kuala-lumpure-otkrytyy-dialog-s",
+    "quote": "An open dialogue with Uzbek students studying in Malaysia was organized by the Embassy of Uzbekistan",
+    "language": "en"
+   },
+   {
+    "url": "https://dunyo.info/en/daty/v-malayzii-otmetili-den-molodyozhi-uzbekistana-kulturno-prosvetitelskim",
+    "quote": "The event brought together Uzbek students studying at leading universities in Malaysia",
+    "language": "en"
+   }
+  ]
+ }
+]

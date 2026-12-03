@@ -1,0 +1,119 @@
+[
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Sungkyunkwan University",
+  "attribute": "tuition",
+  "value_uz": "2026 bahor 1-semestr (198 000 KRW kirish to'lovi bilan): gumanitar/ijtimoiy/biznes 5 380 000 KRW, tabiiy fanlar 6 212 000, muhandislik/IT 6 990 000, Global Business Administration 8 264 000 KRW. Yiliga ~10,6–16,3 mln KRW.",
+  "value": {
+   "date": null,
+   "unit": "KRW/year",
+   "items": null,
+   "boolean": null,
+   "currency": "KRW",
+   "number_max": 16300000,
+   "number_min": 10600000,
+   "value_text": "1st semester 2026 (incl. entrance fee): KRW 5.38M–8.26M"
+  },
+  "sources": [
+   {
+    "url": "https://admission-global.skku.edu/common/download.php?fpath=board/202611041634513HFFN9.pdf&fname=%5BEN%5D+Undergraduate+Freshmen+Admission+Guide_2027+Spring.pdf",
+    "quote": "Natural Sciences / Sport Science 6,212,000",
+    "language": "en"
+   },
+   {
+    "url": "https://admission-global.skku.edu/common/download.php?fpath=board/202611041634513HFFN9.pdf&fname=%5BEN%5D+Undergraduate+Freshmen+Admission+Guide_2027+Spring.pdf",
+    "quote": "Global Business Administration 8,264,000",
+    "language": "en"
+   },
+   {
+    "url": "https://admission-global.skku.edu/common/download.php?fpath=board/202611041634513HFFN9.pdf&fname=%5BEN%5D+Undergraduate+Freshmen+Admission+Guide_2027+Spring.pdf",
+    "quote": "Tuition : As of the first semester of 2026 freshmen(Including entrance fee 198,000KRW)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.university.im/korea-south/sungkyunkwan-university/",
+    "quote": "Tuition reference, first semester of 2026 freshmen KRW 5,380,000 to KRW 8,264,000 depending on admission unit, including a KRW 198,000 entrance fee",
+    "language": "en"
+   },
+   {
+    "url": "https://galvanizetestprep.com/study-in-south-korea/sungkyunkwan-university/",
+    "quote": "Undergraduate tuition: KRW 5,380,000 (Humanities, Social Sciences and Business Administration) to KRW 8,264,000 (Global Business Administration) for the first semester, as charged to 2026 freshmen, including a KRW 198,000 entrance fee",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Kyung Hee University",
+  "attribute": "tuition",
+  "value_uz": "2027-1 semestr yangi talabalar uchun (Seul kampusi, semestriga): gumanitar/ijtimoiy/biznes 4 977 400 KRW, tabiiy fanlar 5 785 400 KRW, ingliz yo'nalishi (Global Hospitality) va erkin mutaxassislik 6 718 400 KRW. Yiliga ~10–13,4 mln KRW.",
+  "value": {
+   "date": null,
+   "unit": "KRW/year",
+   "items": null,
+   "boolean": null,
+   "currency": "KRW",
+   "number_max": 13436800,
+   "number_min": 9954800,
+   "value_text": "Per semester (Seoul campus): KRW 4,977,400–6,718,400"
+  },
+  "sources": [
+   {
+    "url": "https://iadmission.khu.ac.kr/upload/contents/202608/202608140232420750.pdf",
+    "quote": "4,977,400정경대학",
+    "language": "ko"
+   },
+   {
+    "url": "https://iadmission.khu.ac.kr/upload/contents/202608/202608140232420750.pdf",
+    "quote": "글로벌Hospitality·관광학과(영어트랙) 6,718,400",
+    "language": "ko"
+   },
+   {
+    "url": "https://www.university.im/korea-south/kyung-hee-university/",
+    "quote": "The undergraduate guide for international students lists Fall 2026 tuition between KRW 4,977,400 and KRW 6,718,400, depending on college.",
+    "language": "en"
+   },
+   {
+    "url": "https://galvanizetestprep.com/study-in-south-korea/kyung-hee-university/",
+    "quote": "International undergraduates paid KRW 4,977,400 to KRW 6,718,400 for the Fall 2026 semester, depending on the college.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Chung-Ang University",
+  "attribute": "tuition",
+  "value_uz": "2026 o'quv yili, semestriga (yangi talaba): gumanitar/ijtimoiy/biznes 5 320 000 KRW, tabiiy fanlar 6 166 000, muhandislik/IT 6 993 000, san'at 7 039 000–7 259 000 KRW. Keyingi semestrlar ~196 000 KRW arzonroq.",
+  "value": {
+   "date": null,
+   "unit": "KRW/year",
+   "items": null,
+   "boolean": null,
+   "currency": "KRW",
+   "number_max": 14322000,
+   "number_min": 10248000,
+   "value_text": "Per semester (2026, freshman): KRW 5,320,000–7,259,000"
+  },
+  "sources": [
+   {
+    "url": "https://oias.cau.ac.kr/_attach/gradcau/file/2026/11/OsthBfyFGwEOdmJSeadKkuVWhu.pdf",
+    "quote": "인문대학, 사회과학대학, 경영경제대학 5,320,000원 5,124,000원",
+    "language": "ko"
+   },
+   {
+    "url": "https://oias.cau.ac.kr/_attach/gradcau/file/2026/11/OsthBfyFGwEOdmJSeadKkuVWhu.pdf",
+    "quote": "공과대학, 창의ICT공과대학, 소프트웨어대학, 예술공학대학, 가상융합대학 6,993,000원 6,797,000원",
+    "language": "ko"
+   },
+   {
+    "url": "https://www.university.im/korea-south/chung-ang-university/",
+    "quote": "For international undergraduates the 2026 tuition table lists KRW 5,320,000 to 7,259,000 for newly admitted students, depending on the college.",
+    "language": "en"
+   }
+  ]
+ }
+]

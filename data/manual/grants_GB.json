@@ -1,0 +1,3072 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Chevening Scholarships",
+  "name_uz": "Chevening stipendiyalari",
+  "provider": "UK Foreign, Commonwealth and Development Office (FCDO)",
+  "website": "https://www.chevening.org/scholarships/",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Buyuk Britaniya hukumati – Tashqi ishlar, Hamdo'stlik va taraqqiyot vazirligi (FCDO) va hamkor tashkilotlar tomonidan moliyalashtiriladi.",
+  "value": {
+   "value_text": "UK Government (FCDO) and partner organisations",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.chevening.org/scholarship/uzbekistan/",
+    "quote": "Chevening is the UK Government’s prestigious international scholarships programme. Funded by the Foreign, Commonwealth and Development Office, and partner organisations",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/government/news/applications-for-20272028-chevening-turkiye-awards-are-now-open",
+    "quote": "Chevening is the UK Government’s prestigious international scholarship programme, funded by the Foreign, Commonwealth and Development Office (FCDO).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Chevening Scholarships",
+  "name_uz": "Chevening stipendiyalari",
+  "provider": "UK Foreign, Commonwealth and Development Office (FCDO)",
+  "website": "https://www.chevening.org/scholarships/",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa (O'zbekiston uchun): https://www.chevening.org/scholarship/uzbekistan/",
+  "value": {
+   "value_text": "https://www.chevening.org/scholarship/uzbekistan/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.chevening.org/scholarship/uzbekistan/",
+    "quote": "Chevening in Uzbekistan Learn in the UK, lead at home, shape the world.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Chevening Scholarships",
+  "name_uz": "Chevening stipendiyalari",
+  "provider": "UK Foreign, Commonwealth and Development Office (FCDO)",
+  "website": "https://www.chevening.org/scholarships/",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq grant: o'qish to'lovi to'liq, oylik yashash stipendiyasi, aviachiptalar (borish-qaytish), viza xarajati, kelish/ketish nafaqalari.",
+  "value": {
+   "value_text": "Full: tuition fees, monthly stipend, economy return travel, visa cost, arrival/departure allowances",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.chevening.org/scholarships/what-does-a-chevening-scholarship-cover/",
+    "quote": "Award recipients receive: Payment of tuition fees Economy travel to and from your country of residence by an approved route for you only An arrival allowance",
+    "language": "en"
+   },
+   {
+    "url": "https://www.imperial.ac.uk/study/fees-and-funding/postgraduate-taught/grants-scholarships/international-scholarship-collaborations/chevening-scholarships/",
+    "quote": "the full cost of Overseas tuition fees will be covered, with the exception of MBA programmes",
+    "language": "en"
+   },
+   {
+    "url": "https://kent.ac.uk/scholarships/search/FNADCHEVEN02",
+    "quote": "The scholarship includes a full tuition fee waiver, a monthly stipend, travel costs to and from the UK, the cost of a visa application",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Chevening Scholarships",
+  "name_uz": "Chevening stipendiyalari",
+  "provider": "UK Foreign, Commonwealth and Development Office (FCDO)",
+  "website": "https://www.chevening.org/scholarships/",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "O'qish to'lovidan tashqari yashash stipendiyasi (2026/27 dan yangi stavka): Londonda yiliga £24 005 (~£2 000/oy), London tashqarisida yiliga £20 541 (~£1 712/oy). Stavka har yili ko'rib chiqiladi.",
+  "value": {
+   "value_text": "Stipend from Sept 2026: £24,005/year in London, £20,541/year outside London (plus full tuition)",
+   "number_min": 20541,
+   "number_max": 24005,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://wonkhe.com/wonk-corner/the-government-says-students-need-20541-to-live-on",
+    "quote": "For new scholars from September 2026, the stipend is £24,005 a year in London and £20,541 outside it",
+    "language": "en"
+   },
+   {
+    "url": "https://www.chevening.org/scholarships/what-does-a-chevening-scholarship-cover/",
+    "quote": "A monthly personal living allowance (stipend) to cover accommodation and living expenses.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Chevening Scholarships",
+  "name_uz": "Chevening stipendiyalari",
+  "provider": "UK Foreign, Commonwealth and Development Office (FCDO)",
+  "website": "https://www.chevening.org/scholarships/",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat Buyuk Britaniyadagi bir yillik magistratura (master) dasturlari.",
+  "value": {
+   "value_text": "One-year taught master's degrees",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.chevening.org/scholarships/",
+    "quote": "Chevening Scholarships enable outstanding emerging leaders from all over the world to pursue one-year master’s degrees in the UK.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Chevening Scholarships",
+  "name_uz": "Chevening stipendiyalari",
+  "provider": "UK Foreign, Commonwealth and Development Office (FCDO)",
+  "website": "https://www.chevening.org/scholarships/",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar (istalgan mos bir yillik magistratura kursi).",
+  "value": {
+   "value_text": "All fields",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.chevening.org/scholarships/who-can-apply/eligibility/",
+    "quote": "Apply to three different and eligible UK university courses .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Chevening Scholarships",
+  "name_uz": "Chevening stipendiyalari",
+  "provider": "UK Foreign, Commonwealth and Development Office (FCDO)",
+  "website": "https://www.chevening.org/scholarships/",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – O'zbekiston Chevening dasturida qatnashuvchi davlat; Toshkentdagi Britaniya elchixonasi orqali tanlov o'tkaziladi.",
+  "value": {
+   "value_text": "Uzbekistan is a participating country",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.chevening.org/scholarship/uzbekistan/",
+    "quote": "Chevening in Uzbekistan Learn in the UK, lead at home, shape the world.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.chevening.org/scholarships/who-can-apply/eligibility/",
+    "quote": "Be a citizen of a Chevening-eligible country or territory .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Chevening Scholarships",
+  "name_uz": "Chevening stipendiyalari",
+  "provider": "UK Foreign, Commonwealth and Development Office (FCDO)",
+  "website": "https://www.chevening.org/scholarships/",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2027/28 o'quv yili uchun ariza qabul qilish 2026-yil 6-oktabr, 11:00 UTC da yopildi. Har yili avgust boshida ochiladi va oktabr boshida yopiladi. Universitetdan shartsiz taklifnoma (unconditional offer) – 2027-yil 8-iyulgacha.",
+  "value": {
+   "value_text": "6 Oct 2026 11:00 UTC (2027/28 cycle); recurs yearly Aug–early Oct",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-10-06",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gov.uk/government/news/applications-for-20272028-chevening-turkiye-awards-are-now-open",
+    "quote": "applications for 2027/2028 Chevening Scholarships are now open and will close on 6 October 2026 at 11:00 (UTC)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.chevening.org/scholarships/application-timeline/",
+    "quote": "October 2026 Applications close Please refer to your country page for the deadline.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Chevening Scholarships",
+  "name_uz": "Chevening stipendiyalari",
+  "provider": "UK Foreign, Commonwealth and Development Office (FCDO)",
+  "website": "https://www.chevening.org/scholarships/",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "Onlayn ariza (insholar), 2 ta tavsiyanoma, 3 ta universitet kursi tanlovi; suhbatga chaqirilsa – shaxsni tasdiqlovchi hujjat, bakalavr diplomi, tavsiyanomalar suhbatdan 7 ish kuni oldin yuklanadi; 8-iyulgacha shartsiz offer.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Online application with essays",
+    "Two references",
+    "Three UK course choices",
+    "Photo ID",
+    "Undergraduate diploma",
+    "Unconditional university offer"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.chevening.org/scholarships/application-timeline/",
+    "quote": "Documents include photo ID, undergraduate education certificate/diploma, and reference letters.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.chevening.org/scholarships/who-can-apply/eligibility/",
+    "quote": "You must have received an unconditional offer from at least one of these course choices by the deadline listed on the application timeline .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Chevening Scholarships",
+  "name_uz": "Chevening stipendiyalari",
+  "provider": "UK Foreign, Commonwealth and Development Office (FCDO)",
+  "website": "https://www.chevening.org/scholarships/",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Talablar: kamida 2 yillik (2 800 soat) ish tajribasi, bakalavr diplomi, o'qishdan so'ng vataniga kamida 2 yilga qaytish majburiyati. Bosqichlar: ariza (avg–okt) → ekspert hay'ati baholashi (okt–yanv) → fevral o'rtasida qisqa ro'yxat → mart–aprelda elchixonada suhbat → iyun o'rtasidan natijalar.",
+  "value": {
+   "value_text": "Eligibility check, reading committees, embassy shortlist, interviews Mar–Apr, results mid-June",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.chevening.org/scholarships/who-can-apply/eligibility/",
+    "quote": "Have at least two years’ work experience , acquired after completing your undergraduate degree, equivalent to 2,800 hours.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.chevening.org/scholarships/application-timeline/",
+    "quote": "Candidates from all over the world are interviewed by panels at British embassies and high commissions.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "British Council Scholarships for Women in STEM",
+  "name_uz": "British Council: STEM sohasidagi ayollar uchun stipendiyalar",
+  "provider": "British Council",
+  "website": "https://bath.ac.uk/campaigns/british-council-scholarships-for-women-in-stem",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "British Council (Britaniya Kengashi) – hamkor universitetlar bilan birga.",
+  "value": {
+   "value_text": "British Council",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tashkenttimes.uz/national/16937-empowering-women-in-stem-british-council-s-scholarship-programme-open-to-applicants-from-uzbekistan",
+    "quote": "the British Council’s Women in STEM programme is offering fully funded scholarships for talented female scientists from Uzbekistan",
+    "language": "en"
+   },
+   {
+    "url": "https://uzdaily.ru/en/opportunities-for-women-in-stem-british-council-scholarship-programme-open-to-applicants-from-uzbekistan/",
+    "quote": "The British Council has announced the opening of applications for fully funded scholarships for women researchers from Uzbekistan",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "British Council Scholarships for Women in STEM",
+  "name_uz": "British Council: STEM sohasidagi ayollar uchun stipendiyalar",
+  "provider": "British Council",
+  "website": "https://bath.ac.uk/campaigns/british-council-scholarships-for-women-in-stem",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://bath.ac.uk/campaigns/british-council-scholarships-for-women-in-stem (hamkor universitet sahifasi; British Council sahifasi ham bor)",
+  "value": {
+   "value_text": "https://bath.ac.uk/campaigns/british-council-scholarships-for-women-in-stem",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://bath.ac.uk/campaigns/british-council-scholarships-for-women-in-stem",
+    "quote": "Five fully funded scholarships available for women from Wider Europe studying one of our eligible master's courses.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "British Council Scholarships for Women in STEM",
+  "name_uz": "British Council: STEM sohasidagi ayollar uchun stipendiyalar",
+  "provider": "British Council",
+  "website": "https://bath.ac.uk/campaigns/british-council-scholarships-for-women-in-stem",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq grant: o'qish to'lovi, oylik stipendiya, aviachipta, viza va NHS sug'urta to'lovi, IELTS imtihoni, o'qish bilan bog'liq xarajatlar.",
+  "value": {
+   "value_text": "Full: tuition, stipend, travel, visa/IHS, IELTS fee",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://bath.ac.uk/campaigns/british-council-scholarships-for-women-in-stem",
+    "quote": "The scholarship covers: tuition fees a monthly stipend of £1,731 per month (for up to 12 months) to cover living costs, including accommodation",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tashkenttimes.uz/national/16937-empowering-women-in-stem-british-council-s-scholarship-programme-open-to-applicants-from-uzbekistan",
+    "quote": "including tuition fees, living stipends, travel and visa costs, health coverage fees and English language support",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "British Council Scholarships for Women in STEM",
+  "name_uz": "British Council: STEM sohasidagi ayollar uchun stipendiyalar",
+  "provider": "British Council",
+  "website": "https://bath.ac.uk/campaigns/british-council-scholarships-for-women-in-stem",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Har bir stipendiya 2026/27 uchun kamida £40 000; shu jumladan oyiga £1 731 yashash stipendiyasi (12 oygacha).",
+  "value": {
+   "value_text": "Min £40,000 per scholarship; stipend £1,731/month",
+   "number_min": 40000,
+   "number_max": null,
+   "unit": "GBP total",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tashkenttimes.uz/national/16937-empowering-women-in-stem-british-council-s-scholarship-programme-open-to-applicants-from-uzbekistan",
+    "quote": "Each scholarship for the 2026-27 academic year is worth a minimum of £40,000",
+    "language": "en"
+   },
+   {
+    "url": "https://bath.ac.uk/campaigns/british-council-scholarships-for-women-in-stem",
+    "quote": "a monthly stipend of £1,731 per month (for up to 12 months)",
+    "language": "en"
+   },
+   {
+    "url": "https://uzdaily.ru/en/opportunities-for-women-in-stem-british-council-scholarship-programme-open-to-applicants-from-uzbekistan/",
+    "quote": "The value of each scholarship for the 2026–2027 academic year is at least £40,000.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "British Council Scholarships for Women in STEM",
+  "name_uz": "British Council: STEM sohasidagi ayollar uchun stipendiyalar",
+  "provider": "British Council",
+  "website": "https://bath.ac.uk/campaigns/british-council-scholarships-for-women-in-stem",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bir yillik magistratura (STEM).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://bath.ac.uk/campaigns/british-council-scholarships-for-women-in-stem",
+    "quote": "you must hold an offer of study for one of the eligible one-year master's programmes below",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "British Council Scholarships for Women in STEM",
+  "name_uz": "British Council: STEM sohasidagi ayollar uchun stipendiyalar",
+  "provider": "British Council",
+  "website": "https://bath.ac.uk/campaigns/british-council-scholarships-for-women-in-stem",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Faqat STEM: fan, texnologiya, muhandislik, matematika (masalan, sun'iy intellekt, biotexnologiya, mexanika muhandisligi).",
+  "value": {
+   "value_text": "STEM only",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tashkenttimes.uz/national/16937-empowering-women-in-stem-british-council-s-scholarship-programme-open-to-applicants-from-uzbekistan",
+    "quote": "to study science, technology, engineering, and mathematics (STEM) courses in the UK",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "British Council Scholarships for Women in STEM",
+  "name_uz": "British Council: STEM sohasidagi ayollar uchun stipendiyalar",
+  "provider": "British Council",
+  "website": "https://bath.ac.uk/campaigns/british-council-scholarships-for-women-in-stem",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – O'zbekiston fuqarosi va doimiy yashovchisi bo'lgan ayollar uchun ochiq (Qozog'iston, Turkiya, Ozarbayjon, G'arbiy Bolqon bilan birga).",
+  "value": {
+   "value_text": "Uzbekistan listed among eligible countries (women only)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://bath.ac.uk/campaigns/british-council-scholarships-for-women-in-stem",
+    "quote": "You must also be a permanent resident of one of the following eligible countries: Kazakhstan Uzbekistan Turkey Azerbaijan",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tashkenttimes.uz/national/16937-empowering-women-in-stem-british-council-s-scholarship-programme-open-to-applicants-from-uzbekistan",
+    "quote": "Empowering Women in STEM: British Council's scholarship programme open to applicants from Uzbekistan",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "British Council Scholarships for Women in STEM",
+  "name_uz": "British Council: STEM sohasidagi ayollar uchun stipendiyalar",
+  "provider": "British Council",
+  "website": "https://bath.ac.uk/campaigns/british-council-scholarships-for-women-in-stem",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Oxirgi tur (2026/27) – 2026-yil aprel oxirigacha (universitetga qarab 23–30 aprel). Har yili fevral–aprel oralig'ida e'lon qilinadi; 2027/28 sanalari hali e'lon qilinmagan.",
+  "value": {
+   "value_text": "End of April 2026 (last round); recurs yearly ~Feb–Apr",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-04-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uzdaily.ru/en/opportunities-for-women-in-stem-british-council-scholarship-programme-open-to-applicants-from-uzbekistan/",
+    "quote": "The application deadline is the end of April 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "British Council Scholarships for Women in STEM",
+  "name_uz": "British Council: STEM sohasidagi ayollar uchun stipendiyalar",
+  "provider": "British Council",
+  "website": "https://bath.ac.uk/campaigns/british-council-scholarships-for-women-in-stem",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Talablar: ayol, universitetdan offer, yuqori darajadagi bakalavr diplomi (2:1 yoki 1-darajali), moliyaviy ehtiyoj, STEM sohasida tajriba/qiziqish, o'qishdan so'ng vataniga kamida 2 yilga qaytish. Chet elda o'qimaganlar ustunlikka ega.",
+  "value": {
+   "value_text": "Offer + scholarship application; need-based; 2:1 degree; return home 2 years",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://bath.ac.uk/campaigns/british-council-scholarships-for-women-in-stem",
+    "quote": "have achieved a high second-class or first-class bachelor's honours degree or international equivalent in your undergraduate study demonstrate a strong case for financial support/socio-economic need",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Gates Cambridge Scholarship",
+  "name_uz": "Gates Cambridge stipendiyasi",
+  "provider": "Gates Cambridge Trust",
+  "website": "https://www.gatescambridge.org/",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Gates Cambridge Trust (2000-yilda Gates jamg'armasining 210 mln AQSh dollari xayriyasi bilan tashkil etilgan), Kembrij universiteti.",
+  "value": {
+   "value_text": "Gates Cambridge Trust",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gatescambridge.org/programme/the-scholarship/",
+    "quote": "The Gates Cambridge Scholarship programme was established in October 2000 by an historic donation of US$210m from the Gates Foundation to the University of Cambridge.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Cambridge"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Gates Cambridge Scholarship",
+  "name_uz": "Gates Cambridge stipendiyasi",
+  "provider": "Gates Cambridge Trust",
+  "website": "https://www.gatescambridge.org/",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://www.gatescambridge.org/apply/",
+  "value": {
+   "value_text": "https://www.gatescambridge.org/apply/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gatescambridge.org/programme/the-scholarship/",
+    "quote": "Each year Gates Cambridge offers around 70 full-cost scholarships to outstanding applicants from countries outside the UK",
+    "language": "en"
+   }
+  ],
+  "university": "University of Cambridge"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Gates Cambridge Scholarship",
+  "name_uz": "Gates Cambridge stipendiyasi",
+  "provider": "Gates Cambridge Trust",
+  "website": "https://www.gatescambridge.org/",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: Kembrij universiteti o'qish to'lovi (University Composition Fee), yashash nafaqasi, borish-qaytish aviachiptasi, viza va IHS (sog'liqni saqlash yig'imi) xarajatlari.",
+  "value": {
+   "value_text": "Full cost: fees, maintenance, airfare, visa + IHS",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gatescambridge.org/programme/the-scholarship/",
+    "quote": "A Gates Cambridge Scholarship covers the full cost of studying at Cambridge.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Cambridge"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Gates Cambridge Scholarship",
+  "name_uz": "Gates Cambridge stipendiyasi",
+  "provider": "Gates Cambridge Trust",
+  "website": "https://www.gatescambridge.org/",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "O'qish to'lovidan tashqari yashash nafaqasi: 12 oy uchun £23 152 (2026/27 stavkasi); PhD uchun 4 yilgacha. Qo'shimcha: ilmiy rivojlanish uchun £750–£4 000, farzand uchun yiliga £12 793 gacha.",
+  "value": {
+   "value_text": "Maintenance £23,152 per 12 months (2026-27) + full fees",
+   "number_min": 23152,
+   "number_max": null,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gatescambridge.org/programme/the-scholarship/",
+    "quote": "a maintenance allowance for a single student ( £23,152 for 12 months at the 2026-27 rate; pro rata for courses shorter than 12 months)",
+    "language": "en"
+   }
+  ],
+  "university": "University of Cambridge"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Gates Cambridge Scholarship",
+  "name_uz": "Gates Cambridge stipendiyasi",
+  "provider": "Gates Cambridge Trust",
+  "website": "https://www.gatescambridge.org/",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "PhD, MLitt va bir yillik magistratura (MPhil va boshqalar). Bakalavriat, MBA, MFin va ayrim kasbiy kurslar kirmaydi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gatescambridge.org/apply/eligibility/",
+    "quote": "PhD (full-time or part-time*) MLitt (full-time) one-year postgraduate course (full-time), with some exceptions",
+    "language": "en"
+   }
+  ],
+  "university": "University of Cambridge"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Gates Cambridge Scholarship",
+  "name_uz": "Gates Cambridge stipendiyasi",
+  "provider": "Gates Cambridge Trust",
+  "website": "https://www.gatescambridge.org/",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Kembrijdagi istalgan fan (MBA/MFin kabi kasbiy kurslardan tashqari).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gatescambridge.org/programme/the-scholarship/",
+    "quote": "to pursue a postgraduate degree in any subject available at the University of Cambridge",
+    "language": "en"
+   }
+  ],
+  "university": "University of Cambridge"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Gates Cambridge Scholarship",
+  "name_uz": "Gates Cambridge stipendiyasi",
+  "provider": "Gates Cambridge Trust",
+  "website": "https://www.gatescambridge.org/",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – Buyuk Britaniyadan tashqari istalgan davlat fuqarosi ariza bera oladi (O'zbekiston ham).",
+  "value": {
+   "value_text": "Any country outside the UK",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.gatescambridge.org/apply/eligibility/",
+    "quote": "a citizen of any country outside the United Kingdom applying to pursue one of the following courses at the University of Cambridge",
+    "language": "en"
+   }
+  ],
+  "university": "University of Cambridge"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Gates Cambridge Scholarship",
+  "name_uz": "Gates Cambridge stipendiyasi",
+  "provider": "Gates Cambridge Trust",
+  "website": "https://www.gatescambridge.org/",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2027/28 uchun (AQShdan tashqari nomzodlar): kursga qarab 2026-yil 8-dekabr yoki 2027-yil 6-yanvar (Kembrij kurs katalogidagi \"Course Funding Deadline\"). Har yili dekabr–yanvarda.",
+  "value": {
+   "value_text": "8 Dec 2026 or 6 Jan 2027 depending on course",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-06",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gatescambridge.org/apply/timeline/",
+    "quote": "usually either Tuesday 8th December 2026 or Wednesday 6th January 2027",
+    "language": "en"
+   }
+  ],
+  "university": "University of Cambridge"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Gates Cambridge Scholarship",
+  "name_uz": "Gates Cambridge stipendiyasi",
+  "provider": "Gates Cambridge Trust",
+  "website": "https://www.gatescambridge.org/",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Kembrijga magistratura/PhD arizasi bilan birga (Gates bo'limi) topshiriladi. Mezonlar: yuqori intellektual qobiliyat, kurs tanlovi asoslari, boshqalar hayotini yaxshilashga sodiqlik, yetakchilik salohiyati. Kafedra reytingi → 2027-yil 22–23-martda panel suhbatlari → aprel boshida takliflar.",
+  "value": {
+   "value_text": "Department ranking, interview panels March 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gatescambridge.org/programme/the-scholarship/",
+    "quote": "The selection criteria are: outstanding intellectual ability reasons for choice of course a commitment to improving the lives of others leadership potential",
+    "language": "en"
+   }
+  ],
+  "university": "University of Cambridge"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "UCL Global Master's Scholarship",
+  "name_uz": "UCL Global magistratura stipendiyasi",
+  "provider": "University College London",
+  "website": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "University College London (UCL) talabalarni moliyalashtirish bo'limi.",
+  "value": {
+   "value_text": "UCL",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
+    "quote": "The UCL Global Master's Scholarship aims to enable and encourage international students from lower income backgrounds to pursue full-time Master's degree studies at UCL.",
+    "language": "en"
+   }
+  ],
+  "university": "University College London"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "UCL Global Master's Scholarship",
+  "name_uz": "UCL Global magistratura stipendiyasi",
+  "provider": "University College London",
+  "website": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
+  "value": {
+   "value_text": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
+    "quote": "UCL Global Master's Scholarship The UCL Global Master's Scholarship aims to enable",
+    "language": "en"
+   }
+  ],
+  "university": "University College London"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "UCL Global Master's Scholarship",
+  "name_uz": "UCL Global magistratura stipendiyasi",
+  "provider": "University College London",
+  "website": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Qisman: £15 000 avval o'qish to'loviga yo'naltiriladi, qolgani yashash xarajatlari uchun to'lanadi (UCL xalqaro magistratura to'lovi odatda bundan yuqori).",
+  "value": {
+   "value_text": "Partial: £15,000 applied to fees first",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
+    "quote": "The scholarship will first be applied to the recipient’s tuition fees, with any remainder payable to the recipient in three equal instalments",
+    "language": "en"
+   }
+  ],
+  "university": "University College London"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "UCL Global Master's Scholarship",
+  "name_uz": "UCL Global magistratura stipendiyasi",
+  "provider": "University College London",
+  "website": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "£15 000 (bir yil uchun); 2026/27 da 85 tagacha stipendiya.",
+  "value": {
+   "value_text": "£15,000 one-off",
+   "number_min": 15000,
+   "number_max": 15000,
+   "unit": "GBP total",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
+    "quote": "Value: £15,000 (for one year)",
+    "language": "en"
+   }
+  ],
+  "university": "University College London"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "UCL Global Master's Scholarship",
+  "name_uz": "UCL Global magistratura stipendiyasi",
+  "provider": "University College London",
+  "website": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat kunduzgi magistratura (taught master's).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
+    "quote": "Eligible programmes: All postgraduate taught",
+    "language": "en"
+   }
+  ],
+  "university": "University College London"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "UCL Global Master's Scholarship",
+  "name_uz": "UCL Global magistratura stipendiyasi",
+  "provider": "University College London",
+  "website": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
+    "quote": "Eligible programmes: All postgraduate taught",
+    "language": "en"
+   }
+  ],
+  "university": "University College London"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "UCL Global Master's Scholarship",
+  "name_uz": "UCL Global magistratura stipendiyasi",
+  "provider": "University College London",
+  "website": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – Buyuk Britaniyadan tashqari istalgan davlatdan, kam ta'minlangan oilalardan bo'lgan Overseas to'lov toifasidagi talabalar.",
+  "value": {
+   "value_text": "Any country outside UK, low-income",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
+    "quote": "Candidates can be from any country outside the UK but must fulfill all of the following criteria",
+    "language": "en"
+   }
+  ],
+  "university": "University College London"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "UCL Global Master's Scholarship",
+  "name_uz": "UCL Global magistratura stipendiyasi",
+  "provider": "University College London",
+  "website": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2026/27 uchun 2026-yil 7-may 17:00 (BST) edi; har yili may boshida. 2027/28 sanasi hali e'lon qilinmagan.",
+  "value": {
+   "value_text": "7 May 2026 (yearly, early May)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-05-07",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
+    "quote": "Deadline: 5pm BST, Thursday 7 May 2026",
+    "language": "en"
+   }
+  ],
+  "university": "University College London"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "UCL Global Master's Scholarship",
+  "name_uz": "UCL Global magistratura stipendiyasi",
+  "provider": "University College London",
+  "website": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Moliyaviy ehtiyoj asosida: avval UCL magistraturasiga to'liq ariza (tavsiyanomalar bilan) topshiriladi; may o'rtasida qisqa ro'yxatdagilardan daromad hujjatlari so'raladi; natijalar iyun oxirida.",
+  "value": {
+   "value_text": "Financial need; shortlisted mid-May; results late June",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
+    "quote": "The scholarship is awarded on the basis of financial need and upon the recommendation of the Student Funding Office.",
+    "language": "en"
+   }
+  ],
+  "university": "University College London"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "LSE Graduate Support Scheme",
+  "name_uz": "LSE Graduate Support Scheme (magistrlar uchun yordam)",
+  "provider": "London School of Economics and Political Science",
+  "website": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/Graduate-Support-Scheme",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "London School of Economics and Political Science (LSE) – yiliga ~£3 mln.",
+  "value": {
+   "value_text": "LSE",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/Graduate-Support-Scheme",
+    "quote": "LSE provides around £3 million in Graduate Support Scheme (GSS) funding to help Home and Overseas students applying to taught master’s programmes.",
+    "language": "en"
+   }
+  ],
+  "university": "London School of Economics and Political Science"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "LSE Graduate Support Scheme",
+  "name_uz": "LSE Graduate Support Scheme (magistrlar uchun yordam)",
+  "provider": "London School of Economics and Political Science",
+  "website": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/Graduate-Support-Scheme",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/Graduate-Support-Scheme",
+  "value": {
+   "value_text": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/Graduate-Support-Scheme",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/Graduate-Support-Scheme",
+    "quote": "The GSS offers need‑assessed awards to support study at LSE.",
+    "language": "en"
+   }
+  ],
+  "university": "London School of Economics and Political Science"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "LSE Graduate Support Scheme",
+  "name_uz": "LSE Graduate Support Scheme (magistrlar uchun yordam)",
+  "provider": "London School of Economics and Political Science",
+  "website": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/Graduate-Support-Scheme",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Qisman – moliyaviy ehtiyojga qarab beriladi, to'liq moliyalashtirish emas, boshqa mablag'larni to'ldiradi.",
+  "value": {
+   "value_text": "Partial, need-based",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/Graduate-Support-Scheme",
+    "quote": "GSS awards are intended to supplement funding already secured or expected, and not to provide full funding.",
+    "language": "en"
+   }
+  ],
+  "university": "London School of Economics and Political Science"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "LSE Graduate Support Scheme",
+  "name_uz": "LSE Graduate Support Scheme (magistrlar uchun yordam)",
+  "provider": "London School of Economics and Political Science",
+  "website": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/Graduate-Support-Scheme",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "£5 000 dan £20 000 gacha (moliyaviy ehtiyojga qarab).",
+  "value": {
+   "value_text": "£5,000–£20,000",
+   "number_min": 5000,
+   "number_max": 20000,
+   "unit": "GBP total",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/Graduate-Support-Scheme",
+    "quote": "GSS awards range from £5,000 to £20,000, depending on financial need.",
+    "language": "en"
+   }
+  ],
+  "university": "London School of Economics and Political Science"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "LSE Graduate Support Scheme",
+  "name_uz": "LSE Graduate Support Scheme (magistrlar uchun yordam)",
+  "provider": "London School of Economics and Political Science",
+  "website": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/Graduate-Support-Scheme",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura (taught master's, MPA ham).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/Graduate-Support-Scheme",
+    "quote": "to help Home and Overseas students applying to taught master’s programmes",
+    "language": "en"
+   }
+  ],
+  "university": "London School of Economics and Political Science"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "LSE Graduate Support Scheme",
+  "name_uz": "LSE Graduate Support Scheme (magistrlar uchun yordam)",
+  "provider": "London School of Economics and Political Science",
+  "website": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/Graduate-Support-Scheme",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "LSE ning barcha magistratura dasturlari (ijtimoiy fanlar, iqtisod, biznes, huquq).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/Graduate-Support-Scheme",
+    "quote": "The Graduate Support Scheme is only open to applicants to programmes listed under the following sections in the LSE Table of Fees",
+    "language": "en"
+   }
+  ],
+  "university": "London School of Economics and Political Science"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "LSE Graduate Support Scheme",
+  "name_uz": "LSE Graduate Support Scheme (magistrlar uchun yordam)",
+  "provider": "London School of Economics and Political Science",
+  "website": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/Graduate-Support-Scheme",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – Home va Overseas (xalqaro) talabalar uchun ochiq; fuqarolik cheklovi yo'q.",
+  "value": {
+   "value_text": "Home and Overseas students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/Graduate-Support-Scheme",
+    "quote": "to help Home and Overseas students applying to taught master’s programmes",
+    "language": "en"
+   }
+  ],
+  "university": "London School of Economics and Political Science"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "LSE Graduate Support Scheme",
+  "name_uz": "LSE Graduate Support Scheme (magistrlar uchun yordam)",
+  "provider": "London School of Economics and Political Science",
+  "website": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/Graduate-Support-Scheme",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2027/28 uchun Graduate Financial Support Application (GFSA) topshirish muddati – 2027-yil 22-aprel. Har yili aprel oxirida.",
+  "value": {
+   "value_text": "22 April 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-22",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/Graduate-Support-Scheme",
+    "quote": "For students commencing study at LSE in the 2027/28 academic year, the deadline to submit your GFSA is 22 April 2027",
+    "language": "en"
+   }
+  ],
+  "university": "London School of Economics and Political Science"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "LSE Graduate Support Scheme",
+  "name_uz": "LSE Graduate Support Scheme (magistrlar uchun yordam)",
+  "provider": "London School of Economics and Political Science",
+  "website": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/Graduate-Support-Scheme",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Akademik emas, faqat moliyaviy ehtiyoj asosida baholanadi. LSE ga ariza → Graduate Applicant Portal orqali GFSA shakli → natija 2027-yil maydan; 31-iyulgacha javob bo'lmasa – rad etilgan.",
+  "value": {
+   "value_text": "Need-assessed via GFSA",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/Graduate-Support-Scheme",
+    "quote": "The GSS is assessed on financial need, not academic merit.",
+    "language": "en"
+   }
+  ],
+  "university": "London School of Economics and Political Science"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Warwick Chancellor's PhD Scholarships",
+  "name_uz": "Warwick Chancellor PhD stipendiyalari",
+  "provider": "University of Warwick",
+  "website": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellorsinternational/",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "University of Warwick (Doctoral College).",
+  "value": {
+   "value_text": "University of Warwick",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellorsinternational/",
+    "quote": "You submit a single application to be considered for the following scholarships: Faculty Chancellors (up to 30) Interdisciplinary Chancellors (up to 12)",
+    "language": "en"
+   }
+  ],
+  "university": "University of Warwick"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Warwick Chancellor's PhD Scholarships",
+  "name_uz": "Warwick Chancellor PhD stipendiyalari",
+  "provider": "University of Warwick",
+  "website": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellorsinternational/",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellorsinternational/",
+  "value": {
+   "value_text": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellorsinternational/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellorsinternational/",
+    "quote": "Faculty Chancellors (up to 30) Interdisciplinary Chancellors (up to 12)",
+    "language": "en"
+   }
+  ],
+  "university": "University of Warwick"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Warwick Chancellor's PhD Scholarships",
+  "name_uz": "Warwick Chancellor PhD stipendiyalari",
+  "provider": "University of Warwick",
+  "website": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellorsinternational/",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovi (xalqaro stavkada ham) + soliqsiz yashash stipendiyasi (UKRI stavkasida, 3,5 yil) + £5 000 tadqiqot granti.",
+  "value": {
+   "value_text": "Full fees (UK or international) + UKRI-rate stipend 3.5 yrs + £5,000 RTSG",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellorsinternational/",
+    "quote": "Full payment of your academic fees (UK or international). A tax-free maintenance stipend to support living costs",
+    "language": "en"
+   }
+  ],
+  "university": "University of Warwick"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Warwick Chancellor's PhD Scholarships",
+  "name_uz": "Warwick Chancellor PhD stipendiyalari",
+  "provider": "University of Warwick",
+  "website": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellorsinternational/",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "PhD, MPhil/PhD, EngD (2027-yil oktabrda boshlanadigan).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellorsinternational/",
+    "quote": "Eligible courses include: PhD, MPhil/PhD, EngD and the PhD stage of a Masters+PhD course",
+    "language": "en"
+   }
+  ],
+  "university": "University of Warwick"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Warwick Chancellor's PhD Scholarships",
+  "name_uz": "Warwick Chancellor PhD stipendiyalari",
+  "provider": "University of Warwick",
+  "website": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellorsinternational/",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha fakultetlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellorsinternational/",
+    "quote": "Faculty Chancellors (up to 30) Interdisciplinary Chancellors (up to 12)",
+    "language": "en"
+   }
+  ],
+  "university": "University of Warwick"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Warwick Chancellor's PhD Scholarships",
+  "name_uz": "Warwick Chancellor PhD stipendiyalari",
+  "provider": "University of Warwick",
+  "website": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellorsinternational/",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – UK va xalqaro talabalar uchun (o'qish to'lovi xalqaro stavkada ham qoplanadi).",
+  "value": {
+   "value_text": "UK or international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellorsinternational/",
+    "quote": "Full payment of your academic fees (UK or international).",
+    "language": "en"
+   }
+  ],
+  "university": "University of Warwick"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Warwick Chancellor's PhD Scholarships",
+  "name_uz": "Warwick Chancellor PhD stipendiyalari",
+  "provider": "University of Warwick",
+  "website": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellorsinternational/",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2027/28: kursga ariza 2026-yil 7-dekabr, stipendiya arizasi 2026-yil 10-dekabr (16:59 GMT), tavsiyanomalar 21-dekabr. Natijalar 2027-yil 5-mart. Har yili dekabrda.",
+  "value": {
+   "value_text": "Scholarship application 10 Dec 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-10",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellorsinternational/",
+    "quote": "Course Applications 7 December 2026 Scholarship Applications 10 December 2026 References 21 December 2026",
+    "language": "en"
+   }
+  ],
+  "university": "University of Warwick"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Warwick Chancellor's PhD Scholarships",
+  "name_uz": "Warwick Chancellor PhD stipendiyalari",
+  "provider": "University of Warwick",
+  "website": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellorsinternational/",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Avval PhD kursiga ariza, keyin 7 xonali ID bilan stipendiya portalida kompetensiyaga asoslangan ariza; yanvar oxirida oraliq xabar, 5-martgacha takliflar.",
+  "value": {
+   "value_text": "Competency-based assessment; offers 5 March 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellorsinternational/",
+    "quote": "Results of the Scholarships will be communicated by email by 5 March 2027.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Warwick"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Imperial President's PhD Scholarships",
+  "name_uz": "Imperial Prezident PhD stipendiyalari",
+  "provider": "Imperial College London",
+  "website": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Imperial College London – har yili 50 ta to'liq moliyalashtirilgan o'rin.",
+  "value": {
+   "value_text": "Imperial College London",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+    "quote": "Imperial's President's PhD Scholarships offer 50 fully funded opportunities each year for talented researchers to pursue a PhD.",
+    "language": "en"
+   }
+  ],
+  "university": "Imperial College London"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Imperial President's PhD Scholarships",
+  "name_uz": "Imperial Prezident PhD stipendiyalari",
+  "provider": "Imperial College London",
+  "website": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+  "value": {
+   "value_text": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+    "quote": "Imperial's President's PhD Scholarships offer 50 fully funded opportunities each year",
+    "language": "en"
+   }
+  ],
+  "university": "Imperial College London"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Imperial President's PhD Scholarships",
+  "name_uz": "Imperial Prezident PhD stipendiyalari",
+  "provider": "Imperial College London",
+  "website": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: 3,5 yil davomida o'qish to'lovi, yillik stipendiya va tadqiqot sarf materiallari uchun mablag'.",
+  "value": {
+   "value_text": "Full: fees + stipend + consumables, 3.5 years",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+    "quote": "The scholarship provides 3.5 years of funding, including: Full tuition fees.",
+    "language": "en"
+   }
+  ],
+  "university": "Imperial College London"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Imperial President's PhD Scholarships",
+  "name_uz": "Imperial Prezident PhD stipendiyalari",
+  "provider": "Imperial College London",
+  "website": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Yillik stipendiya £27 036 (2027/28 stavkasi) + birinchi 3 yil yiliga £2 000 tadqiqot materiallari uchun + to'liq o'qish to'lovi.",
+  "value": {
+   "value_text": "£27,036/year stipend + £2,000/yr consumables",
+   "number_min": 27036,
+   "number_max": 27036,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+    "quote": "An annual stipend of £27,036 (2027–28 rate) to support your living costs.",
+    "language": "en"
+   }
+  ],
+  "university": "Imperial College London"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Imperial President's PhD Scholarships",
+  "name_uz": "Imperial Prezident PhD stipendiyalari",
+  "provider": "Imperial College London",
+  "website": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat yangi PhD talabalari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+    "quote": "Be applying for a new PhD programme at Imperial.",
+    "language": "en"
+   }
+  ],
+  "university": "Imperial College London"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Imperial President's PhD Scholarships",
+  "name_uz": "Imperial Prezident PhD stipendiyalari",
+  "provider": "Imperial College London",
+  "website": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Imperialdagi barcha PhD yo'nalishlari (muhandislik, tabiiy fanlar, tibbiyot, biznes).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+    "quote": "the scholarships give you the freedom to explore your research interests",
+    "language": "en"
+   }
+  ],
+  "university": "Imperial College London"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Imperial President's PhD Scholarships",
+  "name_uz": "Imperial Prezident PhD stipendiyalari",
+  "provider": "Imperial College London",
+  "website": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – fuqarolik cheklovi yo'q (Home va Overseas).",
+  "value": {
+   "value_text": "No nationality restrictions",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+    "quote": "There are no nationality restrictions.",
+    "language": "en"
+   }
+  ],
+  "university": "Imperial College London"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Imperial President's PhD Scholarships",
+  "name_uz": "Imperial Prezident PhD stipendiyalari",
+  "provider": "Imperial College London",
+  "website": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+  "recurring": true,
+  "attribute": "min_gpa",
+  "value_uz": "Bakalavr diplomi 1-darajali (First-class) yoki magistratura distinction talab qilinadi – taxminan 5 ballik shkalada 4,5+ (O'zbekiston diplomida a'lo baholar).",
+  "value": {
+   "value_text": "First-class UG or distinction master's (~4.5/5)",
+   "number_min": 4.5,
+   "number_max": null,
+   "unit": "of 5",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+    "quote": "Have, or expect to achieve, a first-class undergraduate or integrated master's degree, or a distinction in a standalone master’s degree.",
+    "language": "en"
+   }
+  ],
+  "university": "Imperial College London"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Imperial President's PhD Scholarships",
+  "name_uz": "Imperial Prezident PhD stipendiyalari",
+  "provider": "Imperial College London",
+  "website": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Uch bosqich: 1-bosqich 2026-yil 2-noyabr, 2-bosqich 2027-yil 11-yanvar, 3-bosqich 2027-yil 1-mart (23:59 UK). Har yili noyabr–mart.",
+  "value": {
+   "value_text": "Rounds: 2 Nov 2026, 11 Jan 2027, 1 Mar 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-11",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+    "quote": "Round 2 Apply by: 11 January 2027 (23:59 UK time) Decision by: 15 April 2027",
+    "language": "en"
+   }
+  ],
+  "university": "Imperial College London"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "University of Glasgow Global Leadership Scholarship",
+  "name_uz": "Glazgo universiteti Global Leadership stipendiyasi",
+  "provider": "University of Glasgow",
+  "website": "https://gla.ac.uk/scholarships/globalleadershipscholarship",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "University of Glasgow.",
+  "value": {
+   "value_text": "University of Glasgow",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gla.ac.uk/scholarships/globalleadershipscholarship",
+    "quote": "The University of Glasgow has several Global Leadership Scholarships available to International and EU fee students",
+    "language": "en"
+   }
+  ],
+  "university": "University of Glasgow"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "University of Glasgow Global Leadership Scholarship",
+  "name_uz": "Glazgo universiteti Global Leadership stipendiyasi",
+  "provider": "University of Glasgow",
+  "website": "https://gla.ac.uk/scholarships/globalleadershipscholarship",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://gla.ac.uk/scholarships/globalleadershipscholarship",
+  "value": {
+   "value_text": "https://gla.ac.uk/scholarships/globalleadershipscholarship",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gla.ac.uk/scholarships/globalleadershipscholarship",
+    "quote": "The University of Glasgow has several Global Leadership Scholarships available",
+    "language": "en"
+   }
+  ],
+  "university": "University of Glasgow"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "University of Glasgow Global Leadership Scholarship",
+  "name_uz": "Glazgo universiteti Global Leadership stipendiyasi",
+  "provider": "University of Glasgow",
+  "website": "https://gla.ac.uk/scholarships/globalleadershipscholarship",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Faqat o'qish to'lovi chegirmasi (bir yil uchun).",
+  "value": {
+   "value_text": "Tuition fee discount, one year",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gla.ac.uk/scholarships/globalleadershipscholarship",
+    "quote": "The scholarship is awarded as a tuition fees discount for one year only.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Glasgow"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "University of Glasgow Global Leadership Scholarship",
+  "name_uz": "Glazgo universiteti Global Leadership stipendiyasi",
+  "provider": "University of Glasgow",
+  "website": "https://gla.ac.uk/scholarships/globalleadershipscholarship",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "£10 000 o'qish to'lovi chegirmasi.",
+  "value": {
+   "value_text": "£10,000 tuition fee waiver",
+   "number_min": 10000,
+   "number_max": 10000,
+   "unit": "GBP total",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gla.ac.uk/scholarships/globalleadershipscholarship",
+    "quote": "Value £10,000 Tuition Fee Waiver",
+    "language": "en"
+   }
+  ],
+  "university": "University of Glasgow"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "University of Glasgow Global Leadership Scholarship",
+  "name_uz": "Glazgo universiteti Global Leadership stipendiyasi",
+  "provider": "University of Glasgow",
+  "website": "https://gla.ac.uk/scholarships/globalleadershipscholarship",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bir yillik kunduzgi magistratura (2027-yil sentabr).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gla.ac.uk/scholarships/globalleadershipscholarship",
+    "quote": "hold an offer of a place for a full-time 1 year Masters programme for September 2027",
+    "language": "en"
+   }
+  ],
+  "university": "University of Glasgow"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "University of Glasgow Global Leadership Scholarship",
+  "name_uz": "Glazgo universiteti Global Leadership stipendiyasi",
+  "provider": "University of Glasgow",
+  "website": "https://gla.ac.uk/scholarships/globalleadershipscholarship",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar (ro'yxatdagi magistratura dasturlari).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gla.ac.uk/scholarships/globalleadershipscholarship",
+    "quote": "starting a postgraduate taught Masters programme in any discipline for Academic Session 2027/2028",
+    "language": "en"
+   }
+  ],
+  "university": "University of Glasgow"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "University of Glasgow Global Leadership Scholarship",
+  "name_uz": "Glazgo universiteti Global Leadership stipendiyasi",
+  "provider": "University of Glasgow",
+  "website": "https://gla.ac.uk/scholarships/globalleadershipscholarship",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – O'zbekiston mos davlatlar ro'yxatida.",
+  "value": {
+   "value_text": "Uzbekistan in eligible list",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://gla.ac.uk/scholarships/globalleadershipscholarship",
+    "quote": "United States of America Uruguay Uzbekistan Vanuatu",
+    "language": "en"
+   }
+  ],
+  "university": "University of Glasgow"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "University of Glasgow Global Leadership Scholarship",
+  "name_uz": "Glazgo universiteti Global Leadership stipendiyasi",
+  "provider": "University of Glasgow",
+  "website": "https://gla.ac.uk/scholarships/globalleadershipscholarship",
+  "recurring": true,
+  "attribute": "min_gpa",
+  "value_uz": "UK 1-darajali (First Class Honours) ekvivalenti – taxminan 5 ballik shkalada 4,5+.",
+  "value": {
+   "value_text": "UK 1st class equivalent (~4.5/5)",
+   "number_min": 4.5,
+   "number_max": null,
+   "unit": "of 5",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gla.ac.uk/scholarships/globalleadershipscholarship",
+    "quote": "applicants must demonstrate academic excellence and achieve grades equivalent to UK 1st Class Honours",
+    "language": "en"
+   }
+  ],
+  "university": "University of Glasgow"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "University of Glasgow Global Leadership Scholarship",
+  "name_uz": "Glazgo universiteti Global Leadership stipendiyasi",
+  "provider": "University of Glasgow",
+  "website": "https://gla.ac.uk/scholarships/globalleadershipscholarship",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Ariza ochiq, qarorlar navbatma-navbat (offerdan 6 hafta ichida); yopilish sanasi odatda avgust oxirida e'lon qilinadi (taxminan 2027-yil 31-avgust).",
+  "value": {
+   "value_text": "Rolling; closes usually late August",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-08-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gla.ac.uk/scholarships/globalleadershipscholarship",
+    "quote": "Closing date will be confirmed in due course, usually in late August.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Glasgow"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "University of Bristol Think Big Scholarships",
+  "name_uz": "Bristol universiteti Think Big stipendiyalari",
+  "provider": "University of Bristol",
+  "website": "https://www.bristol.ac.uk/international-scholarships/",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "University of Bristol – 2027 uchun £5 mln gacha.",
+  "value": {
+   "value_text": "University of Bristol",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bristol.ac.uk/international-scholarships/",
+    "quote": "We've invested up to £5 million in Think Big scholarships to help international students come to Bristol in 2027.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Bristol"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "University of Bristol Think Big Scholarships",
+  "name_uz": "Bristol universiteti Think Big stipendiyalari",
+  "provider": "University of Bristol",
+  "website": "https://www.bristol.ac.uk/international-scholarships/",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://www.bristol.ac.uk/international-scholarships/",
+  "value": {
+   "value_text": "https://www.bristol.ac.uk/international-scholarships/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bristol.ac.uk/international-scholarships/",
+    "quote": "Our Think Big international scholarships for undergraduate and postgraduate students could help you fund your UK study",
+    "language": "en"
+   }
+  ],
+  "university": "University of Bristol"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "University of Bristol Think Big Scholarships",
+  "name_uz": "Bristol universiteti Think Big stipendiyalari",
+  "provider": "University of Bristol",
+  "website": "https://www.bristol.ac.uk/international-scholarships/",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Faqat o'qish to'lovi chegirmasi.",
+  "value": {
+   "value_text": "Tuition fee discount",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bristol.ac.uk/fees-funding/awards/think-big-postgraduate",
+    "quote": "providing funding towards tuition fees for international students studying eligible undergraduate or postgraduate courses",
+    "language": "en"
+   }
+  ],
+  "university": "University of Bristol"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "University of Bristol Think Big Scholarships",
+  "name_uz": "Bristol universiteti Think Big stipendiyalari",
+  "provider": "University of Bristol",
+  "website": "https://www.bristol.ac.uk/international-scholarships/",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Bakalavriat: £6 500 yoki £13 000 (4 yilgacha har yili). Magistratura: £3 000, £6 500, £13 000 yoki £26 000 (birinchi yil).",
+  "value": {
+   "value_text": "UG £6,500/£13,000 per year; PG £3,000–£26,000",
+   "number_min": 3000,
+   "number_max": 26000,
+   "unit": "GBP",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bristol.ac.uk/international-scholarships/",
+    "quote": "Think Big undergraduate scholarships are valued at £6,500 and £13,000 for up to four years of study. Think Big postgraduate scholarships are valued at £3,000, £6,500, £13,000 and £26,000 for your first year of study.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Bristol"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "University of Bristol Think Big Scholarships",
+  "name_uz": "Bristol universiteti Think Big stipendiyalari",
+  "provider": "University of Bristol",
+  "website": "https://www.bristol.ac.uk/international-scholarships/",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat va bir yillik magistratura (MRes ham).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bristol.ac.uk/fees-funding/awards/think-big-postgraduate",
+    "quote": "any undergraduate course for up to four years of study delivered in person. any one-year postgraduate taught or master’s by research programme delivered in person.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Bristol"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "University of Bristol Think Big Scholarships",
+  "name_uz": "Bristol universiteti Think Big stipendiyalari",
+  "provider": "University of Bristol",
+  "website": "https://www.bristol.ac.uk/international-scholarships/",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bristol.ac.uk/fees-funding/awards/think-big-postgraduate",
+    "quote": "any undergraduate course for up to four years of study delivered in person.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Bristol"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "University of Bristol Think Big Scholarships",
+  "name_uz": "Bristol universiteti Think Big stipendiyalari",
+  "provider": "University of Bristol",
+  "website": "https://www.bristol.ac.uk/international-scholarships/",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – Overseas to'lov toifasidagi barcha xalqaro talabalar.",
+  "value": {
+   "value_text": "Any overseas-fee student",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.bristol.ac.uk/fees-funding/awards/think-big-postgraduate",
+    "quote": "you are classed as an overseas student for fee purposes",
+    "language": "en"
+   }
+  ],
+  "university": "University of Bristol"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "University of Bristol Think Big Scholarships",
+  "name_uz": "Bristol universiteti Think Big stipendiyalari",
+  "provider": "University of Bristol",
+  "website": "https://www.bristol.ac.uk/international-scholarships/",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2027-yil sentabr qabuli uchun: 2027-yil 19-mart, 13:00 (UK). Ariza 2026-yil 27-oktabrda ochilgan; natijalar may oyida. Har yili mart.",
+  "value": {
+   "value_text": "19 March 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-19",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bristol.ac.uk/fees-funding/awards/think-big-postgraduate",
+    "quote": "The application deadline is 19 March 2027 at 1 pm UK time.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Bristol"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Clarendon Fund Scholarships",
+  "name_uz": "Clarendon jamg'armasi stipendiyalari (Oksford)",
+  "provider": "University of Oxford",
+  "website": "https://www.ox.ac.uk/clarendon",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Clarendon Fund, Oksford universiteti.",
+  "value": {
+   "value_text": "Clarendon Fund, University of Oxford",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://drexel.edu/pennoni/urep/fellowships/finding-fellowships/clarendon_scholarship",
+    "quote": "The Clarendon Fund offers full scholarships to academically excellent graduate students at Oxford University.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Oxford"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Clarendon Fund Scholarships",
+  "name_uz": "Clarendon jamg'armasi stipendiyalari (Oksford)",
+  "provider": "University of Oxford",
+  "website": "https://www.ox.ac.uk/clarendon",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://www.ox.ac.uk/clarendon",
+  "value": {
+   "value_text": "https://www.ox.ac.uk/clarendon",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://drexel.edu/pennoni/urep/fellowships/finding-fellowships/clarendon_scholarship",
+    "quote": "The Clarendon Fund offers full scholarships to academically excellent graduate students at Oxford University.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Oxford"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Clarendon Fund Scholarships",
+  "name_uz": "Clarendon jamg'armasi stipendiyalari (Oksford)",
+  "provider": "University of Oxford",
+  "website": "https://www.ox.ac.uk/clarendon",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish va kollej to'lovlari + yashash xarajatlari uchun grant.",
+  "value": {
+   "value_text": "Full: fees + living grant",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://drexel.edu/pennoni/urep/fellowships/finding-fellowships/clarendon_scholarship",
+    "quote": "The scholarship covers tuition and college fees as well as a generous grant for living expenses.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Oxford"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Clarendon Fund Scholarships",
+  "name_uz": "Clarendon jamg'armasi stipendiyalari (Oksford)",
+  "provider": "University of Oxford",
+  "website": "https://www.ox.ac.uk/clarendon",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura va DPhil (PhD).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://drexel.edu/pennoni/urep/fellowships/finding-fellowships/clarendon_scholarship",
+    "quote": "across all degree-bearing subjects at graduate level (full-time and part-time, Master's and DPhil) at the University of Oxford",
+    "language": "en"
+   }
+  ],
+  "university": "University of Oxford"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Clarendon Fund Scholarships",
+  "name_uz": "Clarendon jamg'armasi stipendiyalari (Oksford)",
+  "provider": "University of Oxford",
+  "website": "https://www.ox.ac.uk/clarendon",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://drexel.edu/pennoni/urep/fellowships/finding-fellowships/clarendon_scholarship",
+    "quote": "across all degree-bearing subjects at graduate level",
+    "language": "en"
+   }
+  ],
+  "university": "University of Oxford"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Clarendon Fund Scholarships",
+  "name_uz": "Clarendon jamg'armasi stipendiyalari (Oksford)",
+  "provider": "University of Oxford",
+  "website": "https://www.ox.ac.uk/clarendon",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – istalgan fuqarolikdagi nomzodlar.",
+  "value": {
+   "value_text": "Any citizenship",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://drexel.edu/pennoni/urep/fellowships/finding-fellowships/clarendon_scholarship",
+    "quote": "Applicants of any citizenship are eligible.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Oxford"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Clarendon Fund Scholarships",
+  "name_uz": "Clarendon jamg'armasi stipendiyalari (Oksford)",
+  "provider": "University of Oxford",
+  "website": "https://www.ox.ac.uk/clarendon",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Alohida ariza yo'q: Oksfordga magistratura/DPhil arizasini yanvar muddatigacha topshirganlar avtomatik ko'rib chiqiladi; faqat akademik a'lochilik va salohiyat asosida.",
+  "value": {
+   "value_text": "Automatic consideration if applied by January deadline",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://drexel.edu/pennoni/urep/fellowships/finding-fellowships/clarendon_scholarship",
+    "quote": "All graduate applicants who apply for study at the University by the January deadline will be automatically considered for this scholarship.",
+    "language": "en"
+   }
+  ],
+  "university": "University of Oxford"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Coventry University Group Scholarship",
+  "name_uz": "Coventry University Group stipendiyasi",
+  "provider": "Coventry University",
+  "website": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/coventry-university-group-scholarship/",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Coventry University Group (Coventry, London, Scarborough kampuslari).",
+  "value": {
+   "value_text": "Coventry University Group",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/coventry-university-group-scholarship/",
+    "quote": "applies to all Coventry University Group UK campuses: Coventry University, Coventry University London, CU Coventry, CU London and CU Scarborough",
+    "language": "en"
+   }
+  ],
+  "university": "Coventry University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Coventry University Group Scholarship",
+  "name_uz": "Coventry University Group stipendiyasi",
+  "provider": "Coventry University",
+  "website": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/coventry-university-group-scholarship/",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/coventry-university-group-scholarship/",
+  "value": {
+   "value_text": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/coventry-university-group-scholarship/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/coventry-university-group-scholarship/",
+    "quote": "Coventry University Group Scholarship Award value £2,000 each year",
+    "language": "en"
+   }
+  ],
+  "university": "Coventry University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Coventry University Group Scholarship",
+  "name_uz": "Coventry University Group stipendiyasi",
+  "provider": "Coventry University",
+  "website": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/coventry-university-group-scholarship/",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Faqat o'qish to'lovi chegirmasi (har yili £2 000).",
+  "value": {
+   "value_text": "Tuition discount",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/coventry-university-group-scholarship/",
+    "quote": "save £2,000 off your tuition fee each year with our Coventry University Group Scholarship",
+    "language": "en"
+   }
+  ],
+  "university": "Coventry University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Coventry University Group Scholarship",
+  "name_uz": "Coventry University Group stipendiyasi",
+  "provider": "Coventry University",
+  "website": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/coventry-university-group-scholarship/",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Har o'quv yili uchun £2 000 (3 yillik bakalavriatda jami £6 000).",
+  "value": {
+   "value_text": "£2,000 per year",
+   "number_min": 2000,
+   "number_max": 6000,
+   "unit": "GBP",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/coventry-university-group-scholarship/",
+    "quote": "save £2,000 off your tuition fee each year with our Coventry University Group Scholarship. For three-year bachelor students, this is a saving of £6,000.",
+    "language": "en"
+   }
+  ],
+  "university": "Coventry University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Coventry University Group Scholarship",
+  "name_uz": "Coventry University Group stipendiyasi",
+  "provider": "Coventry University",
+  "website": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/coventry-university-group-scholarship/",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Kunduzgi bakalavriat va magistratura (2026/27 va 2027/28 qabullari).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/coventry-university-group-scholarship/",
+    "quote": "The scholarship/discount is only available for taught full-time undergraduate or postgraduate degrees.",
+    "language": "en"
+   }
+  ],
+  "university": "Coventry University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Coventry University Group Scholarship",
+  "name_uz": "Coventry University Group stipendiyasi",
+  "provider": "Coventry University",
+  "website": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/coventry-university-group-scholarship/",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/coventry-university-group-scholarship/",
+    "quote": "Study a bachelor's or master's degree in any of our six intakes",
+    "language": "en"
+   }
+  ],
+  "university": "Coventry University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Coventry University Group Scholarship",
+  "name_uz": "Coventry University Group stipendiyasi",
+  "provider": "Coventry University",
+  "website": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/coventry-university-group-scholarship/",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – Buyuk Britaniya va YeI dan tashqari barcha o'z hisobidan o'qiydigan xalqaro talabalar (homiylik qilinganlar bundan mustasno).",
+  "value": {
+   "value_text": "International excluding UK and EU; self-funded",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/coventry-university-group-scholarship/",
+    "quote": "Citizenship International excluding UK and EU",
+    "language": "en"
+   }
+  ],
+  "university": "Coventry University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Coventry University Group Scholarship",
+  "name_uz": "Coventry University Group stipendiyasi",
+  "provider": "Coventry University",
+  "website": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/coventry-university-group-scholarship/",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Ariza shart emas: offer xatida ko'rsatilgan sanagacha CAS depozitini to'lash va o'qishga muvaffaqiyatli yozilish kifoya; chegirma ro'yxatdan o'tgandan keyin qo'llaniladi.",
+  "value": {
+   "value_text": "Automatic on CAS deposit + enrolment",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/coventry-university-group-scholarship/",
+    "quote": "There is no application process but to be eligible, the applicant’s full CAS deposit will need to be cleared",
+    "language": "en"
+   }
+  ],
+  "university": "Coventry University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Serum Institute Pathways to Excellence in Health and Life Sciences Scholarship (Westminster)",
+  "name_uz": "Westminster: Serum Institute sog'liqni saqlash va hayot fanlari stipendiyasi",
+  "provider": "University of Westminster",
+  "website": "https://www.westminster.ac.uk/study/prospective-students/fees-and-funding/scholarships/international-postgraduate-scholarships",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "University of Westminster – bitiruvchi Adar C. Poonawalla (Serum Institute) xayriyasi hisobidan.",
+  "value": {
+   "value_text": "University of Westminster / Serum Institute gift",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.westminster.ac.uk/study/prospective-students/fees-and-funding/scholarships/international-postgraduate-scholarships",
+    "quote": "Established through a landmark gift from alumnus Adar C. Poonawalla, the programme aims to remove financial barriers",
+    "language": "en"
+   }
+  ],
+  "university": "University of Westminster"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Serum Institute Pathways to Excellence in Health and Life Sciences Scholarship (Westminster)",
+  "name_uz": "Westminster: Serum Institute sog'liqni saqlash va hayot fanlari stipendiyasi",
+  "provider": "University of Westminster",
+  "website": "https://www.westminster.ac.uk/study/prospective-students/fees-and-funding/scholarships/international-postgraduate-scholarships",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://www.westminster.ac.uk/study/prospective-students/fees-and-funding/scholarships/international-postgraduate-scholarships",
+  "value": {
+   "value_text": "https://www.westminster.ac.uk/study/prospective-students/fees-and-funding/scholarships/international-postgraduate-scholarships",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.westminster.ac.uk/study/prospective-students/fees-and-funding/scholarships/international-postgraduate-scholarships",
+    "quote": "The Pathways to Excellence in Health and Life Sciences Programme offers scholarships specifically for international students",
+    "language": "en"
+   }
+  ],
+  "university": "University of Westminster"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Serum Institute Pathways to Excellence in Health and Life Sciences Scholarship (Westminster)",
+  "name_uz": "Westminster: Serum Institute sog'liqni saqlash va hayot fanlari stipendiyasi",
+  "provider": "University of Westminster",
+  "website": "https://www.westminster.ac.uk/study/prospective-students/fees-and-funding/scholarships/international-postgraduate-scholarships",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "O'qish to'lovidan to'liq ozod qilish (kursning standart muddati uchun) va qo'shimcha to'lovlar.",
+  "value": {
+   "value_text": "Full tuition waiver and more",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.westminster.ac.uk/study/prospective-students/fees-and-funding/scholarships/international-postgraduate-scholarships",
+    "quote": "Amount : Full tuition fee waiver for the standard duration of the course and more. Deadline : 16 April 2027",
+    "language": "en"
+   }
+  ],
+  "university": "University of Westminster"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Serum Institute Pathways to Excellence in Health and Life Sciences Scholarship (Westminster)",
+  "name_uz": "Westminster: Serum Institute sog'liqni saqlash va hayot fanlari stipendiyasi",
+  "provider": "University of Westminster",
+  "website": "https://www.westminster.ac.uk/study/prospective-students/fees-and-funding/scholarships/international-postgraduate-scholarships",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura (sog'liqni saqlash va hayot fanlari).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.westminster.ac.uk/study/prospective-students/fees-and-funding/scholarships/international-postgraduate-scholarships",
+    "quote": "offers scholarships specifically for international students studying health and life sciences at the University of Westminster",
+    "language": "en"
+   }
+  ],
+  "university": "University of Westminster"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Serum Institute Pathways to Excellence in Health and Life Sciences Scholarship (Westminster)",
+  "name_uz": "Westminster: Serum Institute sog'liqni saqlash va hayot fanlari stipendiyasi",
+  "provider": "University of Westminster",
+  "website": "https://www.westminster.ac.uk/study/prospective-students/fees-and-funding/scholarships/international-postgraduate-scholarships",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Sog'liqni saqlash va hayot fanlari (tibbiyot, biologiya).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine",
+    "natural_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.westminster.ac.uk/study/prospective-students/fees-and-funding/scholarships/international-postgraduate-scholarships",
+    "quote": "offers scholarships specifically for international students studying health and life sciences at the University of Westminster",
+    "language": "en"
+   }
+  ],
+  "university": "University of Westminster"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Serum Institute Pathways to Excellence in Health and Life Sciences Scholarship (Westminster)",
+  "name_uz": "Westminster: Serum Institute sog'liqni saqlash va hayot fanlari stipendiyasi",
+  "provider": "University of Westminster",
+  "website": "https://www.westminster.ac.uk/study/prospective-students/fees-and-funding/scholarships/international-postgraduate-scholarships",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha (ehtimol) – xalqaro talabalar uchun; fuqarolik bo'yicha cheklov sahifada ko'rsatilmagan.",
+  "value": {
+   "value_text": "International students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.westminster.ac.uk/study/prospective-students/fees-and-funding/scholarships/international-postgraduate-scholarships",
+    "quote": "The Serum Institute Pathways to Excellence in Health and Life Sciences Programme for International Students",
+    "language": "en"
+   }
+  ],
+  "university": "University of Westminster"
+ },
+ {
+  "entity": "grant",
+  "iso2": "GB",
+  "name": "Serum Institute Pathways to Excellence in Health and Life Sciences Scholarship (Westminster)",
+  "name_uz": "Westminster: Serum Institute sog'liqni saqlash va hayot fanlari stipendiyasi",
+  "provider": "University of Westminster",
+  "website": "https://www.westminster.ac.uk/study/prospective-students/fees-and-funding/scholarships/international-postgraduate-scholarships",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2027-yil sentabr qabuli uchun: 2027-yil 16-aprel.",
+  "value": {
+   "value_text": "16 April 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-16",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.westminster.ac.uk/study/prospective-students/fees-and-funding/scholarships/international-postgraduate-scholarships",
+    "quote": "Full tuition fee waiver for the standard duration of the course and more. Deadline : 16 April 2027",
+    "language": "en"
+   }
+  ],
+  "university": "University of Westminster"
+ }
+]

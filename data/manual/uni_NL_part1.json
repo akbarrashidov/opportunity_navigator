@@ -1,0 +1,635 @@
+[
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "University of Amsterdam",
+  "name_uz": "Amsterdam universiteti (UvA)",
+  "city": "Amsterdam",
+  "website": "https://www.uva.nl/en",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.uva.nl/en — magistratura arizasi: https://www.uva.nl/en/education/admissions/masters/applying-for-a-masters-programme.html. 20 dan ortiq inglizcha bakalavr va 150 dan ortiq inglizcha magistratura dasturi.",
+  "value": {
+   "value_text": "https://www.uva.nl/en/education/admissions/masters/applying-for-a-masters-programme.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uva.nl/en/education/master-s/how-to-apply/applying-for-a-degree-programme.html",
+    "quote": "Choose from over 20 English-taught programmes",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uva.nl/en/education/master-s/how-to-apply/applying-for-a-degree-programme.html",
+    "quote": "The UvA offers over 150 English-taught programmes",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "University of Amsterdam",
+  "name_uz": "Amsterdam universiteti (UvA)",
+  "city": "Amsterdam",
+  "website": "https://www.uva.nl/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 60-o'rin (THE 2026: 62-o'rin).",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 60,
+   "number_max": 60,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Amsterdam",
+    "quote": "QS World [ 45 ] 60 (2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "University of Amsterdam",
+  "name_uz": "Amsterdam universiteti (UvA)",
+  "city": "Amsterdam",
+  "website": "https://www.uva.nl/en",
+  "attribute": "fields_offered",
+  "value_uz": "Gumanitar fanlar, ijtimoiy fanlar, iqtisod va biznes, tabiiy fanlar, IT, huquq, tibbiyot (7 fakultet).",
+  "value": {
+   "value_text": "Seven faculties: Humanities, Social and Behavioural Sciences, Economics and Business, Science, Law, Medicine, Dentistry.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "social_sciences",
+    "business",
+    "natural_sciences",
+    "it",
+    "law",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Amsterdam",
+    "quote": "The university is organised into seven faculties: Humanities , Social and Behavioural Sciences , Economics and Business , Science , Law , Medicine , Dentistry .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "University of Amsterdam",
+  "name_uz": "Amsterdam universiteti (UvA)",
+  "city": "Amsterdam",
+  "website": "https://www.uva.nl/en",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): Artificial Intelligence; Data Science (Information Studies); Data Science and Business Analytics; Econometrics; Economics; Business Economics; Behavioural Data Science (Psychology); Advanced LLM in Technology Governance; Management of International Business and Trade.",
+  "value": {
+   "value_text": "English-taught master's examples",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Artificial Intelligence (EN)",
+    "MSc Data Science - Information Studies (EN)",
+    "MSc Data Science and Business Analytics (EN)",
+    "MSc Econometrics (EN)",
+    "MSc Economics (EN)",
+    "MSc Business Economics (EN)",
+    "MSc Behavioural Data Science (EN)",
+    "Advanced LLM Technology Governance (EN)",
+    "MSc Business Administration - International Business and Trade (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uva.nl/en/education/master-s/master-s-programmes/masters-programmes.html",
+    "quote": "Artificial Intelligence Artificial intelligence is the field of research that focuses on development and understanding of intelligent computational processes. [ English Full-time ]",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uva.nl/en/education/master-s/master-s-programmes/masters-programmes.html",
+    "quote": "Data Science (Information Studies) Data scientists are needed to give meaning to the sea of data that surrounds us.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uva.nl/en/education/master-s/master-s-programmes/masters-programmes.html",
+    "quote": "Econometrics Get theoretic and practical training in the quantitative analysis of issues in economics and finance.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Utrecht University",
+  "name_uz": "Utrext universiteti",
+  "city": "Utrecht",
+  "website": "https://www.uu.nl/en",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.uu.nl/en; magistratura qabuli: https://www.uu.nl/en/masters/application-and-admission",
+  "value": {
+   "value_text": "https://www.uu.nl/en/masters/application-and-admission",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uu.nl/en/masters/applied-data-science/application-and-admission/degree-from-a-non-dutch-research-university",
+    "quote": "Our International Students Admission’s office will verify whether a non-Dutch degree is equivalent to a Bachelor’s degree at a Dutch research university",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Utrecht University",
+  "name_uz": "Utrext universiteti",
+  "city": "Utrecht",
+  "website": "https://www.uu.nl/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 113-o'rin (ARWU 2026: 60).",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 113,
+   "number_max": 113,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Utrecht_University",
+    "quote": "QS World [ 23 ] =113 (2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Utrecht University",
+  "name_uz": "Utrext universiteti",
+  "city": "Utrecht",
+  "website": "https://www.uu.nl/en",
+  "attribute": "fields_offered",
+  "value_uz": "7 fakultet: gumanitar fanlar; huquq, iqtisod va boshqaruv; geofanlar; tabiiy fanlar (IT, data science); ijtimoiy va xulq-atvor fanlari; tibbiyot; veterinariya.",
+  "value": {
+   "value_text": "Seven faculties incl. Humanities; Law, Economics & Governance; Geosciences; Science; Social & Behavioural Sciences; Medicine; Veterinary Medicine.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "law",
+    "business",
+    "natural_sciences",
+    "it",
+    "social_sciences",
+    "medicine",
+    "agriculture"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Utrecht_University",
+    "quote": "The two large faculties of Humanities and Law, Economics & Governance are situated in the city centre of Utrecht.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Utrecht_University",
+    "quote": "which offer 58 undergraduate degree programmes and over 148 graduate programmes.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Utrecht University",
+  "name_uz": "Utrext universiteti",
+  "city": "Utrecht",
+  "website": "https://www.uu.nl/en",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari talabalar uchun magistratura (masalan, Applied Data Science): 2026/27 — 25 306 EUR, 2027/28 — 26 100 EUR yiliga. EI talabalari: 2 771 EUR (2027/28). 2027/28 dan non-EEA to'lovlar ~3 000 EUR ga oshirilmoqda.",
+  "value": {
+   "value_text": "Non-EU master (Applied Data Science): EUR 25,306 (2026-27), EUR 26,100 (2027-28).",
+   "number_min": 25306,
+   "number_max": 26100,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uu.nl/en/masters/applied-data-science/tuition-fees-and-financial-support",
+    "quote": "The tuition fee for this programme is € 25,306 for the academic year 2026-2027 and € 26,100 for the academic year 2027-2028 (non-EU/EEA institutional fee).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Utrecht University",
+  "name_uz": "Utrext universiteti",
+  "city": "Utrecht",
+  "website": "https://www.uu.nl/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: tanlov asosida; Gollandiya tadqiqot universiteti bakalavriga ekvivalent diplom (Nuffic standartlari bo'yicha baholanadi), dasturga oid kurslar (masalan, ADS uchun statistika 7,5 EC va dasturlash 7,5 EC), motivatsion xat, CV, transkript, ingliz tili sertifikati, pasport; ariza to'lovi.",
+  "value": {
+   "value_text": "Selective master's: equivalent bachelor's (Nuffic), prerequisite courses, motivation, CV, transcript, English test, passport.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uu.nl/en/masters/applied-data-science/application-and-admission/degree-from-a-non-dutch-research-university",
+    "quote": "A scan of your diploma (if necessary with official translations ) or Proof of anticipated degree A scan of your transcript (if necessary with official translations ) Motivation statement Curriculum vitae / resume A scan of your official English language test report or certificate. Passport copy",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Utrecht University",
+  "name_uz": "Utrext universiteti",
+  "city": "Utrecht",
+  "website": "https://www.uu.nl/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura (sentyabr qabuli): arizalar 1-oktabrdan; stipendiyaga da'vogarlar uchun 1-fevral; EI dan tashqari pasport egalari uchun 1-aprel; EI fuqarolari 1-iyun. Keyingi: 2027-yil 1-aprel (stipendiya bilan — 2027-yil 1-fevral).",
+  "value": {
+   "value_text": "Master: scholarship candidates 1 Feb; non-EU 1 Apr; EU 1 Jun.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uu.nl/en/masters/applied-data-science/application-and-admission/degree-from-a-non-dutch-research-university",
+    "quote": "Application deadline for scholarship candidates 1 February Application deadline for Non-EU passport holders 1 April",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Leiden University",
+  "name_uz": "Leyden universiteti",
+  "city": "Leiden",
+  "website": "https://www.universiteitleiden.nl/en",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.universiteitleiden.nl/en (Leyden va Gaaga kampuslari).",
+  "value": {
+   "value_text": "https://www.universiteitleiden.nl/en/education",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/computer-science/admission-and-application/tuition-fees",
+    "quote": "Your tuition fee depends on a number of factors, such as your nationality and your previous Dutch higher-education qualifications.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Leiden University",
+  "name_uz": "Leyden universiteti",
+  "city": "Leiden",
+  "website": "https://www.universiteitleiden.nl/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 119-o'rin (THE 2025: 73).",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 119,
+   "number_max": 119,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Leiden_University",
+    "quote": "QS World [ 41 ] =119 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Leiden University",
+  "name_uz": "Leyden universiteti",
+  "city": "Leiden",
+  "website": "https://www.universiteitleiden.nl/en",
+  "attribute": "fields_offered",
+  "value_uz": "7 fakultet: arxeologiya, boshqaruv va global masalalar, gumanitar fanlar, huquq, tibbiyot (LUMC), tabiiy fanlar (IT), ijtimoiy va xulq-atvor fanlari.",
+  "value": {
+   "value_text": "Seven faculties: Archaeology, Governance and Global Affairs, Humanities, Law, Medicine/LUMC, Science, Social and Behavioural Sciences.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "social_sciences",
+    "law",
+    "medicine",
+    "natural_sciences",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Leiden_University",
+    "quote": "The university is divided into seven major faculties which offer approximately 50 undergraduate degree programmes and over 100 graduate programmes. Archaeology Governance and Global Affairs Humanities Law Medicine / LUMC Science Social and Behavioural Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Leiden University",
+  "name_uz": "Leyden universiteti",
+  "city": "Leiden",
+  "website": "https://www.universiteitleiden.nl/en",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari talabalar uchun magistratura (masalan, MSc Computer Science) 2027/28: yiliga 23 300 EUR; EI talabalari 2 771 EUR.",
+  "value": {
+   "value_text": "Non-EU master (Computer Science) 2027-28: EUR 23,300/year.",
+   "number_min": 23300,
+   "number_max": 23300,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/computer-science/admission-and-application/tuition-fees",
+    "quote": "The tuition fees for the academic year 2027-2028 are: Dutch, EU/EEA, Swiss and Surinamese students: €2,771 per year Non-EU/EEA students €23,300 per year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Leiden University",
+  "name_uz": "Leyden universiteti",
+  "city": "Leiden",
+  "website": "https://www.universiteitleiden.nl/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: tegishli bakalavr diplomi (masalan, Computer Science uchun informatika yo'nalishida kamida 90 EC), IELTS Academic 6.5 (har bir qism 6.0), test natijasi 2 yildan eski bo'lmasligi kerak; kamchiliklar 30 EC gacha bo'lsa pre-master.",
+  "value": {
+   "value_text": "Relevant bachelor's; IELTS Academic 6.5 overall (6.0 each); test <2 years old.",
+   "number_min": 6.5,
+   "number_max": null,
+   "unit": "IELTS",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/computer-science/admission-and-application/admission-requirements",
+    "quote": "IELTS Academic: 6.5 overall, with at least 6.0 for each separate component score.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Delft University of Technology",
+  "name_uz": "Delft texnologiya universiteti (TU Delft)",
+  "city": "Delft",
+  "website": "https://www.tudelft.nl/en",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.tudelft.nl/en (qabul: https://www.tudelft.nl/en/education/admission-and-application).",
+  "value": {
+   "value_text": "https://www.tudelft.nl/en/education/admission-and-application",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinnl.org/dutch-education/studies/computer-science-and-engineering-796-delft-university-of-technology",
+    "quote": "Admission URL (English) https://www.tudelft.nl/en/onderwijs/opleidingen/bachelors/computer-science-and-engineering/bachelor-of-computer-science-and-engineering/from-application-to-enrollment/admission-requirements",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Delft University of Technology",
+  "name_uz": "Delft texnologiya universiteti (TU Delft)",
+  "city": "Delft",
+  "website": "https://www.tudelft.nl/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2025 reytingida 49-o'rin (Niderlandiyada eng yuqori).",
+  "value": {
+   "value_text": "QS 2025",
+   "number_min": 49,
+   "number_max": 49,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Delft_University_of_Technology",
+    "quote": "QS World [ 76 ] 49 (2025)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Delft University of Technology",
+  "name_uz": "Delft texnologiya universiteti (TU Delft)",
+  "city": "Delft",
+  "website": "https://www.tudelft.nl/en",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik (aerokosmik, mexanika, elektrotexnika, qurilish), IT (informatika, matematika), arxitektura, sanoat dizayni, tabiiy fanlar.",
+  "value": {
+   "value_text": "Engineering, IT/computer science, architecture, industrial design, applied sciences.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Delft_University_of_Technology",
+    "quote": "The faculties with the highest percentage number of international students study at Aerospace Engineering (46%) and Electrical Engineering, Mathematics, and Computer Science (38%).",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Delft_University_of_Technology",
+    "quote": "The Faculty of Architecture is currently housed in the university's former main building.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Delft University of Technology",
+  "name_uz": "Delft texnologiya universiteti (TU Delft)",
+  "city": "Delft",
+  "website": "https://www.tudelft.nl/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr (masalan, BSc Computer Science and Engineering, ingliz tilida, 3 yil): IELTS kamida 6.5 yoki TOEFL iBT 90; xorijiy attestat matematika/fizika bo'yicha baholanadi; ko'p dasturlarda numerus fixus tanlovi.",
+  "value": {
+   "value_text": "Bachelor CSE: IELTS 6.5 / TOEFL iBT 90.",
+   "number_min": 6.5,
+   "number_max": null,
+   "unit": "IELTS",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinnl.org/dutch-education/studies/computer-science-and-engineering-796-delft-university-of-technology",
+    "quote": "Language requirements 6.5 IELTS overall band 90 TOEFL internet based",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Delft University of Technology",
+  "name_uz": "Delft texnologiya universiteti (TU Delft)",
+  "city": "Delft",
+  "website": "https://www.tudelft.nl/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr (numerus fixus, masalan CSE): EI va EI dan tashqari arizachilar uchun 15-yanvar (1-sentyabrda boshlanadi). Magistratura muddatlari dasturga bog'liq. Keyingi: 2027-yil 15-yanvar.",
+  "value": {
+   "value_text": "Bachelor CSE: 15 January for both EU and non-EU (start 1 Sep).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinnl.org/dutch-education/studies/computer-science-and-engineering-796-delft-university-of-technology",
+    "quote": "Start date App. deadline EU/EEA App. deadline Non-EU/EEA 1 Sep '27 15 Jan '27 15 Jan '27",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Delft University of Technology",
+  "name_uz": "Delft texnologiya universiteti (TU Delft)",
+  "city": "Delft",
+  "website": "https://www.tudelft.nl/en",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Computer Science and Engineering (BSc, 3 yil).",
+  "value": {
+   "value_text": "BSc Computer Science and Engineering (EN, 3 years)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Computer Science and Engineering (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinnl.org/dutch-education/studies/computer-science-and-engineering-796-delft-university-of-technology",
+    "quote": "Language English",
+    "language": "en"
+   }
+  ]
+ }
+]

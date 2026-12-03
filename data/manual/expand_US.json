@@ -1,0 +1,3999 @@
+[
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Johns Hopkins University",
+  "name_uz": "Jons Xopkins universiteti",
+  "city": "Baltimore",
+  "website": "https://www.jhu.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://apply.jhu.edu/international-applicants/",
+  "value": {
+   "value_text": "https://apply.jhu.edu/international-applicants/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.jhu.edu/international-applicants/",
+    "quote": "Yes, Hopkins offers a small number of merit scholarships to international citizens each year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Johns Hopkins University",
+  "name_uz": "Jons Xopkins universiteti",
+  "city": "Baltimore",
+  "website": "https://www.jhu.edu/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 20-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 20,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Johns_Hopkins_University",
+    "quote": "Global ARWU [ 112 ] 19 QS [ 113 ] 20 THE [ 114 ] 16",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Johns Hopkins University",
+  "name_uz": "Jons Xopkins universiteti",
+  "city": "Baltimore",
+  "website": "https://www.jhu.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, IT/informatika, tabiiy fanlar, ijtimoiy fanlar, gumanitar fanlar, tibbiyot.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "social_sciences",
+    "humanities",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.jhu.edu/academics/majors-minors-programs/",
+    "quote": "Biology Major Biomedical Engineering Major Biophysics Major ... Computer Science Major Minor ... Economics Major Minor",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Johns_Hopkins_University",
+    "quote": "The university's two undergraduate divisions, the Zanvyl Krieger School of Arts and Sciences and the Whiting School of Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Johns Hopkins University",
+  "name_uz": "Jons Xopkins universiteti",
+  "city": "Baltimore",
+  "website": "https://www.jhu.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Biotibbiyot muhandisligi, Kompyuter fanlari, Kompyuter muhandisligi, Elektrotexnika, Kimyo va biomolekulyar muhandislik, Amaliy matematika va statistika, Iqtisodiyot, Xalqaro tadqiqotlar, Kognitiv fanlar, Biofizika.",
+  "value": {
+   "value_text": "BS Biomedical Engineering (EN); BS Computer Science (EN); BS Computer Engineering (EN); BS Electrical Engineering (EN); BS Chemical and Biomolecular Engineering (EN); BS Applied Mathematics and Statistics (EN); BA Economics (EN); BA International Studies (EN); BA Cognitive Science (EN); BS Biophysics (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS Biomedical Engineering (EN)",
+    "BS Computer Science (EN)",
+    "BS Computer Engineering (EN)",
+    "BS Electrical Engineering (EN)",
+    "BS Chemical and Biomolecular Engineering (EN)",
+    "BS Applied Mathematics and Statistics (EN)",
+    "BA Economics (EN)",
+    "BA International Studies (EN)",
+    "BA Cognitive Science (EN)",
+    "BS Biophysics (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.jhu.edu/academics/majors-minors-programs/",
+    "quote": "Biomedical Engineering Major Biophysics Major ... Chemical and Biomolecular Engineering Major ... Computer Engineering Major ... Computer Science Major Minor ... Economics Major Minor Electrical Engineering Major ... International Studies Major",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Johns Hopkins University",
+  "name_uz": "Jons Xopkins universiteti",
+  "city": "Baltimore",
+  "website": "https://www.jhu.edu/",
+  "attribute": "tuition",
+  "value_uz": "2026-27 o'quv yili uchun to'liq o'qish narxi (o'qish haqi, yig'imlar, yotoqxona va ovqat) taxminan 95 000 USD. Xalqaro talabalar uchun ehtiyojga asoslangan yordam mavjud.",
+  "value": {
+   "value_text": "Estimated total cost of attendance 2026-27: USD 95,000 (tuition, fees, housing, meals)",
+   "number_min": 95000,
+   "number_max": 95000,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.jhu.edu/tuition-aid/estimate-your-college-costs/",
+    "quote": "For the 2026–27 academic year, that total is estimated at $95,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Johns Hopkins University",
+  "name_uz": "Jons Xopkins universiteti",
+  "city": "Baltimore",
+  "website": "https://www.jhu.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Birinchi kurs: Early Decision I - 2026-yil 1-noyabr; Early Decision II va Regular Decision - 2027-yil 2-yanvar; transfer - 2027-yil 1-mart. Har yili shu tartibda.",
+  "value": {
+   "value_text": "ED I Nov 1, 2026; ED II & RD Jan 2, 2027; transfer Mar 1, 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-02",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.jhu.edu/how-to-apply/application-deadlines-requirements/",
+    "quote": "Application Deadline November 1, 2026 January 2, 2027 January 2, 2027 March 1, 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Johns Hopkins University",
+  "name_uz": "Jons Xopkins universiteti",
+  "city": "Baltimore",
+  "website": "https://www.jhu.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Common App/Coalition orqali ariza; standart test (SAT/ACT) talab qilinadi; ona tili ingliz bo'lmaganlar uchun TOEFL, IELTS, Duolingo yoki Cambridge imtihoni tavsiya etiladi.",
+  "value": {
+   "value_text": "Standardized testing required; TOEFL/IELTS/DET/Cambridge recommended for non-native speakers",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.jhu.edu/international-applicants/",
+    "quote": "Yes, standardized testing is required to be considered for admission to Hopkins. TOEFL, IELTS, the Duolingo English Test (DET), or the Cambridge English Exam are recommended",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Johns Hopkins University",
+  "name_uz": "Jons Xopkins universiteti",
+  "city": "Baltimore",
+  "website": "https://www.jhu.edu/",
+  "attribute": "university_scholarships",
+  "value_uz": "Xalqaro talabalarga oz sonli merit (iqtidor) stipendiyalari beriladi, alohida ariza talab qilinmaydi; ehtiyojga asoslangan yordam ham mavjud.",
+  "value": {
+   "value_text": "Small number of merit scholarships for international citizens; no separate application",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "JHU merit scholarships for international citizens (partial)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.jhu.edu/international-applicants/",
+    "quote": "Yes, Hopkins offers a small number of merit scholarships to international citizens each year. There is no additional application",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Carnegie Mellon University",
+  "name_uz": "Karnegi-Mellon universiteti",
+  "city": "Pittsburgh",
+  "website": "https://www.cmu.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://www.cmu.edu/admission/admission/international-applicants",
+  "value": {
+   "value_text": "https://www.cmu.edu/admission/admission/international-applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.cmu.edu/admission/admission/international-applicants",
+    "quote": "If your native language is not English, official results from the Test of English as a Foreign Language (TOEFL)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Carnegie Mellon University",
+  "name_uz": "Karnegi-Mellon universiteti",
+  "city": "Pittsburgh",
+  "website": "https://www.cmu.edu/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 52-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 52,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+    "quote": "QS [ 89 ] 52 THE [ 90 ] 24",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Carnegie Mellon University",
+  "name_uz": "Karnegi-Mellon universiteti",
+  "city": "Pittsburgh",
+  "website": "https://www.cmu.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, IT/informatika, san'at, gumanitar fanlar, ijtimoiy fanlar, tabiiy fanlar, biznes.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "arts",
+    "humanities",
+    "social_sciences",
+    "natural_sciences",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+    "quote": "consists of seven colleges, focusing on the fields of engineering , fine arts , humanities and social sciences , information systems and public policy , science , computer science , and business",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Carnegie Mellon University",
+  "name_uz": "Karnegi-Mellon universiteti",
+  "city": "Pittsburgh",
+  "website": "https://www.cmu.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Kompyuter fanlari, Sun'iy intellekt, Robototexnika, Inson-kompyuter o'zaro ta'siri, Hisoblash biologiyasi, Elektr va kompyuter muhandisligi, Mexanika muhandisligi, Kimyo muhandisligi, Biznes boshqaruvi (Tepper), Axborot tizimlari.",
+  "value": {
+   "value_text": "BS Computer Science (EN); BS Artificial Intelligence (EN); BS Robotics (EN); BS Human-Computer Interaction (EN); BS Computational Biology (EN); BS Electrical and Computer Engineering (EN); BS Mechanical Engineering (EN); BS Chemical Engineering (EN); BS Business Administration (Tepper, EN); BS Information Systems (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS Computer Science (EN)",
+    "BS Artificial Intelligence (EN)",
+    "BS Robotics (EN)",
+    "BS Human-Computer Interaction (EN)",
+    "BS Computational Biology (EN)",
+    "BS Electrical and Computer Engineering (EN)",
+    "BS Mechanical Engineering (EN)",
+    "BS Chemical Engineering (EN)",
+    "BS Business Administration (Tepper, EN)",
+    "BS Information Systems (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.cmu.edu/admission/majors-programs",
+    "quote": "Artificial Intelligence Computational Biology Computer Science Human-Computer Interaction Robotics",
+    "language": "en"
+   },
+   {
+    "url": "https://www.cmu.edu/admission/",
+    "quote": "Chemical Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Carnegie Mellon University",
+  "name_uz": "Karnegi-Mellon universiteti",
+  "city": "Pittsburgh",
+  "website": "https://www.cmu.edu/",
+  "attribute": "tuition",
+  "value_uz": "2026-27 bakalavr o'qish haqi: yiliga 69 702 USD; yotoqxona, ovqat va yig'imlar bilan jami to'liq narx 93 614 USD.",
+  "value": {
+   "value_text": "Undergraduate tuition 2026-27: USD 69,702; total cost of attendance USD 93,614",
+   "number_min": 69702,
+   "number_max": 69702,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.cmu.edu/sfs/tuition/undergraduate/index.html",
+    "quote": "2026-2027 Undergraduate Tuition & Fees First-Years Entering Fall 2026 Per-Unit Tuition Rate - $969 RESIDENT COMMUTER Tuition $69,702",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Carnegie Mellon University",
+  "name_uz": "Karnegi-Mellon universiteti",
+  "city": "Pittsburgh",
+  "website": "https://www.cmu.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "2026-27: yotoqxona yiliga 11 700 USD (oyiga ~1 300 USD, 9 oy), ovqat 7 950 USD.",
+  "value": {
+   "value_text": "Housing USD 11,700/year, food USD 7,950/year (2026-27 first-years)",
+   "number_min": 1300,
+   "number_max": 1300,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.cmu.edu/sfs/tuition/undergraduate/index.html",
+    "quote": "Tuition $69,702 $69,702 Housing 1 11,700 0 Food 2 7,950",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Carnegie Mellon University",
+  "name_uz": "Karnegi-Mellon universiteti",
+  "city": "Pittsburgh",
+  "website": "https://www.cmu.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Early Decision - 2-noyabr (natija 15-dekabrgacha); Regular Decision - 4-yanvar (natija 1-aprelgacha). Har yili.",
+  "value": {
+   "value_text": "ED Nov 2; RD Jan 4",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-04",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.cmu.edu/admission/admission/application-plans-deadlines",
+    "quote": "Early Decision Timeline Deadline: November 2 Notified by: December 15",
+    "language": "en"
+   },
+   {
+    "url": "https://www.cmu.edu/admission/admission/application-plans-deadlines",
+    "quote": "Regular Decision Timeline Deadline: January 4 Notified by: No later than April 1",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Carnegie Mellon University",
+  "name_uz": "Karnegi-Mellon universiteti",
+  "city": "Pittsburgh",
+  "website": "https://www.cmu.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tili: IELTS Academic kamida 7.5 yoki TOEFL iBT kamida 102 (2026-yil 21-yanvardan oldingi testlar) yoki Duolingo. Ariza aniq kollej/dasturga topshiriladi.",
+  "value": {
+   "value_text": "IELTS 7.5+ or TOEFL iBT 102+; apply to a specific college/school",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.cmu.edu/admission/admission/international-applicants",
+    "quote": "We require at least a 7.5 overall band score on either the paper-based or computer-delivered Academic Examination",
+    "language": "en"
+   },
+   {
+    "url": "https://www.cmu.edu/admission/admission/international-applicants",
+    "quote": "For exams taken before Jan. 21, 2026: We require at least a 102 overall score",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Illinois Urbana-Champaign",
+  "name_uz": "Illinoys universiteti (Urbana-Shampeyn)",
+  "city": "Urbana-Champaign",
+  "website": "https://illinois.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://www.admissions.illinois.edu/international-requirements/",
+  "value": {
+   "value_text": "https://www.admissions.illinois.edu/international-requirements/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.admissions.illinois.edu/international-requirements/",
+    "quote": "you must submit one of the following test scores: TOEFL IELTS Duolingo English Test ACT* SAT*",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Illinois Urbana-Champaign",
+  "name_uz": "Illinoys universiteti (Urbana-Shampeyn)",
+  "city": "Urbana-Champaign",
+  "website": "https://illinois.edu/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 70-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 70,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Illinois_Urbana-Champaign",
+    "quote": "Global ARWU [ 78 ] 46 QS [ 79 ] 70 THE [ 80 ] 41",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Illinois Urbana-Champaign",
+  "name_uz": "Illinoys universiteti (Urbana-Shampeyn)",
+  "city": "Urbana-Champaign",
+  "website": "https://illinois.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: qishloq xo'jaligi, san'at, muhandislik, IT/informatika, tibbiyot, huquq, pedagogika, tabiiy fanlar, gumanitar fanlar, ijtimoiy fanlar, biznes.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "agriculture",
+    "arts",
+    "engineering",
+    "it",
+    "medicine",
+    "law",
+    "education",
+    "natural_sciences",
+    "humanities",
+    "social_sciences",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Illinois_Urbana-Champaign",
+    "quote": "Agriculture, Consumer, and Environmental Sciences 1867 Fine and Applied Arts 1867 Grainger College of Engineering 1868 Information Sciences 1893 Applied Health Sciences 1895 Law 1897 Education 1905 Liberal Arts and Sciences 1913 Gies College of Business 1915",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Illinois Urbana-Champaign",
+  "name_uz": "Illinoys universiteti (Urbana-Shampeyn)",
+  "city": "Urbana-Champaign",
+  "website": "https://illinois.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Kompyuter fanlari (Grainger), Computer Science + X, Elektr/kompyuter/mexanika/aerokosmik muhandisligi, Biznes (Gies), Axborot fanlari, Qishloq xo'jaligi va atrof-muhit fanlari (ACES), Matematika/fizika/kimyo (LAS), Ijtimoiy ish. Universitetda 150 dan ortiq bakalavr va 100 dan ortiq magistratura/professional dasturlar bor.",
+  "value": {
+   "value_text": "BS Computer Science (Grainger, EN); BS Computer Science + X (EN); BS Electrical/Computer/Mechanical/Aerospace Engineering (Grainger, EN); BS Business (Gies College of Business, EN); BS Information Sciences (EN); BS Agricultural & Biological Engineering / ACES programmes (EN); BS Mathematics, Physics, Chemistry (LAS, EN); BSW Social Work (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS Computer Science (Grainger, EN)",
+    "BS Computer Science + X (EN)",
+    "BS Electrical/Computer/Mechanical/Aerospace Engineering (Grainger, EN)",
+    "BS Business (Gies College of Business, EN)",
+    "BS Information Sciences (EN)",
+    "BS Agricultural & Biological Engineering / ACES programmes (EN)",
+    "BS Mathematics, Physics, Chemistry (LAS, EN)",
+    "BSW Social Work (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Illinois_Urbana-Champaign",
+    "quote": "Grainger College of Engineering 33–35 1480–1550 21.2% Computer science admit rate: 7.4% Computer science + X admit rate: 17.4% College of Liberal Arts & Sciences",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Illinois_Urbana-Champaign",
+    "quote": "The university offers more than 150 undergraduate and 100 graduate and professional programs",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Illinois Urbana-Champaign",
+  "name_uz": "Illinoys universiteti (Urbana-Shampeyn)",
+  "city": "Urbana-Champaign",
+  "website": "https://illinois.edu/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavr talabalari uchun o'qish haqi va yig'imlar yiliga 42 248-53 078 USD (yo'nalishga qarab); yashash bilan jami 62 146-72 976 USD.",
+  "value": {
+   "value_text": "International undergraduate tuition & fees USD 42,248-53,078/year; total USD 62,146-72,976",
+   "number_min": 42248,
+   "number_max": 53078,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.illinois.edu/tuition/",
+    "quote": "International Costs Tuition & Fees $42,248–$53,078 Food & Housing $15,858",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Illinois Urbana-Champaign",
+  "name_uz": "Illinoys universiteti (Urbana-Shampeyn)",
+  "city": "Urbana-Champaign",
+  "website": "https://illinois.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona va ovqat: yiliga 15 858 USD (oyiga ~1 760 USD, 9 oy).",
+  "value": {
+   "value_text": "Food & housing USD 15,858/year",
+   "number_min": 1762,
+   "number_max": 1762,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.illinois.edu/tuition/",
+    "quote": "International Costs Tuition & Fees $42,248–$53,078 Food & Housing $15,858",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Illinois Urbana-Champaign",
+  "name_uz": "Illinoys universiteti (Urbana-Shampeyn)",
+  "city": "Urbana-Champaign",
+  "website": "https://illinois.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Birinchi kurs: Early Action - 1-noyabr (hujjatlar 7-noyabrgacha); Regular - 5-yanvar (hujjatlar 11-yanvargacha). Har yili.",
+  "value": {
+   "value_text": "EA Nov 1; Regular Jan 5",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-05",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.illinois.edu/first-year-dates/",
+    "quote": "Early Action Deadline Nov 1 Apply early for top consideration.",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.illinois.edu/first-year-dates/",
+    "quote": "Regular Deadline Jan 5 Standard timeline for full consideration.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Illinois Urbana-Champaign",
+  "name_uz": "Illinoys universiteti (Urbana-Shampeyn)",
+  "city": "Urbana-Champaign",
+  "website": "https://illinois.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "10-12-sinflarni ingliz tilida so'zlashuvchi mamlakatda o'qimaganlar TOEFL, IELTS, Duolingo, ACT yoki SAT natijasini topshiradi (2 yil ichida olingan). Ariza aniq mutaxassislikka beriladi.",
+  "value": {
+   "value_text": "English proficiency via TOEFL/IELTS/DET/ACT/SAT within two years",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.admissions.illinois.edu/international-requirements/",
+    "quote": "If you did not complete Grades 10–12 in an approved English‑speaking country, you must submit one of the following test scores: TOEFL IELTS Duolingo English Test ACT* SAT*",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Pennsylvania State University",
+  "name_uz": "Pensilvaniya shtat universiteti",
+  "city": "University Park",
+  "website": "https://www.psu.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://www.psu.edu/admission/undergraduate/how-to-apply/international-students",
+  "value": {
+   "value_text": "https://www.psu.edu/admission/undergraduate/how-to-apply/international-students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.psu.edu/resources/international-students/admission-requirements",
+    "quote": "Penn State requires several different materials from international students to complete an application.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Pennsylvania State University",
+  "name_uz": "Pensilvaniya shtat universiteti",
+  "city": "University Park",
+  "website": "https://www.psu.edu/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 92-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 92,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pennsylvania_State_University",
+    "quote": "QS [ 89 ] 92 (tie) THE [ 90 ] 108",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Pennsylvania State University",
+  "name_uz": "Pensilvaniya shtat universiteti",
+  "city": "University Park",
+  "website": "https://www.psu.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: qishloq xo'jaligi, san'at, biznes, tabiiy fanlar, gumanitar fanlar, tibbiyot, pedagogika, muhandislik, IT/informatika, huquq, ijtimoiy fanlar.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "agriculture",
+    "arts",
+    "business",
+    "natural_sciences",
+    "humanities",
+    "medicine",
+    "education",
+    "engineering",
+    "it",
+    "law",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pennsylvania_State_University",
+    "quote": "College of Agricultural Sciences College of Arts and Architecture College of Business College of Communications College of Science College of Technology College of the Liberal Arts College of Medicine College of Earth and Mineral Sciences College of Education College of Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Pennsylvania State University",
+  "name_uz": "Pensilvaniya shtat universiteti",
+  "city": "University Park",
+  "website": "https://www.psu.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Muhandislik dasturlari, Axborot fanlari va texnologiyalari, Biznes, Qishloq xo'jaligi fanlari, Yer va mineral fanlar, Liberal arts, Hamshiralik; Magistratura: Xalqaro munosabatlar (School of International Affairs), huquq (Dickinson Law).",
+  "value": {
+   "value_text": "BS Engineering programmes (College of Engineering, EN); BS Information Sciences and Technology (EN); BS Business (Smeal College of Business, EN); BS Agricultural Sciences (EN); BS Earth and Mineral Sciences (EN); BA/BS Liberal Arts (EN); BS Nursing (EN); MA/PhD International Affairs (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS Engineering programmes (College of Engineering, EN)",
+    "BS Information Sciences and Technology (EN)",
+    "BS Business (Smeal College of Business, EN)",
+    "BS Agricultural Sciences (EN)",
+    "BS Earth and Mineral Sciences (EN)",
+    "BA/BS Liberal Arts (EN)",
+    "BS Nursing (EN)",
+    "MA/PhD International Affairs (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pennsylvania_State_University",
+    "quote": "College of Engineering College of Health and Human Development College of Information Sciences and Technology Dickinson Law Graduate School Honors College Ross and Carol Nese College of Nursing School of International Affairs",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Pennsylvania State University",
+  "name_uz": "Pensilvaniya shtat universiteti",
+  "city": "University Park",
+  "website": "https://www.psu.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Birinchi kurs: asosiy Early Action muddati - 1-noyabr; undan keyin arizalar navbat bilan (rolling) ko'riladi; ayrim dasturlar (Schreyer Honors) 1-fevraldan oldin.",
+  "value": {
+   "value_text": "Early Action Nov 1, then rolling",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.psu.edu/resources/international-students/deadlines",
+    "quote": "our Early Action Deadline is November 1. After November 1, Penn State reviews applications on a rolling basis",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Pennsylvania State University",
+  "name_uz": "Pensilvaniya shtat universiteti",
+  "city": "University Park",
+  "website": "https://www.psu.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ariza MyPennState yoki Common App orqali. Ingliz tili: Duolingo kamida 120; TOEFL iBT kamida 80 (2026-yil 21-yanvargacha) yoki yangi shkala bo'yicha 4.5; natijalar 2 yildan eski bo'lmasligi kerak.",
+  "value": {
+   "value_text": "Duolingo 120; TOEFL iBT 80 (old scale) / 4.5 (new); scores < 2 years old",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.psu.edu/resources/international-students/admission-requirements",
+    "quote": "Duolingo English Test (DET) : A minimum score of 120 is required",
+    "language": "en"
+   },
+   {
+    "url": "https://www.psu.edu/resources/international-students/admission-requirements",
+    "quote": "TOEFL exams taken before January 21, 2026: A minimum TOEFL score of 80 on the internet-based",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Texas A&M University",
+  "name_uz": "Texas A&M universiteti",
+  "city": "College Station",
+  "website": "https://www.tamu.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://admissions.tamu.edu/apply/international/international-freshman.html",
+  "value": {
+   "value_text": "https://admissions.tamu.edu/apply/international/international-freshman.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.tamu.edu/apply/international/international-freshman.html",
+    "quote": "December 1 Admissions Application deadline - College Station, Galveston & McAllen",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Texas A&M University",
+  "name_uz": "Texas A&M universiteti",
+  "city": "College Station",
+  "website": "https://www.tamu.edu/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 144-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 144,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Texas_A%26M_University",
+    "quote": "QS [ 121 ] 144 THE [ 122 ] 151 (tie)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Texas A&M University",
+  "name_uz": "Texas A&M universiteti",
+  "city": "College Station",
+  "website": "https://www.tamu.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, qishloq xo'jaligi, biznes, tabiiy fanlar, gumanitar fanlar, tibbiyot, pedagogika, huquq, san'at, ijtimoiy fanlar.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "agriculture",
+    "business",
+    "natural_sciences",
+    "humanities",
+    "medicine",
+    "education",
+    "law",
+    "arts",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Texas_A%26M_University",
+    "quote": "Mays Business School College of Dentistry College of Education and Human Development College of Engineering School of Engineering Medicine Bush School of Government and Public Service School of Law",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Texas_A%26M_University",
+    "quote": "The College of Liberal Arts and the College of Agriculture and Life Sciences followed",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Texas A&M University",
+  "name_uz": "Texas A&M universiteti",
+  "city": "College Station",
+  "website": "https://www.tamu.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Muhandislik (neft, aerokosmik, mexanika, kompyuter va b.), Biznes (Mays), Qishloq xo'jaligi va hayot fanlari, Dengiz fanlari, Hamshiralik; Magistratura: Davlat boshqaruvi va xalqaro munosabatlar (Bush School); Veterinariya.",
+  "value": {
+   "value_text": "BS Engineering programmes (Petroleum, Aerospace, Mechanical, Computer etc., EN); BBA Mays Business School (EN); BS Agriculture and Life Sciences (EN); BS Marine Sciences (Galveston, EN); BS Nursing (EN); MPIA/MPSA Bush School of Government and Public Service (EN); DVM Veterinary Medicine (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS Engineering programmes (Petroleum, Aerospace, Mechanical, Computer etc., EN)",
+    "BBA Mays Business School (EN)",
+    "BS Agriculture and Life Sciences (EN)",
+    "BS Marine Sciences (Galveston, EN)",
+    "BS Nursing (EN)",
+    "MPIA/MPSA Bush School of Government and Public Service (EN)",
+    "DVM Veterinary Medicine (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Texas_A%26M_University",
+    "quote": "Bush School of Government and Public Service School of Law College of Marine Sciences and Maritime Studies Naresh K. Vashisht College of Medicine College of Nursing",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Texas A&M University",
+  "name_uz": "Texas A&M universiteti",
+  "city": "College Station",
+  "website": "https://www.tamu.edu/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro (rezident bo'lmagan) talabalar uchun 9 oylik taxminiy to'liq narx ~62 272 USD (o'qish haqi, yig'imlar, yotoqxona, ovqat, kitoblar va b.).",
+  "value": {
+   "value_text": "Estimated cost for non-resident/international students: about USD 62,272 per year (incl. tuition, fees, housing)",
+   "number_min": 62272,
+   "number_max": 62272,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://catalog.tamu.edu/undergraduate/tuition-fees-financial-information/",
+    "quote": "The estimated cost to attend for non-resident or international students is about $62,272.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Texas A&M University",
+  "name_uz": "Texas A&M universiteti",
+  "city": "College Station",
+  "website": "https://www.tamu.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Birinchi kurs (kuzgi semestr): ariza 1-avgustda ochiladi, muddat - 1-dekabr (College Station, Galveston, McAllen); qo'shimcha hujjatlar 15-dekabrgacha.",
+  "value": {
+   "value_text": "Fall freshman: Aug 1 - Dec 1",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.tamu.edu/apply/international/international-freshman.html",
+    "quote": "December 1 Admissions Application deadline - College Station, Galveston & McAllen",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Texas A&M University",
+  "name_uz": "Texas A&M universiteti",
+  "city": "College Station",
+  "website": "https://www.tamu.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tili: TOEFL iBT kamida 80 (2026-yil 21-yanvargacha), IELTS Academic kamida 6.0, yoki SAT EBRW 560 / ACT English 21.",
+  "value": {
+   "value_text": "TOEFL iBT 80 / IELTS 6.0 / SAT EBRW 560 / ACT English 21",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.tamu.edu/apply/international/international-freshman.html",
+    "quote": "Minimum TOEFL iBT overall score of 80 (in person or Home Edition) taken prior to January 21, 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.tamu.edu/apply/international/international-freshman.html",
+    "quote": "Minimum IELTS Academic test score of 6.0 overall band",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of California, San Diego",
+  "name_uz": "Kaliforniya universiteti, San-Diyego",
+  "city": "San Diego",
+  "website": "https://ucsd.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://admissions.ucsd.edu/international/index.html",
+  "value": {
+   "value_text": "https://admissions.ucsd.edu/international/index.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ucsd.edu/international/index.html",
+    "quote": "IELTS minimum score of 7 (Academic module)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of California, San Diego",
+  "name_uz": "Kaliforniya universiteti, San-Diyego",
+  "city": "San Diego",
+  "website": "https://ucsd.edu/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 66-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 66,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_California,_San_Diego",
+    "quote": "Global ARWU [ 118 ] 18 QS [ 119 ] 66 THE [ 120 ] 34",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of California, San Diego",
+  "name_uz": "Kaliforniya universiteti, San-Diyego",
+  "city": "San Diego",
+  "website": "https://ucsd.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: san'at, gumanitar fanlar, tabiiy fanlar, IT/informatika, muhandislik, tibbiyot, biznes, ijtimoiy fanlar.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "arts",
+    "humanities",
+    "natural_sciences",
+    "it",
+    "engineering",
+    "medicine",
+    "business",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ucsd.edu/why/majors/index.html",
+    "quote": "ARTS AND HUMANITIES BIOLOGICAL SCIENCES DATA SCIENCE ENGINEERING GPS PHYSICAL SCIENCES PUBLIC HEALTH RADY SCRIPPS SOCIAL SCIENCES",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of California, San Diego",
+  "name_uz": "Kaliforniya universiteti, San-Diyego",
+  "city": "San Diego",
+  "website": "https://ucsd.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Ma'lumotlar fani (HDSI), Kompyuter fanlari, Biomuhandislik, Elektr/mexanika/aerokosmik muhandisligi, Biologiya, Jamoat salomatligi, Biznes (Rady), Xalqaro tadqiqotlar (GPS), Okean va atmosfera fanlari (Scripps).",
+  "value": {
+   "value_text": "BS Data Science (HDSI, EN); BS Computer Science (EN); BS Bioengineering (EN); BS Electrical/Mechanical/Aerospace Engineering (EN); BS Biological Sciences (EN); BS Public Health (EN); BS Business (Rady, EN); BA International Studies (GPS, EN); BS Oceanic and Atmospheric Sciences (Scripps, EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS Data Science (HDSI, EN)",
+    "BS Computer Science (EN)",
+    "BS Bioengineering (EN)",
+    "BS Electrical/Mechanical/Aerospace Engineering (EN)",
+    "BS Biological Sciences (EN)",
+    "BS Public Health (EN)",
+    "BS Business (Rady, EN)",
+    "BA International Studies (GPS, EN)",
+    "BS Oceanic and Atmospheric Sciences (Scripps, EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ucsd.edu/why/majors/index.html",
+    "quote": "Arts and Humanities Biological Sciences Data Science Engineering Global",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.ucsd.edu/why/majors/index.html",
+    "quote": "The mission of the The Halıcıoğlu Data Science Institute (HDSI)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of California, San Diego",
+  "name_uz": "Kaliforniya universiteti, San-Diyego",
+  "city": "San Diego",
+  "website": "https://ucsd.edu/",
+  "attribute": "tuition",
+  "value_uz": "Rezident bo'lmagan (xalqaro) bakalavrlar uchun UC o'qish haqi 2027-28: yiliga 57 300 USD + kampus yig'imlari 1 900 USD; yotoqxona va ovqat bilan jami ~90 100 USD.",
+  "value": {
+   "value_text": "UC nonresident tuition 2027-28: USD 57,300/year + campus fees USD 1,900; total ~USD 90,100",
+   "number_min": 57300,
+   "number_max": 59200,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.universityofcalifornia.edu/tuition-financial-aid/tuition-cost-of-attendance/",
+    "quote": "Estimated average costs for nonresidents, 2027–28 This chart estimates the cost of attending UC for one year as a new nonresident undergraduate.",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.universityofcalifornia.edu/tuition-financial-aid/tuition-cost-of-attendance/",
+    "quote": "UC Tuition $57,300 $57,300 Campus fees $1,900 $1,900 Campus housing and meals $21,700",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of California, San Diego",
+  "name_uz": "Kaliforniya universiteti, San-Diyego",
+  "city": "San Diego",
+  "website": "https://ucsd.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampusda yashash va ovqat (UC o'rtacha, 2027-28): yiliga 21 700 USD (oyiga ~2 400 USD, 9 oy).",
+  "value": {
+   "value_text": "Campus housing & meals USD 21,700/year (UC average)",
+   "number_min": 2411,
+   "number_max": 2411,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.universityofcalifornia.edu/tuition-financial-aid/tuition-cost-of-attendance/",
+    "quote": "UC Tuition $57,300 $57,300 Campus fees $1,900 $1,900 Campus housing and meals $21,700",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of California, San Diego",
+  "name_uz": "Kaliforniya universiteti, San-Diyego",
+  "city": "San Diego",
+  "website": "https://ucsd.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "UC arizasi: kuzgi semestr uchun 1-oktabrdan 30-noyabrgacha (har yili). Qabul qilinganlar hujjatlarni 1-iyulgacha (transkript) yuboradi.",
+  "value": {
+   "value_text": "UC application Oct 1 - Nov 30",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-freshman/",
+    "quote": "Application filing periods Fall quarter/semester: October 1–November 30",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.ucsd.edu/international/index.html",
+    "quote": "The deadlines for UC San Diego to receive your documents are July 1 for transcripts",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of California, San Diego",
+  "name_uz": "Kaliforniya universiteti, San-Diyego",
+  "city": "San Diego",
+  "website": "https://ucsd.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tili: TOEFL iBT 4.5 (2026-yildan) yoki 83 (oldingi shkala), IELTS Academic kamida 7, Duolingo kamida 115. Maktab baholari: oxirgi yil kurslari kamida C.",
+  "value": {
+   "value_text": "TOEFL 4.5/83, IELTS 7, DET 115",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ucsd.edu/international/index.html",
+    "quote": "Submit an IELTS examination with a 7 or better band score (academic module). Duolingo English Test (DET): Minimum score of 115",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.ucsd.edu/international/index.html",
+    "quote": "TOEFL minimum scores Internet-based: 4.5 (Effective January 2026) 83 (Exams completed prior to January 2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of California, Davis",
+  "name_uz": "Kaliforniya universiteti, Deyvis",
+  "city": "Davis",
+  "website": "https://www.ucdavis.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://www.ucdavis.edu/admissions/undergraduate/international",
+  "value": {
+   "value_text": "https://www.ucdavis.edu/admissions/undergraduate/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucdavis.edu/admissions/undergraduate/international/exams-visas",
+    "quote": "Test of English as a Foreign Language, or TOEFL International English Language Testing System, or IELTS Duolingo English Test",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of California, Davis",
+  "name_uz": "Kaliforniya universiteti, Deyvis",
+  "city": "Davis",
+  "website": "https://www.ucdavis.edu/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 114-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 114,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_California,_Davis",
+    "quote": "QS [ 117 ] 114 (tie) THE [ 118 ] 62 (tie)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of California, Davis",
+  "name_uz": "Kaliforniya universiteti, Deyvis",
+  "city": "Davis",
+  "website": "https://www.ucdavis.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: huquq, tibbiyot, pedagogika, qishloq xo'jaligi, tabiiy fanlar, muhandislik, gumanitar fanlar, ijtimoiy fanlar, san'at, biznes.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "law",
+    "medicine",
+    "education",
+    "agriculture",
+    "natural_sciences",
+    "engineering",
+    "humanities",
+    "social_sciences",
+    "arts",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucdavis.edu/academics/majors",
+    "quote": "School of Law School of Medicine School of Nursing School of Education School of Veterinary Medicine College of Agricultural and Environmental Science College of Biological Sciences College of Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of California, Davis",
+  "name_uz": "Kaliforniya universiteti, Deyvis",
+  "city": "Davis",
+  "website": "https://www.ucdavis.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Qishloq xo'jaligi va atrof-muhit fanlari, Biologiya, Kompyuter fanlari va muhandislik, Qurilish/mexanika/biotibbiyot muhandisligi, Hayvonshunoslik, Iqtisodiyot; Professional: Veterinariya (DVM), MBA.",
+  "value": {
+   "value_text": "BS Agricultural and Environmental Sciences programmes (EN); BS Biological Sciences (EN); BS Computer Science and Engineering (EN); BS Civil/Mechanical/Biomedical Engineering (EN); BS Animal Science (EN); BA Economics (EN); DVM Veterinary Medicine (EN); MBA (Graduate School of Management, EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS Agricultural and Environmental Sciences programmes (EN)",
+    "BS Biological Sciences (EN)",
+    "BS Computer Science and Engineering (EN)",
+    "BS Civil/Mechanical/Biomedical Engineering (EN)",
+    "BS Animal Science (EN)",
+    "BA Economics (EN)",
+    "DVM Veterinary Medicine (EN)",
+    "MBA (Graduate School of Management, EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucdavis.edu/academics/majors",
+    "quote": "School of Veterinary Medicine College of Agricultural and Environmental Science College of Biological Sciences College of Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of California, Davis",
+  "name_uz": "Kaliforniya universiteti, Deyvis",
+  "city": "Davis",
+  "website": "https://www.ucdavis.edu/",
+  "attribute": "tuition",
+  "value_uz": "Rezident bo'lmaganlar (xalqaro) uchun: tizim o'qish haqi 15 588 USD + kampus yig'imlari 2 490 USD + nonresident qo'shimcha to'lov 39 270 USD = yiliga ~57 348 USD; yashash bilan jami 83 931-96 819 USD.",
+  "value": {
+   "value_text": "Nonresident: USD 15,588 + 2,490 + 39,270 supplemental = ~57,348/year; total COA USD 83,931-96,819",
+   "number_min": 57348,
+   "number_max": 57348,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucdavis.edu/admissions/cost",
+    "quote": "Systemwide nonresident supplemental tuition $39,270",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucdavis.edu/admissions/cost",
+    "quote": "Systemwide tuition and fees $15,588 $15,588 $15,588 $15,588 $15,588 Campus-based fees $2,490",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of California, Davis",
+  "name_uz": "Kaliforniya universiteti, Deyvis",
+  "city": "Davis",
+  "website": "https://www.ucdavis.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampusda yashash va ovqat: yiliga 19 960-22 252 USD (oyiga ~2 200-2 470 USD, 9 oy).",
+  "value": {
+   "value_text": "Room and board USD 19,960-22,252/year",
+   "number_min": 2218,
+   "number_max": 2472,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucdavis.edu/admissions/cost",
+    "quote": "Room and board $22,252 $19,960",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of California, Davis",
+  "name_uz": "Kaliforniya universiteti, Deyvis",
+  "city": "Davis",
+  "website": "https://www.ucdavis.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "UC arizasi: 1-avgustdan to'ldirish mumkin, topshirish 1-oktabr - 30-noyabr (keyingi yil kuzgi qabul uchun). Har yili.",
+  "value": {
+   "value_text": "UC application Oct 1 - Nov 30",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucdavis.edu/admissions/undergraduate/first-year",
+    "quote": "The application filing period is Oct. 1 to Nov. 30 for admission the following",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-freshman/",
+    "quote": "Application filing periods Fall quarter/semester: October 1–November 30",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of California, Davis",
+  "name_uz": "Kaliforniya universiteti, Deyvis",
+  "city": "Davis",
+  "website": "https://www.ucdavis.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tili TOEFL, IELTS, Duolingo yoki AP/IB imtihonlari bilan tasdiqlanadi; ular UC Entry Level Writing talabini ham qoplaydi. UC arizasi (shaxsiy savollar inshosi) orqali.",
+  "value": {
+   "value_text": "English proficiency via TOEFL/IELTS/DET/AP/IB; UC application",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucdavis.edu/admissions/undergraduate/international/exams-visas",
+    "quote": "Test of English as a Foreign Language, or TOEFL International English Language Testing System, or IELTS Duolingo English Test Any of these also satisfy the UC Entry Level Writing Requirement",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Arizona",
+  "name_uz": "Arizona universiteti",
+  "city": "Tucson",
+  "website": "https://www.arizona.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://www.arizona.edu/admissions/undergraduate/international",
+  "value": {
+   "value_text": "https://www.arizona.edu/admissions/undergraduate/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.arizona.edu/admissions/undergraduate/international",
+    "quote": "IELTS Academic / IELTS Online / IELTS Indicator / IELTS One Skill Retake 6.5",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Arizona",
+  "name_uz": "Arizona universiteti",
+  "city": "Tucson",
+  "website": "https://www.arizona.edu/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 287-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 287,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Arizona",
+    "quote": "QS [ 83 ] 287 (tie) THE [ 84 ] 138 (tie)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Arizona",
+  "name_uz": "Arizona universiteti",
+  "city": "Tucson",
+  "website": "https://www.arizona.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: biznes, tabiiy fanlar, tibbiyot, huquq, muhandislik, IT/informatika, qishloq xo'jaligi, ijtimoiy fanlar, gumanitar fanlar, san'at, pedagogika.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "natural_sciences",
+    "medicine",
+    "law",
+    "engineering",
+    "it",
+    "agriculture",
+    "social_sciences",
+    "humanities",
+    "arts",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Arizona",
+    "quote": "22 separate colleges/schools, including the Eller College of Management , the Wyant College of Optical Sciences , the College of Medicine – Phoenix , the College of Medicine – Tucson , and the James E. Rogers College of Law",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Arizona",
+  "name_uz": "Arizona universiteti",
+  "city": "Tucson",
+  "website": "https://www.arizona.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Biznes boshqaruvi (Eller), Optika fanlari va muhandisligi (Wyant), Kompyuter fanlari, Muhandislik, Astronomiya/sayyorashunoslik, Qishloq xo'jaligi; Professional: Huquq (JD), Tibbiyot (MD).",
+  "value": {
+   "value_text": "BS Business Administration (Eller College of Management, EN); BS Optical Sciences and Engineering (Wyant, EN); BS Computer Science (EN); BS Engineering programmes (EN); BS Astronomy / Planetary Sciences (EN); BS Agriculture and Life Sciences (EN); JD Law (James E. Rogers College of Law, EN); MD Medicine (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS Business Administration (Eller College of Management, EN)",
+    "BS Optical Sciences and Engineering (Wyant, EN)",
+    "BS Computer Science (EN)",
+    "BS Engineering programmes (EN)",
+    "BS Astronomy / Planetary Sciences (EN)",
+    "BS Agriculture and Life Sciences (EN)",
+    "JD Law (James E. Rogers College of Law, EN)",
+    "MD Medicine (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Arizona",
+    "quote": "including the Eller College of Management , the Wyant College of Optical Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Arizona",
+  "name_uz": "Arizona universiteti",
+  "city": "Tucson",
+  "website": "https://www.arizona.edu/",
+  "attribute": "tuition",
+  "value_uz": "Arizona rezidenti bo'lmaganlar (xalqaro) uchun 2027-28: o'qish haqi va yig'imlar yiliga ~44 400 USD; yashash bilan jami ~67 770 USD.",
+  "value": {
+   "value_text": "Non-Arizona residents: tuition & fees ~USD 44,400/year; total ~USD 67,770",
+   "number_min": 44400,
+   "number_max": 44400,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.arizona.edu/admissions/undergraduate/tuition-aid",
+    "quote": "Non-Arizona Residents Estimated Tuition and Fees: $44,400 Housing and Food: $17,770",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Arizona",
+  "name_uz": "Arizona universiteti",
+  "city": "Tucson",
+  "website": "https://www.arizona.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona va ovqat: yiliga ~17 770 USD (oyiga ~1 975 USD, 9 oy).",
+  "value": {
+   "value_text": "Housing and food USD 17,770/year",
+   "number_min": 1974,
+   "number_max": 1974,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.arizona.edu/admissions/undergraduate/tuition-aid",
+    "quote": "Non-Arizona Residents Estimated Tuition and Fees: $44,400 Housing and Food: $17,770",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Arizona",
+  "name_uz": "Arizona universiteti",
+  "city": "Tucson",
+  "website": "https://www.arizona.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 kuzgi qabul: ariza 2026-yil 1-avgustda ochiladi; Early Action muddati - 2026-yil 1-noyabr (ustuvor ko'rib chiqish, merit stipendiya). Keyin Regular Decision bo'yicha.",
+  "value": {
+   "value_text": "Fall 2027: EA Nov 1, 2026, then regular decision",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.arizona.edu/admissions/deadlines",
+    "quote": "August 1, 2026: Application Opens November 1, 2026: Early Action Application Deadline*",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Arizona",
+  "name_uz": "Arizona universiteti",
+  "city": "Tucson",
+  "website": "https://www.arizona.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tili: IELTS Academic 6.5, Duolingo 110, Cambridge 180 (C1) va boshqa ekvivalentlar. Early Action bo'yicha merit stipendiyalarga ustuvor ko'rib chiqiladi.",
+  "value": {
+   "value_text": "IELTS 6.5, Duolingo 110, Cambridge 180",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.arizona.edu/admissions/undergraduate/international",
+    "quote": "Cambridge English Qualification / CEFR 180 or C1 CEPT Full Academic Test 110 Duolingo 110",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Indiana University Bloomington",
+  "name_uz": "Indiana universiteti (Blumington)",
+  "city": "Bloomington",
+  "website": "https://bloomington.iu.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://bloomington.iu.edu/admissions/apply/international/index.html",
+  "value": {
+   "value_text": "https://bloomington.iu.edu/admissions/apply/international/index.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://bloomington.iu.edu/cost-aid/cost-attendance/international/undergraduate.html",
+    "quote": "Tuition and mandatory fees $44,339",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Indiana University Bloomington",
+  "name_uz": "Indiana universiteti (Blumington)",
+  "city": "Bloomington",
+  "website": "https://bloomington.iu.edu/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 306-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 306,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Indiana_University_Bloomington",
+    "quote": "QS [ 141 ] 306 (tie) THE [ 142 ] 189",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Indiana University Bloomington",
+  "name_uz": "Indiana universiteti (Blumington)",
+  "city": "Bloomington",
+  "website": "https://bloomington.iu.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: gumanitar fanlar, tabiiy fanlar, ijtimoiy fanlar, biznes, pedagogika, IT/informatika, muhandislik, huquq, tibbiyot, san'at.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "natural_sciences",
+    "social_sciences",
+    "business",
+    "education",
+    "it",
+    "engineering",
+    "law",
+    "medicine",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Indiana_University_Bloomington",
+    "quote": "3.1 College of Arts and Sciences 3.2 The Media School 3.3 Kelley School of Business 3.4 School of Education 3.5 Hutton Honors College 3.6 Luddy School of Informatics, Computing, and Engineering 3.7 Maurer School of Law 3.8 School of Medicine–Bloomington 3.9 Jacobs School of Music",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Indiana University Bloomington",
+  "name_uz": "Indiana universiteti (Blumington)",
+  "city": "Bloomington",
+  "website": "https://bloomington.iu.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Biznes (Kelley), Kompyuter fanlari, Informatika, Intellektual tizimlar muhandisligi (Luddy), Media/jurnalistika, Musiqa (Jacobs); Magistratura: Huquq (Maurer, LLM), davlat boshqaruvi (O'Neill).",
+  "value": {
+   "value_text": "BS Business (Kelley School of Business, EN); BS Computer Science (Luddy, EN); BS Informatics (Luddy, EN); BS Intelligent Systems Engineering (Luddy, EN); BA Media / Journalism (The Media School, EN); BM Music (Jacobs School of Music, EN); JD/LLM Law (Maurer School of Law, EN); MPA/MSES (O'Neill School, EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS Business (Kelley School of Business, EN)",
+    "BS Computer Science (Luddy, EN)",
+    "BS Informatics (Luddy, EN)",
+    "BS Intelligent Systems Engineering (Luddy, EN)",
+    "BA Media / Journalism (The Media School, EN)",
+    "BM Music (Jacobs School of Music, EN)",
+    "JD/LLM Law (Maurer School of Law, EN)",
+    "MPA/MSES (O'Neill School, EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Indiana_University_Bloomington",
+    "quote": "3.3 Kelley School of Business 3.4 School of Education 3.5 Hutton Honors College 3.6 Luddy School of Informatics, Computing, and Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Indiana University Bloomington",
+  "name_uz": "Indiana universiteti (Blumington)",
+  "city": "Bloomington",
+  "website": "https://bloomington.iu.edu/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavrlar uchun o'qish haqi va majburiy yig'imlar: yiliga 44 339 USD; yotoqxona, sug'urta va boshqa xarajatlar bilan 9 oyga jami 61 156 USD.",
+  "value": {
+   "value_text": "International undergraduate tuition & mandatory fees USD 44,339; total 9 months USD 61,156",
+   "number_min": 44339,
+   "number_max": 44339,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://bloomington.iu.edu/cost-aid/cost-attendance/international/undergraduate.html",
+    "quote": "Tuition and mandatory fees $44,339",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Indiana University Bloomington",
+  "name_uz": "Indiana universiteti (Blumington)",
+  "city": "Bloomington",
+  "website": "https://bloomington.iu.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona (ikki kishilik xona) va ovqat: yiliga 12 431 USD (oyiga ~1 380 USD, 9 oy).",
+  "value": {
+   "value_text": "Housing and food USD 12,431/year",
+   "number_min": 1381,
+   "number_max": 1381,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://bloomington.iu.edu/cost-aid/cost-attendance/international/undergraduate.html",
+    "quote": "standard meal plan) $12,431",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Indiana University Bloomington",
+  "name_uz": "Indiana universiteti (Blumington)",
+  "city": "Bloomington",
+  "website": "https://bloomington.iu.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Birinchi kurs: Early Action (majburiy emas) - 1-noyabr (eng yuqori qabul va stipendiya imkoniyati); Regular Decision - 1-fevral. Har yili.",
+  "value": {
+   "value_text": "EA Nov 1; RD Feb 1",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://bloomington.iu.edu/admissions/apply/freshman/deadlines.html",
+    "quote": "we have an early action deadline (non-binding) of November 1 and a regular decision deadline of February 1",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Indiana University Bloomington",
+  "name_uz": "Indiana universiteti (Blumington)",
+  "city": "Bloomington",
+  "website": "https://bloomington.iu.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "To'liq ariza: rasmiy transkript, insho, ariza to'lovi (yoki imtiyoz), SAT/ACT/CLT (ixtiyoriy, agar mavjud bo'lsa); xalqaro talabalar ingliz tili sertifikatini taqdim etadi.",
+  "value": {
+   "value_text": "Transcript, essay, fee, optional SAT/ACT/CLT",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://bloomington.iu.edu/admissions/apply/freshman/deadlines.html",
+    "quote": "including official transcript, essay, fee or fee waiver, and SAT, ACT, and/or CLT scores (if applicable*)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Rice University",
+  "name_uz": "Rays universiteti",
+  "city": "Houston",
+  "website": "https://www.rice.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://admission.rice.edu/apply/first-year-international-applicants",
+  "value": {
+   "value_text": "https://admission.rice.edu/apply/first-year-international-applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.rice.edu/apply/first-year-international-applicants",
+    "quote": "Students who apply Regular Decision must submit their materials by January 4.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Rice University",
+  "name_uz": "Rays universiteti",
+  "city": "Houston",
+  "website": "https://www.rice.edu/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 119-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 119,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Rice_University",
+    "quote": "QS [ 110 ] =119 THE [ 111 ] =112",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Rice University",
+  "name_uz": "Rays universiteti",
+  "city": "Houston",
+  "website": "https://www.rice.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: san'at, muhandislik, IT/informatika, gumanitar fanlar, tabiiy fanlar, ijtimoiy fanlar, biznes.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "arts",
+    "engineering",
+    "it",
+    "humanities",
+    "natural_sciences",
+    "social_sciences",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Rice_University",
+    "quote": "Rice University School of Architecture George R. Brown School of Engineering and Computing School of Humanities Shepherd School of Music Wiess School of Natural Sciences Rice University School of Social Sciences Jesse H. Jones Graduate School of Management",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Rice University",
+  "name_uz": "Rays universiteti",
+  "city": "Houston",
+  "website": "https://www.rice.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Kompyuter fanlari, Elektr va kompyuter muhandisligi, Mexanika muhandisligi, Kimyo-biomolekulyar muhandislik, Iqtisodiyot, Tabiiy fanlar, Arxitektura, Musiqa; Magistratura: MBA (Jones).",
+  "value": {
+   "value_text": "BS Computer Science (EN); BS Electrical and Computer Engineering (EN); BS Mechanical Engineering (EN); BS Chemical and Biomolecular Engineering (EN); BA Economics (EN); BA/BS Natural Sciences (Wiess School, EN); BArch Architecture (EN); BMus Music (Shepherd School, EN); MBA (Jones Graduate School of Business, EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS Computer Science (EN)",
+    "BS Electrical and Computer Engineering (EN)",
+    "BS Mechanical Engineering (EN)",
+    "BS Chemical and Biomolecular Engineering (EN)",
+    "BA Economics (EN)",
+    "BA/BS Natural Sciences (Wiess School, EN)",
+    "BArch Architecture (EN)",
+    "BMus Music (Shepherd School, EN)",
+    "MBA (Jones Graduate School of Business, EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Rice_University",
+    "quote": "George R. Brown School of Engineering and Computing School of Humanities Shepherd School of Music Wiess School of Natural Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Rice University",
+  "name_uz": "Rays universiteti",
+  "city": "Houston",
+  "website": "https://www.rice.edu/",
+  "attribute": "tuition",
+  "value_uz": "2026-27 bakalavr o'qish haqi (2024-yildan keyin kirganlar): yiliga 71 140 USD (semestriga 35 570 USD).",
+  "value": {
+   "value_text": "Undergraduate tuition 2026-27: USD 71,140/year",
+   "number_min": 71140,
+   "number_max": 71140,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ga.rice.edu/undergraduate-students/student-services-organizations/tuition-fees-expenses/",
+    "quote": "Undergraduate Tuition (Entered 2024 or later) $2,964 $35,570 $71,140",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Rice University",
+  "name_uz": "Rays universiteti",
+  "city": "Houston",
+  "website": "https://www.rice.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Early Decision I - 1-noyabr; Early Decision II va Regular Decision - 4-yanvar (natijalar 1-aprelgacha); musiqa abituriyentlari - 1-dekabr. Har yili.",
+  "value": {
+   "value_text": "ED I Nov 1; ED II & RD Jan 4; music Dec 1",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-04",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.rice.edu/apply/first-year-international-applicants",
+    "quote": "Students who apply Early Decision I must submit their materials by November 1, while students who apply Early Decision II must submit their materials by January 4.",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.rice.edu/apply/first-year-international-applicants",
+    "quote": "Students who apply Regular Decision must submit their materials by January 4. Admission decisions will be released by April 1.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Rice University",
+  "name_uz": "Rays universiteti",
+  "city": "Houston",
+  "website": "https://www.rice.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Hujjatlar: ingliz tilidagi (yoki tasdiqlangan tarjimali) maktab transkripti, maktab maslahatchisi va 2 o'qituvchidan tavsiyanoma, ingliz tili bilimini tasdiqlash, xalqaro talaba moliyaviy bayonoti; arxitektura uchun portfolio.",
+  "value": {
+   "value_text": "Transcript (English/certified translation), 3 recommendations, English proficiency, International Student Financial Statement",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.rice.edu/apply/first-year-international-applicants",
+    "quote": "Recommendation Letters School Counselor Teacher 1 Teacher 2 Demonstration of English proficiency International Student Financial Statement Architecture portfolio (Architecture applicants only)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Vanderbilt University",
+  "name_uz": "Vanderbilt universiteti",
+  "city": "Nashville",
+  "website": "https://www.vanderbilt.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://admissions.vanderbilt.edu/apply/",
+  "value": {
+   "value_text": "https://admissions.vanderbilt.edu/apply/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.vanderbilt.edu/affordability/international-costs-and-finances/",
+    "quote": "The range of awards offered was $16,815–$99,998 per year for four years.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Vanderbilt University",
+  "name_uz": "Vanderbilt universiteti",
+  "city": "Nashville",
+  "website": "https://www.vanderbilt.edu/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 250-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 250,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Vanderbilt_University",
+    "quote": "Global ARWU [ 123 ] 62 QS [ 124 ] 250 THE [ 125 ] 90 (tie)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Vanderbilt University",
+  "name_uz": "Vanderbilt universiteti",
+  "city": "Nashville",
+  "website": "https://www.vanderbilt.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: gumanitar fanlar, tabiiy fanlar, ijtimoiy fanlar, muhandislik, IT/informatika, pedagogika, san'at, huquq, tibbiyot.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "natural_sciences",
+    "social_sciences",
+    "engineering",
+    "it",
+    "education",
+    "arts",
+    "law",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Vanderbilt_University",
+    "quote": "in its four undergraduate schools and colleges: the College of Arts and Science , the School of Engineering , Peabody College of Education and Human Development , and Blair School of Music",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Vanderbilt University",
+  "name_uz": "Vanderbilt universiteti",
+  "city": "Nashville",
+  "website": "https://www.vanderbilt.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida; jami ~70 mutaxassislik): Kompyuter fanlari, Biotibbiyot muhandisligi, Mexanika/elektr/kimyo muhandisligi, Iqtisodiyot, Inson va tashkilot rivojlanishi (Peabody), Siyosatshunoslik, Musiqa (Blair); Professional: Huquq (JD), Tibbiyot (MD).",
+  "value": {
+   "value_text": "BS Computer Science (EN); BE Biomedical Engineering (EN); BE Mechanical/Electrical/Chemical Engineering (EN); BA Economics (EN); BS Human and Organizational Development (Peabody, EN); BA Political Science (EN); BMus Music (Blair School, EN); JD Law (EN); MD Medicine (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS Computer Science (EN)",
+    "BE Biomedical Engineering (EN)",
+    "BE Mechanical/Electrical/Chemical Engineering (EN)",
+    "BA Economics (EN)",
+    "BS Human and Organizational Development (Peabody, EN)",
+    "BA Political Science (EN)",
+    "BMus Music (Blair School, EN)",
+    "JD Law (EN)",
+    "MD Medicine (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Vanderbilt_University",
+    "quote": "Vanderbilt lets undergraduates choose among 70 majors , or create their own, in its four undergraduate schools and colleges",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Vanderbilt University",
+  "name_uz": "Vanderbilt universiteti",
+  "city": "Nashville",
+  "website": "https://www.vanderbilt.edu/",
+  "attribute": "tuition",
+  "value_uz": "2026-27 bakalavr o'qish haqi: yiliga 69 822 USD; yotoqxona, ovqat va yig'imlar bilan to'g'ridan-to'g'ri xarajatlar 96 896 USD.",
+  "value": {
+   "value_text": "Tuition 2026-27: USD 69,822; total direct cost USD 96,896",
+   "number_min": 69822,
+   "number_max": 69822,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.vanderbilt.edu/financialaid/costs-undergraduate",
+    "quote": "Mandatory Tuition $69,822 Housing $15,170 Food $8,520 Student Support Fee $3,384 Total Direct Cost of Attendance - Mandatory $96,896",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Vanderbilt University",
+  "name_uz": "Vanderbilt universiteti",
+  "city": "Nashville",
+  "website": "https://www.vanderbilt.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona 15 170 USD + ovqat 8 520 USD yiliga (oyiga ~1 690 USD yotoqxona, 9 oy).",
+  "value": {
+   "value_text": "Housing USD 15,170/year; food USD 8,520",
+   "number_min": 1686,
+   "number_max": 1686,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.vanderbilt.edu/financialaid/costs-undergraduate",
+    "quote": "Mandatory Tuition $69,822 Housing $15,170 Food $8,520",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Vanderbilt University",
+  "name_uz": "Vanderbilt universiteti",
+  "city": "Nashville",
+  "website": "https://www.vanderbilt.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Early Decision I - 2026-yil 1-noyabr; Regular Decision va ED II - 2027-yil 1-yanvar; merit stipendiya arizasi - 2026-yil 1-dekabr. Har yili.",
+  "value": {
+   "value_text": "ED I Nov 1, 2026; RD Jan 1, 2027; merit scholarships Dec 1, 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.vanderbilt.edu/apply/",
+    "quote": "November 1, 2026 — Deadline for completed application",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.vanderbilt.edu/apply/",
+    "quote": "January 1, 2027 — Deadline for completed application",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Vanderbilt University",
+  "name_uz": "Vanderbilt universiteti",
+  "city": "Nashville",
+  "website": "https://www.vanderbilt.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tili (tavsiya etilgan minimum): TOEFL iBT 5 (yangi shkala), IELTS 7.0, Cambridge C1/C2 185, Duolingo 130. Moliyaviy yordam uchun CSS Profile yoki ISFAA.",
+  "value": {
+   "value_text": "Recommended minimum: TOEFL iBT 5, IELTS 7.0, Cambridge 185, DET 130",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.vanderbilt.edu/apply/first-year-process/",
+    "quote": "TOEFL iBT 5 TOEFL Essentials 10.5 IELTS 7.0 Cambridge English C1 Advanced or C2 Proficiency 185 LanguageCert 75 Duolingo English Test 130",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Vanderbilt University",
+  "name_uz": "Vanderbilt universiteti",
+  "city": "Nashville",
+  "website": "https://www.vanderbilt.edu/",
+  "attribute": "university_scholarships",
+  "value_uz": "Xalqaro talabalarga merit stipendiyalari: oxirgi yilda 54 mamlakatdan 89 talabaga yiliga 16 815-99 998 USD (4 yil davomida) berildi.",
+  "value": {
+   "value_text": "Merit scholarships to internationals: USD 16,815-99,998/year for four years",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Vanderbilt merit scholarships (Ingram, Cornelius Vanderbilt, Chancellor's) - partial to full tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.vanderbilt.edu/affordability/international-costs-and-finances/",
+    "quote": "The range of awards offered was $16,815–$99,998 per year for four years.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Maryland, College Park",
+  "name_uz": "Merilend universiteti (Kolej-Park)",
+  "city": "College Park",
+  "website": "https://umd.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://admissions.umd.edu/apply/international-applicants",
+  "value": {
+   "value_text": "https://admissions.umd.edu/apply/international-applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.umd.edu/apply/international-applicants",
+    "quote": "international specific requirements such as English language proficiency and non-U.S. academic credential evaluations",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Maryland, College Park",
+  "name_uz": "Merilend universiteti (Kolej-Park)",
+  "city": "College Park",
+  "website": "https://umd.edu/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 207-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 207,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Maryland,_College_Park",
+    "quote": "Global ARWU [ 76 ] 55 QS [ 77 ] =207 THE [ 78 ] =112",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Maryland, College Park",
+  "name_uz": "Merilend universiteti (Kolej-Park)",
+  "city": "College Park",
+  "website": "https://umd.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, qishloq xo'jaligi, tibbiyot, san'at, gumanitar fanlar, ijtimoiy fanlar, IT/informatika, tabiiy fanlar, pedagogika, biznes.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "agriculture",
+    "medicine",
+    "arts",
+    "humanities",
+    "social_sciences",
+    "it",
+    "natural_sciences",
+    "education",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Maryland,_College_Park",
+    "quote": "twelve colleges and schools: A. James Clark School of Engineering College of Agriculture and Natural Resources Virginia-Maryland Regional College of Veterinary Medicine College of Arts and Humanities",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Maryland, College Park",
+  "name_uz": "Merilend universiteti (Kolej-Park)",
+  "city": "College Park",
+  "website": "https://umd.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida; 127 ta bakalavr dasturi): Kompyuter fanlari, Aerokosmik/elektr/mexanika muhandisligi, Axborot fanlari, Moliya/buxgalteriya (Smith), Davlat va siyosat, Jurnalistika, Qishloq xo'jaligi; Magistratura (112 dastur): Axborot boshqaruvi va b.",
+  "value": {
+   "value_text": "BS Computer Science (CMNS, EN); BS Aerospace/Electrical/Mechanical Engineering (Clark School, EN); BS Information Science (iSchool, EN); BS Finance / Accounting (Robert H. Smith School of Business, EN); BA Government and Politics (EN); BA Journalism (Merrill College, EN); BS Agricultural Sciences (EN); MS Information Management (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS Computer Science (CMNS, EN)",
+    "BS Aerospace/Electrical/Mechanical Engineering (Clark School, EN)",
+    "BS Information Science (iSchool, EN)",
+    "BS Finance / Accounting (Robert H. Smith School of Business, EN)",
+    "BA Government and Politics (EN)",
+    "BA Journalism (Merrill College, EN)",
+    "BS Agricultural Sciences (EN)",
+    "MS Information Management (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Maryland,_College_Park",
+    "quote": "The University of Maryland offers 127 undergraduate degrees and 112 graduate degrees in twelve colleges and schools",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Maryland, College Park",
+  "name_uz": "Merilend universiteti (Kolej-Park)",
+  "city": "College Park",
+  "website": "https://umd.edu/",
+  "attribute": "tuition",
+  "value_uz": "2025-26: rezident bo'lmaganlar (xalqaro) uchun o'qish haqi va yig'imlar yiliga 41 974 USD; kampusda yashash va ovqat 16 436 USD.",
+  "value": {
+   "value_text": "Nonresident tuition & fees 2025-26: USD 41,974/year",
+   "number_min": 41974,
+   "number_max": 41974,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.umd.edu/tuition/cost-of-attendance",
+    "quote": "Tuition 2 & Fees 3 $12,008 $41,974 On-Campus Housing & Food⁴ $16,436",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Maryland, College Park",
+  "name_uz": "Merilend universiteti (Kolej-Park)",
+  "city": "College Park",
+  "website": "https://umd.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampusda yashash va ovqat: yiliga 16 436 USD (oyiga ~1 830 USD, 9 oy).",
+  "value": {
+   "value_text": "On-campus housing & food USD 16,436/year",
+   "number_min": 1826,
+   "number_max": 1826,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.umd.edu/tuition/cost-of-attendance",
+    "quote": "On-Campus Housing & Food⁴ $16,436 $16,436",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Maryland, College Park",
+  "name_uz": "Merilend universiteti (Kolej-Park)",
+  "city": "College Park",
+  "website": "https://umd.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Birinchi kurs (kuzgi): Early Action (majburiy emas) - 1-noyabr, natija 1-fevralgacha; xalqaro abituriyentlarga viza uchun erta topshirish tavsiya etiladi. Regular - 20-yanvar atrofida.",
+  "value": {
+   "value_text": "EA Nov 1 (decision by Feb 1)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.umd.edu/apply/international-applicants",
+    "quote": "UMD's November 1 early action deadline is non-binding and students who submit a completed application by this date will receive an admission decision by February 1.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Maryland, College Park",
+  "name_uz": "Merilend universiteti (Kolej-Park)",
+  "city": "College Park",
+  "website": "https://umd.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Xalqaro abituriyentlar uchun qo'shimcha: ingliz tili bilimini tasdiqlash (TOEFL/IELTS/Duolingo) va xorijiy diplom baholanishi; moliyaviy kafolat hujjati.",
+  "value": {
+   "value_text": "English proficiency + credential evaluation + financial certification",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.umd.edu/apply/international-applicants",
+    "quote": "international specific requirements such as English language proficiency and non-U.S. academic credential evaluations",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University at Buffalo",
+  "name_uz": "Buffalo universiteti (SUNY)",
+  "city": "Buffalo",
+  "website": "https://www.buffalo.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://www.buffalo.edu/admissions/international.html",
+  "value": {
+   "value_text": "https://www.buffalo.edu/admissions/international.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.buffalo.edu/admissions/international.html",
+    "quote": "#22 In U.S. for hosting international students (Institute of International Education)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University at Buffalo",
+  "name_uz": "Buffalo universiteti (SUNY)",
+  "city": "Buffalo",
+  "website": "https://www.buffalo.edu/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 410-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 410,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_at_Buffalo",
+    "quote": "QS [ 81 ] =410 THE [ 82 ] 251",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University at Buffalo",
+  "name_uz": "Buffalo universiteti (SUNY)",
+  "city": "Buffalo",
+  "website": "https://www.buffalo.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: gumanitar fanlar, tabiiy fanlar, ijtimoiy fanlar, tibbiyot, pedagogika, biznes, muhandislik, IT/informatika.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "natural_sciences",
+    "social_sciences",
+    "medicine",
+    "education",
+    "business",
+    "engineering",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_at_Buffalo",
+    "quote": "in addition to the College of Arts and Sciences, the university houses the largest state-operated medical school , dental school , education school , business school , engineering school , and pharmacy school",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University at Buffalo",
+  "name_uz": "Buffalo universiteti (SUNY)",
+  "city": "Buffalo",
+  "website": "https://www.buffalo.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Kompyuter fanlari, Kompyuter muhandisligi, Mexanika/aerokosmik/qurilish muhandisligi, Biznes boshqaruvi, Farmatsevtika fanlari, Iqtisodiyot; Magistratura: Ma'lumotlar fani, Muhandislik menejmenti.",
+  "value": {
+   "value_text": "BS Computer Science (EN); BS Computer Engineering (EN); BS Mechanical/Aerospace/Civil Engineering (EN); BS Business Administration (School of Management, EN); BS Pharmaceutical Sciences (EN); BA Economics (EN); MS Data Science (EN); MS Engineering Management (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS Computer Science (EN)",
+    "BS Computer Engineering (EN)",
+    "BS Mechanical/Aerospace/Civil Engineering (EN)",
+    "BS Business Administration (School of Management, EN)",
+    "BS Pharmaceutical Sciences (EN)",
+    "BA Economics (EN)",
+    "MS Data Science (EN)",
+    "MS Engineering Management (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_at_Buffalo",
+    "quote": "the largest state-operated medical school , dental school , education school , business school , engineering school , and pharmacy school",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University at Buffalo",
+  "name_uz": "Buffalo universiteti (SUNY)",
+  "city": "Buffalo",
+  "website": "https://www.buffalo.edu/",
+  "attribute": "tuition",
+  "value_uz": "F-1/J-1 xalqaro talabalar uchun o'qish haqi yiliga 29 070 USD + yig'imlar 6 466 USD (~35 536 USD); kampusda yashash va ovqat 18 606 USD.",
+  "value": {
+   "value_text": "International tuition USD 29,070 + fees USD 6,466 per year",
+   "number_min": 35536,
+   "number_max": 35536,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.buffalo.edu/admissions/costs/tuition.html",
+    "quote": "Expense NYS Resident Out-of-State F-1/J-1 International Tuition $7,070 $29,070 $29,070 Fees $3,966 $3,966 $6,466",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University at Buffalo",
+  "name_uz": "Buffalo universiteti (SUNY)",
+  "city": "Buffalo",
+  "website": "https://www.buffalo.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampusda yashash va ovqatlanish: yiliga ~18 606 USD (oyiga ~2 070 USD, 9 oy).",
+  "value": {
+   "value_text": "On-campus housing & dining USD 18,606/year",
+   "number_min": 2067,
+   "number_max": 2067,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.buffalo.edu/admissions/costs/tuition.html",
+    "quote": "On-Campus Housing and Dining Allowance 1 $18,606",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University at Buffalo",
+  "name_uz": "Buffalo universiteti (SUNY)",
+  "city": "Buffalo",
+  "website": "https://www.buffalo.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuzgi qabul: Early Action - 1-noyabr; stipendiya uchun ustuvor muddat - 1-dekabr; Regular Decision - 1-fevral (keyin joy bo'lsa qabul davom etadi). Bahorgi qabul uchun tavsiya - 1-oktabr.",
+  "value": {
+   "value_text": "EA Nov 1; scholarship priority Dec 1; RD Feb 1",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.buffalo.edu/admissions/apply/deadlines.html",
+    "quote": "Early Action November 1 Priority Scholarship Consideration December 1",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "North Carolina State University",
+  "name_uz": "Shimoliy Karolina shtat universiteti",
+  "city": "Raleigh",
+  "website": "https://www.ncsu.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://admissions.ncsu.edu/apply/international/",
+  "value": {
+   "value_text": "https://admissions.ncsu.edu/apply/international/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ncsu.edu/apply/international/",
+    "quote": "For exams taken before January 21, 2026, we require an 80 or higher (minimum of 18 in each sub-score) for full undergraduate admission.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "North Carolina State University",
+  "name_uz": "Shimoliy Karolina shtat universiteti",
+  "city": "Raleigh",
+  "website": "https://www.ncsu.edu/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 272-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 272,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/North_Carolina_State_University",
+    "quote": "QS [ 77 ] =272 THE [ 78 ] 251",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "North Carolina State University",
+  "name_uz": "Shimoliy Karolina shtat universiteti",
+  "city": "Raleigh",
+  "website": "https://www.ncsu.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, biznes, qishloq xo'jaligi, san'at, IT/informatika, tabiiy fanlar, ijtimoiy fanlar.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "business",
+    "agriculture",
+    "arts",
+    "it",
+    "natural_sciences",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ncsu.edu/apply/international/",
+    "quote": "$70,177 Average starting annual salary for Poole College of Management graduates $80,735 Average starting annual salary for College of Engineering Graduates",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/North_Carolina_State_University",
+    "quote": "North Carolina State College of Agriculture and Engineering (1918–1962)",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.ncsu.edu/apply/deadlines/",
+    "quote": "Fashion and Textile Design Graphic & Experience Design Industrial Design November 1 Deadline",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "North Carolina State University",
+  "name_uz": "Shimoliy Karolina shtat universiteti",
+  "city": "Raleigh",
+  "website": "https://www.ncsu.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Kompyuter fanlari, Elektr/mexanika/aerokosmik/kimyo muhandisligi, Sanoat va tizimlar muhandisligi, Biznes (Poole), Qishloq xo'jaligi va biologik muhandislik, To'qimachilik muhandisligi, Sanoat dizayni, Grafik dizayn, Moda va to'qimachilik dizayni.",
+  "value": {
+   "value_text": "BS Computer Science (EN); BS Electrical/Mechanical/Aerospace/Chemical Engineering (EN); BS Industrial and Systems Engineering (EN); BS Business Administration (Poole College of Management, EN); BS Agricultural Science / Biological and Agricultural Engineering (EN); BS Textile Engineering (Wilson College of Textiles, EN); BID Industrial Design (EN); BAD Graphic & Experience Design (EN); BS Fashion and Textile Design (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS Computer Science (EN)",
+    "BS Electrical/Mechanical/Aerospace/Chemical Engineering (EN)",
+    "BS Industrial and Systems Engineering (EN)",
+    "BS Business Administration (Poole College of Management, EN)",
+    "BS Agricultural Science / Biological and Agricultural Engineering (EN)",
+    "BS Textile Engineering (Wilson College of Textiles, EN)",
+    "BID Industrial Design (EN)",
+    "BAD Graphic & Experience Design (EN)",
+    "BS Fashion and Textile Design (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ncsu.edu/apply/deadlines/",
+    "quote": "Fashion and Textile Design Graphic & Experience Design Industrial Design November 1 Deadline",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "North Carolina State University",
+  "name_uz": "Shimoliy Karolina shtat universiteti",
+  "city": "Raleigh",
+  "website": "https://www.ncsu.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Birinchi kurs (xalqaro ham shu muddatlar): Early Action - 1-noyabr (hujjatlar 10-noyabrgacha, natija 31-yanvar); Regular Decision - 15-yanvar (hujjatlar 1-fevral, natija 31-mart); studiya (dizayn) mutaxassisliklari - 1-noyabr; bahorgi - 1-oktabr.",
+  "value": {
+   "value_text": "EA Nov 1; RD Jan 15; studio majors Nov 1; spring Oct 1",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ncsu.edu/apply/deadlines/",
+    "quote": "Early Action Nov. 1 Nov. 10 NC Residents*: By the end of Dec. All other applicants: Jan. 31 Regular Decision Jan. 15 Feb. 1 March 31",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.ncsu.edu/apply/deadlines/",
+    "quote": "International first-year and transfer applicants will also follow the deadlines listed above.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "North Carolina State University",
+  "name_uz": "Shimoliy Karolina shtat universiteti",
+  "city": "Raleigh",
+  "website": "https://www.ncsu.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tili: TOEFL iBT kamida 80 (har bir bo'limda kamida 18; 2026-yil 21-yanvargacha olingan testlar); 42+ ball bilan shartli qabul (conditional admission) mumkin.",
+  "value": {
+   "value_text": "TOEFL iBT 80 (18 each section); conditional admission from 42",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ncsu.edu/apply/international/",
+    "quote": "For exams taken before January 21, 2026, we require an 80 or higher (minimum of 18 in each sub-score) for full undergraduate admission. For conditional admission, we require a score of 42 or higher.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Pittsburgh",
+  "name_uz": "Pitsburg universiteti",
+  "city": "Pittsburgh",
+  "website": "https://www.pitt.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://admissions.pitt.edu/international/",
+  "value": {
+   "value_text": "https://admissions.pitt.edu/international/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.pitt.edu/international/",
+    "quote": "Scholarships for international students can amount to up to $10,000 per year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Pittsburgh",
+  "name_uz": "Pitsburg universiteti",
+  "city": "Pittsburgh",
+  "website": "https://www.pitt.edu/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 281-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 281,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Pittsburgh",
+    "quote": "Global ARWU [ 143 ] 90 QS [ 144 ] 281 (tie)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Pittsburgh",
+  "name_uz": "Pitsburg universiteti",
+  "city": "Pittsburgh",
+  "website": "https://www.pitt.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: gumanitar fanlar, tabiiy fanlar, ijtimoiy fanlar, biznes, muhandislik, tibbiyot.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "natural_sciences",
+    "social_sciences",
+    "business",
+    "engineering",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Pittsburgh",
+    "quote": "lude the Dietrich School of Arts and Sciences , the College of Business Administration, the Swanson School of Engineering, and the School of Nursing",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Pittsburgh",
+  "name_uz": "Pitsburg universiteti",
+  "city": "Pittsburgh",
+  "website": "https://www.pitt.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Kompyuter fanlari, Biomuhandislik, Mexanika/kimyo/elektr muhandisligi, Biznes boshqaruvi, Hamshiralik, Biologiya, Iqtisodiyot; Magistratura: Xalqaro munosabatlar (GSPIA).",
+  "value": {
+   "value_text": "BS Computer Science (School of Computing and Information, EN); BS Bioengineering (Swanson School, EN); BS Mechanical/Chemical/Electrical Engineering (EN); BSBA Business Administration (EN); BSN Nursing (EN); BS Biological Sciences (Dietrich School, EN); BA Economics (EN); MPIA International Affairs (GSPIA, EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS Computer Science (School of Computing and Information, EN)",
+    "BS Bioengineering (Swanson School, EN)",
+    "BS Mechanical/Chemical/Electrical Engineering (EN)",
+    "BSBA Business Administration (EN)",
+    "BSN Nursing (EN)",
+    "BS Biological Sciences (Dietrich School, EN)",
+    "BA Economics (EN)",
+    "MPIA International Affairs (GSPIA, EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Pittsburgh",
+    "quote": "the College of Business Administration, the Swanson School of Engineering, and the School of Nursing",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Pittsburgh",
+  "name_uz": "Pitsburg universiteti",
+  "city": "Pittsburgh",
+  "website": "https://www.pitt.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuzgi semestr: xalqaro birinchi kurs abituriyentlari arizani 1-fevralgacha to'liq topshirsa, avtomatik ravishda xalqaro stipendiyalarga ko'rib chiqiladi (rolling qabul).",
+  "value": {
+   "value_text": "Fall: complete by Feb 1 for scholarship consideration (rolling)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.pitt.edu/international/",
+    "quote": "First-year students applying for fall term who complete their applications before February 1 will be reviewed for international student scholarships.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Pittsburgh",
+  "name_uz": "Pitsburg universiteti",
+  "city": "Pittsburgh",
+  "website": "https://www.pitt.edu/",
+  "attribute": "university_scholarships",
+  "value_uz": "Xalqaro talabalar uchun stipendiyalar: yiliga 10 000 USD gacha, odatda 8 semestr davomida; 1-fevralgacha ariza topshirganlar avtomatik ko'rib chiqiladi, alohida insho talab qilinmaydi.",
+  "value": {
+   "value_text": "International scholarships up to USD 10,000/year for 8 terms; automatic review",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Pitt international student scholarships (up to USD 10,000/year)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.pitt.edu/international/",
+    "quote": "Scholarships for international students can amount to up to $10,000 per year and are generally available for eight full time undergraduate terms",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Pittsburgh",
+  "name_uz": "Pitsburg universiteti",
+  "city": "Pittsburgh",
+  "website": "https://www.pitt.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Common App yoki Pitt arizasi; insho ixtiyoriy; ingliz tili sertifikati va maktab transkripti talab qilinadi. Stipendiya uchun 1-fevralgacha to'liq ariza.",
+  "value": {
+   "value_text": "Application + transcripts + English proficiency; essay optional",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.pitt.edu/international/",
+    "quote": "Students meeting that deadline are automatically reviewed for sc",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Washington University in St. Louis",
+  "name_uz": "Sent-Luisdagi Vashington universiteti",
+  "city": "St. Louis",
+  "website": "https://wustl.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://admissions.washu.edu/how-to-apply/first-year-international-applicants/",
+  "value": {
+   "value_text": "https://admissions.washu.edu/how-to-apply/first-year-international-applicants/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.washu.edu/how-to-apply/first-year-international-applicants/",
+    "quote": "Common Application or Coalition Application",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Washington University in St. Louis",
+  "name_uz": "Sent-Luisdagi Vashington universiteti",
+  "city": "St. Louis",
+  "website": "https://wustl.edu/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 162-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 162,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
+    "quote": "Global ARWU [ 139 ] 26 QS [ 140 ] 162 THE [ 141 ] 67",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Washington University in St. Louis",
+  "name_uz": "Sent-Luisdagi Vashington universiteti",
+  "city": "St. Louis",
+  "website": "https://wustl.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: gumanitar fanlar, tabiiy fanlar, ijtimoiy fanlar, muhandislik, IT/informatika, huquq, san'at, tibbiyot, biznes.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "natural_sciences",
+    "social_sciences",
+    "engineering",
+    "it",
+    "law",
+    "arts",
+    "medicine",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
+    "quote": "College of Arts & Sciences 1853 James McKelvey School of Engineering 1854 School of Law 1867 College of Art 1879 School of Medicine 1891 College of Architecture 1910 Olin Business School 1917",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Washington University in St. Louis",
+  "name_uz": "Sent-Luisdagi Vashington universiteti",
+  "city": "St. Louis",
+  "website": "https://wustl.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Kompyuter fanlari, Biotibbiyot muhandisligi, Elektr/mexanika muhandisligi, Biznes (Olin), Iqtisodiyot, Siyosatshunoslik, San'at/dizayn (Sam Fox), Arxitektura; Magistratura: Ijtimoiy ish (Brown School).",
+  "value": {
+   "value_text": "BS Computer Science (McKelvey, EN); BS Biomedical Engineering (EN); BS Electrical/Mechanical Engineering (EN); BSBA Business (Olin Business School, EN); BA Economics (EN); BA Political Science (EN); BFA Art / Design (Sam Fox School, EN); BS Architecture (EN); MSW Social Work (Brown School, EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS Computer Science (McKelvey, EN)",
+    "BS Biomedical Engineering (EN)",
+    "BS Electrical/Mechanical Engineering (EN)",
+    "BSBA Business (Olin Business School, EN)",
+    "BA Economics (EN)",
+    "BA Political Science (EN)",
+    "BFA Art / Design (Sam Fox School, EN)",
+    "BS Architecture (EN)",
+    "MSW Social Work (Brown School, EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
+    "quote": "George Warren Brown School of Social Work 1925 School of Continuing & Professional Studies 1931 Sam Fox School of Design & Visual Arts 2005",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Washington University in St. Louis",
+  "name_uz": "Sent-Luisdagi Vashington universiteti",
+  "city": "St. Louis",
+  "website": "https://wustl.edu/",
+  "attribute": "tuition",
+  "value_uz": "2026-27 bakalavr o'qish haqi: yiliga 71 310 USD (qo'shimcha talabalar faoliyati va sog'liq yig'imlari).",
+  "value": {
+   "value_text": "Undergraduate tuition 2026-27: USD 71,310",
+   "number_min": 71310,
+   "number_max": 71310,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://financialaid.washu.edu/costs/",
+    "quote": "Undergraduate tuition and fees for 2026-27 University charges Tuition $71,310",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Washington University in St. Louis",
+  "name_uz": "Sent-Luisdagi Vashington universiteti",
+  "city": "St. Louis",
+  "website": "https://wustl.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Early Decision I - 1-noyabr; Early Decision II va Regular Decision - 4-yanvar; stipendiya arizalari (ustuvor) - dekabr o'rtasi; natijalar 1-aprelgacha, javob 1-maygacha.",
+  "value": {
+   "value_text": "ED I Nov 1; ED II & RD Jan 4",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-04",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.washu.edu/how-to-apply/first-year-international-applicants/",
+    "quote": "January 4 Application due wp:paragraph Common Application or Coalition Application",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Washington University in St. Louis",
+  "name_uz": "Sent-Luisdagi Vashington universiteti",
+  "city": "St. Louis",
+  "website": "https://wustl.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Common App yoki Coalition arizasi; moliyaviy yordam uchun CSS Profile; stipendiya (Signature Scholar) arizalari alohida, ustuvor muddat bilan.",
+  "value": {
+   "value_text": "Common/Coalition App; CSS Profile for aid; scholarship applications",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.washu.edu/how-to-apply/first-year-international-applicants/",
+    "quote": "Financial aid application due wp:paragraph This includes the CSS Profile",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Virginia Tech",
+  "name_uz": "Virjiniya politexnika instituti (Virginia Tech)",
+  "city": "Blacksburg",
+  "website": "https://www.vt.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://www.vt.edu/admissions/international.html",
+  "value": {
+   "value_text": "https://www.vt.edu/admissions/international.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.vt.edu/admissions/international.html",
+    "quote": "Early Action: November 15 - Regular Decision: January 15",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Virginia Tech",
+  "name_uz": "Virjiniya politexnika instituti (Virginia Tech)",
+  "city": "Blacksburg",
+  "website": "https://www.vt.edu/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 358-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 358,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Virginia_Tech",
+    "quote": "QS [ 66 ] 358 (tie) THE [ 67 ] 251",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Virginia Tech",
+  "name_uz": "Virjiniya politexnika instituti (Virginia Tech)",
+  "city": "Blacksburg",
+  "website": "https://www.vt.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, qishloq xo'jaligi, san'at, gumanitar fanlar, ijtimoiy fanlar, tabiiy fanlar, biznes, tibbiyot.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "agriculture",
+    "arts",
+    "humanities",
+    "social_sciences",
+    "natural_sciences",
+    "business",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Virginia_Tech",
+    "quote": "College of Engineering 1903 College of Agriculture and Life Sciences 1903 College of Architecture, Art, and Design 1964 College of Liberal Arts and Human Sciences 1964 College of Science 1964 Pamplin College of Business 1965 College of Veterinary Medicine 1978",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Virginia Tech",
+  "name_uz": "Virjiniya politexnika instituti (Virginia Tech)",
+  "city": "Blacksburg",
+  "website": "https://www.vt.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Kompyuter fanlari, Aerokosmik/mexanika/elektr/qurilish muhandisligi, Sanoat va tizimlar muhandisligi, Biznes axborot texnologiyalari (Pamplin), Qishloq xo'jaligi iqtisodiyoti, Arxitektura, Tabiiy resurslar va atrof-muhit; Professional: Veterinariya.",
+  "value": {
+   "value_text": "BS Computer Science (EN); BS Aerospace/Mechanical/Electrical/Civil Engineering (EN); BS Industrial and Systems Engineering (EN); BS Business Information Technology (Pamplin, EN); BS Agricultural and Applied Economics (EN); BArch Architecture (EN); BS Natural Resources and Environment (EN); DVM Veterinary Medicine (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS Computer Science (EN)",
+    "BS Aerospace/Mechanical/Electrical/Civil Engineering (EN)",
+    "BS Industrial and Systems Engineering (EN)",
+    "BS Business Information Technology (Pamplin, EN)",
+    "BS Agricultural and Applied Economics (EN)",
+    "BArch Architecture (EN)",
+    "BS Natural Resources and Environment (EN)",
+    "DVM Veterinary Medicine (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Virginia_Tech",
+    "quote": "College of Architecture, Art, and Design 1964 College of Liberal Arts and Human Sciences 1964 College of Science 1964 Pamplin College of Business 1965",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Virginia Tech",
+  "name_uz": "Virjiniya politexnika instituti (Virginia Tech)",
+  "city": "Blacksburg",
+  "website": "https://www.vt.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Xalqaro birinchi kurs: Early Action - 15-noyabr; Regular Decision - 15-yanvar; transkriptlar 1-dekabrgacha; transfer - bahor 1-oktabr, yoz/kuz 1-mart. Har yili.",
+  "value": {
+   "value_text": "International: EA Nov 15; RD Jan 15",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.vt.edu/admissions/international.html",
+    "quote": "Early Action: November 15 - Regular Decision: January 15",
+    "language": "en"
+   },
+   {
+    "url": "https://www.vt.edu/admissions/undergraduate/apply/dates-and-deadlines.html",
+    "quote": "For students who have studied outside of the U.S. during high school, the STARS Record or unoffici",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Rochester",
+  "name_uz": "Rochester universiteti",
+  "city": "Rochester",
+  "website": "https://www.rochester.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://admissions.rochester.edu/applying/international-students/",
+  "value": {
+   "value_text": "https://admissions.rochester.edu/applying/international-students/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.rochester.edu/applying/international-students/",
+    "quote": "Exam Recommended score Duolingo English Test 130 IELTS 7.5",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Rochester",
+  "name_uz": "Rochester universiteti",
+  "city": "Rochester",
+  "website": "https://www.rochester.edu/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 236-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 236,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Rochester",
+    "quote": "QS [ 117 ] 236 THE [ 118 ] 127",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Rochester",
+  "name_uz": "Rochester universiteti",
+  "city": "Rochester",
+  "website": "https://www.rochester.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: gumanitar fanlar, tabiiy fanlar, ijtimoiy fanlar, muhandislik, san'at, tibbiyot, pedagogika, biznes.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "natural_sciences",
+    "social_sciences",
+    "engineering",
+    "arts",
+    "medicine",
+    "education",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Rochester",
+    "quote": "4.2 Colleges of Arts, Sciences and Engineering 4.3 Eastman School of Music 4.4 School of Medicine and Dentistry 4.5 School of Nursing 4.6 Warner School of Education 4.7 Simon Business",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Rochester",
+  "name_uz": "Rochester universiteti",
+  "city": "Rochester",
+  "website": "https://www.rochester.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Kompyuter fanlari, Optika muhandisligi, Biotibbiyot/elektr/mexanika muhandisligi (Hajim), Iqtisodiyot, Musiqa (Eastman), Ma'lumotlar fani; Magistratura: MBA/MS (Simon), Ta'lim (Warner).",
+  "value": {
+   "value_text": "BS Computer Science (EN); BS Optical Engineering (Institute of Optics, EN); BS Biomedical/Electrical/Mechanical Engineering (Hajim, EN); BA Economics (EN); BMus Music (Eastman School of Music, EN); BS Data Science (EN); MBA / MS (Simon Business School, EN); MS Education (Warner School, EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS Computer Science (EN)",
+    "BS Optical Engineering (Institute of Optics, EN)",
+    "BS Biomedical/Electrical/Mechanical Engineering (Hajim, EN)",
+    "BA Economics (EN)",
+    "BMus Music (Eastman School of Music, EN)",
+    "BS Data Science (EN)",
+    "MBA / MS (Simon Business School, EN)",
+    "MS Education (Warner School, EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Rochester",
+    "quote": "The Eastman School of Music , founded by and named after George Eastman , is located in Downtown Rochester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Rochester",
+  "name_uz": "Rochester universiteti",
+  "city": "Rochester",
+  "website": "https://www.rochester.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Early Decision I - 1-noyabr; stipendiya uchun ustuvor muddat - 1-dekabr; Early Decision II va Regular Decision - 5-yanvar (natija 1-aprel); bahorgi qabul - 15-oktabr. Har yili.",
+  "value": {
+   "value_text": "ED I Nov 1; scholarship priority Dec 1; ED II & RD Jan 5",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-05",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.rochester.edu/applying/dates-and-deadlines/",
+    "quote": "Regular decision (RD)* January 5 April 1 May 1",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Rochester",
+  "name_uz": "Rochester universiteti",
+  "city": "Rochester",
+  "website": "https://www.rochester.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tili (tavsiya etilgan ball): Duolingo 130, IELTS 7.5, TOEFL iBT (yangi shkala); ariza to'lovidan ozod qilish so'rovi - 15-yanvargacha.",
+  "value": {
+   "value_text": "Recommended: DET 130, IELTS 7.5, TOEFL iBT",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.rochester.edu/applying/international-students/",
+    "quote": "Exam Recommended score Duolingo English Test 130 IELTS 7.5",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.rochester.edu/applying/international-students/",
+    "quote": "The deadline to request a waiver is January 15 for first-year applicants",
+    "language": "en"
+   }
+  ]
+ }
+]

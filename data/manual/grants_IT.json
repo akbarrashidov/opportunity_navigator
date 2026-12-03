@@ -1,0 +1,2234 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Invest Your Talent in Italy (IYT)",
+  "name_uz": "Invest Your Talent in Italy (IYT) stipendiyasi",
+  "provider": "Italian Ministry of Foreign Affairs (MAECI), ICE Agency and Uni-Italia",
+  "website": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+  "attribute": "provider",
+  "value_uz": "Italiya Tashqi ishlar vazirligi (MAECI), ICE agentligi va Uni-Italia.",
+  "value": {
+   "value_text": "MAECI, ICE Agency, Uni-Italia",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+    "quote": "the Ministry of Foreign Affairs and International Cooperation - Directorate General for Growth and Export Promotion, the ICE Agency and Uni-Italia, through the ‘Invest Your Talent in Italy’ Program, are offering scholarships",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Invest Your Talent in Italy (IYT)",
+  "name_uz": "Invest Your Talent in Italy (IYT) stipendiyasi",
+  "provider": "Italian Ministry of Foreign Affairs (MAECI), ICE Agency and Uni-Italia",
+  "website": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+  "value": {
+   "value_text": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+    "quote": "Now in its 11th edition, the IYT project continues to be one of the most popular academic programs among international students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Invest Your Talent in Italy (IYT)",
+  "name_uz": "Invest Your Talent in Italy (IYT) stipendiyasi",
+  "provider": "Italian Ministry of Foreign Affairs (MAECI), ICE Agency and Uni-Italia",
+  "website": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Yo'q. 2026/27 tanlovida (11-nashr) faqat ro'yxatdagi 23 mamlakat fuqarolari qatnasha oladi (Argentina, Armaniston, Ozarbayjon, Qozog'iston, Xitoy, Turkiya va b.); O'zbekiston ro'yxatda yo'q.",
+  "value": {
+   "value_text": "Uzbekistan is not among the eligible countries for 2026-27",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": false
+  },
+  "sources": [
+   {
+    "url": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+    "quote": "The scholarships offered through the Program are reserved for citizens of the following countries who are permanently resident there: Argentina Armenia Azerbaijan Bangladesh Brasile Chile Colombia Egypt Ethiopia Ghana India Indonesia Iran Kazakhstan Mexico Mongolia Paraguay Peru People’s Republic of China Tunisia Türkiye Uruguay Vietnam",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Invest Your Talent in Italy (IYT)",
+  "name_uz": "Invest Your Talent in Italy (IYT) stipendiyasi",
+  "provider": "Italian Ministry of Foreign Affairs (MAECI), ICE Agency and Uni-Italia",
+  "website": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+  "attribute": "amount",
+  "value_uz": "Yillik 10 800 EUR (9 oy, 3 bo'lib to'lanadi: 4 800 + 3 000 + 3 000 EUR) + o'qish to'lovidan ozod qilish.",
+  "value": {
+   "value_text": "EUR 10,800 for 9 months",
+   "number_min": 10800,
+   "number_max": 10800,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+    "quote": "The winner of an IYT scholarship will receive an annual scholarship of €10,800 (ten thousand eight hundred/00).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Invest Your Talent in Italy (IYT)",
+  "name_uz": "Invest Your Talent in Italy (IYT) stipendiyasi",
+  "provider": "Italian Ministry of Foreign Affairs (MAECI), ICE Agency and Uni-Italia",
+  "website": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovidan ozod qilish + 10 800 EUR stipendiya. Yo'l xarajati va yotoqxona qoplanmaydi.",
+  "value": {
+   "value_text": "Tuition exemption + EUR 10,800 stipend",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+    "quote": "Winners of scholarships offered by the IYT programme are exempt from paying enrolment fees and university contributions",
+    "language": "en"
+   },
+   {
+    "url": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+    "quote": "The scholarship does not cover travel expenses and does not include accommodation.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Invest Your Talent in Italy (IYT)",
+  "name_uz": "Invest Your Talent in Italy (IYT) stipendiyasi",
+  "provider": "Italian Ministry of Foreign Affairs (MAECI), ICE Agency and Uni-Italia",
+  "website": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura va oliy o'quv yurtidan keyingi (Master universitario) kurslari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+    "quote": "a higher education course in Italy (Master's Degrees and  Postgraduate Degrees) at Italian state or legally recognized institutions associated with the Program",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Invest Your Talent in Italy (IYT)",
+  "name_uz": "Invest Your Talent in Italy (IYT) stipendiyasi",
+  "provider": "Italian Ministry of Foreign Affairs (MAECI), ICE Agency and Uni-Italia",
+  "website": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+  "attribute": "eligible_fields",
+  "value_uz": "Muhandislik/ilg'or texnologiyalar, arxitektura/dizayn, iqtisod va menejment.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "arts",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.esteri.it/en/servizi-opportunita/opportunita/borse-di-studio/per-cittadini-stranieri/progetti-speciali/invest-your-talent-in-italy/",
+    "quote": "a range of Master’s and Postgraduate courses in Engineering/Advanced Technologies, Architecture/Design, Economics and Management",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Invest Your Talent in Italy (IYT)",
+  "name_uz": "Invest Your Talent in Italy (IYT) stipendiyasi",
+  "provider": "Italian Ministry of Foreign Affairs (MAECI), ICE Agency and Uni-Italia",
+  "website": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+  "attribute": "min_ielts",
+  "value_uz": "Ingliz tili kamida B2 (IELTS ~5.5–6.0 yoki ekvivalenti) talab qilinadi.",
+  "value": {
+   "value_text": "CEFR B2",
+   "number_min": 5.5,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+    "quote": "certification of English language proficiency starting from level B2 of the Common European Framework of Reference (including Cambridge, IELTS, TOEFL iBT",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Invest Your Talent in Italy (IYT)",
+  "name_uz": "Invest Your Talent in Italy (IYT) stipendiyasi",
+  "provider": "Italian Ministry of Foreign Affairs (MAECI), ICE Agency and Uni-Italia",
+  "website": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+  "attribute": "deadline",
+  "value_uz": "2026/27 uchun ariza 2026-yil 20-apreldan 11-maygacha (18:00 Italiya vaqti). Har yili bahorda (aprel–may) e'lon qilinadi; 2027/28 tanlovi hali ochilmagan.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-05-11",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+    "quote": "Online applications must be submitted by the candidate between 20th April 2026 and 11th May 2026 at 6:00pm Italian time.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Invest Your Talent in Italy (IYT)",
+  "name_uz": "Invest Your Talent in Italy (IYT) stipendiyasi",
+  "provider": "Italian Ministry of Foreign Affairs (MAECI), ICE Agency and Uni-Italia",
+  "website": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+  "attribute": "required_documents",
+  "value_uz": "Diplom ilovasi (transkript, GPA), ingliz tili B2 sertifikati, italyan tili sertifikati yoki o'rganish majburiyati, 59 soniyagacha video, 1 betlik CV, pasport.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "transcript",
+    "English B2 certificate",
+    "Italian certificate or commitment",
+    "video (max 59 s)",
+    "CV",
+    "passport"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+    "quote": "5.3 The following documentation is required for the application: 1. A certificate of the completed exams",
+    "language": "en"
+   },
+   {
+    "url": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+    "quote": "A video lasting no longer than 59 seconds",
+    "language": "en"
+   },
+   {
+    "url": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+    "quote": "a Curriculum vitae et studiorum, maximum one page; 6. a valid passport",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Invest Your Talent in Italy (IYT)",
+  "name_uz": "Invest Your Talent in Italy (IYT) stipendiyasi",
+  "provider": "Italian Ministry of Foreign Affairs (MAECI), ICE Agency and Uni-Italia",
+  "website": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+  "attribute": "selection_process",
+  "value_uz": "MAECI, ICE va Uni-Italia texnik qo'mitasi arizalarni qiyosiy baholaydi; har bir mamlakat uchun kvota. Yosh: 2000-01-01 dan keyin tug'ilganlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+    "quote": "The scholarships, allocated in quotas defined for each country, will be awarded on the basis of a comparative evaluation of the applications submitted",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Italian Government (MAECI) Scholarships for Foreign Students",
+  "name_uz": "Italiya hukumati (MAECI) stipendiyalari – Study in Italy",
+  "provider": "Italian Ministry of Foreign Affairs and International Cooperation (MAECI)",
+  "website": "https://studyinitaly.esteri.it/",
+  "attribute": "provider",
+  "value_uz": "Italiya Tashqi ishlar va xalqaro hamkorlik vazirligi (MAECI).",
+  "value": {
+   "value_text": "MAECI",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ambabuja.esteri.it/wp-content/uploads/2026/03/Bando-StudyInItaly-26_ENG.pdf",
+    "quote": "The Italian Ministry of Foreign Affairs and International Cooperation (MAECI) offers scholarships in favour of foreign students and Italian citizens living abroad (IRE) for the 2026-2027 academic year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Italian Government (MAECI) Scholarships for Foreign Students",
+  "name_uz": "Italiya hukumati (MAECI) stipendiyalari – Study in Italy",
+  "provider": "Italian Ministry of Foreign Affairs and International Cooperation (MAECI)",
+  "website": "https://studyinitaly.esteri.it/",
+  "attribute": "official_url",
+  "value_uz": "Ariza faqat Study in Italy portali orqali: https://studyinitaly.esteri.it",
+  "value": {
+   "value_text": "https://studyinitaly.esteri.it/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ambabuja.esteri.it/wp-content/uploads/2026/03/Bando-StudyInItaly-26_ENG.pdf",
+    "quote": "Applications must be submitted exclusively online, following prior registration, through the Study in Italy portal",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Italian Government (MAECI) Scholarships for Foreign Students",
+  "name_uz": "Italiya hukumati (MAECI) stipendiyalari – Study in Italy",
+  "provider": "Italian Ministry of Foreign Affairs and International Cooperation (MAECI)",
+  "website": "https://studyinitaly.esteri.it/",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha. O'zbekiston MAECI stipendiyasi uchun huquqli mamlakatlar ro'yxatida; Toshkentdagi Italiya elchixonasi 2026/27 uchun O'zbekiston bo'yicha g'oliblar ro'yxatini e'lon qilgan.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://iicpraga.esteri.it/wp-content/uploads/2026/03/Elenco-dei-paesi-ammissibili-List-of-eligible-countries.pdf",
+    "quote": "UNGHERIA / HUNGARY URUGUAY UZBEKISTAN",
+    "language": "en"
+   },
+   {
+    "url": "https://ambtashkent.esteri.it/wp-content/uploads/2026/06/GraduatoriaPubblica_Uz.pdf",
+    "quote": "GRADUATORIA FINALE DELLE BORSE DI STUDIO ASSEGNATE DAL GOVERNO ITALIANO PER L’ANNO ACCADEMICO 2026-2027 IN UZBEKISTAN TASHKENT AMBASCIATA D'ITALIA.",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Italian Government (MAECI) Scholarships for Foreign Students",
+  "name_uz": "Italiya hukumati (MAECI) stipendiyalari – Study in Italy",
+  "provider": "Italian Ministry of Foreign Affairs and International Cooperation (MAECI)",
+  "website": "https://studyinitaly.esteri.it/",
+  "attribute": "amount",
+  "value_uz": "Magistratura, AFAM, PhD va tadqiqot uchun jami 10 800 EUR (9 oy, 3 bo'lib: 5 500 + 2 300 + 3 000 EUR); 3 oylik italyan tili kurslari uchun 3 600 EUR.",
+  "value": {
+   "value_text": "EUR 10,800 per 9 months (~EUR 1,200/month)",
+   "number_min": 10800,
+   "number_max": 10800,
+   "unit": "EUR/9 months",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ambabuja.esteri.it/wp-content/uploads/2026/03/Bando-StudyInItaly-26_ENG.pdf",
+    "quote": "will receive a total amount of 10,800 (ten thousand eight hundred) euros, which will be disbursed to the Italian current account in their name in 3 (three) instalments.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Italian Government (MAECI) Scholarships for Foreign Students",
+  "name_uz": "Italiya hukumati (MAECI) stipendiyalari – Study in Italy",
+  "provider": "Italian Ministry of Foreign Affairs and International Cooperation (MAECI)",
+  "website": "https://studyinitaly.esteri.it/",
+  "attribute": "coverage",
+  "value_uz": "Qisman/to'liq: 10 800 EUR stipendiya + MAECI tibbiy sug'urtasi; ko'p universitetlar o'qish to'lovidan ozod qiladi, lekin bu kafolatlanmagan (mintaqaviy soliq har doim to'lanadi).",
+  "value": {
+   "value_text": "Stipend + health insurance; tuition waiver depends on university",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ambabuja.esteri.it/wp-content/uploads/2026/03/Bando-StudyInItaly-26_ENG.pdf",
+    "quote": "Some universities exempt scholarship recipients from the payment of enrolment and tuition fees",
+    "language": "en"
+   },
+   {
+    "url": "https://ambabuja.esteri.it/wp-content/uploads/2026/03/Bando-StudyInItaly-26_ENG.pdf",
+    "quote": "Scholarship recipients will be covered by a collective health insurance, contracted by MAECI",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Italian Government (MAECI) Scholarships for Foreign Students",
+  "name_uz": "Italiya hukumati (MAECI) stipendiyalari – Study in Italy",
+  "provider": "Italian Ministry of Foreign Affairs and International Cooperation (MAECI)",
+  "website": "https://studyinitaly.esteri.it/",
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura (Laurea Magistrale), AFAM (1- va 2-bosqich), PhD, tadqiqot loyihalari, italyan tili kurslari (3 oy).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd",
+    "short"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ambabuja.esteri.it/wp-content/uploads/2026/03/Bando-StudyInItaly-26_ENG.pdf",
+    "quote": "1.1 Master’s Degree programmes (Laurea Magistrale, 2nd cycle)",
+    "language": "en"
+   },
+   {
+    "url": "https://ambabuja.esteri.it/wp-content/uploads/2026/03/Bando-StudyInItaly-26_ENG.pdf",
+    "quote": "Scholarships for PhD programmes are awarded for a period of study of 9 (nine) months",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Italian Government (MAECI) Scholarships for Foreign Students",
+  "name_uz": "Italiya hukumati (MAECI) stipendiyalari – Study in Italy",
+  "provider": "Italian Ministry of Foreign Affairs and International Cooperation (MAECI)",
+  "website": "https://studyinitaly.esteri.it/",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ambabuja.esteri.it/wp-content/uploads/2026/03/Bando-StudyInItaly-26_ENG.pdf",
+    "quote": "Scholarships are offered for study, training and/or research programmes at public or legally recognised private Italian institutions.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Italian Government (MAECI) Scholarships for Foreign Students",
+  "name_uz": "Italiya hukumati (MAECI) stipendiyalari – Study in Italy",
+  "provider": "Italian Ministry of Foreign Affairs and International Cooperation (MAECI)",
+  "website": "https://studyinitaly.esteri.it/",
+  "attribute": "min_ielts",
+  "value_uz": "Ta'lim tili bo'yicha (ingliz yoki italyan) kamida B2 darajasi talab qilinadi (IELTS ~5.5–6.0).",
+  "value": {
+   "value_text": "CEFR B2",
+   "number_min": 5.5,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ambabuja.esteri.it/wp-content/uploads/2026/03/Bando-StudyInItaly-26_ENG.pdf",
+    "quote": "The minimum level required is B2 of the Common European Framework of Reference for Languages (CEFR).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Italian Government (MAECI) Scholarships for Foreign Students",
+  "name_uz": "Italiya hukumati (MAECI) stipendiyalari – Study in Italy",
+  "provider": "Italian Ministry of Foreign Affairs and International Cooperation (MAECI)",
+  "website": "https://studyinitaly.esteri.it/",
+  "attribute": "deadline",
+  "value_uz": "2026/27 uchun muddat: 2026-yil 26-mart, 14:00 (Italiya vaqti). Har yili mart oyida tugaydi (tanlov fevral–martda e'lon qilinadi).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-03-26",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ambabuja.esteri.it/wp-content/uploads/2026/03/Bando-StudyInItaly-26_ENG.pdf",
+    "quote": "Online applications must be received at the latest at 14:00 (Italian time) on March 26th 2026.",
+    "language": "en"
+   },
+   {
+    "url": "https://international.unime.it/node/510",
+    "quote": "Online applications must be received at the latest by 2 p.m. (C.E.T.) on 26th March 2026.",
+    "language": "en"
+   },
+   {
+    "url": "https://ambashgabat.esteri.it/en/news/dall_ambasciata/2026/03/studiare-in-italia-2/",
+    "quote": "Applications must be submitted by 2:00 PM (5:00 PM in Turkmenistan) on March 26.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Italian Government (MAECI) Scholarships for Foreign Students",
+  "name_uz": "Italiya hukumati (MAECI) stipendiyalari – Study in Italy",
+  "provider": "Italian Ministry of Foreign Affairs and International Cooperation (MAECI)",
+  "website": "https://studyinitaly.esteri.it/",
+  "attribute": "selection_process",
+  "value_uz": "Elchixona qo'mitasi arizalarni baholaydi → saralanganlar bilan suhbat → reyting e'lon qilinadi → qo'shimcha hujjatlar → stipendiyani qabul qilish. Yosh chegarasi: magistratura 28, PhD 30.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ambabuja.esteri.it/wp-content/uploads/2026/03/Bando-StudyInItaly-26_ENG.pdf",
+    "quote": "Applications will be evaluated by a committee established by the relevant Italian diplomatic representation.",
+    "language": "en"
+   },
+   {
+    "url": "https://ambabuja.esteri.it/wp-content/uploads/2026/03/Bando-StudyInItaly-26_ENG.pdf",
+    "quote": "2. Interview with only those applicants who have successfully passed the comparative evaluation stage; 3. Publication of the merit ranking;",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Italian Government (MAECI) Scholarships for Foreign Students",
+  "name_uz": "Italiya hukumati (MAECI) stipendiyalari – Study in Italy",
+  "provider": "Italian Ministry of Foreign Affairs and International Cooperation (MAECI)",
+  "website": "https://studyinitaly.esteri.it/",
+  "attribute": "required_documents",
+  "value_uz": "Study in Italy portalida onlayn ariza; kerak bo'lsa keyinroq: magistraturaga kirish uchun diplom, PhD qabul xati, til sertifikati (ingliz yoki italyan).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "online application",
+    "degree certificate",
+    "PhD admission letter",
+    "language certificate"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ambabuja.esteri.it/wp-content/uploads/2026/03/Bando-StudyInItaly-26_ENG.pdf",
+    "quote": "Applicants can upload the following supplementary documents:",
+    "language": "en"
+   },
+   {
+    "url": "https://ambabuja.esteri.it/wp-content/uploads/2026/03/Bando-StudyInItaly-26_ENG.pdf",
+    "quote": "Language proficiency certificate (Italian or English) for the study programmes indicated in paragraphs 1.1 and 1.2",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "DiSCo Lazio Right to Study Scholarship",
+  "name_uz": "DiSCo Lazio (Rim) daromadga asoslangan stipendiyasi",
+  "provider": "DiSCo – Regional Agency for the Right to Study of Lazio",
+  "website": "https://laziodisco.it/",
+  "attribute": "provider",
+  "value_uz": "DiSCo — Latsio mintaqasining ta'lim olish huquqi agentligi (Rim universitetlari: Sapienza, Tor Vergata, Roma Tre va b.).",
+  "value": {
+   "value_text": "DiSCo Lazio",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://laziodisco.it/wp-content/uploads/2026/07/BANDO-DIRITTO-ALLO-STUDIO-ENG-26-27.pdf",
+    "quote": "CALL FOR APPLICATIONS RIGHT TO STUDY 2026/2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "DiSCo Lazio Right to Study Scholarship",
+  "name_uz": "DiSCo Lazio (Rim) daromadga asoslangan stipendiyasi",
+  "provider": "DiSCo – Regional Agency for the Right to Study of Lazio",
+  "website": "https://laziodisco.it/",
+  "attribute": "official_url",
+  "value_uz": "https://laziodisco.it/",
+  "value": {
+   "value_text": "https://laziodisco.it/category/studiare-nel-lazio/international/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://laziodisco.it/wp-content/uploads/2026/07/BANDO-DIRITTO-ALLO-STUDIO-ENG-26-27.pdf",
+    "quote": "CALL FOR APPLICATIONS RIGHT TO STUDY 2026/2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "DiSCo Lazio Right to Study Scholarship",
+  "name_uz": "DiSCo Lazio (Rim) daromadga asoslangan stipendiyasi",
+  "provider": "DiSCo – Regional Agency for the Right to Study of Lazio",
+  "website": "https://laziodisco.it/",
+  "attribute": "amount",
+  "value_uz": "Yiliga: shahar tashqarisidagi (fuori sede) talaba — 6 571,11 EUR + kuniga 2 bepul ovqat (600 EUR); xorijlik talabalar oilasi chet elda bo'lsa avtomatik fuori sede hisoblanadi. ISEE ≤ 13 974,30 EUR bo'lsa +15%.",
+  "value": {
+   "value_text": null,
+   "number_min": 2290.16,
+   "number_max": 6571.11,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://laziodisco.it/wp-content/uploads/2026/07/BANDO-DIRITTO-ALLO-STUDIO-ENG-26-27.pdf",
+    "quote": "Out-of-town € 6.571,11 + 2 free daily meals (corresponding to € 600 in total)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "DiSCo Lazio Right to Study Scholarship",
+  "name_uz": "DiSCo Lazio (Rim) daromadga asoslangan stipendiyasi",
+  "provider": "DiSCo – Regional Agency for the Right to Study of Lazio",
+  "website": "https://laziodisco.it/",
+  "attribute": "coverage",
+  "value_uz": "Qisman: pul stipendiyasi + bepul ovqat (+ yotoqxona alohida tanlov), universitet to'lovidan ozod qilish.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://laziodisco.it/wp-content/uploads/2026/07/BANDO-DIRITTO-ALLO-STUDIO-ENG-26-27.pdf",
+    "quote": "The scholarship amount2 is diversified as shown in the table below and is composed of the monetary share and the value attributed to services used free of charge",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "DiSCo Lazio Right to Study Scholarship",
+  "name_uz": "DiSCo Lazio (Rim) daromadga asoslangan stipendiyasi",
+  "provider": "DiSCo – Regional Agency for the Right to Study of Lazio",
+  "website": "https://laziodisco.it/",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha. Daromad/mezon talablariga javob beradigan barcha xalqaro talabalar ariza bera oladi; oilasining kamida 50% chet elda yashasa, fuori sede maqomini oladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://laziodisco.it/wp-content/uploads/2026/07/BANDO-DIRITTO-ALLO-STUDIO-ENG-26-27.pdf",
+    "quote": "International students not resident in Italy and with at least 50 per cent of their household residing abroad are classified as out-of-town.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "DiSCo Lazio Right to Study Scholarship",
+  "name_uz": "DiSCo Lazio (Rim) daromadga asoslangan stipendiyasi",
+  "provider": "DiSCo – Regional Agency for the Right to Study of Lazio",
+  "website": "https://laziodisco.it/",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr, magistratura, yagona sikl, PhD (Latsio universitetlari va AFAM).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://laziodisco.it/wp-content/uploads/2026/07/BANDO-DIRITTO-ALLO-STUDIO-ENG-26-27.pdf",
+    "quote": "CALL FOR APPLICATIONS RIGHT TO STUDY 2026/2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "DiSCo Lazio Right to Study Scholarship",
+  "name_uz": "DiSCo Lazio (Rim) daromadga asoslangan stipendiyasi",
+  "provider": "DiSCo – Regional Agency for the Right to Study of Lazio",
+  "website": "https://laziodisco.it/",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://laziodisco.it/wp-content/uploads/2026/07/BANDO-DIRITTO-ALLO-STUDIO-ENG-26-27.pdf",
+    "quote": "CALL FOR APPLICATIONS RIGHT TO STUDY 2026/2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "DiSCo Lazio Right to Study Scholarship",
+  "name_uz": "DiSCo Lazio (Rim) daromadga asoslangan stipendiyasi",
+  "provider": "DiSCo – Regional Agency for the Right to Study of Lazio",
+  "website": "https://laziodisco.it/",
+  "attribute": "deadline",
+  "value_uz": "2026/27: ariza 2026-yil 10-iyundan 22-iyulgacha (12:00). Har yili iyun–iyulda.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-22",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://laziodisco.it/wp-content/uploads/2026/07/BANDO-DIRITTO-ALLO-STUDIO-ENG-26-27.pdf",
+    "quote": "From 10 June to 22 July 2026, at 12:00pm Compilation and submission of the application form (first phase).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "DiSCo Lazio Right to Study Scholarship",
+  "name_uz": "DiSCo Lazio (Rim) daromadga asoslangan stipendiyasi",
+  "provider": "DiSCo – Regional Agency for the Right to Study of Lazio",
+  "website": "https://laziodisco.it/",
+  "attribute": "selection_process",
+  "value_uz": "Daromad (ISEE ≤ 28 339,88 EUR, ISPE ≤ 61 608,48 EUR) va keyingi kurslar uchun o'zlashtirish mezoni bo'yicha reyting.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://laziodisco.it/wp-content/uploads/2026/07/BANDO-DIRITTO-ALLO-STUDIO-ENG-26-27.pdf",
+    "quote": "ISEEUP: € 28.339,88 Equivalent Financial Situation Indicator – ISPE/ISPEUP € 61.608,48",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "ER.GO Emilia-Romagna Right to Study Scholarship",
+  "name_uz": "ER.GO Emilia-Romanya (Bolonya, Parma, Modena, Ferrara) stipendiyasi",
+  "provider": "ER.GO – Regional Agency for the Right to Higher Education, Emilia-Romagna",
+  "website": "https://www.er-go.it/",
+  "attribute": "provider",
+  "value_uz": "ER.GO — Emilia-Romanya mintaqaviy ta'lim huquqi agentligi.",
+  "value": {
+   "value_text": "ER.GO",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://notizie.regione.emilia-romagna.it/comunicati/2026/universita-diritto-allo-studio-pubblicato-il-bando-per-lassegnazione-di-borse-e-alloggi-per-lanno-accademico-2026-27-lassessore-paglia-ancora-incompiuta-la-revisione-della-normativa-a-livello-nazionale-e-sul-tema-risorse-anche-per-il-prossimo-anno-restano/il-bando-in-sintesi.pdf/@@download/file",
+    "quote": "La domanda di beneficio va presentata accedendo alla piattaforma web di Er.Go",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "ER.GO Emilia-Romagna Right to Study Scholarship",
+  "name_uz": "ER.GO Emilia-Romanya (Bolonya, Parma, Modena, Ferrara) stipendiyasi",
+  "provider": "ER.GO – Regional Agency for the Right to Higher Education, Emilia-Romagna",
+  "website": "https://www.er-go.it/",
+  "attribute": "amount",
+  "value_uz": "2026/27 maksimal miqdorlar: fuori sede 7 171,11 EUR/yil, qatnovchi 4 190,71 EUR, mahalliy 2 890,16 EUR. ISEE ≤ 12 500 EUR bo'lsa +15%, STEM yo'nalishidagi qizlarga +20%.",
+  "value": {
+   "value_text": null,
+   "number_min": 2890.16,
+   "number_max": 7171.11,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://notizie.regione.emilia-romagna.it/comunicati/2026/universita-diritto-allo-studio-pubblicato-il-bando-per-lassegnazione-di-borse-e-alloggi-per-lanno-accademico-2026-27-lassessore-paglia-ancora-incompiuta-la-revisione-della-normativa-a-livello-nazionale-e-sul-tema-risorse-anche-per-il-prossimo-anno-restano/il-bando-in-sintesi.pdf/@@download/file",
+    "quote": "7.171,11 euro per gli studenti fuori sede; 4.190,71 euro per gli studenti pendolari e 2.890,16 euro per gli studenti in sede.",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "ER.GO Emilia-Romagna Right to Study Scholarship",
+  "name_uz": "ER.GO Emilia-Romanya (Bolonya, Parma, Modena, Ferrara) stipendiyasi",
+  "provider": "ER.GO – Regional Agency for the Right to Higher Education, Emilia-Romagna",
+  "website": "https://www.er-go.it/",
+  "attribute": "coverage",
+  "value_uz": "Qisman: pul stipendiyasi + universitet to'lovidan to'liq ozod qilish va 140 EUR mintaqaviy soliqni qaytarish.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://notizie.regione.emilia-romagna.it/comunicati/2026/universita-diritto-allo-studio-pubblicato-il-bando-per-lassegnazione-di-borse-e-alloggi-per-lanno-accademico-2026-27-lassessore-paglia-ancora-incompiuta-la-revisione-della-normativa-a-livello-nazionale-e-sul-tema-risorse-anche-per-il-prossimo-anno-restano/il-bando-in-sintesi.pdf/@@download/file",
+    "quote": "Gli studenti idonei alla borsa di studio hanno diritto all’esonero totale dalla contribuzione universitaria e al rimborso della tassa regionale per il diritto allo studio universitario (140 euro).",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "ER.GO Emilia-Romagna Right to Study Scholarship",
+  "name_uz": "ER.GO Emilia-Romanya (Bolonya, Parma, Modena, Ferrara) stipendiyasi",
+  "provider": "ER.GO – Regional Agency for the Right to Higher Education, Emilia-Romagna",
+  "website": "https://www.er-go.it/",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha. Bando Emilia-Romanya universitetlarida o'qiydigan barcha talabalar, shu jumladan xalqaro talabalar uchun ochiq (xalqaro talabalar uchun maxsus hujjat qoidalari mavjud).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://notizie.regione.emilia-romagna.it/comunicati/2026/universita-diritto-allo-studio-pubblicato-il-bando-per-lassegnazione-di-borse-e-alloggi-per-lanno-accademico-2026-27-lassessore-paglia-ancora-incompiuta-la-revisione-della-normativa-a-livello-nazionale-e-sul-tema-risorse-anche-per-il-prossimo-anno-restano/il-bando-in-sintesi.pdf/@@download/file",
+    "quote": "Sono previste misure di flessibilità per la documentazione degli studenti internazionali",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "ER.GO Emilia-Romagna Right to Study Scholarship",
+  "name_uz": "ER.GO Emilia-Romanya (Bolonya, Parma, Modena, Ferrara) stipendiyasi",
+  "provider": "ER.GO – Regional Agency for the Right to Higher Education, Emilia-Romagna",
+  "website": "https://www.er-go.it/",
+  "attribute": "deadline",
+  "value_uz": "2026/27 stipendiya arizasi muddati: 2026-yil 24-avgust (yotoqxona: matriculalar uchun ham 24-avgust). Har yili avgust oxirida.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-08-24",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://notizie.regione.emilia-romagna.it/comunicati/2026/universita-diritto-allo-studio-pubblicato-il-bando-per-lassegnazione-di-borse-e-alloggi-per-lanno-accademico-2026-27-lassessore-paglia-ancora-incompiuta-la-revisione-della-normativa-a-livello-nazionale-e-sul-tema-risorse-anche-per-il-prossimo-anno-restano/il-bando-in-sintesi.pdf/@@download/file",
+    "quote": "La scadenza per presentare la domanda di borsa di studio da parte di studenti matricole ed anni successivi di tutti i corsi è il 24 agosto 2026.",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "ER.GO Emilia-Romagna Right to Study Scholarship",
+  "name_uz": "ER.GO Emilia-Romanya (Bolonya, Parma, Modena, Ferrara) stipendiyasi",
+  "provider": "ER.GO – Regional Agency for the Right to Higher Education, Emilia-Romagna",
+  "website": "https://www.er-go.it/",
+  "attribute": "eligible_levels",
+  "value_uz": "Emilia-Romanya universitetlari, AFAM va oliy institutlarida barcha bosqichlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://notizie.regione.emilia-romagna.it/comunicati/2026/universita-diritto-allo-studio-pubblicato-il-bando-per-lassegnazione-di-borse-e-alloggi-per-lanno-accademico-2026-27-lassessore-paglia-ancora-incompiuta-la-revisione-della-normativa-a-livello-nazionale-e-sul-tema-risorse-anche-per-il-prossimo-anno-restano/il-bando-in-sintesi.pdf/@@download/file",
+    "quote": "Il bando è rivolto a iscritti a Università, Istituti dell’Alta Formazione Artistica e Musicale, nonché Istituti superiori di Grado Universitario, con sede in Emilia-Romagna.",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "ER.GO Emilia-Romagna Right to Study Scholarship",
+  "name_uz": "ER.GO Emilia-Romanya (Bolonya, Parma, Modena, Ferrara) stipendiyasi",
+  "provider": "ER.GO – Regional Agency for the Right to Higher Education, Emilia-Romagna",
+  "website": "https://www.er-go.it/",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://notizie.regione.emilia-romagna.it/comunicati/2026/universita-diritto-allo-studio-pubblicato-il-bando-per-lassegnazione-di-borse-e-alloggi-per-lanno-accademico-2026-27-lassessore-paglia-ancora-incompiuta-la-revisione-della-normativa-a-livello-nazionale-e-sul-tema-risorse-anche-per-il-prossimo-anno-restano/il-bando-in-sintesi.pdf/@@download/file",
+    "quote": "Il bando è rivolto a iscritti a Università",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "ER.GO Emilia-Romagna Right to Study Scholarship",
+  "name_uz": "ER.GO Emilia-Romanya (Bolonya, Parma, Modena, Ferrara) stipendiyasi",
+  "provider": "ER.GO – Regional Agency for the Right to Higher Education, Emilia-Romagna",
+  "website": "https://www.er-go.it/",
+  "attribute": "selection_process",
+  "value_uz": "Daromad mezoni: ISEE 25 000 EUR dan oshmasligi kerak (xorijliklar uchun konsullik tasdiqlagan daromad hujjatlari asosida); keyingi kurslar uchun kredit mezoni.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://notizie.regione.emilia-romagna.it/comunicati/2026/universita-diritto-allo-studio-pubblicato-il-bando-per-lassegnazione-di-borse-e-alloggi-per-lanno-accademico-2026-27-lassessore-paglia-ancora-incompiuta-la-revisione-della-normativa-a-livello-nazionale-e-sul-tema-risorse-anche-per-il-prossimo-anno-restano/il-bando-in-sintesi.pdf/@@download/file",
+    "quote": "la soglia economica Isee rimane fissata a 25mila euro",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "EDISU Piemonte Scholarship",
+  "name_uz": "EDISU Piemonte (Turin) stipendiyasi",
+  "provider": "EDISU Piemonte – Regional Agency for the Right to University Education",
+  "website": "https://www.edisu.piemonte.it/",
+  "attribute": "provider",
+  "value_uz": "EDISU Piemonte (Turin universiteti, Turin politexnikasi va boshqa Piemonte oliygohlari).",
+  "value": {
+   "value_text": "EDISU Piemonte",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.edisu.piemonte.it/sites/default/files/schede-informative-governance/comunicati-stampa/21luglio2026-CSPubblicazioneBando.pdf",
+    "quote": "EDISU Piemonte ha pubblicato il Bando di concorso per le Borse di Studio e il Servizio abitativo per l'Anno Accademico 2026/27",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "EDISU Piemonte Scholarship",
+  "name_uz": "EDISU Piemonte (Turin) stipendiyasi",
+  "provider": "EDISU Piemonte – Regional Agency for the Right to University Education",
+  "website": "https://www.edisu.piemonte.it/",
+  "attribute": "deadline",
+  "value_uz": "2026/27: ariza 2026-yil 22-iyuldan 4-sentabr 12:00 gacha. Har yili iyul–sentabrda.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-09-04",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.edisu.piemonte.it/sites/default/files/schede-informative-governance/comunicati-stampa/21luglio2026-CSPubblicazioneBando.pdf",
+    "quote": "Le candidature potranno essere presentate dal 22 luglio fino alle ore 12 del 4 settembre 2026",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "EDISU Piemonte Scholarship",
+  "name_uz": "EDISU Piemonte (Turin) stipendiyasi",
+  "provider": "EDISU Piemonte – Regional Agency for the Right to University Education",
+  "website": "https://www.edisu.piemonte.it/",
+  "attribute": "amount",
+  "value_uz": "Fuori sede talabalar uchun yiliga taxminan 3 800–8 455 EUR (ISEE darajasiga va STEM yo'nalishiga qarab).",
+  "value": {
+   "value_text": null,
+   "number_min": 3800,
+   "number_max": 8455.33,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.edisu.piemonte.it/sites/default/files/schede-informative-borse-e-contributi-documenti/bando-20262027/Step_by_step_Primi_anni_2026_27.pdf",
+    "quote": "€ 8.096,78 € 7.021,11 € 5.586,89 € 3.800,00 € 8.455,33 € 6.734,27 € 4.152,67",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "EDISU Piemonte Scholarship",
+  "name_uz": "EDISU Piemonte (Turin) stipendiyasi",
+  "provider": "EDISU Piemonte – Regional Agency for the Right to University Education",
+  "website": "https://www.edisu.piemonte.it/",
+  "attribute": "coverage",
+  "value_uz": "Qisman: pul stipendiyasi, yotoqxona xizmati (alohida tanlov), oshxona chegirmalari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.edisu.piemonte.it/sites/default/files/schede-informative-governance/comunicati-stampa/21luglio2026-CSPubblicazioneBando.pdf",
+    "quote": "Il bando 2026/2027 conferma i principali strumenti di sostegno già previsti negli anni scorsi: detrazioni per l'abitazione, tariffe agevolate delle mense universitarie",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "EDISU Piemonte Scholarship",
+  "name_uz": "EDISU Piemonte (Turin) stipendiyasi",
+  "provider": "EDISU Piemonte – Regional Agency for the Right to University Education",
+  "website": "https://www.edisu.piemonte.it/",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha. Xalqaro talabalar (Italiyada rezident bo'lmaganlar ham) vaqtinchalik kirish kodi orqali ariza bera oladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://edisu.piemonte.it/sites/default/files/schede-informative-borse-e-contributi-documenti/bando-20262027/Guide_to_scholarship_application_a.y._2026_27.pdf",
+    "quote": "If you are an international student without residence in Italy and do not have a SPID, you can request",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "EDISU Piemonte Scholarship",
+  "name_uz": "EDISU Piemonte (Turin) stipendiyasi",
+  "provider": "EDISU Piemonte – Regional Agency for the Right to University Education",
+  "website": "https://www.edisu.piemonte.it/",
+  "attribute": "selection_process",
+  "value_uz": "Daromad mezoni: ISEE ≤ 26 306,25 EUR va ISPE ≤ 57 187,53 EUR; keyingi kurslar uchun o'zlashtirish talablari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.edisu.piemonte.it/sites/default/files/schede-informative-borse-e-contributi-documenti/bando-20262027/Step_by_step_Primi_anni_2026_27.pdf",
+    "quote": "€ 26.306,25 € 57.187,53",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "EDISU Piemonte Scholarship",
+  "name_uz": "EDISU Piemonte (Turin) stipendiyasi",
+  "provider": "EDISU Piemonte – Regional Agency for the Right to University Education",
+  "website": "https://www.edisu.piemonte.it/",
+  "attribute": "eligible_levels",
+  "value_uz": "Piemonte universitetlarida bakalavr, magistratura, yagona sikl.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.edisu.piemonte.it/sites/default/files/schede-informative-governance/comunicati-stampa/21luglio2026-CSPubblicazioneBando.pdf",
+    "quote": "rivolto agli studenti che frequentano un Ateneo piemontese",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "EDISU Piemonte Scholarship",
+  "name_uz": "EDISU Piemonte (Turin) stipendiyasi",
+  "provider": "EDISU Piemonte – Regional Agency for the Right to University Education",
+  "website": "https://www.edisu.piemonte.it/",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.edisu.piemonte.it/sites/default/files/schede-informative-governance/comunicati-stampa/21luglio2026-CSPubblicazioneBando.pdf",
+    "quote": "rivolto agli studenti che frequentano un Ateneo piemontese",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "DSU Toscana Scholarship",
+  "name_uz": "DSU Toskana (Florensiya, Piza, Siena) stipendiyasi",
+  "provider": "DSU Toscana – Regional Agency for the Right to Study of Tuscany",
+  "website": "https://www.dsu.toscana.it/",
+  "attribute": "provider",
+  "value_uz": "DSU Toscana — Toskana mintaqaviy ta'lim huquqi agentligi.",
+  "value": {
+   "value_text": "DSU Toscana",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipi.it/didattica/iscrizioni/immatricolazioni-e-iscrizioni/iscrizioni-per-studenti-internazionali/borsa-di-studio-del-dsu/",
+    "quote": "La borsa di studio DSU Toscana fornisce un supporto economico agli studenti idonei.",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "DSU Toscana Scholarship",
+  "name_uz": "DSU Toskana (Florensiya, Piza, Siena) stipendiyasi",
+  "provider": "DSU Toscana – Regional Agency for the Right to Study of Tuscany",
+  "website": "https://www.dsu.toscana.it/",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha. Har qanday fuqarolikdagi talabalar uchun ochiq; Yevropa Ittifoqidan tashqari talabalar oila daromadi hujjatlarini italyan tiliga tarjima qilib, Italiya elchixonasida legallashtirishi kerak.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.unipi.it/didattica/iscrizioni/immatricolazioni-e-iscrizioni/iscrizioni-per-studenti-internazionali/borsa-di-studio-del-dsu/",
+    "quote": "La borsa è aperta agli studenti di qualsiasi nazionalità",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "DSU Toscana Scholarship",
+  "name_uz": "DSU Toskana (Florensiya, Piza, Siena) stipendiyasi",
+  "provider": "DSU Toscana – Regional Agency for the Right to Study of Tuscany",
+  "website": "https://www.dsu.toscana.it/",
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovidan ozod qilish, bepul yotoqxona yoki ijara yordami, bepul ovqat va pul to'lovi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipi.it/didattica/iscrizioni/immatricolazioni-e-iscrizioni/iscrizioni-per-studenti-internazionali/borsa-di-studio-del-dsu/",
+    "quote": "La borsa DSU prevede: esonero dal pagamento delle tasse universitarie assegnazione gratuita di un posto alloggio nelle residenze universitarie oppure contributo per l’affitto (per studenti fuori sede) pasti gratuiti presso le mense DSU un contributo monetario",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "DSU Toscana Scholarship",
+  "name_uz": "DSU Toskana (Florensiya, Piza, Siena) stipendiyasi",
+  "provider": "DSU Toscana – Regional Agency for the Right to Study of Tuscany",
+  "website": "https://www.dsu.toscana.it/",
+  "attribute": "deadline",
+  "value_uz": "2026/27 muddati: 2026-yil 7-sentabr, 13:00. Har yili sentabr boshida (PhD uchun noyabr).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-09-07",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipi.it/didattica/iscrizioni/immatricolazioni-e-iscrizioni/iscrizioni-per-studenti-internazionali/borsa-di-studio-del-dsu/",
+    "quote": "Scadenza : 7 settembre 2026 (ore 13:00).",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "DSU Toscana Scholarship",
+  "name_uz": "DSU Toskana (Florensiya, Piza, Siena) stipendiyasi",
+  "provider": "DSU Toscana – Regional Agency for the Right to Study of Tuscany",
+  "website": "https://www.dsu.toscana.it/",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr, yagona sikl, magistratura, mutaxassislik va PhD (stipendiyasiz doktorantlar).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipi.it/didattica/iscrizioni/immatricolazioni-e-iscrizioni/iscrizioni-per-studenti-internazionali/borsa-di-studio-del-dsu/",
+    "quote": "corsi di laurea e laurea magistrale a ciclo unico corsi di laurea magistrale corsi di specializzazione compatibili con la borsa DSU corsi di dottorato di ricerca",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "DSU Toscana Scholarship",
+  "name_uz": "DSU Toskana (Florensiya, Piza, Siena) stipendiyasi",
+  "provider": "DSU Toscana – Regional Agency for the Right to Study of Tuscany",
+  "website": "https://www.dsu.toscana.it/",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipi.it/didattica/iscrizioni/immatricolazioni-e-iscrizioni/iscrizioni-per-studenti-internazionali/borsa-di-studio-del-dsu/",
+    "quote": "La borsa è aperta agli studenti di qualsiasi nazionalità",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "DSU Toscana Scholarship",
+  "name_uz": "DSU Toskana (Florensiya, Piza, Siena) stipendiyasi",
+  "provider": "DSU Toscana – Regional Agency for the Right to Study of Tuscany",
+  "website": "https://www.dsu.toscana.it/",
+  "attribute": "required_documents",
+  "value_uz": "EIdan tashqari talabalar: oila tarkibi, oila daromadi va mulki haqida hujjatlar — italyan tiliga tarjima qilingan va Italiya elchixonasida legallashtirilgan.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "family composition",
+    "family income",
+    "family assets",
+    "Italian translation + legalization"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipi.it/didattica/iscrizioni/immatricolazioni-e-iscrizioni/iscrizioni-per-studenti-internazionali/borsa-di-studio-del-dsu/",
+    "quote": "composizione del nucleo familiare redditi familiari patrimonio familiare e personale Tutti i documenti devono essere: tradotti in lingua italiana legalizzati dall’Autorità diplomatica italiana nel Paese di origine",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "DSU Toscana Scholarship",
+  "name_uz": "DSU Toskana (Florensiya, Piza, Siena) stipendiyasi",
+  "provider": "DSU Toscana – Regional Agency for the Right to Study of Tuscany",
+  "website": "https://www.dsu.toscana.it/",
+  "attribute": "selection_process",
+  "value_uz": "Daromad va o'zlashtirish mezoni bo'yicha; dastlabki reyting sentabr oxirida, yakuniy reyting noyabr oxirida.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipi.it/didattica/iscrizioni/immatricolazioni-e-iscrizioni/iscrizioni-per-studenti-internazionali/borsa-di-studio-del-dsu/",
+    "quote": "Generalmente, la graduatoria provvisoria è pubblicata entro fine settembre e la graduatoria definitiva entro fine novembre.",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Politecnico di Milano Merit-Based International Scholarships",
+  "name_uz": "Milan politexnika universiteti xalqaro talabalar uchun stipendiyalari (Platinum/Gold)",
+  "provider": "Politecnico di Milano",
+  "website": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships",
+  "university": "Politecnico di Milano",
+  "attribute": "provider",
+  "value_uz": "Milan politexnika universiteti.",
+  "value": {
+   "value_text": "Politecnico di Milano",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+    "quote": "CALL FOR APPLICATIONS FOR MERIT-BASED INTERNATIONAL SCHOLARSHIPS ACADEMIC YEAR 2027-2028",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Politecnico di Milano Merit-Based International Scholarships",
+  "name_uz": "Milan politexnika universiteti xalqaro talabalar uchun stipendiyalari (Platinum/Gold)",
+  "provider": "Politecnico di Milano",
+  "website": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships",
+  "university": "Politecnico di Milano",
+  "attribute": "official_url",
+  "value_uz": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships",
+  "value": {
+   "value_text": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships",
+    "quote": "Call for application for merit-based international scholarships (Academic Year 2027/2028)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Politecnico di Milano Merit-Based International Scholarships",
+  "name_uz": "Milan politexnika universiteti xalqaro talabalar uchun stipendiyalari (Platinum/Gold)",
+  "provider": "Politecnico di Milano",
+  "website": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships",
+  "university": "Politecnico di Milano",
+  "attribute": "amount",
+  "value_uz": "2027/28: Platinum — 10 000 EUR (brutto)/yil, Gold — 8 000 EUR, Gold Piacenza — 5 000 EUR; hammasi o'qish to'lovidan ozod qilish bilan.",
+  "value": {
+   "value_text": null,
+   "number_min": 5000,
+   "number_max": 10000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+    "quote": "The amount of the Platinum Scholarships is € 10,000 gross. The amount of the Gold Scholarships is € 8,000 gross.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships",
+    "quote": "All scholarships include a full tuition-fee waiver, some of them will provide also an additional gross allowance up to 10,000€/year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Politecnico di Milano Merit-Based International Scholarships",
+  "name_uz": "Milan politexnika universiteti xalqaro talabalar uchun stipendiyalari (Platinum/Gold)",
+  "provider": "Politecnico di Milano",
+  "website": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships",
+  "university": "Politecnico di Milano",
+  "attribute": "coverage",
+  "value_uz": "Hammasida to'liq o'qish to'lovi ozod; Platinum/Gold qo'shimcha stipendiya beradi (to'liq). Faqat ~190 EUR ma'muriy to'lov.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+    "quote": "All Merit Based International Scholarships include a tuition fee waiver for the academic year for which they are assigned.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Politecnico di Milano Merit-Based International Scholarships",
+  "name_uz": "Milan politexnika universiteti xalqaro talabalar uchun stipendiyalari (Platinum/Gold)",
+  "provider": "Politecnico di Milano",
+  "website": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships",
+  "university": "Politecnico di Milano",
+  "attribute": "eligible_levels",
+  "value_uz": "Ingliz tilida o'qitiladigan magistratura (MSc) 1-kursi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+    "quote": "All international students who apply to the first year of Master of Science programs taught in English at the Milano Leonardo or Milano Bovisa Campuses for the academic year 2027-2028 are eligible to apply for these scholarships.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Politecnico di Milano Merit-Based International Scholarships",
+  "name_uz": "Milan politexnika universiteti xalqaro talabalar uchun stipendiyalari (Platinum/Gold)",
+  "provider": "Politecnico di Milano",
+  "website": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships",
+  "university": "Politecnico di Milano",
+  "attribute": "eligible_fields",
+  "value_uz": "Muhandislik, arxitektura, dizayn (PoliMi MSc dasturlari).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+    "quote": "Master of Science programs taught in English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Politecnico di Milano Merit-Based International Scholarships",
+  "name_uz": "Milan politexnika universiteti xalqaro talabalar uchun stipendiyalari (Platinum/Gold)",
+  "provider": "Politecnico di Milano",
+  "website": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships",
+  "university": "Politecnico di Milano",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha. Barcha xalqaro talabalar (xorijiy diplom bilan) ariza bera oladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+    "quote": "All international students who apply to the first year of Master of Science programs taught in English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Politecnico di Milano Merit-Based International Scholarships",
+  "name_uz": "Milan politexnika universiteti xalqaro talabalar uchun stipendiyalari (Platinum/Gold)",
+  "provider": "Politecnico di Milano",
+  "website": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships",
+  "university": "Politecnico di Milano",
+  "attribute": "deadline",
+  "value_uz": "2027/28: qabul arizasi 2026-yil 1-oktabr – 1-dekabr orasida to'lanishi, stipendiya arizasi 2026-yil 15-dekabr 12:00 gacha. Ingliz tili sertifikati 2027-yil 4-martgacha. Har yili dekabrda.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+    "quote": "from October 1st 2026 and until 12:00 noon (Italian time) on December 15th 2026 through Politecnico di Milano Online Services.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Politecnico di Milano Merit-Based International Scholarships",
+  "name_uz": "Milan politexnika universiteti xalqaro talabalar uchun stipendiyalari (Platinum/Gold)",
+  "provider": "Politecnico di Milano",
+  "website": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships",
+  "university": "Politecnico di Milano",
+  "attribute": "selection_process",
+  "value_uz": "Oldingi ta'lim (GPA, yutuqlar), hujjatlar va stipendiya arizasi bo'yicha baholanadi; natija muddatdan 3–4 oy keyin.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships",
+    "quote": "The selection criteria are based on the evaluation of your previous education and its match with the requirements for our Master of Science programmes",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Padua International Excellence Scholarship Programme",
+  "name_uz": "Padova universiteti xalqaro a'lochilar stipendiyasi",
+  "provider": "University of Padova",
+  "website": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+  "university": "University of Padova",
+  "attribute": "provider",
+  "value_uz": "Padova universiteti.",
+  "value": {
+   "value_text": "University of Padova",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+    "quote": "Scholarship amount : €8,000.00 (gross) + exemption from student fees for each academic year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Padua International Excellence Scholarship Programme",
+  "name_uz": "Padova universiteti xalqaro a'lochilar stipendiyasi",
+  "provider": "University of Padova",
+  "website": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+  "university": "University of Padova",
+  "attribute": "amount",
+  "value_uz": "Har o'quv yili uchun 8 000 EUR (brutto) + o'qish to'lovidan ozod (faqat mintaqaviy soliq va gerb yig'imi to'lanadi). Magistratura uchun 2 yilgacha, bakalavr uchun 3 yilgacha.",
+  "value": {
+   "value_text": null,
+   "number_min": 8000,
+   "number_max": 8000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+    "quote": "Scholarship amount : €8,000.00 (gross) + exemption from student fees for each academic year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Padua International Excellence Scholarship Programme",
+  "name_uz": "Padova universiteti xalqaro a'lochilar stipendiyasi",
+  "provider": "University of Padova",
+  "website": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+  "university": "University of Padova",
+  "attribute": "coverage",
+  "value_uz": "To'liq: 8 000 EUR stipendiya + o'qish to'lovidan ozod qilish.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+    "quote": "Beneficiaries are only required to pay the regional fee and the revenue stamp per academic year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Padua International Excellence Scholarship Programme",
+  "name_uz": "Padova universiteti xalqaro a'lochilar stipendiyasi",
+  "provider": "University of Padova",
+  "website": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+  "university": "University of Padova",
+  "attribute": "eligible_levels",
+  "value_uz": "Ingliz tilidagi bakalavr/yagona sikl va magistratura dasturlari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+    "quote": "Duration : The scholarships have a maximum duration of: 2 years for master's degree programmes; 3 years for bachelor's",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Padua International Excellence Scholarship Programme",
+  "name_uz": "Padova universiteti xalqaro a'lochilar stipendiyasi",
+  "provider": "University of Padova",
+  "website": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+  "university": "University of Padova",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha. Xorijiy diplomga ega va ariza paytida Italiyada rezident bo'lmagan xalqaro talabalar uchun.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+    "quote": "must not be resident in Italy at the time of application; apply to an English-taught degree at the University of Padova within the deadline.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Padua International Excellence Scholarship Programme",
+  "name_uz": "Padova universiteti xalqaro a'lochilar stipendiyasi",
+  "provider": "University of Padova",
+  "website": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+  "university": "University of Padova",
+  "attribute": "selection_process",
+  "value_uz": "Alohida ariza shart emas: ingliz tilidagi dasturga qabul arizasi avtomatik ravishda stipendiya tanloviga kiritadi; asosan 1-chaqiruv nomzodlariga beriladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+    "quote": "The application for the degree course of your interest automatically makes you eligible to compete for the award of the scholarship",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Padua International Excellence Scholarship Programme",
+  "name_uz": "Padova universiteti xalqaro a'lochilar stipendiyasi",
+  "provider": "University of Padova",
+  "website": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+  "university": "University of Padova",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha ingliz tilidagi dasturlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+    "quote": "apply to an English-taught degree at the University of Padova within the deadline.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Bocconi Graduate Merit Awards",
+  "name_uz": "Bokkoni universiteti magistratura uchun a'lochilar granti",
+  "provider": "Bocconi University",
+  "website": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2026-27",
+  "university": "Bocconi University",
+  "attribute": "provider",
+  "value_uz": "Bokkoni universiteti (o'z mablag'lari va xayriyachilar).",
+  "value": {
+   "value_text": "Bocconi University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2026-27",
+    "quote": "Bocconi University commits its own resources as well as generous donations from private donors",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Bocconi Graduate Merit Awards",
+  "name_uz": "Bokkoni universiteti magistratura uchun a'lochilar granti",
+  "provider": "Bocconi University",
+  "website": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2026-27",
+  "university": "Bocconi University",
+  "attribute": "coverage",
+  "value_uz": "O'qish to'lovi: Bokkoni o'qish to'lovi va yig'imlaridan 100% ozod qilish (ba'zi hollarda bepul yotoqxona).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2026-27",
+    "quote": "100% waiver on the Bocconi ordinary academic tuition and fees",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Bocconi Graduate Merit Awards",
+  "name_uz": "Bokkoni universiteti magistratura uchun a'lochilar granti",
+  "provider": "Bocconi University",
+  "website": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2026-27",
+  "university": "Bocconi University",
+  "attribute": "eligible_levels",
+  "value_uz": "MSc (magistratura) 1-kursiga 2027/28 uchun nomzodlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2026-27",
+    "quote": "Merit Awards will be made available for first year Graduate applicants for the 2027-2028 academic year based on their academic standing.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Bocconi Graduate Merit Awards",
+  "name_uz": "Bokkoni universiteti magistratura uchun a'lochilar granti",
+  "provider": "Bocconi University",
+  "website": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2026-27",
+  "university": "Bocconi University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha. Xalqaro, italyan va Bokkoni nomzodlari uchun; alohida ariza shart emas.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2026-27",
+    "quote": "Academic profiles considered to be amongst the top applicants (International, Italian and Bocconi) will be considered for a Merit Award",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Bocconi Graduate Merit Awards",
+  "name_uz": "Bokkoni universiteti magistratura uchun a'lochilar granti",
+  "provider": "Bocconi University",
+  "website": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2026-27",
+  "university": "Bocconi University",
+  "attribute": "selection_process",
+  "value_uz": "Qabul arizasi asosida, asosan akademik yutuqlar bo'yicha; Rektor tayinlagan qo'mita qaror qiladi. 2-yil uchun 2028-yil 10-sentabrgacha kamida 50 kredit.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2026-27",
+    "quote": "The Bocconi Merit Award evaluation will primarily be based on the candidate’s academic achievement.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IT",
+  "name": "Bocconi Graduate Merit Awards",
+  "name_uz": "Bokkoni universiteti magistratura uchun a'lochilar granti",
+  "provider": "Bocconi University",
+  "website": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2026-27",
+  "university": "Bocconi University",
+  "attribute": "eligible_fields",
+  "value_uz": "Iqtisod, menejment, moliya, huquq va boshqa Bokkoni MSc dasturlari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "social_sciences",
+    "law"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2026-27",
+    "quote": "Merit Awards will be made available for first year Graduate applicants",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1047 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "NL Scholarship",
+  "name_uz": "NL Scholarship (sobiq Holland Scholarship)",
+  "website": "https://www.studyinnl.org/finances/nl-scholarship",
+  "provider": "Dutch Ministry of Education, Culture and Science + Dutch universities",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Niderlandiya Ta'lim, madaniyat va fan vazirligi hamda ishtirokchi universitetlar; Nuffic boshqaradi.",
+  "value": {
+   "value_text": "Dutch Ministry of Education, Culture and Science and participating institutions",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinnl.org/finances/nl-scholarship",
+    "quote": "This scholarship is financed by the Dutch Ministry of Education, Culture and Science as well as several Dutch research universities and universities of applied sciences.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "NL Scholarship",
+  "name_uz": "NL Scholarship (sobiq Holland Scholarship)",
+  "website": "https://www.studyinnl.org/finances/nl-scholarship",
+  "provider": "Dutch Ministry of Education, Culture and Science + Dutch universities",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://www.studyinnl.org/finances/nl-scholarship",
+  "value": {
+   "value_text": "https://www.studyinnl.org/finances/nl-scholarship",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinnl.org/finances/nl-scholarship",
+    "quote": "Apply for the NL Scholarship!",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "NL Scholarship",
+  "name_uz": "NL Scholarship (sobiq Holland Scholarship)",
+  "website": "https://www.studyinnl.org/finances/nl-scholarship",
+  "provider": "Dutch Ministry of Education, Culture and Science + Dutch universities",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Qisman: bir martalik 5 000 EUR (to'liq o'qish to'lovini qoplamaydi).",
+  "value": {
+   "value_text": "partial",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinnl.org/finances/nl-scholarship",
+    "quote": "Please note that this is not a full-tuition scholarship.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "NL Scholarship",
+  "name_uz": "NL Scholarship (sobiq Holland Scholarship)",
+  "website": "https://www.studyinnl.org/finances/nl-scholarship",
+  "provider": "Dutch Ministry of Education, Culture and Science + Dutch universities",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "5 000 EUR, o'qishning birinchi yilida bir marta.",
+  "value": {
+   "value_text": "EUR 5,000 one-off in first year",
+   "number_min": 5000,
+   "number_max": 5000,
+   "unit": "EUR total",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinnl.org/finances/nl-scholarship",
+    "quote": "The scholarship amounts to € 5,000. You will receive this in the first year of your studies.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "NL Scholarship",
+  "name_uz": "NL Scholarship (sobiq Holland Scholarship)",
+  "website": "https://www.studyinnl.org/finances/nl-scholarship",
+  "provider": "Dutch Ministry of Education, Culture and Science + Dutch universities",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr va magistratura (to'liq kunlik).",
+  "value": {
+   "value_text": "bachelor, master",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinnl.org/finances/nl-scholarship",
+    "quote": "You are applying for a full-time bachelor’s or master’s programme at one of the participating Dutch higher education institutions.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "NL Scholarship",
+  "name_uz": "NL Scholarship (sobiq Holland Scholarship)",
+  "website": "https://www.studyinnl.org/finances/nl-scholarship",
+  "provider": "Dutch Ministry of Education, Culture and Science + Dutch universities",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar (universitet tanlagan dasturlar bo'yicha).",
+  "value": {
+   "value_text": "all (institution-specific)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinnl.org/finances/nl-scholarship",
+    "quote": "You can find the specific closing dates and the fields of study for this academic year on the website of the institution you want to apply to.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "NL Scholarship",
+  "name_uz": "NL Scholarship (sobiq Holland Scholarship)",
+  "website": "https://www.studyinnl.org/finances/nl-scholarship",
+  "provider": "Dutch Ministry of Education, Culture and Science + Dutch universities",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — EEA dan tashqari barcha fuqarolar, shu jumladan O'zbekiston, ariza bera oladi (Niderlandiyada avval diplom olmagan bo'lishi kerak).",
+  "value": {
+   "value_text": "Open to all non-EEA nationals",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinnl.org/finances/nl-scholarship",
+    "quote": "Application criteria Your nationality is non-EEA.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "NL Scholarship",
+  "name_uz": "NL Scholarship (sobiq Holland Scholarship)",
+  "website": "https://www.studyinnl.org/finances/nl-scholarship",
+  "provider": "Dutch Ministry of Education, Culture and Science + Dutch universities",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Muddatni har bir universitet belgilaydi (2027/28 uchun); odatda 1-fevral – 1-may. Masalan, Utrext universitetida stipendiyaga da'vogarlar uchun 1-fevral, Radboudda 31-yanvar. Har yili takrorlanadi.",
+  "value": {
+   "value_text": "Institution-specific, typically 1 Feb - 1 May (e.g. Utrecht 1 Feb)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinnl.org/finances/nl-scholarship",
+    "quote": "Check the institution's website for the specific deadlines for the 2027-2028 application rounds.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uu.nl/en/masters/applied-data-science/application-and-admission/degree-from-a-non-dutch-research-university",
+    "quote": "Application deadline for scholarship candidates 1 February",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "NL Scholarship",
+  "name_uz": "NL Scholarship (sobiq Holland Scholarship)",
+  "website": "https://www.studyinnl.org/finances/nl-scholarship",
+  "provider": "Dutch Ministry of Education, Culture and Science + Dutch universities",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Universitet orqali ariza: avval dasturga qabul arizasi, so'ng universitet NL Scholarship'ni tanlov asosida beradi. 2027/28 da ishtirok etuvchi tadqiqot universitetlari: TU/e, Maastricht, Radboud, Groningen, Twente, Utrecht, VU Amsterdam, Wageningen va boshqalar (UvA, Leiden, TU Delft, Erasmus ro'yxatda yo'q).",
+  "value": {
+   "value_text": "Apply via participating institution",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinnl.org/finances/nl-scholarship",
+    "quote": "Eindhoven University of Technology Maastricht University Protestant Theological University Radboud University University of Groningen University of Twente Utrecht Theological University Utrecht University VU Amsterdam Wageningen University & Research",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Radboud Scholarship Programme",
+  "name_uz": "Radboud stipendiya dasturi",
+  "website": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+  "provider": "Radboud University",
+  "recurring": true,
+  "university": "Radboud University",
+  "attribute": "provider",
+  "value_uz": "Radboud universiteti (Neymegen).",
+  "value": {
+   "value_text": "Radboud University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+    "quote": "For 2027/2028, a maximum of 32 Radboud Scholarships are available",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Radboud Scholarship Programme",
+  "name_uz": "Radboud stipendiya dasturi",
+  "website": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+  "provider": "Radboud University",
+  "recurring": true,
+  "university": "Radboud University",
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+  "value": {
+   "value_text": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+    "quote": "A Radboud Scholarship will reduce your tuition fee",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Radboud Scholarship Programme",
+  "name_uz": "Radboud stipendiya dasturi",
+  "website": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+  "provider": "Radboud University",
+  "recurring": true,
+  "university": "Radboud University",
+  "attribute": "coverage",
+  "value_uz": "Qisman: o'qish to'lovi qonuniy stavkagacha (2 771 EUR) kamaytiriladi + viza, ruxsatnoma, tibbiy va javobgarlik sug'urtasi qoplanadi; yashash xarajatlari qoplanmaydi.",
+  "value": {
+   "value_text": "partial (tuition reduced to statutory + visa/insurance)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+    "quote": "The scholarship also covers costs for visa, residence permit, health insurance and liability insurance for your stay in the Netherlands (Aon Student Insurance). The costs of living and studying in the Netherlands are not covered by the scholarship.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Radboud Scholarship Programme",
+  "name_uz": "Radboud stipendiya dasturi",
+  "website": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+  "provider": "Radboud University",
+  "recurring": true,
+  "university": "Radboud University",
+  "attribute": "amount",
+  "value_uz": "O'qish to'lovi ~19 000 EUR o'rniga 2 771 EUR (2027/28) — ya'ni yiliga ~16 000 EUR chegirma; 2027/28 uchun 32 ta o'rin.",
+  "value": {
+   "value_text": "Tuition reduced from ~EUR 19,000 to EUR 2,771",
+   "number_min": 16229,
+   "number_max": 16229,
+   "unit": "EUR/year (tuition waiver)",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+    "quote": "For example: a grant holder in 2027/2028 will pay a tuition fee of only €2,771.- instead of €19,000 (depending on your programme).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Radboud Scholarship Programme",
+  "name_uz": "Radboud stipendiya dasturi",
+  "website": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+  "provider": "Radboud University",
+  "recurring": true,
+  "university": "Radboud University",
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat ingliz tilidagi magistratura (Erasmus Mundus va qo'shma dasturlardan tashqari).",
+  "value": {
+   "value_text": "master",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+    "quote": "All English-taught Master’s programmes are eligible for the Radboud Scholarship",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Radboud Scholarship Programme",
+  "name_uz": "Radboud stipendiya dasturi",
+  "website": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+  "provider": "Radboud University",
+  "recurring": true,
+  "university": "Radboud University",
+  "attribute": "eligible_fields",
+  "value_uz": "San'at/gumanitar, huquq, menejment, falsafa-ilohiyot, tabiiy fanlar, ijtimoiy fanlar fakultetlari.",
+  "value": {
+   "value_text": "faculty-limited",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "law",
+    "business",
+    "natural_sciences",
+    "it",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+    "quote": "Faculty of Arts (3), Faculty of Law (3), Nijmegen School of Management (6), Faculty of Philosophy, Theology and Religious Studies (2), Faculty of Science (10), Faculty of Social Sciences (8).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Radboud Scholarship Programme",
+  "name_uz": "Radboud stipendiya dasturi",
+  "website": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+  "provider": "Radboud University",
+  "recurring": true,
+  "university": "Radboud University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — barcha EI/EEA dan tashqari mamlakatlar fuqarolari (O'zbekiston ham).",
+  "value": {
+   "value_text": "All non-EU/non-EEA countries",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+    "quote": "Eligible countries or regions All non-EU/non-EEA countries",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Radboud Scholarship Programme",
+  "name_uz": "Radboud stipendiya dasturi",
+  "website": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+  "provider": "Radboud University",
+  "recurring": true,
+  "university": "Radboud University",
+  "attribute": "deadline",
+  "value_uz": "OSIRIS'da ariza: 2027-yil 31-yanvar 23:59 CET; to'liq ariza (ingliz tili sertifikati bilan) 14-fevral 2027. Natija aprel o'rtasida. Har yili yanvar oxirida.",
+  "value": {
+   "value_text": "31 Jan 2027 (complete by 14 Feb 2027)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+    "quote": "You must have submitted your application in the online OSIRIS Application system on 31 January 2027 23:59 CET at the latest.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Radboud Scholarship Programme",
+  "name_uz": "Radboud stipendiya dasturi",
+  "website": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+  "provider": "Radboud University",
+  "recurring": true,
+  "university": "Radboud University",
+  "attribute": "required_documents",
+  "value_uz": "Magistratura arizasi (OSIRIS) + 2 ta tavsiyanoma, CV; ingliz tili sertifikati; handling fee.",
+  "value": {
+   "value_text": "Two reference letters, CV, English test",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Two reference letters",
+    "CV",
+    "Proof of English proficiency",
+    "Master's application in OSIRIS"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+    "quote": "You will then be requested to upload three additional documents: two reference letters and a curriculum vitae.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Leiden University Excellence Scholarship (LExS)",
+  "name_uz": "Leyden universiteti a'lochilar stipendiyasi (LExS)",
+  "website": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+  "provider": "Leiden University",
+  "recurring": true,
+  "university": "Leiden University",
+  "attribute": "provider",
+  "value_uz": "Leyden universiteti.",
+  "value": {
+   "value_text": "Leiden University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+    "quote": "For excellent students joining a full-time Leiden University Master's degree programme",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Leiden University Excellence Scholarship (LExS)",
+  "name_uz": "Leyden universiteti a'lochilar stipendiyasi (LExS)",
+  "website": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+  "provider": "Leiden University",
+  "recurring": true,
+  "university": "Leiden University",
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+  "value": {
+   "value_text": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+    "quote": "Leiden University Excellence Scholarship (LExS) For excellent students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Leiden University Excellence Scholarship (LExS)",
+  "name_uz": "Leyden universiteti a'lochilar stipendiyasi (LExS)",
+  "website": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+  "provider": "Leiden University",
+  "recurring": true,
+  "university": "Leiden University",
+  "attribute": "coverage",
+  "value_uz": "Qisman — o'qish to'lovining bir qismi (yashash xarajatlari qoplanmaydi).",
+  "value": {
+   "value_text": "partial (tuition)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+    "quote": "The LExS is not a full scholarship and does not cover the full cost of your studies.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Leiden University Excellence Scholarship (LExS)",
+  "name_uz": "Leyden universiteti a'lochilar stipendiyasi (LExS)",
+  "website": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+  "provider": "Leiden University",
+  "recurring": true,
+  "university": "Leiden University",
+  "attribute": "amount",
+  "value_uz": "O'qish to'lovidan 10 000, 15 000, 17 500, 18 500 yoki 19 000 EUR chegirma (dastur davomida har yili); yiliga ~25 ta stipendiya.",
+  "value": {
+   "value_text": "EUR 10,000-19,000 off tuition per year",
+   "number_min": 10000,
+   "number_max": 19000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+    "quote": "There are five available levels of awards: € 10,000 of the tuition fee € 15,000 of the tuition fee € 17,500 of the tuition fee € 18,500 of the tuition fee € 19,000 of the tuition fee",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Leiden University Excellence Scholarship (LExS)",
+  "name_uz": "Leyden universiteti a'lochilar stipendiyasi (LExS)",
+  "website": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+  "provider": "Leiden University",
+  "recurring": true,
+  "university": "Leiden University",
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura (to'liq kunlik).",
+  "value": {
+   "value_text": "master",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+    "quote": "Target group Master",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Leiden University Excellence Scholarship (LExS)",
+  "name_uz": "Leyden universiteti a'lochilar stipendiyasi (LExS)",
+  "website": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+  "provider": "Leiden University",
+  "recurring": true,
+  "university": "Leiden University",
+  "attribute": "eligible_fields",
+  "value_uz": "Arxeologiya, gumanitar, tibbiyot, boshqaruv va global masalalar, huquq (faqat Advanced LLM), ijtimoiy, tabiiy fanlar.",
+  "value": {
+   "value_text": "most fields",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+    "quote": "Faculty Archaeology, Humanities, Medicine/LUMC, Governance and Global Affairs, Law, Social and Behavioural Sciences, Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Leiden University Excellence Scholarship (LExS)",
+  "name_uz": "Leyden universiteti a'lochilar stipendiyasi (LExS)",
+  "website": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+  "provider": "Leiden University",
+  "recurring": true,
+  "university": "Leiden University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — EEA/EFTA dan tashqari pasport egalari (O'zbekiston ham).",
+  "value": {
+   "value_text": "Non-EEA/non-EFTA nationals",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+    "quote": "Applicants must have a non-EEA/non-EFTA* passport",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Leiden University Excellence Scholarship (LExS)",
+  "name_uz": "Leyden universiteti a'lochilar stipendiyasi (LExS)",
+  "website": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+  "provider": "Leiden University",
+  "recurring": true,
+  "university": "Leiden University",
+  "attribute": "deadline",
+  "value_uz": "1-dekabr 2026 (sentyabr 2027 qabuli uchun); qabul arizasi ham shu sanagacha. Har yili.",
+  "value": {
+   "value_text": "1 Dec 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+    "quote": "Deadline 1 December 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Leiden University Excellence Scholarship (LExS)",
+  "name_uz": "Leyden universiteti a'lochilar stipendiyasi (LExS)",
+  "website": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+  "provider": "Leiden University",
+  "recurring": true,
+  "university": "Leiden University",
+  "attribute": "selection_process",
+  "value_uz": "Juda raqobatli: mingdan ortiq arizachidan ~25 ta stipendiya. Qabul arizasi va stipendiya arizasi muddatgacha topshiriladi; stipendiya darajasi yakuniy.",
+  "value": {
+   "value_text": "Highly competitive (~25 awards)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+    "quote": "Leiden University only has around 25 LExS scholarships available each year, while over a thousand students apply for the scholarship.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Amsterdam Merit Scholarship",
+  "name_uz": "Amsterdam Merit stipendiyasi (UvA)",
+  "website": "https://www.uva.nl/en/programmes/research-masters/brain-and-cognitive-sciences/scholarships/scholarships.html",
+  "provider": "University of Amsterdam",
+  "recurring": true,
+  "university": "University of Amsterdam",
+  "attribute": "provider",
+  "value_uz": "Amsterdam universiteti (UvA), fakultetlar bo'yicha.",
+  "value": {
+   "value_text": "University of Amsterdam",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uva.nl/en/programmes/research-masters/brain-and-cognitive-sciences/scholarships/scholarships.html",
+    "quote": "The Faculty of Science has one Amsterdam Merit Scholarship available .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Amsterdam Merit Scholarship",
+  "name_uz": "Amsterdam Merit stipendiyasi (UvA)",
+  "website": "https://www.uva.nl/en/programmes/research-masters/brain-and-cognitive-sciences/scholarships/scholarships.html",
+  "provider": "University of Amsterdam",
+  "recurring": true,
+  "university": "University of Amsterdam",
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa (misol, Faculty of Science): https://www.uva.nl/en/programmes/research-masters/brain-and-cognitive-sciences/scholarships/scholarships.html",
+  "value": {
+   "value_text": "https://www.uva.nl/en/programmes/research-masters/brain-and-cognitive-sciences/scholarships/scholarships.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uva.nl/en/programmes/research-masters/brain-and-cognitive-sciences/scholarships/scholarships.html",
+    "quote": "Application for the Amsterdam Merit Scholarship is part of the Master’s programme's application procedure of your choice.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Amsterdam Merit Scholarship",
+  "name_uz": "Amsterdam Merit stipendiyasi (UvA)",
+  "website": "https://www.uva.nl/en/programmes/research-masters/brain-and-cognitive-sciences/scholarships/scholarships.html",
+  "provider": "University of Amsterdam",
+  "recurring": true,
+  "university": "University of Amsterdam",
+  "attribute": "amount",
+  "value_uz": "Sentyabr 2027 uchun (Faculty of Science) 26 125 EUR, oylik bo'lib to'lanadi; o'qish to'lovi chegirmasi emas — to'lovni to'liq to'lash kerak. Har fakultetda juda kam (ko'pincha 1 ta) stipendiya; 2026/27 da bakalavrlar uchun berilmagan.",
+  "value": {
+   "value_text": "EUR 26,125 (Sept 2027, Faculty of Science), paid monthly",
+   "number_min": 26125,
+   "number_max": 26125,
+   "unit": "EUR total/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uva.nl/en/programmes/research-masters/brain-and-cognitive-sciences/scholarships/scholarships.html",
+    "quote": "For the September 2027 start only one Amsterdam Merit Scholarship (AMS) of € 26,125 will be awarded.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Amsterdam Merit Scholarship",
+  "name_uz": "Amsterdam Merit stipendiyasi (UvA)",
+  "website": "https://www.uva.nl/en/programmes/research-masters/brain-and-cognitive-sciences/scholarships/scholarships.html",
+  "provider": "University of Amsterdam",
+  "recurring": true,
+  "university": "University of Amsterdam",
+  "attribute": "coverage",
+  "value_uz": "Qisman/to'liqqa yaqin — 26 125 EUR grant (to'lov va yashash uchun ishlatiladi).",
+  "value": {
+   "value_text": "partial",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uva.nl/en/programmes/research-masters/brain-and-cognitive-sciences/scholarships/scholarships.html",
+    "quote": "The scholarship cannot be used as a (partial) tuition fee waiver; the AMS recipient must still pay the full amount of tuition fee",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Amsterdam Merit Scholarship",
+  "name_uz": "Amsterdam Merit stipendiyasi (UvA)",
+  "website": "https://www.uva.nl/en/programmes/research-masters/brain-and-cognitive-sciences/scholarships/scholarships.html",
+  "provider": "University of Amsterdam",
+  "recurring": true,
+  "university": "University of Amsterdam",
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura (ayrim fakultetlarda tadqiqot magistraturasi).",
+  "value": {
+   "value_text": "master",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uva.nl/en/programmes/research-masters/brain-and-cognitive-sciences/scholarships/scholarships.html",
+    "quote": "In addition to the admission requirements of the Master's programme",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Amsterdam Merit Scholarship",
+  "name_uz": "Amsterdam Merit stipendiyasi (UvA)",
+  "website": "https://www.uva.nl/en/programmes/research-masters/brain-and-cognitive-sciences/scholarships/scholarships.html",
+  "provider": "University of Amsterdam",
+  "recurring": true,
+  "university": "University of Amsterdam",
+  "attribute": "min_gpa",
+  "value_uz": "Bitiruvchilarning top 10% i: GPA 3.5/4 (≈ 4.4/5), Britaniya 1st class, Gollandiya 8/10.",
+  "value": {
+   "value_text": "Top 10%: GPA 3.5/4",
+   "number_min": 4.4,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uva.nl/en/programmes/research-masters/brain-and-cognitive-sciences/scholarships/scholarships.html",
+    "quote": "Students belonging to the top 10% of graduates from their class can apply. This generally means an overall GPA equivalent to:  3.5 (American system, 4-point scale)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Amsterdam Merit Scholarship",
+  "name_uz": "Amsterdam Merit stipendiyasi (UvA)",
+  "website": "https://www.uva.nl/en/programmes/research-masters/brain-and-cognitive-sciences/scholarships/scholarships.html",
+  "provider": "University of Amsterdam",
+  "recurring": true,
+  "university": "University of Amsterdam",
+  "attribute": "deadline",
+  "value_uz": "15-yanvar (har yili); tanlov martda, natija aprelda. Keyingi: 2027-yil 15-yanvar.",
+  "value": {
+   "value_text": "15 January",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uva.nl/en/programmes/research-masters/brain-and-cognitive-sciences/scholarships/scholarships.html",
+    "quote": "The application deadline is 15 January.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NL",
+  "name": "Amsterdam Merit Scholarship",
+  "name_uz": "Amsterdam Merit stipendiyasi (UvA)",
+  "website": "https://www.uva.nl/en/programmes/research-masters/brain-and-cognitive-sciences/scholarships/scholarships.html",
+  "provider": "University of Amsterdam",
+  "recurring": true,
+  "university": "University of Amsterdam",
+  "attribute": "required_documents",
+  "value_uz": "Magistratura arizasi (stipendiya katagini belgilash), transkript, motivatsion xat (500 so'zgacha), CV.",
+  "value": {
+   "value_text": "Motivation letter, CV, transcripts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Master's application with scholarship box ticked",
+    "Academic transcripts",
+    "Motivation letter (max 500 words)",
+    "CV"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uva.nl/en/programmes/research-masters/brain-and-cognitive-sciences/scholarships/scholarships.html",
+    "quote": "The quality of the motivation letter (maximum 500 words)",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,447 @@
+[
+ {
+  "entity": "country",
+  "iso2": "NZ",
+  "attribute": "student_work_hours",
+  "value_uz": "Talaba vizasi bilan o'qish davrida haftasiga 25 soatgacha, yozgi ta'til va rejalashtirilgan tanaffuslarda to'liq stavkada ishlash mumkin (vizadagi shartlarga bog'liq).",
+  "value": {
+   "value_text": "Up to 25 hours/week during study; full-time in summer holidays and scheduled breaks (tertiary), per visa conditions.",
+   "number_min": 25,
+   "number_max": 25,
+   "unit": "hours/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
+    "quote": "work part-time up to 25 hours a week while studying and full-time in holidays, depending on your visa conditions",
+    "language": "en"
+   },
+   {
+    "url": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
+    "quote": "Your visa may be issued with rights allowing you to work up to 25 hours a week and full-time in the summer holidays",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NZ",
+  "attribute": "part_time_wage",
+  "value_uz": "2026-yil 1-apreldan kattalar uchun minimal ish haqi soatiga 23,95 NZD (starting-out/training — 19,16 NZD).",
+  "value": {
+   "value_text": "Adult minimum wage NZD 23.95/hour from 1 April 2026.",
+   "number_min": 23.95,
+   "number_max": 23.95,
+   "unit": "NZD/hour",
+   "currency": "NZD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.itm.co.nz/news-events/trade-news/minimum-wage-increased/",
+    "quote": "Adult minimum wage: increased from NZD$23.50 to NZD$23.95 per hour",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NZ",
+  "attribute": "post_study_work_visa",
+  "value_uz": "Post-Study Work Visa: o'qishni tugatgach 3 yilgacha istalgan ishda ishlash huquqi (bakalavr va undan yuqori daraja bitiruvchilari); viza to'lovi 1 670 NZD dan.",
+  "value": {
+   "value_text": "Post-Study Work Visa: up to 3 years open work rights depending on qualification; fee from NZD 1,670.",
+   "number_min": 1,
+   "number_max": 3,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.immigration.govt.nz/visas/post-study-work-visa/",
+    "quote": "It allows you to stay and work in New Zealand for up to 3 years (or 4 years for Indian PhD graduates), depending on what you studied.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.immigration.govt.nz/visas/post-study-work-visa/",
+    "quote": "Cost From NZD $1670",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NZ",
+  "attribute": "residence_path",
+  "value_uz": "Odatiy yo'l: Talaba vizasi → Post-Study Work Visa → malakali ish → Skilled Migrant Category (SMC) rezident vizasi: ballga asoslangan yo'l (6 ball: malaka, ish haqi yoki kasbiy ro'yxatdan o'tish uchun) + NZ da malakali ish tajribasi; Green List kasblari uchun tezroq yo'llar mavjud.",
+  "value": {
+   "value_text": "Student visa -> Post-Study Work Visa -> skilled job -> Skilled Migrant Category resident visa (6 points from qualification/income/registration + NZ skilled work).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.immigration.govt.nz/visas/skilled-migrant-category-resident-visa/",
+    "quote": "You must have 6 points to be eligible for the Points-based pathway.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.immigration.govt.nz/visas/skilled-migrant-category-resident-visa/",
+    "quote": "You must be eligible for 1 of the 3 SMC pathways. The Points-based pathway, Skilled Work Experience pathway or Trades and Technicians pathway.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NZ",
+  "attribute": "rent_monthly",
+  "value_uz": "Ijara: umumiy kvartirada haftasiga 120–295 NZD (~520–1 280 NZD/oy), yotoqxona (halls) haftasiga 200–484 NZD. Hamiltonda (Waikato) self-catered hall haftasiga 276–332 NZD.",
+  "value": {
+   "value_text": "Shared flat NZD 120-295/week (~520-1,280/month); halls NZD 200-484/week.",
+   "number_min": 520,
+   "number_max": 2100,
+   "unit": "NZD/month",
+   "currency": "NZD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aeccglobal.com/study-in-new-zealand/cost-of-living",
+    "quote": "Accommodation is the largest expense, ranging from NZ $120–$295 weekly for shared flats to NZ $200–$484 for halls of residence",
+    "language": "en"
+   },
+   {
+    "url": "https://www.waikato.ac.nz/int/study/international/preparing-to-come-to-new-zealand/cost-of-living/",
+    "quote": "Halls of Residence accommodation in Hamilton Fully catered: $446 - $510 Self-catered: $276 - $332",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NZ",
+  "attribute": "food_monthly",
+  "value_uz": "Oziq-ovqat: uyda ovqat tayyorlansa haftasiga 100–150 NZD (~430–650 NZD/oy).",
+  "value": {
+   "value_text": "Groceries NZD 100-150/week (~430-650/month).",
+   "number_min": 430,
+   "number_max": 650,
+   "unit": "NZD/month",
+   "currency": "NZD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aeccglobal.com/study-in-new-zealand/cost-of-living",
+    "quote": "Grocery costs range from NZ $100–$150 weekly when cooking at home",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NZ",
+  "attribute": "transport_monthly",
+  "value_uz": "Jamoat transporti oylik yo'l kartasi 120–180 NZD; Hamiltonda avtobus haftasiga ~15 NZD dan.",
+  "value": {
+   "value_text": "Public transport pass NZD 120-180/month.",
+   "number_min": 120,
+   "number_max": 180,
+   "unit": "NZD/month",
+   "currency": "NZD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aeccglobal.com/study-in-new-zealand/cost-of-living",
+    "quote": "Public transport passes cost NZ $120–$180 monthly",
+    "language": "en"
+   },
+   {
+    "url": "https://www.waikato.ac.nz/int/study/international/preparing-to-come-to-new-zealand/cost-of-living/",
+    "quote": "Public Transport/Bus: $15+",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NZ",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Immigration NZ talabi: oliy ta'lim talabasi yiliga 20 000 NZD (1 yildan qisqa bo'lsa oyiga 1 667 NZD) yashash mablag'ini ko'rsatishi kerak. Haqiqiy xarajat oyiga ~1 490–2 560 NZD.",
+  "value": {
+   "value_text": "Proof of funds NZD 20,000 per year (NZD 1,667/month for <1 year).",
+   "number_min": 1667,
+   "number_max": 20000,
+   "unit": "NZD/year",
+   "currency": "NZD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
+    "quote": "NZD $20,000 for each year if you are studying for 1 year or more NZD $1,667 for each month if your study is shorter than 1 year.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.aeccglobal.com/study-in-new-zealand/cost-of-living",
+    "quote": "Immigration New Zealand requires proof of NZ $20,000 per year for international student visa applications",
+    "language": "en"
+   },
+   {
+    "url": "https://www.waikato.ac.nz/int/study/international/preparing-to-come-to-new-zealand/cost-of-living/",
+    "quote": "Total estimated weekly cost $351-$635",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NZ",
+  "attribute": "tuition_range",
+  "value_uz": "Xalqaro bakalavrlar uchun yillik o'qish to'lovi taxminan 35 000–61 000 NZD (Auckland universiteti 2027: Commerce 51 020, Engineering 60 909, Education 42 520 NZD); tibbiyot va veterinariya qimmatroq.",
+  "value": {
+   "value_text": "International undergraduate ~NZD 35,000-61,000/year (Auckland 2027: BCom 51,020; BE(Hons) 60,909; BEd 42,520).",
+   "number_min": 42520,
+   "number_max": 60909,
+   "unit": "NZD/year",
+   "currency": "NZD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/undergraduate-international-fees.html",
+    "quote": "Bachelor of Commerce NZ$51,020",
+    "language": "en"
+   },
+   {
+    "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/undergraduate-international-fees.html",
+    "quote": "Bachelor of Engineering (Honours) NZ$60,909",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NZ",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'zbekiston fuqarolari Fee Paying Student Visa ni onlayn so'raydi: tasdiqlangan ta'lim muassasasidan taklif, o'qish to'lovi to'langanligi, yiliga 20 000 NZD yashash mablag'i, qaytish chiptasi uchun mablag', to'liq tibbiy va sayohat sug'urtasi, sog'liq va xulq talablari (kerak bo'lsa rentgen, politsiya ma'lumotnomasi). Viza to'lovi 850 NZD dan, 80% arizalar 5 hafta ichida.",
+  "value": {
+   "value_text": "Fee Paying Student Visa (online): offer of place, tuition paid, NZD 20,000/yr funds, onward travel funds, medical & travel insurance, health/character; fee from NZD 850; 80% within 5 weeks.",
+   "number_min": 850,
+   "number_max": 850,
+   "unit": "NZD",
+   "currency": "NZD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
+    "quote": "Cost From NZD $850 Processing time 80% within 5 weeks",
+    "language": "en"
+   },
+   {
+    "url": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
+    "quote": "have a genuine reason for coming to New Zealand have enough money to pay your living expenses during your stay",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NZ",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Rad etishning asosiy sabablari: haqiqiy talaba ekanligiga (genuine student) ishonch yo'qligi, yashash va o'qish uchun mablag' yetarli emasligi yoki manbai noaniqligi, viza muddati tugagach ketishiga ishonch yo'qligi, sog'liq yoki xulq talablariga javob bermaslik.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "not a genuine applicant",
+    "insufficient or unclear funds",
+    "doubt will leave NZ",
+    "health/character"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
+    "quote": "are a genuine applicant are likely to meet the conditions of your visa will leave New Zealand before your visa expires",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NZ",
+  "attribute": "hidden_costs",
+  "value_uz": "Qo'shimcha xarajatlar: talaba vizasi 850 NZD dan, majburiy tibbiy va sayohat sug'urtasi (yiliga ~600–700 NZD), universitet Student Services Fee (Auckland 2027: ~1 158 NZD), kommunal xarajatlar, kerak bo'lsa rentgen/tibbiy ko'rik.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "student visa fee from NZD 850",
+    "mandatory medical & travel insurance",
+    "student services fee (~NZD 1,158 at Auckland)",
+    "medical exam/X-ray if required"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
+    "quote": "You must agree to have insurance for travel and any health care you need, from the start of your course until your visa expires.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/undergraduate-international-fees.html",
+    "quote": "In 2027, you will also pay a Student Services Fee of $9.65 per point, estimated at $1,158.00 for full-time study (120 points).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NZ",
+  "attribute": "healthcare_students",
+  "value_uz": "Xalqaro talabalar davlat tibbiyot tizimidan bepul foydalana olmaydi; o'qish boshidan viza tugaguncha to'liq tibbiy va sayohat sug'urtasi majburiy (odatda universitet tavsiya qilgan Studentsafe kabi polis).",
+  "value": {
+   "value_text": "Mandatory medical and travel insurance for the whole visa period.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
+    "quote": "You must agree to have insurance for travel and any health care you need, from the start of your course until your visa expires.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NZ",
+  "attribute": "top_universities_by_field",
+  "value_uz": "Yangi Zelandiyada 8 ta davlat universiteti bor: Auckland (umumiy, muhandislik, tibbiyot), Otago (tibbiyot, stomatologiya), Victoria University of Wellington (huquq, ijtimoiy fanlar), Canterbury (muhandislik), Massey (qishloq xo'jaligi, veterinariya, aviatsiya), Waikato (IT, kiberxavfsizlik), Lincoln (qishloq xo'jaligi), AUT (biznes, texnologiya).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "University of Auckland",
+    "University of Otago",
+    "Victoria University of Wellington",
+    "University of Canterbury",
+    "Massey University",
+    "University of Waikato",
+    "Lincoln University",
+    "Auckland University of Technology"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_universities_in_New_Zealand",
+    "quote": "This is a list of the universities in New Zealand , of which there are eight.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NZ",
+  "attribute": "country_scholarships",
+  "value_uz": "Davlatning Manaaki New Zealand Scholarships dasturi faqat belgilangan hamkor davlatlar (Tinch okeani orollari va 9 ta Janubi-Sharqiy/Janubiy Osiyo davlati) uchun — O'zbekiston ro'yxatda yo'q. O'zbekistonliklar uchun asosiy imkoniyat — universitetlarning xalqaro stipendiyalari.",
+  "value": {
+   "value_text": "Manaaki NZ Scholarships only for listed partner countries (Pacific + Cambodia, Indonesia, Lao PDR, Malaysia, Nepal, Philippines, Thailand, Timor-Leste, Viet Nam) — Uzbekistan not eligible; university scholarships remain.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Manaaki New Zealand Scholarships (not for Uzbekistan)",
+    "University international scholarships"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nzscholarships.govt.nz/check-eligible-countries/",
+    "quote": "Eligible Asian Countries Cambodia, Indonesia, Lao PDR, Malaysia, Nepal, Philippines, Thailand, Timor-Leste, Viet Nam",
+    "language": "en"
+   },
+   {
+    "url": "https://www.nzscholarships.govt.nz/check-eligible-countries/",
+    "quote": "We only accept applications from citizens from eligible countries",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NZ",
+  "attribute": "safety",
+  "value_uz": "Yangi Zelandiya dunyodagi eng xavfsiz davlatlardan: 2026 Global Peace Index reytingida 2-o'rin. Asosiy xavflar — zilzilalar va tabiiy ofatlar.",
+  "value": {
+   "value_text": "2nd in Global Peace Index 2026.",
+   "number_min": 2,
+   "number_max": 2,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+    "quote": "1 Iceland 1.161 2 New Zealand 1.343",
+    "language": "en"
+   }
+  ]
+ }
+]

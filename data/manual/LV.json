@@ -1,0 +1,592 @@
+[
+ {
+  "entity": "country",
+  "iso2": "LV",
+  "attribute": "student_work_hours",
+  "value_uz": "Bakalavr talabalari o'qish davrida haftasiga 20 soatgacha istalgan ish beruvchida ishlashi mumkin, ta'tillarda — haftasiga 40 soat. Magistr va doktorantlar haftasiga 40 soatgacha (to'liq stavka) ishlashi mumkin. Ish huquqi o'qish uchun berilgan yashash ruxsatnomasida qayd etiladi.",
+  "value": {
+   "value_text": "Bachelor students: up to 20 h/week during studies, 40 h/week during study holidays; master's and PhD students up to 40 h/week (full-time).",
+   "number_min": 20,
+   "number_max": 40,
+   "unit": "h/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-latvia_en",
+    "quote": "During the studies, students may work up to 20 hours per week for any employer, while during study holidays students may work up to 40 hours per week. Graduate and postgraduate students may work up to 40 hours per week.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinlatvia.lv/survival-guide/working-in-latvia-2",
+    "quote": "As an international Bachelor student in Latvia, you are permitted to work part-time – up to 20 hours per week while studying. During holidays, you can work full-time, which is 40 hours per week.",
+    "language": "en"
+   },
+   {
+    "url": "https://mengstudien.public.lu/en/etudier-etranger/latvia/moving-to-latvia.html",
+    "quote": "Full-time Bachelor’s students have the right to work for up to 20 hours per week (part-time) during studies.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LV",
+  "attribute": "part_time_wage",
+  "value_uz": "2026-yilda eng kam oylik ish haqi €780 (brutto, to'liq stavka; 2025-yilda €740). Soatlik stavka oylik summani o'sha oydagi ish soatlariga bo'lish orqali hisoblanadi (40 soatlik haftada taxminan €4.2–4.6/soat). Xizmat ko'rsatish/ovqatlanish sohasida o'rtacha oylik ~€1,071 (2024).",
+  "value": {
+   "value_text": "Minimum monthly wage €780 gross from 1 Jan 2026 (2025: €740); hourly rate = monthly minimum ÷ working hours in the month (~€4.2–4.6/h on 40-h week). Average in accommodation & food services ~€1,071/month (2024).",
+   "number_min": 780,
+   "number_max": 780,
+   "unit": "per month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://lvportals.lv/norises/383027-minimala-alga-2026-gada-bus-780-eiro-2025",
+    "quote": "Minimālā mēneša darba alga normālā darba laika ietvaros 2026. gadā būs 780 eiro.",
+    "language": "lv"
+   },
+   {
+    "url": "https://www.ifinanses.lv/zinas/actual-minimala-darba-alga-2026-gada-780-eiro-menesi/29692",
+    "quote": "No 2026.gada 1.janvāra minimālā mēneša darba alga Latvijā būs 780 eiro",
+    "language": "lv"
+   },
+   {
+    "url": "https://studyinlatvia.lv/survival-guide/working-in-latvia-2",
+    "quote": "Accommodation and food services: €1071",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LV",
+  "attribute": "post_study_work_visa",
+  "value_uz": "Latviyada alohida 'graduate visa' yo'q. EU immigratsiya portaliga ko'ra bitiruvchilar ish qidirish yoki biznes ochish uchun 9 oygacha vaqtinchalik yashash ruxsatnomasini so'rashi mumkin; PMLP bo'yicha bu yo'l kunduzgi magistratura yoki doktoranturani tamomlaganlar uchun, diplom olingandan keyin 3 oy ichida ariza beriladi (kafolatlangan mablag' oyiga €500) va bu ruxsatnoma ishlash huquqini bermaydi. Bakalavrlar talabalik ruxsatnomasi tugashidan oldin ish asosidagi ruxsatnomaga o'tishi kerak.",
+  "value": {
+   "value_text": "No general graduate visa. Per EU portal: up to 9-month temporary residence permit to seek employment/start a business; per PMLP this route is for full-time master's/doctoral graduates applying within 3 months of the diploma (subsistence €500/month), and the permit itself gives no right to work. Bachelor graduates must switch to an employment permit before the student permit expires.",
+   "number_min": 9,
+   "number_max": 9,
+   "unit": "months",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-latvia_en",
+    "quote": "After graduation students can apply for a temporary residence permit up to 9 months, to seek employment or start a business.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.pmlp.gov.lv/en/person-after-graduation",
+    "quote": "as a person who has acquired a full-time master’s or doctoral program at a university, has obtained a State-recognized higher education diploma on acquiring of such university course, and applies for residence permit within three month after obtaining of such diploma",
+    "language": "en"
+   },
+   {
+    "url": "https://www.pmlp.gov.lv/en/person-after-graduation",
+    "quote": "Please, note that this permit does not include the right to employment.",
+    "language": "en"
+   },
+   {
+    "url": "https://advocateabroad.com/latvia/latvia-post-study-work-visa-options-for-international-students/",
+    "quote": "File while the student card is still valid: Coordinate with the employer so the employment application can be submitted before expiry.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LV",
+  "attribute": "residence_path",
+  "value_uz": "Yo'l: talabalik ruxsatnomasi → ish asosidagi vaqtinchalik ruxsatnoma → kamida 5 yil uzluksiz vaqtinchalik ruxsatnoma bilan yashagach doimiy yashash ruxsatnomasi yoki YI uzoq muddatli rezident maqomi. MUHIM: o'qish davrining faqat yarmi hisobga olinadi. Latviya tili kamida A2 darajasida talab qilinadi.",
+  "value": {
+   "value_text": "Study permit → employment permit → permanent residence / EU long-term resident status after 5 years of continuous residence on temporary permits; only half of the study period counts; Latvian language at least A2 required.",
+   "number_min": 5,
+   "number_max": 5,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.pmlp.gov.lv:443/en/immigration-law",
+    "quote": "A foreigner who has continuously resided in the Republic of Latvia with a temporary residence permit for at least five years directly prior to the day of submitting the application",
+    "language": "en"
+   },
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-latvia_en",
+    "quote": "Only half of the study period qualifies for obtaining a long-term resident status.",
+    "language": "en"
+   },
+   {
+    "url": "https://visaatlas.org/visas/latvia/permanent-residence",
+    "quote": "Permanent residence in Latvia takes the form of EU long-term resident status, generally available after five years of continuous lawful residence.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LV",
+  "attribute": "rent_monthly",
+  "value_uz": "Universitet yotoqxonasi oyiga taxminan €70–150; ijaradagi xonada bo'lishib yashash €100–200 (+ kommunal €100–170); alohida kvartira €250–350; Riga markazida xona/kvartira €300–500.",
+  "value": {
+   "value_text": "Dormitory approx. €70–150/month; shared private flat €100–200 (+ utilities €100–170); solo flat €250–350; Riga rooms €200–500.",
+   "number_min": 70,
+   "number_max": 500,
+   "unit": "per month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni2study.com/articles/student-housing-in-latvia-options-costs-and-contracts",
+    "quote": "🏠 Dorm room: 70-120 EUR a month 🏠 Shared private flat: 100-200 EUR a month 🏠 Solo private flat: 250-350 EUR a month",
+    "language": "en"
+   },
+   {
+    "url": "https://mengstudien.public.lu/en/etudier-etranger/latvia/moving-to-latvia.html",
+    "quote": "Dormitories or student hostels: 70€ - 120€ Solo flat rent: 250€ - 350€ Shared flat rent: 100€ - 200€",
+    "language": "en"
+   },
+   {
+    "url": "https://incomingexchange.rtu.lv/contents/content/5-rtu-dormitories",
+    "quote": "The reported rent for accommodation for previous students was ranging between 200 – 500 EUR/month.",
+    "language": "en"
+   },
+   {
+    "url": "https://rsu.lv/en/node/85",
+    "quote": "Rent EUR 300 EUR 500",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LV",
+  "attribute": "food_monthly",
+  "value_uz": "Oziq-ovqat oyiga taxminan €250–400 (RSU tavsiyasi €300–400).",
+  "value": {
+   "value_text": "Food approx. €250–400/month (RSU guideline €300–400).",
+   "number_min": 250,
+   "number_max": 400,
+   "unit": "per month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://rsu.lv/en/node/85",
+    "quote": "Food EUR 300 EUR 400",
+    "language": "en"
+   },
+   {
+    "url": "https://globalhealth.insurance/destination/the-cost-of-living-in-latvia/",
+    "quote": "A single person spends around EUR 250 to 400 per month on groceries, depending on eating habits.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LV",
+  "attribute": "transport_monthly",
+  "value_uz": "Rigada talabalar uchun oylik e-talons abonementi €12 (barcha transport turlari, cheksiz); to'liq narx €30; RSU transport uchun oyiga ~€50 byudjet tavsiya qiladi.",
+  "value": {
+   "value_text": "Riga student monthly e-ticket €12 (unlimited, all modes); full price monthly €30.",
+   "number_min": 12,
+   "number_max": 30,
+   "unit": "per month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinlatvia.eu/survival-guide/getting-around",
+    "quote": "For €12 a month, this card offers unlimited rides on all forms of transport in Riga.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.riga.lv/en/article/riga-public-transport-reduce-monthly-ticket-price-and-change-range-tickets",
+    "quote": "From 31 December, the monthly fare for all types of public transport will be significantly reduced, to EUR 30 for all days of the month instead of EUR 50.",
+    "language": "en"
+   },
+   {
+    "url": "https://rsu.lv/en/node/85",
+    "quote": "Transportation EUR 50 EUR 50",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LV",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Oylik yashash xarajati taxminan €450–800 (Yevropa Komissiyasi €450–700, Study in Latvia €700–800); RSU Rigada kamida €1,200 tavsiya qiladi. Yashash ruxsatnomasi uchun moliyaviy kafolat: LU ma'lumotiga ko'ra oyiga kamida €780 (PMLP sahifasida €500).",
+  "value": {
+   "value_text": "Living costs approx. €450–800/month (EC €450–700; Study in Latvia €700–800); RSU recommends min. €1,200 in Riga. Proof of subsistence for residence permit: at least €780/month per University of Latvia (PMLP page states €500).",
+   "number_min": 450,
+   "number_max": 800,
+   "unit": "per month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://education.ec.europa.eu/fi/country-profiles/latvia",
+    "quote": "Average monthly living expenses for students are between €450 - €700.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinlatvia.eu/survival-guide/cost-of-living-in-latvia",
+    "quote": "typically averaging between 700 EUR to 800 EUR per month (including accommodation).",
+    "language": "en"
+   },
+   {
+    "url": "https://rsu.lv/en/node/85",
+    "quote": "Our suggestion for RSU international students is a minimum of EUR 1200 per month (including accommodation).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lu.lv/gribustudet/arzemju-studentiem-eng/degree/visas/",
+    "quote": "document confirming the necessary subsistence (at least 780 EUR per month).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LV",
+  "attribute": "tuition_range",
+  "value_uz": "Yillik o'qish narxi: ayrim bakalavr dasturlari €1,600 dan kam, odatda: kompyuter fanlari €1,800–3,800, muhandislik €2,700–3,500, biznes €2,000–6,000, tibbiyot €8,000–15,000, stomatologiya €15,000 gacha. Misollar: Venta (VUAS) bakalavr Yevropa Ittifoqidan tashqari €3,500–5,000; RGSL bakalavr €5,000/yil (non-EU), magistratura €6,500–10,000 (butun dastur).",
+  "value": {
+   "value_text": "Annual tuition: some bachelor's < €1,600; CS €1,800–3,800; engineering €2,700–3,500; business €2,000–6,000; medicine €8,000–15,000; dentistry €15,000. Examples: VUAS bachelor non-EU €3,500–5,000; RGSL bachelor €5,000 (non-EU).",
+   "number_min": 1600,
+   "number_max": 15000,
+   "unit": "per year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://education.ec.europa.eu/fi/country-profiles/latvia",
+    "quote": "Health & Medicine: €8,000 - €15,000 per year Business Administration & Management: €2,000 - €6,000 per year Engineering: €2,700 - €3,500 per year Computer Science: €1,800 - €3,800 per year",
+    "language": "en"
+   },
+   {
+    "url": "https://mengstudien.public.lu/en/etudier-etranger/latvia/plan-your-studies.html",
+    "quote": "The range is from less than €1,600 per year in certain bachelor’s degree programmes to €15,000 per year for a degree in Dentistry",
+    "language": "en"
+   },
+   {
+    "url": "https://www.rgsl.edu.lv/study/fees-and-funding",
+    "quote": "EU/EEA countries 4 500 13 500 Outside EU/EEA countries 5 000 15 000",
+    "language": "en"
+   },
+   {
+    "url": "https://en.venta.lv/join-us/terms-of-admission",
+    "quote": "Tuition fees EU / EEA / Swiss nationals - 3000,00 EUR / year, Rest of the World - 5000,00 EUR year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LV",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Rad etilish sabablari va xavflar: 2025-yilda Latviya elchixonalari O'zbekiston fuqarolarining o'quv vizalariga 17% hollarda rad javob bergan (umumiy 14%). O'qishda yetarli muvaffaqiyat bo'lmasa (muddatdan 1–2 yil ortiq cho'zilish, ikki marta chetlatilish) ruxsatnoma uzaytirilmaydi; talabalar ro'yxatidan chiqarilganlarga viza berilmaydi; uyga qaytmaganlar uchun ruxsatnoma berilmaydi. 2026-yil oktyabrida ichki ishlar vaziri O'zbekiston fuqarolariga vizalarni vaqtincha to'xtatishni taklif qilgan (hukumat qaror qabul qilmagan).",
+  "value": {
+   "value_text": "2025: 17% of Uzbek study visa applications refused at Latvian missions (14% overall). Permit not renewed for insufficient study progress; visas denied to students excluded from studies; no TRP for those who did not return home. Oct 2026: Interior Minister proposed temporary suspension of visas for Uzbek citizens (no government decision).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "High refusal rate for Uzbek applicants (17% in 2025)",
+    "Insufficient study progress (overrun of study term, repeated expulsion) → no renewal",
+    "Exclusion from student list → visa denied",
+    "Previous failure to return home → no TRP",
+    "Insufficient proof of subsistence",
+    "Political risk: Oct 2026 proposal to suspend visas for Uzbek citizens"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.bb.lv/article/our-latvia/2026/02/21/we-are-not-locals-indians-uzbeks-and-russians-seek-knowledge-in-latvia-89142",
+    "quote": "India also has a high percentage (23%). Next are Uzbekistan (17%) and Azerbaijan (12%).",
+    "language": "en"
+   },
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-latvia_en",
+    "quote": "The permit is not renewed if the student has not made progress in his/her studies.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.bb.lv/article/our-latvia/2026/02/21/we-are-not-locals-indians-uzbeks-and-russians-seek-knowledge-in-latvia-89142",
+    "quote": "Deny visas to students excluded from the list of learners; Do not issue temporary residence permits to those who \"forgot\" to return to their homeland;",
+    "language": "en"
+   },
+   {
+    "url": "https://kun.uz/ru/42449784",
+    "quote": "В Латвии уже неделю обсуждается вопрос о временной приостановке выдачи виз гражданам Узбекистана, однако решения правительства по этому поводу пока нет.",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LV",
+  "attribute": "language_requirements",
+  "value_uz": "Ingliz tilidagi dasturlar uchun IELTS odatda 6.0 (Latviya universiteti — kamida 6.0; LBTU — IELTS 6.0, TOEFL iBT, PTE 67, Duolingo 110); ayrim dasturlar B2 darajasini talab qiladi. Yangi qoidalar bo'yicha ingliz tili (IELTS/TOEFL/Cambridge) va latish tili (A2) standartlari belgilanishi rejalashtirilgan.",
+  "value": {
+   "value_text": "English-taught programmes typically require IELTS 6.0 (University of Latvia min. 6.0; LBTU IELTS 6.0 / PTE 67 / Duolingo 110); B2 equivalence accepted for EU certificates. 2026 reforms plan English and Latvian (A2) standards for foreign students.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lu.lv/en/admission/for-international-students/degree/language-proficiency/",
+    "quote": "IELTS (International English Language Testing System): score of at least 6.0",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lbtu.lv/en/how-to-apply",
+    "quote": "IELTS – (6.0 score) TOEFL IBT – (4.0 score) TOEFL PBT – (547 points) Pearson Test of English Academic (PTE A) – (67 points) Duolingo English Test (110 points).",
+    "language": "en"
+   },
+   {
+    "url": "https://en.bb.lv/article/our-latvia/2026/02/21/we-are-not-locals-indians-uzbeks-and-russians-seek-knowledge-in-latvia-89142",
+    "quote": "Standards for knowledge of the English language (IELTS, TOEFL, Cambridge English) and Latvian language (A2) will also be established.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LV",
+  "attribute": "hidden_costs",
+  "value_uz": "Majburiy qo'shimcha xarajatlar: yashash ruxsatnomasi hujjatlarini ko'rib chiqish boji €160 (30 kun), €280 (10 ish kuni), €560 (5 ish kuni); viza boji; ariza to'lovi €150–300 (LBTU: viza talab qilinadigan davlatlar uchun €230–300; RGSL €250); o'qish depoziti €500 (qaytariladi), yotoqxona depoziti €150; birinchi yil o'qish to'lovini viza/ruxsatnomadan oldin to'liq to'lash; kamida €42,600 qoplamali sug'urta; Latviyada rentgen (fluorografiya) tekshiruvi; legallashtirilgan sudlanmaganlik ma'lumotnomasi.",
+  "value": {
+   "value_text": "Residence permit document fee €160 (30 days) / €280 (10 days) / €560 (5 days); application fee ~€150–300 (LBTU €230–300, RGSL €250); study deposit €500 (refundable) + dorm deposit €150; full first-year tuition prepaid; health insurance ≥€42,600 coverage; X-ray in Latvia; legalised police certificate.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Residence permit fee €160 / €280 / €560",
+    "Application fee €150–300",
+    "Study deposit €500 (refundable)",
+    "Dormitory deposit €150",
+    "First-year tuition paid in advance",
+    "Health insurance with min. €42,600 coverage",
+    "Chest X-ray/fluorography in Latvia",
+    "Legalised criminal record certificate"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lu.lv/gribustudet/arzemju-studentiem-eng/degree/visas/",
+    "quote": "Within 30 days 160.00 EUR Within 10 business days 280.00 EUR Within 5 business days 560.00 EUR",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lbtu.lv/en/how-to-apply",
+    "quote": "300 EUR - for applicants from countries that require a visa or residence permit to reside in the Republic of Latvia, an additional assessment shall be performed",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lbtu.lv/en/how-to-apply",
+    "quote": "Study deposit 500 EUR (this you will get back after graduation) Dormitory 1st month fee 150€ + Dormitory deposit 150€ (refundable)",
+    "language": "en"
+   },
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-latvia_en",
+    "quote": "a health insurance of minimum 42 600 euros which guarantees the covering of health expenses, including repatriation to the country of origin in case of serious illness or death.",
+    "language": "en"
+   },
+   {
+    "url": "https://mengstudien.public.lu/en/etudier-etranger/latvia/plan-your-studies.html",
+    "quote": "There is a non-refundable application fee , which is around €150, but it may vary depending on the chosen university.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LV",
+  "attribute": "graduate_job_market",
+  "value_uz": "Talab yuqori sohalar: IT/ICT mutaxassislari (doimiy tanqislik), professional va ilmiy-texnik xizmatlar, sog'liqni saqlash, moliya. O'rtacha brutto oylik maosh (2024): IT €2,675, moliya va sug'urta €2,956, professional xizmatlar €2,092, sog'liqni saqlash €1,680, mehmonxona/ovqatlanish €1,071. Latish tili afzallik, lekin har doim shart emas. Bitiruvchilarning qancha qismi Latviyada qolib ishlashi aniq emas.",
+  "value": {
+   "value_text": "Shortages in ICT; strong sectors: ICT, professional/scientific services, health, finance. Avg gross monthly (2024): ICT €2,675, finance €2,956, professional services €2,092, health €1,680, hospitality €1,071. Latvian helpful but not always required.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinlatvia.lv/survival-guide/working-in-latvia-2",
+    "quote": "Information and communication services: €2675 Professional and scientific technical services: €2092 Health and social work: €1680 Finance and insurance: €2956",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinlatvia.lv/survival-guide/working-in-latvia-2",
+    "quote": "While knowledge of Latvian can be advantageous, it is not always a strict requirement for employers.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.cedefop.europa.eu/en/data-insights/latvia-mismatch-priority-occupations",
+    "quote": "ICT professionals belong to high shortage occupations for Latvia.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.bb.lv/article/our-latvia/2025/11/29/mission-impossible-data-on-employment-of-foreign-students-in-latvia-is-contradictory-79134",
+    "quote": "It is currently impossible to accurately determine how many graduates from higher education institutions from third countries actually continue to work in Latvia",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LV",
+  "attribute": "top_universities_by_field",
+  "value_uz": "Xorijiy talabalar eng ko'p o'qiydigan yetakchi universitetlar: Rīga Stradiņš University (RSU — tibbiyot va sog'liqni saqlash), Riga Technical University (RTU — muhandislik, texnologiya), University of Latvia (LU — klassik universitet), Latvia University of Life Sciences and Technologies (LBTU — qishloq xo'jaligi, hayot fanlari), Transport and Telecommunication Institute, Turība University, Riga Graduate School of Law (huquq).",
+  "value": {
+   "value_text": "Leading HEIs for international students: RSU (medicine/health), RTU (engineering/technology), University of Latvia (comprehensive), LBTU (life sciences/agriculture), Transport and Telecommunication Institute, Turība University, Riga Graduate School of Law.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Rīga Stradiņš University (RSU) – medicine, health",
+    "Riga Technical University (RTU) – engineering, technology",
+    "University of Latvia (LU) – comprehensive",
+    "Latvia University of Life Sciences and Technologies (LBTU)",
+    "Transport and Telecommunication Institute",
+    "Turība University",
+    "Riga Graduate School of Law"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinlatvia.eu/article/news/results-of-the-latvian-state-scholarships-for-studies-20262027",
+    "quote": "Rīga Stradiņš University: 27 scholarships Riga Technical University: 25 scholarships University of Latvia: 15 scholarships Latvia University of Life Sciences and Technologies: 8 scholarships Transport and Telecommunication institute: 7 scholarships Turiba University: 4 scholarships",
+    "language": "en"
+   },
+   {
+    "url": "https://en.bb.lv/article/our-latvia/2026/02/21/we-are-not-locals-indians-uzbeks-and-russians-seek-knowledge-in-latvia-89142",
+    "quote": "The highest number of foreign students, both in absolute and relative terms, was at the University of Stradiņš in Riga, with over 3,000 students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LV",
+  "attribute": "country_scholarships",
+  "value_uz": "Latviya davlat stipendiyalari (VIAA): ta'lim va fan sohasida hamkorlik shartnomasi bor davlatlar fuqarolari uchun — O'zbekiston ro'yxatda. Bakalavr (kamida 1 yil o'qigan), magistr va doktorantlar uchun, 10 oygacha (PhD 11 oy); o'qish to'lovi yoki yashashga ishlatiladi, barcha xarajatni qoplamaydi. 2026/2027 da O'zbekistonga 9 ta stipendiya berilgan. Ariza: 1-fevral – 1-aprel (keyingisi 2027). Sahifa: viaa.gov.lv/en/latvian-state-scholarships. Shuningdek yozgi maktab stipendiyalari.",
+  "value": {
+   "value_text": "Latvian State Scholarships (VIAA) for citizens of agreement countries incl. Uzbekistan; bachelor (after 1 year of study), master, PhD; up to 10 months (PhD 11); can cover tuition or living, not all costs; 9 awarded to Uzbekistan for 2026/27; call 1 Feb–1 Apr. https://www.viaa.gov.lv/en/latvian-state-scholarships",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Latvian State Scholarship for studies (VIAA) – Uzbekistan eligible – https://www.viaa.gov.lv/en/latvian-state-scholarships",
+    "Latvian State Scholarship for summer schools (VIAA)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.viaa.gov.lv/en/latvian-state-scholarships",
+    "quote": "Lithuania Mexico Moldova Mongolia Peru Poland South Korea Spain Tajikistan The People`s Republic of China Turkey Turkmenistan Ukraine Uzbekistan Vietnam",
+    "language": "en"
+   },
+   {
+    "url": "https://www.viaa.gov.lv/en/studies",
+    "quote": "Scholarships for bachelor`s  and master`s  studies are granted for one academic year – a time period up to 10 months (for PhD-students – up to 11 months).",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinlatvia.eu/article/news/results-of-the-latvian-state-scholarships-for-studies-20262027",
+    "quote": "Azerbaijan: 10 scholarships Uzbekistan: 9 scholarships",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LV",
+  "attribute": "uzbek_community",
+  "value_uz": "O'zbekiston Latviyadagi uchinchi davlat talabalarining asosiy manbalaridan biri: 2025-yilda xorijiy talabalar orasida 11% (Hindistondan keyin 2-o'rin; jami 12,343 xorijiy talaba). Mehnat migratsiyasi ham katta: 2026-yil 1-yarmida O'zbekiston fuqarolariga 4,008 ta ish ruxsatnomasi berilgan (1-o'rin), asosan yuk mashinasi haydovchilari va qurilishchilar. Rigada O'zbekiston elchixonasi mavjud. RGSL Farg'onada filial ochgan.",
+  "value": {
+   "value_text": "Uzbekistan = 11% of foreign students in 2025 (2nd after India; 12,343 foreign students total); 4,008 work permits to Uzbek citizens in H1 2026 (largest group), mostly truck drivers/construction. Embassy of Uzbekistan in Riga. RGSL opened a branch in Fergana.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.bb.lv/article/our-latvia/2026/02/21/we-are-not-locals-indians-uzbeks-and-russians-seek-knowledge-in-latvia-89142",
+    "quote": "By country of origin, India currently leads with 28%, followed by Uzbekistan (11%)",
+    "language": "en"
+   },
+   {
+    "url": "https://en.bb.lv/article/our-latvia/2025/11/29/mission-impossible-data-on-employment-of-foreign-students-in-latvia-is-contradictory-79134",
+    "quote": "Most students from third countries come from India, Uzbekistan, and Sri Lanka.",
+    "language": "en"
+   },
+   {
+    "url": "https://kun.uz/ru/42449784",
+    "quote": "По данным Управления по делам гражданства и миграции, в первом полугодии 2026 года гражданам Узбекистана выдано 4008 разрешений на работу.",
+    "language": "ru"
+   },
+   {
+    "url": "https://kun.uz/ru/42449784",
+    "quote": "посольством Узбекистана в Риге проведены переговоры с руководством офиса премьер-министра Латвии",
+    "language": "ru"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1195 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Russian Government Scholarship (Quota)",
+  "name_uz": "Rossiya hukumati kvotasi (davlat granti)",
+  "provider": "Ministry of Science and Higher Education of Russia / Rossotrudnichestvo",
+  "website": "https://education-in-russia.com/",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Rossiya Federatsiyasi hukumati (federal byudjet); tanlovni xorijdagi Rossotrudnichestvo vakolatxonalari (Rus uylari) va Rossiya elchixonalari o'tkazadi.",
+  "value": {
+   "value_text": "Russian federal budget; selection by Rossotrudnichestvo and Russian embassies",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.misis.ru/applicants/scholarships/quota/",
+    "quote": "The application process is managed abroad by Rossotrudnichestvo representatives and Russian diplomatic missions (embassies and consulates).",
+    "language": "en"
+   },
+   {
+    "url": "https://abit.almazovcentre.ru/eng/admission/russian-government-scholarship/",
+    "quote": "Candidates are selected by Russian Houses in your home country.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Russian Government Scholarship (Quota)",
+  "name_uz": "Rossiya hukumati kvotasi (davlat granti)",
+  "provider": "Ministry of Science and Higher Education of Russia / Rossotrudnichestvo",
+  "website": "https://education-in-russia.com/",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Ariza faqat https://education-in-russia.com/ portali orqali topshiriladi.",
+  "value": {
+   "value_text": "https://education-in-russia.com/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://abit.almazovcentre.ru/eng/admission/russian-government-scholarship/",
+    "quote": "Applications are submitted exclusively through the official portal: education-in-russia.com .",
+    "language": "en"
+   },
+   {
+    "url": "https://misis.ru/events/6552/",
+    "quote": "Приём заявок стартовал 15 сентября 2025 года через портал education-in-russia.com .",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Russian Government Scholarship (Quota)",
+  "name_uz": "Rossiya hukumati kvotasi (davlat granti)",
+  "provider": "Ministry of Science and Higher Education of Russia / Rossotrudnichestvo",
+  "website": "https://education-in-russia.com/",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "O'qish to'lovi to'liq qoplanadi, rus tili tayyorlov kursi (1 yil) bepul, oylik stipendiya to'lanadi. Yotoqxona beriladi, lekin pullik (oyiga ~2 500–4 000 rubl); tibbiy sug'urta, yo'l va boshqa xarajatlar talabaning o'zida.",
+  "value": {
+   "value_text": "Tuition + preparatory course + (small) monthly stipend; dorm provided but paid; insurance/travel not covered",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.misis.ru/applicants/scholarships/quota/",
+    "quote": "The quota covers: full tuition fees, preparatory courses (for those who do not speak Russian), monthly scholarship for the entire period of study.",
+    "language": "en"
+   },
+   {
+    "url": "https://abit.almazovcentre.ru/eng/admission/russian-government-scholarship/",
+    "quote": "What it Covers: Full tuition fee waiver and a monthly stipend.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.vvsu.ru/eng/academics/programs/scholarship/",
+    "quote": "Tuituion fee is waived for the students enrolled under the quota",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gw2ru.com/education/246490-foreigner-study-free-russian-university-2026",
+    "quote": "Students studying under the quota receive a small stipend – about 1,600 rubles (~$20) per month.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Russian Government Scholarship (Quota)",
+  "name_uz": "Rossiya hukumati kvotasi (davlat granti)",
+  "provider": "Ministry of Science and Higher Education of Russia / Rossotrudnichestvo",
+  "website": "https://education-in-russia.com/",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oylik stipendiya kichik: universitetga qarab ~1 600–2 400 rubl (MISIS: 2 218 rubl; a'lochilar uchun 8 000–11 000 rubldan). Asosiy qiymat — bepul o'qish (yiliga 300 000+ rubl tejaladi).",
+  "value": {
+   "value_text": "Monthly stipend ~1,600–2,400 RUB; increased 8,000–11,000+ RUB for excellent students",
+   "number_min": 1600,
+   "number_max": 2400,
+   "unit": "RUB/month",
+   "currency": "RUB",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.misis.ru/applicants/scholarships/quota/",
+    "quote": "Students enrolled in degree programs under the quota receive a monthly scholarship of RUB 2,218.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.vvsu.ru/eng/academics/programs/scholarship/",
+    "quote": "Scholarship for excellent study – 8000 rubles / month The minimum scholarship – 2400 rubles / month",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gw2ru.com/education/246490-foreigner-study-free-russian-university-2026",
+    "quote": "Students studying under the quota receive a small stipend – about 1,600 rubles (~$20) per month.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Russian Government Scholarship (Quota)",
+  "name_uz": "Rossiya hukumati kvotasi (davlat granti)",
+  "provider": "Ministry of Science and Higher Education of Russia / Rossotrudnichestvo",
+  "website": "https://education-in-russia.com/",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat, mutaxassislik (spetsialitet), magistratura, aspirantura (PhD); zarur bo'lsa rus tili tayyorlov fakulteti.",
+  "value": {
+   "value_text": "Bachelor, specialist, master, PhD (+ prep year)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.misis.ru/applicants/scholarships/quota/",
+    "quote": "Basic Higher Education; Specialized Higher Education and Master’s degrees; Postgraduate studies (PhD equivalents).",
+    "language": "en"
+   },
+   {
+    "url": "https://eng.istu.edu/international/international-profile/news-events/inrtu-invites-prospective-students-apply-for-the-2026-2027-russian-government-scholarship/",
+    "quote": "covers the full tuition costs for the entire duration of your chosen program – Bachelor's, Master's, or PhD studies",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Russian Government Scholarship (Quota)",
+  "name_uz": "Rossiya hukumati kvotasi (davlat granti)",
+  "provider": "Ministry of Science and Higher Education of Russia / Rossotrudnichestvo",
+  "website": "https://education-in-russia.com/",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Deyarli barcha yo'nalishlar (500 dan ortiq universitet ishtirok etadi); har bir universitet o'z kvota yo'nalishlari ro'yxatini e'lon qiladi.",
+  "value": {
+   "value_text": "Wide range of fields; 500+ universities",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.misis.ru/applicants/scholarships/quota/",
+    "quote": "The Quota provides for studies in a wide range of fields",
+    "language": "en"
+   },
+   {
+    "url": "https://eng.istu.edu/international/international-profile/news-events/inrtu-invites-prospective-students-apply-for-the-2026-2027-russian-government-scholarship/",
+    "quote": "Over 500 Russian universities are participating in this initiative",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Russian Government Scholarship (Quota)",
+  "name_uz": "Rossiya hukumati kvotasi (davlat granti)",
+  "provider": "Ministry of Science and Higher Education of Russia / Rossotrudnichestvo",
+  "website": "https://education-in-russia.com/",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — barcha xorijiy fuqarolar uchun ochiq; O'zbekistonga har yili alohida kvota ajratiladi (2022-yilda o'zbekistonlik talabalar uchun grantlar 405 tadan 750 taga oshirilgan).",
+  "value": {
+   "value_text": "Open to all foreign citizens; dedicated quota for Uzbekistan",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://abit.almazovcentre.ru/eng/admission/russian-government-scholarship/",
+    "quote": "Eligibility: Open to all foreign citizens.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.misis.ru/applicants/scholarships/quota/",
+    "quote": "Only foreign citizens are eligible to apply for the quota.",
+    "language": "en"
+   },
+   {
+    "url": "https://kun.uz/en/news/2022/07/06/russia-significantly-increases-grants-for-students-from-uzbekistan",
+    "quote": "It is noted that the number of grants for Uzbek students increased from 405 to 750 over the past year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Russian Government Scholarship (Quota)",
+  "name_uz": "Rossiya hukumati kvotasi (davlat granti)",
+  "provider": "Ministry of Science and Higher Education of Russia / Rossotrudnichestvo",
+  "website": "https://education-in-russia.com/",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2027/28 o'quv yili uchun ariza qabuli 15.09.2026 dan: MDH davlatlari (jumladan O'zbekiston) uchun 15-dekabr 2026 gacha, boshqa davlatlar uchun 15-yanvar 2027 gacha. Har yili sentabr–dekabr/yanvar (oldingi tsikl: 15.09.2025–15.01.2026).",
+  "value": {
+   "value_text": "2027/28: CIS (incl. Uzbekistan) deadline 2026-12-15; others 2027-01-15",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.misis.ru/applicants/algorithm/",
+    "quote": "From September 15th 2026 to December 15th 2026 (for the CIS countries, Abkhazia, Ukraine and South Ossetia) and to January 15th, 2027 (all other countries)",
+    "language": "en"
+   },
+   {
+    "url": "https://abit.almazovcentre.ru/eng/admission/russian-government-scholarship/",
+    "quote": "The selection for the 2026/2027 academic year began on September 15, 2025 and ended on January 15, 2026 .",
+    "language": "en"
+   },
+   {
+    "url": "https://eng.istu.edu/international/international-profile/news-events/inrtu-invites-prospective-students-apply-for-the-2026-2027-russian-government-scholarship/",
+    "quote": "having started on September 15, 2025 and will run until January 15, 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gw2ru.com/education/246490-foreigner-study-free-russian-university-2026",
+    "quote": "In September 2026, you can already apply for the 2027/2028 academic year. The application deadline for the quota is in January-February.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Russian Government Scholarship (Quota)",
+  "name_uz": "Rossiya hukumati kvotasi (davlat granti)",
+  "provider": "Ministry of Science and Higher Education of Russia / Rossotrudnichestvo",
+  "website": "https://education-in-russia.com/",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "Ariza anketasi, pasport (notarial tarjimasi bilan), ta'lim hujjati va baholar varaqasi, yutuqlar portfoliosi (sertifikatlar, motivatsion xat, CV), foto, tibbiy ma'lumotnomalar (OIV, gepatit B/C, sil). Hujjatlar rus tiliga tarjima qilinib notarial tasdiqlanadi.",
+  "value": {
+   "value_text": "Application, passport, diploma + transcript, portfolio, medical certificates, notarized Russian translations",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "application form",
+    "passport + notarized translation",
+    "diploma/certificate + grades",
+    "portfolio",
+    "photo",
+    "medical certificates"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.misis.ru/applicants/scholarships/quota/",
+    "quote": "Application form; сopy of passport; previous education certificate or diploma; evidence of academic and other achievements; medical certificates confirming the absence of infectious diseases and medical contraindications to studying.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Russian Government Scholarship (Quota)",
+  "name_uz": "Rossiya hukumati kvotasi (davlat granti)",
+  "provider": "Ministry of Science and Higher Education of Russia / Rossotrudnichestvo",
+  "website": "https://education-in-russia.com/",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "1-bosqich: Rus uyi (Rossotrudnichestvo, Toshkent) hujjatlar va portfolio asosida tanlaydi (ba'zan test/suhbat); 2-bosqich: Rossiya vazirligi nomzodlarni universitetlarga taqsimlaydi; so'ng taklifnoma va o'quv vizasi.",
+  "value": {
+   "value_text": "Rossotrudnichestvo pre-selection, then ministry distributes to universities",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://welcome.sfedu.ru/scholarships_and_olympiads_en",
+    "quote": "Applications review and 1st stage of the selection of candidates is carried out in the foreign offices (Russian Houses) of Rossotrudnichestvo",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Open Doors: Russian Scholarship Project (Olympiad)",
+  "name_uz": "Open Doors olimpiadasi (Rossiya stipendiya loyihasi)",
+  "provider": "Global Universities Association",
+  "website": "https://od.globaluni.ru/",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "\"Global Universities\" assotsiatsiyasi (Rossiya Fan va oliy ta'lim vazirligi ko'magida).",
+  "value": {
+   "value_text": "Global Universities Association",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://welcome.sfedu.ru/scholarships_and_olympiads_en",
+    "quote": "Russian Scholarship Project Association \"Global Universities\" - Open Doors",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gw2ru.com/education/246624-how-a-foreigner-can-enroll-in-a-russian-university",
+    "quote": "The Global Universities Association also holds an Open Doors: the ‘Russian Scholarship Project Olympiad’",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Open Doors: Russian Scholarship Project (Olympiad)",
+  "name_uz": "Open Doors olimpiadasi (Rossiya stipendiya loyihasi)",
+  "provider": "Global Universities Association",
+  "website": "https://od.globaluni.ru/",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sayt: https://od.globaluni.ru/ (onlayn ro'yxatdan o'tish va portfolio).",
+  "value": {
+   "value_text": "https://od.globaluni.ru/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://welcome.sfedu.ru/scholarships_and_olympiads_en",
+    "quote": "Register on the website from August 20 to November 1 . Upload your portfolio and take the entrance test.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Open Doors: Russian Scholarship Project (Olympiad)",
+  "name_uz": "Open Doors olimpiadasi (Rossiya stipendiya loyihasi)",
+  "provider": "Global Universities Association",
+  "website": "https://od.globaluni.ru/",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "G'oliblar Rossiya hukumati kvotasi asosida bepul o'qish huquqini oladi (o'qish to'lovi + kerak bo'lsa rus tili tayyorlov kursi); kvota stipendiyasi to'lanadi, ammo yashash xarajatlari to'liq qoplanmaydi.",
+  "value": {
+   "value_text": "Tuition-free study via government quota",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholarshipsads.com/open-doors-russian-scholarship-fully-funded-study-in-russia",
+    "quote": "Winners of the Bachelor's, Master's and Doctoral tracks receive the right to study in Russia under the government education quota for foreign citizens.",
+    "language": "en"
+   },
+   {
+    "url": "https://welcome.sfedu.ru/scholarships_and_olympiads_en",
+    "quote": "will get a scholarship (with tuition fees covered by the Russian Federation)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gw2ru.com/education/246624-how-a-foreigner-can-enroll-in-a-russian-university",
+    "quote": "Winners also receive a quota-based study.",
+    "language": "en"
+   },
+   {
+    "url": "https://opportunitiescorners.com/?p=27201",
+    "quote": "Winners of the Bachelor’s, Master’s, and Doctoral tracks can receive the right to study tuition-free in Russia under the Government of the Russian Federation quota",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Open Doors: Russian Scholarship Project (Olympiad)",
+  "name_uz": "Open Doors olimpiadasi (Rossiya stipendiya loyihasi)",
+  "provider": "Global Universities Association",
+  "website": "https://od.globaluni.ru/",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat, magistratura, doktorantura (aspirantura) va postdoktorantura treklari.",
+  "value": {
+   "value_text": "Bachelor, master, doctoral, postdoc tracks",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholarshipsads.com/open-doors-russian-scholarship-fully-funded-study-in-russia",
+    "quote": "The Open Doors competition offers opportunities at four academic levels: Bachelor's degree Master's degree Doctoral degree (equivalent to PhD) Postdoctoral research",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Open Doors: Russian Scholarship Project (Olympiad)",
+  "name_uz": "Open Doors olimpiadasi (Rossiya stipendiya loyihasi)",
+  "provider": "Global Universities Association",
+  "website": "https://od.globaluni.ru/",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "14 yo'nalish: amaliy matematika va SI, biologiya, biznes, kimyo, klinik tibbiyot, kompyuter va ma'lumotlar fanlari, yer fanlari, iqtisodiyot, ta'lim va psixologiya, muhandislik, fizika, siyosat va xalqaro munosabatlar, rus tili, urbanistika.",
+  "value": {
+   "value_text": "14 subject areas across STEM, medicine, business, social sciences",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "it",
+    "natural_sciences",
+    "business",
+    "medicine",
+    "engineering",
+    "social_sciences",
+    "education",
+    "humanities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholarshipsads.com/open-doors-russian-scholarship-fully-funded-study-in-russia",
+    "quote": "Applied Mathematics and Artificial Intelligence Biology and Biotechnology Business and Management Chemistry and Materials Science Clinical Medicine and Public Health Computer and Data Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Open Doors: Russian Scholarship Project (Olympiad)",
+  "name_uz": "Open Doors olimpiadasi (Rossiya stipendiya loyihasi)",
+  "provider": "Global Universities Association",
+  "website": "https://od.globaluni.ru/",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — barcha xorijiy fuqarolar va fuqaroligi yo'q shaxslar uchun ochiq; davlatlar ro'yxati cheklanmagan.",
+  "value": {
+   "value_text": "Open to all foreign citizens",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.scholarshipsads.com/open-doors-russian-scholarship-fully-funded-study-in-russia",
+    "quote": "The Open Doors competition is open to foreign citizens and stateless persons, including compatriots living abroad. The official rules do not restrict participation to a specific list of countries.",
+    "language": "en"
+   },
+   {
+    "url": "https://welcome.sfedu.ru/scholarships_and_olympiads_en",
+    "quote": "Open Doors Olympiad competition winners from foreign countries will be granted a free early admission",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Open Doors: Russian Scholarship Project (Olympiad)",
+  "name_uz": "Open Doors olimpiadasi (Rossiya stipendiya loyihasi)",
+  "provider": "Global Universities Association",
+  "website": "https://od.globaluni.ru/",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Har yili 20-avgustdan 1-noyabrgacha ro'yxatdan o'tish (2026: 20.08–01.11.2026); bakalavr/magistr natijalari 21-dekabr, doktorantura — 26.02.2027. Keyingi tur 2027-yil avgustda ochiladi (muddat ~01.11.2027).",
+  "value": {
+   "value_text": "Registration 20 Aug – 1 Nov yearly",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholarshipsads.com/open-doors-russian-scholarship-fully-funded-study-in-russia",
+    "quote": "For the 2026 Open Doors competition , online registration closes on November 1, 2026.",
+    "language": "en"
+   },
+   {
+    "url": "https://opportunitiescorners.com/?p=27201",
+    "quote": "Deadline: 1 November 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://welcome.sfedu.ru/scholarships_and_olympiads_en",
+    "quote": "Register on the website from August 20 to November 1 .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Open Doors: Russian Scholarship Project (Olympiad)",
+  "name_uz": "Open Doors olimpiadasi (Rossiya stipendiya loyihasi)",
+  "provider": "Global Universities Association",
+  "website": "https://od.globaluni.ru/",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "1-bosqich: onlayn portfolio va kirish testi; 2-bosqich: yo'nalish bo'yicha onlayn proktorlangan topshiriqlar (180 daqiqa); doktorantura/postdok uchun 3-bosqich — suhbat. Olimpiada ingliz yoki rus tilida, bepul.",
+  "value": {
+   "value_text": "Portfolio + test, proctored online tasks, interview (PhD)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholarshipsads.com/open-doors-russian-scholarship-fully-funded-study-in-russia",
+    "quote": "First stage: online portfolio with entry test, motivation letter, achievements and supporting documents Second stage: subject-specific tasks under online proctoring (180 minutes) for Bachelor's, Master's and Doctoral",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Open Doors: Russian Scholarship Project (Olympiad)",
+  "name_uz": "Open Doors olimpiadasi (Rossiya stipendiya loyihasi)",
+  "provider": "Global Universities Association",
+  "website": "https://od.globaluni.ru/",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "Pasport skani, akademik ma'lumotlar va baholar, motivatsion xat, yutuqlarni tasdiqlovchi hujjatlar, ta'lim hujjatlari; PhD/postdok uchun tadqiqot ma'lumotlari.",
+  "value": {
+   "value_text": "Passport, academic records, motivation letter, achievements",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "passport scan",
+    "academic records",
+    "motivation letter",
+    "achievement documents",
+    "education documents"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholarshipsads.com/open-doors-russian-scholarship-fully-funded-study-in-russia",
+    "quote": "Passport scan Academic information Academic achievement records Motivation letter Supporting documents for achievements Educational qualification documents",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Skoltech MSc and PhD Scholarship",
+  "name_uz": "Skoltech magistratura va PhD stipendiyasi",
+  "provider": "Skolkovo Institute of Science and Technology",
+  "website": "https://www.skoltech.ru/en/admissions",
+  "university": "Skolkovo Institute of Science and Technology (Skoltech)",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Skolkovo fan va texnologiyalar instituti (Skoltech), Moskva.",
+  "value": {
+   "value_text": "Skoltech",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.skoltech.ru/en/admissions",
+    "quote": "Students receive a scholarship based on the results of the competitive selection",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Skoltech MSc and PhD Scholarship",
+  "name_uz": "Skoltech magistratura va PhD stipendiyasi",
+  "provider": "Skolkovo Institute of Science and Technology",
+  "website": "https://www.skoltech.ru/en/admissions",
+  "university": "Skolkovo Institute of Science and Technology (Skoltech)",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://www.skoltech.ru/en/admissions",
+  "value": {
+   "value_text": "https://www.skoltech.ru/en/admissions",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.skoltech.ru/en/admissions",
+    "quote": "The application period for Skoltech master's and PhD programs is now closed.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Skoltech MSc and PhD Scholarship",
+  "name_uz": "Skoltech magistratura va PhD stipendiyasi",
+  "provider": "Skolkovo Institute of Science and Technology",
+  "website": "https://www.skoltech.ru/en/admissions",
+  "university": "Skolkovo Institute of Science and Technology (Skoltech)",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Qisman: tanlov natijasiga ko'ra oylik stipendiya va xalqaro talabalar uchun sug'urta (o'qish Skoltechda tanlov orqali).",
+  "value": {
+   "value_text": "Partial: monthly stipend + insurance",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.skoltech.ru/en/admissions",
+    "quote": "International students are covered by insurance in accordance with the local Skoltech policies",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Skoltech MSc and PhD Scholarship",
+  "name_uz": "Skoltech magistratura va PhD stipendiyasi",
+  "provider": "Skolkovo Institute of Science and Technology",
+  "website": "https://www.skoltech.ru/en/admissions",
+  "university": "Skolkovo Institute of Science and Technology (Skoltech)",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Magistrantlar uchun oyiga 40 000 rubldan, doktorantlar uchun oyiga 75 000 rubldan (eng yuqori ball olganlarga).",
+  "value": {
+   "value_text": "From 40,000 RUB/month (MSc), 75,000 RUB/month (PhD)",
+   "number_min": 40000,
+   "number_max": 75000,
+   "unit": "RUB/month",
+   "currency": "RUB",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.skoltech.ru/en/admissions",
+    "quote": "for MSc students: starting at 40,000 rub/month; for PhD students: starting at 75,000 rub/month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Skoltech MSc and PhD Scholarship",
+  "name_uz": "Skoltech magistratura va PhD stipendiyasi",
+  "provider": "Skolkovo Institute of Science and Technology",
+  "website": "https://www.skoltech.ru/en/admissions",
+  "university": "Skolkovo Institute of Science and Technology (Skoltech)",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura va PhD.",
+  "value": {
+   "value_text": "Master, PhD",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.skoltech.ru/en/admissions",
+    "quote": "Monthly scholarship starting at 40,000 rub/month for master’s students and 75,000 rub/month for PhD students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Skoltech MSc and PhD Scholarship",
+  "name_uz": "Skoltech magistratura va PhD stipendiyasi",
+  "provider": "Skolkovo Institute of Science and Technology",
+  "website": "https://www.skoltech.ru/en/admissions",
+  "university": "Skolkovo Institute of Science and Technology (Skoltech)",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "SI va robototexnika, hisoblash mexanikasi, fotonika, aerokosmik muhandislik, neft muhandisligi, fizika, hayot fanlari, materialshunoslik.",
+  "value": {
+   "value_text": "STEM",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.skoltech.ru/en/msc-studies",
+    "quote": "Engineering Systems: Aerospace, Robotics, and Digital Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "Skoltech MSc and PhD Scholarship",
+  "name_uz": "Skoltech magistratura va PhD stipendiyasi",
+  "provider": "Skolkovo Institute of Science and Technology",
+  "website": "https://www.skoltech.ru/en/admissions",
+  "university": "Skolkovo Institute of Science and Technology (Skoltech)",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2026 qabuli yopilgan; 2027-yil uchun ariza 2026 kuzida ochiladi (odatda bir necha to'lqin, bahorgacha).",
+  "value": {
+   "value_text": "2027 intake opens autumn 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.skoltech.ru/en/admissions",
+    "quote": "To apply for the 2027 start, check back in autumn or subscribe to receive notification.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "RUDN Brilliant Students Scholarship",
+  "name_uz": "RUDN Brilliant Students stipendiyasi",
+  "provider": "RUDN University",
+  "website": "https://international.rudn.ru/master/stypendy_masters/",
+  "university": "RUDN University (Peoples' Friendship University of Russia)",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "RUDN universiteti (Rossiya xalqlar do'stligi universiteti).",
+  "value": {
+   "value_text": "RUDN University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.rudn.ru/master/stypendy_masters/",
+    "quote": "RUDN BRILLIANT STUDENTS – for international students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "RUDN Brilliant Students Scholarship",
+  "name_uz": "RUDN Brilliant Students stipendiyasi",
+  "provider": "RUDN University",
+  "website": "https://international.rudn.ru/master/stypendy_masters/",
+  "university": "RUDN University (Peoples' Friendship University of Russia)",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://international.rudn.ru/master/stypendy_masters/",
+  "value": {
+   "value_text": "https://international.rudn.ru/master/stypendy_masters/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.rudn.ru/master/stypendy_masters/",
+    "quote": "21 scholarships of 25,000 RUB each Scholarship Competition",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "RUDN Brilliant Students Scholarship",
+  "name_uz": "RUDN Brilliant Students stipendiyasi",
+  "provider": "RUDN University",
+  "website": "https://international.rudn.ru/master/stypendy_masters/",
+  "university": "RUDN University (Peoples' Friendship University of Russia)",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Qisman: oylik maxsus stipendiya (o'qish kvota orqali bepul bo'lishi mumkin).",
+  "value": {
+   "value_text": "Partial: monthly stipend",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.rudn.ru/master/stypendy_masters/",
+    "quote": "21 scholarships of 25,000 RUB each",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "RUDN Brilliant Students Scholarship",
+  "name_uz": "RUDN Brilliant Students stipendiyasi",
+  "provider": "RUDN University",
+  "website": "https://international.rudn.ru/master/stypendy_masters/",
+  "university": "RUDN University (Peoples' Friendship University of Russia)",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "21 ta stipendiya, har biri 25 000 rubl (semestr davomida oyiga).",
+  "value": {
+   "value_text": "25,000 RUB per month (21 awards)",
+   "number_min": 25000,
+   "number_max": 25000,
+   "unit": "RUB/month",
+   "currency": "RUB",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.rudn.ru/master/stypendy_masters/",
+    "quote": "21 scholarships of 25,000 RUB each",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gw2ru.com/education/246624-how-a-foreigner-can-enroll-in-a-russian-university",
+    "quote": "a special stipend of 25,000 rubles (approx. $300), which is paid monthly during the semester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "RUDN Brilliant Students Scholarship",
+  "name_uz": "RUDN Brilliant Students stipendiyasi",
+  "provider": "RUDN University",
+  "website": "https://international.rudn.ru/master/stypendy_masters/",
+  "university": "RUDN University (Peoples' Friendship University of Russia)",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — RUDN Ochiq olimpiadasi yoki Open Doors g'olibi bo'lgan har qanday xorijiy talaba ishtirok etishi mumkin.",
+  "value": {
+   "value_text": "International winners of RUDN Open Olympiad / Open Doors",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://international.rudn.ru/master/stypendy_masters/",
+    "quote": "Eligible participants: international students who are winners of the RUDN Open Olympiad or the “OPEN DOORS” Olympiad",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "RUDN Brilliant Students Scholarship",
+  "name_uz": "RUDN Brilliant Students stipendiyasi",
+  "provider": "RUDN University",
+  "website": "https://international.rudn.ru/master/stypendy_masters/",
+  "university": "RUDN University (Peoples' Friendship University of Russia)",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura (va olimpiada g'oliblari bo'lgan boshqa xalqaro talabalar).",
+  "value": {
+   "value_text": "Master",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.rudn.ru/master/stypendy_masters/",
+    "quote": "RUDN BRILLIANT STUDENTS – for international students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "MISIS Academic Excellence Scholarships",
+  "name_uz": "MISIS a'lochilar stipendiyalari",
+  "provider": "NUST MISIS",
+  "website": "https://en.misis.ru/applicants/welcome/",
+  "university": "NUST MISIS (National University of Science and Technology MISIS)",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "NUST MISIS universiteti.",
+  "value": {
+   "value_text": "NUST MISIS",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.misis.ru/applicants/welcome/",
+    "quote": "The variety of scholarships awarded to students demonstrating academic excellence",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "MISIS Academic Excellence Scholarships",
+  "name_uz": "MISIS a'lochilar stipendiyalari",
+  "provider": "NUST MISIS",
+  "website": "https://en.misis.ru/applicants/welcome/",
+  "university": "NUST MISIS (National University of Science and Technology MISIS)",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Qisman: a'lo o'qigan talabalar uchun oylik stipendiyalar; kvota talabalari uchun stipendiya 2 110–14 770 rubl.",
+  "value": {
+   "value_text": "Partial: merit stipends",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.misis.ru/applicants/welcome/",
+    "quote": "Monthly stipends included (RUB 2 110 — 14 770)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "MISIS Academic Excellence Scholarships",
+  "name_uz": "MISIS a'lochilar stipendiyalari",
+  "provider": "NUST MISIS",
+  "website": "https://en.misis.ru/applicants/welcome/",
+  "university": "NUST MISIS (National University of Science and Technology MISIS)",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oyiga 40 000 rublgacha (akademik yutuqlar uchun); kvota stipendiyasi 2 110–14 770 rubl.",
+  "value": {
+   "value_text": "Up to 40,000 RUB/month",
+   "number_min": 2110,
+   "number_max": 40000,
+   "unit": "RUB/month",
+   "currency": "RUB",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.misis.ru/applicants/welcome/",
+    "quote": "Up to RUB 40,000 monthly The variety of scholarships awarded to students demonstrating academic excellence",
+    "language": "en"
+   },
+   {
+    "url": "https://en.misis.ru/applicants/scholarships/quota/",
+    "quote": "may qualify for an increased scholarship starting from RUB 11,000 per month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RU",
+  "name": "MISIS Academic Excellence Scholarships",
+  "name_uz": "MISIS a'lochilar stipendiyalari",
+  "provider": "NUST MISIS",
+  "website": "https://en.misis.ru/applicants/welcome/",
+  "university": "NUST MISIS (National University of Science and Technology MISIS)",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "MISIS'da o'qiyotgan bakalavr, magistr va aspirantlar.",
+  "value": {
+   "value_text": "Enrolled students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.misis.ru/applicants/welcome/",
+    "quote": "Up to RUB 40,000 monthly",
+    "language": "en"
+   }
+  ]
+ }
+]

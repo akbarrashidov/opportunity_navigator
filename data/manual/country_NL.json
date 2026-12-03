@@ -1,0 +1,548 @@
+[
+ {
+  "entity": "country",
+  "iso2": "NL",
+  "attribute": "student_work_hours",
+  "value_uz": "EI/EEA dan tashqari talabalar faqat ish beruvchi ish ruxsatnomasi (TWV) olganda ishlay oladi va tanlashi kerak: haftasiga 16 soatgacha YOKI iyun, iyul, avgust oylarida to'liq kun (ikkalasi birga emas). O'z-o'zini band qilgan (ZZP) holda cheklov yo'q, lekin KvK ro'yxatidan o'tish kerak.",
+  "value": {
+   "value_text": "Non-EU students: employer needs a TWV work permit; choose max 16 h/week OR full-time in June-August. Self-employment allowed without TWV.",
+   "number_min": 16,
+   "number_max": 16,
+   "unit": "hours/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education",
+    "quote": "If you want to work, then you must choose: up to 16 hours a week; or fulltime during the months of June, July and August.",
+    "language": "en"
+   },
+   {
+    "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/the-netherlands",
+    "quote": "Non-EU/EEA students need a work permit and are limited to 16 hours per week during term, or fulltime in the months June, July and August.",
+    "language": "en"
+   },
+   {
+    "url": "https://brochures.leidenuniv.nl/ul-master-brochure-2027-2028/financial-matters/",
+    "quote": "All other nationalities require a special work permit and can only work for a maximum of sixteen hours a week.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NL",
+  "attribute": "part_time_wage",
+  "value_uz": "Niderlandiyada qonuniy minimal ish haqi soatbay: 2026-yil 1-iyuldan 21 yosh va undan kattalar uchun soatiga 14,99 EUR (brutto); 20 yoshda 11,99 EUR, 19 yoshda 8,99 EUR, 18 yoshda 7,50 EUR. Talabalar ishiga ham shu minimal stavka qo'llaniladi.",
+  "value": {
+   "value_text": "Statutory hourly minimum wage from 1 July 2026: EUR 14.99 gross (21+); lower youth rates (18: EUR 7.50, 20: EUR 11.99).",
+   "number_min": 7.5,
+   "number_max": 14.99,
+   "unit": "EUR/hour",
+   "currency": "EUR",
+   "date": "2026-07-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.government.nl/topics/minimum-wage/minimum-wage-amounts",
+    "quote": "1 July 2026 View the minimum wage amounts (before tax) that apply as of 1 July 2026. Age Hourly minimum wage 21 years and older € 14.99 20 years € 11.99 19 years € 8.99 18 years € 7.50",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NL",
+  "attribute": "post_study_work_visa",
+  "value_uz": "O'qishni tugatgandan keyin 'orientation year' (zoekjaar) — yuqori ma'lumotli shaxslar uchun 1 yillik yashash ruxsatnomasi: Niderlandiyada akkreditatsiyalangan bakalavr/magistraturani tugatgandan keyin 3 yil ichida so'raladi, mehnat bozoriga erkin kirish beradi (TWV kerak emas), uzaytirilmaydi. Ariza narxi 254 EUR. Keyin 'highly skilled migrant' ruxsatnomasiga pasaytirilgan maosh mezoni (2026: oyiga 3 122 EUR brutto) bilan o'tish mumkin.",
+  "value": {
+   "value_text": "Orientation year for highly educated persons: 1-year permit, apply within 3 years after graduating, free labour market access, not extendable, fee EUR 254; then highly skilled migrant permit with reduced salary criterion (EUR 3,122 gross/month in 2026).",
+   "number_min": 12,
+   "number_max": 12,
+   "unit": "months",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ind.nl/en/residence-permits/work/residence-permit-for-orientation-year",
+    "quote": "The residence permit for the orientation year for highly educated persons is valid for 1 year.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinnl.org/after-your-studies/working-after-your-studies",
+    "quote": "This permit is valid for one year and allows you to find a job as a knowledge migrant in the Netherlands or to start your own business. The 'orientation year' residence permit gives you free access to the Dutch labour market.",
+    "language": "en"
+   },
+   {
+    "url": "https://ind.nl/en/required-amounts-income-requirements",
+    "quote": "Highly skilled migrants reduced salary criterion € 3,122.00 € 3,122.00 € 3,122.00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NL",
+  "attribute": "residence_path",
+  "value_uz": "Doimiy yashash: Niderlandiyada uzluksiz kamida 5 yil qonuniy yashash (uzoq muddatli EI rezidenti ruxsatnomasi), daromad va fuqarolik integratsiyasi (civic integration) talablari bajarilishi kerak. Talabalik ruxsatnomasidagi yillar faqat yarmi hisoblanadi; orientation year kabi vaqtinchalik maqsadli ruxsatnomalar hisoblanmaydi. Odatiy yo'l: o'qish → orientation year → highly skilled migrant/Blue Card → 5 yildan so'ng doimiy yashash. Ariza narxi 254 EUR.",
+  "value": {
+   "value_text": "Long-term EU resident / permanent: 5 consecutive years of legal residence, income + civic integration requirements; study years count for half, other temporary-purpose permits not at all.",
+   "number_min": 5,
+   "number_max": 5,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ind.nl/en/residence-permits/long-term-eu-residency/apply-for-a-residence-permit-for-long-term-eu-residents",
+    "quote": "Did you previously have a residence permit for study? Half of these years count. Did you previously have an other residence permit for a temporary purpose? These years do not count.",
+    "language": "en"
+   },
+   {
+    "url": "https://ind.nl/en/residence-permits/long-term-eu-residency/apply-for-a-residence-permit-for-long-term-eu-residents",
+    "quote": "You have lived in the Netherlands with a valid Dutch residence permit for at least 5 consecutive years.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NL",
+  "attribute": "rent_monthly",
+  "value_uz": "Talabalar xonasi odatda oyiga 450–1 000 EUR (shaharga bog'liq; Amsterdam eng qimmat). Nibud 2024 bo'yicha o'rtacha ijara oyiga 561 EUR. Groningenda (RUG) xona kommunal to'lovlar bilan oyiga 750–900 EUR (garov ~1 oylik ijara).",
+  "value": {
+   "value_text": "Student room EUR 450-1,000/month depending on city (average EUR 561, Nibud 2024); Groningen EUR 750-900 incl. utilities.",
+   "number_min": 450,
+   "number_max": 1000,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinnl.org/finances/daily-student-expenses-and-cost-of-living-in-the-netherlands",
+    "quote": "An average room in the Netherlands costs somewhere between € 450 and € 1000 a month.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinnl.org/finances/daily-student-expenses-and-cost-of-living-in-the-netherlands",
+    "quote": "Rent: € 561 Groceries: € 244",
+    "language": "en"
+   },
+   {
+    "url": "https://www.rug.nl/education/bachelor/international-students/financial-matters/living-expenses",
+    "quote": "Kamerhuur (incl. energie en bijkomende kosten als telefoonrekening, internet, excl. borg van ongeveer 1 maand huur) € 750 tot € 900 per maand",
+    "language": "nl"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NL",
+  "attribute": "food_monthly",
+  "value_uz": "Oziq-ovqat: o'rtacha oyiga 244 EUR (Nibud 2024, Study in NL); Groningen universiteti hisobi bo'yicha oyiga 150–250 EUR. Talabalar oshxonasida kechki ovqat ~12,50 EUR.",
+  "value": {
+   "value_text": "Groceries average EUR 244/month (Nibud 2024); RUG estimate EUR 150-250/month.",
+   "number_min": 150,
+   "number_max": 250,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinnl.org/finances/daily-student-expenses-and-cost-of-living-in-the-netherlands",
+    "quote": "Rent: € 561 Groceries: € 244",
+    "language": "en"
+   },
+   {
+    "url": "https://www.rug.nl/education/bachelor/international-students/financial-matters/living-expenses",
+    "quote": "Eten en drinken Maaltijden, drankjes enz. € 150 tot € 250 per maand",
+    "language": "nl"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NL",
+  "attribute": "transport_monthly",
+  "value_uz": "Transport: o'rtacha oyiga 55–67 EUR (Study in NL: 67 EUR; Groningen: ~55 EUR). Shahar ichida bitta chipta ~2 EUR. Ko'pchilik velosipedda yuradi (ikkinchi qo'l velosiped 80–110 EUR).",
+  "value": {
+   "value_text": "Transport average EUR 55-67/month; single city fare ~EUR 2; most students cycle.",
+   "number_min": 55,
+   "number_max": 67,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinnl.org/finances/daily-student-expenses-and-cost-of-living-in-the-netherlands",
+    "quote": "Study books and materials: € 41 Transportation: € 67",
+    "language": "en"
+   },
+   {
+    "url": "https://www.rug.nl/education/bachelor/international-students/financial-matters/living-expenses",
+    "quote": "gemiddeld € 55 per maand",
+    "language": "nl"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NL",
+  "attribute": "monthly_cost_total",
+  "value_uz": "IND talabidan moliyaviy kafolat: universitet/HBO talabasi uchun 2026-yilda oyiga 1 130,77 EUR (yiliga ~13 570 EUR). Study in NL bo'yicha talabalar odatda oyiga 1 000–1 500 EUR sarflaydi.",
+  "value": {
+   "value_text": "IND proof of funds for university/HBO students in 2026: EUR 1,130.77 per month; typical spending EUR 1,000-1,500/month.",
+   "number_min": 1000,
+   "number_max": 1130.77,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": "2026-01-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ind.nl/en/required-amounts-income-requirements",
+    "quote": "Study amounts 2026 These amounts are valid from 1 January 2026 up to and including 31 December 2026. Study type Monthly amount Higher professional education (hbo) or university € 1,130.77",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinnl.org/finances/daily-student-expenses-and-cost-of-living-in-the-netherlands",
+    "quote": "Students spend an average of € 1000 - € 1,500 a month.",
+    "language": "en"
+   },
+   {
+    "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/the-netherlands",
+    "quote": "In terms of living costs, students spend an average of €1 000 - €1 500 a month.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NL",
+  "attribute": "tuition_range",
+  "value_uz": "EI/EEA dan tashqari talabalar uchun (institutsional to'lov): bakalavr odatda yiliga 9 000–20 000 EUR, magistratura 12 000–30 000 EUR (tibbiyot va MBA qimmatroq). EI talabalari uchun qonuniy to'lov 2026/27: 2 694 EUR. Ayrim universitetlarda ariza to'lovi 75–100 EUR.",
+  "value": {
+   "value_text": "Non-EEA: bachelor EUR 9,000-20,000/yr, master EUR 12,000-30,000/yr; EU statutory fee EUR 2,694 (2026-27); application fees EUR 75-100 at some institutions.",
+   "number_min": 6000,
+   "number_max": 30000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinnl.org/finances/tuition-fees",
+    "quote": "For students with other nationalities the average tuition fee for bachelor’s programmes is between € 9,000 and € 20,000, and for a master’s programme between € 12,000 and € 30,000.",
+    "language": "en"
+   },
+   {
+    "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/the-netherlands",
+    "quote": "Non-EU/EEA students: €6 000 – €20 000 per year, depending on programme and institution",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NL",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'zbekiston fuqarolari MVV (uzoq muddatli kirish vizasi) va talabalik yashash ruxsatnomasiga muhtoj. Arizani talabaning o'zi emas, IND tan olgan homiy (sponsor) bo'lgan universitet beradi — MVV va ruxsatnoma birga so'raladi (TEV). Talablar: qabul/ro'yxatdan o'tganlik, akkreditatsiyalangan to'liq kunlik dastur, yetarli mablag' (2026: oyiga 1 130,77 EUR), legallashtirilgan va tarjima qilingan hujjatlar, kamida 6 oy amal qiladigan pasport. Narxi 254 EUR, IND qarori 60 kun ichida. O'zbekistonda MVV stikerini olish mumkin emas — odatda Niderlandiyaning Qozog'istondagi (Astana) elchixonasida olinadi. Kelgach, ayrim hollarda sil (TB) testi.",
+  "value": {
+   "value_text": "Uzbek citizens need MVV + student residence permit; only the sponsor institution applies; proof of funds EUR 1,130.77/month; fee EUR 254; decision within 60 days; MVV sticker not available in Uzbekistan — usually at Dutch embassy in Kazakhstan.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education",
+    "quote": "Only this educational institution can apply for a residence permit for you.",
+    "language": "en"
+   },
+   {
+    "url": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education",
+    "quote": "Your educational institution submits the application and applies for your MVV and student residence permit at the same time.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-uzbekistan",
+    "quote": "You cannot apply for an MVV visa sticker in Uzbekistan. Find out what you can do.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-uzbekistan",
+    "quote": "In most cases you can apply at the Dutch embassy in Kazakhstan.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NL",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Asosiy rad etish/bekor qilish sabablari: yetarli mablag' isbotlanmagani (IND daromad talabi), universitet IND homiysi emasligi yoki dastur akkreditatsiyalanmaganligi, to'liq kunlik dastur emasligi, hujjatlar legallashtirilmagan/tarjima qilinmagan bo'lishi, o'qishda yetarli o'zlashtirish bo'lmasa (yiliga kreditlarning 50% dan kam) ruxsatnoma bekor qilinishi mumkin, ruxsatsiz ishlash (TWV siz yoki 16 soatdan ortiq).",
+  "value": {
+   "value_text": "Common refusal/withdrawal grounds: insufficient funds, non-sponsor institution or non-accredited/part-time programme, unlegalised documents, insufficient study progress (<50% credits/year), working without TWV or over limit.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Insufficient proof of funds",
+    "Institution not an IND-recognised sponsor / programme not accredited",
+    "Not a full-time programme",
+    "Documents not legalised/translated",
+    "Insufficient study progress (<50% credits per year)",
+    "Working without TWV or above 16 h/week"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education",
+    "quote": "Your educational institution is a sponsor recognised by the IND . You will enrol on a full-time study programme. You meet the income requirements . Every year you make enough progress in your studies. This means that you obtain at least 50% of the credits for each study year.",
+    "language": "en"
+   },
+   {
+    "url": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education",
+    "quote": "Are you working more than is allowed or without a TWV? Then the Netherlands Labour Authority will report this to the IND and give your employer a fine.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NL",
+  "attribute": "language_requirements",
+  "value_uz": "Ingliz tilidagi dasturlar uchun odatda IELTS Academic 6.0+ (yoki TOEFL); ko'p magistratura dasturlari 6.5 talab qiladi. Golland tilidagi dasturlar uchun NT2 imtihoni. Ariza Studielink orqali.",
+  "value": {
+   "value_text": "English-taught programmes typically require IELTS 6.0+ or TOEFL; apply via Studielink.",
+   "number_min": 6.0,
+   "number_max": null,
+   "unit": "IELTS",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/the-netherlands",
+    "quote": "check entry requirements including diploma equivalence and language skills (typically IELTS 6.0+ or TOEFL) apply via Studielink , the official Dutch application system",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NL",
+  "attribute": "hidden_costs",
+  "value_uz": "Majburiy qo'shimcha xarajatlar: IND talabalik ruxsatnomasi arizasi 254 EUR; ayrim universitetlarda ariza/handling to'lovi 75–100 EUR; tibbiy sug'urta (faqat o'qish uchun — xalqaro sug'urta; ishlasangiz golland bazaviy sug'urtasi, ~133 EUR/oy); ijara garovi (~1 oylik); kitob va materiallar ~41–80 EUR/oy; diplom legalizatsiyasi va tarjimasi; ba'zan TB testi; MVV olish uchun Astanaga sayohat.",
+  "value": {
+   "value_text": "IND fee EUR 254; application fee EUR 75-100 at some institutions; health insurance (Dutch basic ~EUR 133/month if working); rent deposit ~1 month; books EUR 41-80/month; legalisation/translation.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "IND residence permit fee EUR 254",
+    "Application/handling fee EUR 75-100",
+    "Health insurance (Dutch basic ~EUR 133/month if working)",
+    "Rent deposit ~1 month",
+    "Books/materials EUR 41-80/month",
+    "Document legalisation & translation"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education",
+    "quote": "The application costs € 254,00. For all fees and exceptions, visit our web page Fees: application costs . The costs are paid through the educational institution.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinnl.org/finances/tuition-fees",
+    "quote": "These fees range from € 75 to € 100.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinnl.org/finances/daily-student-expenses-and-cost-of-living-in-the-netherlands",
+    "quote": "Basic Dutch health insurance (when working in NL): € 133",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NL",
+  "attribute": "healthcare_students",
+  "value_uz": "Niderlandiyada o'qiyotgan yoki ishlayotgan xalqaro talabalar qonunan tibbiy sug'urtaga ega bo'lishi shart. Faqat o'qish uchun kelgan EI dan tashqari talabalar xususiy/xalqaro talabalar sug'urtasini oladi; har qanday (yarim stavkali) ishga kirsangiz golland bazaviy sug'urtasi (zorgverzekering, ~133 EUR/oy, qisman 'zorgtoeslag' kompensatsiyasi mumkin) majburiy. Avval munitsipalitetda ro'yxatdan o'tish kerak.",
+  "value": {
+   "value_text": "Health insurance mandatory; study-only non-EU students use private/international insurance; Dutch basic insurance required when working (~EUR 133/month).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinnl.org/plan-your-stay/healthcare-insurance",
+    "quote": "International students who study or work in the Netherlands are legally required to have health insurance.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinnl.org/plan-your-stay/healthcare-insurance",
+    "quote": "You are required to have a Dutch public health insurance if you have a (part-time) job.",
+    "language": "en"
+   },
+   {
+    "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/the-netherlands",
+    "quote": "Non-EU/EEA students should take out Dutch or private insurance, depending on whether you are working while studying or are in the Netherlands for study purposes only.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NL",
+  "attribute": "graduate_job_market",
+  "value_uz": "Bitiruvchilar uchun: texnik (muhandislik, IT) va ta'lim yo'nalishlarida ishga joylashish imkoniyati yuqori; golland tilini bilish imkoniyatlarni sezilarli oshiradi. Orientation year mehnat bozoriga erkin kirish beradi; highly skilled migrant sifatida ishga olishda bitiruvchilar uchun pasaytirilgan maosh mezoni (2026: 3 122 EUR/oy brutto) amal qiladi. Startap ekotizimi kuchli.",
+  "value": {
+   "value_text": "Best prospects in technical degrees and education; Dutch language greatly helps; reduced HSM salary threshold for graduates (EUR 3,122 gross/month in 2026).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinnl.org/after-your-studies/working-after-your-studies",
+    "quote": "If you chose a technical degree or a degree in education, your chances at getting employed in the Netherlands increase. Learning Dutch will also greatly enhance your opportunities on the labour market in the country.",
+    "language": "en"
+   },
+   {
+    "url": "https://ind.nl/en/required-amounts-income-requirements",
+    "quote": "The residence permit for a highly skilled migrant is applied for within 3 years of the graduation date or date of the doctoral defence ceremony.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NL",
+  "attribute": "safety",
+  "value_uz": "Niderlandiya umuman xavfsiz mamlakat. Asosiy xavflar: Amsterdam markazi va Markaziy vokzal atrofida, Schiphol poyezdlarida cho'ntak o'g'riligi va sumka tortib olish; yirik shaharlarda (Amsterdam, Rotterdam, Gaaga) giyohvand moddalar bilan bog'liq uyushgan jinoyatchilik guruhlari o'rtasidagi zo'ravonlik (asosan shu muhitdagilarga xavf); terror tahdidi Yevropa darajasida. Velosiped o'g'riligi keng tarqalgan.",
+  "value": {
+   "value_text": "Generally safe; pickpocketing in central Amsterdam/Schiphol trains; organised drug-crime violence mostly affecting those involved; terrorism threat as elsewhere in Europe.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/netherlands/safety-and-security",
+    "quote": "Pickpocketing and bag-snatching are common, particularly in central Amsterdam and around Amsterdam Central Station.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/netherlands/safety-and-security",
+    "quote": "The risk mostly affects those involved in drug crime, but there is always the risk of being in the wrong place at the wrong time.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NL",
+  "attribute": "country_scholarships",
+  "value_uz": "Asosiy davlat stipendiyasi — NL Scholarship (sobiq Holland Scholarship): EEA dan tashqari talabalar uchun bakalavr yoki magistraturaning 1-yilida bir martalik 5 000 EUR; Niderlandiya Ta'lim vazirligi va universitetlar moliyalashtiradi (to'liq qoplamaydi). Bundan tashqari universitetlarning o'z stipendiyalari: Amsterdam Merit Scholarship (UvA), Leiden Excellence Scholarship, Utrecht Excellence Scholarship, TU Delft Excellence (Justus & Louise van Effen), Eindhoven Talent Scholarship, Erasmus Holland va boshqalar. Orange Knowledge Programme yakunlangan.",
+  "value": {
+   "value_text": "NL Scholarship: EUR 5,000 one-off in first year for non-EEA bachelor/master students (Ministry + universities); plus university excellence scholarships.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "NL Scholarship - EUR 5,000 (first year)",
+    "University excellence scholarships (UvA, Leiden, Utrecht, TU Delft, TU/e, Erasmus, etc.)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinnl.org/finances/nl-scholarship",
+    "quote": "The NL Scholarship is meant for international students from outside the European Economic Area (EEA) who want to do their bachelor’s or master’s in the Netherlands.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinnl.org/finances/nl-scholarship",
+    "quote": "The scholarship amounts to € 5,000. You will receive this in the first year of your studies.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "NL",
+  "attribute": "uzbek_community",
+  "value_uz": "Niderlandiyada o'zbek jamoasi kichik. Niderlandiyaning O'zbekistonda elchixonasi yo'q — O'zbekiston bo'yicha masalalarni Niderlandiyaning Astana (Qozog'iston) dagi elchixonasi olib boradi; MVV stikeri ham odatda shu yerda olinadi.",
+  "value": {
+   "value_text": "Small Uzbek community; no Dutch embassy in Uzbekistan — handled by the Embassy of the Netherlands in Astana, Kazakhstan.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.netherlandsworldwide.nl/countries/uzbekistan/about-us",
+    "quote": "Dutch embassies and consulates-general for Uzbekistan Embassy of the Netherlands in Astana, Kazakhstan",
+    "language": "en"
+   }
+  ]
+ }
+]

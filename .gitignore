@@ -1,0 +1,14 @@
+# secrets / local config
+.env
+*.bak
+# python
+__pycache__/
+*.pyc
+staticfiles/
+# frontend build
+frontend/node_modules/
+frontend/dist/
+# editor / OS
+.vscode/
+.idea/
+.DS_Store

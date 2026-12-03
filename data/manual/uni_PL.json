@@ -1,0 +1,3140 @@
+[
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "University of Warsaw",
+  "name_uz": "Varshava universiteti",
+  "website": "https://en.uw.edu.pl/",
+  "city": "Warsaw",
+  "attribute": "official_website",
+  "value_uz": "Qabul portali: https://irk.uw.edu.pl (IRK onlayn ro'yxat), ma'lumot: https://rekrutacja.uw.edu.pl/en/",
+  "value": {
+   "value_text": "https://irk.uw.edu.pl/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://welcome.uw.edu.pl/wp/before-you-arrive/admissions/",
+    "quote": "Students who wish to study for a full degree (full-time or part-time) may need to meet additional requirements, specified by the Admissions Office.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "University of Warsaw",
+  "name_uz": "Varshava universiteti",
+  "website": "https://en.uw.edu.pl/",
+  "city": "Warsaw",
+  "attribute": "tuition",
+  "value_uz": "Xorijliklar (EI dan tashqari) uchun ingliz tilidagi dasturlar 2026/27: yiliga taxminan 1 000–9 000 EUR (masalan, International Relations 4 300 EUR, International Economics 4 900 EUR, Business and Management 4 000 EUR; ayrim dasturlar 18 000 EUR gacha). Ariza to'lovi 85–100 PLN. O'zbekiston fuqarolari polyak tilidagi ta'lim uchun ham to'laydi (Karta Polaka yoki C1 sertifikati bo'lmasa).",
+  "value": {
+   "value_text": "English programmes for non-EU: ~EUR 1,000-9,000/year (e.g. International Relations EUR 4,300; International Economics EUR 4,900)",
+   "number_min": 1000,
+   "number_max": 9000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://rekrutacja.uw.edu.pl/files/pdf/tuition_fees_2026-2027_05.10.2026.pdf",
+    "quote": "INTERNATIONAL RELATIONS 4,300 EUR 4,300 EUR",
+    "language": "en"
+   },
+   {
+    "url": "https://rekrutacja.uw.edu.pl/files/pdf/tuition_fees_2026-2027_05.10.2026.pdf",
+    "quote": "INTERNATIONAL ECONOMICS 4,900 EUR",
+    "language": "en"
+   },
+   {
+    "url": "https://welcome.uw.edu.pl/wp/?p=232",
+    "quote": "Foreigners studying at the University of Warsaw pay for studies.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "University of Warsaw",
+  "name_uz": "Varshava universiteti",
+  "website": "https://en.uw.edu.pl/",
+  "city": "Warsaw",
+  "attribute": "dorm_cost",
+  "value_uz": "UW yotoqxonalari (7 ta, 2722 o'rin): oyiga 520–1100 PLN (taxminan 120–260 EUR), xona turiga qarab.",
+  "value": {
+   "value_text": "PLN 520-1,100 per month (EUR 120-260)",
+   "number_min": 520,
+   "number_max": 1100,
+   "unit": "PLN/month",
+   "currency": "PLN",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://welcome.uw.edu.pl/wp/before-you-arrive/accomodation/",
+    "quote": "Monthly rent varies from EUR 120 to 260 ( PLN 520 – 1100 ) per person, depending on the type of room and dormitory.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "University of Warsaw",
+  "name_uz": "Varshava universiteti",
+  "website": "https://en.uw.edu.pl/",
+  "city": "Warsaw",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida 30 dan ortiq bakalavr/magistratura dasturi (xalqaro munosabatlar, iqtisodiyot, biznes, data science, machine learning, fizika va b.), polyak tilida 100 dan ortiq; 25+ PhD dasturi; B2 bo'lmaganlar uchun Foundation Year.",
+  "value": {
+   "value_text": "30+ English-taught BA/MA programmes, 100+ in Polish, 25+ PhD programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "International Relations (EN)",
+    "International Economics (EN)",
+    "Business and Management (EN)",
+    "Data Science and Business Analytics (EN)",
+    "Machine Learning (EN)",
+    "Political Science (EN)",
+    "Foundation Year"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://welcome.uw.edu.pl/wp/before-you-arrive/educational-offer/",
+    "quote": "→ over 30 programmes in English → over 100 programmes in Polish",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "University of Warsaw",
+  "name_uz": "Varshava universiteti",
+  "website": "https://en.uw.edu.pl/",
+  "city": "Warsaw",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tilidagi dasturlar uchun kamida B2 darajadagi tan olingan sertifikat majburiy (sertifikatsiz ariza qabul qilinmaydi). 2025-yil 4-apreldagi qonunga ko'ra, EI/EFTA/OECD dan tashqari davlat (masalan, O'zbekiston) hujjati bilan kirganlar: NAWA direktorining hujjat bo'yicha xulosasi, o'qish tilida B2 sertifikati va (bakalavr uchun) kirish imtihonidan ijobiy natija taqdim etishi shart.",
+  "value": {
+   "value_text": "B2 English certificate mandatory; non-EU/EFTA/OECD documents: NAWA recognition statement, B2 certificate, entrance exam (1st cycle)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://welcome.uw.edu.pl/wp/before-you-arrive/admissions/",
+    "quote": "candidates are required to prove their English proficiency (the B2 level being the minimum) by submitting an English proficiency certificate recognised by the University.",
+    "language": "en"
+   },
+   {
+    "url": "https://rekrutacja.uw.edu.pl/en/additional-requirements-for-candidates-with-foreign-documents/",
+    "quote": "present a document issued abroad together with written information from the director of NAWA concerning this document; present a document certifying the knowledge of the language in which the studies are conducted at least at B2 level; present a positive result from the entrance exam",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "University of Warsaw",
+  "name_uz": "Varshava universiteti",
+  "website": "https://en.uw.edu.pl/",
+  "city": "Warsaw",
+  "attribute": "application_deadlines",
+  "value_uz": "2026/27 qabul: ro'yxat 2026-yil 9-iyundan, asosiy bosqich odatda 9-iyulgacha (ayrim dasturlarda 2-bosqich avgust–sentabr). Ayrim magistratura dasturlari mart–mayda. 2027/28 muddatlari hali e'lon qilinmagan, odatda iyun–iyulda.",
+  "value": {
+   "value_text": "2026/27: main phase 9 Jun - 9 Jul 2026; some 2nd phases Aug-Sep",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-09",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://irk.uw.edu.pl/en-gb/offer/PELNE2026/registration/",
+    "quote": "1 Accounting and Controlling from: 09.06.2026 00:00 to: 09.07.2026 23:59 from: 19.08.2026 00:00 to: 10.09.2026 23:59",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "University of Warsaw",
+  "name_uz": "Varshava universiteti",
+  "website": "https://en.uw.edu.pl/",
+  "city": "Warsaw",
+  "attribute": "university_scholarships",
+  "value_uz": "Rektor stipendiyasi (yuqori o'rtacha ball yoki yutuqlar uchun), 'Scholarships to Start' (olimpiada g'oliblari, sportchilar, doktorantlar uchun 12 oylik). Xorijliklar NAWA (Banach) stipendiyasi bilan o'qish to'lovidan ozod qilinishi mumkin.",
+  "value": {
+   "value_text": "Rector's Scholarship; Scholarships to Start; NAWA scholarship holders exempt from fees",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Rector's Scholarship",
+    "Scholarship to Start",
+    "NAWA scholarship fee exemption"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://welcome.uw.edu.pl/wp/before-you-arrive/scholarship-for-foreigners/scholarship-for-international-students-of-the-university-of-warsaw/",
+    "quote": "The Rector's Scholarship may be awarded to a student who has achieved a high-grade point average in the previous year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Jagiellonian University",
+  "name_uz": "Yagellon universiteti",
+  "website": "https://en.uj.edu.pl/",
+  "city": "Kraków",
+  "attribute": "official_website",
+  "value_uz": "Xorijliklar uchun qabul: https://welcome.uj.edu.pl/ (ariza IRK: https://irk.uj.edu.pl)",
+  "value": {
+   "value_text": "https://welcome.uj.edu.pl/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://rekrutacja.uj.edu.pl/admissions-in-english",
+    "quote": "Information in English for foreigners is available on the dedicated website: welcome.uj.edu.pl .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Jagiellonian University",
+  "name_uz": "Yagellon universiteti",
+  "website": "https://en.uj.edu.pl/",
+  "city": "Kraków",
+  "attribute": "tuition",
+  "value_uz": "Xorijliklar barcha bakalavr/magistratura dasturlari uchun to'laydi; narx har bir dastur uchun Rektor buyrug'ida (IRK sahifasida). Ingliz tilidagi gumanitar/ijtimoiy dasturlar odatda yiliga ~4 000–5 000 EUR. Tibbiyot (ingliz tilida) 2027/28 qabul uchun yiliga 18 000 EUR, stomatologiya 19 000 EUR (2026/27: 16 000 / 17 000 EUR). Ariza to'lovi 100 PLN.",
+  "value": {
+   "value_text": "Fees set per programme; Medicine (EN) EUR 18,000/yr, Dentistry EUR 19,000/yr for 2027/28 admission",
+   "number_min": 4000,
+   "number_max": 19000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://welcome.uj.edu.pl/en_US/admission/fees",
+    "quote": "Foreigners undertaking first-cycle, second-cycle, and long-cycle Master's studies are required to pay tuition fees . The amount of tuition is set separately for each programme in the Rector's ordinance.",
+    "language": "en"
+   },
+   {
+    "url": "https://medschool.uj.edu.pl/practical-info/tuition-fees/",
+    "quote": "Admission in 2027/28 Program Year Fee Medicine, Program in English one through six 18 000 Euro/year Dentistry, Program in English one through five 19 000 Euro/year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Jagiellonian University",
+  "name_uz": "Yagellon universiteti",
+  "website": "https://en.uj.edu.pl/",
+  "city": "Kraków",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: bakalavr — European Studies, Global and Development Studies, International Relations and Area Studies, Mathematics and Computer Science Advanced Track, Responsible Entrepreneurship & Management, Earth Sciences; magistratura — Business and Finance Management, Public Policy, International Relations, International Security and Development, Molecular Biotechnology, Drug Discovery, Korean Studies va b.; ingliz tilidagi Tibbiyot va Stomatologiya.",
+  "value": {
+   "value_text": "English-taught BA/MA programmes and Medicine/Dentistry in English",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "European Studies (EN)",
+    "Global and Development Studies (EN)",
+    "International Relations and Area Studies (EN)",
+    "Mathematics and Computer Science (EN)",
+    "Business and Finance Management (EN)",
+    "Molecular Biotechnology (EN)",
+    "Medicine (EN)",
+    "Dentistry (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://rekrutacja.uj.edu.pl/admissions-in-english",
+    "quote": "Studies conducted in English: first-cycle studies (Earth Sciences in a Changing World, East European Studies: Languages and Discourses, European Studies, Global and Development Studies, International Relations and Area Studies, Mathematics and Computer Science Advanced Track, Responsible Entrepreneurship & Management)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Jagiellonian University",
+  "name_uz": "Yagellon universiteti",
+  "website": "https://en.uj.edu.pl/",
+  "city": "Kraków",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: o'z mamlakatida oliy ta'limga kirish huquqini beruvchi o'rta ta'lim hujjati; baholar 0–100 shkalaga o'tkaziladi, ayrim dasturlarda suhbat yoki yozma imtihon. Magistratura: bakalavr diplomi tegishli sohada. EI/OECD/EFTA dan tashqari davlat hujjati (O'zbekiston) bilan kirganlar qo'shimcha hujjatlar (NAWA xulosasi, B2 til sertifikati, kirish imtihoni) taqdim etadi.",
+  "value": {
+   "value_text": "Secondary certificate valid for university in issuing country (grades converted 0-100, interview/exam); MA: bachelor diploma; extra docs for non-EU/OECD documents",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://rekrutacja.uj.edu.pl/admissions-in-english",
+    "quote": "Studies can be undertaken by people who hold a Polish Matura, an International Baccalaureate Diploma, a European Baccalaureate Diploma, a Polish Maturity Certificate or another secondary education document that entitles its holder to undertake first- or long-cycle studies in the country of issue.",
+    "language": "en"
+   },
+   {
+    "url": "https://welcome.uj.edu.pl/admission/admission2025",
+    "quote": "have completed secondary education abroad and hold a school-leaving certificate issued outside Poland, the European Union*, OECD* and EFTA* countries, Ukraine, China (only g aozhong ), and do not hold an IB diploma or EB certificate.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Jagiellonian University",
+  "name_uz": "Yagellon universiteti",
+  "website": "https://en.uj.edu.pl/",
+  "city": "Kraków",
+  "attribute": "application_deadlines",
+  "value_uz": "Ingliz tilidagi Tibbiyot/Stomatologiya 2027/28: ariza 2027-yil 1-martdan 5-maygacha (12:00 CEST), onlayn imtihon 5-iyun 2027. Boshqa dasturlar uchun 2027/28 jadvali 2027-yil boshida e'lon qilinadi (odatda iyun–iyul).",
+  "value": {
+   "value_text": "Medicine/Dentistry EN 2027/28: 1 Mar - 5 May 2027; other programmes schedule published early 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-05-05",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://medschool.uj.edu.pl/?p=921",
+    "quote": "Application submission start date for the academic year 2027/2028: March 1, 2027; 12 noon CET Application deadline: May 5, 2027; 12 noon CEST",
+    "language": "en"
+   },
+   {
+    "url": "https://rekrutacja.uj.edu.pl/admissions-in-english",
+    "quote": "Updated content regarding admissions for the 2027/2028 academic year will be published at the beginning of 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Warsaw University of Technology",
+  "name_uz": "Varshava texnologiya universiteti",
+  "website": "https://eng.pw.edu.pl/",
+  "city": "Warsaw",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar bo'limi: https://www.students.pw.edu.pl/How-to-Apply (ariza: irk.pw.edu.pl/en-gb)",
+  "value": {
+   "value_text": "https://www.students.pw.edu.pl/How-to-Apply",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://eng.pw.edu.pl/Admissions/Undergraduate-level",
+    "quote": "Application and admission process for all international students to Warsaw University of Technology is coordinated by the International Students Office (ISO) of Warsaw University of Technology",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Warsaw University of Technology",
+  "name_uz": "Varshava texnologiya universiteti",
+  "website": "https://eng.pw.edu.pl/",
+  "city": "Warsaw",
+  "attribute": "tuition",
+  "value_uz": "2026/27 xorijliklar uchun Rektor qarori (EUR, semestr stavkasi): ingliz tilida — Computer Science bakalavr 5 520, magistr 6 450; Electrical Engineering 4 500; Architecture 6 830–7 090; Data Science magistr 6 510; Photonics 8 000. Polyak tilida xorijliklar uchun ~3 650–6 000. Yillik to'lov taxminan ikki baravar (semestr x2), ya'ni ingliz dasturlari ~6 000–16 000 EUR/yil. Ariza to'lovi 85 PLN.",
+  "value": {
+   "value_text": "2026/27 rates for foreigners (EUR per semester): English programmes ~3,000-8,000 (CS BSc 5,520; MSc 6,450); Polish-taught 3,650-6,000",
+   "number_min": 3000,
+   "number_max": 8000,
+   "unit": "EUR/semester",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://eng.pw.edu.pl/index.php/content/download/6121/51090/file/131_2026_cudz_2026_ENG.pdf",
+    "quote": "Computer Science, first-cycle − 5520 3650 Computer Science, second-cycle − 6450 4320",
+    "language": "en"
+   },
+   {
+    "url": "https://eng.pw.edu.pl/index.php/content/download/6121/51090/file/131_2026_cudz_2026_ENG.pdf",
+    "quote": "on the tuition fees payable by foreigners admitted to degree programmes in the academic year 2026/2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Warsaw University of Technology",
+  "name_uz": "Varshava texnologiya universiteti",
+  "website": "https://eng.pw.edu.pl/",
+  "city": "Warsaw",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: attestat va baholar, pasport, 85 PLN to'lov; malakaga ega bo'lganlar — apostil/legalizatsiya, ingliz tili sertifikati (yoki ingliz tilida o'qiganlik), 1-semestr to'lovi. 2025-yil 4-apreldagi qonunga ko'ra EI/OECD/EFTA dan tashqari attestat egalari onlayn kirish suhbatidan o'tishi va NAWA tan olish xulosasini taqdim etishi shart (jarayon 60 kungacha). Magistratura: o'xshash sohada bakalavr diplomi, NAWA xulosasi, ingliz tili sertifikati.",
+  "value": {
+   "value_text": "BSc: school certificate + transcript, English proof, entrance interview + NAWA recognition (non-EU/OECD); MSc: related bachelor, NAWA statement, English proof",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.students.pw.edu.pl/How-to-Apply/Admission-to-B.Sc",
+    "quote": "participate in an entrance exam (an online interview), and 2. submit one of the following documents via the Online Application System:",
+    "language": "en"
+   },
+   {
+    "url": "https://www.students.pw.edu.pl/How-to-Apply/Admission-to-M.Sc",
+    "quote": "It is obligatory if your Bachelor's degree diploma was issued by a country which is not an EU, OECD, or EFTA member state, China, or Ukraine.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Warsaw University of Technology",
+  "name_uz": "Varshava texnologiya universiteti",
+  "website": "https://eng.pw.edu.pl/",
+  "city": "Warsaw",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura (fevral qabuli): IRK ro'yxati 2026-yil 2-noyabrdan, ariza muddati 7-dekabr 2026, hujjatlar 20-yanvar 2027, darslar 22-fevral 2027. Bakalavr (oktabr 2027): ro'yxat may 2027 boshida, ariza muddati iyul o'rtasi 2027, hujjatlar avgust o'rtasigacha.",
+  "value": {
+   "value_text": "MSc Feb 2027 intake: deadline 7 Dec 2026; BSc Oct 2027: mid-July 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-07",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.students.pw.edu.pl/How-to-Apply/Admission-to-M.Sc",
+    "quote": "FEBRUARY INTAKE Starting date for IRK registration: 2 November 2026 Deadline to create a new application : 7 December 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://www.students.pw.edu.pl/How-to-Apply/Admission-to-B.Sc",
+    "quote": "Deadline to create a new application : middle of July 2027 (to be updated)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "AGH University of Krakow",
+  "name_uz": "Krakov AGH universiteti",
+  "website": "https://www.agh.edu.pl/en/",
+  "city": "Kraków",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar bo'limi: https://www.international.agh.edu.pl/en/ (ariza: rekrutacja.cr.agh.edu.pl)",
+  "value": {
+   "value_text": "https://www.international.agh.edu.pl/en/studies/recruitment",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.international.agh.edu.pl/en/studies/recruitment/recruitment-rules-bachelor",
+    "quote": "Recruitment is carried out in recruitment cycles.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "AGH University of Krakow",
+  "name_uz": "Krakov AGH universiteti",
+  "website": "https://www.agh.edu.pl/en/",
+  "city": "Kraków",
+  "attribute": "tuition",
+  "value_uz": "2026/27 ingliz tilidagi kunduzgi ta'lim (semestriga): bakalavr — Computer Science 3 000 EUR, Computer Science for Embedded Systems 2 500, Mechanical Engineering 1 725, Space Engineering 1 250; magistratura — 1 650–3 500 EUR (International Management 3 500, Automatic Control and Robotics 2 700). Yiliga taxminan 2 500–7 000 EUR.",
+  "value": {
+   "value_text": "2026/27 English programmes: EUR 1,250-3,500 per semester (CS BSc EUR 3,000/sem)",
+   "number_min": 2500,
+   "number_max": 7000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.international.agh.edu.pl/en/studies/fees",
+    "quote": "Computer Science EUR 3000/semester not available Electrical Engineering not available EUR 2400/semester",
+    "language": "en"
+   },
+   {
+    "url": "https://www.international.agh.edu.pl/en/studies/fees",
+    "quote": "Semestral tuition fees for full-time studies in the academic year 2026/2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "AGH University of Krakow",
+  "name_uz": "Krakov AGH universiteti",
+  "website": "https://www.agh.edu.pl/en/",
+  "city": "Kraków",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilidagi bakalavr: Computer Science, Computer Science for Embedded Systems, Mechanical Engineering, Mechatronic Engineering, Space Engineering, Geology of Natural Resources, Computer Physics, Electronics and Telecommunications; magistratura: Automatic Control and Robotics, Electrical Engineering, Mining Engineering, Materials Science, Oil and Gas Engineering, International Management, Space Technologies va b.",
+  "value": {
+   "value_text": "English-taught engineering BSc/MSc",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Computer Science (EN)",
+    "Mechatronic Engineering (EN)",
+    "Space Engineering (EN)",
+    "Automatic Control and Robotics MSc (EN)",
+    "Oil and Gas Engineering MSc (EN)",
+    "International Management MSc (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.international.agh.edu.pl/en/studies/fees",
+    "quote": "Faculty of Mechanical Engineering and Robotics Mechanical Engineering EUR 1725/semester not available Mechatronic Engineering EUR 1800/semester EUR 2100/semester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "AGH University of Krakow",
+  "name_uz": "Krakov AGH universiteti",
+  "website": "https://www.agh.edu.pl/en/",
+  "city": "Kraków",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: xorijiy attestat egalari (O'zbekiston) AGH matematika imtihonini topshirishi shart (kamida 30% ball); EI fuqarosi bo'lmaganlar til sertifikatini taqdim etadi; qabul reyting balli asosida (masalan, 2026/27 Computer Science 1-bosqich chegarasi 685). Magistratura: tegishli bakalavr diplomi va til hujjati.",
+  "value": {
+   "value_text": "BSc: mandatory AGH math exam (min 30%) for non-EU/OECD certificates; language document for non-EU citizens; ranking by admission rate",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.international.agh.edu.pl/en/studies/recruitment/recruitment-rules-bachelor",
+    "quote": "Option 3. You have to take the AGH math exam if: Option 1 and Option 2 do not apply to you. The result of the math exam is included in the admission rate. To pass the exam, you must get a minimum score of 30%.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.international.agh.edu.pl/en/studies/recruitment/recruitment-rules-bachelor",
+    "quote": "I do not have a citizenship of a European Union country, Iceland, Liechtenstein, Norway, Switzerland and United Kingdom You must provide the language document.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "AGH University of Krakow",
+  "name_uz": "Krakov AGH universiteti",
+  "website": "https://www.agh.edu.pl/en/",
+  "city": "Kraków",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/28 bakalavr qabul 2027-yil iyunda boshlanadi (kalendar may 2027 da e'lon qilinadi). Magistratura: qishki qabul (yanvar–fevral) kalendari dekabr 2026 da, 2027/28 kalendari may 2027 da e'lon qilinadi.",
+  "value": {
+   "value_text": "BSc 2027/28 recruitment starts June 2027; MSc winter recruitment Jan-Feb 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.international.agh.edu.pl/en/studies/recruitment/deadlines-bachelor-studies",
+    "quote": "Recruitment for the academic year 2027/2028 will start in June 2027. The Admission calendar will be published around May 2027.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.international.agh.edu.pl/en/studies/recruitment/deadlines-master-studies",
+    "quote": "winter recruitment (January - February) for full-time studies",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Adam Mickiewicz University, Poznań",
+  "name_uz": "Poznan Adam Mitskevich universiteti",
+  "website": "https://amu.edu.pl/en",
+  "city": "Poznań",
+  "attribute": "official_website",
+  "value_uz": "Onlayn qabul tizimi: https://rekrutacja.amu.edu.pl/en/studies-programmes",
+  "value": {
+   "value_text": "https://rekrutacja.amu.edu.pl/en/studies-programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://amu.edu.pl/en/main-page/apply-now",
+    "quote": "Online Admissions System 2026/2027 Adam Mickiewicz University, Poznań",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Adam Mickiewicz University, Poznań",
+  "name_uz": "Poznan Adam Mitskevich universiteti",
+  "website": "https://amu.edu.pl/en",
+  "city": "Poznań",
+  "attribute": "tuition",
+  "value_uz": "Ingliz tilidagi dasturlar narxi nisbatan past: masalan, International Relations (bakalavr) semestriga 4 000 PLN (yiliga 8 000 PLN), Biotechnology (magistratura) semestriga 3 000 PLN (yiliga 6 000 PLN). Ariza to'lovi 85 PLN.",
+  "value": {
+   "value_text": "e.g. International Relations BA PLN 4,000/semester; Biotechnology MA PLN 3,000/semester (≈ PLN 6,000-8,000/year)",
+   "number_min": 6000,
+   "number_max": 8000,
+   "unit": "PLN/year",
+   "currency": "PLN",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://rekrutacja.amu.edu.pl/en/studies-cataloge/international-relations,387",
+    "quote": "Tuition fee: the semester tuition fee for the first year of studies is: PLN 4 000 (the fee can be paid in 4 installments of PLN 1 000 each).",
+    "language": "en"
+   },
+   {
+    "url": "https://rekrutacja.amu.edu.pl/en/studies-cataloge/biotechnology,483",
+    "quote": "Tuition fee: the semester tuition fee for the first year of studies is: PLN 3 000 (the fee can be paid in 4 installments of PLN 750 each).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Adam Mickiewicz University, Poznań",
+  "name_uz": "Poznan Adam Mitskevich universiteti",
+  "website": "https://amu.edu.pl/en",
+  "city": "Poznań",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: International Relations (bakalavr va magistr), Global Communication, European Legal Studies, Liberal Arts and Sciences, Chemistry, English Linguistics; magistratura — Biotechnology, European and International Law, Physics, Public Governance, Research in Cognitive Science, Geohazards and Climate Change, Digital Entrepreneurship va b.",
+  "value": {
+   "value_text": "English-taught programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "International Relations (EN)",
+    "Global Communication (EN)",
+    "European Legal Studies (EN)",
+    "Biotechnology MA (EN)",
+    "European and International Law MA (EN)",
+    "Research in Cognitive Science MA (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://amu.edu.pl/en/main-page/apply-now",
+    "quote": "International Relations first-cycle studies full-time studies International Relations second-cycle studies full-time studies International Relations",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Adam Mickiewicz University, Poznań",
+  "name_uz": "Poznan Adam Mitskevich universiteti",
+  "website": "https://amu.edu.pl/en",
+  "city": "Poznań",
+  "attribute": "admission_requirements",
+  "value_uz": "Barcha ingliz tilidagi dastur nomzodlari B2 darajadagi ingliz tili hujjatini taqdim etadi (EI fuqarosi bo'lmaganlar — vazirlik ro'yxatidagi sertifikat). EI/EFTA/OECD dan tashqari ta'lim hujjati (O'zbekiston) egalari qo'shimcha kirish imtihonidan (o'tdi/o'tmadi) o'tishi shart. Hujjatlar: attestat skani, foto, B2 sertifikati.",
+  "value": {
+   "value_text": "B2 English document for all; entrance exam for holders of non-EU/EFTA/OECD credentials",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://rekrutacja.amu.edu.pl/en/studies-cataloge/international-relations,387",
+    "quote": "All applicants applying for admission to this program are required to attach a document confirming their knowledge of the English language at the B2 level.",
+    "language": "en"
+   },
+   {
+    "url": "https://rekrutacja.amu.edu.pl/en/studies-cataloge/international-relations,387",
+    "quote": "are additionally required to take the entrance examination . The purpose of the examination is to assess whether the applicant has the knowledge necessary to undertake studies in the given field",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Adam Mickiewicz University, Poznań",
+  "name_uz": "Poznan Adam Mitskevich universiteti",
+  "website": "https://amu.edu.pl/en",
+  "city": "Poznań",
+  "attribute": "application_deadlines",
+  "value_uz": "2026/27 (International Relations bakalavr): ro'yxat 2026-yil 1-iyundan 9-iyulgacha, xorijliklar kirish imtihoni 14–16-iyul, natijalar 20-iyul. Ayrim magistratura dasturlarida ro'yxat 21-iyul yoki 8-sentabrgacha. 2027/28 jadvali odatda iyun boshida ochiladi.",
+  "value": {
+   "value_text": "2026/27: 1 Jun - 9 Jul 2026 (IR BA); some MA until 21 Jul / 8 Sep",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-09",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://rekrutacja.amu.edu.pl/en/studies-cataloge/international-relations,387",
+    "quote": "Enrollment start date: 2026-06-01 Enrollment end date: 2026-07-09",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "University of Wrocław",
+  "name_uz": "Vrotslav universiteti",
+  "website": "https://uwr.edu.pl/en/",
+  "city": "Wrocław",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://study.uwr.edu.pl/ (ariza IRC tizimi orqali)",
+  "value": {
+   "value_text": "https://study.uwr.edu.pl/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.uwr.edu.pl/page/6/deadlines",
+    "quote": "The IRC system opens and you can submit an application for your chosen programme.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "University of Wrocław",
+  "name_uz": "Vrotslav universiteti",
+  "website": "https://uwr.edu.pl/en/",
+  "city": "Wrocław",
+  "attribute": "tuition",
+  "value_uz": "2026/27 ingliz tilidagi dasturlar (EI dan tashqari nomzodlar), masalan Master in Medical Biotechnology: 1-yil 4 200 EUR, 2-yil 4 000 EUR (jami 8 200 EUR). Boshqa ingliz dasturlari odatda yiliga ~2 000–4 500 EUR. 2027/28 narxlari 2027-yil 5-yanvargacha yangilanadi.",
+  "value": {
+   "value_text": "e.g. Medical Biotechnology MSc non-EU: EUR 4,200 (1st year), EUR 4,000 (2nd year)",
+   "number_min": 2000,
+   "number_max": 4500,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.uwr.edu.pl/page/13/fees",
+    "quote": "Master in Medical Biotechnology EU Candidates Non-EU Candidates 3000 € (for 1st year) 3000 € 2nd year *6000 € total 4200 € (for 1st year) 4000 € 2nd year *8200 € total",
+    "language": "en"
+   },
+   {
+    "url": "https://study.uwr.edu.pl/page/13/fees",
+    "quote": "Tuition fees for the 2027/2028 academic year will be updated before the start of the admission process on 5 January 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "University of Wrocław",
+  "name_uz": "Vrotslav universiteti",
+  "website": "https://uwr.edu.pl/en/",
+  "city": "Wrocław",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxonalar (internet, kommunal xizmatlar kiradi): ikki kishilik xona oyiga 780–870 PLN, bir kishilik 1 170–1 500 PLN.",
+  "value": {
+   "value_text": "Double room PLN 780-870/month; single PLN 1,170-1,500/month",
+   "number_min": 780,
+   "number_max": 1500,
+   "unit": "PLN/month",
+   "currency": "PLN",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.uwr.edu.pl/page/16/accommodation",
+    "quote": "Price: One-month, double room: 780 PLN One-month, double room (more square metre space): 810 PLN One-month, single room*: 1170 PLN",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "University of Wrocław",
+  "name_uz": "Vrotslav universiteti",
+  "website": "https://uwr.edu.pl/en/",
+  "city": "Wrocław",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: legallashtirilgan bakalavr diplomi va baholar, kerak bo'lsa NAWA tan olish xulosasi, B2 darajadagi ingliz tili sertifikati, pasport nusxasi, foto; ayrim dasturlarda kirish imtihoni, CV va motivatsion xat. Bakalavr: legallashtirilgan/apostilli attestat, NAWA xulosasi (talab qilinsa), B2 sertifikati; diplom turiga qarab kirish imtihoni.",
+  "value": {
+   "value_text": "Legalised diploma/certificate + transcript, NAWA recognition if required, B2 English, passport; entrance exam for some",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.uwr.edu.pl/page/5/requirements",
+    "quote": "Your language English language certificate confirming B2-level proficiency.",
+    "language": "en"
+   },
+   {
+    "url": "https://study.uwr.edu.pl/page/5/requirements",
+    "quote": "Some applicants are required to take an entrance exam as part of the admission process, depending on the type of diploma they hold and the course they apply to.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "University of Wrocław",
+  "name_uz": "Vrotslav universiteti",
+  "website": "https://uwr.edu.pl/en/",
+  "city": "Wrocław",
+  "attribute": "application_deadlines",
+  "value_uz": "Oktabr 2027 qabuli: IRC tizimi 2027-yil 5-yanvarda ochiladi; ariza yaratish va ro'yxat to'lovi uchun oxirgi kun 2027-yil 31-avgust (ayrim dasturlarda ertaroq); o'qish to'lovi 1-oktabrgacha.",
+  "value": {
+   "value_text": "Oct 2027 intake: opens 5 Jan 2027; last day to apply 31 Aug 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-08-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.uwr.edu.pl/page/6/deadlines",
+    "quote": "Applicable for October 2027 intake 5.01.2027",
+    "language": "en"
+   },
+   {
+    "url": "https://study.uwr.edu.pl/page/6/deadlines",
+    "quote": "This is the last day to create a new application and pay the registration fee.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Wrocław University of Science and Technology",
+  "name_uz": "Vrotslav fan va texnologiya universiteti (Wrocław Tech)",
+  "website": "https://pwr.edu.pl/en/",
+  "city": "Wrocław",
+  "attribute": "official_website",
+  "value_uz": "Xorijliklar qabuli: https://rekrutacja.pwr.edu.pl/en/for-foreigners/ (ariza: irk.usos.pwr.edu.pl)",
+  "value": {
+   "value_text": "https://rekrutacja.pwr.edu.pl/en/for-foreigners/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://rekrutacja.pwr.edu.pl/en/for-foreigners/fee-paying-basis-of-studies-and-scholarship-holders/admission/bachelor-studies/",
+    "quote": "Use the tabs below to find out more about the admission for first-degree studies.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Wrocław University of Science and Technology",
+  "name_uz": "Vrotslav fan va texnologiya universiteti (Wrocław Tech)",
+  "website": "https://pwr.edu.pl/en/",
+  "city": "Wrocław",
+  "attribute": "tuition",
+  "value_uz": "2026/27 xorijliklar uchun semestr to'lovi (PLN): bakalavr ingliz tilida — Applied Computer Science 8 900, Management 8 600, Mechanical Engineering 9 300; magistratura — Architecture 10 600, Electronics 14 700, Applied Mathematics 9 200, Civil Engineering 21 200. Yiliga taxminan 17 000–42 000 PLN (~4 000–10 000 EUR). Ariza to'lovi 85–100 PLN.",
+  "value": {
+   "value_text": "2026/27 semester fees PLN 8,600-21,200 (e.g. Applied Computer Science BSc PLN 8,900/semester)",
+   "number_min": 17200,
+   "number_max": 42400,
+   "unit": "PLN/year",
+   "currency": "PLN",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://rekrutacja.pwr.edu.pl/en/for-foreigners/fee-paying-basis-of-studies-and-scholarship-holders/admission/bachelor-studies/",
+    "quote": "Applied Computer Science English 8 900 PLN FACULTY OF MANAGEMENT Management English 8 600 PLN FACULTY OF MECHANICAL ENGINEERING Mechanical Engineering English 9 300 PLN",
+    "language": "en"
+   },
+   {
+    "url": "https://rekrutacja.pwr.edu.pl/en/for-foreigners/fee-paying-basis-of-studies-and-scholarship-holders/admission/master-studies/",
+    "quote": "Tuition fees for Foreign Students in the academic year 2026/2027 for full-time Master's studies",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Wrocław University of Science and Technology",
+  "name_uz": "Vrotslav fan va texnologiya universiteti (Wrocław Tech)",
+  "website": "https://pwr.edu.pl/en/",
+  "city": "Wrocław",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz yoki polyak tilida kamida B2 sertifikat (vazirlikning 2025-yil 30-iyuldagi ro'yxati bo'yicha). Bakalavr: majburiy onlayn matematika kirish imtihoni; EI/OECD/EFTA dan tashqari attestat uchun NAWA direktorining tan olish xulosasi (2025-yil 4-apreldagi qonun). Magistratura: bakalavr diplomi, NAWA ma'lumotnomasi, B2.",
+  "value": {
+   "value_text": "B2 certificate; mandatory online math entrance exam (BSc); NAWA recognition statement for non-EU/OECD documents",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://rekrutacja.pwr.edu.pl/en/for-foreigners/fee-paying-basis-of-studies-and-scholarship-holders/admission/bachelor-studies/",
+    "quote": "Candidates applying for programs conducted in Polish or English are required to provide a certificate confirming language proficiency at a level no lower than B2",
+    "language": "en"
+   },
+   {
+    "url": "https://rekrutacja.pwr.edu.pl/en/for-foreigners/fee-paying-basis-of-studies-and-scholarship-holders/admission/bachelor-studies/",
+    "quote": "mandatory online entrance exam in mathematics with elements",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Wrocław University of Science and Technology",
+  "name_uz": "Vrotslav fan va texnologiya universiteti (Wrocław Tech)",
+  "website": "https://pwr.edu.pl/en/",
+  "city": "Wrocław",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura fevral 2027 qabuli: 1-bosqich ro'yxat 2026-yil 15-oktabr – 13-noyabr (yopilgan); 2-bosqich 2027-yil 11-yanvar – 5-fevral (faqat Polshada qonuniy yashayotganlar uchun). Oktabr qabuli (2026 namunasida): bakalavr ro'yxati 1–20-iyun, magistratura 1-iyun – 21-iyul. 2027 oktabr qabuli ham shu oylarda kutiladi.",
+  "value": {
+   "value_text": "MSc Feb 2027: round 1 closed 13 Nov 2026; round 2 (in-Poland only) 5 Feb 2027; Oct intake BSc ~20 June, MSc ~21 July",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://rekrutacja.pwr.edu.pl/en/for-foreigners/fee-paying-basis-of-studies-and-scholarship-holders/admission/master-studies/",
+    "quote": "15 th October 2026 the beginning of online registration in the IRK system [1] 13 th November 2026 the deadline [2] for: signing up in the IRK system",
+    "language": "en"
+   },
+   {
+    "url": "https://rekrutacja.pwr.edu.pl/en/for-foreigners/fee-paying-basis-of-studies-and-scholarship-holders/admission/bachelor-studies/",
+    "quote": "20 th June 2026 the deadline [2] for: signing up in the IRK system and paying the application fee",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Medical University of Warsaw",
+  "name_uz": "Varshava tibbiyot universiteti",
+  "website": "https://www.wum.edu.pl/en",
+  "city": "Warsaw",
+  "attribute": "official_website",
+  "value_uz": "Ingliz bo'limi (English Division) qabuli: https://ed.wum.edu.pl/recruitment",
+  "value": {
+   "value_text": "https://ed.wum.edu.pl/recruitment",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ed.wum.edu.pl/recruitment",
+    "quote": "Medicine Candidates: Supplementary recruitment for the 2026/2027 academic year is CLOSED.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Medical University of Warsaw",
+  "name_uz": "Varshava tibbiyot universiteti",
+  "website": "https://www.wum.edu.pl/en",
+  "city": "Warsaw",
+  "attribute": "tuition",
+  "value_uz": "2026/27 dan boshlaganlar uchun ingliz tilidagi ta'lim: Tibbiyot (6 yil) yiliga 18 800 EUR (jami 112 800 EUR), Stomatologiya (5 yil) yiliga 20 900 EUR (jami 104 500 EUR). Joyni tasdiqlash to'lovi 1 000 EUR (o'qish to'loviga kiradi), ariza to'lovi 20–24 EUR.",
+  "value": {
+   "value_text": "Medicine EN EUR 18,800/year; Dentistry EN EUR 20,900/year (2026/27)",
+   "number_min": 18800,
+   "number_max": 20900,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ed.wum.edu.pl/sites/ed.wum.edu.pl/files/2026-03/order_58_2026_of_the_muw_rector_tuition_fee.pdf",
+    "quote": "Medicine Long-cycle Master's programme 112 800 I-VI 18 800",
+    "language": "en"
+   },
+   {
+    "url": "https://ed.wum.edu.pl/admission-fees",
+    "quote": "The confirmation fee is 1000 EUR. It is part of the tuition fee but is non-refundable* .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Medical University of Warsaw",
+  "name_uz": "Varshava tibbiyot universiteti",
+  "website": "https://www.wum.edu.pl/en",
+  "city": "Warsaw",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: 6 yillik Tibbiyot (MD) va 5 yillik Stomatologiya (Medicine and Dentistry).",
+  "value": {
+   "value_text": "Medicine (6-year MD, EN); Dentistry (5-year, EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Medicine (EN)",
+    "Dentistry (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ed.wum.edu.pl/sites/ed.wum.edu.pl/files/2026-03/order_58_2026_of_the_muw_rector_tuition_fee.pdf",
+    "quote": "Medicine and dentistry Long-cycle Master's programme 104 500 I - V 20 900",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Medical University of Warsaw",
+  "name_uz": "Varshava tibbiyot universiteti",
+  "website": "https://www.wum.edu.pl/en",
+  "city": "Warsaw",
+  "attribute": "admission_requirements",
+  "value_uz": "Oliy ta'limga kirish huquqini beruvchi attestat; biologiya va kimyo (kengaytirilgan daraja) hamda fizika yoki matematikadan ijobiy baho shart (bo'lmasa, qo'shimcha imtihon, kamida 30%). Reyting: attestat baholari + kompetensiya testi (biologiya 30, kimyo 30, mantiq 20 savol, 100 ball, onlayn). 2025-yil 4-apreldagi qonundan keyin ko'pchilik nomzodlar testdan ozod qilinmaydi.",
+  "value": {
+   "value_text": "School certificate with Biology, Chemistry, Physics/Maths; online competency test (100 pts); ranking",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ed.wum.edu.pl/admissions-criteria",
+    "quote": "A) Biology – a passing grade , the subject level must be equivalent to the extended level of the written baccalaureate examination. B) Chemistry – a passing grade",
+    "language": "en"
+   },
+   {
+    "url": "https://ed.wum.edu.pl/competency-test",
+    "quote": "The competency test is divided into three sections. The maximum score is 100 points:",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Medical University of Warsaw",
+  "name_uz": "Varshava tibbiyot universiteti",
+  "website": "https://www.wum.edu.pl/en",
+  "city": "Warsaw",
+  "attribute": "application_deadlines",
+  "value_uz": "2026/27 qabul: onlayn ro'yxat uchun oxirgi kun 2026-yil 30-iyun, oxirgi kompetensiya testi 1-iyul. 2027/28 uchun muddatlar shu oylarda bo'lishi kutiladi (yo'riqnomalar mart oyida e'lon qilinadi).",
+  "value": {
+   "value_text": "2026/27: register by 30 June 2026; last competency test 1 July 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-06-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ed.wum.edu.pl/en/admissions-steps",
+    "quote": "The last day to register online is June 30, 2026. The last qualification for the competency test ends on July 01, 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "SGH Warsaw School of Economics",
+  "name_uz": "Varshava iqtisodiyot maktabi (SGH)",
+  "website": "https://www.sgh.waw.pl/en",
+  "city": "Warsaw",
+  "attribute": "official_website",
+  "value_uz": "Xorijliklar qabuli (bakalavr): https://www.sgh.waw.pl/en/educational-offer/first-cycle-studies/admissions-to-undergraduate-studies-in-english-for-international-applicants",
+  "value": {
+   "value_text": "https://www.sgh.waw.pl/en/educational-offer/admission-to-graduate-studies-in-english-for-international-applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sgh.waw.pl/en/educational-offer/admission-to-graduate-studies-in-english-for-international-applicants",
+    "quote": "How to demonstrate your English proficiency See the list of accepted certificates and qualifications",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "SGH Warsaw School of Economics",
+  "name_uz": "Varshava iqtisodiyot maktabi (SGH)",
+  "website": "https://www.sgh.waw.pl/en",
+  "city": "Warsaw",
+  "attribute": "tuition",
+  "value_uz": "2026/27 xalqaro talabalar: ingliz tilidagi kunduzgi bakalavr semestriga 2 500 EUR (yiliga 5 000 EUR); magistratura semestriga 2 400 EUR (Finance and Accounting 3 100 EUR) — yiliga 4 800–6 200 EUR. Polyak tilidagi kunduzgi ta'lim xorijliklar uchun semestriga 2 350 EUR. 2027/28 jadvali qabul boshlanishiga yaqin e'lon qilinadi.",
+  "value": {
+   "value_text": "BA in English EUR 2,500/semester; MA EUR 2,400-3,100/semester (EUR 4,800-6,200/year)",
+   "number_min": 4800,
+   "number_max": 6200,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sgh.waw.pl/en/table-fees-undergraduate-studies",
+    "quote": "full-time studies in English EUR 2,500 (one-time fee per semester) or EUR 2,550 (five instalments per semester, one instalment is EUR 510).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sgh.waw.pl/en/table-fees-graduate-studies",
+    "quote": "full time studies in English – remaining programmes EUR 2,400 (one-time fee per semester)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "SGH Warsaw School of Economics",
+  "name_uz": "Varshava iqtisodiyot maktabi (SGH)",
+  "website": "https://www.sgh.waw.pl/en",
+  "city": "Warsaw",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: barcha xorijlik nomzodlar onlayn kirish imtihonini topshiradi (mantiq, iqtisodiyot asoslari, oddiy matematik hisob-kitob; test o'qish tilida). Ingliz tili bilimini tasdiqlovchi sertifikat, legallashtirilgan hujjatlar va oliy ta'limga kirish huquqi (NAWA) talab qilinadi.",
+  "value": {
+   "value_text": "All international BA candidates take an online entrance exam (logic, economics, maths); English proof; legalised documents",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sgh.waw.pl/en/entrance-exam-international-applicants-undergraduate-studies-english",
+    "quote": "All international candidates are required to take the entrance examination",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "SGH Warsaw School of Economics",
+  "name_uz": "Varshava iqtisodiyot maktabi (SGH)",
+  "website": "https://www.sgh.waw.pl/en",
+  "city": "Warsaw",
+  "attribute": "application_deadlines",
+  "value_uz": "2026/27: bakalavr ISR ro'yxati 23-iyun – 23-iyul 2026 (15:00); magistratura 9-iyun – 23-iyul 2026. 2027/28 jadvali qabul boshlanishiga yaqin e'lon qilinadi (odatda iyun–iyul).",
+  "value": {
+   "value_text": "2026/27: BA and MA registration until 23 July 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-23",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sgh.waw.pl/en/admissions-schedule-undergraduate-studies-international-applicants",
+    "quote": "Registration of candidates in the ISR1: from 23 June (from 1:00 p.m.) to 23 July 2026 (until 3:00 p.m.)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sgh.waw.pl/en/admissions-schedule-graduate-studies-international-applicants",
+    "quote": "Registration of candidates in the ISR1: from 9 June (from 1:00 p.m.) to 23 July 2026 (until 3:00 p.m.)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Gdańsk University of Technology",
+  "name_uz": "Gdansk texnologiya universiteti",
+  "website": "https://pg.edu.pl/en",
+  "city": "Gdańsk",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar uchun qabul sahifasi: https://pg.edu.pl/en/admission (savollar: study@pg.edu.pl).",
+  "value": {
+   "value_text": "https://pg.edu.pl/en/admission",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://pg.edu.pl/en/admission/master-studies/dates-and-deadlines",
+    "quote": "Contact tel: +48583472384 e-mail: study@pg.edu.pl",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Gdańsk University of Technology",
+  "name_uz": "Gdansk texnologiya universiteti",
+  "website": "https://pg.edu.pl/en",
+  "city": "Gdańsk",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari talabalar uchun (2026/27): ingliz tilidagi bakalavr — semestriga 8 600–10 000 PLN (yiliga ~17 200–20 000 PLN); magistratura — semestriga 9 000–10 750 PLN (yiliga ~18 000–21 500 PLN). To'lovlar PLN da.",
+  "value": {
+   "value_text": "Non-EU 2026/27: Bachelor PLN 8,600-10,000/semester; Master PLN 9,000-10,750/semester",
+   "number_min": 17200,
+   "number_max": 21500,
+   "unit": "PLN/year",
+   "currency": "PLN",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://pg.edu.pl/en/admission/bachelor-studies-international-students/tuition-fee",
+    "quote": "Bachelor in Management 8 600 zł  Non-UE citizens",
+    "language": "en"
+   },
+   {
+    "url": "https://pg.edu.pl/en/admission/bachelor-studies-international-students/tuition-fee",
+    "quote": "BSc in Data Engineering 10 000 zł Non-UE citizens",
+    "language": "en"
+   },
+   {
+    "url": "https://pg.edu.pl/en/admission/master-studies/tuition-fee",
+    "quote": "Master in Management 10 750 PLN 4 Master of Science in Architecture 9 500 PLN 3",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Gdańsk University of Technology",
+  "name_uz": "Gdansk texnologiya universiteti",
+  "website": "https://pg.edu.pl/en",
+  "city": "Gdańsk",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilidagi dasturlar: bakalavr — Architecture, Management, Data Engineering, Green Technologies, Mechanical Engineering, Power Engineering, Engineering Management; magistratura — Informatics, Civil Engineering, Electronics and Telecommunications, Nanotechnology, Naval Architecture and Offshore Structures, Smart Renewable Energy Engineering, Space Systems, Economic Analytics va boshqalar.",
+  "value": {
+   "value_text": "English-taught BSc and MSc programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Architecture",
+    "BSc Management",
+    "BSc Data Engineering",
+    "BSc Green Technologies",
+    "BSc Mechanical Engineering",
+    "BSc Power Engineering",
+    "BSc Engineering Management",
+    "MSc Informatics",
+    "MSc Civil Engineering",
+    "MSc Electronics and Telecommunications",
+    "MSc Nanotechnology",
+    "MSc Naval Architecture and Offshore Structures",
+    "MSc Smart Renewable Energy Engineering",
+    "MSc Engineering and Management of Space Systems",
+    "MSc Economic Analytics"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://pg.edu.pl/en/admission/master-studies/tuition-fee",
+    "quote": "Master of Science in Informatics 10 000 PLN 3 or 4 Master of Science in Mechanical Engineering 10 000 PLN 3 Master of Science in Nanotechnology 9 800 PLN 4 Master of Science in Naval Architecture and Offshore Structures 10 000 PLN 3 or 4",
+    "language": "en"
+   },
+   {
+    "url": "https://pg.edu.pl/en/admission/bachelor-studies-international-students/tuition-fee",
+    "quote": "BSc in Green Technologies 10 000 zł Non-UE citizens BSc in Mechanical Engineering 10 000 zł Non-UE citizens BSc in Power Engineering 10 000 zł Non-UE citizens",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Gdańsk University of Technology",
+  "name_uz": "Gdansk texnologiya universiteti",
+  "website": "https://pg.edu.pl/en",
+  "city": "Gdańsk",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona (2026/27): oyiga 550–860 PLN (ikki kishilik xona 550–670 PLN, bir kishilik 610–860 PLN).",
+  "value": {
+   "value_text": "Dormitory 2026/27: PLN 550-860/month",
+   "number_min": 550,
+   "number_max": 860,
+   "unit": "PLN/month",
+   "currency": "PLN",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cdn.files.pg.edu.pl/main/Osiedle%20Studenckie/EN/FEES%202026%202027.pdf",
+    "quote": "1,3,4,5ł,6,8,9,11 with private bathroom 740 650",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Gdańsk University of Technology",
+  "name_uz": "Gdansk texnologiya universiteti",
+  "website": "https://pg.edu.pl/en",
+  "city": "Gdańsk",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura uchun: bakalavr diplomi va baholar varaqasi (ingliz/polyak tiliga qasamyodli tarjima), NAWA direktorining xorijiy diplomni tan olish to'g'risidagi bayonoti (O'zbekiston diplomlari uchun majburiy), apostil/legalizatsiya, B2/C1/C2 darajadagi ingliz tili sertifikati (masalan, TOEFL iBT 72+), ariza to'lovi 85 yoki 150 PLN. Bakalavr uchun ayrim yo'nalishlarda matematika kirish imtihoni.",
+  "value": {
+   "value_text": "Master: bachelor diploma + transcript, NAWA recognition statement (non-EU/OECD diplomas), apostille, English B2+ certificate; fee PLN 85/150",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://pg.edu.pl/en/admission/master-studies/required-documents",
+    "quote": "An individual recognition statement issued by the Director of the Polish National Agency for Academic Exchange (Polish abbreviation: NAWA) confirming the eligibility to apply for second-cycle (Master's) studies in Poland.",
+    "language": "en"
+   },
+   {
+    "url": "https://pg.edu.pl/en/admission/master-studies/required-documents",
+    "quote": "confirmation of four language skills: listening comprehension, reading, speaking, and writing, at the B2 , C1 , or C2 proficiency level",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Gdańsk University of Technology",
+  "name_uz": "Gdansk texnologiya universiteti",
+  "website": "https://pg.edu.pl/en",
+  "city": "Gdańsk",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura (2027-yil fevral qabul, yozgi semestr): ro'yxatdan o'tish 2026-yil 9-noyabr – 9-dekabr; darslar 2027-yil 22-fevraldan. Bakalavr (oktabr qabul, yiliga bir marta): 2026-yilda ro'yxatdan o'tish 26-may – 9-iyul edi; 2027 sanalari keyinroq e'lon qilinadi.",
+  "value": {
+   "value_text": "MSc Feb 2027 intake: register 9 Nov - 9 Dec 2026; BSc October intake: 26 May - 9 Jul (2026)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-09",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://pg.edu.pl/en/admission/master-studies/dates-and-deadlines",
+    "quote": "09.12.2026 The final day for electronic registration and payment of the admission fee.",
+    "language": "en"
+   },
+   {
+    "url": "https://pg.edu.pl/en/admission/bachelor-studies-international-students/dates-and-deadlines",
+    "quote": "9.07.2026 The last day of electronic admission and registration fee payment 85 PLN.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Poznan University of Technology",
+  "name_uz": "Poznan texnologiya universiteti",
+  "website": "https://put.poznan.pl/en",
+  "city": "Poznań",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar uchun qabul: https://put.poznan.pl/en/admission-for-international (study@put.poznan.pl).",
+  "value": {
+   "value_text": "https://put.poznan.pl/en/admission-for-international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://put.poznan.pl/en/admission-for-international/first-cycle/fees",
+    "quote": "Questions about the admission process? We are here to help.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Poznan University of Technology",
+  "name_uz": "Poznan texnologiya universiteti",
+  "website": "https://put.poznan.pl/en",
+  "city": "Poznań",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar (2026/27): bakalavr — 1-semestr 1 850–2 460 EUR, keyingi semestrlar 6 800–8 800 PLN (yiliga ~13 600–17 600 PLN); magistratura — 1-semestr 1 890–2 950 EUR, keyingi semestrlar 8 000–10 500 PLN (yiliga ~16 000–21 000 PLN).",
+  "value": {
+   "value_text": "2026/27: BSc 1st sem EUR 1,850-2,460 then PLN 6,800-8,800/semester; MSc 1st sem EUR 1,890-2,950 then PLN 8,000-10,500/semester",
+   "number_min": 13600,
+   "number_max": 21000,
+   "unit": "PLN/year",
+   "currency": "PLN",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://put.poznan.pl/en/admission-for-international/first-cycle/fees",
+    "quote": "ARCHITECTURE, ARTIFICIAL INTELLIGENCE 2 460 EUR - 1st semester 8 800 PLN - each subsequent semester",
+    "language": "en"
+   },
+   {
+    "url": "https://put.poznan.pl/en/second-cycle/fees",
+    "quote": "ARCHITECTURE, ARTIFICIAL INTELLIGENCE, COMPUTING 2 950 EUR - 1st semester 10 500 PLN - each subsequent semester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Poznan University of Technology",
+  "name_uz": "Poznan texnologiya universiteti",
+  "website": "https://put.poznan.pl/en",
+  "city": "Poznań",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: bakalavr — Architecture, Artificial Intelligence, Automatic Control and Robotics, Biomedical Engineering, Chemical Technology, Engineering Management, Mechanical Engineering, Microelectronics, Sustainable Building Engineering, Quantum Technologies; magistratura — Computing, Civil/Electrical Engineering, Electronics and Telecommunications, Green Energy, Mechanical and Automotive Engineering, Transport, Logistics va boshqalar.",
+  "value": {
+   "value_text": "English-taught BSc/MSc programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Architecture",
+    "Artificial Intelligence",
+    "Automatic Control and Robotics",
+    "Biomedical Engineering",
+    "Chemical Technology",
+    "Engineering Management",
+    "Mechanical Engineering",
+    "Microelectronics and Digital Communication",
+    "Sustainable Building Engineering",
+    "Quantum Technologies",
+    "MSc Computing",
+    "MSc Green Energy",
+    "MSc Mechanical and Automotive Engineering",
+    "MSc Transport",
+    "MSc Logistics"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://put.poznan.pl/en/admission-for-international/first-cycle/fees",
+    "quote": "AUTOMATIC CONTROL AND ROBOTICS, BIOMEDICAL ENGINEERING, CHEMICAL TECHNOLOGY, ENGINEERING MANAGEMENT, MECHANICAL ENGINEERING, MICROELECTRONICS AND DIGITAL COMMUNICATION, SUSTAINABLE BUILDING ENGINEERING, QUANTUM TECHNOLOGIES",
+    "language": "en"
+   },
+   {
+    "url": "https://put.poznan.pl/en/second-cycle/fees",
+    "quote": "MECHANICAL AND AUTOMOTIVE ENGINEERING, TRANSPORT 2 480 EUR - 1st semester 9 200 PLN - each subsequent semester ENGINEERING MANAGEMENT, LOGISTICS",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Poznan University of Technology",
+  "name_uz": "Poznan texnologiya universiteti",
+  "website": "https://put.poznan.pl/en",
+  "city": "Poznań",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: attestat va baholar ilovasi (polyak/ingliz tiliga qasamyodli tarjima), baholash shkalasi, NAWA direktorining xorijda olingan ta'limni tan olish to'g'risidagi qarori (O'zbekiston attestatlari uchun majburiy), mavjud bo'lsa milliy imtihon natijasi, vazirlik ro'yxatidagi ingliz tili sertifikati (B2), pasport. Ariza to'lovi 85–150 PLN.",
+  "value": {
+   "value_text": "BSc: school certificate + grades (sworn translation), NAWA recognition decision for non-EU/OECD certificates, English certificate from ministerial list, passport; fee PLN 85-150",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://put.poznan.pl/en/admission-for-international/first-cycle-studies/documents-required",
+    "quote": "Decision on the recognition of education obtained abroad issued by the Director of NAWA",
+    "language": "en"
+   },
+   {
+    "url": "https://put.poznan.pl/en/admission-for-international/first-cycle-studies/documents-required",
+    "quote": "One of the English language certificates listed listed in Annex 2 to the Regulation of the Minister of Science and Higher Education of 30 July 2025",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Poznan University of Technology",
+  "name_uz": "Poznan texnologiya universiteti",
+  "website": "https://put.poznan.pl/en",
+  "city": "Poznań",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr (oktabr qabul): 2026-yilda onlayn ro'yxatdan o'tish 12-may – 9-iyul (hujjatlar va to'lov 9-iyulgacha). 2027 sanalari hali e'lon qilinmagan, odatda shunga o'xshash (may–iyul).",
+  "value": {
+   "value_text": "BSc Oct intake: online registration 12 May - 9 Jul 2026; 2027 TBA",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-09",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://put.poznan.pl/en/admission-for-international/first-cycle/schedule",
+    "quote": "09.07.2026 end of online registration for candidates for first-cycle studies and final deadline for payment of the application fee and submission of the full set of recruitment documents",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Poznan University of Technology",
+  "name_uz": "Poznan texnologiya universiteti",
+  "website": "https://put.poznan.pl/en",
+  "city": "Poznań",
+  "attribute": "university_scholarships",
+  "value_uz": "NAWA dasturlari (masalan, Banach) stipendiatlari o'qish to'lovidan ozod qilinadi; boshqa imtiyozlar uchun universitetning 'Studies free of charge/Scholarship' sahifasi.",
+  "value": {
+   "value_text": "Tuition waiver for NAWA scholarship holders",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "NAWA scholarship holders - tuition waiver"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://put.poznan.pl/en/admission-for-international/first-cycle-studies/documents-required",
+    "quote": "Document entitling the candidate to a tuition fee waiver , if applicable, or a NAWA Director's decision , in the case of scholarship holders.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Lodz University of Technology",
+  "name_uz": "Lodz texnologiya universiteti",
+  "website": "https://p.lodz.pl/en",
+  "city": "Łódź",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar qabul portali: https://apply.p.lodz.pl/en",
+  "value": {
+   "value_text": "https://apply.p.lodz.pl/en",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.p.lodz.pl/en/enrollment/enroll/required-documents",
+    "quote": "To have your application considered, you must also pay an admission fee of PLN 85 per programme .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Lodz University of Technology",
+  "name_uz": "Lodz texnologiya universiteti",
+  "website": "https://p.lodz.pl/en",
+  "city": "Łódź",
+  "attribute": "tuition",
+  "value_uz": "Xorijliklar uchun 2026/27 (semestr uchun): polyak tilidagi dasturlar 2 800–8 000 PLN; Xalqaro muhandislik fakulteti (IFE) ingliz tilidagi bakalavr va magistratura dasturlari — semestriga 9 000 PLN (yiliga 18 000 PLN).",
+  "value": {
+   "value_text": "2026/27 per semester: Polish-taught PLN 2,800-8,000; English-taught IFE BSc/MSc PLN 9,000/semester (PLN 18,000/year)",
+   "number_min": 5600,
+   "number_max": 18000,
+   "unit": "PLN/year",
+   "currency": "PLN",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.p.lodz.pl/en/enrollment/enroll/fees-and-scholarships",
+    "quote": "International Faculty of Engineering (IFE) Advanced Biobased and Bioinspired Materials first-cycle (Bachelor of Science) FT 9000 PLN",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.p.lodz.pl/en/enrollment/enroll/fees-and-scholarships",
+    "quote": "International Faculty of Engineering (IFE) Computer Science and Information Technology second-cycle FT 9000 PLN",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Lodz University of Technology",
+  "name_uz": "Lodz texnologiya universiteti",
+  "website": "https://p.lodz.pl/en",
+  "city": "Łódź",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida (IFE): bakalavr — Computer Science, Information Technology, Biomedical Engineering and Technologies, Electronic and Telecommunication Engineering, Industrial Biotechnology, Mechanical Engineering, Modelling and Data Science, Business Studies, Architecture, Textile and Fashion Industry; magistratura — Computer Science and IT, Human-Computer Interaction, Mechanical Engineering, Business Studies, Molecular Biotechnology and Bioinformatics, Smart Manufacturing and Management.",
+  "value": {
+   "value_text": "English-taught programmes (International Faculty of Engineering)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Computer Science",
+    "Information Technology",
+    "Biomedical Engineering and Technologies",
+    "Electronic and Telecommunication Engineering",
+    "Industrial Biotechnology",
+    "Mechanical Engineering",
+    "Modelling and Data Science",
+    "Business Studies",
+    "Architecture",
+    "MSc Computer Science and Information Technology",
+    "MSc Human-Computer Interaction",
+    "MSc Molecular Biotechnology and Bioinformatics",
+    "MSc Smart Manufacturing and Management"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.p.lodz.pl/en/enrollment/enroll/fees-and-scholarships",
+    "quote": "Computer Science FT 9000 PLN Electronic and Telecommunication Engineering FT 9000 PLN Industrial Biotechnology FT 9000 PLN Information Technology FT 9000 PLN Mathematical Methods in Data Analysis FT 9000 PLN Mechanical Engineering FT 9000 PLN Modelling and Data Science FT 9000 PLN",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Lodz University of Technology",
+  "name_uz": "Lodz texnologiya universiteti",
+  "website": "https://p.lodz.pl/en",
+  "city": "Łódź",
+  "attribute": "admission_requirements",
+  "value_uz": "O'zbekiston kabi 'boshqa ta'lim tizimlari' uchun (bakalavr): attestat va baholar ro'yxati, apostil yoki legalizatsiya, polyak/ingliz tiliga qasamyodli tarjima, NAWA direktorining individual tan olish bayonoti (2025-yil 1-iyuldan majburiy), o'qish tilida kamida B2 sertifikati, pasport, foto; kirish imtihonlari (ingliz tili, matematika, fizika) majburiy. Magistratura: diplom, ToR, NAWA bayonoti, B2. Ariza to'lovi har bir dastur uchun 85 PLN (4 tagacha dastur).",
+  "value": {
+   "value_text": "Other education systems: certificate + grades, apostille/legalisation, sworn translation, NAWA recognition statement, B2 certificate, passport; mandatory entrance exams; fee PLN 85/programme",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.p.lodz.pl/en/enrollment/enroll/required-documents",
+    "quote": "an Individual Information issued by the Director of NAWA confirming the holder's eligibility to apply for first-cycle studies in Poland; a certificate confirming proficiency in the language of instruction at a minimum B2 level",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.p.lodz.pl/en/enrollment/enroll/required-documents",
+    "quote": "Additionally, participation in the entrance examinations is mandatory!",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Lodz University of Technology",
+  "name_uz": "Lodz texnologiya universiteti",
+  "website": "https://p.lodz.pl/en",
+  "city": "Łódź",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr (oktabr qabul): 2026-yilda ro'yxatdan o'tish 9-iyun – 10-iyul (Architecture/Design uchun 22-iyungacha); xorijliklar uchun kirish imtihoni 14-iyul. 2027 jadvali keyinroq e'lon qilinadi.",
+  "value": {
+   "value_text": "BSc Oct intake: registration 9 Jun - 10 Jul 2026 (Architecture/Design until 22 Jun); entrance exam 14 Jul",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-10",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.p.lodz.pl/en/enrollment/enroll/deadlines",
+    "quote": "9.06.2026 – 10.07.2026 electronic registration in the Candidate Portal and payment of the recruitment fee for the remaining fields of study",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "University of Lodz",
+  "name_uz": "Lodz universiteti",
+  "website": "https://www.uni.lodz.pl/en",
+  "city": "Łódź",
+  "attribute": "official_website",
+  "value_uz": "Polsha fuqaroligiga ega bo'lmagan abituriyentlar uchun sahifa: https://www.uni.lodz.pl/en/candidate-zone/information-for-candidates-without-polish-citizenship (admission@uni.lodz.pl).",
+  "value": {
+   "value_text": "https://www.uni.lodz.pl/en/candidate-zone/information-for-candidates-without-polish-citizenship",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni.lodz.pl/en/candidate-zone/information-for-candidates-without-polish-citizenship",
+    "quote": "Further assistance Write to us at: admission@uni.lodz.pl",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "University of Lodz",
+  "name_uz": "Lodz universiteti",
+  "website": "https://www.uni.lodz.pl/en",
+  "city": "Łódź",
+  "attribute": "tuition",
+  "value_uz": "Xorijliklar uchun kunduzgi ta'lim yillik to'lovi 1 800–3 000 EUR (yo'nalishga qarab). Masalan, ingliz tilidagi International and Political Studies (bakalavr) — EI/EFTA dan tashqari talabalar uchun yiliga 2 850 EUR.",
+  "value": {
+   "value_text": "Full-time studies EUR 1,800-3,000/year depending on programme; e.g. BA International and Political Studies EUR 2,850/year (non-EU)",
+   "number_min": 1800,
+   "number_max": 3000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni.lodz.pl/en/candidate-zone/information-for-candidates-without-polish-citizenship/qa-for-candidates-without-polish-citizenship",
+    "quote": "The annual fee for full‑time studies is 1800–3000 EUR , depending on the field of study.",
+    "language": "en"
+   },
+   {
+    "url": "https://study.gov.pl/university-lodz-2",
+    "quote": "2850 EUR/year for students from outside the EU/EFTA.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "University of Lodz",
+  "name_uz": "Lodz universiteti",
+  "website": "https://www.uni.lodz.pl/en",
+  "city": "Łódź",
+  "attribute": "programs",
+  "value_uz": "13 fakultet, 168 yo'nalish. Ingliz tilidagi dasturlar: Economics (BA/MA), Informatics (BA/MA), International and Political Studies, Business Management (MA), Global Law and Governance, English Studies va boshqalar.",
+  "value": {
+   "value_text": "13 faculties, 168 fields; English-taught BA/MA incl. Economics, Informatics, International and Political Studies, Business Management, Global Law and Governance",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Economics (BA/MA, English)",
+    "Informatics (BA/MA, English)",
+    "International and Political Studies (BA, English)",
+    "Business Management (MA, English)",
+    "Global Law and Governance (BA, English)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni.lodz.pl/en/candidate-zone/information-for-candidates-without-polish-citizenship",
+    "quote": "The University of Lodz offers you an impressive range of opportunities: 13 faculties , 168 fields of study , over 50 postgraduate programmes (including MBA), and 4 doctoral schools .",
+    "language": "en"
+   },
+   {
+    "url": "https://www.wpia.uni.lodz.pl/fileadmin/Wydzialy/Wydzial_Prawa_i_Administracji/Strefa_Studenta/Formularze_i_regulaminy/Op%C5%82aty/Dla_cudzoziemc%C3%B3w_26_27/EN_ZA%C5%81%C4%84CZNIK_NR_16_EN_STUDIA_PROWADZONE_W_J%C4%98ZYKU_OBCYM_2026_2027.pdf",
+    "quote": "Degree programme: GLOBAL LAW AND GOVERNANCE",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "University of Lodz",
+  "name_uz": "Lodz universiteti",
+  "website": "https://www.uni.lodz.pl/en",
+  "city": "Łódź",
+  "attribute": "admission_requirements",
+  "value_uz": "O'rta maktab attestati, baholar ro'yxati va ingliz tili sertifikati; NAWA tasdig'i (xorijiy diplom Polshada o'qish huquqini berishi haqida); EI/EFTA/OECD, Xitoy, Ukrainadan tashqari davlatlar (jumladan O'zbekiston) attestat egalari uchun Moodle platformasida onlayn kirish imtihoni majburiy. Ariza to'lovi 85 PLN.",
+  "value": {
+   "value_text": "School certificate + transcript + English certificate; NAWA confirmation; online entrance exam for non-EU/EFTA/OECD certificates; fee PLN 85",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.gov.pl/university-lodz-2",
+    "quote": "Admission requirements: A high school diploma, a transcript of records showing the subjects/grades and a certificate of proficiency in English are required.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni.lodz.pl/en/candidate-zone/information-for-candidates-without-polish-citizenship/qa-for-candidates-without-polish-citizenship",
+    "quote": "An entrance exam is a necessary step in the admission process for candidates who hold secondary school certificate that were issued in countries other than those belonging to the EU, EFTA",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "University of Lodz",
+  "name_uz": "Lodz universiteti",
+  "website": "https://www.uni.lodz.pl/en",
+  "city": "Łódź",
+  "attribute": "application_deadlines",
+  "value_uz": "Har yili 7-maydan 13-iyulgacha (bakalavr); magistratura — 20-iyulgacha. Fevral qabul yo'q. 2026/27 uchun: bakalavr 7.05–13.07.2026, magistratura 7.05–20.07.2026; o'rinlar qolsa 2-bosqich avgust–sentabr.",
+  "value": {
+   "value_text": "Yearly 7 May - 13 July (BA), MA until 20 July; no February intake",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni.lodz.pl/en/candidate-zone/information-for-candidates-without-polish-citizenship",
+    "quote": "Admission for degree studies each year starts on 7th May , the deadline to apply is 13th July .",
+    "language": "en"
+   },
+   {
+    "url": "https://study.gov.pl/university-lodz-2",
+    "quote": "Application deadline: Monday, 13 July, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Nicolaus Copernicus University in Toruń",
+  "name_uz": "Torundagi Nikolay Kopernik universiteti",
+  "website": "https://www.umk.pl/en",
+  "city": "Toruń",
+  "attribute": "official_website",
+  "value_uz": "Qabul sahifasi: https://www.umk.pl/en/admissions/ (ariza IRK onlayn tizimi orqali).",
+  "value": {
+   "value_text": "https://www.umk.pl/en/admissions/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.umk.pl/en/admissions/",
+    "quote": "Candidate registration and the entire application process for courses at Nicolaus Copernicus University take place via the Online Admissions System (IRK).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Nicolaus Copernicus University in Toruń",
+  "name_uz": "Torundagi Nikolay Kopernik universiteti",
+  "website": "https://www.umk.pl/en",
+  "city": "Toruń",
+  "attribute": "tuition",
+  "value_uz": "Ingliz tilidagi dasturlar 2026/27 (semestr uchun): English Studies 3 000 PLN, Physics and Astronomy 5 000 PLN, International Politics and Diplomacy 5 600 PLN, Digital Economy/Economics/Management/Finance 7 800 PLN, Chemistry 8 600 PLN — ya'ni yiliga taxminan 6 000–17 200 PLN. Ariza to'lovi 85 PLN.",
+  "value": {
+   "value_text": "English programmes 2026/27: PLN 3,000-8,600 per semester (≈PLN 6,000-17,200/year)",
+   "number_min": 6000,
+   "number_max": 17200,
+   "unit": "PLN/year",
+   "currency": "PLN",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.umk.pl/uploads/1781471134228/Cennik_anglo_23_24.pdf",
+    "quote": "Tuition fees 2026/2027 Programmes in English",
+    "language": "en"
+   },
+   {
+    "url": "https://www.umk.pl/uploads/1781471134228/Cennik_anglo_23_24.pdf",
+    "quote": "1. Digital Economy 1st cycle studies 20 7800",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Nicolaus Copernicus University in Toruń",
+  "name_uz": "Torundagi Nikolay Kopernik universiteti",
+  "website": "https://www.umk.pl/en",
+  "city": "Toruń",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida (Torun kampusi): bakalavr — Chemistry, English Studies, Management, Digital Economy, Urban Sustainability Studies; magistratura — Chemistry, Cognitive Science, Intercultural Leadership (Erasmus Mundus), Economics, English Studies, Finance and Accounting, International Politics and Diplomacy, Management, Physics and Astronomy. Universitetda 16 fakultet, 100 dan ortiq yo'nalish.",
+  "value": {
+   "value_text": "English-taught programmes, Toruń campus",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BA Chemistry",
+    "BA English Studies",
+    "BA Management",
+    "BA Digital Economy",
+    "BA Urban Sustainability Studies",
+    "MA Chemistry",
+    "MA Cognitive Science",
+    "MA Intercultural Leadership",
+    "MA Economics",
+    "MA Finance and Accounting",
+    "MA International Politics and Diplomacy",
+    "MA Management",
+    "MA Physics and Astronomy"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.umk.pl/en/admissions/programmes-in-english/",
+    "quote": "Bachelor studies (3 years) Chemistry English Studies Management Digital Economy Urban Sustainability Studies",
+    "language": "en"
+   },
+   {
+    "url": "https://www.umk.pl/en/admissions/programmes-in-english/",
+    "quote": "Master studies (2 years) Chemistry Cognitive Science Intercultural Leadership (CLIDE International Master)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Nicolaus Copernicus University in Toruń",
+  "name_uz": "Torundagi Nikolay Kopernik universiteti",
+  "website": "https://www.umk.pl/en",
+  "city": "Toruń",
+  "attribute": "research_strengths",
+  "value_uz": "Tadqiqot universiteti ('Initiative of Excellence – Research University' dasturi); 30 ga yaqin fan sohasida tadqiqot, aksariyati A+ va A toifasida baholangan (astronomiya, fizika, kimyo va boshqalar).",
+  "value": {
+   "value_text": "Research University; ~30 disciplines, most rated A+/A",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "astronomy",
+    "physics",
+    "chemistry",
+    "humanities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.umk.pl/en/admissions/",
+    "quote": "Nicolaus Copernicus University actively conducts research in nearly 30 disciplines, most of which have received the highest evaluation categories of A+ and A.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Nicolaus Copernicus University in Toruń",
+  "name_uz": "Torundagi Nikolay Kopernik universiteti",
+  "website": "https://www.umk.pl/en",
+  "city": "Toruń",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: attestat va baholar (o'z mamlakatida oliy ta'limga kirish huquqini beruvchi), milliy imtihon natijasi (agar talab qilinsa), ayrim davlatlar uchun NAWA direktori tan olish bayonoti; legalizatsiya/apostil; qasamyodli tarjima. Magistratura: diplom va baholar, EI/EFTA dan tashqari bitiruvchilar uchun NAWA tan olish xati. Ingliz tilidagi dasturlar uchun kamida B2 sertifikati. Ariza to'lovi 85 PLN.",
+  "value": {
+   "value_text": "BA: school certificate + grades, national exam proof, NAWA statement for some countries, apostille/legalisation, sworn translation; MA: diploma + NAWA recognition; English B2 minimum; fee PLN 85",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.umk.pl/uploads/1781471134228/REQUIRED_DOCUMENTS.pdf",
+    "quote": "For studies in English – English Language Proficiency Certificate at minimum B2 level",
+    "language": "en"
+   },
+   {
+    "url": "https://www.umk.pl/uploads/1781471134228/REQUIRED_DOCUMENTS.pdf",
+    "quote": "For some countries, an individual recognition statement signed by NAWA Director is required.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Nicolaus Copernicus University in Toruń",
+  "name_uz": "Torundagi Nikolay Kopernik universiteti",
+  "website": "https://www.umk.pl/en",
+  "city": "Toruń",
+  "attribute": "application_deadlines",
+  "value_uz": "2026/27 qabul bosqichlari: I — ro'yxat 15.04–03.05.2026; II — 01.06–28.06.2026; III — 20.07–24.07.2026 (imtihonlar har bosqichdan keyin). 2027/28 jadvali odatda aprel–iyul oralig'ida, keyinroq e'lon qilinadi.",
+  "value": {
+   "value_text": "2026/27 phases: I 15 Apr-3 May, II 1-28 Jun, III 20-24 Jul 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-06-28",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.umk.pl/uploads/1781471134857/Deadlines.pdf",
+    "quote": "II 01.06.2026 28.06.2026 1-3.07.2026 08.07.2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Maria Curie-Skłodowska University",
+  "name_uz": "Mariya Kyuri-Sklodovska universiteti (UMCS)",
+  "website": "https://www.umcs.pl/en/",
+  "city": "Lublin",
+  "attribute": "official_website",
+  "value_uz": "Abituriyentlar sahifasi: https://www.umcs.pl/en/applicant.htm (studyinenglish@umcs.pl).",
+  "value": {
+   "value_text": "https://www.umcs.pl/en/applicant.htm",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.umcs.pl/en/applicant.htm",
+    "quote": "Admissions at Maria Curie-Sklodowska University in Lublin (UMCS) open on 17th April 2026!",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Maria Curie-Skłodowska University",
+  "name_uz": "Mariya Kyuri-Sklodovska universiteti (UMCS)",
+  "website": "https://www.umcs.pl/en/",
+  "city": "Lublin",
+  "attribute": "tuition",
+  "value_uz": "Ingliz tilidagi dasturlar (masalan, Business Analytics and Data Science): bakalavr — 1-yil 3 500 EUR, 2–3-yillar 3 600 EUR; magistratura — yiliga 2 800 EUR. Ariza to'lovi 85–150 PLN.",
+  "value": {
+   "value_text": "English programmes e.g. Business Analytics & Data Science: BA EUR 3,500-3,600/year; MA EUR 2,800/year",
+   "number_min": 2800,
+   "number_max": 3600,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.umcs.pl/en/business-analytics-and-data-science-at-umcs,33974.htm",
+    "quote": "Tuition fee: 1st year € 3500 2nd year € 3600 3rd year € 3600",
+    "language": "en"
+   },
+   {
+    "url": "https://www.umcs.pl/en/business-analytics-and-data-science-at-umcs,33968.htm",
+    "quote": "Tuition fee: 1st year € 2800 2nd year € 2800",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Maria Curie-Skłodowska University",
+  "name_uz": "Mariya Kyuri-Sklodovska universiteti (UMCS)",
+  "website": "https://www.umcs.pl/en/",
+  "city": "Lublin",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: bakalavr — Biology (Medical Biology), Business Analytics and Data Science, International Relations, Tourism Management; magistratura — Molecular Biology, Material Chemistry, Business Analytics and Data Science, Business Management, Graphic Arts, Intercultural Communication, International Relations, IT Cyber Security, Tourism Management and Marketing.",
+  "value": {
+   "value_text": "English-taught programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BA Biology (Medical Biology)",
+    "BA Business Analytics and Data Science",
+    "BA International Relations",
+    "BA Tourism Management",
+    "MA Molecular Biology",
+    "MA Material Chemistry",
+    "MA Business Analytics and Data Science",
+    "MA Business Management",
+    "MA Graphic Arts",
+    "MA Intercultural Communication",
+    "MA International Relations",
+    "MA IT Cyber Security",
+    "MA Tourism Management and Marketing"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.umcs.pl/en/programmes-and-scholarship-spots,33919.htm",
+    "quote": "Bachelor Biology, spec. Medical Biology 1 Business Analytics and Data Science 2 International Relations 2 Tourism Management 2",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Maria Curie-Skłodowska University",
+  "name_uz": "Mariya Kyuri-Sklodovska universiteti (UMCS)",
+  "website": "https://www.umcs.pl/en/",
+  "city": "Lublin",
+  "attribute": "university_scholarships",
+  "value_uz": "'Best Applicant Contest' — faqat xalqaro abituriyentlar uchun: tanlangan ingliz tilidagi dasturlarda butun o'qish davri uchun to'liq o'qish to'lovidan ozod qilish (har dasturda 1–2 o'rin). Faol, ijodiy, ijtimoiy faoliyatga ega nomzodlar; onlayn suhbat.",
+  "value": {
+   "value_text": "Best Applicant Contest: full tuition-waiver scholarship for the whole programme (international applicants, 1-2 spots per English programme)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Best Applicant Contest - full tuition waiver"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.umcs.pl/en/details,33918.htm",
+    "quote": "As part of this programme, the UMCS faculties offer several places with a full tuition‑waiver scholarship for the entire duration of the selected degree programme .",
+    "language": "en"
+   },
+   {
+    "url": "https://www.umcs.pl/en/details,33918.htm",
+    "quote": "This contest is open exclusively to international applicants interested in pursuing studies at UMCS.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Maria Curie-Skłodowska University",
+  "name_uz": "Mariya Kyuri-Sklodovska universiteti (UMCS)",
+  "website": "https://www.umcs.pl/en/",
+  "city": "Lublin",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: pasport, attestat va baholar (apostil/legalizatsiya bilan), qasamyodli tarjima, NAWA tan olish bayonoti, kamida B2 ingliz tili sertifikati, kirish imtihoni. Magistratura: bakalavr diplomi, ToR, NAWA bayonoti, B2 ingliz tili; ayrim dasturlarda onlayn suhbat. Ariza to'lovi 85–150 PLN.",
+  "value": {
+   "value_text": "Passport, certificates with apostille/legalisation, sworn translation, NAWA recognition statement, English B2; entrance exam (BA); fee PLN 85-150",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.umcs.pl/en/list-of-application-documents-at-umcs,33963.htm",
+    "quote": "A NAWA recognition statement https://nawa.gov.pl/en/recognition/how-to-obtain-a-recognition-statement or the recognition decision issued by the Kuratorium Oświaty",
+    "language": "en"
+   },
+   {
+    "url": "https://www.umcs.pl/en/business-analytics-and-data-science-at-umcs,33974.htm",
+    "quote": "A candidate must submit a complete set of application documents, including the NAWA individual recognition statement and English certificate",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Maria Curie-Skłodowska University",
+  "name_uz": "Mariya Kyuri-Sklodovska universiteti (UMCS)",
+  "website": "https://www.umcs.pl/en/",
+  "city": "Lublin",
+  "attribute": "application_deadlines",
+  "value_uz": "Qabul har yili aprelda ochiladi (2026-yilda 17-apreldan) va aprel–sentabr oralig'ida o'rinlar to'lguncha davom etadi; aniq yakuniy sana e'lon qilinmagan — erta topshirish tavsiya etiladi (viza uchun).",
+  "value": {
+   "value_text": "Rolling admission April - September until places are filled (opened 17 Apr 2026)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.umcs.pl/en/business-analytics-and-data-science-at-umcs,33974.htm",
+    "quote": "Registration is open within the admission period (April - September) and until all the available vacancies are filled.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.umcs.pl/en/applicant.htm",
+    "quote": "Admissions at Maria Curie-Sklodowska University in Lublin (UMCS) open on 17th April 2026!",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Silesian University of Technology",
+  "name_uz": "Sileziya texnologiya universiteti",
+  "website": "https://www.polsl.pl/en/",
+  "city": "Gliwice",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar qabul bo'limi: https://www.polsl.pl/rd1-cos/en/admissionofficeeng/ (study@polsl.pl); ariza: irk.polsl.pl.",
+  "value": {
+   "value_text": "https://www.polsl.pl/rd1-cos/en/admissionofficeeng/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polsl.pl/rd1-cos/en/admissionofficeeng/",
+    "quote": "Contact details: Admission Office Akademicka 2A Street 44-100 Gliwice, Poland Room No. 282 study@polsl.pl",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Silesian University of Technology",
+  "name_uz": "Sileziya texnologiya universiteti",
+  "website": "https://www.polsl.pl/en/",
+  "city": "Gliwice",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: legalizatsiya yoki apostil qilingan, ingliz/polyak tiliga qasamyodli tarjima qilingan attestat; attestat o'z mamlakatida bakalavriatga kirish huquqini berishi haqida tasdiq (masalan, Oliy ta'lim vazirligidan); NAWA direktorining individual tan olish bayonoti (nomzod o'zi oladi); o'qish tilida B2 (ingliz tili uchun IELTS kamida 5.5); matematika kirish imtihoni. Magistratura: bakalavr diplomi va ilovasi, NAWA bayonoti, B2.",
+  "value": {
+   "value_text": "BSc: legalised/apostilled certificate + sworn translation, eligibility statement, NAWA individual recognition statement, B2 (IELTS min 5.5), mathematics entrance exam; MSc: bachelor diploma + supplement",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polsl.pl/rd1-cos/en/admissionofficeeng/",
+    "quote": "NAWA's Director individual recognition statement IMPORTANT The University is not a party to the Individual NAWA Recognition Statement procedure.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.polsl.pl/rd1-cos/en/admissionofficeeng/",
+    "quote": "International English Language Testing System IELTS – minimum 5.5 points",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Silesian University of Technology",
+  "name_uz": "Sileziya texnologiya universiteti",
+  "website": "https://www.polsl.pl/en/",
+  "city": "Gliwice",
+  "attribute": "application_deadlines",
+  "value_uz": "Xalqaro abituriyentlar uchun (oktabr qabul): 2026-yilda ariza 8-maydan ochildi, IRK tizimi 30-iyulda yopildi (akkaunt, dastur tanlash va ariza to'lovi shu sanagacha); iyul–avgustda matematika kirish imtihonlari; o'quv yili 1-oktabrdan. 2027 jadvali keyin e'lon qilinadi.",
+  "value": {
+   "value_text": "International candidates: 8 May - 30 Jul 2026 (IRK closes), maths exams Jul-Aug, start 1 Oct",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polsl.pl/rd1-cos/en/admissionofficeeng/",
+    "quote": "May 8, 2026 – start of the application period July 30, 2026 – IRK system closes",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Silesian University of Technology",
+  "name_uz": "Sileziya texnologiya universiteti",
+  "website": "https://www.polsl.pl/en/",
+  "city": "Gliwice",
+  "attribute": "dorm_cost",
+  "value_uz": "Universitet yotoqxonalari: ikki kishilik xonada oyiga 490–840 PLN; kelganda 200 EUR depozit. Qabul qilingan har bir talaba uchun joy avtomatik band qilinadi.",
+  "value": {
+   "value_text": "Dormitories PLN 490-840/month (double room); EUR 200 deposit",
+   "number_min": 490,
+   "number_max": 840,
+   "unit": "PLN/month",
+   "currency": "PLN",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polsl.pl/rd1-cos/en/admissionofficeeng/",
+    "quote": "Alaska Double 550 PLN 40 PLN Babilon Double 550 PLN 40 PLN Karlik Double 510 PLN 36 PLN",
+    "language": "en"
+   },
+   {
+    "url": "https://www.polsl.pl/rd1-cos/en/admissionofficeeng/",
+    "quote": "Upon arrival, a 200 EUR deposit is required.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Silesian University of Technology",
+  "name_uz": "Sileziya texnologiya universiteti",
+  "website": "https://www.polsl.pl/en/",
+  "city": "Gliwice",
+  "attribute": "university_scholarships",
+  "value_uz": "Eng yaxshi xalqaro talabalar uchun stipendiya (Excellence Initiative – Research University): birinchi semestr bakalavr/magistr talabalariga jami 21 000 PLN (3 bo'lib). Ariza: qishki semestr uchun 31-oktabrgacha, yozgi uchun 31-martgacha.",
+  "value": {
+   "value_text": "Scholarship for best international first-semester students: PLN 21,000 total",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Pro-quality scholarship for best international students - PLN 21,000"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polsl.pl/rn3-dwz/en/pro-quality-scholaarship/",
+    "quote": "The total amount of scholarship is PLN 21,000 gross and it is transferred in 3 instalments after each completed examination session at the university.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Silesian University of Technology",
+  "name_uz": "Sileziya texnologiya universiteti",
+  "website": "https://www.polsl.pl/en/",
+  "city": "Gliwice",
+  "attribute": "research_strengths",
+  "value_uz": "Polshaning yetakchi texnika universitetlaridan biri: innovatsiyalar bo'yicha 5-o'rin, bitiruvchilar bandligi bo'yicha 8-o'rin; 13 fakultet, 85 yo'nalish, sanoat bilan kuchli aloqalar; EURECA-PRO Yevropa universiteti a'zosi.",
+  "value": {
+   "value_text": "Engineering; 5th in Poland for innovation, 8th for employability; 13 faculties",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "mining and energy",
+    "automation and electronics",
+    "materials"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polsl.pl/rd1-cos/en/admissionofficeeng/",
+    "quote": "In national rankings, SUT ranks among the top universities in Poland for innovation and graduate employability, placing 5th for innovation and 8th for job market success.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Medical University of Gdańsk",
+  "name_uz": "Gdansk tibbiyot universiteti",
+  "website": "https://mug.edu.pl/en/",
+  "city": "Gdańsk",
+  "attribute": "official_website",
+  "value_uz": "Ingliz bo'limi (English Division) qabul sahifasi: https://admission.mug.edu.pl/",
+  "value": {
+   "value_text": "https://admission.mug.edu.pl/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.mug.edu.pl/53202.html",
+    "quote": "The deadline for registration in MUG electronic database ( admission2026.mug.edu.pl ) depends on the program.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Medical University of Gdańsk",
+  "name_uz": "Gdansk tibbiyot universiteti",
+  "website": "https://mug.edu.pl/en/",
+  "city": "Gdańsk",
+  "attribute": "tuition",
+  "value_uz": "2026/27 ingliz tilidagi dasturlar: Doctor of Medicine (6 yil) — semestriga 32 100 PLN (yiliga 64 200 PLN); Master of Pharmacy (5 yil) — semestriga 20 850 PLN (yiliga 41 700 PLN); B.Sc. Nursing (3 yil) — semestriga 13 700 PLN (yiliga 27 400 PLN). Qo'shimcha: Orientation Week 3 100 PLN, ro'yxatdan o'tish 100 PLN.",
+  "value": {
+   "value_text": "2026/27: MD PLN 32,100/semester; Pharmacy PLN 20,850/semester; Nursing PLN 13,700/semester",
+   "number_min": 27400,
+   "number_max": 64200,
+   "unit": "PLN/year",
+   "currency": "PLN",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.mug.edu.pl/1455.html",
+    "quote": "tuition fee for the first to the six year of study 32 100 PLN per semester",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.mug.edu.pl/1455.html",
+    "quote": "tuition fee for the first to the fifth year of study 20 850 PLN per semester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Medical University of Gdańsk",
+  "name_uz": "Gdansk tibbiyot universiteti",
+  "website": "https://mug.edu.pl/en/",
+  "city": "Gdańsk",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: Doctor of Medicine (6 yil), Master of Pharmacy (5 yil), B.Sc. Nursing (3 yil), International Master in Sustainable Drug Discovery; shuningdek ingliz tilida tayyorlov (Premedical) kursi (33 000 PLN).",
+  "value": {
+   "value_text": "English Division: MD, Pharmacy, Nursing, Sustainable Drug Discovery",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Doctor of Medicine (6 years)",
+    "Master of Pharmacy (5 years)",
+    "B.Sc. Nursing (3 years)",
+    "International Master in Sustainable Drug Discovery",
+    "Premedical Course"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.mug.edu.pl/38968.html",
+    "quote": "International Master in Sustainable Drug Discovery Doctor of Medicine – 6 years – Fall 2026 enrollment",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Medical University of Gdańsk",
+  "name_uz": "Gdansk tibbiyot universiteti",
+  "website": "https://mug.edu.pl/en/",
+  "city": "Gdańsk",
+  "attribute": "dorm_cost",
+  "value_uz": "Universitet yotoqxonasi: ikki kishilik xona oyiga 1 358 PLN (bir kishiga 679 PLN), oktabr–iyun.",
+  "value": {
+   "value_text": "Dorm double room PLN 679/person/month",
+   "number_min": 679,
+   "number_max": 679,
+   "unit": "PLN/month",
+   "currency": "PLN",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.mug.edu.pl/1456.html",
+    "quote": "Hostel fees: from October to June for a double room – 1 358 PLN per month ( 679 PLN per person )",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Medical University of Gdańsk",
+  "name_uz": "Gdansk tibbiyot universiteti",
+  "website": "https://mug.edu.pl/en/",
+  "city": "Gdańsk",
+  "attribute": "admission_requirements",
+  "value_uz": "O'rta maktab attestati (biologiya, kimyo fanlari bilan), ingliz tili sertifikati kamida B2 (IELTS, TOEFL va h.k.), onlayn kirish imtihoni (biologiya, kimyo, fizika/matematika — 90 daqiqa) va suhbat. Ariza to'lovi 100 PLN.",
+  "value": {
+   "value_text": "High school diploma, English B2 (IELTS/TOEFL), online entrance exam (biology, chemistry) + interview; fee PLN 100",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.mug.edu.pl/53202.html",
+    "quote": "According to the latest legislation, all candidates need to have the English language certificate at the level minimum of B2 (such as IELTS, TOEFL, etc.)",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.mug.edu.pl/38950.html",
+    "quote": "The written part of the exam is conducted for group of candidets and supervised.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Medical University of Gdańsk",
+  "name_uz": "Gdansk tibbiyot universiteti",
+  "website": "https://mug.edu.pl/en/",
+  "city": "Gdańsk",
+  "attribute": "application_deadlines",
+  "value_uz": "2026 kuz qabuli: Doctor of Medicine — 15.07.2026 gacha; Pharmacy va Nursing — 31.07.2026 gacha; kirish imtihonlari may–iyul (onlayn). 2027 sanalari keyin e'lon qilinadi (odatda iyul o'rtasi/oxiri).",
+  "value": {
+   "value_text": "Fall 2026: MD 15 Jul 2026; Pharmacy/Nursing 31 Jul 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.mug.edu.pl/53202.html",
+    "quote": "For Doctor of Medicine  it is 15.07.2026, for B.Sc. Nursing and Master of Pharmacy it is 31.07.2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Vistula University",
+  "name_uz": "Vistula universiteti",
+  "website": "https://vistula.edu.pl/en",
+  "city": "Warsaw",
+  "attribute": "official_website",
+  "value_uz": "Abituriyentlar sahifasi: https://vistula.edu.pl/en/candidate/recruitment (onlayn ariza: apply.vistula.edu.pl).",
+  "value": {
+   "value_text": "https://vistula.edu.pl/en/candidate/recruitment",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://vistula.edu.pl/en/candidate/recruitment",
+    "quote": "Fill in the on-line application on https://apply.vistula.edu.pl/ and attach your documents.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Vistula University",
+  "name_uz": "Vistula universiteti",
+  "website": "https://vistula.edu.pl/en",
+  "city": "Warsaw",
+  "attribute": "tuition",
+  "value_uz": "O'zbekiston 'tanlangan EI dan tashqari davlatlar' guruhida: ingliz tilidagi kunduzgi ta'lim (masalan, Management bakalavr) yiliga 2 900 EUR (semestriga 1 500 EUR), bir martalik kirish to'lovi 150 EUR. Boshqa EI dan tashqari davlatlar uchun 4 000 EUR. Polyak tilida — yiliga 1 800 EUR.",
+  "value": {
+   "value_text": "Selected non-EU countries incl. Uzbekistan: English full-time EUR 2,900/year (+EUR 150 entry fee); other non-EU EUR 4,000",
+   "number_min": 2900,
+   "number_max": 2900,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://vistula.edu.pl/en/major/management",
+    "quote": "Tuition fee (per year) 2 900 € Tuition fee (per semester) 1 500 € Tuition fee in 6 instalments 520 €",
+    "language": "en"
+   },
+   {
+    "url": "https://vistula.edu.pl/en/major/management",
+    "quote": "Selected non-EU countries: Iceland, Norway, the United Kingdom, Liechtenstein, Monaco, Switzerland, Ukraine, Belarus, Moldova, Armenia, Azerbaijan, Georgia, Turkmenistan, Turkey, Tajikistan, Uzbekistan, Kyrgyzstan, Kazakhstan and Mongolia.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Vistula University",
+  "name_uz": "Vistula universiteti",
+  "website": "https://vistula.edu.pl/en",
+  "city": "Warsaw",
+  "attribute": "university_scholarships",
+  "value_uz": "Vistula University Merit Scholarship — xorijiy abituriyentlar uchun ingliz tilidagi bakalavr/magistraturada birinchi yil o'qish to'lovining 100%, 50% yoki qismini qoplaydi. Muddat: bahorgi qabul — 15-yanvar, kuzgi — 15-avgust.",
+  "value": {
+   "value_text": "Merit Scholarship: 100%/50%/partial first-year tuition; deadlines 15 Jan (spring), 15 Aug (fall)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Vistula University Merit Scholarship - up to 100% first-year tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://vistula.edu.pl/en/candidate/how-to-reduce-tuition-fees",
+    "quote": "It covers up to 100% of first-year tuition fees for a bachelor's or master's degree taught in English at Vistula University in Warsaw.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Vistula University",
+  "name_uz": "Vistula universiteti",
+  "website": "https://vistula.edu.pl/en",
+  "city": "Warsaw",
+  "attribute": "admission_requirements",
+  "value_uz": "Onlayn ariza: pasport, attestat va ilovasi (magistratura uchun bakalavr diplomi va transkript), foto, B2 til sertifikati (bo'lmasa, LanguageCert onlayn imtihoniga vaucher beriladi). Yakuniy qabul uchun NAWA diplomni tan olish qarori; 2025-yil 1-iyuldan bakalavr/muhandislik nomzodlari uchun kirish imtihoni (EI/OECD/EFTA/Ukraina diplomlaridan tashqari) majburiy.",
+  "value": {
+   "value_text": "Passport, school certificate/bachelor diploma, B2 certificate (voucher available), NAWA recognition decision, entry exam for BSc (non-EU/OECD diplomas)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://vistula.edu.pl/en/candidate/recruitment",
+    "quote": "Passport copy; Secondary School certificate with attachment; Scan of the photo; Language Certificate on B2 level.",
+    "language": "en"
+   },
+   {
+    "url": "https://vistula.edu.pl/en/candidate/recruitment",
+    "quote": "One of the key requirements for final admission is to successfully pass an entry examination (except diplomas obtained in EU, OECD, EFTA countries or Ukraine).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Vistula University",
+  "name_uz": "Vistula universiteti",
+  "website": "https://vistula.edu.pl/en",
+  "city": "Warsaw",
+  "attribute": "application_deadlines",
+  "value_uz": "Ikki qabul: bahorgi (fevral) va kuzgi (oktabr). Merit stipendiyasi muddatlari: bahorgi qabul uchun 15-yanvar, kuzgi uchun 15-avgust (viza uchun erta topshirish tavsiya etiladi). Keyingi: 2027-yil 15-yanvar (fevral 2027 qabul).",
+  "value": {
+   "value_text": "Spring and fall intakes; scholarship deadlines 15 Jan (spring) / 15 Aug (fall)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://vistula.edu.pl/en/candidate/how-to-reduce-tuition-fees",
+    "quote": "Spring intake deadline 15 January Fall intake deadline 15 August",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Vistula University",
+  "name_uz": "Vistula universiteti",
+  "website": "https://vistula.edu.pl/en",
+  "city": "Warsaw",
+  "attribute": "dorm_cost",
+  "value_uz": "Vistula yotoqxonasi (2026/27): 4 oy uchun 1 780 EUR (7 800 PLN), ya'ni oyiga ~445 EUR + 445 EUR depozit.",
+  "value": {
+   "value_text": "Vistula dorm: EUR 1,780 per 4 months (~EUR 445/month) + deposit",
+   "number_min": 445,
+   "number_max": 445,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://vistula.edu.pl/en/candidate/recruitment",
+    "quote": "the first payment is for 4 months (1780 euro/7800 Zloty) + deposit (445 euro/1950 Zloty)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Lazarski University",
+  "name_uz": "Lazarski universiteti",
+  "website": "https://www.lazarski.pl/en",
+  "city": "Warsaw",
+  "attribute": "official_website",
+  "value_uz": "Qabul sahifasi: https://www.lazarski.pl/en/offer/admission/higher-education",
+  "value": {
+   "value_text": "https://www.lazarski.pl/en/offer/admission/higher-education",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lazarski.pl/en/offer-education/recruitment/higher-education/economics-bachelors-degree",
+    "quote": "Admission fee is EUR 18*",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Lazarski University",
+  "name_uz": "Lazarski universiteti",
+  "website": "https://www.lazarski.pl/en",
+  "city": "Warsaw",
+  "attribute": "tuition",
+  "value_uz": "Ingliz tilidagi bakalavr (masalan, Economics): 1-yil 2 × 2 520 EUR (yiliga 5 040 EUR), 2-yil 5 280 EUR, 3-yil 5 520 EUR. Ariza to'lovi 18 EUR.",
+  "value": {
+   "value_text": "English BA e.g. Economics: EUR 5,040 (yr1) - 5,520 (yr3) per year",
+   "number_min": 5040,
+   "number_max": 5520,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lazarski.pl/en/offer-education/recruitment/higher-education/economics-bachelors-degree",
+    "quote": "Year 1 (2 semesters) 2 × 2 520 EUR",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lazarski.pl/en/offer-education/recruitment/higher-education/economics-bachelors-degree",
+    "quote": "Year 2 (2 semesters) 2 × 2 640 EUR — Year 3 (2 semesters) 2 × 2 760 EUR",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Lazarski University",
+  "name_uz": "Lazarski universiteti",
+  "website": "https://www.lazarski.pl/en",
+  "city": "Warsaw",
+  "attribute": "university_scholarships",
+  "value_uz": "A'lo abituriyentlar uchun birinchi kunduzgi o'quv yiliga 30% chegirma (attestatda kamida 400 ball); oilaviy chegirma 10%; ikkinchi yo'nalishga 50% chegirma.",
+  "value": {
+   "value_text": "30% first-year discount for outstanding graduates; 10% family discount; 50% second major",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Best candidates discount 30%",
+    "Family discount 10%",
+    "Second major discount 50%"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lazarski.pl/en/offer/admission/higher-education/scholarships",
+    "quote": "A 30% tuition discount for the first year of full-time studies to outstanding high school graduates.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Lazarski University",
+  "name_uz": "Lazarski universiteti",
+  "website": "https://www.lazarski.pl/en",
+  "city": "Warsaw",
+  "attribute": "admission_requirements",
+  "value_uz": "Onlayn ro'yxatdan o'tish, malaka mezonlari va til talablarini tekshirish, hujjatlarni topshirish, 18 EUR ariza to'lovi; qabul xati shundan keyin beriladi.",
+  "value": {
+   "value_text": "Online registration, qualification criteria, language requirements, documents, EUR 18 fee",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lazarski.pl/en/offer-education/recruitment/higher-education/economics-bachelors-degree",
+    "quote": "You can enrol for our University in a few simple steps: check qualification criteria , verify language requirements , complete required documents , fill out the application form and proceed with the further application steps!",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "PL",
+  "name": "Lazarski University",
+  "name_uz": "Lazarski universiteti",
+  "website": "https://www.lazarski.pl/en",
+  "city": "Warsaw",
+  "attribute": "dorm_cost",
+  "value_uz": "Hamkor yotoqxonalar (xususiy): oyiga taxminan 345 EUR dan (Zeitraum Solec) 2 200–2 950 PLN gacha; joylar 30.07 yoki 15.08 gacha band qilinishi kerak.",
+  "value": {
+   "value_text": "Partner dorms from ~EUR 345 to PLN 2,200-2,950 per month",
+   "number_min": 345,
+   "number_max": 690,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lazarski.pl/en/offer/admission/higher-education/accommodation",
+    "quote": "Location ul. Solec 22 (35 min.) Price from 345 €",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lazarski.pl/en/offer/admission/higher-education/accommodation",
+    "quote": "Price from PLN 2,200",
+    "language": "en"
+   }
+  ]
+ }
+]

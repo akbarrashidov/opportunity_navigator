@@ -1,0 +1,527 @@
+[
+ {
+  "entity": "country",
+  "iso2": "SA",
+  "attribute": "safety",
+  "value_uz": "Jinoyatchilik darajasi past (mayda o'g'irlik olomonda va muqaddas joylarda uchraydi). Biroq 2026 yilda mintaqaviy keskinlik (raketa/dron hujumlari, ayniqsa janubi-g'arbiy Asir, Jazan, Najran viloyatlarida) sababli Kanada 'zarur bo'lmagan safarlardan saqlaning' darajasini bergan; terrorizm xavfi bor. Qonunlar qattiq (ijtimoiy tarmoq postlari, kiyinish, spirtli ichimlik taqiqlangan).",
+  "value": {
+   "value_text": "Low crime, but Canada advises avoiding non-essential travel (2026) due to regional security; missile/drone risk esp. Asir, Jazan, Najran; terrorism threat; strict laws.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://travel.gc.ca/destinations/saudi-arabia",
+    "quote": "Avoid non-essential travel to Saudi Arabia due to the volatile security situation in the region.",
+    "language": "en"
+   },
+   {
+    "url": "https://travel.gc.ca/destinations/saudi-arabia",
+    "quote": "The crime rate is low. Petty crime, such as pickpocketing and purse snatching, occurs, especially in crowded areas and at holy sites.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia/safety-and-security",
+    "quote": "Terrorists are likely to try to carry out attacks in Saudi Arabia.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SA",
+  "attribute": "student_work_hours",
+  "value_uz": "Talaba vizasi (Iqama) bilan kampusdan tashqarida erkin ishlash odatda ruxsat etilmaydi; faqat kampusdagi/laboratoriyadagi cheklangan ishlar va ilmiy assistentlik (ayniqsa KAUST). Haftalik soat chegarasi belgilanmagan – ishga tayanmang; grant stipendiyasi xarajatlarni qoplashga mo'ljallangan.",
+  "value": {
+   "value_text": "Off-campus work generally not permitted on student Iqama; only limited on-campus/research roles.",
+   "number_min": 0,
+   "number_max": 0,
+   "unit": "h/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/work-and-career",
+    "quote": "A student visa in Saudi Arabia is tied to study, and free off-campus employment is generally not permitted by default.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/costs-and-funding",
+    "quote": "International students' residence under the Iqama is generally tied to study, and part-time work is restricted",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SA",
+  "attribute": "post_study_work_visa",
+  "value_uz": "Saudiya Arabistonida o'qishdan keyingi avtomatik ish vizasi yo'q. Qolish uchun ish beruvchi topib, uning homiyligida ish vizasi olish va Iqamani unga o'tkazish kerak; Saudizatsiya (Nitaqat) ko'p lavozimlarda saudiyaliklarga ustunlik beradi.",
+  "value": {
+   "value_text": "No post-study work visa; need employer-sponsored work visa and Iqama transfer; Nitaqat Saudization limits roles.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/work-and-career",
+    "quote": "There is no automatic post-study work visa in Saudi Arabia.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/work-and-career",
+    "quote": "Your Iqama transferred from the university's sponsorship to the employer's",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SA",
+  "attribute": "residence_path",
+  "value_uz": "Talabalikdan doimiy yashashga to'g'ridan-to'g'ri yo'l yo'q: rezidentlik ish beruvchi homiyligi (Iqama) bilan bog'liq va ish tugasa bekor bo'ladi. Qolish – faqat malakali ish taklifi orqali.",
+  "value": {
+   "value_text": "No direct path; residence tied to employer sponsorship; stay depends on job offer.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/work-and-career",
+    "quote": "Be honest with yourself: you cannot simply stay on, and your job offer , not a visa category, determines whether you remain.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/work-and-career",
+    "quote": "When a company hires you, it sponsors your work visa and holds your Iqama under its sponsorship",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SA",
+  "attribute": "rent_monthly",
+  "value_uz": "Grant talabalariga yotoqxona bepul yoki arzon beriladi. O'zi to'laganda: Riyod/Jidda – oyiga 1 500–3 000 SAR, kichik shaharlar – 1 000–2 000 SAR.",
+  "value": {
+   "value_text": "Scholarship students: free/subsidised housing. Otherwise Riyadh/Jeddah SAR 1,500-3,000; smaller cities SAR 1,000-2,000.",
+   "number_min": 1000,
+   "number_max": 3000,
+   "unit": "SAR/month",
+   "currency": "SAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/costs-and-funding",
+    "quote": "Room / shared housing (if not provided) 1,500-3,000 Food and groceries 800-1,500 Transport 200-500",
+    "language": "en"
+   },
+   {
+    "url": "https://faculty.ksu.edu.sa/sites/default/files/KSU%20Scholarship%20Flyer%20EN.pdf",
+    "quote": "Providing housing and discounted meals.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SA",
+  "attribute": "food_monthly",
+  "value_uz": "Oziq-ovqat oyiga: Riyod/Jidda 800–1 500 SAR, kichik shaharlar 700–1 200 SAR; KSU yotoqxonasida chegirmali ovqat.",
+  "value": {
+   "value_text": "Food SAR 800-1,500 (Riyadh/Jeddah), 700-1,200 elsewhere.",
+   "number_min": 700,
+   "number_max": 1500,
+   "unit": "SAR/month",
+   "currency": "SAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/costs-and-funding",
+    "quote": "Room / shared housing (if not provided) 1,500-3,000 Food and groceries 800-1,500 Transport 200-500",
+    "language": "en"
+   },
+   {
+    "url": "https://faculty.ksu.edu.sa/sites/default/files/KSU%20Scholarship%20Flyer%20EN.pdf",
+    "quote": "Providing housing and discounted meals.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SA",
+  "attribute": "transport_monthly",
+  "value_uz": "Transport oyiga 200–500 SAR (Riyod/Jidda), 150–400 SAR boshqa shaharlarda; shaharlar avtomobilga yo'naltirilgan, Uber/Careem keng ishlatiladi, Riyodda metro bor.",
+  "value": {
+   "value_text": "Transport SAR 200-500/month; car-oriented cities, ride-hailing, Riyadh metro.",
+   "number_min": 150,
+   "number_max": 500,
+   "unit": "SAR/month",
+   "currency": "SAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/costs-and-funding",
+    "quote": "Room / shared housing (if not provided) 1,500-3,000 Food and groceries 800-1,500 Transport 200-500",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/living-in-saudi-arabia",
+    "quote": "Riyadh's metro network has been built out to ease congestion",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SA",
+  "attribute": "monthly_cost_total",
+  "value_uz": "O'zi to'laydigan talaba uchun oylik xarajat: Riyod/Jidda ~3 000–6 000 SAR, kichik shaharlarda ~2 500–4 500 SAR. Grant oluvchilar uchun o'qish bepul, yotoqxona beriladi va oylik stipendiya to'lanadi (KSU: 850–1 000 SAR), shuning uchun real xarajat ancha kam. Rasmiy 'mablag' isboti' summasi e'lon qilinmagan.",
+  "value": {
+   "value_text": "Self-funded: ~SAR 3,000-6,000/month (Riyadh/Jeddah), 2,500-4,500 elsewhere; scholarship students get free tuition, housing and stipend (KSU SAR 850-1,000).",
+   "number_min": 2500,
+   "number_max": 6000,
+   "unit": "SAR/month",
+   "currency": "SAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/costs-and-funding",
+    "quote": "Personal, social, leisure 400-800 Total ~3,000-6,000",
+    "language": "en"
+   },
+   {
+    "url": "https://dar.ksu.edu.sa/en/stipend",
+    "quote": "The stipend amount is (SR 1000) for scientific studies students,(SR 850) for social studies and humanities students, and (SR900) for graduate studies students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SA",
+  "attribute": "tuition_range",
+  "value_uz": "Davlat universitetlari (KSU, KAU, KFUPM, Madina Islom universiteti): xalqaro talabalar odatda grant bilan qabul qilinadi – o'qish bepul. KAUST (magistr/PhD) – bepul + stipendiya. Xususiy universitetlar (Alfaisal, Prince Sultan, Effat): yiliga 40 000–80 000 SAR.",
+  "value": {
+   "value_text": "Public universities: free on scholarship; KAUST free; private SAR 40,000-80,000/yr.",
+   "number_min": 0,
+   "number_max": 80000,
+   "unit": "SAR/year",
+   "currency": "SAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/costs-and-funding",
+    "quote": "Private universities Field Annual tuition Most subjects SAR 40,000-80,000",
+    "language": "en"
+   },
+   {
+    "url": "https://faculty.ksu.edu.sa/sites/default/files/KSU%20Scholarship%20Flyer%20EN.pdf",
+    "quote": "Exemption from tuition fees.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SA",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'zbekiston fuqarolari uchun talaba vizasini mustaqil olib bo'lmaydi: avval universitetdan qabul (ko'pincha grant) olinadi, universitet Ta'lim vazirligi orqali vizaga homiylik qiladi, viza Toshkentdagi Saudiya elchixonasida olinadi. Hujjatlar: pasport, qabul xati, legalizatsiya qilingan attestat/diplom, rasm, tibbiy ko'rik, xulq-atvor guvohnomasi, ba'zan o'z davlatidan ruxsat. Kelgach – tibbiy ko'rik va Iqama (universitet rasmiylashtiradi).",
+  "value": {
+   "value_text": "University sponsors the student visa via Ministry of Education after admission; documents: passport, admission letter, attested certificates, photos, medical exam, police certificate; Iqama after arrival.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/visa-and-arrival",
+    "quote": "Your institution applies for your student visa on your behalf, with the process coordinated through the Ministry of Education .",
+    "language": "en"
+   },
+   {
+    "url": "https://faculty.ksu.edu.sa/sites/default/files/KSU%20Scholarship%20Flyer%20EN.pdf",
+    "quote": "The applicants must obtain approval from their home country's government to study in the Kingdom of",
+    "language": "en"
+   },
+   {
+    "url": "https://faculty.ksu.edu.sa/sites/default/files/KSU%20Scholarship%20Flyer%20EN.pdf",
+    "quote": "The applicant must provide a certificate of good conduct from the security authorities in his country.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SA",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Kechikish/rad etishning asosiy sabablari: hujjatlar legalizatsiya qilinmagan, noto'g'ri rasm, eskirgan tibbiy natija; grant uchun yosh chegarasi (bakalavr 17–25), maktab bitirganiga 5 yildan oshgan, ilgari Saudiya granti olgan bo'lish, tibbiy yaroqsizlik.",
+  "value": {
+   "value_text": "Missing attestation, wrong photo, outdated medical; for scholarships: age 17-25, >5 years since school, prior Saudi scholarship, medical unfitness.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Missing document attestation",
+    "Incorrect photo",
+    "Outdated medical results",
+    "Age outside 17-25 (UG scholarship)",
+    "More than 5 years since high school",
+    "Previous Saudi scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/visa-and-arrival",
+    "quote": "a missing attestation, an incorrect photo, or an out-of-date medical result is the most common cause of delays.",
+    "language": "en"
+   },
+   {
+    "url": "https://faculty.ksu.edu.sa/sites/default/files/KSU%20Scholarship%20Flyer%20EN.pdf",
+    "quote": "The applicant must be between the ages of 17 and 25 .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SA",
+  "attribute": "language_requirements",
+  "value_uz": "Ko'pchilik davlat bakalavr dasturlari arab tilida – arab tilini bilmaganlar avval 1 yillik arab tili diplom dasturiga qabul qilinadi (KSU). Ingliz tilidagi dasturlar (KAUST, ko'p STEM/magistratura, xususiy): IELTS ~5.5–6.5 / TOEFL iBT; KAU granti uchun IELTS 5 yoki TOEFL iBT 61.",
+  "value": {
+   "value_text": "Most public UG programmes in Arabic (non-Arabic speakers do Arabic diploma first); English-medium (KAUST, STEM/grad, private): IELTS 5.5-6.5; KAU scholarship IELTS 5/TOEFL iBT 61.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/admissions-and-application",
+    "quote": "Arabic-medium (most public undergrad) Arabic proficiency; some offer a preparatory year English-medium (KAUST, many STEM/grad, private) IELTS ~5.5-6.5 or equivalent TOEFL iBT",
+    "language": "en"
+   },
+   {
+    "url": "https://faculty.ksu.edu.sa/sites/default/files/KSU%20Scholarship%20Flyer%20EN.pdf",
+    "quote": "Non-Arabic-speaking applicants nominated for admission to any track of Common First Year or bachelor's degree programs will first be admitted to the Diploma Program of Proficiency in the Arabic Language.",
+    "language": "en"
+   },
+   {
+    "url": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+    "quote": "TOEFL (IBT) 61 TOEFL (CBT) 173 TOEFL (PBT) 500 IELTS 5",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SA",
+  "attribute": "hidden_costs",
+  "value_uz": "Qo'shimcha xarajatlar: hujjatlarni legalizatsiya (O'zbekiston TIV + Saudiya elchixonasi), tibbiy ko'rik, kelgandagi dastlabki xarajatlar uchun 3 000–5 000 SAR zaxira; o'zi to'laganlar uchun tibbiy sug'urta. Grant oluvchilarga aviachipta, sug'urta va kelish nafaqasi beriladi.",
+  "value": {
+   "value_text": "Document attestation, medical exam, SAR 3,000-5,000 settling-in buffer, insurance if self-funded.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Document attestation",
+    "Medical examination",
+    "Settling-in buffer SAR 3,000-5,000",
+    "Health insurance (self-funded)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/costs-and-funding",
+    "quote": "A settling-in buffer (SAR 3,000-5,000) for first-week costs before your stipend or banking is set up",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/visa-and-arrival",
+    "quote": "Saudi authorities often require key documents to be attested or legalised in your home country before they are accepted",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SA",
+  "attribute": "healthcare_students",
+  "value_uz": "Xalqaro talabalar uchun tibbiy sug'urta odatda majburiy; grant paketlarida (KSU – talaba va oila a'zolari uchun tibbiy xizmat) va KAUSTda kiritilgan. Zamonaviy xususiy va davlat shifoxonalari mavjud.",
+  "value": {
+   "value_text": "Medical insurance generally required; included in scholarship packages (KSU healthcare for student & family) and at KAUST.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/costs-and-funding",
+    "quote": "International students in Saudi Arabia are generally required to hold medical insurance , which is often included in scholarship packages and at KAUST",
+    "language": "en"
+   },
+   {
+    "url": "https://faculty.ksu.edu.sa/sites/default/files/KSU%20Scholarship%20Flyer%20EN.pdf",
+    "quote": "Healthcare benefits for the student and family members.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SA",
+  "attribute": "graduate_job_market",
+  "value_uz": "Vision 2030 ustuvor sohalarida (muhandislik, IT, energetika, sog'liqni saqlash) malakali bitiruvchilarga talab bor, lekin Nitaqat (Saudizatsiya) ko'p lavozimlarda saudiyaliklarga ustunlik beradi; ishga kirish faqat ish beruvchi homiyligida.",
+  "value": {
+   "value_text": "Demand in Vision 2030 sectors; Nitaqat prioritises Saudis; employer sponsorship required.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/work-and-career",
+    "quote": "Demand is real in Vision 2030 priority sectors , and skilled graduates are sought after — but the Saudization policy (Nitaqat) prioritises hiring Saudi nationals for many roles.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SA",
+  "attribute": "top_universities_by_field",
+  "value_uz": "STEM magistratura/PhD – KAUST (Thuval); keng profil, tibbiyot, muhandislik – King Saud University (Riyod); King Abdulaziz University (Jidda); muhandislik/neft – KFUPM (Dahran); islomshunoslik va arab tili – Madina Islom universiteti; xususiy ingliz tilida – Alfaisal, Prince Sultan.",
+  "value": {
+   "value_text": "KAUST (STEM grad), KSU, KAU, KFUPM (engineering/petroleum), Islamic University of Madinah (Islamic studies), Alfaisal/PSU (private).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "KAUST",
+    "King Saud University",
+    "King Abdulaziz University",
+    "KFUPM",
+    "Islamic University of Madinah"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/programs-and-universities",
+    "quote": "Compare Saudi Arabia's universities — fully-funded KAUST in Thuwal, public giants King Saud, King Abdulaziz, and KFUPM, the Islamic University of Madinah, and private universities like Alfaisal, Prince Sultan, and Effat.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SA",
+  "attribute": "country_scholarships",
+  "value_uz": "Saudiya hukumati granti (davlat universitetlari orqali, Ta'lim vazirligi 'Study in Saudi' tizimi): bepul o'qish, oylik stipendiya, yotoqxona, aviachipta, tibbiy xizmat. KAUST – barcha qabul qilingan magistr/PhDlar uchun to'liq moliyalash. Xususiy universitetlarda qisman chegirmalar.",
+  "value": {
+   "value_text": "Saudi Government Scholarship via public universities (free tuition, stipend, housing, airfare, healthcare); KAUST full funding for all admitted grad students.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Saudi Government Scholarship (KSU, KAU, KFUPM, IU Madinah, etc.)",
+    "KAUST Fellowship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/costs-and-funding",
+    "quote": "At many public universities , the scholarship is built into international admission — free tuition, a stipend, housing, and airfare.",
+    "language": "en"
+   },
+   {
+    "url": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+    "quote": "to non-Saudi students (male or female) residing outside the Kingdom to study at higher education institutions in the Kingdom of Saudi Arabia.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "SA",
+  "attribute": "uzbek_community",
+  "value_uz": "O'zbek talabalari asosan islomshunoslik va arab tili yo'nalishlarida o'qiydi: masalan, 2026-yil oktyabrida Madinadagi Taiba universitetida 11 nafar O'zbekiston fuqarosi (6 nafari arab tili, 5 nafari islomshunoslik) tahsil olayotgani ma'lum qilingan. Riyodda O'zbekiston elchixonasi, Jiddada bosh konsullik ishlaydi.",
+  "value": {
+   "value_text": "Uzbek students mainly in Islamic studies/Arabic; e.g. 11 Uzbek citizens at Taibah University (Oct 2026).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://dunyo.info/en/news/saudovskiy-universitet-zainteresovan-v-sotrudnichestve-s-vuzami-uzbekistana",
+    "quote": "According to her, 11 citizens of Uzbekistan are currently studying at the university, including seven female and four male students.",
+    "language": "en"
+   }
+  ]
+ }
+]

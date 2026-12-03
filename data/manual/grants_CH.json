@@ -1,0 +1,1179 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "Swiss Government Excellence Scholarships",
+  "name_uz": "Shveytsariya hukumatining mukammallik stipendiyalari (ESKAS)",
+  "website": "https://www.sbfi.admin.ch/scholarships_en",
+  "provider": "Federal Commission for Scholarships for Foreign Students (FCS/ESKAS), SERI",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Shveytsariya Ta'lim, tadqiqot va innovatsiyalar davlat kotibiyati (SERI/SBFI) — Xorijiy talabalar uchun stipendiyalar federal komissiyasi (FCS/ESKAS).",
+  "value": {
+   "value_text": "FCS (ESKAS) / SERI",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships-at-a-glance",
+    "quote": "Recipients are selected by the awarding body, the Federal Commission for Scholarships for Foreign Students (FCS aka ESKAS).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "Swiss Government Excellence Scholarships",
+  "name_uz": "Shveytsariya hukumatining mukammallik stipendiyalari (ESKAS)",
+  "website": "https://www.sbfi.admin.ch/scholarships_en",
+  "provider": "Federal Commission for Scholarships for Foreign Students (FCS/ESKAS), SERI",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://www.sbfi.admin.ch/scholarships_en",
+  "value": {
+   "value_text": "https://www.sbfi.admin.ch/scholarships_en",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sbfi.admin.ch/scholarships_en",
+    "quote": "The scholarship programme is currently open to applicants from 183 countries.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "Swiss Government Excellence Scholarships",
+  "name_uz": "Shveytsariya hukumatining mukammallik stipendiyalari (ESKAS)",
+  "website": "https://www.sbfi.admin.ch/scholarships_en",
+  "provider": "Federal Commission for Scholarships for Foreign Students (FCS/ESKAS), SERI",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: oylik stipendiya (2 450 CHF), PhD stipendiyasida o'qish to'lovi ozod; tibbiy sug'urta va uy-joy yordami. Bakalavr/magistratura uchun berilmaydi.",
+  "value": {
+   "value_text": "Monthly stipend CHF 2,450 + tuition waiver for PhD; research/PhD only",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sbfi.admin.ch/scholarships_en",
+    "quote": "(max. age: 35 / funding: CHF 2450.--/month)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "Swiss Government Excellence Scholarships",
+  "name_uz": "Shveytsariya hukumatining mukammallik stipendiyalari (ESKAS)",
+  "website": "https://www.sbfi.admin.ch/scholarships_en",
+  "provider": "Federal Commission for Scholarships for Foreign Students (FCS/ESKAS), SERI",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oyiga 2 450 CHF (2027/28).",
+  "value": {
+   "value_text": "CHF 2,450 per month",
+   "number_min": 2450,
+   "number_max": 2450,
+   "unit": "CHF/month",
+   "currency": "CHF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sbfi.admin.ch/scholarships_en",
+    "quote": "(max. age: 35 / funding: CHF 2450.--/month)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "Swiss Government Excellence Scholarships",
+  "name_uz": "Shveytsariya hukumatining mukammallik stipendiyalari (ESKAS)",
+  "website": "https://www.sbfi.admin.ch/scholarships_en",
+  "provider": "Federal Commission for Scholarships for Foreign Students (FCS/ESKAS), SERI",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "PhD stipendiyasi (Shveytsariyada to'liq PhD, 3 yil) va tadqiqot stipendiyasi (boshqa davlatda PhD qilayotganlar uchun 9–12 oy); 2027/28 dan postdok stipendiyalari berilmaydi. Magistr darajasi talab qilinadi; yosh chegarasi 35.",
+  "value": {
+   "value_text": "PhD scholarships and research scholarships (no bachelor/master)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "phd",
+    "short"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.eda.admin.ch/countries/uzbekistan/en/home/services/scholarships.html",
+    "quote": "University research fellowships for scholars or doctorates at Swiss universities, federal institutes of technology and universities of applied sciences (no scholarships for bachelor or masters studies)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "Swiss Government Excellence Scholarships",
+  "name_uz": "Shveytsariya hukumatining mukammallik stipendiyalari (ESKAS)",
+  "website": "https://www.sbfi.admin.ch/scholarships_en",
+  "provider": "Federal Commission for Scholarships for Foreign Students (FCS/ESKAS), SERI",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha akademik sohalar.",
+  "value": {
+   "value_text": "All academic fields",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sbfi.admin.ch/scholarships_en",
+    "quote": "These scholarships are available to postgraduate researchers in any discipline",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "Swiss Government Excellence Scholarships",
+  "name_uz": "Shveytsariya hukumatining mukammallik stipendiyalari (ESKAS)",
+  "website": "https://www.sbfi.admin.ch/scholarships_en",
+  "provider": "Federal Commission for Scholarships for Foreign Students (FCS/ESKAS), SERI",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — O'zbekiston 183 ta mamlakat ro'yxatida; Toshkentdagi Shveytsariya elchixonasi stipendiyani e'lon qiladi va arizalar shu yerga topshiriladi.",
+  "value": {
+   "value_text": "Yes, Uzbekistan is an eligible country",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://research.swiss/?p=613",
+    "quote": "Uruguay, Uzbekistan, Vanuatu",
+    "language": "en"
+   },
+   {
+    "url": "https://www.eda.admin.ch/countries/uzbekistan/en/home/services/scholarships.html",
+    "quote": "Through the Federal Commission for Scholarships for Foreign Students (FCS), the Swiss Confederation awards various post-graduate scholarships to foreign scholars of all disciplines",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "Swiss Government Excellence Scholarships",
+  "name_uz": "Shveytsariya hukumatining mukammallik stipendiyalari (ESKAS)",
+  "website": "https://www.sbfi.admin.ch/scholarships_en",
+  "provider": "Federal Commission for Scholarships for Foreign Students (FCS/ESKAS), SERI",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Ariza 2026-yil 20-avgustdan ochiq; muddat har bir davlat uchun alohida (odatda noyabr–dekabr), Toshkentdagi Shveytsariya elchixonasi orqali. Har yili takrorlanadi; natijalar may oxirigacha.",
+  "value": {
+   "value_text": "Opens 20 Aug 2026; country-specific deadline (usually Nov–Dec)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sbfi.admin.ch/scholarships_en",
+    "quote": "Applications are open starting August 20, 2026.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sbfi.admin.ch/scholarships_en",
+    "quote": "By the end of May at the latest, the FCS will announce its decisions regarding the scholarship awards for the following academic year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "Swiss Government Excellence Scholarships",
+  "name_uz": "Shveytsariya hukumatining mukammallik stipendiyalari (ESKAS)",
+  "website": "https://www.sbfi.admin.ch/scholarships_en",
+  "provider": "Federal Commission for Scholarships for Foreign Students (FCS/ESKAS), SERI",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "To'liq CV, Shveytsariyadagi ilmiy rahbarning qo'llab-quvvatlash xati (majburiy), tadqiqot loyihasi (bitta), diplomlar, tavsiyanomalar, pasport.",
+  "value": {
+   "value_text": "CV, letter of support from Swiss supervisor, research proposal, diplomas, references",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "CV",
+    "letter of support from Swiss academic supervisor",
+    "research project proposal",
+    "diplomas and transcripts",
+    "recommendation letters"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships-at-a-glance",
+    "quote": "Each applicant must find a supervisor in Switzerland to endorse the proposed research project and write a letter of support.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "Swiss Government Excellence Scholarships",
+  "name_uz": "Shveytsariya hukumatining mukammallik stipendiyalari (ESKAS)",
+  "website": "https://www.sbfi.admin.ch/scholarships_en",
+  "provider": "Federal Commission for Scholarships for Foreign Students (FCS/ESKAS), SERI",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Arizalar Shveytsariya diplomatik vakolatxonasiga topshiriladi; FCS uch mezon bo'yicha baholaydi: nomzod profili, loyiha sifati, kelajakdagi hamkorlik salohiyati. Qarorlar may oxirigacha.",
+  "value": {
+   "value_text": "Submitted to Swiss embassy; FCS evaluates candidate, project, synergies; decisions by end of May",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sbfi.admin.ch/scholarships_en",
+    "quote": "Applications are submitted to Swiss diplomatic representations. The FCS assesses scholarship applications according to three criteria.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "ETH Excellence Scholarship & Opportunity Programme (ESOP)",
+  "name_uz": "ETH Zurich mukammallik stipendiyasi (ESOP)",
+  "website": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+  "provider": "ETH Zurich / ETH Foundation",
+  "recurring": true,
+  "university": "ETH Zurich",
+  "attribute": "provider",
+  "value_uz": "ETH Zurich va ETH Foundation.",
+  "value": {
+   "value_text": "ETH Zurich / ETH Foundation",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+    "quote": "The Excellence Scholarship & Opportunity Programme (ESOP) supports students with a scholarship, mentorship and a network of the ETH Foundation.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "ETH Excellence Scholarship & Opportunity Programme (ESOP)",
+  "name_uz": "ETH Zurich mukammallik stipendiyasi (ESOP)",
+  "website": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+  "provider": "ETH Zurich / ETH Foundation",
+  "recurring": true,
+  "university": "ETH Zurich",
+  "attribute": "official_url",
+  "value_uz": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+  "value": {
+   "value_text": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+    "quote": "ETH Zurich supports excellent Master's students (no MAS) with the following scholarship programme",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "ETH Excellence Scholarship & Opportunity Programme (ESOP)",
+  "name_uz": "ETH Zurich mukammallik stipendiyasi (ESOP)",
+  "website": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+  "provider": "ETH Zurich / ETH Foundation",
+  "recurring": true,
+  "university": "ETH Zurich",
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish va yashash xarajatlari + o'qish to'lovidan ozod qilish, mentorlik.",
+  "value": {
+   "value_text": "Full study and living costs + tuition waiver",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+    "quote": "The scholarship covers the full study and living costs during the Master’s degree course.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "ETH Excellence Scholarship & Opportunity Programme (ESOP)",
+  "name_uz": "ETH Zurich mukammallik stipendiyasi (ESOP)",
+  "website": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+  "provider": "ETH Zurich / ETH Foundation",
+  "recurring": true,
+  "university": "ETH Zurich",
+  "attribute": "amount",
+  "value_uz": "Semestriga 12 000 CHF (2027 kuzidan — 13 500 CHF) + o'qish to'lovidan ozod; magistratura davomida (3–4 semestr). 2027/28 uchun ~60 ta stipendiya.",
+  "value": {
+   "value_text": "CHF 12,000 per semester (13,500 from HS27) + tuition waiver",
+   "number_min": 12000,
+   "number_max": 13500,
+   "unit": "CHF/semester",
+   "currency": "CHF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+    "quote": "The Excellence Scholarship/ESOP consists of a scholarship covering living and study expenses (CHF 12'000 per semester, from HS27 onwards 13'500 CHF) as well as a tuition fee waiver.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "ETH Excellence Scholarship & Opportunity Programme (ESOP)",
+  "name_uz": "ETH Zurich mukammallik stipendiyasi (ESOP)",
+  "website": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+  "provider": "ETH Zurich / ETH Foundation",
+  "recurring": true,
+  "university": "ETH Zurich",
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura.",
+  "value": {
+   "value_text": "Master's",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+    "quote": "ESOP is awarded for the regular duration of the Master’s programme (three or four semesters).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "ETH Excellence Scholarship & Opportunity Programme (ESOP)",
+  "name_uz": "ETH Zurich mukammallik stipendiyasi (ESOP)",
+  "website": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+  "provider": "ETH Zurich / ETH Foundation",
+  "recurring": true,
+  "university": "ETH Zurich",
+  "attribute": "eligible_fields",
+  "value_uz": "ETH dagi barcha magistratura dasturlari.",
+  "value": {
+   "value_text": "All ETH master's programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business",
+    "arts",
+    "agriculture"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+    "quote": "ETH Zurich supports excellent Master's students (no MAS)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "ETH Excellence Scholarship & Opportunity Programme (ESOP)",
+  "name_uz": "ETH Zurich mukammallik stipendiyasi (ESOP)",
+  "website": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+  "provider": "ETH Zurich / ETH Foundation",
+  "recurring": true,
+  "university": "ETH Zurich",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — fuqarolik cheklovi yo'q; xorijiy bakalavr diplomi bilan noyabr oynasida topshiriladi.",
+  "value": {
+   "value_text": "Yes, no nationality restriction",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://ethz.ch/en/studies/master/application/dates.html",
+    "quote": "This application window is mandatory for: students with a Bachelor's degree from outside Switzerland students who wish to apply for the Excellence & Opportunity Scholarship Programme (ESOP)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "ETH Excellence Scholarship & Opportunity Programme (ESOP)",
+  "name_uz": "ETH Zurich mukammallik stipendiyasi (ESOP)",
+  "website": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+  "provider": "ETH Zurich / ETH Foundation",
+  "recurring": true,
+  "university": "ETH Zurich",
+  "attribute": "min_gpa",
+  "value_uz": "Bakalavr bo'yicha kursdoshlarning eng yaxshi 10% ichida (A baho).",
+  "value": {
+   "value_text": "Top 10% of bachelor's cohort",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+    "quote": "Very good result in Bachelor’s degree programme (top 10% of Bachelor’s degree programme = grade A; this is based on self-assessment).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "ETH Excellence Scholarship & Opportunity Programme (ESOP)",
+  "name_uz": "ETH Zurich mukammallik stipendiyasi (ESOP)",
+  "website": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+  "provider": "ETH Zurich / ETH Foundation",
+  "recurring": true,
+  "university": "ETH Zurich",
+  "attribute": "deadline",
+  "value_uz": "Har yili 1–30-noyabr (keyingi: 2026-yil 30-noyabr, 11:59 MEZ) — 2027 kuzgi semestr uchun.",
+  "value": {
+   "value_text": "1–30 November yearly",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+    "quote": "The next application window is open Nov, 1 - Nov, 30 2026, 11.59h, MEZ for a start in the Master programme in HS27.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "ETH Excellence Scholarship & Opportunity Programme (ESOP)",
+  "name_uz": "ETH Zurich mukammallik stipendiyasi (ESOP)",
+  "website": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+  "provider": "ETH Zurich / ETH Foundation",
+  "recurring": true,
+  "university": "ETH Zurich",
+  "attribute": "selection_process",
+  "value_uz": "Magistratura arizasi (eApply) bilan birga; tanlov fevralda telefon/video intervyuni o'z ichiga olishi mumkin.",
+  "value": {
+   "value_text": "Via eApply with master's application; possible interview in February",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+    "quote": "the selection process might include a phone/VC interview in February",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "EPFL Master Excellence Fellowships",
+  "name_uz": "EPFL magistratura mukammallik stipendiyalari",
+  "website": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+  "provider": "EPFL",
+  "recurring": true,
+  "university": "EPFL",
+  "attribute": "provider",
+  "value_uz": "EPFL (Lozanna).",
+  "value": {
+   "value_text": "EPFL",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+    "quote": "These fellowships, worth CHF 10,000 per semester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "EPFL Master Excellence Fellowships",
+  "name_uz": "EPFL magistratura mukammallik stipendiyalari",
+  "website": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+  "provider": "EPFL",
+  "recurring": true,
+  "university": "EPFL",
+  "attribute": "official_url",
+  "value_uz": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+  "value": {
+   "value_text": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+    "quote": "These fellowships, worth CHF 10,000 per semester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "EPFL Master Excellence Fellowships",
+  "name_uz": "EPFL magistratura mukammallik stipendiyalari",
+  "website": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+  "provider": "EPFL",
+  "recurring": true,
+  "university": "EPFL",
+  "attribute": "coverage",
+  "value_uz": "Qisman: semestriga 10 000 CHF stipendiya (o'qish to'lovi alohida to'lanadi).",
+  "value": {
+   "value_text": "CHF 10,000 per semester stipend",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+    "quote": "These fellowships, worth CHF 10,000 per semester, are available to students who have obtained their Bachelor’s degree at EPFL, as well as to those who have begun their university studies at another institution.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "EPFL Master Excellence Fellowships",
+  "name_uz": "EPFL magistratura mukammallik stipendiyalari",
+  "website": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+  "provider": "EPFL",
+  "recurring": true,
+  "university": "EPFL",
+  "attribute": "amount",
+  "value_uz": "Semestriga 10 000 CHF (yiliga 20 000 CHF).",
+  "value": {
+   "value_text": "CHF 10,000 per semester",
+   "number_min": 10000,
+   "number_max": 10000,
+   "unit": "CHF/semester",
+   "currency": "CHF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+    "quote": "These fellowships, worth CHF 10,000 per semester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "EPFL Master Excellence Fellowships",
+  "name_uz": "EPFL magistratura mukammallik stipendiyalari",
+  "website": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+  "provider": "EPFL",
+  "recurring": true,
+  "university": "EPFL",
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura.",
+  "value": {
+   "value_text": "Master's",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+    "quote": "allow students to concentrate on their Master’s studies",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "EPFL Master Excellence Fellowships",
+  "name_uz": "EPFL magistratura mukammallik stipendiyalari",
+  "website": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+  "provider": "EPFL",
+  "recurring": true,
+  "university": "EPFL",
+  "attribute": "eligible_fields",
+  "value_uz": "EPFL magistraturalari: muhandislik, IT, tabiiy fanlar, arxitektura, menejment.",
+  "value": {
+   "value_text": "EPFL master's fields",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "arts",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.epfl.ch/education/master/programs/",
+    "quote": "29 Master’s programs are currently taught at EPFL.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "EPFL Master Excellence Fellowships",
+  "name_uz": "EPFL magistratura mukammallik stipendiyalari",
+  "website": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+  "provider": "EPFL",
+  "recurring": true,
+  "university": "EPFL",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — boshqa universitetda o'qigan (xorijiy) talabalar ham topshirishi mumkin, fuqarolik cheklovi yo'q.",
+  "value": {
+   "value_text": "Yes, open to external applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+    "quote": "are available to students who have obtained their Bachelor’s degree at EPFL, as well as to those who have begun their university studies at another institution",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "EPFL Master Excellence Fellowships",
+  "name_uz": "EPFL magistratura mukammallik stipendiyalari",
+  "website": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+  "provider": "EPFL",
+  "recurring": true,
+  "university": "EPFL",
+  "attribute": "deadline",
+  "value_uz": "Magistraturaning 1-ariza oynasi: 15-dekabr (IS-Academia orqali); keyingi: 2026-yil 15-dekabr. Kech ariza stipendiyaga kirmaydi.",
+  "value": {
+   "value_text": "15 December yearly",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+    "quote": "December 15 for applications submitted via IS-Academia.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "EPFL Master Excellence Fellowships",
+  "name_uz": "EPFL magistratura mukammallik stipendiyalari",
+  "website": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+  "provider": "EPFL",
+  "recurring": true,
+  "university": "EPFL",
+  "attribute": "selection_process",
+  "value_uz": "Akademik natijalar asosiy, shuningdek tadqiqot (nashrlar, mukofotlar), tadbirkorlik, ijtimoiy faollik hisobga olinadi; magistratura arizasida belgini qo'yish va hujjatlar topshirish kerak.",
+  "value": {
+   "value_text": "Academic record + research/entrepreneurship/civic achievements",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+    "quote": "While the academic background is a crucial point in the evaluation of applications, EPFL also takes into consideration the candidates’ experiences in various areas such as research",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "Geneva Graduate Institute Master Financial Aid",
+  "name_uz": "IHEID magistratura moliyaviy yordami",
+  "website": "https://www.graduateinstitute.ch/fees-financial-aid",
+  "provider": "Geneva Graduate Institute",
+  "recurring": true,
+  "university": "Geneva Graduate Institute",
+  "attribute": "provider",
+  "value_uz": "Geneva Graduate Institute (IHEID), donorlar va solidarlik fondi.",
+  "value": {
+   "value_text": "Geneva Graduate Institute",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.graduateinstitute.ch/fees-financial-aid",
+    "quote": "We invest over CHF 2 million each year to support our students throughout their studies, thanks to our donors and solidarity fund.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "Geneva Graduate Institute Master Financial Aid",
+  "name_uz": "IHEID magistratura moliyaviy yordami",
+  "website": "https://www.graduateinstitute.ch/fees-financial-aid",
+  "provider": "Geneva Graduate Institute",
+  "recurring": true,
+  "university": "Geneva Graduate Institute",
+  "attribute": "official_url",
+  "value_uz": "https://www.graduateinstitute.ch/fees-financial-aid",
+  "value": {
+   "value_text": "https://www.graduateinstitute.ch/fees-financial-aid",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.graduateinstitute.ch/fees-financial-aid",
+    "quote": "We invest over CHF 2 million each year to support our students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "Geneva Graduate Institute Master Financial Aid",
+  "name_uz": "IHEID magistratura moliyaviy yordami",
+  "website": "https://www.graduateinstitute.ch/fees-financial-aid",
+  "provider": "Geneva Graduate Institute",
+  "recurring": true,
+  "university": "Geneva Graduate Institute",
+  "attribute": "coverage",
+  "value_uz": "To'liq yoki qisman stipendiya (2 yil uchun maksimal 20 000 CHF) va/yoki o'qish to'lovini kamaytirish.",
+  "value": {
+   "value_text": "Full or partial scholarship (max CHF 20,000) and/or tuition reduction",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.graduateinstitute.ch/fees-financial-aid",
+    "quote": "Full or partial scholarship (maximum CHF 20'000) for two years Tuition reduction",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "Geneva Graduate Institute Master Financial Aid",
+  "name_uz": "IHEID magistratura moliyaviy yordami",
+  "website": "https://www.graduateinstitute.ch/fees-financial-aid",
+  "provider": "Geneva Graduate Institute",
+  "recurring": true,
+  "university": "Geneva Graduate Institute",
+  "attribute": "amount",
+  "value_uz": "Maksimal 20 000 CHF (2 yil uchun) + to'lov chegirmasi.",
+  "value": {
+   "value_text": "Up to CHF 20,000",
+   "number_min": 0,
+   "number_max": 20000,
+   "unit": "CHF",
+   "currency": "CHF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.graduateinstitute.ch/fees-financial-aid",
+    "quote": "Full or partial scholarship (maximum CHF 20'000) for two years",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "Geneva Graduate Institute Master Financial Aid",
+  "name_uz": "IHEID magistratura moliyaviy yordami",
+  "website": "https://www.graduateinstitute.ch/fees-financial-aid",
+  "provider": "Geneva Graduate Institute",
+  "recurring": true,
+  "university": "Geneva Graduate Institute",
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura (PhD uchun alohida 4 yillik paket: yiliga 20 000 CHF).",
+  "value": {
+   "value_text": "Master's",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.graduateinstitute.ch/fees-financial-aid",
+    "quote": "Financial aid is available to students enrolling in a Master programmes at the Institute.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "Geneva Graduate Institute Master Financial Aid",
+  "name_uz": "IHEID magistratura moliyaviy yordami",
+  "website": "https://www.graduateinstitute.ch/fees-financial-aid",
+  "provider": "Geneva Graduate Institute",
+  "recurring": true,
+  "university": "Geneva Graduate Institute",
+  "attribute": "eligible_fields",
+  "value_uz": "Xalqaro munosabatlar, iqtisod, huquq, tarix, antropologiya/sotsiologiya, rivojlanish.",
+  "value": {
+   "value_text": "IHEID fields",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "social_sciences",
+    "law",
+    "business",
+    "humanities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.graduateinstitute.ch/master-phd-programmes",
+    "quote": "INTERDISCIPLINARY MASTER ANTHROPOLOGY & SOCIOLOGY INTERNATIONAL ECONOMICS INTERNATIONAL HISTORY & POLITICS INTERNATIONAL LAW",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "Geneva Graduate Institute Master Financial Aid",
+  "name_uz": "IHEID magistratura moliyaviy yordami",
+  "website": "https://www.graduateinstitute.ch/fees-financial-aid",
+  "provider": "Geneva Graduate Institute",
+  "recurring": true,
+  "university": "Geneva Graduate Institute",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — barcha mamlakatlardan; mezon: akademik yutuq va moliyaviy ehtiyoj.",
+  "value": {
+   "value_text": "Yes, regardless of origin",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.graduateinstitute.ch/fees-financial-aid",
+    "quote": "strives to attract talented scholars from around the world, regardless of origin and financial ability",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "Geneva Graduate Institute Master Financial Aid",
+  "name_uz": "IHEID magistratura moliyaviy yordami",
+  "website": "https://www.graduateinstitute.ch/fees-financial-aid",
+  "provider": "Geneva Graduate Institute",
+  "recurring": true,
+  "university": "Geneva Graduate Institute",
+  "attribute": "deadline",
+  "value_uz": "Faqat yanvar muddatida (2027-yil 14-yanvar), qabul arizasi bilan birga; keyin so'rab bo'lmaydi.",
+  "value": {
+   "value_text": "14 January yearly (with admission application)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-14",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.graduateinstitute.ch/admissions",
+    "quote": "14 January (CHF 100) – All programmes. This is the only deadline when master programme applicants can submit financial aid requests.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "Geneva Graduate Institute Master Financial Aid",
+  "name_uz": "IHEID magistratura moliyaviy yordami",
+  "website": "https://www.graduateinstitute.ch/fees-financial-aid",
+  "provider": "Geneva Graduate Institute",
+  "recurring": true,
+  "university": "Geneva Graduate Institute",
+  "attribute": "required_documents",
+  "value_uz": "Daromad isboti, soliq hujjatlari, bank ko'chirmalari va boshqa moliyaviy hujjatlar; tashqi stipendiya takliflari (bo'lsa).",
+  "value": {
+   "value_text": "Proof of income, tax statements, bank statements",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "proof of income",
+    "tax statements",
+    "bank statements",
+    "external scholarship offers"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.graduateinstitute.ch/fees-financial-aid",
+    "quote": "You will need to submit proof of income, tax statements, bank statements, and other relevant financial documents.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CH",
+  "name": "Geneva Graduate Institute Master Financial Aid",
+  "name_uz": "IHEID magistratura moliyaviy yordami",
+  "website": "https://www.graduateinstitute.ch/fees-financial-aid",
+  "provider": "Geneva Graduate Institute",
+  "recurring": true,
+  "university": "Geneva Graduate Institute",
+  "attribute": "selection_process",
+  "value_uz": "Moliyaviy yordam qo'mitasi akademik yutuq, moliyaviy ehtiyoj va mablag' mavjudligiga qarab baholaydi; qaror qabul xati bilan birga.",
+  "value": {
+   "value_text": "Financial Aid Committee: merit, need, funds",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.graduateinstitute.ch/fees-financial-aid",
+    "quote": "The Financial Aid Committee assesses applications based on academic excellence, financial need, and availability of funds.",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1030 @@
+[
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "University of Science and Technology of China",
+  "name_uz": "Xitoy fan va texnologiya universiteti (USTC)",
+  "city": "Hefei",
+  "website": "https://en.ustc.edu.cn/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar qabuli: https://ic.ustc.edu.cn/en/v7info.php?Nav_x=5",
+  "value": {
+   "value_text": "https://ic.ustc.edu.cn/en/v7info.php?Nav_x=5",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ic.ustc.edu.cn/en/v7info.php?Nav_x=5",
+    "quote": "The University currently offers 40 undergraduate programs across 15 disciplines for international students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "University of Science and Technology of China",
+  "name_uz": "Xitoy fan va texnologiya universiteti (USTC)",
+  "city": "Hefei",
+  "website": "https://en.ustc.edu.cn/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings reytingida 132-o'rin (teng); THE – 51-o'rin",
+  "value": {
+   "value_text": "QS World",
+   "number_min": 132,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Science_and_Technology_of_China",
+    "quote": "QS World [ 22 ] General =132",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "University of Science and Technology of China",
+  "name_uz": "Xitoy fan va texnologiya universiteti (USTC)",
+  "city": "Hefei",
+  "website": "https://en.ustc.edu.cn/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: tabiiy fanlar, muhandislik, IT/informatika, biznes, ijtimoiy fanlar.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "engineering",
+    "it",
+    "business",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ic.ustc.edu.cn/en/v7info.php?Nav_x=5",
+    "quote": "including Mathematics, Physics, Chemistry, Materials Sciences, Life Sciences, Engineering Sciences, Electronic Information, Computer Science, Geophysical Sciences, Environmental Science and Engineering, Management Sciences, Artificial Intelligence",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "University of Science and Technology of China",
+  "name_uz": "Xitoy fan va texnologiya universiteti (USTC)",
+  "city": "Hefei",
+  "website": "https://en.ustc.edu.cn/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (xitoy tilida): Matematika, Fizika, Kimyo, Materialshunoslik, Hayot fanlari, Elektron axborot, Kompyuter fanlari, Sun'iy intellekt, Yadro muhandisligi, Menejment. Magistratura (ingliz va xitoy tilida): Kompyuter fanlari, Dasturiy injiniring, MBA, Davlat boshqaruvi (MPA), Materialshunoslik, Fizika.",
+  "value": {
+   "value_text": "BSc Mathematics (ZH); BSc Physics (ZH); BSc Computer Science (ZH); BSc Artificial Intelligence (ZH); BSc Nuclear Engineering (ZH); BSc Management Sciences (ZH); MSc Computer Science (EN); MSc Software Engineering (EN); MBA (EN); MPA (EN); MSc Materials Science and Engineering (EN/ZH)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Mathematics (ZH)",
+    "BSc Physics (ZH)",
+    "BSc Computer Science (ZH)",
+    "BSc Artificial Intelligence (ZH)",
+    "BSc Nuclear Engineering (ZH)",
+    "BSc Management Sciences (ZH)",
+    "MSc Computer Science (EN)",
+    "MSc Software Engineering (EN)",
+    "MBA (EN)",
+    "MPA (EN)",
+    "MSc Materials Science and Engineering (EN/ZH)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ic.ustc.edu.cn/en/v7info.php?Nav_x=5",
+    "quote": "Atmospheric Sciences, Geological Sciences and Nuclear Engineering.",
+    "language": "en"
+   },
+   {
+    "url": "https://ic.ustc.edu.cn/?abroad=75",
+    "quote": "2027 Master’s Programs for International Students at USTC (English-Taught)",
+    "language": "en"
+   },
+   {
+    "url": "https://ic.ustc.edu.cn/?abroad=75",
+    "quote": "The total tuition fee is RMB 100,000 for each of the Master’s programs in Computer Science and Software Engineering, RMB 120,000 for the Master of Public Administration program, and RMB 150,000 for the Master of Business Administration (MBA)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "University of Science and Technology of China",
+  "name_uz": "Xitoy fan va texnologiya universiteti (USTC)",
+  "city": "Hefei",
+  "website": "https://en.ustc.edu.cn/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr: yiliga 26 000 CNY (+ sug'urta 800 CNY). Magistratura: aksariyat dasturlar yiliga 30 000 CNY; Kompyuter fanlari va Dasturiy injiniring – jami 100 000 CNY, MPA – 120 000 CNY, MBA – 150 000 CNY.",
+  "value": {
+   "value_text": "UG CNY 26,000/year; most master programmes CNY 30,000/year; CS/SE total CNY 100,000; MPA 120,000; MBA 150,000",
+   "number_min": 26000,
+   "number_max": 30000,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ic.ustc.edu.cn/?abroad=4801",
+    "quote": "1. Tuition fee: 26,000 RMB per academic year 2. Insurance fee: 800 RMB per academic year",
+    "language": "en"
+   },
+   {
+    "url": "https://ic.ustc.edu.cn/?abroad=75",
+    "quote": "Tuition for all other master’s programs is RMB 30,000 per academic year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "University of Science and Technology of China",
+  "name_uz": "Xitoy fan va texnologiya universiteti (USTC)",
+  "city": "Hefei",
+  "website": "https://en.ustc.edu.cn/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampus yotoqxonasi xona turiga qarab oyiga 500–1 000 CNY.",
+  "value": {
+   "value_text": "On-campus dormitory CNY 500–1,000/month",
+   "number_min": 500,
+   "number_max": 1000,
+   "unit": "CNY/month",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ic.ustc.edu.cn/?abroad=4801",
+    "quote": "Accommodation fee for on-campus dormitories varying from 500–1,000 RMB per month depending on room type and size",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "University of Science and Technology of China",
+  "name_uz": "Xitoy fan va texnologiya universiteti (USTC)",
+  "city": "Hefei",
+  "website": "https://en.ustc.edu.cn/",
+  "attribute": "university_scholarships",
+  "value_uz": "USTC Scholarship (iqtidorli abituriyentlar uchun), CAS-ANSO stipendiyasi (magistratura), Xitoy hukumati stipendiyasi (CSC) – elchixona orqali.",
+  "value": {
+   "value_text": "USTC Scholarship; CAS-ANSO Scholarship (master); Chinese Government Scholarship via embassy",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "USTC Scholarship",
+    "CAS-ANSO Scholarship",
+    "Chinese Government Scholarship (CSC)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ic.ustc.edu.cn/?abroad=4801",
+    "quote": "Excellent applicants may apply for USTC Scholarship.",
+    "language": "en"
+   },
+   {
+    "url": "https://ic.ustc.edu.cn/?abroad=75",
+    "quote": "Outstanding international students applying for master’s degree programs at USTC may also apply for the following scholarships: CAS-ANSO",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "University of Science and Technology of China",
+  "name_uz": "Xitoy fan va texnologiya universiteti (USTC)",
+  "city": "Hefei",
+  "website": "https://en.ustc.edu.cn/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: xorijiy fuqarolik, CSCA testi (Professional xitoy tili (STEM), Matematika + Fizika yoki Kimyo), HSK 5 va yuqori, maktab attestati va transkript (notarial). Magistratura: bakalavr diplomi; xitoy tilidagi dasturlar uchun HSK 4+, ingliz tilidagi dasturlar uchun IELTS/TOEFL yoki boshqa dalil.",
+  "value": {
+   "value_text": "UG: CSCA test + HSK 5; Master: bachelor; HSK 4 (Chinese-taught) or IELTS/TOEFL (English-taught)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ic.ustc.edu.cn/?abroad=4801",
+    "quote": "Applicants must have passed new HSK test at Level 5 or above",
+    "language": "en"
+   },
+   {
+    "url": "https://ic.ustc.edu.cn/?abroad=75",
+    "quote": "Applicants for programs taught in English must provide a copy of a valid IELTS or TOEFL score report or other evidence of English proficiency",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "University of Science and Technology of China",
+  "name_uz": "Xitoy fan va texnologiya universiteti (USTC)",
+  "city": "Hefei",
+  "website": "https://en.ustc.edu.cn/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil kuzgi qabul: bakalavr va magistratura uchun onlayn ariza 2026-yil 25-oktyabr – 2027-yil 31-mart; baholash/intervyu 2027-yil yanvar–may.",
+  "value": {
+   "value_text": "Fall 2027 intake: online application 25 Oct 2026 – 31 Mar 2027 (UG and Master)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ic.ustc.edu.cn/?abroad=4801",
+    "quote": "Online Application October 25, 2026–March 31, 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://ic.ustc.edu.cn/?abroad=75",
+    "quote": "Online Application October 25, 2026–March 31, 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Tongji University",
+  "name_uz": "Tongji universiteti",
+  "city": "Shanghai",
+  "website": "https://en.tongji.edu.cn/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar qabuli: https://study.tongji.edu.cn/en/ADMISSION/Application_Information_Updates.htm",
+  "value": {
+   "value_text": "https://study.tongji.edu.cn/en/ADMISSION/Application_Information_Updates.htm",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.tongji.edu.cn/en/ADMISSION/Application_Information_Updates.htm",
+    "quote": "Fall 202 7 (August/September) admission 【Bachelor's Degree Programs】",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Tongji University",
+  "name_uz": "Tongji universiteti",
+  "city": "Shanghai",
+  "website": "https://en.tongji.edu.cn/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings reytingida 146-o'rin; THE – 124-o'rin",
+  "value": {
+   "value_text": "QS World",
+   "number_min": 146,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tongji_University",
+    "quote": "QS World [ 25 ] General 146",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Tongji University",
+  "name_uz": "Tongji universiteti",
+  "city": "Shanghai",
+  "website": "https://en.tongji.edu.cn/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, san'at, tibbiyot, biznes, gumanitar fanlar, IT/informatika, tabiiy fanlar, ijtimoiy fanlar.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "arts",
+    "medicine",
+    "business",
+    "humanities",
+    "it",
+    "natural_sciences",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.tongji.edu.cn/__local/3/31/29/5548C243E9F9B76ACEB35E3A6BC_C30B8827_37323.pdf",
+    "quote": "the College of Design and Innovation and the College of Architecture and Urban Planning",
+    "language": "en"
+   },
+   {
+    "url": "https://study.tongji.edu.cn/__local/7/F3/BB/C0BD5398885666DBDC4FB4C2007_31B4DDB5_4E0E8.pdf",
+    "quote": "Bachelor of Medicine and Bachelor of Surgery (MBBS) is a full-time six-year English-taught program for international students.",
+    "language": "en"
+   },
+   {
+    "url": "https://study.tongji.edu.cn/__local/3/31/29/5548C243E9F9B76ACEB35E3A6BC_C30B8827_37323.pdf",
+    "quote": "Economics and Trade Oriented/Teaching Chinese to Speakers of Other Languages",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Tongji University",
+  "name_uz": "Tongji universiteti",
+  "city": "Shanghai",
+  "website": "https://en.tongji.edu.cn/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr: MBBS – 6 yillik tibbiyot (ingliz tilida); xitoy tilida: Arxitektura va shaharsozlik, Dizayn va innovatsiya, Qurilish muhandisligi, Avtomobilsozlik, Iqtisodiyot va savdo (xitoy tili yo'nalishi). Magistratura/doktorantura: ingliz va xitoy tilidagi dasturlar.",
+  "value": {
+   "value_text": "MBBS Medicine (EN, 6 years); BEng Architecture (ZH); BA Design (ZH); BEng Civil Engineering (ZH); BEng Automotive Engineering (ZH); BA Chinese Language – Economics and Trade (ZH)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MBBS Medicine (EN, 6 years)",
+    "BEng Architecture (ZH)",
+    "BA Design (ZH)",
+    "BEng Civil Engineering (ZH)",
+    "BEng Automotive Engineering (ZH)",
+    "BA Chinese Language – Economics and Trade (ZH)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.tongji.edu.cn/__local/7/F3/BB/C0BD5398885666DBDC4FB4C2007_31B4DDB5_4E0E8.pdf",
+    "quote": "2026 International Student Recruitment Plan for Six-year English-taught MBBS Program",
+    "language": "en"
+   },
+   {
+    "url": "https://study.tongji.edu.cn/__local/3/31/29/5548C243E9F9B76ACEB35E3A6BC_C30B8827_37323.pdf",
+    "quote": "This is the enrollment brochure for majors taught in Chinese.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Tongji University",
+  "name_uz": "Tongji universiteti",
+  "city": "Shanghai",
+  "website": "https://en.tongji.edu.cn/",
+  "attribute": "tuition",
+  "value_uz": "MBBS (ingliz tilida): yiliga 45 000 CNY + majburiy sug'urta ~800 CNY; ariza to'lovi 600 CNY. Boshqa bakalavr yo'nalishlari narxi mutaxassislik katalogida.",
+  "value": {
+   "value_text": "MBBS (EN): CNY 45,000/year + insurance ~CNY 800; application fee CNY 600",
+   "number_min": 45000,
+   "number_max": 45000,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.tongji.edu.cn/__local/7/F3/BB/C0BD5398885666DBDC4FB4C2007_31B4DDB5_4E0E8.pdf",
+    "quote": "Tuition: RMB 45000 / year, 2. Compulsory insurance: about RMB 800 yuan / year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Tongji University",
+  "name_uz": "Tongji universiteti",
+  "city": "Shanghai",
+  "website": "https://en.tongji.edu.cn/",
+  "attribute": "university_scholarships",
+  "value_uz": "Tongji University International Student Excellence Scholarship, Shanghai Municipal Government Scholarship, Xitoy hukumati stipendiyasi (High-Level Postgraduate Program).",
+  "value": {
+   "value_text": "Tongji International Student Excellence Scholarship; Shanghai Government Scholarship; CSC",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Tongji University International Student Excellence Scholarship",
+    "Shanghai Municipal Government Scholarship",
+    "Chinese Government Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.tongji.edu.cn/en/ADMISSION/Application_Information_Updates.htm",
+    "quote": "Tongji University International Student Excellence Scholarship ,Shanghai Municipal Government Scholarship and Self-funded: January 10, 2027-March 20, 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Tongji University",
+  "name_uz": "Tongji universiteti",
+  "city": "Shanghai",
+  "website": "https://en.tongji.edu.cn/",
+  "attribute": "admission_requirements",
+  "value_uz": "Xitoy tilidagi bakalavr: CSCA test natijasi, HSK 5 (180+ ball); MBBS: 18–35 yosh, o'rta maktab, IELTS 6.5 / TOEFL iBT 85, CSCA (Matematika va Kimyo), intervyu. Ariza to'lovi 600 CNY.",
+  "value": {
+   "value_text": "Chinese-taught UG: CSCA + HSK5 (180+); MBBS: IELTS 6.5/TOEFL 85, CSCA Math+Chemistry, interview",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.tongji.edu.cn/__local/3/31/29/5548C243E9F9B76ACEB35E3A6BC_C30B8827_37323.pdf",
+    "quote": "Certificate of HSK5 Chinese Proficiency Test with a score of 180 (inclusive) or above",
+    "language": "en"
+   },
+   {
+    "url": "https://study.tongji.edu.cn/__local/7/F3/BB/C0BD5398885666DBDC4FB4C2007_31B4DDB5_4E0E8.pdf",
+    "quote": "with a good command of English (IELTS 6.5 / TOEFL IBT 85 or above)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Tongji University",
+  "name_uz": "Tongji universiteti",
+  "city": "Shanghai",
+  "website": "https://en.tongji.edu.cn/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil kuzgi qabul: bakalavr (Shanxay stipendiyasi / o'z hisobidan) – 2026-yil 10-dekabr – 2027-yil 31-mart; magistratura/doktorantura: CSC va o'z hisobidan – 2026-yil 25-oktyabr – 20-dekabr; Tongji/Shanxay stipendiyasi va o'z hisobidan – 2027-yil 10-yanvar – 20-mart.",
+  "value": {
+   "value_text": "Fall 2027: Bachelor 10 Dec 2026–31 Mar 2027; Master/PhD 25 Oct–20 Dec 2026 (CSC) and 10 Jan–20 Mar 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.tongji.edu.cn/en/ADMISSION/Application_Information_Updates.htm",
+    "quote": "Shanghai Municipal Government Scholarship / Self-funded:December10, 2026- March 31, 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://study.tongji.edu.cn/en/ADMISSION/Application_Information_Updates.htm",
+    "quote": "self-funded: October 25, 2026- December 20, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Duke Kunshan University",
+  "name_uz": "Dyuk Kunshan universiteti",
+  "city": "Kunshan",
+  "website": "https://dukekunshan.edu.cn/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar: https://admissions.dukekunshan.edu.cn/en/how-to-apply/",
+  "value": {
+   "value_text": "https://admissions.dukekunshan.edu.cn/en/how-to-apply/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.dukekunshan.edu.cn/en/how-to-apply/",
+    "quote": "We begin accepting applications for the 2027 entry term in August 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Duke Kunshan University",
+  "name_uz": "Dyuk Kunshan universiteti",
+  "city": "Kunshan",
+  "website": "https://dukekunshan.edu.cn/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, IT/informatika, tabiiy fanlar, ijtimoiy fanlar, gumanitar fanlar, biznes, tibbiyot, san'at.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "social_sciences",
+    "humanities",
+    "business",
+    "medicine",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://dukekunshan.edu.cn/about/academics/",
+    "quote": "Master of Engineering in Electrical and Computer Engineering Master of Environmental Policy Master of Management Studies Master of Science in Global Health Master of Science in Medical Physics",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Duke Kunshan University",
+  "name_uz": "Dyuk Kunshan universiteti",
+  "city": "Kunshan",
+  "website": "https://dukekunshan.edu.cn/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida, Duke diplomi bilan): liberal arts – Data Science, Applied Mathematics and Computational Sciences, Political Economy, Global Health, Environmental Science va b. Magistratura (ingliz tilida, Duke diplomi): Master of Engineering in ECE, Master of Environmental Policy, Master of Management Studies, MSc Global Health, MSc Medical Physics.",
+  "value": {
+   "value_text": "BS/BA Liberal Arts majors (EN, Duke degree); MEng Electrical and Computer Engineering (EN); Master of Environmental Policy (EN); Master of Management Studies (EN); MSc Global Health (EN); MSc Medical Physics (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS/BA Liberal Arts majors (EN, Duke degree)",
+    "MEng Electrical and Computer Engineering (EN)",
+    "Master of Environmental Policy (EN)",
+    "Master of Management Studies (EN)",
+    "MSc Global Health (EN)",
+    "MSc Medical Physics (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://dukekunshan.edu.cn/about/academics/",
+    "quote": "Master of Engineering in Electrical and Computer Engineering Master of Environmental Policy Master of Management Studies Master of Science in Global Health Master of Science in Medical Physics",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Duke Kunshan University",
+  "name_uz": "Dyuk Kunshan universiteti",
+  "city": "Kunshan",
+  "website": "https://dukekunshan.edu.cn/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun 2026-2027 o'quv yili: o'qish va yig'imlar 73 740 USD; jami taxminiy xarajat (sug'urta, yotoqxona, ovqat, kitoblar bilan) 84 065 USD. Merit va ehtiyojga asoslangan yordam mavjud.",
+  "value": {
+   "value_text": "International UG 2026-27: tuition & fees USD 73,740; total estimated cost USD 84,065",
+   "number_min": 73740,
+   "number_max": 84065,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.dukekunshan.edu.cn/en/tuition-international-students/",
+    "quote": "Tuition & Fees $73,740 Insurance $2,073 Room $2,350 Books, supplies, miscellaneous $2,610 Board $3,292 Total Estimated Cost：$84,065",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Duke Kunshan University",
+  "name_uz": "Dyuk Kunshan universiteti",
+  "city": "Kunshan",
+  "website": "https://dukekunshan.edu.cn/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona: bir kishilik xona semestriga 11 250 CNY (1 603 USD), ikki kishilik – 8 250 CNY (1 175 USD) (oyiga ~1 650–2 250 CNY).",
+  "value": {
+   "value_text": "Single room CNY 11,250/semester, double CNY 8,250/semester",
+   "number_min": 1650,
+   "number_max": 2250,
+   "unit": "CNY/month",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.dukekunshan.edu.cn/en/tuition-international-students/",
+    "quote": "Residence charge of single room is 11,250 RMB/1,603 USD per semester, double room is 8,250 RMB/1,175 USD per semester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Duke Kunshan University",
+  "name_uz": "Dyuk Kunshan universiteti",
+  "city": "Kunshan",
+  "website": "https://dukekunshan.edu.cn/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: Common App orqali ariza; SAT/ACT ixtiyoriy (test-optional); ingliz tili sertifikati ixtiyoriy; o'qituvchilar tavsiyanomalari; video ilova.",
+  "value": {
+   "value_text": "UG via Common App; SAT/ACT optional; English test optional; teacher recommendations",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.dukekunshan.edu.cn/en/how-to-apply/",
+    "quote": "SAT or ACT test scores ( optional )",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.dukekunshan.edu.cn/en/how-to-apply/",
+    "quote": "English Proficiency Tests ( optional )",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Duke Kunshan University",
+  "name_uz": "Dyuk Kunshan universiteti",
+  "city": "Kunshan",
+  "website": "https://dukekunshan.edu.cn/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 qabuli (bakalavr): Early Decision – 2026-yil 2-noyabr; Regular Decision – 2027-yil 4-yanvar (23:59 ET).",
+  "value": {
+   "value_text": "2027 entry: ED 2 Nov 2026; RD 4 Jan 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-04",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.dukekunshan.edu.cn/en/how-to-apply/",
+    "quote": "Early decision application deadline: November 2, 2026 (11:59pm ET) Regular decision application deadline: January 4, 2027 (11:59pm ET)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beijing Normal University",
+  "name_uz": "Pekin pedagogika universiteti",
+  "city": "Beijing",
+  "website": "https://english.bnu.edu.cn/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar qabuli: https://admission-is.bnu.edu.cn/english/",
+  "value": {
+   "value_text": "https://admission-is.bnu.edu.cn/english/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission-is.bnu.edu.cn/english/admissionprogram/postgraduateprogram/masterdegree/admissionbrochure2/index.html",
+    "quote": "2027 BNU Master/Ph.D. Admission Brochure for International Students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beijing Normal University",
+  "name_uz": "Pekin pedagogika universiteti",
+  "city": "Beijing",
+  "website": "https://english.bnu.edu.cn/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings reytingida 237-o'rin",
+  "value": {
+   "value_text": "QS World",
+   "number_min": 237,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Beijing_Normal_University",
+    "quote": "QS World [ 28 ] General 237",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beijing Normal University",
+  "name_uz": "Pekin pedagogika universiteti",
+  "city": "Beijing",
+  "website": "https://english.bnu.edu.cn/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: ta'lim, tabiiy fanlar, biznes, huquq, gumanitar fanlar, ijtimoiy fanlar, san'at, tibbiyot, muhandislik.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "education",
+    "natural_sciences",
+    "business",
+    "law",
+    "humanities",
+    "social_sciences",
+    "arts",
+    "medicine",
+    "engineering"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission-is.bnu.edu.cn/english/admissionprogram/postgraduateprogram/masterdegree/englishaughtprogram/index.html",
+    "quote": "Faculty of Education Educational Leadership and Policy Comparative Education 2 years RMB 60,000",
+    "language": "en"
+   },
+   {
+    "url": "https://admission-is.bnu.edu.cn/english/admissionprogram/postgraduateprogram/masterdegree/englishaughtprogram/index.html",
+    "quote": "Law School Laws Program in Chinese Law Science of Law 2 years RMB 60,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beijing Normal University",
+  "name_uz": "Pekin pedagogika universiteti",
+  "city": "Beijing",
+  "website": "https://english.bnu.edu.cn/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida, 2 yil): Educational Leadership and Policy, Higher Education and Student Affairs, Ecological Environment Protection and Management, Master of International Business, Chinese Law, Chinese Philosophy, Digital Media, Global Cultures and Communication, MBA & MPA (Belt and Road School), Development Studies of Contemporary China, Global Development and Governance. Xitoy tilida: ko'plab magistratura va bakalavr dasturlari.",
+  "value": {
+   "value_text": "MA Educational Leadership and Policy (EN); MA Higher Education and Student Affairs (EN); MSc Ecological Environment Protection and Management (EN); Master of International Business (EN); LLM Chinese Law (EN); MA Chinese Philosophy (EN); MA Digital Media, Global Cultures and Communication (EN); MBA / MPA Belt and Road School (EN); MA Development Studies of Contemporary China (EN); MA Global Development and Governance (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MA Educational Leadership and Policy (EN)",
+    "MA Higher Education and Student Affairs (EN)",
+    "MSc Ecological Environment Protection and Management (EN)",
+    "Master of International Business (EN)",
+    "LLM Chinese Law (EN)",
+    "MA Chinese Philosophy (EN)",
+    "MA Digital Media, Global Cultures and Communication (EN)",
+    "MBA / MPA Belt and Road School (EN)",
+    "MA Development Studies of Contemporary China (EN)",
+    "MA Global Development and Governance (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission-is.bnu.edu.cn/english/admissionprogram/postgraduateprogram/masterdegree/englishaughtprogram/index.html",
+    "quote": "Business School Master of International Bussiness World Economy 2 years RMB 60,000",
+    "language": "en"
+   },
+   {
+    "url": "https://admission-is.bnu.edu.cn/english/admissionprogram/postgraduateprogram/masterdegree/englishaughtprogram/index.html",
+    "quote": "Belt and Road School MBA &MPA Business Administration /Public Administration 2 years RMB 60,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beijing Normal University",
+  "name_uz": "Pekin pedagogika universiteti",
+  "city": "Beijing",
+  "website": "https://english.bnu.edu.cn/",
+  "attribute": "tuition",
+  "value_uz": "Magistratura: ingliz tilidagi dasturlar – 2 yil uchun jami 60 000 CNY; xitoy tilidagi – gumanitar/ijtimoiy fanlar yiliga 25 300 CNY, tabiiy fanlar, tibbiyot, muhandislik, san'at – yiliga 32 300 CNY. Ariza to'lovi 600 CNY.",
+  "value": {
+   "value_text": "Master EN-taught CNY 60,000 total (2 yrs); ZH-taught CNY 25,300–32,300/year; application fee CNY 600",
+   "number_min": 25300,
+   "number_max": 32300,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission-is.bnu.edu.cn/english/admissionprogram/postgraduateprogram/masterdegree/admissionbrochure2/index.html",
+    "quote": "Humanities and Social Sciences : 25300 Science, Medicine, Engineering, Arts : 16550 Science, Medicine, Engineering, Arts : 32300",
+    "language": "en"
+   },
+   {
+    "url": "https://admission-is.bnu.edu.cn/english/admissionprogram/postgraduateprogram/masterdegree/admissionbrochure2/index.html",
+    "quote": "English 60000 for two years",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beijing Normal University",
+  "name_uz": "Pekin pedagogika universiteti",
+  "city": "Beijing",
+  "website": "https://english.bnu.edu.cn/",
+  "attribute": "university_scholarships",
+  "value_uz": "Xitoy hukumati stipendiyasi, Xalqaro xitoy tili o'qituvchilari stipendiyasi, Confucius China Studies Program, Pekin hukumati stipendiyasi, BNU New International Students Scholarship, BNU \"Silk Road Muduo\" stipendiyasi.",
+  "value": {
+   "value_text": "CSC; CLEC teachers scholarship; Confucius China Studies; Beijing Government; BNU New International Students; BNU Silk Road Muduo",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Chinese Government Scholarship",
+    "Beijing Government Scholarship",
+    "BNU New International Students Scholarship",
+    "BNU \"Silk Road Muduo\" Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission-is.bnu.edu.cn/english/admissionprogram/postgraduateprogram/masterdegree/admissionbrochure2/index.html",
+    "quote": "4. Beijing Government Scholarship 5. BNU New International Students Scholarship 6. BNU \"Silk Road Muduo\" Scholarship",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beijing Normal University",
+  "name_uz": "Pekin pedagogika universiteti",
+  "city": "Beijing",
+  "website": "https://english.bnu.edu.cn/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: bakalavr diplomi; xitoy tilidagi dasturlar – odatda HSK 5 dan 195+ ball (ba'zi maktablarda yuqoriroq); ingliz tilidagi dasturlar – TOEFL iBT yoki IELTS Academic (oldingi ta'lim ingliz tilida bo'lsa – ma'lumotnoma). Ariza to'lovi 600 CNY.",
+  "value": {
+   "value_text": "Master: HSK5 195+ for Chinese-taught; TOEFL/IELTS for English-taught; CNY 600 fee",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission-is.bnu.edu.cn/english/admissionprogram/postgraduateprogram/masterdegree/admissionbrochure2/index.html",
+    "quote": "C. Other Schools: 195 points and above in HSK 5",
+    "language": "en"
+   },
+   {
+    "url": "https://admission-is.bnu.edu.cn/english/admissionprogram/postgraduateprogram/masterdegree/admissionbrochure2/index.html",
+    "quote": "submit the corresponding TOEFL iBT or IELTS Academic score reports.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Beijing Normal University",
+  "name_uz": "Pekin pedagogika universiteti",
+  "city": "Beijing",
+  "website": "https://english.bnu.edu.cn/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 kuzgi qabul (magistratura/doktorantura): onlayn ariza 2026-yil 15-noyabr – 2027-yil 10-mart; Xitoy hukumati stipendiyasiga – 2027-yil 25-yanvargacha.",
+  "value": {
+   "value_text": "Fall 2027 Master/PhD: 15 Nov 2026 – 10 Mar 2027; CSC applicants by 25 Jan 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-10",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission-is.bnu.edu.cn/english/admissionprogram/postgraduateprogram/masterdegree/admissionbrochure2/index.html",
+    "quote": "Online Application Period From November 15, 2026 to March 10, 2027 Applicants for Chinese Government Scholarships are required to submit the online application by January 25, 2027.",
+    "language": "en"
+   }
+  ]
+ }
+]

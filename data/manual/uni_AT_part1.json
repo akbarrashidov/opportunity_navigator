@@ -1,0 +1,671 @@
+[
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Vienna",
+  "name_uz": "Vena universiteti",
+  "city": "Vienna",
+  "website": "https://www.univie.ac.at/en/",
+  "attribute": "official_website",
+  "value_uz": "Qabul sahifasi: https://studieren.univie.ac.at/en/ (ariza muddatlari: https://studieren.univie.ac.at/en/applying-for-a-programme/deadlines)",
+  "value": {
+   "value_text": "https://studieren.univie.ac.at/en/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studieren.univie.ac.at/en/applying-for-a-programme/deadlines",
+    "quote": "Application periods for citizens of non-EU/EEA countries summer semester 2027: 16 November 2026 to 7 January 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Vienna",
+  "name_uz": "Vena universiteti",
+  "city": "Vienna",
+  "website": "https://www.univie.ac.at/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 152-o'rin (Avstriyadagi eng yuqori o'rin); THE 2026 — 95-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 152,
+   "number_max": 152,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Vienna",
+    "quote": "In the QS World University Ranking 2026, the University of Vienna ranked 152nd worldwide, making it the highest-ranked Austrian university.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Vienna",
+  "name_uz": "Vena universiteti",
+  "city": "Vienna",
+  "website": "https://www.univie.ac.at/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: tabiiy fanlar, IT, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, ta'lim.",
+  "value": {
+   "value_text": "natural_sciences, it, business, social_sciences, humanities, law, education",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "it",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/university-of-vienna",
+    "quote": "Business, Economics and Statistics | Catholic Theology | Protestant Theology | Chemistry | Physics | Computer Science | Mathematics | Earth Sciences, Geography and Astronomy | Historical and Cultural Studies | Translation Studies | Law",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Vienna",
+  "name_uz": "Vena universiteti",
+  "city": "Vienna",
+  "website": "https://www.univie.ac.at/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida mavjud): Computer Science, Data Science, Business Analytics, Banking and Finance, Bioinformatics, Astronomy, Ecology and Ecosystems, Development Studies, Drug Discovery and Development, Evolutionary Anthropology; Bakalavr: asosan nemis tilida (masalan, Business Administration, Computer Science, Psychology).",
+  "value": {
+   "value_text": "Master's: Computer Science, Data Science, Business Analytics, Banking and Finance, Bioinformatics, Astronomy, Ecology and Ecosystems, Development Studies, Drug Discovery and Development, Evolutionary Anthropology; Bachelor's mostly German-taught.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Computer Science (EN)",
+    "MSc Data Science (EN)",
+    "MSc Business Analytics (EN)",
+    "MSc Banking and Finance (EN)",
+    "MSc Bioinformatics",
+    "MSc Astronomy",
+    "MSc Ecology and Ecosystems",
+    "MA Development Studies",
+    "MSc Drug Discovery and Development",
+    "MSc Evolutionary Anthropology",
+    "BSc Computer Science (DE)",
+    "BSc Business Administration (DE)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studieren.univie.ac.at/en/find-your-degree-programme/masters-programmes",
+    "quote": "Banking and Finance Bioinformatics Biological Chemistry Botany Business Administration Business Analytics Business Informatics",
+    "language": "en"
+   },
+   {
+    "url": "https://studieren.univie.ac.at/en/find-your-degree-programme/masters-programmes",
+    "quote": "Computational Science Computer Science Conservation Biology and Biodiversity Management Contemporary History and Media CREOLE – Cultural Differences and Transnational Processes Culture and Society in Modern South Asia Data Science Development Studies",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Vienna",
+  "name_uz": "Vena universiteti",
+  "city": "Vienna",
+  "website": "https://www.univie.ac.at/en/",
+  "attribute": "tuition",
+  "value_uz": "Uchinchi davlat (EI dan tashqari) talabalari uchun barcha darajalarda semestriga 726,72 EUR (yiliga 1 453,44 EUR) + talabalar ittifoqi (ÖH) badali semestriga ~26 EUR. Stipendiya yoki hamkorlik dasturlari ishtirokchilari ozod qilinishi mumkin.",
+  "value": {
+   "value_text": "EUR 726.72 per semester for non-EU students (all levels) + ÖH fee ≈ EUR 26/semester",
+   "number_min": 1453.44,
+   "number_max": 1453.44,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/tuition-fees",
+    "quote": "For all other students from third countries (who hold a Residence Permit–Student ), a fee of €726.72 per semester is generally required.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.oesterreich.gv.at/en/themen/bildung_und_ausbildung/hochschulen/universitaet/Seite.160104",
+    "quote": "officially enrolled students from third countries with leave to remain in Austria as students in accordance with Section 64 NAG must pay fees of 726.72",
+    "language": "en"
+   },
+   {
+    "url": "https://studieren.univie.ac.at/en/studying-and-learning/financial-matters/amount-of-the-tuition-fee/students-union-fee",
+    "quote": "Amount non-EU/EEA Students' Union fee: 26.20 Euro Tuition fee: 726.72 Euro Total: 752.92 Euro per semester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Vienna",
+  "name_uz": "Vena universiteti",
+  "city": "Vienna",
+  "website": "https://www.univie.ac.at/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: o'z mamlakatida universitetga kirish huquqini beruvchi attestat (legallashtirilgan) va nemis tili C1 darajasida (qabuldan oldin; Vorstudienlehrgang orqali olish mumkin). Magistratura: tegishli bakalavr diplomi (Master Access Guide orqali tekshiriladi); ingliz tilidagi dasturlar uchun ingliz tili sertifikati. Ba'zi mamlakatlar uchun qo'shimcha talablar (kirish imtihoni natijalari).",
+  "value": {
+   "value_text": "Bachelor: recognised school-leaving certificate (legalised) + German C1; Master: relevant bachelor's; English proof for English-taught programmes.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studieren.univie.ac.at/en/applying-for-a-programme/international-students/country-specific-requirements-for-admission",
+    "quote": "Therefore you must provide a proof of German language proficiency at level C1 , before you can be admitted to the degree programme.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Vienna",
+  "name_uz": "Vena universiteti",
+  "city": "Vienna",
+  "website": "https://www.univie.ac.at/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "EI dan tashqari fuqarolar uchun ariza muddatlari: 2027-yil yozgi semestri — 2026-yil 16-noyabrdan 2027-yil 7-yanvargacha; 2027/28 qishki semestri — 2027-yil 31-maydan 28-iyungacha. Har yili takrorlanadi.",
+  "value": {
+   "value_text": "Non-EU: summer semester 2027: 16 Nov 2026 – 7 Jan 2027; winter 2027/28: 31 May – 28 Jun 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-07",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studieren.univie.ac.at/en/applying-for-a-programme/deadlines",
+    "quote": "Application periods for citizens of non-EU/EEA countries summer semester 2027: 16 November 2026 to 7 January 2027 winter semester 2027/28: 31 May to 28 June 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "TU Wien",
+  "name_uz": "Vena texnika universiteti (TU Wien)",
+  "city": "Vienna",
+  "website": "https://www.tuwien.at/en/",
+  "attribute": "official_website",
+  "value_uz": "Qabul sahifasi: https://www.tuwien.at/en/studies/admission",
+  "value": {
+   "value_text": "https://www.tuwien.at/en/studies/admission",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tuwien.at/en/studies/admission/masters-programmes/other-inter-national-bachelors-degree",
+    "quote": "Admission Period for the Academic Year 2026/27 Winter Semester 2026/27: 6  July to 31 October 2026 Summer Semester 2027: 7 January to 31 March 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "TU Wien",
+  "name_uz": "Vena texnika universiteti (TU Wien)",
+  "city": "Vienna",
+  "website": "https://www.tuwien.at/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings reytingida 190-o'rin; informatika bo'yicha dunyo TOP-100 ichida.",
+  "value": {
+   "value_text": "QS (Wikipedia)",
+   "number_min": 190,
+   "number_max": 190,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/TU_Wien",
+    "quote": "TU Wien is ranked #190 by the QS World University Ranking",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "TU Wien",
+  "name_uz": "Vena texnika universiteti (TU Wien)",
+  "city": "Vienna",
+  "website": "https://www.tuwien.at/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, IT, tabiiy fanlar, san'at.",
+  "value": {
+   "value_text": "engineering, it, natural_sciences, arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/vienna-university-of-technology",
+    "quote": "Architecture and Planning | Civil and Environmental Engineering | Electrical Engineering and Information Technology | Informatics | Mathematics and Geoinformation | Mechanical and Industrial Engineering | Physics | Technical Chemistry",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "TU Wien",
+  "name_uz": "Vena texnika universiteti (TU Wien)",
+  "city": "Vienna",
+  "website": "https://www.tuwien.at/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): Aeronautical Engineering, Biomedical Engineering, Business Informatics, Data Science, Software Engineering, Logic and Artificial Intelligence, Visual Computing, Embedded Computing Systems, Manufacturing and Robotics, Information and Communication Engineering, Quantum Information Science and Technology, Technical Physics, Technical Chemistry, Financial and Actuarial Mathematics, Geodesy and Geoinformation. Bakalavr: nemis tilida.",
+  "value": {
+   "value_text": "English-taught master's programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Aeronautical Engineering (EN)",
+    "MSc Biomedical Engineering (EN)",
+    "MSc Business Informatics (EN)",
+    "MSc Data Science (EN)",
+    "MSc Software Engineering (EN)",
+    "MSc Logic and Artificial Intelligence (EN)",
+    "MSc Visual Computing (EN)",
+    "MSc Embedded Computing Systems (EN)",
+    "MSc Manufacturing and Robotics (EN)",
+    "MSc Information and Communication Engineering (EN)",
+    "MSc Quantum Information Science and Technology (EN)",
+    "MSc Technical Physics (EN)",
+    "MSc Technical Chemistry (EN)",
+    "MSc Financial and Actuarial Mathematics (EN)",
+    "MSc Geodesy and Geoinformation (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tuwien.at/en/studies/studies/master-programmes/english-taught-masters-programmes",
+    "quote": "Aeronautical Engineering Biomedical Engineering (interfaculty) Building Sciences and Environment (with selection procedure) Business Informatics Cartography (Erasmus Mundus) Computational Science and Engineering (interfaculty) Data Science",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tuwien.at/en/studies/studies/master-programmes/english-taught-masters-programmes",
+    "quote": "Logic and Artificial Intelligence Manufacturing and Robotics Media and Human-Centered Computing Medical Informatics (interuniversity) Software Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "TU Wien",
+  "name_uz": "Vena texnika universiteti (TU Wien)",
+  "city": "Vienna",
+  "website": "https://www.tuwien.at/en/",
+  "attribute": "tuition",
+  "value_uz": "Uchinchi davlat (EI dan tashqari) talabalari uchun barcha darajalarda semestriga 726,72 EUR (yiliga 1 453,44 EUR) + talabalar ittifoqi (ÖH) badali semestriga ~26 EUR. Stipendiya yoki hamkorlik dasturlari ishtirokchilari ozod qilinishi mumkin.",
+  "value": {
+   "value_text": "EUR 726.72 per semester for non-EU students (all levels) + ÖH fee ≈ EUR 26/semester",
+   "number_min": 1453.44,
+   "number_max": 1453.44,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/tuition-fees",
+    "quote": "For all other students from third countries (who hold a Residence Permit–Student ), a fee of €726.72 per semester is generally required.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.oesterreich.gv.at/en/themen/bildung_und_ausbildung/hochschulen/universitaet/Seite.160104",
+    "quote": "officially enrolled students from third countries with leave to remain in Austria as students in accordance with Section 64 NAG must pay fees of 726.72",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "TU Wien",
+  "name_uz": "Vena texnika universiteti (TU Wien)",
+  "city": "Vienna",
+  "website": "https://www.tuwien.at/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: tegishli bakalavr diplomi (dekan tomonidan mosligi tekshiriladi), legallashtirilgan va tarjima qilingan hujjatlar; ingliz tilidagi dasturlar uchun ingliz tili B2, nemis tilidagilar uchun nemis tili (C1). Ayrim dasturlarda tanlov jarayoni bor. Bir kishi ko'pi bilan 2 ta ariza topshirishi mumkin.",
+  "value": {
+   "value_text": "Relevant bachelor's; English B2 for English-taught master's (German for German-taught); legalised documents; max 2 applications.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tuwien.at/en/studies/admission/masters-programmes/other-inter-national-bachelors-degree",
+    "quote": "Competence in English Level B2 (officially legalised copy) for master programmes taught in English not necessary for German taught programmes",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tuwien.at/en/studies/admission/masters-programmes/other-inter-national-bachelors-degree",
+    "quote": "For administrative reasons a maximum of 2 applications for admission per person are allowed!",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "TU Wien",
+  "name_uz": "Vena texnika universiteti (TU Wien)",
+  "city": "Vienna",
+  "website": "https://www.tuwien.at/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Qabul davri: 2027-yil yozgi semestri — 7-yanvardan 31-martgacha; 2026/27 qishki semestri — 6-iyuldan 31-oktabrgacha (har yili shunga o'xshash). Xorijiy hujjatlarni tekshirish uzoq davom etadi, oldindan ariza topshirish tavsiya etiladi; tanlovli dasturlarning muddatlari alohida.",
+  "value": {
+   "value_text": "Admission period: SS 2027 7 Jan – 31 Mar 2027; WS 6 Jul – 31 Oct",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tuwien.at/en/studies/admission/masters-programmes/other-inter-national-bachelors-degree",
+    "quote": "Admission Period for the Academic Year 2026/27 Winter Semester 2026/27: 6  July to 31 October 2026 Summer Semester 2027: 7 January to 31 March 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Graz University of Technology",
+  "name_uz": "Graz texnika universiteti (TU Graz)",
+  "city": "Graz",
+  "website": "https://www.tugraz.at/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar sahifasi: https://www.tugraz.at/en/studying-and-teaching/studying-internationally/international-students/faq-for-international-students",
+  "value": {
+   "value_text": "https://www.tugraz.at/en/studying-and-teaching/studying-internationally/international-students/faq-for-international-students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tugraz.at/en/studying-and-teaching/studying-internationally/international-students/faq-for-international-students",
+    "quote": "The admission procedure for English language master’s degree programmes is held in advance for the next academic year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Graz University of Technology",
+  "name_uz": "Graz texnika universiteti (TU Graz)",
+  "city": "Graz",
+  "website": "https://www.tugraz.at/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 427-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 427,
+   "number_max": 427,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Graz_University_of_Technology",
+    "quote": "QS World [ 15 ] 427 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Graz University of Technology",
+  "name_uz": "Graz texnika universiteti (TU Graz)",
+  "city": "Graz",
+  "website": "https://www.tugraz.at/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, IT, tabiiy fanlar, san'at.",
+  "value": {
+   "value_text": "engineering, it, natural_sciences, arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/graz-university-of-technology",
+    "quote": "Architecture | Civil Engineering Sciences | Mechanical Engineering and Economic Sciences | Electrical and Information Engineering | Mathematics, Physics and Geodesy | Technical Chemistry, Chemical and Process Engineering and Biotechnology | Computer Science and Biomedical Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Graz University of Technology",
+  "name_uz": "Graz texnika universiteti (TU Graz)",
+  "city": "Graz",
+  "website": "https://www.tugraz.at/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): Computer Science, Data Science, Software Engineering and Management, Information and Computer Engineering, Electrical and Electronics Engineering, Biomedical Engineering, Advanced Materials Science, Chemical and Process Engineering, Civil Engineering – Sustainable Infrastructure Systems, Production Science and Management, Digital Engineering, Technical Physics, Mathematics, Speech Language and AI Technologies. Bakalavr: asosan nemis tilida.",
+  "value": {
+   "value_text": "English-taught master's",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Computer Science (EN)",
+    "MSc Data Science (EN)",
+    "MSc Software Engineering and Management (EN)",
+    "MSc Information and Computer Engineering (EN)",
+    "MSc Electrical and Electronics Engineering (EN)",
+    "MSc Biomedical Engineering (EN)",
+    "MSc Advanced Materials Science (EN)",
+    "MSc Chemical and Process Engineering (EN)",
+    "MSc Civil Engineering – Sustainable Infrastructure Systems (EN)",
+    "MSc Production Science and Management (EN)",
+    "MSc Digital Engineering (EN)",
+    "MSc Technical Physics (EN)",
+    "MSc Mathematics (EN)",
+    "MSc Speech Language and AI Technologies (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tugraz.at/en/studying-and-teaching/degree-and-certificate-programmes/masters-degree-programmes/overview-masters-degree-programmes",
+    "quote": "Master's Degree Programmes Taught in English Advanced Materials Science* Biomedical Engineering Biotechnology* Chemical and Pharmaceutical Engineering* Chemical and Process Engineering Chemistry* Civil Engineering – Sustainable Infrastructure Systems Computational Social Systems Computer Science Data Science*",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Graz University of Technology",
+  "name_uz": "Graz texnika universiteti (TU Graz)",
+  "city": "Graz",
+  "website": "https://www.tugraz.at/en/",
+  "attribute": "tuition",
+  "value_uz": "Uchinchi davlat (EI dan tashqari) talabalari uchun barcha darajalarda semestriga 726,72 EUR (yiliga 1 453,44 EUR) + talabalar ittifoqi (ÖH) badali semestriga ~26 EUR. Stipendiya yoki hamkorlik dasturlari ishtirokchilari ozod qilinishi mumkin.",
+  "value": {
+   "value_text": "EUR 726.72 per semester for non-EU students (all levels) + ÖH fee ≈ EUR 26/semester",
+   "number_min": 1453.44,
+   "number_max": 1453.44,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/tuition-fees",
+    "quote": "For all other students from third countries (who hold a Residence Permit–Student ), a fee of €726.72 per semester is generally required.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.oesterreich.gv.at/en/themen/bildung_und_ausbildung/hochschulen/universitaet/Seite.160104",
+    "quote": "officially enrolled students from third countries with leave to remain in Austria as students in accordance with Section 64 NAG must pay fees of 726.72",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Graz University of Technology",
+  "name_uz": "Graz texnika universiteti (TU Graz)",
+  "city": "Graz",
+  "website": "https://www.tugraz.at/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tilidagi ko'p magistratura dasturlari uchun oldindan tanlov (admission procedure) o'tkaziladi: 15-oktabrdan 15-dekabrgacha ro'yxatdan o'tish, mart oyida natija. Tegishli bakalavr diplomi, legallashtirilgan hujjatlar, ingliz tili sertifikati (qabuldan keyin ham topshirish mumkin). Bakalavr uchun nemis tili talab qilinadi. TU Graz to'liq stipendiya bermaydi.",
+  "value": {
+   "value_text": "Selection procedure for many English master's (register 15 Oct – 15 Dec; result in March); relevant bachelor's; English proof; German for bachelor's.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tugraz.at/en/studying-and-teaching/studying-internationally/international-students/faq-for-international-students",
+    "quote": "The admission procedure for English language master’s degree programmes is held in advance for the next academic year. Interested parties have to register between October 15 and December 15.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Graz University of Technology",
+  "name_uz": "Graz texnika universiteti (TU Graz)",
+  "city": "Graz",
+  "website": "https://www.tugraz.at/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Ingliz tilidagi magistratura (tanlovli dasturlar): har yili 15-oktabrdan 15-dekabrgacha ro'yxatdan o'tish (keyingi muddat: 2026-yil 15-dekabr), natija martda; qolgan dasturlar: umumiy muddat — qishki semestr uchun 5-sentyabr, yozgi uchun 5-fevral.",
+  "value": {
+   "value_text": "English master's with selection: 15 Oct – 15 Dec yearly; others: 5 Sep / 5 Feb",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tugraz.at/en/studying-and-teaching/studying-internationally/international-students/faq-for-international-students",
+    "quote": "Interested parties have to register between October 15 and December 15.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/application-and-admission",
+    "quote": "At universities the closing dates for application for the winter semester are September 5 , and for the summer semester February 5 .",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,431 @@
+[
+ {
+  "entity": "country",
+  "iso2": "AU",
+  "attribute": "student_work_hours",
+  "value_uz": "Talaba vizasi (subclass 500) bilan o'qish davrida ikki haftada 48 soatgacha (o'rtacha haftasiga 24 soat), ta'tillarda cheklovsiz ishlash mumkin; kurs boshlangandan keyin ishlash mumkin.",
+  "value": {
+   "value_text": "48 hours per fortnight during study periods; unlimited during course breaks.",
+   "number_min": 24,
+   "number_max": 24,
+   "unit": "hours/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyaustralia.gov.au/en/tools-and-resources/tips-and-advice-for-students/working-in-australia-your-rights-explained",
+    "quote": "The number of work hours allowed during study terms and semesters is 48 hours per fortnight.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sydney.edu.au/students/working-on-a-student-visa.html",
+    "quote": "you are limited to working up to 48 hours per fortnight during semester and unlimited hours during university holidays",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uts.edu.au/future-students/international/commencing-students/australian-student-visa/working-while-studying",
+    "quote": "You can work up to 48 hours per fortnight while your course is in session.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AU",
+  "attribute": "part_time_wage",
+  "value_uz": "Milliy minimal ish haqi: 2025-yil 1-iyuldan soatiga 24,95 AUD (soliqdan oldin; har yili 1-iyulda qayta ko'riladi). Talabalar odatda soatiga 25–32 AUD topadi (kasual stavkalar yuqoriroq).",
+  "value": {
+   "value_text": "National Minimum Wage AUD 24.95/hour from 1 July 2025 (reviewed each July).",
+   "number_min": 24.95,
+   "number_max": 24.95,
+   "unit": "AUD/hour",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unsw.edu.au/study/your-future/cost-of-living-sydney",
+    "quote": "As of 1 July 2025, the National Minimum Wage is $24.95 per hour before tax.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyaustralia.gov.au/en/tools-and-resources/tips-and-advice-for-students/working-in-australia-your-rights-explained",
+    "quote": "This payment must be in line with Australian minimum wage laws.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AU",
+  "attribute": "post_study_work_visa",
+  "value_uz": "Temporary Graduate visa (subclass 485): Post-Higher Education Work stream — bakalavr/magistr/doktorlik bitiruvchilariga odatda 2–3 yil; Post-Vocational stream — 18 oygacha. 2026-yil 1-iyuldan ariza to'lovi 5 750 AUD dan.",
+  "value": {
+   "value_text": "Temporary Graduate visa (485): Post-Higher Education Work stream ~2-3 years; Post-Vocational up to 18 months; fee from AUD 5,750 (July 2026).",
+   "number_min": 2,
+   "number_max": 3,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.idp.com/australia/study-to-migrate/485-visa-streams-explained-2026/",
+    "quote": "PHEWS ~2–3 years (HK/BNO up to 5 years), PVEWS up to 18 months",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/temporary-graduate-visa-subclass-485.html",
+    "quote": "The stream you can apply for and how long you can stay depend on factors including your qualification and circumstances.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.timeshighereducation.com/node/743715",
+    "quote": "Application costs for subclass 485 temporary graduate visas now start at A$5,750",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AU",
+  "attribute": "residence_path",
+  "value_uz": "Odatiy yo'l: talaba vizasi (500) → Temporary Graduate (485) bilan ish tajribasi → ish beruvchi homiyligi (Skills in Demand 482 → 186) yoki ballga asoslangan malakali migratsiya (189/190/491). Odatda o'qishdan keyin 2–5 yil.",
+  "value": {
+   "value_text": "Student 500 -> Temporary Graduate 485 -> employer-sponsored or points-tested skilled visa -> permanent residence.",
+   "number_min": 2,
+   "number_max": 5,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyaustralia.gov.au/en/work-in-australia/work-after-graduating",
+    "quote": "If you have a bachelor’s, master’s, or doctoral degree, you may be eligible for the Temporary Graduate visa (subclass 485) Post-Study Work stream. An Australian employer may be able to sponsor you",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AU",
+  "attribute": "rent_monthly",
+  "value_uz": "Ijara: joylashuv va turiga qarab haftasiga 300–900 AUD (~1 300–3 900 AUD/oy); Sidneyda eng qimmat. Kampus yotoqxonasi odatda arzonroq.",
+  "value": {
+   "value_text": "Rent AUD 300-900/week (~1,300-3,900/month).",
+   "number_min": 1300,
+   "number_max": 3900,
+   "unit": "AUD/month",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sydneymelbourne.csu.edu.au/future-students/international-students/settling-australia/cost-living/",
+    "quote": "Rent can vary from $300 to $900 per week depending on location and type of accommodation.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AU",
+  "attribute": "food_monthly",
+  "value_uz": "Oziq-ovqat: bir talaba uchun haftasiga 80–250 AUD (~350–1 080 AUD/oy).",
+  "value": {
+   "value_text": "Groceries AUD 80-250/week.",
+   "number_min": 350,
+   "number_max": 1080,
+   "unit": "AUD/month",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sydneymelbourne.csu.edu.au/future-students/international-students/settling-australia/cost-living/",
+    "quote": "a weekly grocery bill for one student can vary from $80–$250.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AU",
+  "attribute": "transport_monthly",
+  "value_uz": "Jamoat transporti: haftalik cheklov Sidneyda 50 AUD, Melburnda 53 AUD (oyiga ~200–230 AUD gacha); ba'zi shtatlarda xalqaro talabalar uchun chegirma.",
+  "value": {
+   "value_text": "Public transport capped at AUD 50/week (Sydney), 53/week (Melbourne) => up to ~AUD 215-230/month.",
+   "number_min": 200,
+   "number_max": 230,
+   "unit": "AUD/month",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sydneymelbourne.csu.edu.au/future-students/international-students/settling-australia/cost-living/",
+    "quote": "Public transport costs are capped at $50 per week in Sydney, and $53 in Melbourne.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AU",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Home Affairs moliyaviy talabi: bitta talaba yiliga kamida 29 710 AUD (~2 476 AUD/oy) yashash xarajati uchun mablag' ko'rsatishi kerak (2024-yil 10-maydan). Sidneyda real xarajat oyiga ~2 645–4 166 AUD.",
+  "value": {
+   "value_text": "Financial capacity: AUD 29,710 per year for a single student (~AUD 2,476/month).",
+   "number_min": 2476,
+   "number_max": 29710,
+   "unit": "AUD/year",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unsw.edu.au/study/your-future/cost-of-living-sydney",
+    "quote": "a single student must show they have the financial capacity to cover the living costs of at least $29,710 AUD per year.",
+    "language": "en"
+   },
+   {
+    "url": "https://sydneymelbourne.csu.edu.au/future-students/international-students/settling-australia/cost-living/",
+    "quote": "requires international students to demonstrate that they have access to at least AUD $29,710 to cover living costs in Australia during the first year",
+    "language": "en"
+   },
+   {
+    "url": "https://www.idp.com/australia/international-student-services/student-visa-500/",
+    "quote": "Primary Applicant: AUD29,710",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AU",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'zbekiston fuqarolari Student visa (subclass 500) ni ImmiAccount orqali onlayn so'raydi: CoE (qabul tasdig'i), Genuine Student (GS) talabi, ingliz tili natijasi, butun muddatga OSHC sug'urtasi, o'qish+yashash (29 710 AUD/yil)+yo'l uchun mablag', sog'liq va xulq talablari. 2026-yil 1-iyuldan viza to'lovi 2 500 AUD.",
+  "value": {
+   "value_text": "Student visa 500 via ImmiAccount: CoE, Genuine Student requirement, English test, OSHC, funds (AUD 29,710/yr + tuition + travel), health/character; fee AUD 2,500 from 1 July 2026.",
+   "number_min": 2500,
+   "number_max": 2500,
+   "unit": "AUD",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.idp.com/australia/international-student-services/student-visa-500/",
+    "quote": "Receive your Confirmation of Enrolment (CoE). Provide proof of English proficiency. Meet the new Genuine Student (GS) requirement.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.idp.com/australia/study-to-migrate/australian-visa-fee-increases/",
+    "quote": "The Student visa (subclass 500) application fee has increased from AUD $2,000 to AUD $2,500 for most applicants.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uts.edu.au/future-students/international/commencing-students/australian-student-visa",
+    "quote": "You must include your CoE in your visa application, as it verifies that you have been accepted into a full-time course in Australia.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AU",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Asosiy rad etish sabablari: Genuine Student (GS) talabiga javob bermaslik (o'qish asosiy maqsad emasdek ko'rinishi, kurs tanlovi va karyera rejasi o'rtasida bog'liqlik yo'qligi), moliyaviy imkoniyatni yetarli isbotlamaslik, ingliz tili talabi, hujjatlarning to'liq emasligi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Genuine Student requirement not met",
+    "insufficient financial capacity",
+    "English requirement",
+    "incomplete documents"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.widen.com.au/temporary-work-visas/temporary-graduate-visa-subclass-485",
+    "quote": "Genuine Student requirement The assessment behind most 500 refusals",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AU",
+  "attribute": "hidden_costs",
+  "value_uz": "Qo'shimcha xarajatlar: talaba vizasi 2 500 AUD (2026-yil iyuldan), majburiy OSHC tibbiy sug'urtasi (yiliga ~600–800 AUD), ijara garovi (bond), mebel, darsliklar; 485 viza 5 750 AUD.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "student visa fee AUD 2,500",
+    "OSHC mandatory health cover",
+    "rental bond",
+    "textbooks",
+    "485 visa AUD 5,750"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/node/743715",
+    "quote": "Most subclass 500 student visa fees have risen A$500 to A$2,500",
+    "language": "en"
+   },
+   {
+    "url": "https://uac.edu.au/future-applicants/fees/student-living-costs",
+    "quote": "You’ll also need to meet establishment costs such as rental bonds for accommodation, furniture and general household items.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Overseas_Student_Health_Cover",
+    "quote": "Overseas Student Health Cover (OSHC) is a compulsory health insurance product required by the Australian Government for international students studying in Australia .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AU",
+  "attribute": "healthcare_students",
+  "value_uz": "Xalqaro talabalar butun viza muddatiga Overseas Student Health Cover (OSHC) sug'urtasini olishi majburiy; u shifokor, kasalxona va dori xarajatlarining bir qismini qoplaydi.",
+  "value": {
+   "value_text": "Compulsory Overseas Student Health Cover (OSHC) for the whole stay.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Overseas_Student_Health_Cover",
+    "quote": "Overseas Student Health Cover (OSHC) is a compulsory health insurance product required by the Australian Government for international students studying in Australia .",
+    "language": "en"
+   },
+   {
+    "url": "https://www.idp.com/australia/international-student-services/student-visa-500/",
+    "quote": "Hold Overseas Student Health Cover (OSHC) for the duration of your stay.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AU",
+  "attribute": "top_universities_by_field",
+  "value_uz": "Avstraliyaning yetakchi tadqiqot universitetlari — Group of Eight: Melbourne, Sydney, ANU, UNSW, Monash, Queensland, Western Australia, Adelaide University.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "University of Melbourne",
+    "University of Sydney",
+    "Australian National University",
+    "UNSW Sydney",
+    "Monash University",
+    "University of Queensland",
+    "University of Western Australia",
+    "Adelaide University"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Group_of_Eight_(Australian_universities)",
+    "quote": "Members Adelaide University Australian National University Monash University University of Melbourne University of New South Wales University of Queensland University of Sydney University of Western Australia",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AU",
+  "attribute": "safety",
+  "value_uz": "Avstraliya xavfsiz davlat: 2026 Global Peace Index reytingida 20-o'rin. Asosiy xavflar — quyosh, okean (oqimlar), bush yong'inlari.",
+  "value": {
+   "value_text": "20th in Global Peace Index 2026.",
+   "number_min": 20,
+   "number_max": 20,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+    "quote": "20 Australia 1.602",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AU",
+  "attribute": "country_scholarships",
+  "value_uz": "Hukumatning Australia Awards Scholarships dasturi faqat Afrika va Hind-Tinch okeani mintaqasi davlatlari uchun — O'zbekiston (Markaziy Osiyo) kirmaydi. O'zbekistonliklar uchun asosiy imkoniyatlar — universitet stipendiyalari (masalan, Sydney International Student Award (Central Asia), Macquarie, Monash, Melbourne, ANU va b.) va doktorantura uchun Research Training Program (RTP).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Australia Awards (not for Uzbekistan)",
+    "University international scholarships",
+    "Research Training Program (PhD)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/student/news/scholarship-month-australia-awards-scholarships",
+    "quote": "Students from Africa and the Indo-Pacific region can apply for the Australia Awards Scholarships to cover full tuition to study at an Australian university",
+    "language": "en"
+   }
+  ]
+ }
+]

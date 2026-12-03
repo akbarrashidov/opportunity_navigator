@@ -1,0 +1,142 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "AE",
+  "attribute": "coverage",
+  "value_uz": "Darajaga (Tier) qarab: magistratura – 100% yoki 50% o'qish to'lovi, yotoqxona, sug'urta, viza, aviachipta (stipendiya YO'Q); PhD (Research Path) – 100% o'qish + oylik stipendiya.",
+  "value": {
+   "date": null,
+   "unit": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null,
+   "currency": null,
+   "number_max": null,
+   "number_min": null,
+   "value_text": "Tiered: MSc full or 50% tuition waiver + housing/insurance/flights (no stipend); PhD full tuition + monthly stipend."
+  },
+  "sources": [
+   {
+    "url": "https://www.ku.ac.ae/?p=78701",
+    "quote": "Tier I and Tier II Full coverage of tuition fees.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ku.ac.ae/scholarship-faqs",
+    "quote": "Are Master’s degree students eligible for monthly stipend? No, however, students will have the option to earn financial compensation for services provided to the University (e.g. teaching duties).",
+    "language": "en"
+   },
+   {
+    "url": "https://propakistani.pk/edunation/guides/how-to-study-in-the-uae-with-the-khalifa-university-phd-scholarship-2027/",
+    "quote": "You will benefit from: Full or partial tuition fee coverage Monthly stipend under eligible scholarship tiers University accommodation for eligible full-time students",
+    "language": "en"
+   },
+   {
+    "url": "https://scholarshipsinstitute.com/?p=4668",
+    "quote": "Tuition coverage 100% 100% 75% waiver 50% waiver Basic monthly stipend 20,000 AED",
+    "language": "en"
+   }
+  ],
+  "name": "Khalifa University Graduate Scholarship for International Students"
+ },
+ {
+  "entity": "grant",
+  "iso2": "AE",
+  "attribute": "coverage",
+  "value_uz": "To'liq: 100% o'qish va laboratoriya to'lovi, oylik stipendiya, kampusda yashash, o'qish davomida 3 ta aviachipta, tibbiy sug'urta, ariza to'lovidan ozod.",
+  "value": {
+   "date": null,
+   "unit": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null,
+   "currency": null,
+   "number_max": null,
+   "number_min": null,
+   "value_text": "Full: 100% tuition & lab fees, monthly stipend, on-campus housing, 3 round-trip tickets, insurance."
+  },
+  "sources": [
+   {
+    "url": "https://www.aus.edu/admissions/financial-grants-and-scholarships",
+    "quote": "covers 100 percent of tuition and lab fees and an application fee waiver. It also provides a monthly stipend for the duration of the scholarship, on-campus housing, three round-trip tickets",
+    "language": "en"
+   },
+   {
+    "url": "https://www.prnewswire.com/ae/news-releases/aus-announces-presidents-scholarship-for-international-students-302351720.html",
+    "quote": "The scholarship covers full tuition and lab fees, on-campus housing, student medical insurance and a monthly stipend to support living expenses. Recipients also benefit from three annual round-trip tickets during their studies.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.scholarshipsads.com/american-university-of-sharjah-uae-financial-grants-and-scholarships",
+    "quote": "The President's Scholarship is the headline award: it covers 100 percent of tuition and lab fees, adds on-campus housing, a monthly stipend, medical insurance and three round-trip tickets.",
+    "language": "en"
+   }
+  ],
+  "name": "AUS President's Scholarship"
+ },
+ {
+  "entity": "grant",
+  "iso2": "AE",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – o'rta ta'limni BAAdan tashqarida tamomlaganlar uchun (O'zbekistonda maktab bitirganlar mos keladi).",
+  "value": {
+   "date": null,
+   "unit": null,
+   "items": null,
+   "boolean": true,
+   "currency": null,
+   "number_max": null,
+   "number_min": null,
+   "value_text": "Ha – o'rta ta'limni BAAdan tashqarida tamomlaganlar uchun (O'zbekistonda maktab bitirganlar mos keladi)."
+  },
+  "sources": [
+   {
+    "url": "https://www.aus.edu/admissions/financial-grants-and-scholarships",
+    "quote": "The President’s Scholarship is open to applicants who have completed their secondary education outside the UAE",
+    "language": "en"
+   },
+   {
+    "url": "https://www.prnewswire.com/ae/news-releases/aus-announces-presidents-scholarship-for-international-students-302351720.html",
+    "quote": "Open to applicants who have completed their secondary education outside the UAE, this scholarship provides talented students with the opportunity",
+    "language": "en"
+   },
+   {
+    "url": "https://www.scholarshipsads.com/american-university-of-sharjah-uae-financial-grants-and-scholarships",
+    "quote": "The President's Scholarship requires secondary education completed outside the UAE, while the Chancellor's Scholarship requires secondary education completed in the UAE.",
+    "language": "en"
+   }
+  ],
+  "name": "AUS President's Scholarship"
+ },
+ {
+  "entity": "grant",
+  "iso2": "AE",
+  "attribute": "deadline",
+  "value_uz": "Kuz 2027 uchun muddat: 2027-yil 1-aprel (16:00). Har yili aprel boshida.",
+  "value": {
+   "date": "2027-04-01",
+   "unit": null,
+   "items": null,
+   "boolean": null,
+   "currency": null,
+   "number_max": null,
+   "number_min": null,
+   "value_text": "Kuz 2027 uchun muddat: 2027-yil 1-aprel (16:00). Har yili aprel boshida."
+  },
+  "sources": [
+   {
+    "url": "https://www.aus.edu/admissions/financial-grants-and-scholarships",
+    "quote": "Fall 2027 application deadline: April 01, 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.scholarshipsads.com/american-university-of-sharjah-uae-financial-grants-and-scholarships",
+    "quote": "The President's Scholarship deadline for Fall 2027 is 1 April 2027, and the application form opens in December 2026.",
+    "language": "en"
+   }
+  ],
+  "name": "AUS President's Scholarship"
+ }
+]

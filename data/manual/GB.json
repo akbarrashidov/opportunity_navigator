@@ -1,0 +1,695 @@
+[
+ {
+  "entity": "country",
+  "iso2": "GB",
+  "attribute": "student_work_hours",
+  "value_uz": "Student vizasida daraja (bakalavr va undan yuqori) talabalari o'quv davrida haftasiga 20 soatgacha, darajadan past kurslarda 10 soatgacha ishlashi mumkin; ta'til paytida to'liq stavkada ishlash mumkin (alohida ruxsat kerak emas, cheklov vizada ko'rsatiladi).",
+  "value": {
+   "value_text": "Degree-level Student visa holders: up to 20 hours/week in term time (10 hours below degree level); full-time during official vacations. Self-employment not allowed.",
+   "number_min": 10,
+   "number_max": 20,
+   "unit": "hours/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ukcisa.org.uk/student-advice/working/student-work/",
+    "quote": "Up to 20 hours a week in term time if you are studying for a qualification at degree level or above.",
+    "language": "en"
+   },
+   {
+    "url": "https://registryservices.ed.ac.uk/immigration/working-in-the-uk/working-on-a-student-visa",
+    "quote": "you can work maximum up to 20 hours per week during term time",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sheffield.ac.uk/student-visas-immigration/during-study/conditions-responsibilities/working-uk-student-visa",
+    "quote": "During vacations you can work full-time. During term time you can work up to 20 hours per week.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "GB",
+  "attribute": "part_time_wage",
+  "value_uz": "Eng kam soatbay ish haqi (2026-yil 1-apreldan): 21 yosh va undan kattalar uchun £12.71, 18–20 yoshlar uchun £10.85 (2025/26 da £12.21 va £10.00 edi).",
+  "value": {
+   "value_text": "UK minimum wage from 1 April 2026: £12.71/hour (21+, National Living Wage), £10.85/hour (18-20).",
+   "number_min": 10.85,
+   "number_max": 12.71,
+   "unit": "per hour",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gov.uk/government/news/national-living-wage-increases-to-1271-per-hour",
+    "quote": "National Living Wage (21 and over) £12.71 £0.50 4.1 18-20 Year Old Rate £10.85",
+    "language": "en"
+   },
+   {
+    "url": "https://www.acas.org.uk/national-minimum-wage-entitlement",
+    "quote": "Age 21 or over (National Living Wage) £12.71 Age 18 to 20 £10.85",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/national-minimum-wage-rates",
+    "quote": "April 2026 £12.71 £10.85 £8 £8",
+    "language": "en"
+   },
+   {
+    "url": "https://www.prospects.ac.uk/jobs-and-work-experience/work-experience-and-internships/student-jobs-at-university/",
+    "quote": "As of April 2026, you'll be paid at least the National Minimum Wage (NMW) of £10.85 per hour if you're aged between 18 and 20. If you're 21 or over, you'll get £12.71.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "GB",
+  "attribute": "post_study_work_visa",
+  "value_uz": "Graduate visa (Graduate route): Buyuk Britaniyada bakalavr yoki magistraturani tugatgandan so'ng ish beruvchi homiyligisiz ishlash/ish qidirish uchun. 2026-yil 31-dekabrgacha ariza berilsa 2 yil, 2027-yil 1-yanvardan 18 oy; PhD bitiruvchilari uchun 3 yil. Ariza Buyuk Britaniya ichida, Student vizasi amal qilayotganda beriladi; ariza to'lovi £937 + yiliga £1,035 tibbiy yig'im.",
+  "value": {
+   "value_text": "Graduate visa: 2 years if applying by 31 Dec 2026, 18 months from 1 Jan 2027; 3 years for PhD. Apply inside UK on a Student visa after successful completion; no sponsor needed. Fee £937 + IHS £1,035/yr.",
+   "number_min": 1.5,
+   "number_max": 3,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gov.uk/graduate-visa",
+    "quote": "A Graduate visa lasts for: 2 years if you apply on or before 31 December 2026 18 months if you apply on or after 1 January 2027 If you have a PhD or other doctoral qualification, it will last for 3 years.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ukcisa.org.uk/student-advice/working/graduate-route/",
+    "quote": "The Graduate route does not require sponsorship or any endorsement by an employer or by your institution.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.salford.ac.uk/askus/immigration-and-visas/changes-to-graduate-visas-from-1-january-2027",
+    "quote": "From 1 January 2027, most UK Graduate visas will shorten from 2 years to 18 months, but PhD graduates will still receive 3 years.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucl.ac.uk/students/immigration-and-visas/graduate-route",
+    "quote": "2 years if you apply on or before 31 December 2026 18 months if you apply on or after 1 January 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "GB",
+  "attribute": "residence_path",
+  "value_uz": "Odatiy yo'l: Student → Graduate visa → Skilled Worker (ish beruvchi homiyligi, odatda yiliga kamida £41,700 yoki yosh/yangi bitiruvchilar uchun £33,400). Hozirgi qoidalarda Skilled Worker bilan 5 yil yashagach doimiy yashash (ILR) olish mumkin; yoki 10 yil uzluksiz qonuniy yashash orqali. 2026-yil noyabrda e'lon qilingan 'earned settlement' islohoti standart muddatni 5 yildan 10 yilga oshiradi (ko'p arizalar uchun 2027-yil 26-martdan), Student/Graduate vaqti hisobga olinmasligi mumkin.",
+  "value": {
+   "value_text": "Student -> Graduate visa -> Skilled Worker; ILR currently after 5 years on Skilled Worker or 10 years continuous lawful residence. Earned settlement reform (final plans Nov 2026) doubles standard wait to 10 years (3-30 depending on route); new requirements apply to most ILR applications from 26 March 2027.",
+   "number_min": 5,
+   "number_max": 10,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gov.uk/skilled-worker-visa",
+    "quote": "After 5 years, you may be able to apply to settle permanently in the UK (also known as ‘indefinite leave to remain’).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/long-residence",
+    "quote": "You need to have already been in the UK legally for 10 years without gaps (known as your ‘continuous residence’).",
+    "language": "en"
+   },
+   {
+    "url": "https://migrationobservatory.ox.ac.uk/resources/commentaries/changes-to-settlement-what-do-they-mean/",
+    "quote": "These increase minimum requirements and double the standard waiting period from five to ten years, though some groups of migrants will face shorter or longer waits.",
+    "language": "en"
+   },
+   {
+    "url": "https://ilpa.org.uk/earned-settlement-a-policy-without-precedent-part-1-the-earned-settlement-plan/",
+    "quote": "with effect for most applications for indefinite leave made on or after 26 March 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "GB",
+  "attribute": "rent_monthly",
+  "value_uz": "Talaba uchun ijara: o'rtacha oyiga taxminan £551 (2026, butun mamlakat); universitet yotoqxonasi haftasiga taxminan £150–£250 (Glasgow ~£210/hafta, Strathclyde £182/hafta); Londonda (Imperial) oyiga £1,084–£1,156.",
+  "value": {
+   "value_text": "Student rent: UK average ~£551/month (2026 survey); halls ~£150-£270/week outside London; London £1,084-£1,156/month (Imperial 2026).",
+   "number_min": 551,
+   "number_max": 1156,
+   "unit": "per month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.savethestudent.org/news/average-student-spending-per-month.html",
+    "quote": "It's probably no surprise that rent takes the biggest chunk out of the student budget. This year it is £551 a month.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.imperial.ac.uk/study/fees-and-funding/living-costs/",
+    "quote": "Accommodation College-run £250 £1084 £9,753 N/A Private sector £267 £1,156 £10,403 £13,871",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gla.ac.uk/myglasgow/registry/finance/usloans/costofliving202526/",
+    "quote": "Rent 210 36 7560",
+    "language": "en"
+   },
+   {
+    "url": "https://www.strath.ac.uk/studywithus/internationalstudents/whileyourehere/costofliving/financialbreakdown",
+    "quote": "Accommodation 182 7,098 9,464",
+    "language": "en"
+   },
+   {
+    "url": "https://www.exeter.ac.uk/international-students/living-in-the-uk/budgeting/",
+    "quote": "Student halls (bills included) £150-£270 (self-catered)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "GB",
+  "attribute": "food_monthly",
+  "value_uz": "Oziq-ovqat: o'rtacha talaba oyiga ~£155 (oziq-ovqat do'koni) sarflaydi; universitetlar baholashi haftasiga £60–£85 (oyiga ~£260–£370); Londonda oyiga ~£286.",
+  "value": {
+   "value_text": "Food/groceries: UK student average £155/month; university estimates £60-£85/week; London (Imperial) £286/month.",
+   "number_min": 155,
+   "number_max": 368,
+   "unit": "per month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.savethestudent.org/news/average-student-spending-per-month.html",
+    "quote": "Groceries are the second biggest expenditure for students, coming in at £155 a month.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.imperial.ac.uk/study/fees-and-funding/living-costs/",
+    "quote": "Food £66 £286 £2,577 £3,436",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gla.ac.uk/myglasgow/registry/finance/usloans/costofliving202526/",
+    "quote": "Food 85 36 3060",
+    "language": "en"
+   },
+   {
+    "url": "https://www.exeter.ac.uk/international-students/living-in-the-uk/budgeting/",
+    "quote": "Groceries £60",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "GB",
+  "attribute": "transport_monthly",
+  "value_uz": "Transport: Londonda 18+ Student Oyster bilan 1–2 zonalar oylik Travelcard £119.90 (2026, kattalar narxidan 30% chegirma); o'rtacha talaba transportga oyiga ~£73 sarflaydi; Exeter kabi shaharlarda haftasiga ~£18.",
+  "value": {
+   "value_text": "London 18+ Student Oyster monthly Travelcard Zones 1-2: £119.90 (2026). UK student average transport spend £73/month.",
+   "number_min": 73,
+   "number_max": 119.9,
+   "unit": "per month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://content.tfl.gov.uk/18-plus-student-oyster-photocard-fares.pdf",
+    "quote": "Zones 1-2 £8.90 £8.90 £16.60 £16.60 £31.20 £119.90 £1,248",
+    "language": "en"
+   },
+   {
+    "url": "https://www.imperial.ac.uk/study/fees-and-funding/living-costs/",
+    "quote": "Travel (zone 1-2) £31 £120 £1,079 £1,439",
+    "language": "en"
+   },
+   {
+    "url": "https://www.savethestudent.org/news/average-student-spending-per-month.html",
+    "quote": "Transport £73",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "GB",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Viza uchun talab qilinadigan yashash xarajati: Londonda oyiga £1,529, London tashqarisida £1,171 (9 oygacha, ya'ni £13,761 yoki £10,539). Haqiqiy xarajat: Londonda oyiga ~£1,821–£1,893 (Imperial 2026), o'rtacha talaba ~£1,146.",
+  "value": {
+   "value_text": "UKVI maintenance requirement: £1,529/month in London, £1,171/month outside London (up to 9 months). Real budgets: ~£1,146 (UK student average) to ~£1,893 (London).",
+   "number_min": 1171,
+   "number_max": 1529,
+   "unit": "per month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gov.uk/student-visa/money",
+    "quote": "£1,529 per month (for up to 9 months) for courses in London £1,171 per month (for up to 9 months) for courses outside London",
+    "language": "en"
+   },
+   {
+    "url": "https://www.bristol.ac.uk/directory/visas/student-visa/apply/money/",
+    "quote": "You must show £1,171 per month, for each month of your course, up to a maximum of nine months.",
+    "language": "en"
+   },
+   {
+    "url": "https://liverpool.ac.uk/studentsupport/visas-and-immigration/student-visa/money-you-need",
+    "quote": "the UK Home Office requires you to have £1,171 per month for up to a maximum of nine months",
+    "language": "en"
+   },
+   {
+    "url": "https://www.imperial.ac.uk/study/fees-and-funding/living-costs/",
+    "quote": "Totals £424 to 441 £1,821 to £1,893",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "GB",
+  "attribute": "tuition_range",
+  "value_uz": "Xalqaro talabalar uchun yillik o'qish narxi: bakalavr ~£10,000 dan ~£45,000 gacha (ko'pchilik £15,000–£25,000), tibbiyot £30,000–£70,500; magistratura ~£12,000 dan £50,000+ gacha. Davlat va xususiy universitetlar farqi kam — narx universitet va fanga bog'liq.",
+  "value": {
+   "value_text": "International tuition per year: undergraduate ~£10,000-£45,000 (most £15k-£25k; medicine up to ~£70,500); postgraduate ~£12,000-£50,000+.",
+   "number_min": 10000,
+   "number_max": 70500,
+   "unit": "per year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.savethestudent.org/international-students/international-student-fees.html",
+    "quote": "Annual tuition fees for international postgraduate students can range from around £12,000 (US $16,300) to around £50,000+ (US $67,900+).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hotcoursesabroad.com/study-in-the-uk/student-finances/tuition-fees-in-the-uk/",
+    "quote": "Overseas tuition fees at the undergraduate level in the UK vary considerably, costing anywhere between GBP 9,725 and GBP 70,000 per year.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.timeshighereducation.com/student/advice/cost-studying-university-uk",
+    "quote": "International students can expect to pay between £10,000 and £26,000 annually for lecture-based undergraduate degrees at universities across the UK.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "GB",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "Student visa (16+): litsenziyali homiy universitetdan CAS, pasport, moliyaviy dalil (kurs to'lovi + oyiga £1,171/£1,529, 9 oygacha; mablag' kamida 28 kun ketma-ket hisobda turishi kerak), ingliz tili (daraja kurslari uchun CEFR B2), O'zbekiston fuqarolari uchun sil (TB) testi majburiy (Toshkentdagi tasdiqlangan klinika), kerak bo'lsa ATAS. Ariza onlayn, to'lov £558 + IHS yiliga £776; qaror odatda 3 hafta ichida.",
+  "value": {
+   "value_text": "Student visa: CAS from licensed sponsor, passport, funds (course fees + £1,171/£1,529 per month up to 9 months, held 28 consecutive days), English B2 for degree level, TB test required for Uzbekistan (approved clinic in Tashkent), ATAS if needed. Fee £558 + IHS £776/yr; decision usually within 3 weeks.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gov.uk/student-visa",
+    "quote": "Apply from outside the UK £558 You'll need to prove your identity as part of your application. You'll usually get a decision within 3 weeks.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/student-visa/documents-you-must-provide",
+    "quote": "a current passport or other valid travel documentation a Confirmation of Acceptance for Studies ( CAS ) from your course provider",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/tb-test-visa/countries-where-you-need-a-tb-test-to-enter-the-uk",
+    "quote": "Uganda Ukraine Uzbekistan",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/government/publications/tuberculosis-test-for-a-uk-visa-clinics-in-uzbekistan/tuberculosis-testing-in-uzbekistan",
+    "quote": "At busy times you may have to wait 10 days for an appointment, especially during the UK student visa peak season between June and September.",
+    "language": "en"
+   },
+   {
+    "url": "https://liverpool.ac.uk/studentsupport/visas-and-immigration/student-visa/money-you-need",
+    "quote": "The total amount of finances (your remaining tuition fee plus your living costs) must have been available to you for 28 days.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.bristol.ac.uk/directory/visas/student-visa/apply/money/",
+    "quote": "You must show £1,171 per month, for each month of your course, up to a maximum of nine months.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "GB",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Asosiy rad etish sabablari: moliyaviy dalillardagi xatolar (mablag' 28 kun uzluksiz turmagan, bank ko'chirmasi 31 kundan eski, mablag' yetarli emas, noto'g'ri format, ota-onadan boshqa shaxs mablag'i); muvaffaqiyatsiz 'credibility' intervyu; hujjatlarning nusxasi yoki yetishmasligi; ATAS sertifikati yo'qligi; Home Office xabarlariga javob bermaslik.",
+  "value": {
+   "value_text": "Financial evidence problems (funds not held 28 consecutive days, statements >31 days old, insufficient funds, wrong format, non-parent sponsor); failed credibility interview; copies/missing documents; missing ATAS; not responding to Home Office.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Funds not held for 28 consecutive days",
+    "Financial documents more than 31 days old",
+    "Insufficient funds / wrong document format",
+    "Funds from someone other than a parent",
+    "Unsuccessful credibility interview",
+    "Copies instead of original documents / missing documents",
+    "Missing ATAS certificate",
+    "Not responding to Home Office contact"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hud.ac.uk/international/immigration/before-you-arrive/visa-refusals/",
+    "quote": "Submitting copies or printouts instead of original documents Missing required documents An unsuccessful credibility interview Not meeting the strict financial requirements (e.g. not holding required funds for 28 consecutive days)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hud.ac.uk/international/immigration/before-you-arrive/visa-refusals/",
+    "quote": "The most common reason is financial evidence issues, such as: Not holding the required funds for 28 continuous days Financial documents more than 31 days old Insufficient funds Incorrect format of financial documents",
+    "language": "en"
+   },
+   {
+    "url": "https://liverpool.ac.uk/studentsupport/visas-and-immigration/student-visa/money-you-need",
+    "quote": "If it is below the required amount for any one of these 28 days, your application will be refused.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "GB",
+  "attribute": "language_requirements",
+  "value_uz": "Student vizasi uchun ingliz tili: daraja (bakalavr va yuqori) kurslari uchun CEFR B2, darajadan past kurslar uchun B1; SELT (masalan IELTS for UKVI) yoki universitetning o'z baholashi. Universitetlar IELTS Academic, TOEFL iBT, PTE Academic kabi testlarni qabul qiladi.",
+  "value": {
+   "value_text": "English: CEFR B2 for degree level (B1 below degree level) via SELT or the university's own assessment; universities accept IELTS Academic, TOEFL iBT, PTE Academic, etc.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gov.uk/student-visa/knowledge-of-english",
+    "quote": "What you’re studying Level Degree level or above Equivalent to CEFR level B2 Below degree level CEFR level B1",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uel.ac.uk/international/guidance-your-region/central-asia/uzbekistan",
+    "quote": "Accepted English Language Qualifications IELTS Academic TOEFL iBT Pearson Test of English (PTE) PTE Academic",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "GB",
+  "attribute": "hidden_costs",
+  "value_uz": "Majburiy qo'shimcha xarajatlar: Student viza arizasi £558; Immigration Health Surcharge (IHS) yiliga £776; O'zbekistondan sil (TB) testi; boshlang'ich xarajatlar (yotoqxona depoziti, jihozlar) — £1,500 gacha; Graduate vizaga o'tishda £937 + yiliga £1,035 IHS; retseptlar, stomatologiya va ko'z tekshiruvi pullik.",
+  "value": {
+   "value_text": "Student visa fee £558; Immigration Health Surcharge £776/year; TB test (Uzbekistan); start-up costs incl. deposits up to ~£1,500; Graduate visa £937 + IHS £1,035/yr; NHS prescriptions/dental/eye tests extra.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Student visa application fee £558",
+    "Immigration Health Surcharge £776 per year",
+    "TB test certificate (required for Uzbekistan)",
+    "Accommodation deposits and start-up costs up to ~£1,500",
+    "Graduate visa fee £937 + IHS £1,035/year",
+    "Prescriptions, dental treatment, eye tests charged"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+    "quote": "£776 per year for students, their dependants, and those on a Youth Mobility Scheme visa",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/student-visa",
+    "quote": "Apply from outside the UK £558",
+    "language": "en"
+   },
+   {
+    "url": "https://www.imperial.ac.uk/study/fees-and-funding/living-costs/",
+    "quote": "This may include things like accommodation deposits and flights. International students may need up to £1,500 for costs like these.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gla.ac.uk/myglasgow/registry/finance/usloans/costofliving202526/",
+    "quote": "Healthcare Costs (IHS) (Year 1 only) 3442 (4 yr course £776x4 PLUS 338)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "GB",
+  "attribute": "healthcare_students",
+  "value_uz": "Talabalar viza arizasida Immigration Health Surcharge (yiliga £776) to'laydi va viza boshlangan kundan NHS xizmatlaridan bepul foydalanadi; retsept dorilari, stomatologiya, ko'z tekshiruvi pullik.",
+  "value": {
+   "value_text": "Students pay the Immigration Health Surcharge (£776/year) with the visa and use the NHS free from the visa start date; prescriptions, dental and eye tests are charged.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gov.uk/healthcare-immigration-application",
+    "quote": "You can start using the NHS free of charge from the date your visa starts.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/healthcare-immigration-application",
+    "quote": "You’ll still need to pay for certain types of services, such as prescriptions, dental treatment, eye tests and assisted conception.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+    "quote": "£776 per year for students, their dependants, and those on a Youth Mobility Scheme visa",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "GB",
+  "attribute": "graduate_job_market",
+  "value_uz": "2023/24 bitiruvchilari: 87% ish yoki o'qishda, 57% to'liq stavkada ishlaydi; to'liq stavkadagi bakalavr bitiruvchilarining median maoshi £30,000, eng yuqori — tibbiyot va stomatologiya (£43,749). Xalqaro bitiruvchi Skilled Worker vizasi uchun odatda kamida £41,700 yoki yangi bitiruvchi sifatida £33,400 (going rate'ning 70%) maosh olishi kerak.",
+  "value": {
+   "value_text": "2023/24 graduates: 87% in work/study, 57% full-time employed; median salary £30,000 (first degree), highest medicine & dentistry £43,749. Skilled Worker visa needs £41,700 or £33,400 for new entrants/recent graduates.",
+   "number_min": 30000,
+   "number_max": 43749,
+   "unit": "per year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.graduateoutcomes.ac.uk/results",
+    "quote": "£43,749 UK graduates who studied medicine and dentistry had the highest median salary £30,000 Median salary of full-time first degree courses in UK full-time paid employment",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/skilled-worker-visa/your-job",
+    "quote": "£41,700 per year the ‘going rate’ for the type of work you’ll be doing",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/skilled-worker-visa/when-you-can-be-paid-less",
+    "quote": "You can be paid 70% of your job’s standard going rate if your salary will be at least £33,400 per year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "GB",
+  "attribute": "top_universities_by_field",
+  "value_uz": "Tadqiqot yo'nalishidagi yetakchi universitetlar: Russell Group (24 ta) — Oxford, Cambridge, Imperial, UCL, LSE, King's College London, Edinburgh, Manchester, Bristol, Glasgow, Warwick va boshqalar; REF 2021 da dunyo darajasidagi (4*) tadqiqotlarning 65% shu guruhga to'g'ri kelgan. 'Oltin uchburchak': Oxford, Cambridge, Imperial, UCL, KCL, LSE.",
+  "value": {
+   "value_text": "Research-intensive Russell Group (24 universities) accounted for 65% of UK world-leading (4*) research in REF 2021; 'golden triangle': Oxford, Cambridge, Imperial, UCL, KCL, LSE.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "University of Oxford",
+    "University of Cambridge",
+    "Imperial College London",
+    "University College London",
+    "London School of Economics",
+    "King's College London",
+    "University of Edinburgh",
+    "University of Manchester",
+    "University of Bristol",
+    "University of Glasgow",
+    "University of Warwick"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Russell_Group",
+    "quote": "In the 2021 Research Excellence Framework , Russell Group universities accounted for 65% of all world-leading (4*) research conducted in the UK",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Golden_triangle_(universities)",
+    "quote": "typically comprises the University of Cambridge , the University of Oxford , Imperial College London , King's College London , the London School of Economics and University College London",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "GB",
+  "attribute": "country_scholarships",
+  "value_uz": "Chevening — Buyuk Britaniya hukumati (FCDO) to'liq moliyalashtiradigan bir yillik magistratura stipendiyasi, O'zbekiston fuqarolari uchun ochiq (chevening.org/scholarship/uzbekistan). Ayrim universitetlar O'zbekiston talabalariga avtomatik grantlar beradi (masalan UEL — £2,500 gacha).",
+  "value": {
+   "value_text": "Chevening Scholarships (UK Government/FCDO): fully funded one-year master's, open to Uzbekistan (https://www.chevening.org/scholarship/uzbekistan/). University awards e.g. UEL up to £2,500 for Uzbek students.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Chevening Scholarship - fully funded 1-year master's (FCDO) - https://www.chevening.org/scholarship/uzbekistan/",
+    "University of East London automatic scholarships for Uzbek students up to £2,500"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.chevening.org/scholarship/uzbekistan/",
+    "quote": "Chevening is the UK Government’s prestigious international scholarships programme. Funded by the Foreign, Commonwealth and Development Office",
+    "language": "en"
+   },
+   {
+    "url": "https://www.chevening.org/scholarships/",
+    "quote": "Chevening Scholarships are fully-funded, leaving you free to focus on achieving your professional goals",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uel.ac.uk/international/guidance-your-region/central-asia/uzbekistan",
+    "quote": "Uzbek students can access automatic scholarships on most courses, with awards available up to £2,500.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "GB",
+  "attribute": "uzbek_community",
+  "value_uz": "Londonda O'zbekiston elchixonasi faoliyat yuritadi; 2024-yil martda elchixona qo'llab-quvvatlashi bilan O'zbekiston Talabalar Ittifoqi (UzSU) tashkil etilgan — Oxford, Cambridge, Edinburgh, LSE, Imperial va boshqa universitetlardagi o'zbek talabalarini birlashtiradi.",
+  "value": {
+   "value_text": "Embassy of Uzbekistan in London; Uzbekistan Students' Union launched March 2024 at the embassy, uniting Uzbek students at UK universities (Oxford, Cambridge, Edinburgh, LSE, Imperial etc.).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://dunyo.info/en/sootechestvenniki--/v-londone-oficialno-otkryt-soyuz-studentov-uzbekistana-i-proshla-intellektualnaya-igra-zakovat",
+    "quote": "The Embassy of Uzbekistan in London hosted the official inauguration of the Student’s Union of Uzbekistan.",
+    "language": "en"
+   },
+   {
+    "url": "https://daryo.uz/en/2024/03/01/uzbek-student-union-to-be-established-in-great-britain",
+    "quote": "aims to unite Uzbek students studying at universities across the UK.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "GB",
+  "attribute": "safety",
+  "value_uz": "Buyuk Britaniya umuman xavfsiz: Angliya va Uelsda shaxs va uy xo'jaliklariga qarshi jinoyatlar so'nggi 10 yilda umuman kamaygan, ammo firibgarlik (fraud) ko'paymoqda — 2026-yil mart holatiga yillik 4.5 mln firibgarlik holati. Talabalar onlayn firibgarlik va o'g'irlikdan ehtiyot bo'lishi kerak.",
+  "value": {
+   "value_text": "Generally safe; crime against individuals and households has generally decreased over 10 years, except fraud (4.5m fraud incidents, YE March 2026). Main risks: fraud/scams, theft.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/bulletins/crimeinenglandandwales/yearendingmarch2026",
+    "quote": "Crime against individuals and households has generally decreased over the last 10 years with some notable exceptions, such as fraud.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/bulletins/crimeinenglandandwales/yearendingmarch2026",
+    "quote": "4.5 million fraud incidents, no statistically significant change compared with last year's survey (4.2 million incidents)",
+    "language": "en"
+   }
+  ]
+ }
+]

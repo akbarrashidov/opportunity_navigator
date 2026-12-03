@@ -1,0 +1,586 @@
+[
+ {
+  "entity": "country",
+  "iso2": "AT",
+  "attribute": "student_work_hours",
+  "value_uz": "Uchinchi davlat (EI dan tashqari) talabalari haftasiga 20 soatgacha ishlashi mumkin; buning uchun ish beruvchi AMS (Mehnat xizmati)dan ish ruxsatnomasi (Beschäftigungsbewilligung) oladi — hatto kichik (geringfügig) ish uchun ham. 20 soatdan ortig'i faqat mehnat bozori tekshiruvidan keyin ruxsat etiladi.",
+  "value": {
+   "value_text": "Up to 20 hours/week with an employment permit (Beschäftigungsbewilligung) applied for by the employer at AMS, no labour market test; more than 20 h only after labour market test.",
+   "number_min": 20,
+   "number_max": 20,
+   "unit": "hours/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.migration.gv.at/en/types-of-immigration/temporary-residence/",
+    "quote": "As a student you can receive an employment permit for employment of up to 20 hours a week without a labour market test. Companies have to apply for this employment permit at the Public Employment Service (Arbeitsmarktservice - AMS).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.workinaustria.com/en/employees/international-students",
+    "quote": "If you are a third-country national with a Residence Permit – Student and would like to work up to 20 hours per week alongside your studies, you can do so with a work permit (“Beschäftigungsbewilligung”) for which your employer can apply to the Austrian Public Employment Service (AMS).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.oesterreich.gv.at/de/themen/bildung_und_ausbildung/hochschulen/universitaet/1/1/Seite.160224",
+    "quote": "Für eine Beschäftigung bis zu 20 Wochenstunden können Beschäftigungsbewilligungen ohne Arbeitsmarktprüfung erteilt werden.",
+    "language": "de"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AT",
+  "attribute": "part_time_wage",
+  "value_uz": "Avstriyada umumiy eng kam ish haqi yo'q — har bir soha jamoaviy shartnoma (Kollektivvertrag) bilan belgilanadi. Yarim stavka ishda o'rtacha brutto soatbay ish haqi taxminan 15 EUR; talabalar ishlari (ofitsiant, savdo) odatda soatiga 10–12 EUR, IT sohasida 14–20 EUR. Oyiga 551,10 EUR gacha bo'lgan 'geringfügig' ishda ijtimoiy sug'urta badali to'lanmaydi.",
+  "value": {
+   "value_text": "No national minimum wage; sector collective agreements. Average gross hourly part-time wage ≈ EUR 15; typical student jobs EUR 10–12/h (gastro/retail), IT EUR 14–20/h. Marginal employment threshold EUR 551.10/month.",
+   "number_min": 10,
+   "number_max": 15,
+   "unit": "EUR/hour",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ams.at/arbeitsuchende/topicliste/studentenjobs-wien",
+    "quote": "Der durchschnittliche Brutto-Stundenlohn bei einer Teilzeitbeschäftigung beträgt in Österreich circa 15 Euro (Statistik Austria 2024 - Daten aus 2022).",
+    "language": "de"
+   },
+   {
+    "url": "https://www.study-abroad.org/blog/at-working-guide",
+    "quote": "Austria has no single national minimum wage. Instead, every industry has a Kollektivvertrag (collective bargaining agreement — KV) negotiated between employer associations and trade unions.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AT",
+  "attribute": "post_study_work_visa",
+  "value_uz": "O'qishni tugatgach, 'Talaba' yashash ruxsatnomasini bir marta 12 oyga ish qidirish yoki biznes ochish uchun uzaytirish mumkin. Malakaga mos ish topilsa — mehnat bozori tekshiruvisiz 'Qizil-Oq-Qizil karta' (bitiruvchilar uchun, Rot-Weiß-Rot – Karte für StudienabsolventInnen) olinadi; maosh mahalliy bitiruvchilar darajasida bo'lishi kerak.",
+  "value": {
+   "value_text": "12-month one-time extension of the student permit for job search / starting a business after graduation; then Red-White-Red Card for Graduates without labour market test (salary at local graduate level).",
+   "number_min": 12,
+   "number_max": 12,
+   "unit": "months",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.migration.gv.at/en/types-of-immigration/temporary-residence/",
+    "quote": "Upon graduation you can file for a one-time renewal of your residence permit for a period of twelve months for your job search or starting a business in Austria.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.workinaustria.com/en/employees/international-students",
+    "quote": "If you want to work in Austria after your studies but have not yet found a job, you can extend your Residence Permit – Student for twelve months after graduation.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/graduates/",
+    "quote": "If, within these twelve months, you receive an employment offer from a specified employer (work contract) which matches your level of qualification, you can apply for a Red-White-Red Card without a labour market test",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AT",
+  "attribute": "residence_path",
+  "value_uz": "Yo'l: Talaba ruxsatnomasi → bitiruvdan keyin 12 oy ish qidirish → Qizil-Oq-Qizil karta (bitiruvchilar uchun) → so'ng RWR karta plus → Avstriyada 5 yil uzluksiz qonuniy yashagandan keyin 'Uzoq muddatli rezident – EI' (Daueraufenthalt – EU), Integratsiya shartnomasining 2-moduli (nemis tili B1) talab qilinadi; ariza boji 275 EUR.",
+  "value": {
+   "value_text": "Student permit → 12-month job search → Red-White-Red Card for Graduates → RWR Card plus → 'Long-term resident – EU' after 5 years of uninterrupted legal residence + Integration Agreement Module 2; fee EUR 275.",
+   "number_min": 5,
+   "number_max": 5,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/other-forms-of-settlement/",
+    "quote": "The residence title “long-term resident – EU” may be granted to third-country nationals, if they have been entitled to reside in Austria during the last five years without interruption, have fulfilled the general requirements and have completed Module 2 of the Integration Agreement .",
+    "language": "en"
+   },
+   {
+    "url": "https://www.migration.gv.at/en/types-of-immigration/temporary-residence/",
+    "quote": "After having successfully completed a programme of studies in Austria, you can switch from the residence permit \"Students\" to the Red-White-Red Card.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AT",
+  "attribute": "rent_monthly",
+  "value_uz": "Talabalar yotoqxonasida oyiga taxminan 450–700 EUR (shaharga bog'liq; Venada qimmatroq).",
+  "value": {
+   "value_text": "Student hall of residence approx. EUR 450–700 per month (Vienna more expensive).",
+   "number_min": 450,
+   "number_max": 700,
+   "unit": "per month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/live-and-work/living-costs",
+    "quote": "Accommodation approx. 450-700 euros The costs depend on the city in which you want to study, what is included in the rent and the arrangements made by the institution.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AT",
+  "attribute": "food_monthly",
+  "value_uz": "Oziq-ovqat (alkogol va tamakisiz) — oyiga taxminan 300 EUR. Universitet oshxonalari (Mensa) arzonroq; talabalar restoranida tushlik ~12 EUR.",
+  "value": {
+   "value_text": "Food approx. EUR 300 per month.",
+   "number_min": 300,
+   "number_max": 300,
+   "unit": "per month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/live-and-work/living-costs",
+    "quote": "Food (excluding luxuries and tobacco) approx. 300 euros",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AT",
+  "attribute": "transport_monthly",
+  "value_uz": "Vena: yillik yo'l kartasi (Jahreskarte) 2026-yildan 467 EUR (raqamli — 461 EUR), ya'ni oyiga ~39 EUR; 26 yoshgacha bo'lganlar uchun arzonroq 'Jahreskarte Jugend' joriy etilgan. Bir martalik chipta 3,20 EUR.",
+  "value": {
+   "value_text": "Vienna annual pass EUR 467 (digital 461) from 2026 ≈ EUR 39/month; new 'Jahreskarte Jugend' for under-26s; single ticket EUR 3.20.",
+   "number_min": 39,
+   "number_max": 39,
+   "unit": "per month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://wien.orf.at/stories/3319878",
+    "quote": "Der neue Preis für die Jahreskarte der Wiener Linien gilt ab 1. Jänner 2026, Nutzer einer digitalen Karte erhalten einen Rabatt von sechs Euro und zahlen damit 461 Euro pro Jahr.",
+    "language": "de"
+   },
+   {
+    "url": "https://studyinaustria.at/en/live-and-work/living-costs",
+    "quote": "A metro or bus ticket cost around 3.20 euros for a single fare in the city",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AT",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Yashash ruxsatnomasi uchun moliyaviy kafolat (2026): 24 yoshgacha talabalar uchun oyiga 722,58 EUR, 24 yoshdan katta talabalar uchun 1 308,39 EUR (odatda 12 oylik summa ko'rsatiladi; ijara 386,43 EUR dan oshsa, farq qo'shiladi). Real o'rtacha xarajat — oyiga taxminan 1 300 EUR.",
+  "value": {
+   "value_text": "Proof of funds 2026: EUR 722.58/month (students under 24), EUR 1,308.39/month (24+); average real cost ≈ EUR 1,300/month.",
+   "number_min": 722.58,
+   "number_max": 1308.39,
+   "unit": "per month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.migration.gv.at/en/types-of-immigration/temporary-residence/",
+    "quote": "For Pupils, Students and Social Service Employees: For persons below the age of 24 years: € 722.58 For persons over the age of 24 years: € 1,308.39",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinaustria.at/en/live-and-work/living-costs",
+    "quote": "The average monthly living expenses for a student in Austria are approximately 1,300 euros.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/aufenthalt/3/Seite.120217",
+    "quote": "Equalisation supplement reference rate from 1 January 2026: For single persons: 1.308,39 Euro",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AT",
+  "attribute": "tuition_range",
+  "value_uz": "Davlat universitetlari: uchinchi davlat fuqarolari uchun semestriga 726,72 EUR (yiliga 1 453,44 EUR) + talabalar ittifoqi (ÖH) badali ~26,20 EUR. Xususiy universitetlar va FH (amaliy fanlar universitetlari) narxlari institutga qarab farq qiladi (masalan, CEU, Webster, Modul — yiliga bir necha ming EUR dan yuqori).",
+  "value": {
+   "value_text": "Public universities: EUR 726.72/semester for third-country students (+ÖH fee EUR 26.20); private universities vary.",
+   "number_min": 1453.44,
+   "number_max": 1453.44,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/tuition-fees",
+    "quote": "For all other students from third countries (who hold a Residence Permit–Student ), a fee of €726.72 per semester is generally required.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.oesterreich.gv.at/en/themen/bildung_und_ausbildung/hochschulen/universitaet/Seite.160104",
+    "quote": "officially enrolled students from third countries with leave to remain in Austria as students in accordance with Section 64 NAG must pay fees of 726.72",
+    "language": "en"
+   },
+   {
+    "url": "https://studieren.univie.ac.at/en/studying-and-learning/financial-matters/amount-of-the-tuition-fee/students-union-fee",
+    "quote": "Amount non-EU/EEA Students' Union fee: 26.20 Euro Tuition fee: 726.72 Euro Total: 752.92 Euro per semester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AT",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'zbekiston fuqarolari 'Aufenthaltsbewilligung – Student' (talaba yashash ruxsatnomasi) oladi. Birinchi ariza shaxsan, Avstriyaga kirishdan oldin yashash davlatidagi Avstriya vakolatxonasiga topshiriladi (Toshkentda Avstriya Shengen vizalarini 2025-yildan Vengriya elchixonasi orqali beradi — D-viza bo'yicha aniq tartibni elchixonadan tekshiring). Hujjatlar: pasport, foto 45x35 mm, barcha xavflarni qoplovchi tibbiy sug'urta, moliyaviy kafolat (24 yoshgacha oyiga 722,58 EUR), universitetning qabul xati; ba'zan sudlanmaganlik ma'lumotnomasi. Ariza boji 218 EUR. Ijobiy qarordan keyin 4 oy amal qiladigan D-viza beriladi. Ko'rib chiqish odatda 90 kungacha.",
+  "value": {
+   "value_text": "Residence Permit – Student applied in person at the Austrian representation before entry; documents: passport, photo, full health insurance, proof of funds, admission letter; fee EUR 218; then Visa D valid 4 months.",
+   "number_min": 218,
+   "number_max": 218,
+   "unit": "EUR",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oead.at/de/nach-oesterreich/einreise-und-aufenthalt/aufenthaltsbewilligung-student-kein-mobilitaetsprogramm",
+    "quote": "In den meisten Fällen muss der Antrag auf eine \"Aufenthaltsbewilligung – Student\" bei der zuständigen österreichischen Vertretungsbehörde (Botschaft, Konsulat mit Visabefugnis) im Wohnsitzstaat gestellt und abgewartet werden.",
+    "language": "de"
+   },
+   {
+    "url": "https://www.oesterreich.gv.at/de/themen/menschen_aus_anderen_staaten/aufenthalt/3/2/1/1/Seite.120121",
+    "quote": "Gültiges Reisedokument ( z.B. Reisepass ) Lichtbild, das nicht älter als ein halbes Jahr sein darf (Größe: 45 x 35 mm ) Nachweis über einen Krankenversicherungsschutz, der alle Risiken abdeckt",
+    "language": "de"
+   },
+   {
+    "url": "https://www.oesterreich.gv.at/de/themen/menschen_aus_anderen_staaten/aufenthalt/3/2/1/1/Seite.120121",
+    "quote": "Kosten Antragsgebühr: 218 Euro",
+    "language": "de"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AT",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Rad etish sabablari: moliyaviy ta'minot yetarli emasligi (ijara 386,43 EUR dan oshsa, farq qo'shimcha talab qilinadi; ijtimoiy yordam hisobga olinmaydi); faqat sayohat sug'urtasi (to'liq tibbiy sug'urta talab qilinadi); jamoat tartibi yoki xavfsizlikka tahdid; to'liq bo'lmagan yoki legallashtirilmagan hujjatlar; uzaytirishda — o'qishda muvaffaqiyat isbotining yo'qligi.",
+  "value": {
+   "value_text": "Insufficient means (rent above EUR 386.43 added), travel insurance only, threat to public order, incomplete/unlegalised documents, no study progress at renewal.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "insufficient proof of funds",
+    "travel insurance instead of full health insurance",
+    "threat to public order or security",
+    "missing/unlegalised documents",
+    "no study success at extension"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/aufenthalt/3/Seite.120217",
+    "quote": "A residence permit can only be granted if all the general and specific eligibility criteria are met and there are no grounds for refusing the application.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/aufenthalt/3/Seite.120217",
+    "quote": "In any case, simply providing proof of travel health insurance is not sufficient.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.migration.gv.at/en/types-of-immigration/temporary-residence/",
+    "quote": "For extensions: evidence of successful study or advancement in career training is necessary.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AT",
+  "attribute": "language_requirements",
+  "value_uz": "Ko'p dasturlar nemis tilida — nemis tili bilimi talab qilinadi (odatda B2/C1, til diplomi yoki maktabda 4 yil nemis tili). Ingliz tilidagi dasturlar soni ortmoqda: IELTS/TOEFL (odatda B2/C1, IELTS 6.5 atrofida). Nemis tili yetarli bo'lmasa, Vorstudienlehrgang (tayyorlov kursi) orqali qabul qilish mumkin.",
+  "value": {
+   "value_text": "Many programmes in German (proof of German); growing number of English-taught programmes requiring English proof.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "German (B2/C1) for German-taught programmes",
+    "English (IELTS/TOEFL) for English-taught programmes"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/application-and-admission",
+    "quote": "For many programmes proof of proficiency in German is necessary and should also be included in the application documents, if available (e.g. German examination within the school leaving examination, language course diplomas).",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/application-and-admission",
+    "quote": "While the majority of the programmes at Austrian higher education institutions are taught in German but more and more study programmes are offered in English.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AT",
+  "attribute": "hidden_costs",
+  "value_uz": "Majburiy qo'shimcha xarajatlar: yashash ruxsatnomasi ariza boji 218 EUR; talabalar ittifoqi (ÖH) badali semestriga 26,20 EUR; ÖGK talabalar sug'urtasi oyiga 78,84 EUR (2026); hujjatlarni legallashtirish va tarjima; uzaytirish bojlari; ijara garov puli (odatda 2–3 oylik).",
+  "value": {
+   "value_text": "Residence permit application EUR 218; ÖH fee EUR 26.20/semester; ÖGK student self-insurance EUR 78.84/month (2026); legalisation/translation.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "residence permit fee EUR 218",
+    "ÖH students' union fee EUR 26.20/semester",
+    "health insurance EUR 78.84/month",
+    "document legalisation and translation"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.oesterreich.gv.at/de/themen/menschen_aus_anderen_staaten/aufenthalt/3/2/1/1/Seite.120121",
+    "quote": "Kosten Antragsgebühr: 218 Euro",
+    "language": "de"
+   },
+   {
+    "url": "https://www.oesterreich.gv.at/de/themen/bildung_und_ausbildung/hochschulen/universitaet/4/1/Seite.160809",
+    "quote": "Ist kein anderer Versicherungsschutz gegeben, haben Studierende die Möglichkeit, sich zu einem begünstigten Tarif von derzeit 78,84 (Wert für 2026) Euro pro Monat selbst zu versichern.",
+    "language": "de"
+   },
+   {
+    "url": "https://studieren.univie.ac.at/en/studying-and-learning/financial-matters/amount-of-the-tuition-fee/students-union-fee",
+    "quote": "Students' Union fee: 26.20 Euro",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AT",
+  "attribute": "healthcare_students",
+  "value_uz": "Barcha xavflarni qoplovchi tibbiy sug'urta majburiy (sayohat sug'urtasi yetarli emas). Boshqa sug'urtasi bo'lmagan talabalar ÖGK davlat tizimida imtiyozli tarifda o'zini sug'urtalashi mumkin — oyiga 78,84 EUR (2026); bu sug'urta darhol amal qiladi va ruxsatnoma uchun qabul qilinadi. Ishlagan (geringfügig'dan yuqori) talaba ish beruvchi orqali sug'urtalanadi.",
+  "value": {
+   "value_text": "Full health insurance mandatory; ÖGK student self-insurance EUR 78.84/month (2026), accepted for the permit.",
+   "number_min": 78.84,
+   "number_max": 78.84,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.oesterreich.gv.at/de/themen/bildung_und_ausbildung/hochschulen/universitaet/4/1/Seite.160809",
+    "quote": "Ist kein anderer Versicherungsschutz gegeben, haben Studierende die Möglichkeit, sich zu einem begünstigten Tarif von derzeit 78,84 (Wert für 2026) Euro pro Monat selbst zu versichern.",
+    "language": "de"
+   },
+   {
+    "url": "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/aufenthalt/3/Seite.120217",
+    "quote": "Voluntary insurance under the Austrian social security system is also sufficient if benefits can be claimed immediately upon the start of cover (for example, in the case of co-insurance for spouses or registered partners, or voluntary insurance for students).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AT",
+  "attribute": "graduate_job_market",
+  "value_uz": "Bitiruvchilar 12 oy ish qidirishi mumkin; malakaga mos ish topilsa, RWR karta bitiruvchilar uchun ballar tizimisiz beriladi (maosh mahalliy junior mutaxassislar darajasida). Talab yuqori sohalar: muhandislik, IT, texnika, sog'liqni saqlash; ko'p ish joylarida nemis tili muhim. Austrian Business Agency (WORK in AUSTRIA) bepul maslahat beradi.",
+  "value": {
+   "value_text": "12-month job search; RWR Card for Graduates without points system at local graduate salary; demand in engineering, IT, health; German often required.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "IT",
+    "health"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/graduates/",
+    "quote": "Please note: For graduates, there is no points system.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.workinaustria.com/en/employees/international-students",
+    "quote": "If you have already found a full-time job after concluding your studies, the Red-White-Red – Card for Graduates (“ Rot-Weiß-Rot – Karte für StudienabsolventInnen ”) is the best solution for you.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AT",
+  "attribute": "country_scholarships",
+  "value_uz": "Asosiy manbalar: grants.at — OeAD stipendiyalar bazasi (Avstriyadagi eng to'liq baza); OeAD dasturlari (Ernst Mach granti va b.); universitetlarning o'z stipendiyalari kam. To'liq daraja (bakalavr/magistr/PhD) uchun stipendiyalar soni cheklangan.",
+  "value": {
+   "value_text": "grants.at database (OeAD); OeAD programmes (Ernst Mach etc.); few full-degree scholarships; some institutional scholarships.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "grants.at (OeAD database)",
+    "OeAD scholarships (e.g. Ernst Mach Grant)",
+    "university scholarships"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/scholarships-funding",
+    "quote": "Scholarships offered by a wide variety of institutions can be found at grants.at , Austria's most comprehensive database for scholarships and research grants.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/scholarships-funding",
+    "quote": "While there are only a few full-degree scholarships for bachelor's, master's or PhD programmes don't be discouraged.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AT",
+  "attribute": "safety",
+  "value_uz": "Avstriya juda xavfsiz: 2026-yil Global tinchlik indeksida 6-o'rin; jinoyatchilik darajasi past, Vena hayot sifati bo'yicha dunyoda yetakchi shaharlardan.",
+  "value": {
+   "value_text": "Very safe: Global Peace Index 2026 rank 6; low crime rate.",
+   "number_min": 6,
+   "number_max": 6,
+   "unit": "GPI rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+    "quote": "5 Ireland 1.371 1 6 Austria 1.421",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinaustria.at/en/why-austria/ten-reasons-for-austria-1",
+    "quote": "The high quality of life in Austria is reflected by the low crime rate, the high level of social security and an attractive recreational infrastructure.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AT",
+  "attribute": "uzbek_community",
+  "value_uz": "Venada O'zbekiston Respublikasining Avstriyadagi elchixonasi (BMT va EXHT huzuridagi doimiy vakolatxona ham) ishlaydi — usbekistan.at. O'zbek talabalari soni nisbatan kam, asosan Vena universitetlarida.",
+  "value": {
+   "value_text": "Embassy of Uzbekistan in Vienna (also permanent mission to UN/OSCE); small Uzbek student community.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Embassy of Uzbekistan in Austria, Vienna"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://usbekistan.at/en/",
+    "quote": "Embassy of the Republic of Uzbekistan in Austria",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AT",
+  "attribute": "top_universities_by_field",
+  "value_uz": "Yo'nalishlar bo'yicha yetakchilar: texnika/IT — TU Wien, TU Graz, JKU Linz (sun'iy intellekt); tabiiy va ijtimoiy fanlar, gumanitar — Vena universiteti, Insbruk universiteti (fizika, kvant), Graz universiteti; iqtisod va biznes — WU Vienna; tibbiyot — Vena, Graz, Insbruk tibbiyot universitetlari; qishloq xo'jaligi va atrof-muhit — BOKU; tog'-kon va materiallar — Montanuniversität Leoben; ijtimoiy fanlar (ingliz tilida) — CEU.",
+  "value": {
+   "value_text": "Engineering/IT: TU Wien, TU Graz, JKU; sciences/humanities: Univ. Vienna, Innsbruck, Graz; business: WU; medicine: MedUni Vienna/Graz/Innsbruck; agriculture/environment: BOKU; mining/materials: Leoben; social sciences in English: CEU",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Engineering/IT: TU Wien, TU Graz, JKU Linz",
+    "Sciences & humanities: University of Vienna, University of Innsbruck, University of Graz",
+    "Business & economics: WU Vienna",
+    "Medicine: Medical University of Vienna",
+    "Agriculture & environment: BOKU",
+    "Mining & materials: Montanuniversität Leoben",
+    "Social sciences (English): CEU"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/vienna-university-of-technology",
+    "quote": "The TU Wien is Austria's largest research and educational institution in the field of technology and natural sciences.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/montanuniversitaet-leoben",
+    "quote": "International Master of Science in Advanced Mineral Resources",
+    "language": "en"
+   }
+  ]
+ }
+]

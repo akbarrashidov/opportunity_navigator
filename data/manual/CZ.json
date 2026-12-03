@@ -1,0 +1,313 @@
+[
+ {
+  "entity": "country",
+  "iso2": "CZ",
+  "attribute": "part_time_wage",
+  "value_uz": "Chexiyada 2026-yil uchun eng kam ish haqi: soatiga 134,40 CZK yoki oyiga 22 400 CZK (haftasiga 40 soat). Talabalarning odatiy yarim stavka ishlarida soatiga taxminan 150–200 CZK to'lanadi.",
+  "value": {
+   "value_text": "Minimum wage 2026: CZK 134.40/hour or CZK 22,400/month (40-hour week). Typical student part-time jobs pay about CZK 150–200/hour.",
+   "number_min": 134.4,
+   "number_max": 200,
+   "unit": "per hour",
+   "currency": "CZK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://mpsv.gov.cz/web/cz/minimalni-mzda",
+    "quote": "Od 1. ledna 2026 do 31. prosince 2026 činí minimální mzda pro stanovenou týdenní pracovní dobu 40 hodin 22 400 Kč za měsíc nebo 134,40 Kč za hodinu",
+    "language": "cs"
+   },
+   {
+    "url": "https://studyin.gov.cz/get-ready-for-czechia/work-during-studies/",
+    "quote": "For typical part-time student jobs, you can realistically expect 150-200 CZK/hour .",
+    "language": "en"
+   },
+   {
+    "url": "https://blog.foreigners.cz/student-work-czech-republic-2026/",
+    "quote": "The current minimum wage is: CZK 134.40 per hour or CZK 22,400 per month for a standard 40-hour working week.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.forvismazars.com/cz/cs/prehledy/forvis-mazars-v-mediich/archiv-2026/zvedla-se-minimalni-mzda-s-ni-i-odvody-a-limity",
+    "quote": "Minimální mzda se od 1. ledna zvedla z 20 800 na 22 400 korun. Na hodinu činí 134,40 korun.",
+    "language": "cs"
+   },
+   {
+    "url": "https://www.podnikatel.cz/clanky/minimalni-mzda-a-zaruceny-plat-pro-rok-2026-v-tabulkach/",
+    "quote": "Odpovídající hodinová sazba při stanovené týdenní pracovní době 40 hodin bude činit 134,40 Kč .",
+    "language": "cs"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CZ",
+  "attribute": "rent_monthly",
+  "value_uz": "Talaba uchun oylik ijara: yotoqxona (umumiy xona) 160–330 EUR, yotoqxona (bir kishilik) 250–450 EUR, umumiy kvartirada xona 250–500 EUR; Pragada universitet yotoqxonasida bir o'rin oyiga 4 100–9 000 CZK (xona toifasiga qarab). Praga iqtisodiyot universiteti hisobi: turar joy 250–600 EUR/oy.",
+  "value": {
+   "value_text": "Dormitory shared room EUR 160–330, single EUR 250–450, room in shared flat EUR 250–500 per month; CZU Prague halls CZK 4,100–9,000 per bed/month; VŠE Prague estimate EUR 250–600.",
+   "number_min": 160,
+   "number_max": 600,
+   "unit": "per month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyin.gov.cz/get-ready-for-czechia/living-costs/",
+    "quote": "student dormitory (shared room): 160 – 330 EUR student dormitory (single room): 250 – 450 EUR room in a shared flat: 250 – 500 EUR",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kam.czu.cz/en/r-10599-accommodated-students",
+    "quote": "The price of the dormitory fee ranges from CZK 4,100 to CZK 9,000 per month / bed, depending on the room category.",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.vse.cz/living-costs/",
+    "quote": "Accommodation: 250–600 EUR (depends on the type of accommodation)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CZ",
+  "attribute": "food_monthly",
+  "value_uz": "Talabaning oylik oziq-ovqat xarajati: taxminan 150–250 EUR (o'zi pishirsa o'rtacha 200 EUR atrofida).",
+  "value": {
+   "value_text": "About EUR 150–250 per month (≈EUR 200 if cooking yourself).",
+   "number_min": 150,
+   "number_max": 250,
+   "unit": "per month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyin.gov.cz/get-ready-for-czechia/living-costs/",
+    "quote": "You can expect to spend around 150–230 EUR per month on food .",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.vse.cz/living-costs/",
+    "quote": "Food: 150–250 EUR",
+    "language": "en"
+   },
+   {
+    "url": "https://ujop.cuni.cz/UJOPEN-465.html",
+    "quote": "For food, expect to spend on average EUR 200 per month if you cook for yourself.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CZ",
+  "attribute": "transport_monthly",
+  "value_uz": "Praga (PID): 18–26 yoshli kunduzgi ta'lim talabalari uchun imtiyozli oylik kupon 130 CZK, choraklik 360 CZK, yillik 1 280 CZK (to'liq narx oylik 550 CZK). Boshqa shaharlarda talabalar yillik abonementi taxminan 50–100 EUR; oyiga taxminan 10–20 EUR.",
+  "value": {
+   "value_text": "Prague PID discounted coupon for full-time students aged 18–26: CZK 130/month, CZK 360/quarter, CZK 1,280/year (full price CZK 550/month). Yearly student pass elsewhere ~EUR 50–100; ~EUR 10–20/month.",
+   "number_min": 130,
+   "number_max": 550,
+   "unit": "per month",
+   "currency": "CZK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://pid.cz/jizdne-a-tarif/",
+    "quote": "Kupony Plnocenné Zvýhodněné Měsíční 550 Kč 130 Kč Čtvrtletní 1 480 Kč 360 Kč Roční 3 650 Kč 1 280 Kč",
+    "language": "cs"
+   },
+   {
+    "url": "https://pid.cz/jizdne-a-tarif/",
+    "quote": "Studenti od 18 do 26 let (pouze studenti denního studia SŠ a VŠ po prokázání studia předepsaným způsobem)",
+    "language": "cs"
+   },
+   {
+    "url": "https://studyin.gov.cz/get-ready-for-czechia/living-costs/",
+    "quote": "A yearly student public transport pass can cost roughly 50–100 EUR, depending on the city and tariff rules.",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.vse.cz/living-costs/",
+    "quote": "Public transport: 10–20 EUR (student discounts available)",
+    "language": "en"
+   },
+   {
+    "url": "https://ujop.cuni.cz/UJOPEN-465.html",
+    "quote": "In Prague, an annual public transport pass costs approximately EUR 150 .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CZ",
+  "attribute": "healthcare_students",
+  "value_uz": "EI dan tashqari (jumladan O'zbekiston) talabalari: birinchi 90 kun uchun zarur va shoshilinch yordamni qoplaydigan sayohat sug'urtasi, 90 kundan ortiq qolish uchun esa Chexiyada vakolatli sug'urta kompaniyasidan 'komprehensiv' (to'liq) tibbiy sug'urta shart (kirishdan 90 kun ichida yoki boshidanoq butun muddatga); minimal qoplama 400 000 EUR. Sug'urtani PVZP, Maxima, Uniqa, Slavia kabi kompaniyalardan olish mumkin; ruhiy salomatlik xizmati odatda qoplanmaydi. Shoshilinch yordam bo'limida odatda 90 CZK to'lov.",
+  "value": {
+   "value_text": "Non-EU students: travel insurance for necessary/urgent care for the first 90 days, then comprehensive health insurance from an insurer authorised in Czechia (within 90 days of entry or for the whole stay); minimum limit EUR 400,000. Common insurers: PVZP, Maxima, Uniqa, Slavia; mental health usually not covered. Emergency service fee ~CZK 90.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyin.gov.cz/get-ready-for-czechia/health-care-and-insurance/",
+    "quote": "For emergency medical services, including emergency dental services, there is usually a standard fee of 90 CZK.",
+    "language": "en"
+   },
+   {
+    "url": "https://mv.gov.cz/mvcren/article/third-country-nationals-application-requirements-travel-medical-insurance-during-a-stay-longer-than-90-days.aspx",
+    "quote": "to conclude travel medical insurance in the scope of comprehensive healthcare within 90 days from entry to the territory of the Czech Republic with any insurance company authorised to provide it in the Czech Republic.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.czu.cz/en/r-9188-study/r-9252-information-for-students/r-10933-health-insurance",
+    "quote": "For stays exceeding 90 days: You must have comprehensive health insurance , either from the beginning or arranged within the first 90 days after arrival.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.czu.cz/en/r-9188-study/r-9252-information-for-students/r-10933-health-insurance",
+    "quote": "including a minimum coverage limit of €400,000 per claim.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mff.cuni.cz/en/admissions/visa/health-insurance-for-visa-purposes",
+    "quote": "The insurance can be arranged with different insurance companies. Most commonly used are: PVZP , Maxima , Uniqua or Slavia .",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mff.cuni.cz/en/admissions/visa/health-insurance-for-visa-purposes",
+    "quote": "The comprehensive insurance usually does not cover psychological or other mental",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CZ",
+  "attribute": "residence_path",
+  "value_uz": "Chexiyada doimiy yashash ruxsatnomasi: kamida 5 yil uzluksiz yashagandan keyin beriladi; talabalik vizasi va o'qish maqsadidagi uzoq muddatli ruxsatnoma davri faqat yarmi hisoblanadi. Odatiy yo'l: talaba vizasi (1 yilgacha) → o'qish uchun uzoq muddatli yashash ruxsatnomasi → bitirgach ish topilsa Employee Card (xodim kartasi) → 5 yil (o'qish yillari yarim hisobda) → doimiy yashash.",
+  "value": {
+   "value_text": "Permanent residence after ≥5 years of continuous residence; study visa/long-term residence for studies counts only half. Path: student visa (≤1 year) → long-term residence permit for studies → Employee Card after graduation → PR after 5 years (study time halved).",
+   "number_min": 5,
+   "number_max": null,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ipc.gov.cz/en/administrative-proceedings/continuous-residence/",
+    "quote": "residence in the territory based on a visa for stay longer than 90 days for the purpose of studies and with a long-term residence permit for the purpose of studies",
+    "language": "en"
+   },
+   {
+    "url": "https://ipc.gov.cz/en/administrative-proceedings/continuous-residence/",
+    "quote": "A permanent residence permit may be granted if a foreigner submits application for it and if the foreigner have resided in the territory of Czech Republic continuously for at least 5 years to the day of submission.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.brnoexpatcentre.eu/practical-tips/planning-your-permanent-residency-in-brno-keep-these-key-requirements-in-mind/",
+    "quote": "some periods—such as residence for “studying”—only count for half their length towards the 5-year total.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyu.org/en/blog-student-visa-and-residence-czechia",
+    "quote": "Study time counts only half towards the five years required for permanent residence (Section 68).",
+    "language": "en"
+   },
+   {
+    "url": "https://studyin.gov.cz/after-graduation/post-study-residence-options",
+    "quote": "If you already have a job offer, one of the most common routes is the Employee Card .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CZ",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'zbekiston fuqarolari uchun Chexiya: 90 kundan ortiq o'qish uchun uzoq muddatli talaba vizasi (1 yilgacha) yoki o'qish maqsadidagi uzoq muddatli yashash ruxsatnomasi. Ariza Toshkentdagi Chexiya elchixonasiga shaxsan topshiriladi. Hujjatlar (chex tilida yoki tasdiqlangan tarjima bilan, 180 kundan eski bo'lmagan): kamida 11 oy amal qiladigan pasport, lotin bosh harflari bilan to'ldirilgan anketa, 2 ta 3,5×4,5 sm foto, Chexiya OTMdan qabul tasdig'i, moliyaviy ta'minot (xalqaro bank kartasi va bank ko'chirmasi), turar joy tasdig'i, sudlanmaganlik haqida ma'lumotnoma, tibbiy sug'urta. Konsullik yig'imi 2 500 CZK. Ko'rib chiqish muddati – 60 kun (xususiy til kurslari uchun 120 kungacha). O'zbek hujjatlariga apostil kerak emas.",
+  "value": {
+   "value_text": "Long-term student visa (≤1 year) or long-term residence permit for study; apply in person at Czech Embassy Tashkent. Documents in Czech (or certified translation), ≤180 days old: passport valid ≥11 months, form in Latin capitals, 2 photos 3.5×4.5 cm, confirmation of study from Czech institution, proof of funds (international card + bank statement), proof of accommodation, criminal record certificate, health insurance. Fee CZK 2,500. Processing 60 days (up to 120 for private language courses). No apostille needed for Uzbek documents.",
+   "number_min": 60,
+   "number_max": 120,
+   "unit": "days processing",
+   "currency": "CZK",
+   "date": null,
+   "items": [
+    "Passport valid 11+ months",
+    "Application form",
+    "2 photos 3.5x4.5 cm",
+    "Confirmation of study",
+    "Proof of funds (card + bank statement)",
+    "Proof of accommodation",
+    "Criminal record certificate",
+    "Health insurance",
+    "Fee CZK 2,500"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://mzv.gov.cz/tashkent/ru/consular/x2016_12_02/x2016_12_02_2.html",
+    "quote": "Паспорт должен действовать в день подачи еще 11 месяцев как минимум.",
+    "language": "ru"
+   },
+   {
+    "url": "https://mzv.gov.cz/tashkent/ru/consular/x2016_12_02/x2016_12_02_2.html",
+    "quote": "При подаче заявления необходимо личное присутствие заявителя. Все документы подаются исключительно на чешском языке .",
+    "language": "ru"
+   },
+   {
+    "url": "https://mzv.gov.cz/tashkent/ru/consular/x2016_12_02/x2016_12_02_2.html",
+    "quote": "Срок рассмотрения заявления на визу с целю обучения в рамках закона 326/1999 Сб. (§ 64) 60 дней",
+    "language": "ru"
+   },
+   {
+    "url": "https://mzv.gov.cz/tashkent/ru/consular/x2016_12_02/x2016_12_02_2.html",
+    "quote": "Справка об отсутствии судимости на территории страны, гражданином которой является заявитель",
+    "language": "ru"
+   },
+   {
+    "url": "https://ipc.gov.cz/en/visa-and-residence-permit-types/third-country-nationals/long-term-visa/long-term-visa-for-the-purpose-of-studies/",
+    "quote": "What is the consular fee? 2,500 CZK in local currency or paid by card.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyu.org/en/blog-student-visa-and-residence-czechia",
+    "quote": "You apply in person at a Czech embassy, the Czech Ministry of the Interior decides, the statutory processing time is 60 days and the fee is $115 (CZK 2,500).",
+    "language": "en"
+   },
+   {
+    "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/czechia",
+    "quote": "You must apply for a student visa or residence permit through the nearest Czech embassy or consulate before travelling. Visa processing can take up to 60 days",
+    "language": "en"
+   },
+   {
+    "url": "https://eeceurope.com/en/blog/czechia-from-kyrgyzstan-uzbekistan/",
+    "quote": "Kyrgyz and Uzbek documents do not need an apostille for Czechia, because bilateral legal assistance treaties exempt them from further authentication",
+    "language": "en"
+   }
+  ]
+ }
+]

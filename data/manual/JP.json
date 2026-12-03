@@ -1,0 +1,599 @@
+[
+ {
+  "entity": "country",
+  "iso2": "JP",
+  "attribute": "student_work_hours",
+  "value_uz": "Talabalar uchun o'qish davrida haftasiga 28 soatgacha ishlash ruxsat etiladi; uzoq ta'til kunlarida kuniga 8 soatgacha. Daromadli ishlash uchun umumiy ruxsat (包括許可 / 資格外活動許可) kerak, uni mintaqaviy immigratsiya byurosidan olinadi. Umumiy ruxsat doirasidan tashqari (masalan, soatlari aniq bo'lmagan shartnomalar) ishlar uchun alohida ruxsat (個別許可) talab qilinadi. Qoldiq muddati 3 oydan oshgan talabalar birinchi kirishda aeroportda ruxsat so'rashi mumkin.",
+  "value": {
+   "date": null,
+   "unit": "hours per week",
+   "items": null,
+   "boolean": true,
+   "currency": null,
+   "number_max": 28.0,
+   "number_min": 28.0,
+   "value_text": "Up to 28 hours per week during term; up to 8 hours per day during long school holidays, requires blanket permit (包括許可)"
+  },
+  "sources": [
+   {
+    "url": "https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00003.html?lang=en",
+    "quote": "１週について２８時間以内（教育機関の長期休業期間にあっては、１日について８時間以内）の収入を伴う事業を運営する活動（注）又は報酬を受ける活動を行う場合は、資格外活動の包括許可が必要となります。",
+    "language": "ja"
+   },
+   {
+    "url": "https://www.studyinjapan.go.jp/en/work-in-japan/part-time-jobs",
+    "quote": "Those with a \"Student\" status of residence whose period of stay exceeds three months may apply for permission to engage in activities other than that permitted under the status of residence previously granted, at the airport or other port of entry when entering Japan for the first time",
+    "language": "en"
+   },
+   {
+    "url": "https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00003.html?hl=en",
+    "quote": "１週について２８時間以内（教育機関の長期休業期間にあっては、１日について８時間以内）の収入を伴う事業を運営する活動（注）又は報酬を受ける活動を行う場合は、資格外活動の包括許可が必要となります。",
+    "language": "ja"
+   },
+   {
+    "url": "https://www.studyinjapan.go.jp/en/assets/pdf/sgtj_2026_english.pdf",
+    "quote": "Within 28 hours a week (up to eight hours a day during the long school holidays).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tsukuba.ac.jp/en/campuslife/support-international/immigration/work-permit/",
+    "quote": "you can apply for permission at the Regional Immigration Bureau to obtain a part-time job and may receive permission (not required in the case of teaching assistant, research assistant or tutor) to work for up to 28 hours a week.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "JP",
+  "attribute": "part_time_wage",
+  "value_uz": "Xalqaro talabalarning part-time ishida o'rtacha soatlik ish haqi taxminan 1 300 yen (JASSO). Qonuniy minimal ish haqi 2026-yil (FY2026) bo'yicha mamlakat o'rtachasi soatiga 1 177 yen, eng yuqori Tokio 1 280 yen (2026-yil 1-oktabrdan), eng past 1 085 yen.",
+  "value": {
+   "value_text": "Average part-time hourly wage for international students ~JPY 1,300 (JASSO). Statutory minimum wage FY2026: national weighted average JPY 1,177/hour; Tokyo JPY 1,280 (from 1 Oct 2026); lowest JPY 1,085.",
+   "number_min": 1085,
+   "number_max": 1300,
+   "unit": "JPY/hour",
+   "currency": "JPY",
+   "date": "2026-10-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/work-in-japan/part-time-jobs",
+    "quote": "The average hourly wage for such work is approximately 1,300 yen (8 USD).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mhlw.go.jp/stf/newpage_75950.html",
+    "quote": "答申での全国加重平均額は昨年度から56円引上げの1,177円",
+    "language": "ja"
+   },
+   {
+    "url": "https://www.jil.go.jp/kokunai/blt/backnumber/2026/10/special_03.html",
+    "quote": "改定後の最低賃金は全国加重平均で1,177円。最高額は東京都の1,280円で、最低額は宮崎県の1,085円となった。",
+    "language": "ja"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "JP",
+  "attribute": "rent_monthly",
+  "value_uz": "Talabalar yotoqxonasi oyiga taxminan 28 000 yen (JASSO o'rtachasi), universitet yotoqxonalari 13 000–33 900 yen (Tohoku); xususiy kvartira 30 000–60 000 yen (Kioto/Ritsumeikan); Tokioda bir xonali kvartira 80 000–100 000 yen.",
+  "value": {
+   "value_text": "Student dormitory ~JPY 28,000/month (JASSO average); university dorm JPY 13,000-33,900 (Tohoku); private room JPY 30,000-60,000 (Ritsumeikan); Tokyo one-room apartment JPY 80,000-100,000.",
+   "number_min": 13000,
+   "number_max": 100000,
+   "unit": "JPY/month",
+   "currency": "JPY",
+   "date": "2026-04-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/assets/pdf/basic_guide_2026_english.pdf",
+    "quote": "Student dormitory 28,000 yen Private apartment 30,190 yen",
+    "language": "en"
+   },
+   {
+    "url": "https://en.ritsumei.ac.jp/lifecareer/cost-of-living/",
+    "quote": "Rent 30,000 - 60,000 yen",
+    "language": "en"
+   },
+   {
+    "url": "https://sup.bureau.tohoku.ac.jp/en/pre-arrival-e/expenses-e/",
+    "quote": "Dormitory (single room)13,000 yen – 33,900 yen / month",
+    "language": "en"
+   },
+   {
+    "url": "https://www.u-tokyo.ac.jp/adm/inbound/en/finance-living.html",
+    "quote": "even a small one-room apartment for a single person typically costs around 80,000 to 100,000 yen per month.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "JP",
+  "attribute": "food_monthly",
+  "value_uz": "Oziq-ovqat: o'rtacha oyiga taxminan 32 000 yen (JASSO); universitetlar baholashi 30 000–50 000 yen (Ritsumeikan), 40 000 yen (Tohoku); Tokioda ko'p xalqaro talabalar 50 000–60 000 yen sarflaydi.",
+  "value": {
+   "value_text": "Food ~JPY 32,000/month (JASSO average); university estimates JPY 30,000-50,000 (Ritsumeikan), JPY 40,000 (Tohoku); many international students in Tokyo spend JPY 50,000-60,000.",
+   "number_min": 30000,
+   "number_max": 60000,
+   "unit": "JPY/month",
+   "currency": "JPY",
+   "date": "2026-04-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/assets/pdf/basic_guide_2026_english.pdf",
+    "quote": "Rent 41,000 yen Food 32,000 yen Other daily expenses 9,000 yen",
+    "language": "en"
+   },
+   {
+    "url": "https://en.ritsumei.ac.jp/lifecareer/cost-of-living/",
+    "quote": "Basic Food 30,000 - 50,000 yen",
+    "language": "en"
+   },
+   {
+    "url": "https://sup.bureau.tohoku.ac.jp/en/pre-arrival-e/expenses-e/",
+    "quote": "Food 40,000 yen / month",
+    "language": "en"
+   },
+   {
+    "url": "https://www.u-tokyo.ac.jp/adm/inbound/en/finance-living.html",
+    "quote": "Many spend around 50,000 to 60,000 yen per month.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "JP",
+  "attribute": "transport_monthly",
+  "value_uz": "Transport (qatnov) xarajati: JASSO o'rtachasi oyiga taxminan 4 000 yen; Kioto (Ritsumeikan) baholashi oyiga 12 000 yen. Talabalar uchun chegirmali qatnov abonementi (tsūgaku teiki) mavjud.",
+  "value": {
+   "value_text": "Commuting ~JPY 4,000/month (JASSO average); Ritsumeikan estimate JPY 12,000/month local transportation; discounted student commuter passes available.",
+   "number_min": 4000,
+   "number_max": 12000,
+   "unit": "JPY/month",
+   "currency": "JPY",
+   "date": "2026-04-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/assets/pdf/basic_guide_2026_english.pdf",
+    "quote": "Commute 4,000 yen",
+    "language": "en"
+   },
+   {
+    "url": "https://en.ritsumei.ac.jp/lifecareer/cost-of-living/",
+    "quote": "Local Transportation 12,000 yen",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "JP",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Yashash xarajatlari (o'qish to'lovisiz): mamlakat bo'yicha o'rtacha oyiga taxminan 105 000 yen, Tokioda 130 000 yen (JASSO); Kanto mintaqasida ~100 000 yen; Kioto (Ritsumeikan) 117 000–167 000 yen.",
+  "value": {
+   "value_text": "Living costs excluding tuition: national average ~JPY 105,000/month, Tokyo ~JPY 130,000 (JASSO); Kanto ~JPY 100,000; Ritsumeikan estimate JPY 117,000-167,000.",
+   "number_min": 100000,
+   "number_max": 167000,
+   "unit": "JPY/month",
+   "currency": "JPY",
+   "date": "2026-04-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/assets/pdf/basic_guide_2026_english.pdf",
+    "quote": "Living expenses are more expensive in large cities. Example: 130,000 yen/month in Tokyo",
+    "language": "en"
+   },
+   {
+    "url": "https://en.ritsumei.ac.jp/lifecareer/cost-of-living/",
+    "quote": "Total 117,000 - 167,000 yen",
+    "language": "en"
+   },
+   {
+    "url": "https://www.pref.kanagawa.jp/osirase/0215/study-in-kanagawa/en/living-in-kanagawa.html",
+    "quote": "It seems to cost around 100,000 yen per month.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "JP",
+  "attribute": "tuition_range",
+  "value_uz": "Yillik o'qish to'lovi: davlat (milliy) universitetlari standarti 535 800 yen (Tokio universiteti bakalavriati 2025-yildan 642 960 yen); xususiy universitetlar bakalavriati o'rtacha 968 069 yen (2025, MEXT) — JASSO bo'yicha 1 140 619 yengacha; xususiy magistratura ~881 727 yen. Bundan tashqari kirish to'lovi (davlat: 282 000 yen).",
+  "value": {
+   "value_text": "Annual tuition: national universities standard JPY 535,800 (Univ. of Tokyo undergraduate JPY 642,960 from 2025); private undergraduate average JPY 968,069 (MEXT 2025), JASSO cites JPY 1,140,619; private master's ~JPY 881,727. Plus admission fee (national JPY 282,000).",
+   "number_min": 535800,
+   "number_max": 1140619,
+   "unit": "JPY/year",
+   "currency": "JPY",
+   "date": "2025-04-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/assets/pdf/basic_guide_2026_english.pdf",
+    "quote": "Undergraduate 535,800 yen 536,340 yen 1,140,619 yen",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mext.go.jp/a_menu/koutou/shinkou/07021403/1412031_00006.htm",
+    "quote": "令和7年度の私立大学（学部）における授業料については、前回調査となる令和5年度比で0.9%増の968,069 円となっており",
+    "language": "ja"
+   },
+   {
+    "url": "https://www.u-tokyo.ac.jp/en/prospective-students/tuition_fees.html",
+    "quote": "Admission fee ¥282,000 ¥282,000 ¥282,000 Tuition fee (annual) ¥642,960 ¥535,800",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "JP",
+  "attribute": "hidden_costs",
+  "value_uz": "Majburiy qo'shimcha xarajatlar: Milliy tibbiy sug'urta (oyiga ~2 000–3 000 yen), 20 yoshdan oshganlar uchun pensiya tizimi, Gakkensai baxtsiz hodisa sug'urtasi; kvartira ijarasida boshlang'ich to'lovlar 3,5–8 oylik ijara (depozit 1–3 oy, 'key money' 1–3 oy, agent haqi 0,5–1 oy) + yong'in sug'urtasi ~15 000 yen; kommunal to'lovlar ~8 000–10 000 yen/oy; universitetga kirish to'lovi.",
+  "value": {
+   "value_text": "NHI premiums (~JPY 2,000-3,000/month), National Pension (20+), Gakkensai accident insurance; apartment move-in costs 3.5-8 months' rent (deposit, key money, agent fee) + fire insurance ~JPY 15,000; utilities ~JPY 8,000-10,000/month; admission fee.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": "JPY",
+   "date": null,
+   "items": [
+    "National Health Insurance ~JPY 2,000-3,000/month",
+    "National Pension (age 20+)",
+    "Gakkensai student accident insurance",
+    "Move-in costs 3.5-8 months' rent + fire insurance ~JPY 15,000",
+    "Utilities ~JPY 8,000-10,000/month"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/assets/pdf/basic_guide_2026_english.pdf",
+    "quote": "Insurance, medical expenses 3,000 yen",
+    "language": "en"
+   },
+   {
+    "url": "https://en.ritsumei.ac.jp/lifecareer/cost-of-living/",
+    "quote": "Total due upon moving in 3.5 - 8 month’s rent + fire insurance",
+    "language": "en"
+   },
+   {
+    "url": "https://sup.bureau.tohoku.ac.jp/en/pre-arrival-e/expenses-e/",
+    "quote": "Students must enroll in National Health Insurance , the National Pension System (for those 20 and older), and other types of student insurance",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kagawa-u.ac.jp/en/costs/living/",
+    "quote": "Insurances (medical, accident, etc.) ¥30,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "JP",
+  "attribute": "post_study_work_visa",
+  "value_uz": "Yaponiyada alohida PSW vizasi yo'q: bitiruvchi ish qidirishni davom ettirish uchun 'Student' maqomini 'Designated Activities' (tokutei katsudō, ish qidirish) ga o'zgartiradi — 6 oy, qoida bo'yicha yana bir marta 6 oyga uzaytiriladi (jami ~1 yil); universitet tavsiyanomasi kerak. Ish topilgach ish vizasiga (masalan, 'Engineer/Specialist in Humanities/International Services') o'tiladi.",
+  "value": {
+   "value_text": "No dedicated post-study visa: graduates switch from 'Student' to 'Designated Activities' (job hunting) for 6 months, extendable once by 6 months (~1 year total), with a university recommendation letter; then change to a work status such as Engineer/Specialist in Humanities/International Services.",
+   "number_min": 6,
+   "number_max": 12,
+   "unit": "months",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinjapan.go.jp/en/work-in-japan/employment",
+    "quote": "The period of stay of \"Designated Activities\" is six months, and as a rule, only one additional six-month extension is allowed",
+    "language": "en"
+   },
+   {
+    "url": "https://piloti.sophia.ac.jp/eng/career/information-for-international-students/interstu03/",
+    "quote": "Period of stay of “Designated Activities” is six months and a 6-month extension is possible.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tsukuba.ac.jp/en/campuslife/support-international/immigration/change-status/employment-searching/",
+    "quote": "With a \"Designated Activity (for job-hunting)\"visa, you can stay in Japan for six months. You can extend it for another six months with a recommendation letter issued by the university only once.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "JP",
+  "attribute": "residence_path",
+  "value_uz": "Doimiy yashash (eiju): umumiy qoida — Yaponiyada uzluksiz 10+ yil yashash, shundan kamida 5 yil ishchi (yoki yashash) maqomida; soliq, pensiya va sug'urta majburiyatlarini to'g'ri bajarish. Highly Skilled Professional ball tizimida 70+ ball bilan 3 yildan, 80+ ball bilan 1 yildan keyin ariza berish mumkin. Odatiy yo'l: talaba → ish qidirish (Designated Activities) → ish vizasi → PR.",
+  "value": {
+   "value_text": "Permanent residence: in principle 10+ consecutive years in Japan incl. 5+ years under a work/residence status, with proper tax/pension/insurance compliance; Highly Skilled Professional points: 70+ points -> 3 years, 80+ points -> 1 year.",
+   "number_min": 1,
+   "number_max": 10,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.moj.go.jp/isa/applications/resources/nyukan_nyukan50.html",
+    "quote": "原則として引き続き１０年以上本邦に在留していること。ただし、この期間のうち、就労資格（在留資格「技能実習」及び「特定技能１号」を除く。）又は居住資格をもって引き続き５年以上在留していることを要する。",
+    "language": "ja"
+   },
+   {
+    "url": "https://www.tokyodev.com/articles/permanent-residency-in-japan",
+    "quote": "For all other categories, you must have had at least 10 years of continuous residence. During this time, you must have worked in Japan under a valid visa for at least five consecutive years.",
+    "language": "en"
+   },
+   {
+    "url": "https://expatica.com/jp/move/immigration/permanent-residency-japan-79441",
+    "quote": "holders of a highly skilled worker visa can apply for permanent residence after 3 years if they earn 70 to 80 immigration points, or after 1 year if they score over 80 points.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "JP",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'zbekiston fuqarolari 'Student' (ryūgaku) vizasini olishlari kerak. 1) Qabul qilgan o'quv muassasasi (vakil sifatida) Yaponiyadagi mintaqaviy immigratsiya byurosiga COE (Certificate of Eligibility) uchun ariza beradi — 2–3 oy; moliyaviy ta'minot isboti (homiyning bank qoldig'i, so'nggi 1 yillik daromad ma'lumotnomasi, mablag' manbai) talab qilinadi. 2) COE olingach, Toshkentdagi Yaponiya elchixonasiga ariza: pasport, viza anketasi, foto, COE (nusxa ham bo'ladi). COE 3 oy amal qiladi. Qolish muddati 4 yil 3 oygacha.",
+  "value": {
+   "value_text": "Student visa for Uzbek citizens: school (as proxy) applies for a Certificate of Eligibility at a regional immigration bureau (2-3 months), with proof of funds (sponsor's bank balance, past-year income certificate, source of funds); then apply at the Japanese embassy with passport, application form, photo, COE (copy accepted). COE valid 3 months; period of stay up to 4 years 3 months.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Certificate of Eligibility (via school)",
+    "Passport",
+    "Visa application form",
+    "Photographs",
+    "Proof of funds: sponsor's savings balance, income certificate, source of funds"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/immigration-procedures/index.html",
+    "quote": "In most cases, the school accepting the international student will serve as the student's proxy.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/immigration-procedures/index.html",
+    "quote": "Financial sponsor's (the person wishing to study in Japan or their guarantor) savings balance certificate, income certificate covering the past year, documentation identifying sources of funds, etc.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/immigration-procedures/index.html",
+    "quote": "Required documents: (1)Passport (2)Visa application form (3)Photographs (4)Certificate of Eligibility (COE) *Copy accepted (5)Other",
+    "language": "en"
+   },
+   {
+    "url": "https://www.moj.go.jp/isa/applications/status/student.html",
+    "quote": "法務大臣が個々に指定する期間（４年３月を超えない範囲）",
+    "language": "ja"
+   },
+   {
+    "url": "https://www.uec.ac.jp/eng/procedure/visa",
+    "quote": "the period from when the application is started to when the certificate is issued takes two to three months. Note: The valid period of a CoE is for three months from the date of issue.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "JP",
+  "attribute": "safety",
+  "value_uz": "Yaponiya xavfsiz mamlakat hisoblanadi: yaqin tarixda terror hujumlari bo'lmagan (lekin istisno qilinmaydi). Tokioning ko'ngilochar tumanlarida kechasi jinoyat xavfi yuqoriroq; giyohvandlikka nisbatan nol tolerantlik va qattiq jazolar (Buyuk Britaniya FCDO).",
+  "value": {
+   "value_text": "Generally safe: no recent terrorism (cannot be ruled out); higher crime risk in Tokyo entertainment districts at night; zero tolerance for drugs with severe penalties (UK FCDO).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/japan/safety-and-security",
+    "quote": "Although there’s no recent history of terrorism in Japan, attacks cannot be ruled out.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/japan/safety-and-security",
+    "quote": "Tokyo’s entertainment districts carry a higher risk of crime, particularly at night in and around clubs and bars.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/japan/safety-and-security",
+    "quote": "There is zero tolerance of drug crime and the penalties are severe.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "JP",
+  "attribute": "language_requirements",
+  "value_uz": "Bakalavriat uchun asosiy imtihon — EJU (Yaponiyada o'qish uchun kirish imtihoni): 479 universitet (60% dan ortiq) talab qiladi; yapon tili (450 ball) va fan/matematika; yiliga 2 marta (iyun, noyabr), natija 2 yil amal qiladi; O'zbekistonda o'tkazilmaydi. JLPT (N1–N5) ayrim dasturlarda talab qilinadi; ingliz tilidagi dasturlar uchun TOEFL/IELTS.",
+  "value": {
+   "value_text": "EJU required by 479 universities (60%+), Japanese 400+50 points plus science/maths, held June & November, scores valid 2 years (not held in Uzbekistan); JLPT N1-N5 for some programmes; TOEFL/IELTS for English-taught programmes.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/examination/index.html",
+    "quote": "A total of 479 Japanese universities (over 60% of all such universities in Japan), including most national universities, require submission of EJU scores as part of their application procedures.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/examination/index.html",
+    "quote": "There are no limitations on the number of times examinees may take the EJU or their age. Examination scores are valid for two years.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinjapan.go.jp/en/planning/examination/index.html",
+    "quote": "There are 5 levels from N1 to N5, with N1 being the highest level.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "JP",
+  "attribute": "healthcare_students",
+  "value_uz": "3 oydan ortiq yashovchi chet elliklar Milliy tibbiy sug'urtaga (NHI, kokuho) majburiy a'zo bo'ladi; munitsipalitetda ro'yxatdan o'tiladi; badal oldingi yil daromadiga bog'liq (kam daromadda chegirma). NHI xarajatlarning 70% ini qoplaydi — bemor 30% to'laydi; oylik chegaradan oshgan xarajatlar qaytariladi.",
+  "value": {
+   "value_text": "Mandatory National Health Insurance for residents staying 3+ months; premium based on previous year's income (reductions for low income); covers 70% of costs, patient pays 30%; high-cost refund system.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/en/life/insurance/",
+    "quote": "Foreign residents who will be staying in Japan for three months or more have to subscribe to the National Health Insurance program",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinjapan.go.jp/en/life/insurance/",
+    "quote": "Since 70% of the total medical cost is covered by the National Health Insurance, you will need to pay 30% of the total medical bill.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "JP",
+  "attribute": "graduate_job_market",
+  "value_uz": "2025-yilda xalqaro talabalarning ishga kirish uchun maqom o'zgartirishi: 42 081 ariza, 40 501 tasdiqlangan; 78,8% 'Engineer/Specialist in Humanities/International Services' maqomini oldi. Ish joylari: 86,9% noishlab chiqarish (chakana savdo 10%, IT/aloqa 8,9%); vazifalar: tarjima/tarjimonlik 11,5%, boshqaruv 9,9%, IT 8,9%. Oylik maosh: 47% — 200–250 ming yen.",
+  "value": {
+   "value_text": "2025: 40,501 of 42,081 student-to-work status changes approved; 78.8% Engineer/Specialist in Humanities/International Services; 86.9% non-manufacturing (retail 10.0%, ICT 8.9%); jobs: translation/interpretation 11.5%, management 9.9%, IT 8.9%; 47.0% earn JPY 200,000-250,000/month.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.moj.go.jp/isa/content/001473289.pdf",
+    "quote": "「技術・人文知識・国際業務」が３１，９２７人（７８．８ ％）と最も",
+    "language": "ja"
+   },
+   {
+    "url": "https://www.moj.go.jp/isa/content/001473289.pdf",
+    "quote": "製造業が全体の１３．１ ％、非製造業が８６．９ ％ を占めている。",
+    "language": "ja"
+   },
+   {
+    "url": "https://www.moj.go.jp/isa/content/001473289.pdf",
+    "quote": "月額報酬２０万円以上２５万円未満が全体の４ ７ ． ０ ％ と最も大きな割",
+    "language": "ja"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "JP",
+  "attribute": "top_universities_by_field",
+  "value_uz": "Hukumatning 'Xalqaro ilmiy mukammallik universiteti' (Kokusai Takuetsu Kenkyū Daigaku, 10 trln yenlik fond) maqomini olganlar: Tohoku universiteti (2024-noyabr), Tokio Fan instituti (Institute of Science Tokyo, 2026-yanvar), Kioto universiteti (2026-iyul).",
+  "value": {
+   "value_text": "Universities for International Research Excellence (JPY 10 trillion fund): Tohoku University (Nov 2024), Institute of Science Tokyo (Jan 2026), Kyoto University (Jul 2026).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Tohoku University",
+    "Institute of Science Tokyo",
+    "Kyoto University"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mext.go.jp/b_menu/houdou/mext_01442.html",
+    "quote": "国際卓越研究大学の認定について（東北大学） 令和6年11月8日",
+    "language": "ja"
+   },
+   {
+    "url": "https://www.mext.go.jp/b_menu/houdou/mext_01662.html",
+    "quote": "国際卓越研究大学の認定について（京都大学） 令和8年7月31日",
+    "language": "ja"
+   },
+   {
+    "url": "https://scienceportal.jst.go.jp/newsflash/20260713_n01/",
+    "quote": "認定は東北大学、東京科学大学に続き3校目となる。",
+    "language": "ja"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "JP",
+  "attribute": "uzbek_community",
+  "value_uz": "2025-yil 1-may holatiga Yaponiyada 2 519 nafar o'zbek talabasi (2024: 2 844), jami xalqaro talabalarning 0,6%. 2025-yilda 206 nafar o'zbek bitiruvchi Yaponiyada ishga kirish uchun maqomini o'zgartirdi.",
+  "value": {
+   "value_text": "2,519 Uzbek students in Japan as of 1 May 2025 (2,844 in 2024), 0.6% of international students; 206 Uzbeks changed status from student to work in 2025.",
+   "number_min": 2519,
+   "number_max": 2519,
+   "unit": "students",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinjapan.go.jp/ja/_mt/2026/05/data2025z.pdf",
+    "quote": "ウズベキスタン 2,519人 (2,844) 0.6％ (0.8)",
+    "language": "ja"
+   },
+   {
+    "url": "https://www.moj.go.jp/isa/content/001473289.pdf",
+    "quote": "ウズベキスタン 193 3 2 2 5 1 0 0 0 0 0 0 0 0 0 206 0.5%",
+    "language": "ja"
+   }
+  ]
+ }
+]

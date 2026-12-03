@@ -1,0 +1,1511 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "Lester B. Pearson International Scholarship",
+  "name_uz": "Lester B. Pearson xalqaro stipendiyasi",
+  "provider": "University of Toronto",
+  "website": "https://future.utoronto.ca/pearson/about/",
+  "recurring": true,
+  "university": "University of Toronto",
+  "attribute": "provider",
+  "value_uz": "Toronto universiteti (University of Toronto).",
+  "value": {
+   "value_text": "University of Toronto",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://future.utoronto.ca/pearson/about/",
+    "quote": "The Lester B. Pearson International Scholarships is one of the largest scholarship programs for international students in Canada.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "Lester B. Pearson International Scholarship",
+  "name_uz": "Lester B. Pearson xalqaro stipendiyasi",
+  "provider": "University of Toronto",
+  "website": "https://future.utoronto.ca/pearson/about/",
+  "recurring": true,
+  "university": "University of Toronto",
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://future.utoronto.ca/pearson/about/",
+  "value": {
+   "value_text": "https://future.utoronto.ca/pearson/about/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://future.utoronto.ca/pearson/about/",
+    "quote": "To become a Pearson Scholar, you need to be nominated by your school and apply to undergraduate studies at the University of Toronto.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "Lester B. Pearson International Scholarship",
+  "name_uz": "Lester B. Pearson xalqaro stipendiyasi",
+  "provider": "University of Toronto",
+  "website": "https://future.utoronto.ca/pearson/about/",
+  "recurring": true,
+  "university": "University of Toronto",
+  "attribute": "coverage",
+  "value_uz": "To'liq: 4 yil davomida o'qish to'lovi, kitoblar, qo'shimcha to'lovlar va yotoqxona to'liq qoplanadi.",
+  "value": {
+   "value_text": "Full: tuition, books, incidental fees and full residence support for four years.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://future.utoronto.ca/pearson/about/",
+    "quote": "the Pearson Scholarships cover tuition, books, incidental fees, and full residence support for four years.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "Lester B. Pearson International Scholarship",
+  "name_uz": "Lester B. Pearson xalqaro stipendiyasi",
+  "provider": "University of Toronto",
+  "website": "https://future.utoronto.ca/pearson/about/",
+  "recurring": true,
+  "university": "University of Toronto",
+  "attribute": "amount",
+  "value_uz": "To'liq qoplama (o'qish ~69 000–76 000 CAD/yil + yotoqxona) 4 yil uchun; har yili ~37 talaba, 2024-yilda 12 mln CAD dan ortiq.",
+  "value": {
+   "value_text": "Full cost of tuition+residence for 4 years; ~37 scholars annually; CAD 12M+ funding in 2024.",
+   "number_min": null,
+   "number_max": null,
+   "unit": "CAD/4 years",
+   "currency": "CAD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://future.utoronto.ca/pearson/about/",
+    "quote": "37 scholars annually",
+    "language": "en"
+   },
+   {
+    "url": "https://future.utoronto.ca/pearson/about/",
+    "quote": "$12M+ funding in 2024",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "Lester B. Pearson International Scholarship",
+  "name_uz": "Lester B. Pearson xalqaro stipendiyasi",
+  "provider": "University of Toronto",
+  "website": "https://future.utoronto.ca/pearson/about/",
+  "recurring": true,
+  "university": "University of Toronto",
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat bakalavriat (birinchi oliy ma'lumot, 2027-yil sentyabrda boshlanadi).",
+  "value": {
+   "value_text": "Bachelor only",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://future.utoronto.ca/pearson/about/",
+    "quote": "beginning your studies at the University of Toronto in September 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "Lester B. Pearson International Scholarship",
+  "name_uz": "Lester B. Pearson xalqaro stipendiyasi",
+  "provider": "University of Toronto",
+  "website": "https://future.utoronto.ca/pearson/about/",
+  "recurring": true,
+  "university": "University of Toronto",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha bakalavr yo'nalishlari.",
+  "value": {
+   "value_text": "All undergraduate fields",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://future.utoronto.ca/pearson/about/",
+    "quote": "apply to undergraduate studies at the University of Toronto",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "Lester B. Pearson International Scholarship",
+  "name_uz": "Lester B. Pearson xalqaro stipendiyasi",
+  "provider": "University of Toronto",
+  "website": "https://future.utoronto.ca/pearson/about/",
+  "recurring": true,
+  "university": "University of Toronto",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — study permit talab qiladigan barcha xalqaro talabalar (188 davlatdan stipendiatlar) ariza berishi mumkin; maktab nominatsiyasi shart (har maktabdan 1 nafar).",
+  "value": {
+   "value_text": "Yes: any international student requiring a study permit; school nomination required.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://future.utoronto.ca/pearson/about/",
+    "quote": "an international student (i.e. a non-Canadian requiring a study permit)",
+    "language": "en"
+   },
+   {
+    "url": "https://future.utoronto.ca/pearson/about/",
+    "quote": "188 countries represented",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "Lester B. Pearson International Scholarship",
+  "name_uz": "Lester B. Pearson xalqaro stipendiyasi",
+  "provider": "University of Toronto",
+  "website": "https://future.utoronto.ca/pearson/about/",
+  "recurring": true,
+  "university": "University of Toronto",
+  "attribute": "deadline",
+  "value_uz": "2027-yil qabuli: maktab nominatsiyasi 2026-yil 9-oktabr, U of T ga ariza 16-oktabr, stipendiya arizasi va hujjatlar 2026-yil 6-noyabrgacha. Har yili oktyabr–noyabrda takrorlanadi.",
+  "value": {
+   "value_text": "Nomination 9 Oct 2026; admission application 16 Oct 2026; scholarship application 6 Nov 2026 (yearly).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-06",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://future.utoronto.ca/pearson/about/",
+    "quote": "The deadline to complete the Pearson International Scholarship application and submit all required documentation is November 6, 2026 .",
+    "language": "en"
+   },
+   {
+    "url": "https://future.utoronto.ca/pearson/about/",
+    "quote": "The deadline to nominate a student is October 9, 2026 .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "Lester B. Pearson International Scholarship",
+  "name_uz": "Lester B. Pearson xalqaro stipendiyasi",
+  "provider": "University of Toronto",
+  "website": "https://future.utoronto.ca/pearson/about/",
+  "recurring": true,
+  "university": "University of Toronto",
+  "attribute": "required_documents",
+  "value_uz": "Maktab nominatsiyasi, U of T ga qabul arizasi (OUAC), Pearson stipendiya arizasi, akademik hujjatlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "school nomination",
+    "OUAC admission application",
+    "Pearson scholarship application",
+    "academic documents"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://future.utoronto.ca/pearson/about/",
+    "quote": "To become a Pearson Scholar, you need to be nominated by your school and apply to undergraduate studies at the University of Toronto.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "Lester B. Pearson International Scholarship",
+  "name_uz": "Lester B. Pearson xalqaro stipendiyasi",
+  "provider": "University of Toronto",
+  "website": "https://future.utoronto.ca/pearson/about/",
+  "recurring": true,
+  "university": "University of Toronto",
+  "attribute": "selection_process",
+  "value_uz": "Maktab bitta o'quvchini nomzod qiladi → talaba U of T ga ariza beradi → Pearson arizasini topshiradi → akademik yutuq, ijodkorlik va yetakchilik bo'yicha tanlov; natijalar bahorda.",
+  "value": {
+   "value_text": "School nomination -> admission application -> scholarship application -> merit/leadership selection.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://future.utoronto.ca/pearson/about/",
+    "quote": "High schools can only nominate one student per year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "UBC International Scholars Program",
+  "name_uz": "UBC International Scholars dasturi",
+  "provider": "University of British Columbia",
+  "website": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+  "recurring": true,
+  "university": "University of British Columbia",
+  "attribute": "provider",
+  "value_uz": "Britaniya Kolumbiyasi universiteti (UBC).",
+  "value": {
+   "value_text": "University of British Columbia",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+    "quote": "The UBC International Scholars Program is for international students who have demonstrated leadership qualities",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "UBC International Scholars Program",
+  "name_uz": "UBC International Scholars dasturi",
+  "provider": "University of British Columbia",
+  "website": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+  "recurring": true,
+  "university": "University of British Columbia",
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+  "value": {
+   "value_text": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+    "quote": "The UBC International Scholars Program is for international students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "UBC International Scholars Program",
+  "name_uz": "UBC International Scholars dasturi",
+  "provider": "University of British Columbia",
+  "website": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+  "recurring": true,
+  "university": "University of British Columbia",
+  "attribute": "coverage",
+  "value_uz": "Ehtiyojga asoslangan: talabaning moliyaviy ehtiyojiga qarab qisman yoki to'liq (o'qish va yashash) qoplanadi.",
+  "value": {
+   "value_text": "Need-based award sized to demonstrated financial need (partial up to full cost).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+    "quote": "The financial need estimation is the amount that represents how much financial support you would require to live and study at UBC",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "UBC International Scholars Program",
+  "name_uz": "UBC International Scholars dasturi",
+  "provider": "University of British Columbia",
+  "website": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+  "recurring": true,
+  "university": "University of British Columbia",
+  "attribute": "amount",
+  "value_uz": "Miqdori moliyaviy ehtiyojga qarab individual belgilanadi (UBC da o'qish+yashash yiliga ~70 000–90 000 CAD gacha).",
+  "value": {
+   "value_text": "Individual, based on financial need estimate.",
+   "number_min": null,
+   "number_max": null,
+   "unit": "CAD/year",
+   "currency": "CAD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+    "quote": "Financial need may be different for each applicant.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "UBC International Scholars Program",
+  "name_uz": "UBC International Scholars dasturi",
+  "provider": "University of British Columbia",
+  "website": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+  "recurring": true,
+  "university": "University of British Columbia",
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat birinchi bakalavr darajasi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+    "quote": "You are applying for your first undergraduate degree.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "UBC International Scholars Program",
+  "name_uz": "UBC International Scholars dasturi",
+  "provider": "University of British Columbia",
+  "website": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+  "recurring": true,
+  "university": "University of British Columbia",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha bakalavr dasturlari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+    "quote": "For the awards, you will be considered for your first choice program.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "UBC International Scholars Program",
+  "name_uz": "UBC International Scholars dasturi",
+  "provider": "University of British Columbia",
+  "website": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+  "recurring": true,
+  "university": "University of British Columbia",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — barcha xalqaro (Kanada fuqarosi bo'lmagan) talabalar uchun, maktab nominatsiyasi va katta moliyaviy ehtiyoj talab qilinadi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+    "quote": "The UBC International Scholars Program is for international students who have demonstrated leadership qualities, exceptional contributions to their communities, have outstanding academic performance, and require meaningful financial support to attend UBC.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "UBC International Scholars Program",
+  "name_uz": "UBC International Scholars dasturi",
+  "provider": "University of British Columbia",
+  "website": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+  "recurring": true,
+  "university": "University of British Columbia",
+  "attribute": "deadline",
+  "value_uz": "2027 qabuli uchun ariza va stipendiya arizasi muddati 2026-yil 2-dekabr soat 12:00 (Tinch okeani vaqti) gacha uzaytirilgan; har yili noyabr–dekabr.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-02",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+    "quote": "you now have until December 2nd, 2026, at 12:00PM PCT (Pacific Time) to apply to UBC and submit your International",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "UBC International Scholars Program",
+  "name_uz": "UBC International Scholars dasturi",
+  "provider": "University of British Columbia",
+  "website": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+  "recurring": true,
+  "university": "University of British Columbia",
+  "attribute": "required_documents",
+  "value_uz": "UBC ga qabul arizasi, maktab nominatori va o'qituvchi tavsiyasi, oila moliyaviy ma'lumotlari va rasmiy hujjatlar, insholar; video-intervyu bo'lishi mumkin.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "UBC application",
+    "nominator",
+    "teacher referee",
+    "financial documents",
+    "essays",
+    "video interview (if invited)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+    "quote": "Applicants are required to first apply for admission to UBC, speak with their high school about the nomination, gather family and financial information, and complete their student essays.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "UBC International Scholars Program",
+  "name_uz": "UBC International Scholars dasturi",
+  "provider": "University of British Columbia",
+  "website": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+  "recurring": true,
+  "university": "University of British Columbia",
+  "attribute": "selection_process",
+  "value_uz": "Hujjatlar bo'yicha baholash (yetakchilik, jamiyatga hissa, akademik natija, moliyaviy ehtiyoj) → taklif qilinganlar video-intervyudan o'tadi.",
+  "value": {
+   "value_text": "Holistic review + possible video interview.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+    "quote": "Applicants may also be invited to complete a video interview.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "UBC International Major Entrance Scholarship",
+  "name_uz": "UBC xalqaro asosiy kirish stipendiyasi (IMES)",
+  "provider": "University of British Columbia",
+  "website": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-entrance-scholarships/",
+  "recurring": true,
+  "university": "University of British Columbia",
+  "attribute": "provider",
+  "value_uz": "UBC.",
+  "value": {
+   "value_text": "University of British Columbia",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-entrance-scholarships/",
+    "quote": "International Major Entrance Scholarships (IMES) are awarded to exceptional international students entering undergraduate programs at UBC.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "UBC International Major Entrance Scholarship",
+  "name_uz": "UBC xalqaro asosiy kirish stipendiyasi (IMES)",
+  "provider": "University of British Columbia",
+  "website": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-entrance-scholarships/",
+  "recurring": true,
+  "university": "University of British Columbia",
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-entrance-scholarships/",
+  "value": {
+   "value_text": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-entrance-scholarships/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-entrance-scholarships/",
+    "quote": "International Major Entrance Scholarships (IMES) are awarded to exceptional international students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "UBC International Major Entrance Scholarship",
+  "name_uz": "UBC xalqaro asosiy kirish stipendiyasi (IMES)",
+  "provider": "University of British Columbia",
+  "website": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-entrance-scholarships/",
+  "recurring": true,
+  "university": "University of British Columbia",
+  "attribute": "coverage",
+  "value_uz": "Qisman: iqtidorga asoslangan, o'qish xarajatining bir qismini qoplaydi (miqdori har xil).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-entrance-scholarships/",
+    "quote": "you’ll automatically be considered for these merit-based awards.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "UBC International Major Entrance Scholarship",
+  "name_uz": "UBC xalqaro asosiy kirish stipendiyasi (IMES)",
+  "provider": "University of British Columbia",
+  "website": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-entrance-scholarships/",
+  "recurring": true,
+  "university": "University of British Columbia",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriatga kiruvchilar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-entrance-scholarships/",
+    "quote": "International Major Entrance Scholarships (IMES) are awarded to exceptional international students entering undergraduate programs at UBC.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "UBC International Major Entrance Scholarship",
+  "name_uz": "UBC xalqaro asosiy kirish stipendiyasi (IMES)",
+  "provider": "University of British Columbia",
+  "website": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-entrance-scholarships/",
+  "recurring": true,
+  "university": "University of British Columbia",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — barcha xalqaro abituriyentlar avtomatik ko'rib chiqiladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/",
+    "quote": "you will automatically be considered for our entrance awards, including the International Major Entrance Scholarship",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "UBC International Major Entrance Scholarship",
+  "name_uz": "UBC xalqaro asosiy kirish stipendiyasi (IMES)",
+  "provider": "University of British Columbia",
+  "website": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-entrance-scholarships/",
+  "recurring": true,
+  "university": "University of British Columbia",
+  "attribute": "deadline",
+  "value_uz": "Alohida ariza yo'q: UBC ga qabul arizasini muddatgacha (2027-yil 15-yanvar) topshirish kifoya.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-entrance-scholarships/",
+    "quote": "If you apply to UBC by the application deadline , you will automatically be considered for the International Major Entrance Scholarship",
+    "language": "en"
+   },
+   {
+    "url": "https://you.ubc.ca/applying-ubc/dates-deadlines/",
+    "quote": "January 15, 2027 (11:59PM PCT) Applications due",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "UBC International Major Entrance Scholarship",
+  "name_uz": "UBC xalqaro asosiy kirish stipendiyasi (IMES)",
+  "provider": "University of British Columbia",
+  "website": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-entrance-scholarships/",
+  "recurring": true,
+  "university": "University of British Columbia",
+  "attribute": "selection_process",
+  "value_uz": "Akademik natijalar va darsdan tashqari faoliyat asosida avtomatik baholash.",
+  "value": {
+   "value_text": "Automatic merit review",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-entrance-scholarships/",
+    "quote": "Consideration is based on your demonstrated academic achievement and your extracurricular involvement.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "McGill Major Entrance Scholarship",
+  "name_uz": "McGill asosiy kirish stipendiyasi",
+  "provider": "McGill University",
+  "website": "https://www.mcgill.ca/studentaid/scholarships-aid/future-undergrads/entrance-scholarships",
+  "recurring": true,
+  "university": "McGill University",
+  "attribute": "provider",
+  "value_uz": "McGill universiteti.",
+  "value": {
+   "value_text": "McGill University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mcgill.ca/applying/requirements/international/ib",
+    "quote": "Major Entrance Scholarship application & documents January 21",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "McGill Major Entrance Scholarship",
+  "name_uz": "McGill asosiy kirish stipendiyasi",
+  "provider": "McGill University",
+  "website": "https://www.mcgill.ca/studentaid/scholarships-aid/future-undergrads/entrance-scholarships",
+  "recurring": true,
+  "university": "McGill University",
+  "attribute": "coverage",
+  "value_uz": "Qisman (ko'p yillik kirish stipendiyasi).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mcgill.ca/applying/requirements/international/ib",
+    "quote": "Major Entrance Scholarship application & documents January 21",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "McGill Major Entrance Scholarship",
+  "name_uz": "McGill asosiy kirish stipendiyasi",
+  "provider": "McGill University",
+  "website": "https://www.mcgill.ca/studentaid/scholarships-aid/future-undergrads/entrance-scholarships",
+  "recurring": true,
+  "university": "McGill University",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mcgill.ca/applying/requirements/international/ib",
+    "quote": "Application for admission January 15",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "McGill Major Entrance Scholarship",
+  "name_uz": "McGill asosiy kirish stipendiyasi",
+  "provider": "McGill University",
+  "website": "https://www.mcgill.ca/studentaid/scholarships-aid/future-undergrads/entrance-scholarships",
+  "recurring": true,
+  "university": "McGill University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — xalqaro abituriyentlar (shu jumladan xalqaro diplomlar bilan) ariza bera oladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.mcgill.ca/applying/requirements/international/ib",
+    "quote": "Major Entrance Scholarship application & documents January 21",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "McGill Major Entrance Scholarship",
+  "name_uz": "McGill asosiy kirish stipendiyasi",
+  "provider": "McGill University",
+  "website": "https://www.mcgill.ca/studentaid/scholarships-aid/future-undergrads/entrance-scholarships",
+  "recurring": true,
+  "university": "McGill University",
+  "attribute": "deadline",
+  "value_uz": "Stipendiya arizasi va hujjatlar har yili 21-yanvargacha (qabul arizasi 15-yanvar).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-21",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mcgill.ca/applying/requirements/international/ib",
+    "quote": "Major Entrance Scholarship application & documents January 21",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "University of Alberta President's International Distinction Scholarship",
+  "name_uz": "Alberta universiteti prezidentining xalqaro stipendiyasi",
+  "provider": "University of Alberta",
+  "website": "https://www.ualberta.ca/en/admissions/how-to-apply/international-students-in-canada.html",
+  "recurring": true,
+  "university": "University of Alberta",
+  "attribute": "provider",
+  "value_uz": "Alberta universiteti.",
+  "value": {
+   "value_text": "University of Alberta",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ualberta.ca/en/admissions/how-to-apply/international-students-in-canada.html",
+    "quote": "Our most prestigious and competitive scholarship for international students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "University of Alberta President's International Distinction Scholarship",
+  "name_uz": "Alberta universiteti prezidentining xalqaro stipendiyasi",
+  "provider": "University of Alberta",
+  "website": "https://www.ualberta.ca/en/admissions/how-to-apply/international-students-in-canada.html",
+  "recurring": true,
+  "university": "University of Alberta",
+  "attribute": "coverage",
+  "value_uz": "Qisman: 4 yilda jami 120 000 CAD (o'qish narxining bir qismi).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ualberta.ca/en/admissions/how-to-apply/international-students-in-canada.html",
+    "quote": "PRESIDENT’S INTERNATIONAL DISTINCTION SCHOLARSHIP ($120,000*)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "University of Alberta President's International Distinction Scholarship",
+  "name_uz": "Alberta universiteti prezidentining xalqaro stipendiyasi",
+  "provider": "University of Alberta",
+  "website": "https://www.ualberta.ca/en/admissions/how-to-apply/international-students-in-canada.html",
+  "recurring": true,
+  "university": "University of Alberta",
+  "attribute": "amount",
+  "value_uz": "Jami 120 000 CAD, 4 yil davomida to'lanadi (~30 000 CAD/yil).",
+  "value": {
+   "value_text": null,
+   "number_min": 120000,
+   "number_max": 120000,
+   "unit": "CAD total (4 years)",
+   "currency": "CAD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ualberta.ca/en/admissions/how-to-apply/international-students-in-canada.html",
+    "quote": "PRESIDENT’S INTERNATIONAL DISTINCTION SCHOLARSHIP ($120,000*)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ualberta.ca/en/admissions/how-to-apply/international-students-in-canada.html",
+    "quote": "*Payable over four years.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "University of Alberta President's International Distinction Scholarship",
+  "name_uz": "Alberta universiteti prezidentining xalqaro stipendiyasi",
+  "provider": "University of Alberta",
+  "website": "https://www.ualberta.ca/en/admissions/how-to-apply/international-students-in-canada.html",
+  "recurring": true,
+  "university": "University of Alberta",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ualberta.ca/en/admissions/how-to-apply/international-students-in-canada.html",
+    "quote": "Once you have applied for admission to your program, you may apply for application-based scholarships.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "University of Alberta President's International Distinction Scholarship",
+  "name_uz": "Alberta universiteti prezidentining xalqaro stipendiyasi",
+  "provider": "University of Alberta",
+  "website": "https://www.ualberta.ca/en/admissions/how-to-apply/international-students-in-canada.html",
+  "recurring": true,
+  "university": "University of Alberta",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — xalqaro talabalar uchun (ariza asosida).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.ualberta.ca/en/admissions/how-to-apply/international-students-in-canada.html",
+    "quote": "Our most prestigious and competitive scholarship for international students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "University of Alberta President's International Distinction Scholarship",
+  "name_uz": "Alberta universiteti prezidentining xalqaro stipendiyasi",
+  "provider": "University of Alberta",
+  "website": "https://www.ualberta.ca/en/admissions/how-to-apply/international-students-in-canada.html",
+  "recurring": true,
+  "university": "University of Alberta",
+  "attribute": "deadline",
+  "value_uz": "Awards Portal orqali ariza 2027-yil 10-yanvargacha; har yili yanvar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-10",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ualberta.ca/en/admissions/how-to-apply/international-students-in-canada.html",
+    "quote": "The deadline to apply is January 10, 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "University of Alberta President's International Distinction Scholarship",
+  "name_uz": "Alberta universiteti prezidentining xalqaro stipendiyasi",
+  "provider": "University of Alberta",
+  "website": "https://www.ualberta.ca/en/admissions/how-to-apply/international-students-in-canada.html",
+  "recurring": true,
+  "university": "University of Alberta",
+  "attribute": "selection_process",
+  "value_uz": "Yagona ariza (Awards Portal); akademik natija, ijodkorlik va yetakchilik bo'yicha baholanadi.",
+  "value": {
+   "value_text": "Single Awards Portal application; academics, creativity, leadership.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ualberta.ca/en/admissions/how-to-apply/international-students-in-canada.html",
+    "quote": "Awarded to students with exceptional academics, creativity and leadership.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+  "name_uz": "Kanada doktorantura tadqiqot stipendiyasi (CGRS D, sobiq Vanier/CGS D)",
+  "provider": "NSERC / SSHRC / CIHR (Government of Canada)",
+  "website": "https://www.nserc-crsng.gc.ca/students-etudiants/pg-cs/cgsd-bescd_eng.asp",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Kanada hukumati tadqiqot agentliklari (NSERC, SSHRC, CIHR). Vanier CGS o'rniga birlashtirilgan dastur.",
+  "value": {
+   "value_text": "Government of Canada research agencies (NSERC/SSHRC/CIHR)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nserc-crsng.gc.ca/students-etudiants/pg-cs/cgsd-bescd_eng.asp",
+    "quote": "Canada Graduate Research Scholarship – Doctoral program Overview",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+  "name_uz": "Kanada doktorantura tadqiqot stipendiyasi (CGRS D, sobiq Vanier/CGS D)",
+  "provider": "NSERC / SSHRC / CIHR (Government of Canada)",
+  "website": "https://www.nserc-crsng.gc.ca/students-etudiants/pg-cs/cgsd-bescd_eng.asp",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Qisman: stipendiya (yashash), o'qish to'lovi alohida qoplanmaydi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nserc-crsng.gc.ca/students-etudiants/pg-cs/cgsd-bescd_eng.asp",
+    "quote": "Value $40,000 per year Duration 36 months",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+  "name_uz": "Kanada doktorantura tadqiqot stipendiyasi (CGRS D, sobiq Vanier/CGS D)",
+  "provider": "NSERC / SSHRC / CIHR (Government of Canada)",
+  "website": "https://www.nserc-crsng.gc.ca/students-etudiants/pg-cs/cgsd-bescd_eng.asp",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Yiliga 40 000 CAD, 36 oy.",
+  "value": {
+   "value_text": null,
+   "number_min": 40000,
+   "number_max": 40000,
+   "unit": "CAD/year",
+   "currency": "CAD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nserc-crsng.gc.ca/students-etudiants/pg-cs/cgsd-bescd_eng.asp",
+    "quote": "Value $40,000 per year Duration 36 months",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+  "name_uz": "Kanada doktorantura tadqiqot stipendiyasi (CGRS D, sobiq Vanier/CGS D)",
+  "provider": "NSERC / SSHRC / CIHR (Government of Canada)",
+  "website": "https://www.nserc-crsng.gc.ca/students-etudiants/pg-cs/cgsd-bescd_eng.asp",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat PhD (doktorantura).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nserc-crsng.gc.ca/students-etudiants/pg-cs/cgsd-bescd_eng.asp",
+    "quote": "you must be registered in your doctoral program of study at an eligible Canadian institution by the application deadline.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+  "name_uz": "Kanada doktorantura tadqiqot stipendiyasi (CGRS D, sobiq Vanier/CGS D)",
+  "provider": "NSERC / SSHRC / CIHR (Government of Canada)",
+  "website": "https://www.nserc-crsng.gc.ca/students-etudiants/pg-cs/cgsd-bescd_eng.asp",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha tadqiqot sohalari (tabiiy fanlar/muhandislik, sog'liqni saqlash, ijtimoiy-gumanitar).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://vanier.gc.ca/en/home-accueil.html",
+    "quote": "Areas of research: Health research Natural sciences and/or engineering Social sciences and humanities",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+  "name_uz": "Kanada doktorantura tadqiqot stipendiyasi (CGRS D, sobiq Vanier/CGS D)",
+  "provider": "NSERC / SSHRC / CIHR (Government of Canada)",
+  "website": "https://www.nserc-crsng.gc.ca/students-etudiants/pg-cs/cgsd-bescd_eng.asp",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha, lekin cheklangan: xalqaro arizachilar Kanada universitetida PhD ga allaqachon ro'yxatdan o'tgan bo'lishi kerak; mukofotlarning 15% gacha xalqaro talabalarga.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.nserc-crsng.gc.ca/students-etudiants/pg-cs/cgsd-bescd_eng.asp",
+    "quote": "Up to 15% of awards will be available to international applicants.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+  "name_uz": "Kanada doktorantura tadqiqot stipendiyasi (CGRS D, sobiq Vanier/CGS D)",
+  "provider": "NSERC / SSHRC / CIHR (Government of Canada)",
+  "website": "https://www.nserc-crsng.gc.ca/students-etudiants/pg-cs/cgsd-bescd_eng.asp",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Agentlikka to'g'ridan-to'g'ri ariza: har yili 17-oktabr (universitet ichki muddati ancha oldinroq).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-10-17",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nserc-crsng.gc.ca/students-etudiants/pg-cs/cgsd-bescd_eng.asp",
+    "quote": "Directly to the agency: October 17",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "Mastercard Foundation Scholars Program (Canada)",
+  "name_uz": "Mastercard Foundation stipendiyasi (Kanada)",
+  "provider": "Mastercard Foundation",
+  "website": "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Mastercard Foundation (hamkor universitetlar: McGill, UBC, Toronto va b.).",
+  "value": {
+   "value_text": "Mastercard Foundation",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/",
+    "quote": "The Mastercard Foundation Scholars Program has committed over 58,000 scholarships for young African leaders",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "Mastercard Foundation Scholars Program (Canada)",
+  "name_uz": "Mastercard Foundation stipendiyasi (Kanada)",
+  "provider": "Mastercard Foundation",
+  "website": "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Yo'q — faqat Afrika davlatlari fuqarolari uchun. O'zbekiston fuqarolari ariza bera olmaydi.",
+  "value": {
+   "value_text": "No — African nationals only.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": false
+  },
+  "sources": [
+   {
+    "url": "https://www.mcgill.ca/mastercardfdn-scholars/",
+    "quote": "open to talented leaders and changemakers at the graduate (master’s) level, from across Africa.",
+    "language": "en"
+   },
+   {
+    "url": "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/",
+    "quote": "The Mastercard Foundation Scholars Program has committed over 58,000 scholarships for young African leaders",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "Mastercard Foundation Scholars Program (Canada)",
+  "name_uz": "Mastercard Foundation stipendiyasi (Kanada)",
+  "provider": "Mastercard Foundation",
+  "website": "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq (o'qish, yashash, yo'l) — lekin faqat afrikaliklar uchun.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mcgill.ca/mastercardfdn-scholars/",
+    "quote": "The Mastercard Foundation Scholars Program stands as the largest scholarship and leadership initiative of its kind in Africa.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CA",
+  "name": "Mastercard Foundation Scholars Program (Canada)",
+  "name_uz": "Mastercard Foundation stipendiyasi (Kanada)",
+  "provider": "Mastercard Foundation",
+  "website": "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "McGill da: magistratura.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mcgill.ca/mastercardfdn-scholars/",
+    "quote": "pursuing master’s degrees",
+    "language": "en"
+   }
+  ]
+ }
+]

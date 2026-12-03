@@ -1,0 +1,560 @@
+[
+ {
+  "entity": "country",
+  "iso2": "CH",
+  "attribute": "student_work_hours",
+  "value_uz": "EI/EAST dan tashqari talabalar o'qish boshlanganidan kamida 6 oy o'tgach yarim stavka ishlashi mumkin: semestr davomida haftasiga 15 soatgacha (ta'tilda to'liq), universitet ishning o'qishga xalaqit bermasligini yozma tasdiqlashi va kanton migratsiya idorasidan ruxsat olinishi kerak.",
+  "value": {
+   "value_text": "Non-EU students: up to 15 h/week in term time, only after 6 months of studies; full-time in semester breaks; cantonal permit + university confirmation.",
+   "number_min": 15,
+   "number_max": 15,
+   "unit": "hours/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.zh.ch/en/wirtschaft-arbeit/erwerbstaetigkeit-auslaender/studierende-und-praktikanten.html",
+    "quote": "may only be granted permission to take up a part-time job at the earliest six months after starting their educational course",
+    "language": "en"
+   },
+   {
+    "url": "https://www.zh.ch/en/wirtschaft-arbeit/erwerbstaetigkeit-auslaender/studierende-und-praktikanten.html",
+    "quote": "the weekly working time outside of the semester break does not exceed fifteen hours",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CH",
+  "attribute": "part_time_wage",
+  "value_uz": "Shveytsariyada umumiy federal eng kam ish haqi yo'q; ayrim kantonlarda bor: Jeneva — 2026-yilda soatiga 24,59 CHF (eng yuqori). Talabalar ishlari odatda soatiga 20–30 CHF.",
+  "value": {
+   "value_text": "No national minimum wage; Geneva cantonal minimum CHF 24.59/h (2026); student jobs typically CHF 20–30/h.",
+   "number_min": 24.59,
+   "number_max": 30,
+   "unit": "CHF/hour",
+   "currency": "CHF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://lohncheck.ch/fr/articles/salaire-minimum-geneve-2026",
+    "quote": "Genève fixe le salaire minimum le plus élevé de Suisse : CHF 24.59/h en 2026.",
+    "language": "fr"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CH",
+  "attribute": "post_study_work_visa",
+  "value_uz": "Shveytsariya universitetini tamomlagan EI dan tashqari fuqarolar malakaga mos ish qidirish uchun 6 oylik yashash ruxsatnomasini olishi mumkin (uzaytirilmaydi); bu davrda haftasiga 15 soatgacha ishlash mumkin. Shartlar: universitetning o'qish tugaganini tasdiqlovchi xati, yetarli mablag', mos turar joy. Ish topilganda ish beruvchi alohida ish ruxsatnomasi (kvota, ustuvorlik qoidasi) oladi.",
+  "value": {
+   "value_text": "6-month non-extendable job-search permit after graduation from a Swiss university; max 15 h/week work meanwhile.",
+   "number_min": 6,
+   "number_max": 6,
+   "unit": "months",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.epfl.ch/education/studies/law-foreigners",
+    "quote": "Once graduated, foreign nationals can obtain a residency permit for six months in order to look for a job in Switzerland that is consistent with their qualification.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.epfl.ch/education/studies/law-foreigners",
+    "quote": "The six month residence permit cannot be extended. During this period the person is allowed to work maximum 15 hours per week.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.zh.ch/en/wirtschaft-arbeit/erwerbstaetigkeit-auslaender/studierende-und-praktikanten.html",
+    "quote": "Said permit will be granted for six months if",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CH",
+  "attribute": "residence_path",
+  "value_uz": "Yo'l: talaba B ruxsatnomasi → 6 oy ish qidirish → ish bilan B ruxsatnoma → umumiy tartibda 10 yil yashagandan so'ng (oxirgi 5 yili uzluksiz B ruxsatnomada) C (doimiy yashash) ruxsatnomasi; integratsiya va til talabi (og'zaki A2, yozma A1). O'qish yillari oxirgi 5 yillik uzluksiz muddatga kiritilmaydi.",
+  "value": {
+   "value_text": "C permit after 10 years (last 5 uninterrupted on B permit) + integration (oral A2/written A1); study periods do not count toward the last 5 years.",
+   "number_min": 10,
+   "number_max": 10,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.taxolution.ch/swiss-tax-guide/how-to-get-a-residence-permit-in-switzerland/",
+    "quote": "After 10 years of continuous residence under a B permit, with the last 5 uninterrupted, you can apply for a C permit.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CH",
+  "attribute": "rent_monthly",
+  "value_uz": "Talaba uchun oylik ijara: Bazel — ~600 CHF (kommunal xizmatlar bilan), Lozanna (EPFL) — ~900 CHF, Jeneva — 750–1 200 CHF (xona yoki studiya). Ijara uchun bir necha oylik garov talab qilinadi.",
+  "value": {
+   "value_text": "Basel ~CHF 600, Lausanne ~CHF 900, Geneva CHF 750–1,200 per month",
+   "number_min": 600,
+   "number_max": 1200,
+   "unit": "per month",
+   "currency": "CHF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibas.ch/dam/jcr:b97ffeb1-f0f2-4806-8ad2-7772ccac6292/FRM_gh_Lebenskostenbudget-aktuelle_Version_E_20260101.pdf",
+    "quote": "Accommodation incl. utilities3) CHF 600",
+    "language": "en"
+   },
+   {
+    "url": "https://www.epfl.ch/education/studies/en/financing-study/cost-of-living/",
+    "quote": "Housing 900.- 10800.-",
+    "language": "en"
+   },
+   {
+    "url": "https://graduateinstitute.ch/sites/internet/files/2024-06/budget_monthly-estimate-for-students-in-geneva.pdf",
+    "quote": "Rent: CHF 750 - 1200",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CH",
+  "attribute": "food_monthly",
+  "value_uz": "Oziq-ovqat: oyiga 450–800 CHF (EPFL hisobi: kuniga 20 CHF ≈ 600 CHF; universitet oshxonasida tushlik 8–10 CHF).",
+  "value": {
+   "value_text": "CHF 450–800 per month (EPFL: CHF 600)",
+   "number_min": 450,
+   "number_max": 800,
+   "unit": "per month",
+   "currency": "CHF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.epfl.ch/education/studies/en/financing-study/cost-of-living/",
+    "quote": "Food 600.- 7200.- 20.- CHF per day.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unibas.ch/dam/jcr:b97ffeb1-f0f2-4806-8ad2-7772ccac6292/FRM_gh_Lebenskostenbudget-aktuelle_Version_E_20260101.pdf",
+    "quote": "Food4) CHF 450",
+    "language": "en"
+   },
+   {
+    "url": "https://graduateinstitute.ch/sites/internet/files/2024-06/budget_monthly-estimate-for-students-in-geneva.pdf",
+    "quote": "Food: CHF 400 - 800",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CH",
+  "attribute": "transport_monthly",
+  "value_uz": "Oylik yo'l kartasi: Jeneva — 25 yoshgacha 45 CHF, 25 dan katta 70 CHF; Bazel (TNW) — 25 yoshgacha 57 CHF, keyin 86 CHF; Lozanna ~60 CHF.",
+  "value": {
+   "value_text": "Monthly pass CHF 45–86 depending on city/age",
+   "number_min": 45,
+   "number_max": 86,
+   "unit": "per month",
+   "currency": "CHF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://graduateinstitute.ch/sites/internet/files/2024-06/budget_monthly-estimate-for-students-in-geneva.pdf",
+    "quote": "The monthly travel pass for the Geneva transport network is CHF 45",
+    "language": "en"
+   },
+   {
+    "url": "https://www.epfl.ch/education/studies/en/financing-study/cost-of-living/",
+    "quote": "Transports 60.- 720.- Monthly subscription",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CH",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Viza/ruxsatnoma uchun moliyaviy kafolat (masalan, Syurix kantoni): yiliga kamida 21 000 CHF (≈1 750 CHF/oy) bank hisobida. Real xarajat: Bazel ~2 050–2 150 CHF/oy, EPFL hisobi — yiliga ~29 000 CHF (+ o'qish to'lovi).",
+  "value": {
+   "value_text": "Proof of funds (Zurich): CHF 21,000/year; real budget CHF 2,050–2,400/month (EPFL CHF 29,000/yr)",
+   "number_min": 1750,
+   "number_max": 2420,
+   "unit": "per month",
+   "currency": "CHF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uzh.ch/cmsssl/en/studies/application/entry/guidelines.html",
+    "quote": "stating that you have access to the equivalent of CHF 21,000.- per year",
+    "language": "en"
+   },
+   {
+    "url": "https://www.epfl.ch/education/studies/en/financing-study/cost-of-living/",
+    "quote": "plan for approximately 29’000.- CHF per year to cover your living expenses, PLUS the tuition fees.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unibas.ch/dam/jcr:b97ffeb1-f0f2-4806-8ad2-7772ccac6292/FRM_gh_Lebenskostenbudget-aktuelle_Version_E_20260101.pdf",
+    "quote": "CHF 2,050/2,150",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CH",
+  "attribute": "tuition_range",
+  "value_uz": "Davlat universitetlari xorijliklar uchun nisbatan arzon: semestriga taxminan 500–2 200 CHF (Bazel 850 CHF, ETH Zurich xorijiy attestatli talabalar uchun 2 190 CHF/semestr — yiliga 4 380 CHF). Ayrim universitetlar (St. Gallen, USI) xorijliklardan ko'proq oladi.",
+  "value": {
+   "value_text": "Public universities ≈ CHF 1,000–4,400/year for internationals (Basel CHF 850/sem; ETH CHF 2,190/sem for foreign-qualified students)",
+   "number_min": 1700,
+   "number_max": 4380,
+   "unit": "CHF/year",
+   "currency": "CHF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ethz.ch/students/en/studies/financial/tuition-fees.html",
+    "quote": "Threefold tuition fee: CHF 2190 / semester All students who do not fulfil the criteria for simple tuition fee will be assigned to the second group paying a threefold tuition fee.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unibas.ch/dam/jcr:b97ffeb1-f0f2-4806-8ad2-7772ccac6292/FRM_gh_Lebenskostenbudget-aktuelle_Version_E_20260101.pdf",
+    "quote": "Tuition fees are CHF 850 per semester for all faculties.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CH",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'zbekiston fuqarolari uzoq muddatli milliy 'D' vizasi oladi — Toshkentdagi Shveytsariya elchixonasi (Swiss Representation in Uzbekistan) orqali, kirishdan kamida 3 oy oldin. Ariza odatda 3 nusxada, shaxsan topshiriladi. Hujjatlar: pasport, 3 ta foto, universitetning qabul xati, CV, diplomlar, motivatsion xat (o'qishdan keyingi rejalar), moliyaviy kafolat (Syurix: yiliga 21 000 CHF). Xarajatlar: elchixona yig'imi 50–100 CHF + kanton migratsiya idorasi 95 CHF + ro'yxatdan o'tish ~162 CHF. Turist vizasi bilan kirish taqiqlanadi.",
+  "value": {
+   "value_text": "National D visa via Swiss Embassy Tashkent ≥3 months before entry; documents incl. admission, CV, diplomas, motivation letter, proof of CHF 21,000/yr; fees CHF 50–100 + 95 + ~162.",
+   "number_min": 50,
+   "number_max": 100,
+   "unit": "CHF",
+   "currency": "CHF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uzh.ch/cmsssl/en/studies/application/entry/guidelines.html",
+    "quote": "For study purposes, you need a national “D” visa for long-term stays.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uzh.ch/cmsssl/en/studies/application/entry/guidelines.html",
+    "quote": "When applying for your visa, you will be required to pay a fee to the relevant Swiss embassy or consulate (between 50.- and 100.- Swiss francs).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.eda.admin.ch/countries/uzbekistan/en/home/representations/embassy-tashkent.html",
+    "quote": "Visa requirements, the filing of visa applications, forms and visa costs, and information about living in Switzerland.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CH",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Rad etish sabablari: talaba allaqachon shu darajadagi diplomga ega bo'lsa (masalan, ikkinchi magistratura); ariza to'liq bo'lmasa; moliyaviy kafolat yetarli emasligi; motivatsion xatda o'qish mantiqiy keyingi qadam ekanligi va o'qishdan keyin qaytish rejasi ko'rsatilmaganligi.",
+  "value": {
+   "value_text": "Refused if applicant already holds a degree at the same level, incomplete application, insufficient funds, weak motivation/return plans.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "already holds degree at same level",
+    "incomplete application",
+    "insufficient funds",
+    "weak motivation letter / plans"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uzh.ch/cmsssl/en/studies/application/entry/guidelines.html",
+    "quote": "Visa applications are normally denied if the student already holds a degree at the same level for which a stay at UZH is planned. if the visa application is incomplete .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CH",
+  "attribute": "language_requirements",
+  "value_uz": "Til: nemis tilidagi (Syurix, Bazel, Bern), fransuz tilidagi (Jeneva, Lozanna) va italyan tilidagi (Lugano) bakalavr dasturlari uchun tegishli til C1 darajasida; magistraturaning katta qismi ingliz tilida (ETH, EPFL, UZH va b.) — odatda C1 (IELTS 7.0) talab qilinadi.",
+  "value": {
+   "value_text": "Bachelor's mostly in German/French/Italian (C1); many master's in English (typically C1/IELTS 7.0).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "German/French/Italian C1 for bachelor's",
+    "English C1 (e.g. IELTS 7.0) for English-taught master's"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uzh.ch/cmsssl/en/studies/application/entry/guidelines.html",
+    "quote": "Please write – if possible in German – a personal statement declaring the following",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CH",
+  "attribute": "hidden_costs",
+  "value_uz": "Majburiy qo'shimcha xarajatlar: tibbiy sug'urta (xalqaro talabalar uchun maxsus sug'urta yoki oddiy — oyiga ~100–400 CHF; ishga o'tsangiz kamida 250–300 CHF qimmatlashadi); viza yig'imi 50–100 CHF; kanton ruxsatnomasi 95 CHF; ro'yxatdan o'tish ~162 CHF (Syurix); AHV minimal badal (yiliga ~514 CHF, 20 yoshdan); turar joy garovi (2–3 oylik ijara); ariza to'lovi (EPFL — 150 CHF).",
+  "value": {
+   "value_text": "Health insurance ~CHF 100–400/month; visa CHF 50–100; cantonal permit CHF 95; registration ~CHF 162; AHV ~CHF 514/yr; rental deposit; application fee CHF 150.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "health insurance",
+    "visa fee CHF 50–100",
+    "cantonal permit fee CHF 95",
+    "residence registration ~CHF 162",
+    "AHV contribution ~CHF 514/year",
+    "rental deposit",
+    "application fee ~CHF 150"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uzh.ch/cmsssl/en/studies/application/entry/guidelines.html",
+    "quote": "The Migration Office of the canton responsible for processing your application will also charge a further CHF 95.- for the document that entitles you to be issued with a visa.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.epfl.ch/education/studies/en/financing-study/cost-of-living/",
+    "quote": "AHV/IV/EO 43.- 514.-",
+    "language": "en"
+   },
+   {
+    "url": "https://graduateinstitute.ch/sites/internet/files/2024-06/budget_monthly-estimate-for-students-in-geneva.pdf",
+    "quote": "Health insurance, if not covered by your home insurance:  CHF ~60 – 400 per",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CH",
+  "attribute": "healthcare_students",
+  "value_uz": "Shveytsariyada yashovchi har bir kishi uchun tibbiy sug'urta majburiy. Xalqaro talabalar arzonroq maxsus paketlardan (masalan, Swisscare, ScoreStudies) foydalanishi mumkin; EI dan tashqari talabalar uchun minimal narx oyiga ~113–120 CHF. Syurix kantonida sug'urtadan ozod qilish so'rovi qabul qilinmaydi.",
+  "value": {
+   "value_text": "Mandatory health insurance; student packages from ~CHF 113–120/month for non-EU; up to CHF 400 regular.",
+   "number_min": 113,
+   "number_max": 400,
+   "unit": "CHF/month",
+   "currency": "CHF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.epfl.ch/education/studies/en/financing-study/cost-of-living/",
+    "quote": "Out of EU: need to join a health insurance scheme costing minimum 113.-/120.- CHF per month",
+    "language": "en"
+   },
+   {
+    "url": "https://graduateinstitute.ch/sites/internet/files/2024-06/budget_monthly-estimate-for-students-in-geneva.pdf",
+    "quote": "Minimum coverage is a legal requirement for each individual living in Switzerland.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CH",
+  "attribute": "graduate_job_market",
+  "value_uz": "Bitiruvchilar 6 oy ish qidirishi mumkin; EI dan tashqari fuqarolar uchun ish ruxsatnomasi kvotali va ustuvorlik qoidasi (FNA 21-modda) bo'yicha beriladi — ish beruvchi Shveytsariya/EI nomzodi topilmaganini ko'rsatishi kerak. Talab yuqori sohalar: IT, muhandislik, moliya, farmatsevtika, xalqaro tashkilotlar (Jeneva). Maoshlar Yevropada eng yuqori.",
+  "value": {
+   "value_text": "6-month job search; non-EU work permits under quotas and precedence rule (Art. 21 FNA); demand in IT, engineering, finance, pharma.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "IT",
+    "engineering",
+    "finance",
+    "pharma",
+    "international organisations"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.epfl.ch/education/studies/law-foreigners",
+    "quote": "Detailed conditions are available in article 21 “Precedence” of the Federal Act on Foreign Nationals (FNA)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CH",
+  "attribute": "top_universities_by_field",
+  "value_uz": "Yetakchilar: muhandislik, IT, tabiiy fanlar — ETH Zurich (QS 2026: 8-o'rin), EPFL (Lozanna); tibbiyot va tabiiy fanlar — Syurix, Bazel, Jeneva, Bern, Lozanna universitetlari; biznes va iqtisod — St. Gallen universiteti; xalqaro munosabatlar — Geneva Graduate Institute (IHEID); ijtimoiy fanlar/arxitektura (italyan/ingliz) — USI Lugano.",
+  "value": {
+   "value_text": "ETH Zurich, EPFL (engineering/IT/science); UZH, Basel, Geneva, Bern, Lausanne (medicine/science); St. Gallen (business); IHEID (international relations); USI",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Engineering/IT/science: ETH Zurich, EPFL",
+    "Medicine & sciences: University of Zurich, Basel, Geneva, Bern, Lausanne",
+    "Business: University of St. Gallen",
+    "International relations: Geneva Graduate Institute",
+    "Architecture/communication: USI"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Swiss_Federal_Institute_of_Technology_in_Zurich",
+    "quote": "ETH Zurich is ranked 8th worldwide (first in Switzerland) in the QS World University Rankings 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CH",
+  "attribute": "country_scholarships",
+  "value_uz": "Shveytsariya hukumatining mukammallik stipendiyalari (ESKAS / Swiss Government Excellence Scholarships) — faqat PhD va tadqiqot uchun (bakalavr/magistratura uchun emas), O'zbekiston fuqarolari uchun ochiq, oyiga 2 450 CHF; universitetlarning magistratura stipendiyalari: ETH ESOP, EPFL Excellence Fellowships, UNIGE, UNIL va b.",
+  "value": {
+   "value_text": "Swiss Government Excellence Scholarships (PhD/research only, CHF 2,450/month); university master's scholarships (ETH ESOP, EPFL, UNIGE, UNIL)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Swiss Government Excellence Scholarships (FCS/ESKAS)",
+    "ETH Excellence Scholarship & Opportunity Programme",
+    "EPFL Excellence Fellowships",
+    "University of Geneva Excellence Master Fellowships",
+    "University of Lausanne Master's grants"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.eda.admin.ch/countries/uzbekistan/en/home/services/scholarships.html",
+    "quote": "University research fellowships for scholars or doctorates at Swiss universities, federal institutes of technology and universities of applied sciences (no scholarships for bachelor or masters studies)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sbfi.admin.ch/scholarships_en",
+    "quote": "(max. age: 35 / funding: CHF 2450.--/month)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CH",
+  "attribute": "safety",
+  "value_uz": "Shveytsariya dunyodagi eng xavfsiz davlatlardan: 2026-yil Global tinchlik indeksida 3-o'rin; jinoyatchilik darajasi juda past.",
+  "value": {
+   "value_text": "Global Peace Index 2026: rank 3",
+   "number_min": 3,
+   "number_max": 3,
+   "unit": "GPI rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+    "quote": "2 New Zealand 1.343 1 3 Switzerland 1.363",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CH",
+  "attribute": "uzbek_community",
+  "value_uz": "Toshkentda Shveytsariya elchixonasi (Swiss Representation in Uzbekistan) ishlaydi — viza va stipendiyalar bo'yicha. Shveytsariyada O'zbekistonning Jenevadagi BMT huzuridagi doimiy vakolatxonasi bor; o'zbek talabalari soni kam (asosan Jeneva, Syurix, Lozanna).",
+  "value": {
+   "value_text": "Swiss Embassy in Tashkent; Uzbekistan's Permanent Mission in Geneva; small Uzbek student community.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Swiss Representation in Uzbekistan (Tashkent)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.eda.admin.ch/countries/uzbekistan/en/home/representations/embassy-tashkent.html",
+    "quote": "The official representation of Switzerland in Uzbekistan is your main point of contact for a wide range of matters.",
+    "language": "en"
+   }
+  ]
+ }
+]

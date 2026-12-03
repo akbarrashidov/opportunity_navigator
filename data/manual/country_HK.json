@@ -1,0 +1,379 @@
+[
+ {
+  "entity": "country",
+  "iso2": "HK",
+  "attribute": "safety",
+  "value_uz": "Gonkong xavfsiz: zo'ravon jinoyat darajasi past, lekin gavjum joylarda cho'ntakkesarlik bo'ladi. Muhim: 2020-yilgi Milliy xavfsizlik qonuni va 2024-yilgi farmon keng talqin qilinadi (bo'lginchilik, qo'poruvchilik, chet el bilan til biriktirish va h.k. – umrbod qamoqqacha); siyosiy namoyishlardan uzoq turish tavsiya etiladi.",
+  "value": {
+   "value_text": "Low violent crime, pickpocketing in crowds; broad National Security Law (2020) and Safeguarding National Security Ordinance (2024).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/hong-kong/safety-and-security",
+    "quote": "Violent crime is low but pickpocketing and other street crime can happen.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/hong-kong/safety-and-security",
+    "quote": "National security laws can be interpreted broadly and some offences can lead to a maximum penalty of life imprisonment.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "HK",
+  "attribute": "student_work_hours",
+  "value_uz": "Kunduzgi bakalavr va undan yuqori (kamida 1 yillik) dasturlardagi xalqaro talabalar: kampus ichida haftasiga 20 soatgacha, yozda (1-iyun – 31-avgust) cheklovsiz ishlashi mumkin; o'quv dasturiga oid amaliyot ruxsat etilgan. Hozirda vaqtincha ish cheklovlaridan ozod qilingan (No Objection Letter bo'yicha) – ya'ni ruxsatnomadagi muddat davomida ishlash mumkin.",
+  "value": {
+   "value_text": "On-campus part-time ≤20 h/week all year; unlimited 1 Jun–31 Aug; currently temporarily exempted from employment restrictions (per NOL).",
+   "number_min": 20,
+   "number_max": null,
+   "unit": "h/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.immd.gov.hk/eng/services/visas/study.html",
+    "quote": "part-time on-campus employment Note 4 for not more than 20 hours per week Note 5 throughout the year; and employment during the summer months from 1 June to 31 August (both dates inclusive) without any limit in relation to work hours and location.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.immd.gov.hk/eng/services/visas/study.html",
+    "quote": "are temporarily exempted from the above employment restrictions that they may take up employment in Hong Kong during the currency of their limit of stay",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "HK",
+  "attribute": "post_study_work_visa",
+  "value_uz": "IANG (Immigration Arrangements for Non-local Graduates): Gonkongda bakalavr yoki undan yuqori darajani olgan xalqaro bitiruvchilar bitirgandan keyin 6 oy ichida ariza bersa, ish taklifisiz 24 oylik ruxsat oladi (cheklovsiz ish izlash va ishlash).",
+  "value": {
+   "value_text": "IANG: 24 months' stay without job offer if applied within 6 months of graduation.",
+   "number_min": 24,
+   "number_max": null,
+   "unit": "months",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.immd.gov.hk/eng/services/visas/IANG.html",
+    "quote": "Non-local recent graduates who wish to apply to stay and work in the HKSAR are not required to have secured an offer of employment upon application. They may be granted 24 months' stay on time limitation only without other conditions of stay",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinhongkong.edu.hk/en/after-graduation/work-in-hong-kong.php",
+    "quote": "for non-local fresh graduates to stay in Hong Kong for 24 months after graduation without any restrictions to seek jobs",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "HK",
+  "attribute": "residence_path",
+  "value_uz": "Doimiy rezident (PR) maqomi uchun Gonkongda kamida 7 yil uzluksiz 'oddiy yashash' kerak; talabalik yillari odatda hisobga olinmaydi, shuning uchun yo'l: IANG/ish vizasi bilan 7 yil yashash → doimiy yashash huquqi.",
+  "value": {
+   "value_text": "Permanent residency after 7 years' continuous ordinary residence (study years generally not counted).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Right_of_abode_in_Hong_Kong",
+    "quote": "Non-residents seeking to apply to become permanent residents must have ordinarily resided in Hong Kong for a continuous period of at least seven years.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "HK",
+  "attribute": "rent_monthly",
+  "value_uz": "Universitet yotoqxonasi: CUHK kampus yotoqxonasi yiliga ~17 000 HKD (oyiga ~1 400–1 900 HKD); PolyU yotoqxonasi yiliga 18 515 HKD. Xususiy ijara ancha qimmat.",
+  "value": {
+   "value_text": "University hall ~HK$17,000–18,515 per academic year (~HK$1,500–2,000/month).",
+   "number_min": 17000,
+   "number_max": 18515,
+   "unit": "HKD/year",
+   "currency": "HKD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.cuhk.edu.hk/fees-financing-your-studies/",
+    "quote": "On-Campus Accommodation: about HK$17,000",
+    "language": "en"
+   },
+   {
+    "url": "https://polyu.edu.hk/study/ug/fees-and-scholarships/fees-ug",
+    "quote": "University-managed accommodation # # Normally granted for the first year for 2027/28 intake cohort Image HK$18,515",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "HK",
+  "attribute": "food_monthly",
+  "value_uz": "PolyU bahosi: kampus oshxonalarida ovqat yiliga 53 040 HKD (oyiga ~4 400 HKD). CUHK umumiy yashash xarajatlari (ovqat bilan) yiliga ~45 000 HKD.",
+  "value": {
+   "value_text": "Meals ~HK$53,040/year (PolyU), ~HK$4,400/month.",
+   "number_min": 45000,
+   "number_max": 53040,
+   "unit": "HKD/year",
+   "currency": "HKD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://polyu.edu.hk/study/ug/fees-and-scholarships/fees-ug",
+    "quote": "Basic meal charges at campus catering outlets Image HK$53,040",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.cuhk.edu.hk/fees-financing-your-studies/",
+    "quote": "Living Expenses: about HK$45,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "HK",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Yashash xarajatlari (to'lovsiz): CUHK – yotoqxona ~17 000 + yashash ~45 000 HKD/yil (~62 000 HKD, oyiga ~5 200 HKD); PolyU – to'lov bilan birga yiliga ~330 272 HKD (yotoqxona, ovqat, shaxsiy xarajatlar 90 272 HKD). Immigratsiya aniq summa belgilamaydi, lekin moliyaviy imkoniyat isbotini talab qiladi.",
+  "value": {
+   "value_text": "Living ~HK$62,000–90,000/yr excl. tuition (~HK$5,200–7,500/month); PolyU total incl. tuition HK$330,272/yr.",
+   "number_min": 5200,
+   "number_max": 7500,
+   "unit": "HKD/month",
+   "currency": "HKD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.cuhk.edu.hk/fees-financing-your-studies/",
+    "quote": "On-Campus Accommodation: about HK$17,000 Living Expenses: about HK$45,000",
+    "language": "en"
+   },
+   {
+    "url": "https://polyu.edu.hk/study/ug/fees-and-scholarships/fees-ug",
+    "quote": "the average spending per academic year would be around HKD330,272 for non-local students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "HK",
+  "attribute": "tuition_range",
+  "value_uz": "Davlat (UGC) universitetlarida xalqaro bakalavr to'lovi 2027/28: CUHK 230 000 HKD, HKBU va PolyU 240 000 HKD, HKU 250 000 (non-STEM) – 280 000 HKD (STEM); tibbiyot/stomatologiya HKU'da 590 000 HKD yiliga.",
+  "value": {
+   "value_text": "UGC universities, non-local bachelor 2027/28: HK$230,000–280,000/yr; MBBS/BDS HK$590,000.",
+   "number_min": 230000,
+   "number_max": 280000,
+   "unit": "HKD/year",
+   "currency": "HKD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.cuhk.edu.hk/fees-financing-your-studies/",
+    "quote": "2027-2028 annual tuition fees for non-local students HK$230,000 per annum",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.hkbu.edu.hk/fees-and-scholarships.html",
+    "quote": "Non-local students: HK$240,000",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+    "quote": "For STEM Faculties and Schools HK$ 280,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "HK",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "Barcha xalqaro talabalar uchun talaba vizasi/kirish ruxsatnomasi (Immigration Department) kerak. Mahalliy homiy (odatda universitet) nomzod qilinadi; ariza ID995A (talaba) va ID995B (homiy) shakllari; qabul xati, pasport, foto, moliyaviy ta'minot isboti (bank ko'chirmalari va h.k.). O'qish to'lovi va yashash xarajatlarini ishlamasdan qoplay olishi kerak. Ko'rib chiqish odatda 6 hafta.",
+  "value": {
+   "value_text": "Student visa/entry permit via local sponsor (university); forms ID995A/ID995B; acceptance letter, financial proof; ~6 weeks.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.immd.gov.hk/eng/services/visas/study.html",
+    "quote": "the applicant is able to meet the fees for the course, the living expenses for his/her maintenance and accommodation without working and without recourse to public funds.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.immd.gov.hk/eng/services/visas/study.html",
+    "quote": "It normally takes six weeks to process a visa/entry permit application for study upon receipt of all the required documents.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinhongkong.edu.hk/en/apply-to-study/visas.php",
+    "quote": "Photocopy of proof of your financial support, e.g. bank statements, savings account passbooks, tax receipts and salary slips",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "HK",
+  "attribute": "hidden_costs",
+  "value_uz": "Qo'shimcha xarajatlar: CUHK'da 450 HKD garov (caution fee); viza arizasi; shaxsiy xarajatlar yiliga ~18 700 HKD (PolyU); yotoqxona odatda faqat 1-yilga kafolatlanadi – keyin xususiy ijara qimmat; tibbiy sug'urta.",
+  "value": {
+   "value_text": "Caution fee HK$450 (CUHK); personal expenses ~HK$18,717/yr; housing guaranteed only first year; insurance.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Caution fee HK$450",
+    "Personal expenses ~HK$18,700/yr",
+    "Private rent after first year",
+    "Medical insurance"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.cuhk.edu.hk/fees-financing-your-studies/",
+    "quote": "A caution fee of HK$450 must be paid upon enrolment.",
+    "language": "en"
+   },
+   {
+    "url": "https://polyu.edu.hk/study/ug/fees-and-scholarships/fees-ug",
+    "quote": "Personal expenses Image HK$18,717",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "HK",
+  "attribute": "language_requirements",
+  "value_uz": "Ingliz tili ona tili bo'lmaganlar TOEFL yoki IELTS topshiradi (odatda IELTS 6.0–6.5); o'rta maktab bitiruvchi natijalari (A-level, IB, SAT va b.) talab qilinadi.",
+  "value": {
+   "value_text": "TOEFL/IELTS for non-native English speakers; secondary school leaving results (A-level, IB, SAT).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinhongkong.edu.hk/en/apply-to-study/admission-requirement.php",
+    "quote": "If English is not your mother tongue, you will need to take the TOEFL (Test of English as a Foreign Language), IELTS",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "HK",
+  "attribute": "country_scholarships",
+  "value_uz": "Davlat stipendiyalari: Hong Kong PhD Fellowship (yiliga 344 400 HKD + 14 400 HKD safar, 3 yil); HKSAR Government Scholarship Fund – 'Scholarship for Outstanding Performance' xalqaro talabalarga yiliga 80 000 HKD; Belt and Road Scholarship – barcha 'Bir makon, bir yo'l' mamlakatlari (O'zbekiston ham) talabalarining o'qish to'lovini qoplaydi.",
+  "value": {
+   "value_text": "HK PhD Fellowship; HKSAR Government Scholarship (HK$80,000/yr); Belt and Road Scholarship (tuition, all B&R countries).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Hong Kong PhD Fellowship Scheme",
+    "HKSAR Government Scholarship Fund",
+    "Belt and Road Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+    "quote": "is the Scholarship for Outstanding Performance, which is HK$80,000 (approximately US$10,300) per year.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+    "quote": "All awardees would receive a scholarship to cover their tuition fees. The Scholarship has been expanded in the 2019/20 academic year and it now covers all Belt and Road countries*",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "HK",
+  "attribute": "top_universities_by_field",
+  "value_uz": "UGC moliyalashtiradigan 8 universitet: HKU (1911), CUHK (1963), HKUST (1991, muhandislik/biznes), PolyU (amaliy fanlar), CityU, HKBU, Lingnan (liberal arts), EdUHK (pedagogika).",
+  "value": {
+   "value_text": "8 UGC-funded universities: HKU, CUHK, HKUST, PolyU, CityU, HKBU, Lingnan, EdUHK.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "HKU",
+    "CUHK",
+    "HKUST",
+    "PolyU",
+    "CityU",
+    "HKBU",
+    "Lingnan",
+    "EdUHK"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Higher_education_in_Hong_Kong",
+    "quote": "The University of Hong Kong (HKU, founded in 1911) – University of Hong Kong Ordinance (Cap. 1053) The Chinese University of Hong Kong (CUHK, founded in 1963)",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,520 @@
+[
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "McGill University",
+  "name_uz": "McGill universiteti",
+  "city": "Montreal",
+  "website": "https://www.mcgill.ca/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.mcgill.ca/; xalqaro qabul sahifasi: https://www.mcgill.ca/undergraduate-admissions/",
+  "value": {
+   "value_text": "https://www.mcgill.ca/undergraduate-admissions/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/McGill_University",
+    "quote": "Website www .mcgill .ca",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "McGill University",
+  "name_uz": "McGill universiteti",
+  "city": "Montreal",
+  "website": "https://www.mcgill.ca/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 27-o'rin.",
+  "value": {
+   "value_text": "QS World University Rankings (latest)",
+   "number_min": 27,
+   "number_max": 27,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/McGill_University",
+    "quote": "ARWU World [ 168 ] 74 QS World [ 169 ] 27",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "McGill University",
+  "name_uz": "McGill universiteti",
+  "city": "Montreal",
+  "website": "https://www.mcgill.ca/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, IT/kompyuter fanlari, tabiiy fanlar, tibbiyot, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, pedagogika, san'at, qishloq xo'jaligi.",
+  "value": {
+   "value_text": "Fields: engineering, it, natural_sciences, medicine, business, social_sciences, humanities, law, education, arts, agriculture",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education",
+    "arts",
+    "agriculture"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mcgill.ca/undergraduate-admissions/programs",
+    "quote": "Engineering professionals design, construct and optimize many aspects of our environment.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mcgill.ca/undergraduate-admissions/programs",
+    "quote": "Math, computing and technology The world of computing and technology is rapidly evolving.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mcgill.ca/undergraduate-admissions/programs",
+    "quote": "Plants, food production, and urban and agricultural development all have tangible effects",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "McGill University",
+  "name_uz": "McGill universiteti",
+  "city": "Montreal",
+  "website": "https://www.mcgill.ca/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): BEng (muhandislik yo'nalishlari), BSc (biologiya, kimyo, fizika), BSc Computer Science, BA (iqtisodiyot, siyosatshunoslik, psixologiya), BCom (Desautels), BMus, BEd, BSc Agricultural and Environmental Sciences, Health sciences; Magistratura/professional: MBA, BCL/JD (huquq), MDCM (tibbiyot).",
+  "value": {
+   "value_text": "Undergraduate (EN): BEng, BSc, BSc Computer Science, BA, BCom, BMus, BEd, BSc Agricultural & Environmental Sciences; MBA, BCL/JD, MDCM",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BEng Engineering (EN)",
+    "BSc Science (EN)",
+    "BSc Computer Science (EN)",
+    "BA Arts (EN)",
+    "BCom Desautels (EN)",
+    "BMus Music (EN)",
+    "BEd Education (EN)",
+    "BSc Agricultural and Environmental Sciences (EN)",
+    "BCL/JD Law (EN/FR)",
+    "MDCM Medicine (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mcgill.ca/undergraduate-admissions/programs",
+    "quote": "Engineering programs",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mcgill.ca/undergraduate-admissions/programs",
+    "quote": "Math, computing and technology programs",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mcgill.ca/undergraduate-admissions/programs",
+    "quote": "Health sciences programs",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "McGill University",
+  "name_uz": "McGill universiteti",
+  "city": "Montreal",
+  "website": "https://www.mcgill.ca/",
+  "attribute": "tuition",
+  "value_uz": "2026/27 xalqaro bakalavrlar uchun yillik o'qish: BA 54 000 CAD, BSc 64 786 CAD, BEng 65 168 CAD, BCom 71 687 CAD. 2026/27 da qabul qilinganlar uchun kredit narxi dastur davomida o'zgarmaydi.",
+  "value": {
+   "value_text": "2026/27 international undergraduate: BA CAD 54,000; BSc 64,786; BEng 65,168; BCom 71,687 per year.",
+   "number_min": 54000,
+   "number_max": 71687,
+   "unit": "CAD/year",
+   "currency": "CAD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gofarglobal.com/news/tuition-fees-canadian-universities-international-2026",
+    "quote": "McGill University Bachelor of Arts $54,000 a year McGill University Bachelor of Science $64,786 a year",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gofarglobal.com/news/tuition-fees-canadian-universities-international-2026",
+    "quote": "McGill University Bachelor of Commerce $71,687 a year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "McGill University",
+  "name_uz": "McGill universiteti",
+  "city": "Montreal",
+  "website": "https://www.mcgill.ca/",
+  "attribute": "admission_requirements",
+  "value_uz": "Onlayn ariza; maktab natijalari (xalqaro diplomlar, IB, A-level va h.k.) asosida; hujjatlar 1-martgacha. Ingliz tili: IELTS Academic 6.5 (har bo'lim ≥6.0) yoki ekvivalenti.",
+  "value": {
+   "value_text": "Online application; secondary school results by system; documents by 1 March; IELTS Academic 6.5 (components ≥6.0).",
+   "number_min": 6.5,
+   "number_max": null,
+   "unit": "IELTS",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://mcgill.ca/undergraduate-admissions/apply/english-proficiency",
+    "quote": "A band score of 6.5 or better; individual component scores of 6.0 or better.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mcgill.ca/applying/requirements/international/ib",
+    "quote": "Application for admission January 15 Supporting documents March 1",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "McGill University",
+  "name_uz": "McGill universiteti",
+  "city": "Montreal",
+  "website": "https://www.mcgill.ca/",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuzgi qabul (faqat sentyabr): ariza 15-yanvar, hujjatlar 1-mart, Major Entrance Scholarship arizasi 21-yanvar; Musiqa — 15-yanvar. Har yili takrorlanadi.",
+  "value": {
+   "value_text": "Fall intake: application 15 Jan; documents 1 Mar; Major Entrance Scholarship 21 Jan.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mcgill.ca/applying/requirements/international/ib",
+    "quote": "Application for admission January 15 Supporting documents March 1 Major Entrance Scholarship application & documents January 21",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "McGill University",
+  "name_uz": "McGill universiteti",
+  "city": "Montreal",
+  "website": "https://www.mcgill.ca/",
+  "attribute": "university_scholarships",
+  "value_uz": "Major Entrance Scholarship (alohida ariza, 21-yanvargacha; ko'p yillik), One-year entrance scholarships (avtomatik), McGill Financial Aid (qabuldan keyin 30 kun ichida).",
+  "value": {
+   "value_text": "Major Entrance Scholarship (application by 21 Jan, renewable); one-year entrance scholarships; financial aid.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "McGill Major Entrance Scholarship",
+    "One-year entrance scholarship",
+    "McGill Financial Aid"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mcgill.ca/applying/requirements/international/ib",
+    "quote": "Major Entrance Scholarship application & documents January 21 McGill Financial Aid application 30 days from acceptance date",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Waterloo",
+  "name_uz": "Waterloo universiteti",
+  "city": "Waterloo",
+  "website": "https://uwaterloo.ca/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://uwaterloo.ca/; xalqaro qabul sahifasi: https://uwaterloo.ca/future-students/",
+  "value": {
+   "value_text": "https://uwaterloo.ca/future-students/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Waterloo",
+    "quote": "Website uwaterloo .ca",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Waterloo",
+  "name_uz": "Waterloo universiteti",
+  "city": "Waterloo",
+  "website": "https://uwaterloo.ca/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 119-o'rin.",
+  "value": {
+   "value_text": "QS World University Rankings (latest)",
+   "number_min": 119,
+   "number_max": 119,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Waterloo",
+    "quote": "QS World [ 126 ] =119",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Waterloo",
+  "name_uz": "Waterloo universiteti",
+  "city": "Waterloo",
+  "website": "https://uwaterloo.ca/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, IT/kompyuter fanlari, tabiiy fanlar, biznes, ijtimoiy fanlar, gumanitar fanlar, san'at, pedagogika, tibbiyot.",
+  "value": {
+   "value_text": "Fields: engineering, it, natural_sciences, business, social_sciences, humanities, arts, education, medicine",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business",
+    "social_sciences",
+    "humanities",
+    "arts",
+    "education",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uwaterloo.ca/future-students/programs",
+    "quote": "Computer Engineering Computer Science Computing and Financial Management D Data Science",
+    "language": "en"
+   },
+   {
+    "url": "https://uwaterloo.ca/future-students/programs",
+    "quote": "Honours Arts (28 majors available) Honours Arts and Business (28 majors available) Honours Science",
+    "language": "en"
+   },
+   {
+    "url": "https://uwaterloo.ca/future-students/programs",
+    "quote": "Optometry P Pathways to medical school and other health professions",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Waterloo",
+  "name_uz": "Waterloo universiteti",
+  "city": "Waterloo",
+  "website": "https://uwaterloo.ca/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida, ko'pi co-op bilan): Computer Science, Software/Computer/Electrical/Mechanical/Mechatronics/Civil/Chemical Engineering, Data Science, Mathematics, Actuarial Science, Accounting and Financial Management, Computing and Financial Management, Architecture, Biomedical Engineering, Honours Science, Honours Arts, Economics, Pharmacy, Optometry.",
+  "value": {
+   "value_text": "Undergraduate (EN, co-op): CS, Computer/Electrical/Mechanical/Mechatronics/Civil/Chemical/Biomedical Engineering, Data Science, Mathematics, Actuarial Science, AFM, CFM, Architecture, Honours Science, Honours Arts, Economics, Pharmacy",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BCS Computer Science (EN)",
+    "BASc Computer Engineering (EN)",
+    "BASc Electrical Engineering (EN)",
+    "BASc Mechanical Engineering (EN)",
+    "BASc Mechatronics Engineering (EN)",
+    "BASc Civil Engineering (EN)",
+    "BASc Biomedical Engineering (EN)",
+    "BMath Data Science (EN)",
+    "BMath Actuarial Science (EN)",
+    "BAFM Accounting and Financial Management (EN)",
+    "BCFM Computing and Financial Management (EN)",
+    "BAS Architecture (EN)",
+    "BSc Honours Science (EN)",
+    "BA Economics (EN)",
+    "PharmD Pharmacy (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uwaterloo.ca/future-students/programs",
+    "quote": "Accounting and Financial Management Actuarial Science",
+    "language": "en"
+   },
+   {
+    "url": "https://uwaterloo.ca/future-students/programs",
+    "quote": "Mechanical Engineering Mechatronics Engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://uwaterloo.ca/future-students/programs",
+    "quote": "Computer Engineering Computer Science Computing and Financial Management D Data Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Waterloo",
+  "name_uz": "Waterloo universiteti",
+  "city": "Waterloo",
+  "website": "https://uwaterloo.ca/",
+  "attribute": "tuition",
+  "value_uz": "Waterloo o'qish to'lovini semestr (term) bo'yicha oladi: xalqaro bakalavrlar uchun 2026/27 da Arts — bir termga 27 010 CAD gacha, Mathematics (shu jumladan CS) — 29 259 CAD gacha, Engineering — 34 942 CAD gacha (yiliga 2 term ≈ 54 000–70 000 CAD). Co-op dasturlarida har termga 836 CAD co-op to'lovi.",
+  "value": {
+   "value_text": "Per-term international undergraduate tuition 2026/27: Arts up to CAD 27,010; Mathematics up to 29,259; Engineering up to 34,942 (≈ CAD 54,000-70,000/year for 2 terms).",
+   "number_min": 54020,
+   "number_max": 69884,
+   "unit": "CAD/year",
+   "currency": "CAD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gofarglobal.com/news/tuition-fees-canadian-universities-international-2026",
+    "quote": "University of Waterloo Arts, per term up to $27,010 University of Waterloo Mathematics, per term up to $29,259 University of Waterloo Engineering, per term up to $34,942",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Waterloo",
+  "name_uz": "Waterloo universiteti",
+  "city": "Waterloo",
+  "website": "https://uwaterloo.ca/",
+  "attribute": "admission_requirements",
+  "value_uz": "OUAC orqali ariza; ko'p dasturlar uchun Admission Information Form (AIF), muhandislik uchun onlayn intervyu. Ingliz tili: IELTS Academic 6.5 (yozish va gapirish 6.5, o'qish va tinglash 6.0).",
+  "value": {
+   "value_text": "Apply via OUAC; Admission Information Form; online interview for Engineering; IELTS 6.5 overall (6.5 writing/speaking, 6.0 reading/listening).",
+   "number_min": 6.5,
+   "number_max": null,
+   "unit": "IELTS",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uwaterloo.ca/future-students/admissions/english-language-requirements",
+    "quote": "6.5 overall 6.5 writing, 6.5 speaking, 6.0 reading, 6.0 listening",
+    "language": "en"
+   },
+   {
+    "url": "https://uwaterloo.ca/future-students/admissions/application-deadlines",
+    "quote": "Supplementary information forms, including the Admission Information Form",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Waterloo",
+  "name_uz": "Waterloo universiteti",
+  "city": "Waterloo",
+  "website": "https://uwaterloo.ca/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil kuzgi qabul: muhandislik (arxitekturadan tashqari) — ariza 2027-yil 15-yanvar, hujjatlar 1-fevral; boshqa dasturlar — ariza 2027-yil 1-fevral, hujjatlar 15-fevral.",
+  "value": {
+   "value_text": "Fall 2027: Engineering 15 Jan 2027 (docs 1 Feb); other programs 1 Feb 2027 (docs 15 Feb).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uwaterloo.ca/future-students/admissions/application-deadlines",
+    "quote": "Programs other than Engineering February 1, 2027 February 15, 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://uwaterloo.ca/future-students/admissions/application-deadlines",
+    "quote": "Engineering programs (other than Architecture) January 15, 2027 February 1, 2027",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,686 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "NZ",
+  "name": "Manaaki New Zealand Scholarships",
+  "name_uz": "Manaaki Yangi Zelandiya stipendiyalari",
+  "provider": "New Zealand Ministry of Foreign Affairs and Trade / Education New Zealand",
+  "website": "https://www.nzscholarships.govt.nz/",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Yangi Zelandiya hukumati (MFAT), Education New Zealand boshqaradi.",
+  "value": {
+   "value_text": "New Zealand Government (MFAT), administered by Education New Zealand",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nzscholarships.govt.nz/",
+    "quote": "The New Zealand Government offers Manaaki New Zealand Scholarships including full academic scholarships and short term training",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NZ",
+  "name": "Manaaki New Zealand Scholarships",
+  "name_uz": "Manaaki Yangi Zelandiya stipendiyalari",
+  "provider": "New Zealand Ministry of Foreign Affairs and Trade / Education New Zealand",
+  "website": "https://www.nzscholarships.govt.nz/",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://www.nzscholarships.govt.nz/",
+  "value": {
+   "value_text": "https://www.nzscholarships.govt.nz/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nzscholarships.govt.nz/",
+    "quote": "Welcome to the home of Manaaki New Zealand scholarships.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NZ",
+  "name": "Manaaki New Zealand Scholarships",
+  "name_uz": "Manaaki Yangi Zelandiya stipendiyalari",
+  "provider": "New Zealand Ministry of Foreign Affairs and Trade / Education New Zealand",
+  "website": "https://www.nzscholarships.govt.nz/",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq akademik stipendiya (o'qish, yashash, yo'l) — faqat hamkor davlatlar uchun.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nzscholarships.govt.nz/",
+    "quote": "The New Zealand Government offers Manaaki New Zealand Scholarships including full academic scholarships",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NZ",
+  "name": "Manaaki New Zealand Scholarships",
+  "name_uz": "Manaaki Yangi Zelandiya stipendiyalari",
+  "provider": "New Zealand Ministry of Foreign Affairs and Trade / Education New Zealand",
+  "website": "https://www.nzscholarships.govt.nz/",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Osiyo davlatlari uchun: postgraduate sertifikat/diplom, magistratura, PhD (bakalavr faqat Timor-Leste).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nzscholarships.govt.nz/check-eligible-countries/",
+    "quote": "Undergraduate Degree (3-4 years) (Timor-Leste only) Postgraduate Certificate (6 months) Postgraduate Diploma (1 year) Master’s Degree (1-2 years) PhD (3.5 years)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NZ",
+  "name": "Manaaki New Zealand Scholarships",
+  "name_uz": "Manaaki Yangi Zelandiya stipendiyalari",
+  "provider": "New Zealand Ministry of Foreign Affairs and Trade / Education New Zealand",
+  "website": "https://www.nzscholarships.govt.nz/",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Yo'q. Arizalar faqat ro'yxatdagi davlatlar fuqarolaridan qabul qilinadi: Tinch okeani davlatlari va Osiyodan faqat Kambodja, Indoneziya, Laos, Malayziya, Nepal, Filippin, Tailand, Timor-Leste, Vyetnam. O'zbekiston ro'yxatda yo'q.",
+  "value": {
+   "value_text": "No — Uzbekistan is not on the eligible countries list.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": false
+  },
+  "sources": [
+   {
+    "url": "https://www.nzscholarships.govt.nz/check-eligible-countries/",
+    "quote": "Eligible Asian Countries Cambodia, Indonesia, Lao PDR, Malaysia, Nepal, Philippines, Thailand, Timor-Leste, Viet Nam",
+    "language": "en"
+   },
+   {
+    "url": "https://www.nzscholarships.govt.nz/check-eligible-countries/",
+    "quote": "We only accept applications from citizens from eligible countries",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NZ",
+  "name": "Manaaki New Zealand Scholarships",
+  "name_uz": "Manaaki Yangi Zelandiya stipendiyalari",
+  "provider": "New Zealand Ministry of Foreign Affairs and Trade / Education New Zealand",
+  "website": "https://www.nzscholarships.govt.nz/",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Onlayn ariza; ish tajribasi, vatanda 2 yil yashash va o'qishdan keyin kamida 2 yil vatanga qaytish sharti.",
+  "value": {
+   "value_text": "Online application; home-country residence and return conditions.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nzscholarships.govt.nz/check-eligibility-criteria/",
+    "quote": "We also only select scholars who have been living in their home country for two years prior to applying for a scholarship.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NZ",
+  "name": "UC International First Year Scholarship (Offshore)",
+  "name_uz": "Kenterberi universiteti xalqaro birinchi kurs stipendiyasi",
+  "provider": "University of Canterbury",
+  "website": "https://scholarshipsforms.canterbury.ac.nz/regulations/UC_International_First_Year_Scholarship_(Offshore).pdf",
+  "recurring": true,
+  "university": "University of Canterbury",
+  "attribute": "provider",
+  "value_uz": "Kenterberi universiteti (University of Canterbury).",
+  "value": {
+   "value_text": "University of Canterbury",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarshipsforms.canterbury.ac.nz/regulations/UC_International_First_Year_Scholarship_(Offshore).pdf",
+    "quote": "This scholarship recognises and supports top-achieving international students commencing an undergraduate degree programme at the University of Canterbury.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NZ",
+  "name": "UC International First Year Scholarship (Offshore)",
+  "name_uz": "Kenterberi universiteti xalqaro birinchi kurs stipendiyasi",
+  "provider": "University of Canterbury",
+  "website": "https://scholarshipsforms.canterbury.ac.nz/regulations/UC_International_First_Year_Scholarship_(Offshore).pdf",
+  "recurring": true,
+  "university": "University of Canterbury",
+  "attribute": "official_url",
+  "value_uz": "Nizom: https://scholarshipsforms.canterbury.ac.nz/regulations/UC_International_First_Year_Scholarship_(Offshore).pdf",
+  "value": {
+   "value_text": "https://scholarshipsforms.canterbury.ac.nz/regulations/UC_International_First_Year_Scholarship_(Offshore).pdf",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarshipsforms.canterbury.ac.nz/regulations/UC_International_First_Year_Scholarship_(Offshore).pdf",
+    "quote": "The UC International First Year Scholarship (Offshore) Regulations",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NZ",
+  "name": "UC International First Year Scholarship (Offshore)",
+  "name_uz": "Kenterberi universiteti xalqaro birinchi kurs stipendiyasi",
+  "provider": "University of Canterbury",
+  "website": "https://scholarshipsforms.canterbury.ac.nz/regulations/UC_International_First_Year_Scholarship_(Offshore).pdf",
+  "recurring": true,
+  "university": "University of Canterbury",
+  "attribute": "coverage",
+  "value_uz": "Qisman: o'qish to'lovi hisobiga 15 000 NZD (bir yil).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarshipsforms.canterbury.ac.nz/regulations/UC_International_First_Year_Scholarship_(Offshore).pdf",
+    "quote": "The scholarship is paid to the recipient’s University tuition fees account",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NZ",
+  "name": "UC International First Year Scholarship (Offshore)",
+  "name_uz": "Kenterberi universiteti xalqaro birinchi kurs stipendiyasi",
+  "provider": "University of Canterbury",
+  "website": "https://scholarshipsforms.canterbury.ac.nz/regulations/UC_International_First_Year_Scholarship_(Offshore).pdf",
+  "recurring": true,
+  "university": "University of Canterbury",
+  "attribute": "amount",
+  "value_uz": "15 000 NZD, bir yillik; har yili 7 ta.",
+  "value": {
+   "value_text": null,
+   "number_min": 15000,
+   "number_max": 15000,
+   "unit": "NZD (one year)",
+   "currency": "NZD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarshipsforms.canterbury.ac.nz/regulations/UC_International_First_Year_Scholarship_(Offshore).pdf",
+    "quote": "Value $15,000 Tenure One year Number available annually Seven",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NZ",
+  "name": "UC International First Year Scholarship (Offshore)",
+  "name_uz": "Kenterberi universiteti xalqaro birinchi kurs stipendiyasi",
+  "provider": "University of Canterbury",
+  "website": "https://scholarshipsforms.canterbury.ac.nz/regulations/UC_International_First_Year_Scholarship_(Offshore).pdf",
+  "recurring": true,
+  "university": "University of Canterbury",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavrning birinchi kursi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarshipsforms.canterbury.ac.nz/regulations/UC_International_First_Year_Scholarship_(Offshore).pdf",
+    "quote": "Full-time enrolment in a first year of a programme for an undergraduate degree.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NZ",
+  "name": "UC International First Year Scholarship (Offshore)",
+  "name_uz": "Kenterberi universiteti xalqaro birinchi kurs stipendiyasi",
+  "provider": "University of Canterbury",
+  "website": "https://scholarshipsforms.canterbury.ac.nz/regulations/UC_International_First_Year_Scholarship_(Offshore).pdf",
+  "recurring": true,
+  "university": "University of Canterbury",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha bakalavr yo'nalishlari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarshipsforms.canterbury.ac.nz/regulations/UC_International_First_Year_Scholarship_(Offshore).pdf",
+    "quote": "commencing an undergraduate degree programme at the University of Canterbury",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NZ",
+  "name": "UC International First Year Scholarship (Offshore)",
+  "name_uz": "Kenterberi universiteti xalqaro birinchi kurs stipendiyasi",
+  "provider": "University of Canterbury",
+  "website": "https://scholarshipsforms.canterbury.ac.nz/regulations/UC_International_First_Year_Scholarship_(Offshore).pdf",
+  "recurring": true,
+  "university": "University of Canterbury",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — to'liq to'lov qiluvchi xalqaro talabalar (NZ/Avstraliya fuqarolari va rezidentlaridan tashqari) chet eldagi maktab bitiruvchilari ariza bera oladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://scholarshipsforms.canterbury.ac.nz/regulations/UC_International_First_Year_Scholarship_(Offshore).pdf",
+    "quote": "Recipients must be full-fee-paying international students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NZ",
+  "name": "UC International First Year Scholarship (Offshore)",
+  "name_uz": "Kenterberi universiteti xalqaro birinchi kurs stipendiyasi",
+  "provider": "University of Canterbury",
+  "website": "https://scholarshipsforms.canterbury.ac.nz/regulations/UC_International_First_Year_Scholarship_(Offshore).pdf",
+  "recurring": true,
+  "university": "University of Canterbury",
+  "attribute": "deadline",
+  "value_uz": "Yiliga ikki marta: 15-aprel va 31-oktabr; keyingisi 2027-yil 15-aprel.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarshipsforms.canterbury.ac.nz/regulations/UC_International_First_Year_Scholarship_(Offshore).pdf",
+    "quote": "Closing date • 15 April • 31 October",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NZ",
+  "name": "UC International First Year Scholarship (Offshore)",
+  "name_uz": "Kenterberi universiteti xalqaro birinchi kurs stipendiyasi",
+  "provider": "University of Canterbury",
+  "website": "https://scholarshipsforms.canterbury.ac.nz/regulations/UC_International_First_Year_Scholarship_(Offshore).pdf",
+  "recurring": true,
+  "university": "University of Canterbury",
+  "attribute": "required_documents",
+  "value_uz": "Onlayn stipendiya arizasi, UC ga qabul arizasi (muddatgacha), maktab natijalari, yetakchilik/faollik dalillari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "online scholarship application",
+    "UC admission application",
+    "school results",
+    "leadership/activities evidence"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarshipsforms.canterbury.ac.nz/regulations/UC_International_First_Year_Scholarship_(Offshore).pdf",
+    "quote": "must have applied for admission to the University.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NZ",
+  "name": "UC International First Year Scholarship (Offshore)",
+  "name_uz": "Kenterberi universiteti xalqaro birinchi kurs stipendiyasi",
+  "provider": "University of Canterbury",
+  "website": "https://scholarshipsforms.canterbury.ac.nz/regulations/UC_International_First_Year_Scholarship_(Offshore).pdf",
+  "recurring": true,
+  "university": "University of Canterbury",
+  "attribute": "selection_process",
+  "value_uz": "Komissiya: akademik natija, xarakter va yetakchilik, moliyaviy holat, universitet strategiyasi bo'yicha (shu tartibda).",
+  "value": {
+   "value_text": "Committee review: achievement, character/leadership, financial circumstances, strategy.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarshipsforms.canterbury.ac.nz/regulations/UC_International_First_Year_Scholarship_(Offshore).pdf",
+    "quote": "quality of achievement in a programme of study as defined in clause 2.3",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NZ",
+  "name": "University of Auckland International Student Excellence Scholarship",
+  "name_uz": "Oklend universiteti xalqaro talabalar a'lochilik stipendiyasi",
+  "provider": "University of Auckland",
+  "website": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-international-student-excellence-scholarship-844-all.html",
+  "recurring": true,
+  "university": "University of Auckland",
+  "attribute": "provider",
+  "value_uz": "Oklend universiteti.",
+  "value": {
+   "value_text": "University of Auckland",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/2025/08/07/university-of-auckland-international-student-excellence-scholarship/",
+    "quote": "The University of Auckland, New Zealand’s largest university, gives the International Student Excellence Scholarship to high-achieving new international students who are starting a Master’s degree.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NZ",
+  "name": "University of Auckland International Student Excellence Scholarship",
+  "name_uz": "Oklend universiteti xalqaro talabalar a'lochilik stipendiyasi",
+  "provider": "University of Auckland",
+  "website": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-international-student-excellence-scholarship-844-all.html",
+  "recurring": true,
+  "university": "University of Auckland",
+  "attribute": "coverage",
+  "value_uz": "Qisman: magistraturaning birinchi yili o'qish to'lovidan 25% chegirma.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/2025/08/07/university-of-auckland-international-student-excellence-scholarship/",
+    "quote": "25% of the tuition fee for the first year of the Master’s degree.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NZ",
+  "name": "University of Auckland International Student Excellence Scholarship",
+  "name_uz": "Oklend universiteti xalqaro talabalar a'lochilik stipendiyasi",
+  "provider": "University of Auckland",
+  "website": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-international-student-excellence-scholarship-844-all.html",
+  "recurring": true,
+  "university": "University of Auckland",
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/2025/08/07/university-of-auckland-international-student-excellence-scholarship/",
+    "quote": "Eligible Master’s programmes at the University of Auckland, across its faculties",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NZ",
+  "name": "University of Auckland International Student Excellence Scholarship",
+  "name_uz": "Oklend universiteti xalqaro talabalar a'lochilik stipendiyasi",
+  "provider": "University of Auckland",
+  "website": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-international-student-excellence-scholarship-844-all.html",
+  "recurring": true,
+  "university": "University of Auckland",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — barcha yangi xalqaro talabalar (GPE ≥ 7.0, magistratura taklifi bilan).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/2025/08/07/university-of-auckland-international-student-excellence-scholarship/",
+    "quote": "New international students with a grade point equivalent (GPE) of at least 7.0",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NZ",
+  "name": "University of Auckland International Student Excellence Scholarship",
+  "name_uz": "Oklend universiteti xalqaro talabalar a'lochilik stipendiyasi",
+  "provider": "University of Auckland",
+  "website": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-international-student-excellence-scholarship-844-all.html",
+  "recurring": true,
+  "university": "University of Auckland",
+  "attribute": "min_gpa",
+  "value_uz": "Auckland GPE shkalasida (9 ballik) kamida 7.0 (~A-/B+ daraja).",
+  "value": {
+   "value_text": "GPE 7.0 on Auckland 9-point scale",
+   "number_min": 7.0,
+   "number_max": null,
+   "unit": "GPE/9",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/2025/08/07/university-of-auckland-international-student-excellence-scholarship/",
+    "quote": "have a GPE of at least 7.0",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NZ",
+  "name": "University of Auckland International Student Excellence Scholarship",
+  "name_uz": "Oklend universiteti xalqaro talabalar a'lochilik stipendiyasi",
+  "provider": "University of Auckland",
+  "website": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-international-student-excellence-scholarship-844-all.html",
+  "recurring": true,
+  "university": "University of Auckland",
+  "attribute": "deadline",
+  "value_uz": "Yiliga ikki marta, taklif asosida. 2027 1-semestr: 20-oktabrgacha taklif olganlar 21-oktabrda taklif qilindi, forma 2026-yil 4-noyabrgacha. Keyingi raund — 2027 2-semestr (iyul).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-04",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/2025/08/07/university-of-auckland-international-student-excellence-scholarship/",
+    "quote": "students with a Master’s offer by 20 October 2026 were invited on 21 October 2026 and had to submit the form by 4 November 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "NZ",
+  "name": "University of Auckland International Student Excellence Scholarship",
+  "name_uz": "Oklend universiteti xalqaro talabalar a'lochilik stipendiyasi",
+  "provider": "University of Auckland",
+  "website": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-international-student-excellence-scholarship-844-all.html",
+  "recurring": true,
+  "university": "University of Auckland",
+  "attribute": "selection_process",
+  "value_uz": "Alohida ariza yo'q: universitet mos talabalarni qisqa qo'shimcha forma to'ldirishga taklif qiladi.",
+  "value": {
+   "value_text": "By invitation; short supplementary form.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/2025/08/07/university-of-auckland-international-student-excellence-scholarship/",
+    "quote": "You do not apply on your own: the university invites eligible students to complete a short supplementary form.",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,337 @@
+[
+ {
+  "iso2": "BN",
+  "name": "Brunei Darussalam Government Scholarship (BDGS)",
+  "name_uz": "Bruney Dorussalom hukumati stipendiyasi (BDGS)",
+  "provider": "Ministry of Foreign Affairs of Brunei Darussalam",
+  "website": "https://www.mfa.gov.bn/Pages/scholarship.aspx",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Bruney Dorussalom Tashqi ishlar vazirligi (MFA).",
+  "value": {
+   "value_text": "Ministry of Foreign Affairs, Brunei Darussalam",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.urdu.uz/uz/site/views?id=602",
+    "quote": "The Ministry of Foreign Affairs is pleased to invite applications for the Government of Brunei Darussalam Scholarship to Foreign Students Tenable in Brunei Darussalam",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Brunei Darussalam Government Scholarship (BDGS)",
+  "name_uz": "Bruney Dorussalom hukumati stipendiyasi (BDGS)",
+  "provider": "Ministry of Foreign Affairs of Brunei Darussalam",
+  "website": "https://www.mfa.gov.bn/Pages/scholarship.aspx",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://www.mfa.gov.bn/Pages/scholarship.aspx",
+  "value": {
+   "value_text": "https://www.mfa.gov.bn/Pages/scholarship.aspx",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mfa.gov.bn/Pages/scholarship.aspx",
+    "quote": "THE GOVERNMENT OF BRUNEI DARUSSALAM SCHOLARSHIP FOR FOREIGN STUDENTS TENABLE IN BRUNEI DARUSSALAM (BDGS) ACADEMIC SESSION 2026/2027",
+    "language": "en"
+   },
+   {
+    "url": "https://fmks.gov.ba/en/the-government-of-brunei-darussalam-awards-scholarships-for-foreign-students-for-the-academic-year-2026-2027/",
+    "quote": "may apply for this scholarship program through the following website: https://www.mfa.gov.bn/Pages/scholarship.aspx",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Brunei Darussalam Government Scholarship (BDGS)",
+  "name_uz": "Bruney Dorussalom hukumati stipendiyasi (BDGS)",
+  "provider": "Ministry of Foreign Affairs of Brunei Darussalam",
+  "website": "https://www.mfa.gov.bn/Pages/scholarship.aspx",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovidan ozod (qabul, imtihon, ro'yxat, orientatsiya to'lovlari ham), universitet yotoqxonasi, borish-qaytish aviachiptasi, sug'urta va oylik nafaqalar.",
+  "value": {
+   "value_text": "Tuition exemption, accommodation, return airfare, insurance, monthly allowances",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholarshipscentral.com/blog/brunei-darussalam-government-scholarship",
+    "quote": "the latest confirmed BDGS award included tuition-fee exemptions, university accommodation, return airfare, insurance and monthly financial allowances.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Brunei Darussalam Government Scholarship (BDGS)",
+  "name_uz": "Bruney Dorussalom hukumati stipendiyasi (BDGS)",
+  "provider": "Ministry of Foreign Affairs of Brunei Darussalam",
+  "website": "https://www.mfa.gov.bn/Pages/scholarship.aspx",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oyiga 500 BND shaxsiy nafaqa + 150 BND ovqat nafaqasi (jami 650 BND ≈ 500 USD), yiliga 600 BND kitob nafaqasi.",
+  "value": {
+   "value_text": "BND 500 personal + BND 150 meals per month; BND 600/year books.",
+   "number_min": 650,
+   "number_max": 650,
+   "unit": "BND/month",
+   "currency": "BND",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholarshipscentral.com/blog/brunei-darussalam-government-scholarship",
+    "quote": "Students could receive BND 650 per month in combined personal and meal allowances , plus an annual book allowance of BND 600.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Brunei Darussalam Government Scholarship (BDGS)",
+  "name_uz": "Bruney Dorussalom hukumati stipendiyasi (BDGS)",
+  "provider": "Ministry of Foreign Affairs of Brunei Darussalam",
+  "website": "https://www.mfa.gov.bn/Pages/scholarship.aspx",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Diplom (Politeknik), bakalavr va magistratura; PhD kirmaydi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.urdu.uz/uz/site/views?id=602",
+    "quote": "The Scholarship provides applicants with the opportunity to pursue studies at the Diploma, Undergraduate Degree and Postgraduate Master's Degree level",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Brunei Darussalam Government Scholarship (BDGS)",
+  "name_uz": "Bruney Dorussalom hukumati stipendiyasi (BDGS)",
+  "provider": "Ministry of Foreign Affairs of Brunei Darussalam",
+  "website": "https://www.mfa.gov.bn/Pages/scholarship.aspx",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar 5 muassasada: UBD (fanlar, biznes, gumanitar), UTB (muhandislik, IT), UNISSA (islomshunoslik, shariat, arab tili, islomiy moliya), KUPU SB (diniy ta'lim), Politeknik Brunei (diplom).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.urdu.uz/uz/site/views?id=602",
+    "quote": "Universiti Brunei Darussalam (UBD), Universiti Islam Sultan Sharif Ali (UNISSA), Universiti Teknologi Brunei (UTB), Kolej Universiti Perguruan Ugama Seri Begawan (KUPU SB) and Politeknik Brunei (PB)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Brunei Darussalam Government Scholarship (BDGS)",
+  "name_uz": "Bruney Dorussalom hukumati stipendiyasi (BDGS)",
+  "provider": "Ministry of Foreign Affairs of Brunei Darussalam",
+  "website": "https://www.mfa.gov.bn/Pages/scholarship.aspx",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — e'lon xorijiy talabalar uchun; Urganch davlat universiteti (O'zbekiston) ham 2025/26 chaqiruvini o'z saytida e'lon qilgan. Ariza to'g'ridan-to'g'ri MFA onlayn tizimi orqali.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.urdu.uz/uz/site/views?id=602",
+    "quote": "Ulashish: E’lonlar",
+    "language": "en"
+   },
+   {
+    "url": "https://www.urdu.uz/uz/site/views?id=602",
+    "quote": "https://www.mfa.gov.bn/Pages/online-bdgs.as",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Brunei Darussalam Government Scholarship (BDGS)",
+  "name_uz": "Bruney Dorussalom hukumati stipendiyasi (BDGS)",
+  "provider": "Ministry of Foreign Affairs of Brunei Darussalam",
+  "website": "https://www.mfa.gov.bn/Pages/scholarship.aspx",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "min_ielts",
+  "value_uz": "IELTS 6.0 yoki TOEFL 550, yoki GCE O Level English Credit 6, yoki IGCSE ESL C.",
+  "value": {
+   "value_text": "IELTS 6.0 / TOEFL 550",
+   "number_min": 6.0,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholarshipscentral.com/blog/brunei-darussalam-government-scholarship",
+    "quote": "IELTS 6.0 TOEFL Minimum 550 GCE O Level English Credit 6 IGCSE English as a Second Language Grade C",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Brunei Darussalam Government Scholarship (BDGS)",
+  "name_uz": "Bruney Dorussalom hukumati stipendiyasi (BDGS)",
+  "provider": "Ministry of Foreign Affairs of Brunei Darussalam",
+  "website": "https://www.mfa.gov.bn/Pages/scholarship.aspx",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2026/27 uchun muddat 15-fevral 2026 (Bruney vaqti 23:59). Har yili dekabr–fevralda; 2027/28 chaqiruvi hali e'lon qilinmagan (kutilgan muddat ~2027-yil fevral o'rtasi). Yosh: bakalavr ≤25, magistratura ≤35.",
+  "value": {
+   "value_text": "Annual; 2026/27 deadline 15 Feb 2026.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-02-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://fmks.gov.ba/en/the-government-of-brunei-darussalam-awards-scholarships-for-foreign-students-for-the-academic-year-2026-2027/",
+    "quote": "The application deadline is February 15, 2026, at 23:59 Brunei time.",
+    "language": "en"
+   },
+   {
+    "url": "https://cu.edu.ge/en/international-relations/cu-ir-call/cu-ir-call-open/government-of-brunei-darussalam-scholarship-to-foreign-students",
+    "quote": "The deadline to submit the applications - February 15, 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Brunei Darussalam Government Scholarship (BDGS)",
+  "name_uz": "Bruney Dorussalom hukumati stipendiyasi (BDGS)",
+  "provider": "Ministry of Foreign Affairs of Brunei Darussalam",
+  "website": "https://www.mfa.gov.bn/Pages/scholarship.aspx",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "Pasport, tug'ilganlik guvohnomasi, attestat/diplom va transkriptlar (ingliz tiliga notarial tarjima), C1 va C2 tavsiyanoma shakllari, ingliz tili sertifikati, dasturga oid hujjatlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Passport",
+    "Birth certificate",
+    "Academic certificates and transcripts",
+    "Certified translations",
+    "C1/C2 referee forms",
+    "English test certificate"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholarshipscentral.com/blog/brunei-darussalam-government-scholarship",
+    "quote": "The MFA application instructions refer to C1 and C2 referee recommendation forms .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Brunei Darussalam Government Scholarship (BDGS)",
+  "name_uz": "Bruney Dorussalom hukumati stipendiyasi (BDGS)",
+  "provider": "Ministry of Foreign Affairs of Brunei Darussalam",
+  "website": "https://www.mfa.gov.bn/Pages/scholarship.aspx",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "MFA onlayn ariza; muassasa akademik talablarini ham bajarish kerak; ayrim dasturlarda suhbat yoki yozma til imtihoni; tanlanmaganlar email orqali xabardor qilinadi.",
+  "value": {
+   "value_text": "Online MFA application; institution may require interview/written test; results by email.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholarshipscentral.com/blog/brunei-darussalam-government-scholarship",
+    "quote": "The official Ministry of Foreign Affairs information states that unsuccessful candidates are notified by email.",
+    "language": "en"
+   }
+  ]
+ }
+]

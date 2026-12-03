@@ -1,0 +1,2349 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Malaysia International Scholarship (MIS)",
+  "name_uz": "Malayziya xalqaro stipendiyasi (MIS)",
+  "provider": "Ministry of Higher Education Malaysia",
+  "website": "https://biasiswa.mohe.gov.my/INTER/index.php",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Malayziya Oliy ta'lim vazirligi (MOHE), Stipendiyalar bo'limi.",
+  "value": {
+   "value_text": "Ministry of Higher Education Malaysia (MOHE), Scholarship Division",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://biasiswa.mohe.gov.my/INTER/doc/MIS/Guidelines%20MIS%202026.pdf",
+    "quote": "For further enquiries regarding MIS, please contact: SCHOLARSHIP DIVISION Ministry of Higher Education",
+    "language": "en"
+   },
+   {
+    "url": "https://studymalaysia.com/scholarships/malaysia-international-scholarship-mis-2026",
+    "quote": "Sponsored by Ministry of Higher Education",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Malaysia International Scholarship (MIS)",
+  "name_uz": "Malayziya xalqaro stipendiyasi (MIS)",
+  "provider": "Ministry of Higher Education Malaysia",
+  "website": "https://biasiswa.mohe.gov.my/INTER/index.php",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Rasmiy ariza tizimi: https://biasiswa.mohe.gov.my/INTER/index.php",
+  "value": {
+   "value_text": "https://biasiswa.mohe.gov.my/INTER/index.php",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://biasiswa.mohe.gov.my/INTER/doc/MIS/Guidelines%20MIS%202026.pdf",
+    "quote": "Application for MIS can be accessed on our online application system via the link https://biasiswa.mohe.gov.my/INTER/index.php",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Malaysia International Scholarship (MIS)",
+  "name_uz": "Malayziya xalqaro stipendiyasi (MIS)",
+  "provider": "Ministry of Higher Education Malaysia",
+  "website": "https://biasiswa.mohe.gov.my/INTER/index.php",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq grant: o'qish to'lovi to'liq (universitetga to'g'ridan-to'g'ri to'lanadi) + oyiga 1 500 RM yashash nafaqasi.",
+  "value": {
+   "value_text": "Full tuition paid to the university plus RM1,500 monthly living allowance.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://biasiswa.mohe.gov.my/INTER/doc/MIS/Guidelines%20MIS%202026.pdf",
+    "quote": "Tuition fees for the entire sponsorship period will be paid directly to the university",
+    "language": "en"
+   },
+   {
+    "url": "https://studymalaysia.com/scholarships/malaysia-international-scholarship-mis-2026",
+    "quote": "Monthly living allowance of RM 1,500.00 per month will be paid to the scholars every four (4) months",
+    "language": "en"
+   },
+   {
+    "url": "https://scholarshipunion.com/malaysia-international-scholarship-2026/",
+    "quote": "Full tuition fees paid directly to the university Monthly living allowance of RM 1,500",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Malaysia International Scholarship (MIS)",
+  "name_uz": "Malayziya xalqaro stipendiyasi (MIS)",
+  "provider": "Ministry of Higher Education Malaysia",
+  "website": "https://biasiswa.mohe.gov.my/INTER/index.php",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oyiga 1 500 RM yashash nafaqasi (har 4 oyda to'lanadi) + o'qish to'lovi to'liq qoplanadi.",
+  "value": {
+   "value_text": "RM1,500 per month living allowance plus full tuition.",
+   "number_min": 1500,
+   "number_max": 1500,
+   "unit": "MYR/month",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://biasiswa.mohe.gov.my/INTER/doc/MIS/Guidelines%20MIS%202026.pdf",
+    "quote": "Monthly living allowance of RM 1,500.00 per month will be paid to the scholars every four (4) months",
+    "language": "en"
+   },
+   {
+    "url": "https://studymalaysia.com/scholarships/malaysia-international-scholarship-mis-2026",
+    "quote": "Monthly living allowance of RM 1,500.00 per month will be paid to the scholars every four (4) months upon the submission of scholars’ progress report to MOHE.",
+    "language": "en"
+   },
+   {
+    "url": "https://scholarshipunion.com/malaysia-international-scholarship-2026/",
+    "quote": "Monthly living allowance of RM 1,500",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Malaysia International Scholarship (MIS)",
+  "name_uz": "Malayziya xalqaro stipendiyasi (MIS)",
+  "provider": "Ministry of Higher Education Malaysia",
+  "website": "https://biasiswa.mohe.gov.my/INTER/index.php",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat magistratura va PhD (to'liq kunduzgi).",
+  "value": {
+   "value_text": "Master's and PhD, full-time only.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://biasiswa.mohe.gov.my/INTER/doc/MIS/Guidelines%20MIS%202026.pdf",
+    "quote": "intend to pursue full-time postgraduate studies (Master’s/PhD) in Malaysia",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Malaysia International Scholarship (MIS)",
+  "name_uz": "Malayziya xalqaro stipendiyasi (MIS)",
+  "provider": "Ministry of Higher Education Malaysia",
+  "website": "https://biasiswa.mohe.gov.my/INTER/index.php",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha akkreditatsiyalangan yo'nalishlar; ustuvor: ta'lim, gumanitar, ijtimoiy fanlar, biznes/huquq, tabiiy fanlar, AKT, muhandislik, qishloq xo'jaligi, sog'liqni saqlash (tibbiyot, hamshiralik, farmatsiyadan tashqari).",
+  "value": {
+   "value_text": "Any accredited course; priority to education, humanities, social sciences, business/law, natural sciences, ICT, engineering, agriculture, health (excluding medicine, nursing, pharmacy).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://biasiswa.mohe.gov.my/INTER/doc/MIS/Guidelines%20MIS%202026.pdf",
+    "quote": "Applicants are welcome to apply for any accredited courses with priorities given to courses under the following areas of study",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Malaysia International Scholarship (MIS)",
+  "name_uz": "Malayziya xalqaro stipendiyasi (MIS)",
+  "provider": "Ministry of Higher Education Malaysia",
+  "website": "https://biasiswa.mohe.gov.my/INTER/index.php",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — O'zbekiston MIS 2026 qabul qiluvchi davlatlar ro'yxatida bor.",
+  "value": {
+   "value_text": "Uzbekistan is on the MIS 2026 recipient countries list.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://biasiswa.mohe.gov.my/INTER/doc/MIS/Guidelines%20MIS%202026.pdf",
+    "quote": "• Kosovo • Uzbekistan",
+    "language": "en"
+   },
+   {
+    "url": "https://studymalaysia.com/scholarships/malaysia-international-scholarship-mis-2026",
+    "quote": "Kazakhstan United Arab Emirates Kosovo Uzbekistan Kuwait Yemen Kyrgyzstan",
+    "language": "en"
+   },
+   {
+    "url": "https://scholarshipunion.com/malaysia-international-scholarship-2026/",
+    "quote": "Turkmenistan United Arab Emirates Uzbekistan Yemen",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Malaysia International Scholarship (MIS)",
+  "name_uz": "Malayziya xalqaro stipendiyasi (MIS)",
+  "provider": "Ministry of Higher Education Malaysia",
+  "website": "https://biasiswa.mohe.gov.my/INTER/index.php",
+  "recurring": true,
+  "attribute": "min_gpa",
+  "value_uz": "Bakalavr (magistraturaga) yoki magistratura (PhD ga) bo'yicha CGPA kamida 3.00/4.00 (Second Class Upper). 5 ballik shkalada taxminan 3.75 ga teng.",
+  "value": {
+   "value_text": "CGPA 3.00/4.00 (Second Class Upper) ≈ 3.75 on a 5-point scale.",
+   "number_min": 3.75,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://biasiswa.mohe.gov.my/INTER/doc/MIS/Guidelines%20MIS%202026.pdf",
+    "quote": "obtained a CGPA of 3.00 / 2nd Class Upper (Honours) or higher at the bachelor’s degree level",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Malaysia International Scholarship (MIS)",
+  "name_uz": "Malayziya xalqaro stipendiyasi (MIS)",
+  "provider": "Ministry of Higher Education Malaysia",
+  "website": "https://biasiswa.mohe.gov.my/INTER/index.php",
+  "recurring": true,
+  "attribute": "min_ielts",
+  "value_uz": "IELTS kamida 6.0 yoki TOEFL PBT 550 (yoki ingliz tilida o'qilgan oldingi daraja haqida universitet xati).",
+  "value": {
+   "value_text": "IELTS 6.0 or TOEFL PBT 550, or English-medium previous degree.",
+   "number_min": 6.0,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://biasiswa.mohe.gov.my/INTER/doc/MIS/Guidelines%20MIS%202026.pdf",
+    "quote": "IELTS band 6.0 or higher",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Malaysia International Scholarship (MIS)",
+  "name_uz": "Malayziya xalqaro stipendiyasi (MIS)",
+  "provider": "Ministry of Higher Education Malaysia",
+  "website": "https://biasiswa.mohe.gov.my/INTER/index.php",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "MIS 2026/2027 qabuli 2026-yil 4-mart – 3-aprel bo'lib o'tdi. Har yili mart–aprel oylarida ochiladi; keyingi tur 2027-yil bahorida kutiladi.",
+  "value": {
+   "value_text": "MIS 2026: 4 March – 3 April 2026; recurs yearly around March–April.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-04-03",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://indtech.usm.my/index.php/info-gateway/in-the-news/1323-the-application-for-the-malaysia-international-scholarship-mis-2026-2027-is-now-open",
+    "quote": "Application Opens: 4 March 2026 📅 Application Deadline: 3 April 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://studymalaysia.com/scholarships/malaysia-international-scholarship-mis-2026",
+    "quote": "Ministry of Higher Education Deadline 3 April 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://scholarshipunion.com/malaysia-international-scholarship-2026/",
+    "quote": "Deadline 3 April 2026 Funded by Ministry of Higher Education",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Malaysia International Scholarship (MIS)",
+  "name_uz": "Malayziya xalqaro stipendiyasi (MIS)",
+  "provider": "Ministry of Higher Education Malaysia",
+  "website": "https://biasiswa.mohe.gov.my/INTER/index.php",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "Pasport nusxasi (kamida 6 oy amal qiladigan), tasdiqlangan transkriptlar, IELTS/TOEFL natijasi, 2 ta tavsiya xati, Malayziya universitetidan qabul xati (bo'lsa), CV, tadqiqot taklifi (research magistratura va PhD uchun, kamida 1 000 so'z).",
+  "value": {
+   "value_text": "Passport copy, certified transcripts, IELTS/TOEFL, two recommendation letters, admission letter (if any), CV, research proposal (research Master's/PhD).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "passport",
+    "transcripts",
+    "IELTS/TOEFL",
+    "2 recommendation letters",
+    "admission letter (if available)",
+    "CV",
+    "research proposal"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://biasiswa.mohe.gov.my/INTER/doc/MIS/Guidelines%20MIS%202026.pdf",
+    "quote": "A certified copy of the passport as evidence of nationality (with a minimum validity of 6 months)",
+    "language": "en"
+   },
+   {
+    "url": "https://biasiswa.mohe.gov.my/INTER/doc/MIS/Guidelines%20MIS%202026.pdf",
+    "quote": "Letter of Recommendation from two (2) referees",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Malaysia International Scholarship (MIS)",
+  "name_uz": "Malayziya xalqaro stipendiyasi (MIS)",
+  "provider": "Ministry of Higher Education Malaysia",
+  "website": "https://biasiswa.mohe.gov.my/INTER/index.php",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Tanlov mezonlari: a'lo akademik va jamoat faolligi yutuqlari, tadqiqot taklifining sifati (Malayziyaga oid mavzular afzal), ingliz tilida yaxshi muloqot. Yosh chegarasi: magistratura 40, PhD 45 yosh.",
+  "value": {
+   "value_text": "Selection on academic and co-curricular achievement, research proposal quality, English skills; age limit 40 (Master's) / 45 (PhD).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://biasiswa.mohe.gov.my/INTER/doc/MIS/Guidelines%20MIS%202026.pdf",
+    "quote": "Outstanding academic and co-curricular achievement.",
+    "language": "en"
+   },
+   {
+    "url": "https://biasiswa.mohe.gov.my/INTER/doc/MIS/Guidelines%20MIS%202026.pdf",
+    "quote": "Is not more than 40 years old at the time of application for Master’s degree.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "MTCP Scholarship (Malaysian Technical Cooperation Programme)",
+  "name_uz": "MTCP stipendiyasi (Malayziya texnik hamkorlik dasturi)",
+  "provider": "Ministry of Foreign Affairs Malaysia",
+  "website": "https://mtcp.kln.gov.my/scholarship",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Malayziya Tashqi ishlar vazirligi (MTCP kotibiyati).",
+  "value": {
+   "value_text": "Ministry of Foreign Affairs Malaysia (MTCP Secretariat)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://mtcp.kln.gov.my/scholarship",
+    "quote": "MINISTRY OF FOREIGN AFFAIRS MTCP Scholarship 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "MTCP Scholarship (Malaysian Technical Cooperation Programme)",
+  "name_uz": "MTCP stipendiyasi (Malayziya texnik hamkorlik dasturi)",
+  "provider": "Ministry of Foreign Affairs Malaysia",
+  "website": "https://mtcp.kln.gov.my/scholarship",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://mtcp.kln.gov.my/scholarship",
+  "value": {
+   "value_text": "https://mtcp.kln.gov.my/scholarship",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://mtcp.kln.gov.my/storage/scholarship/admin/1777383818_APPLICATION%20GUIDELINES%20FOR%20MTCP%20SCHOLARSHIP%202026.pdf",
+    "quote": "Interested applicants may apply for the MTCP Scholarship through the MTCP website at https://mtcp.kln.gov.my/scholarship.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "MTCP Scholarship (Malaysian Technical Cooperation Programme)",
+  "name_uz": "MTCP stipendiyasi (Malayziya texnik hamkorlik dasturi)",
+  "provider": "Ministry of Foreign Affairs Malaysia",
+  "website": "https://mtcp.kln.gov.my/scholarship",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq grant: o'qish to'lovi, oylik nafaqa va borish-qaytish aviachiptasi (ekonom).",
+  "value": {
+   "value_text": "Tuition fees, monthly allowance and return economy flight.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://mtcp.kln.gov.my/storage/scholarship/admin/1777383818_APPLICATION%20GUIDELINES%20FOR%20MTCP%20SCHOLARSHIP%202026.pdf",
+    "quote": "Tuition fees for the whole sponsorship period will be paid directly to the university upon issuance of invoice by the university",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.utm.my/scholarship-and-financial-aid/",
+    "quote": "This Scholarship covers tuition fees and other allowances. Return economy-class airline ticket.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "MTCP Scholarship (Malaysian Technical Cooperation Programme)",
+  "name_uz": "MTCP stipendiyasi (Malayziya texnik hamkorlik dasturi)",
+  "provider": "Ministry of Foreign Affairs Malaysia",
+  "website": "https://mtcp.kln.gov.my/scholarship",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat magistratura (to'liq kunduzgi; kurs ishi 24 oy, aralash/tadqiqot 36 oy).",
+  "value": {
+   "value_text": "Full-time Master's only (24–36 months).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://mtcp.kln.gov.my/storage/scholarship/admin/1777383818_APPLICATION%20GUIDELINES%20FOR%20MTCP%20SCHOLARSHIP%202026.pdf",
+    "quote": "This scholarship is open for full-time Master’s Degree only for the September/ October intake for the academic year of 2026/2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "MTCP Scholarship (Malaysian Technical Cooperation Programme)",
+  "name_uz": "MTCP stipendiyasi (Malayziya texnik hamkorlik dasturi)",
+  "provider": "Ministry of Foreign Affairs Malaysia",
+  "website": "https://mtcp.kln.gov.my/scholarship",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Ustuvor: AKT, iqtisod va savdo, STEM, oziq-ovqat xavfsizligi va agrotexnologiya, islomiy moliya, huquq, davlat boshqaruvi, barqaror rivojlanish/ekologiya. Tibbiyot, hamshiralik, klinik farmatsiya kirmaydi.",
+  "value": {
+   "value_text": "Priority: ICT, economy & trade, STEM, food security/agritech, Islamic finance, law, public administration, environmental science; not medicine/nursing/clinical pharmacy.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "it",
+    "business",
+    "engineering",
+    "natural_sciences",
+    "agriculture",
+    "law",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://mtcp.kln.gov.my/storage/scholarship/admin/1777383818_APPLICATION%20GUIDELINES%20FOR%20MTCP%20SCHOLARSHIP%202026.pdf",
+    "quote": "Information and Communication Technology;",
+    "language": "en"
+   },
+   {
+    "url": "https://mtcp.kln.gov.my/storage/scholarship/admin/1777383818_APPLICATION%20GUIDELINES%20FOR%20MTCP%20SCHOLARSHIP%202026.pdf",
+    "quote": "Not applicable for Nursing, Medicine & Clinical Pharmacy courses",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "MTCP Scholarship (Malaysian Technical Cooperation Programme)",
+  "name_uz": "MTCP stipendiyasi (Malayziya texnik hamkorlik dasturi)",
+  "provider": "Ministry of Foreign Affairs Malaysia",
+  "website": "https://mtcp.kln.gov.my/scholarship",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — O'zbekiston MTCP stipendiyasiga ariza berishi mumkin bo'lgan davlatlar ro'yxatida (142-raqam).",
+  "value": {
+   "value_text": "Uzbekistan is on the MTCP eligible countries list.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://mtcp.kln.gov.my/storage/scholarship/admin/1737024376_LIST%20OF%20COUNTRIES%20ELIGIBLE%20TO%20APPLY%20FOR%20THE%20MTCP%20SCHOLARSHIP.pdf",
+    "quote": "142. Uzbekistan",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "MTCP Scholarship (Malaysian Technical Cooperation Programme)",
+  "name_uz": "MTCP stipendiyasi (Malayziya texnik hamkorlik dasturi)",
+  "provider": "Ministry of Foreign Affairs Malaysia",
+  "website": "https://mtcp.kln.gov.my/scholarship",
+  "recurring": true,
+  "attribute": "min_gpa",
+  "value_uz": "Bakalavr bo'yicha kamida CGPA 3.0/4.0 (Second Class Upper) yoki ekvivalent; 5 ballik shkalada ~3.75.",
+  "value": {
+   "value_text": "CGPA 3.0/4.0 ≈ 3.75/5.",
+   "number_min": 3.75,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://mtcp.kln.gov.my/storage/scholarship/admin/1777383818_APPLICATION%20GUIDELINES%20FOR%20MTCP%20SCHOLARSHIP%202026.pdf",
+    "quote": "Obtain a minimum of Second Class Upper (Honours) or a minimum CGPA of 3.0 or equivalent at the Undergraduate level",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "MTCP Scholarship (Malaysian Technical Cooperation Programme)",
+  "name_uz": "MTCP stipendiyasi (Malayziya texnik hamkorlik dasturi)",
+  "provider": "Ministry of Foreign Affairs Malaysia",
+  "website": "https://mtcp.kln.gov.my/scholarship",
+  "recurring": true,
+  "attribute": "min_ielts",
+  "value_uz": "IELTS kamida 6.0 yoki TOEFL iBT 60 (yoki ingliz tilida o'qilgan daraja).",
+  "value": {
+   "value_text": "IELTS 6.0 or TOEFL iBT 60.",
+   "number_min": 6.0,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://mtcp.kln.gov.my/storage/scholarship/admin/1777383818_APPLICATION%20GUIDELINES%20FOR%20MTCP%20SCHOLARSHIP%202026.pdf",
+    "quote": "IELTS (minimum total score 6) or TOEFL internet-based test (minimum total score of 60)",
+    "language": "en"
+   },
+   {
+    "url": "https://mtcp.kln.gov.my/scholarship",
+    "quote": "IELTS overall score of 6.0 and above",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "MTCP Scholarship (Malaysian Technical Cooperation Programme)",
+  "name_uz": "MTCP stipendiyasi (Malayziya texnik hamkorlik dasturi)",
+  "provider": "Ministry of Foreign Affairs Malaysia",
+  "website": "https://mtcp.kln.gov.my/scholarship",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "MTCP 2026 arizalari 2026-yil 4-may – 12-iyun qabul qilindi. Har yili may–iyun oylarida ochiladi (sentyabr/oktyabr oqimi uchun).",
+  "value": {
+   "value_text": "2026 call: 4 May – 12 June 2026; yearly around May–June.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-06-12",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://mtcp.kln.gov.my/storage/scholarship/admin/1777383818_APPLICATION%20GUIDELINES%20FOR%20MTCP%20SCHOLARSHIP%202026.pdf",
+    "quote": "The application for the Scholarship is open from 4 May 2026 until 12 June 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "MTCP Scholarship (Malaysian Technical Cooperation Programme)",
+  "name_uz": "MTCP stipendiyasi (Malayziya texnik hamkorlik dasturi)",
+  "provider": "Ministry of Foreign Affairs Malaysia",
+  "website": "https://mtcp.kln.gov.my/scholarship",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "Pasport (kamida 12 oy amal qiladigan), transkriptlar va baholash tizimi hujjati, IELTS/TOEFL, CV, tibbiy ma'lumotnoma (MTCP shakli), 2 ta tavsiya xati, Malayziya universitetidan to'liq taklif xati.",
+  "value": {
+   "value_text": "Passport, transcripts, English test, CV, medical report, 2 recommendation letters, full offer letter.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "passport",
+    "transcripts",
+    "IELTS/TOEFL",
+    "CV",
+    "medical report",
+    "2 recommendation letters",
+    "university offer letter"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://mtcp.kln.gov.my/storage/scholarship/admin/1777383818_APPLICATION%20GUIDELINES%20FOR%20MTCP%20SCHOLARSHIP%202026.pdf",
+    "quote": "Copy of Passport Information Page as evidence of nationality (minimum of 12 months validity).",
+    "language": "en"
+   },
+   {
+    "url": "https://mtcp.kln.gov.my/storage/scholarship/admin/1777383818_APPLICATION%20GUIDELINES%20FOR%20MTCP%20SCHOLARSHIP%202026.pdf",
+    "quote": "Medical Report (can be downloaded from the MTCP scholarship website).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "MTCP Scholarship (Malaysian Technical Cooperation Programme)",
+  "name_uz": "MTCP stipendiyasi (Malayziya texnik hamkorlik dasturi)",
+  "provider": "Ministry of Foreign Affairs Malaysia",
+  "website": "https://mtcp.kln.gov.my/scholarship",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Onlayn ariza → saralash → onlayn suhbat (faqat saralanganlar, iyul boshigacha xabar) → natija. Mezonlar: yuqori akademik va jamoat yutuqlari, ingliz tili, dasturga tayyorgarlik. Yosh chegarasi 45.",
+  "value": {
+   "value_text": "Online application, shortlisting, online interview; age ≤45.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://mtcp.kln.gov.my/storage/scholarship/admin/1777383818_APPLICATION%20GUIDELINES%20FOR%20MTCP%20SCHOLARSHIP%202026.pdf",
+    "quote": "High-level academic and extra-curricular achievement;",
+    "language": "en"
+   },
+   {
+    "url": "https://mtcp.kln.gov.my/storage/scholarship/admin/1777383818_APPLICATION%20GUIDELINES%20FOR%20MTCP%20SCHOLARSHIP%202026.pdf",
+    "quote": "Not more than 45 years old at the time of application;",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "UTM ASCEND Bright Talent Scholarship",
+  "name_uz": "UTM ASCEND Bright Talent stipendiyasi (PhD)",
+  "provider": "Universiti Teknologi Malaysia",
+  "website": "https://admission.utm.my/scholarship-and-financial-aid/",
+  "university": "Universiti Teknologi Malaysia",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Universiti Teknologi Malaysia (Aspirantura maktabi, SPS).",
+  "value": {
+   "value_text": "Universiti Teknologi Malaysia, School of Graduate Studies",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.utm.my/wp-content/uploads/sites/461/2026/05/INFORMASI-TENTANG-BIASISWA-UTM-ASCEND.pdf",
+    "quote": "DISEDIAKAN OLEH : SEKOLAH PENGAJIAN SISWAZAH (SPS)",
+    "language": "ms"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "UTM ASCEND Bright Talent Scholarship",
+  "name_uz": "UTM ASCEND Bright Talent stipendiyasi (PhD)",
+  "provider": "Universiti Teknologi Malaysia",
+  "website": "https://admission.utm.my/scholarship-and-financial-aid/",
+  "university": "Universiti Teknologi Malaysia",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://admission.utm.my/scholarship-and-financial-aid/",
+  "value": {
+   "value_text": "https://admission.utm.my/scholarship-and-financial-aid/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.utm.my/scholarship-and-financial-aid/",
+    "quote": "UTM ASCEND Bright Talent Scholarship – for high-achieving local & international candidates.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "UTM ASCEND Bright Talent Scholarship",
+  "name_uz": "UTM ASCEND Bright Talent stipendiyasi (PhD)",
+  "provider": "Universiti Teknologi Malaysia",
+  "website": "https://admission.utm.my/scholarship-and-financial-aid/",
+  "university": "Universiti Teknologi Malaysia",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovi (6 semestrgacha) + oyiga 3 000 RM nafaqa.",
+  "value": {
+   "value_text": "Tuition (up to 6 semesters) plus RM3,000 monthly allowance.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.utm.my/scholarship-and-financial-aid/",
+    "quote": "Tuition fees covered (up to 6 semesters) Monthly allowance of RM3,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "UTM ASCEND Bright Talent Scholarship",
+  "name_uz": "UTM ASCEND Bright Talent stipendiyasi (PhD)",
+  "provider": "Universiti Teknologi Malaysia",
+  "website": "https://admission.utm.my/scholarship-and-financial-aid/",
+  "university": "Universiti Teknologi Malaysia",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oyiga 3 000 RM (36 oy) + xalqaro talaba uchun 50 000 RM gacha o'qish to'lovi; jami bir talabaga ~158 000 RM.",
+  "value": {
+   "value_text": "RM3,000/month for 36 months plus RM50,000 tuition for international students.",
+   "number_min": 3000,
+   "number_max": 3000,
+   "unit": "MYR/month",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.utm.my/scholarship-and-financial-aid/",
+    "quote": "Monthly allowance of RM3,000",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.utm.my/wp-content/uploads/sites/461/2026/05/INFORMASI-TENTANG-BIASISWA-UTM-ASCEND.pdf",
+    "quote": "antarabangsa RM50,000.00 RM3,000.00 6 semester / 36 bulan RM158,000.00",
+    "language": "ms"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "UTM ASCEND Bright Talent Scholarship",
+  "name_uz": "UTM ASCEND Bright Talent stipendiyasi (PhD)",
+  "provider": "Universiti Teknologi Malaysia",
+  "website": "https://admission.utm.my/scholarship-and-financial-aid/",
+  "university": "Universiti Teknologi Malaysia",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat PhD.",
+  "value": {
+   "value_text": "PhD only.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.utm.my/scholarship-and-financial-aid/",
+    "quote": "designed for high-performing individuals who are ready to pursue a PhD journey with impact and purpose",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "UTM ASCEND Bright Talent Scholarship",
+  "name_uz": "UTM ASCEND Bright Talent stipendiyasi (PhD)",
+  "provider": "Universiti Teknologi Malaysia",
+  "website": "https://admission.utm.my/scholarship-and-financial-aid/",
+  "university": "Universiti Teknologi Malaysia",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "UTM ning strategik tadqiqot yo'nalishlari (asosan muhandislik, texnologiya, tabiiy fanlar; yangi paydo bo'layotgan yo'nalishlar ham).",
+  "value": {
+   "value_text": "UTM strategic research areas incl. emerging fields.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.utm.my/wp-content/uploads/sites/461/2026/05/INFORMASI-TENTANG-BIASISWA-UTM-ASCEND.pdf",
+    "quote": "Menjalankan penyelidikan dalam bidang tujahan strategik universiti",
+    "language": "ms"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "UTM ASCEND Bright Talent Scholarship",
+  "name_uz": "UTM ASCEND Bright Talent stipendiyasi (PhD)",
+  "provider": "Universiti Teknologi Malaysia",
+  "website": "https://admission.utm.my/scholarship-and-financial-aid/",
+  "university": "Universiti Teknologi Malaysia",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — mahalliy va xalqaro nomzodlar uchun ochiq (fuqarolik cheklovi yo'q).",
+  "value": {
+   "value_text": "Open to local and international candidates.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://admission.utm.my/scholarship-and-financial-aid/",
+    "quote": "for high-achieving local & international candidates",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "UTM ASCEND Bright Talent Scholarship",
+  "name_uz": "UTM ASCEND Bright Talent stipendiyasi (PhD)",
+  "provider": "Universiti Teknologi Malaysia",
+  "website": "https://admission.utm.my/scholarship-and-financial-aid/",
+  "university": "Universiti Teknologi Malaysia",
+  "recurring": true,
+  "attribute": "min_gpa",
+  "value_uz": "Bakalavr bo'yicha CGPA kamida 3.50/4.00 (5 ballik shkalada ~4.4). Yosh: ro'yxatdan o'tishda 35 yoshdan oshmasligi kerak.",
+  "value": {
+   "value_text": "Minimum bachelor CGPA 3.50/4.00 ≈ 4.4/5; age ≤35.",
+   "number_min": 4.4,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.utm.my/wp-content/uploads/sites/461/2026/05/INFORMASI-TENTANG-BIASISWA-UTM-ASCEND.pdf",
+    "quote": "Mempunyai CGPA minimum 3.50 pada peringkat pengajian Sarjana Muda",
+    "language": "ms"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "UTM ASCEND Bright Talent Scholarship",
+  "name_uz": "UTM ASCEND Bright Talent stipendiyasi (PhD)",
+  "provider": "Universiti Teknologi Malaysia",
+  "website": "https://admission.utm.my/scholarship-and-financial-aid/",
+  "university": "Universiti Teknologi Malaysia",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2026-yilgi tur: 8-aprel – 8-may 2026 (31-maygacha uzaytirildi). Har yili bahorda e'lon qilinadi.",
+  "value": {
+   "value_text": "2026 call 8 Apr – 31 May 2026 (extended).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-05-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.utm.my/scholarship-and-financial-aid/",
+    "quote": "Application Period: 8 April 2026 – 8 May 2026 (Extended until 31 May 2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "UTM International Doctoral Fellowship",
+  "name_uz": "UTM xalqaro doktorantura fellowshipi (IDF)",
+  "provider": "Universiti Teknologi Malaysia",
+  "website": "https://admission.utm.my/scholarship-and-financial-aid/",
+  "university": "Universiti Teknologi Malaysia",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Universiti Teknologi Malaysia.",
+  "value": {
+   "value_text": "Universiti Teknologi Malaysia",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.utm.my/scholarship-and-financial-aid/",
+    "quote": "This initiative aims to diversify financial aid channels and attract students to pursue postgraduate studies at UTM in the form of partial tuition waivers amounting to RM 2,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "UTM International Doctoral Fellowship",
+  "name_uz": "UTM xalqaro doktorantura fellowshipi (IDF)",
+  "provider": "Universiti Teknologi Malaysia",
+  "website": "https://admission.utm.my/scholarship-and-financial-aid/",
+  "university": "Universiti Teknologi Malaysia",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Qisman: o'qish to'lovidan 2 000 RM chegirma (har semestr ariza bilan).",
+  "value": {
+   "value_text": "Partial tuition waiver of RM2,000.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.utm.my/scholarship-and-financial-aid/",
+    "quote": "This fund provides partial tuition waivers of RM 2,000.00 for International Doctoral",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "UTM International Doctoral Fellowship",
+  "name_uz": "UTM xalqaro doktorantura fellowshipi (IDF)",
+  "provider": "Universiti Teknologi Malaysia",
+  "website": "https://admission.utm.my/scholarship-and-financial-aid/",
+  "university": "Universiti Teknologi Malaysia",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "2 000 RM o'qish to'lovi chegirmasi (semestr uchun).",
+  "value": {
+   "value_text": "RM2,000 partial tuition waiver per sponsored semester.",
+   "number_min": 2000,
+   "number_max": 2000,
+   "unit": "MYR",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.utm.my/scholarship-and-financial-aid/",
+    "quote": "partial tuition waivers of RM 2,000.00 for International Doctoral",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "UTM International Doctoral Fellowship",
+  "name_uz": "UTM xalqaro doktorantura fellowshipi (IDF)",
+  "provider": "Universiti Teknologi Malaysia",
+  "website": "https://admission.utm.my/scholarship-and-financial-aid/",
+  "university": "Universiti Teknologi Malaysia",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat PhD (1–6 semestr) xalqaro talabalar.",
+  "value": {
+   "value_text": "International PhD students in semesters 1–6.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.utm.my/scholarship-and-financial-aid/",
+    "quote": "PhD students – 1st to 6th Semester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "UTM International Doctoral Fellowship",
+  "name_uz": "UTM xalqaro doktorantura fellowshipi (IDF)",
+  "provider": "Universiti Teknologi Malaysia",
+  "website": "https://admission.utm.my/scholarship-and-financial-aid/",
+  "university": "Universiti Teknologi Malaysia",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — UTMdagi barcha xalqaro PhD talabalari uchun.",
+  "value": {
+   "value_text": "Open to any international PhD student at UTM.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://admission.utm.my/scholarship-and-financial-aid/",
+    "quote": "Must be an international student",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "UTM International Doctoral Fellowship",
+  "name_uz": "UTM xalqaro doktorantura fellowshipi (IDF)",
+  "provider": "Universiti Teknologi Malaysia",
+  "website": "https://admission.utm.my/scholarship-and-financial-aid/",
+  "university": "Universiti Teknologi Malaysia",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Har semestr ariza qabul qilinadi; oxirgi tur 2026-yil 22-sentyabr – 10-oktyabr (my.utm.my orqali).",
+  "value": {
+   "value_text": "Per semester; latest window 22 Sep – 10 Oct 2026.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-10-10",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.utm.my/scholarship-and-financial-aid/",
+    "quote": "Application date; 22 September 2026 – 10 October 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "APU International Students Scholarships & Merit Awards",
+  "name_uz": "APU xalqaro talabalar uchun stipendiya va imtiyozlar",
+  "provider": "Asia Pacific University of Technology & Innovation",
+  "website": "https://www.apu.edu.my/apu-international-students-scholarships-merit-awards",
+  "university": "Asia Pacific University of Technology & Innovation",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Asia Pacific University of Technology & Innovation (APU).",
+  "value": {
+   "value_text": "APU",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apu.edu.my/node/461",
+    "quote": "APU Scholarships & Merit Awards for international students are available to new international students on first come first serve basis.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "APU International Students Scholarships & Merit Awards",
+  "name_uz": "APU xalqaro talabalar uchun stipendiya va imtiyozlar",
+  "provider": "Asia Pacific University of Technology & Innovation",
+  "website": "https://www.apu.edu.my/apu-international-students-scholarships-merit-awards",
+  "university": "Asia Pacific University of Technology & Innovation",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://www.apu.edu.my/apu-international-students-scholarships-merit-awards",
+  "value": {
+   "value_text": "https://www.apu.edu.my/apu-international-students-scholarships-merit-awards",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apu.edu.my/node/461",
+    "quote": "APU International Students Scholarships & Merit Awards 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "APU International Students Scholarships & Merit Awards",
+  "name_uz": "APU xalqaro talabalar uchun stipendiya va imtiyozlar",
+  "provider": "Asia Pacific University of Technology & Innovation",
+  "website": "https://www.apu.edu.my/apu-international-students-scholarships-merit-awards",
+  "university": "Asia Pacific University of Technology & Innovation",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Qisman: o'qish to'lovidan 10–30% chegirma (A-Level, IGCSE, IB natijalariga qarab), har yili CGPA 2.50 bo'lsa uzaytiriladi.",
+  "value": {
+   "value_text": "10–30% tuition discount.",
+   "number_min": 10,
+   "number_max": 30,
+   "unit": "% tuition",
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apu.edu.my/node/461",
+    "quote": "A-Levels AAA 30% Discount A-Levels AAB 20% Discount",
+    "language": "en"
+   },
+   {
+    "url": "https://apu.edu.my/node/461",
+    "quote": "Merit Awards are awarded on a yearly basis and are renewable upon meeting minimum CGPA 2.50",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "APU International Students Scholarships & Merit Awards",
+  "name_uz": "APU xalqaro talabalar uchun stipendiya va imtiyozlar",
+  "provider": "Asia Pacific University of Technology & Innovation",
+  "website": "https://www.apu.edu.my/apu-international-students-scholarships-merit-awards",
+  "university": "Asia Pacific University of Technology & Innovation",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Yangi xalqaro talabalar (Foundation/bakalavr bosqichi).",
+  "value": {
+   "value_text": "New international school leavers (foundation/degree).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apu.edu.my/node/461",
+    "quote": "we are offering deserving & talented school leavers a wide range of fee Awards leading to rebates/discounts",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "APU International Students Scholarships & Merit Awards",
+  "name_uz": "APU xalqaro talabalar uchun stipendiya va imtiyozlar",
+  "provider": "Asia Pacific University of Technology & Innovation",
+  "website": "https://www.apu.edu.my/apu-international-students-scholarships-merit-awards",
+  "university": "Asia Pacific University of Technology & Innovation",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — barcha davlat fuqarolari uchun.",
+  "value": {
+   "value_text": "Applicable to all nationalities.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://apu.edu.my/node/461",
+    "quote": "This Scholarship & Merit awards is applicable to all countries / nationalities.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "APU International Students Scholarships & Merit Awards",
+  "name_uz": "APU xalqaro talabalar uchun stipendiya va imtiyozlar",
+  "provider": "Asia Pacific University of Technology & Innovation",
+  "website": "https://www.apu.edu.my/apu-international-students-scholarships-merit-awards",
+  "university": "Asia Pacific University of Technology & Innovation",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Joriy tur muddati: 2026-yil 30-noyabr; birinchi kelgan — birinchi oladi tamoyili, har yili yangilanadi.",
+  "value": {
+   "value_text": "Deadline 30 November 2026; first come first served.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apu.edu.my/node/461",
+    "quote": "The deadline for this International Scholarship & Merit Awards is 30 November 2026 .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "APU International Foundation Scholarship (Kazakhstan/Uzbekistan/Kyrgyzstan)",
+  "name_uz": "APU Foundation stipendiyasi (Qozog'iston/O'zbekiston/Qirg'iziston)",
+  "provider": "Asia Pacific University of Technology & Innovation",
+  "website": "https://unienrol.com/study-malaysia/asia-pacific-university-of-technology-and-innovation-apu/scholarship/apu-international-foundation-scholarship-kazakhstan-uzbekistan-kyrgyzstan",
+  "university": "Asia Pacific University of Technology & Innovation",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Asia Pacific University of Technology & Innovation (APU).",
+  "value": {
+   "value_text": "APU",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unienrol.com/study-malaysia/asia-pacific-university-of-technology-and-innovation-apu/scholarship/apu-international-foundation-scholarship-kazakhstan-uzbekistan-kyrgyzstan",
+    "quote": "This scholarship is awarded to students from Kazakhstan, Uzbekistan, and Kyrgyzstan who enroll in a Foundation programme at APU University.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "APU International Foundation Scholarship (Kazakhstan/Uzbekistan/Kyrgyzstan)",
+  "name_uz": "APU Foundation stipendiyasi (Qozog'iston/O'zbekiston/Qirg'iziston)",
+  "provider": "Asia Pacific University of Technology & Innovation",
+  "website": "https://unienrol.com/study-malaysia/asia-pacific-university-of-technology-and-innovation-apu/scholarship/apu-international-foundation-scholarship-kazakhstan-uzbekistan-kyrgyzstan",
+  "university": "Asia Pacific University of Technology & Innovation",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Qisman: Foundation dasturi o'qish to'lovidan 20% chegirma (avtomatik tasdiqlanadi).",
+  "value": {
+   "value_text": "20% tuition fee waiver for Foundation.",
+   "number_min": 20,
+   "number_max": 20,
+   "unit": "% tuition",
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unienrol.com/study-malaysia/asia-pacific-university-of-technology-and-innovation-apu/scholarship/apu-international-foundation-scholarship-kazakhstan-uzbekistan-kyrgyzstan",
+    "quote": "Fee Waiver of 20% This scholarship provides tuition fee waiver for students from central Asian",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "APU International Foundation Scholarship (Kazakhstan/Uzbekistan/Kyrgyzstan)",
+  "name_uz": "APU Foundation stipendiyasi (Qozog'iston/O'zbekiston/Qirg'iziston)",
+  "provider": "Asia Pacific University of Technology & Innovation",
+  "website": "https://unienrol.com/study-malaysia/asia-pacific-university-of-technology-and-innovation-apu/scholarship/apu-international-foundation-scholarship-kazakhstan-uzbekistan-kyrgyzstan",
+  "university": "Asia Pacific University of Technology & Innovation",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat Foundation (universitetga tayyorlov) bosqichi — keyin bakalavrga o'tiladi.",
+  "value": {
+   "value_text": "Foundation entry only.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unienrol.com/study-malaysia/asia-pacific-university-of-technology-and-innovation-apu/scholarship/apu-international-foundation-scholarship-kazakhstan-uzbekistan-kyrgyzstan",
+    "quote": "Applicable for foundation entry only",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "APU International Foundation Scholarship (Kazakhstan/Uzbekistan/Kyrgyzstan)",
+  "name_uz": "APU Foundation stipendiyasi (Qozog'iston/O'zbekiston/Qirg'iziston)",
+  "provider": "Asia Pacific University of Technology & Innovation",
+  "website": "https://unienrol.com/study-malaysia/asia-pacific-university-of-technology-and-innovation-apu/scholarship/apu-international-foundation-scholarship-kazakhstan-uzbekistan-kyrgyzstan",
+  "university": "Asia Pacific University of Technology & Innovation",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — maxsus O'zbekiston, Qozog'iston va Qirg'iziston fuqarolari uchun.",
+  "value": {
+   "value_text": "Specifically for citizens of Kazakhstan, Uzbekistan, Kyrgyzstan.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://unienrol.com/study-malaysia/asia-pacific-university-of-technology-and-innovation-apu/scholarship/apu-international-foundation-scholarship-kazakhstan-uzbekistan-kyrgyzstan",
+    "quote": "Applicants must be a citizen of one of the following countries: Kazakhstan, Uzbekistan, or Kyrgyzstan.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Sunway International Bursaries",
+  "name_uz": "Sunway xalqaro bursariyalari",
+  "provider": "Sunway Education Group",
+  "website": "https://scholarship.sunway.edu.my/scholarship/sunway-international-bursaries",
+  "university": "Sunway University",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Sunway Education Group (Sunway University / Sunway College).",
+  "value": {
+   "value_text": "Sunway Education Group",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarship.sunway.edu.my/scholarship/sunway-international-bursaries",
+    "quote": "Sunway International Bursaries Terms & Conditions Application Process How to Apply",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Sunway International Bursaries",
+  "name_uz": "Sunway xalqaro bursariyalari",
+  "provider": "Sunway Education Group",
+  "website": "https://scholarship.sunway.edu.my/scholarship/sunway-international-bursaries",
+  "university": "Sunway University",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Qisman: o'qish to'lovidan bir martalik chegirma — bakalavr uchun 6 000 RM yoki 11 000 RM, diplom 3 000 RM, pre-university 5 000 RM.",
+  "value": {
+   "value_text": "Fixed tuition reduction: degree RM6,000 or RM11,000; diploma RM3,000; pre-university RM5,000.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarship.sunway.edu.my/scholarship/sunway-international-bursaries",
+    "quote": "BACHELOR DEGREE(SUNWAY UNIVERSITY/LE CORDON BLEU ACCREDITED/LANCASTER VALIDATED) COUNTRY QUALIFICATION SCHOLARSHIP RM6,000 SCHOLARSHIP RM11,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Sunway International Bursaries",
+  "name_uz": "Sunway xalqaro bursariyalari",
+  "provider": "Sunway Education Group",
+  "website": "https://scholarship.sunway.edu.my/scholarship/sunway-international-bursaries",
+  "university": "Sunway University",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Bakalavr: O'zbekiston kollej/litsey diplomi o'rtacha 4.0 ball → 6 000 RM; o'rtacha 4.5 ball → 11 000 RM.",
+  "value": {
+   "value_text": "Degree: RM6,000 (avg 4.0) or RM11,000 (avg 4.5) for Uzbek qualifications.",
+   "number_min": 6000,
+   "number_max": 11000,
+   "unit": "MYR",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarship.sunway.edu.my/scholarship/sunway-international-bursaries",
+    "quote": "Uzbekistan Diploma of Professional College Diploma of Academic Lyceum Average 4.0 points Average of 4.5 points",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Sunway International Bursaries",
+  "name_uz": "Sunway xalqaro bursariyalari",
+  "provider": "Sunway Education Group",
+  "website": "https://scholarship.sunway.edu.my/scholarship/sunway-international-bursaries",
+  "university": "Sunway University",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Pre-university, diplom va bakalavr dasturlari.",
+  "value": {
+   "value_text": "Pre-university, diploma and degree programmes.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarship.sunway.edu.my/scholarship/sunway-international-bursaries",
+    "quote": "Participating Programme Sunway University Diploma Programmes Degree Programmes",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Sunway International Bursaries",
+  "name_uz": "Sunway xalqaro bursariyalari",
+  "provider": "Sunway Education Group",
+  "website": "https://scholarship.sunway.edu.my/scholarship/sunway-international-bursaries",
+  "university": "Sunway University",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — O'zbekiston attestat/diplomlari ro'yxatda alohida ko'rsatilgan.",
+  "value": {
+   "value_text": "Uzbek qualifications explicitly listed.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://scholarship.sunway.edu.my/scholarship/sunway-international-bursaries",
+    "quote": "Uzbekistan O’rta Ta’’lim To’g’risida Attestat (Certificate of General Secondary Education)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Sunway International Bursaries",
+  "name_uz": "Sunway xalqaro bursariyalari",
+  "provider": "Sunway Education Group",
+  "website": "https://scholarship.sunway.edu.my/scholarship/sunway-international-bursaries",
+  "university": "Sunway University",
+  "recurring": true,
+  "attribute": "min_gpa",
+  "value_uz": "Bakalavr bursariyasi uchun O'zbekiston kollej/litsey diplomida o'rtacha kamida 4.0 (5 ballik) ball.",
+  "value": {
+   "value_text": "Average 4.0 on the 5-point Uzbek scale.",
+   "number_min": 4.0,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarship.sunway.edu.my/scholarship/sunway-international-bursaries",
+    "quote": "Uzbekistan Diploma of Professional College Diploma of Academic Lyceum Average 4.0 points",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Taylor's Research Excellence Scholarships",
+  "name_uz": "Taylor's tadqiqot a'lochilari stipendiyasi (PhD/magistratura)",
+  "provider": "Taylor's University",
+  "website": "https://university.taylors.edu.my/en/research-and-enterprise/research-degrees/taylors-research-excellence-scholarships.html",
+  "university": "Taylor's University",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Taylor's University.",
+  "value": {
+   "value_text": "Taylor's University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://university.taylors.edu.my/en/research-and-enterprise/research-degrees/taylors-research-excellence-scholarships.html",
+    "quote": "Scheme A Plus - PhD For Doctoral Programmes in Science, Medical Science, Pharmaceutical Science, Engineering & Computer Science Only.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Taylor's Research Excellence Scholarships",
+  "name_uz": "Taylor's tadqiqot a'lochilari stipendiyasi (PhD/magistratura)",
+  "provider": "Taylor's University",
+  "website": "https://university.taylors.edu.my/en/research-and-enterprise/research-degrees/taylors-research-excellence-scholarships.html",
+  "university": "Taylor's University",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://university.taylors.edu.my/en/research-and-enterprise/research-degrees/taylors-research-excellence-scholarships.html",
+  "value": {
+   "value_text": "https://university.taylors.edu.my/en/research-and-enterprise/research-degrees/taylors-research-excellence-scholarships.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://university.taylors.edu.my/en/research-and-enterprise/research-degrees/taylors-research-excellence-scholarships.html",
+    "quote": "Scheme A - PhD Assessment Interview Entitlement 100% tuition fee waiver for a maximum of 36 months",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Taylor's Research Excellence Scholarships",
+  "name_uz": "Taylor's tadqiqot a'lochilari stipendiyasi (PhD/magistratura)",
+  "provider": "Taylor's University",
+  "website": "https://university.taylors.edu.my/en/research-and-enterprise/research-degrees/taylors-research-excellence-scholarships.html",
+  "university": "Taylor's University",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq (A, A+, B sxemalar): o'qish to'lovi 100% + oylik stipendiya; C sxema — faqat o'qish to'lovi.",
+  "value": {
+   "value_text": "100% tuition waiver plus monthly stipend (Schemes A+, A, B); tuition only (Scheme C).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://university.taylors.edu.my/en/research-and-enterprise/research-degrees/taylors-research-excellence-scholarships.html",
+    "quote": "100% tuition fee waiver for a maximum of 36 months (Full-time study) Monthly stipend of RM2,300 for a maximum of 36 months",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Taylor's Research Excellence Scholarships",
+  "name_uz": "Taylor's tadqiqot a'lochilari stipendiyasi (PhD/magistratura)",
+  "provider": "Taylor's University",
+  "website": "https://university.taylors.edu.my/en/research-and-enterprise/research-degrees/taylors-research-excellence-scholarships.html",
+  "university": "Taylor's University",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "PhD: oyiga 3 200 RM (A+ sxema, fan/muhandislik/IT), 2 300 RM (A), 1 900 RM (B); magistratura (B) 1 500 RM/oy; konferensiya uchun 3 000 RM gacha.",
+  "value": {
+   "value_text": "PhD stipend RM1,900–3,200/month; Master RM1,500/month.",
+   "number_min": 1500,
+   "number_max": 3200,
+   "unit": "MYR/month",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://university.taylors.edu.my/en/research-and-enterprise/research-degrees/taylors-research-excellence-scholarships.html",
+    "quote": "Monthly stipend of RM3,200 for a maximum of 36 months",
+    "language": "en"
+   },
+   {
+    "url": "https://university.taylors.edu.my/en/research-and-enterprise/research-degrees/taylors-research-excellence-scholarships.html",
+    "quote": "Monthly stipend of RM1,500 for a maximum of 24 months",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Taylor's Research Excellence Scholarships",
+  "name_uz": "Taylor's tadqiqot a'lochilari stipendiyasi (PhD/magistratura)",
+  "provider": "Taylor's University",
+  "website": "https://university.taylors.edu.my/en/research-and-enterprise/research-degrees/taylors-research-excellence-scholarships.html",
+  "university": "Taylor's University",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "PhD va tadqiqot magistraturasi.",
+  "value": {
+   "value_text": "PhD and Master by Research.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://university.taylors.edu.my/en/research-and-enterprise/research-degrees/taylors-research-excellence-scholarships.html",
+    "quote": "Scheme B - PhD & Master by Research",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Taylor's Research Excellence Scholarships",
+  "name_uz": "Taylor's tadqiqot a'lochilari stipendiyasi (PhD/magistratura)",
+  "provider": "Taylor's University",
+  "website": "https://university.taylors.edu.my/en/research-and-enterprise/research-degrees/taylors-research-excellence-scholarships.html",
+  "university": "Taylor's University",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "A+ sxema faqat fan, tibbiyot, farmatsevtika, muhandislik va informatika; boshqa sxemalar barcha yo'nalishlar.",
+  "value": {
+   "value_text": "All fields; Scheme A+ limited to science, medical, pharmaceutical, engineering, computer science.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://university.taylors.edu.my/en/research-and-enterprise/research-degrees/taylors-research-excellence-scholarships.html",
+    "quote": "Applicable to Science, Medical Science, Pharmaceutical Science, Engineering & Computer Science programmes only.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Taylor's Research Excellence Scholarships",
+  "name_uz": "Taylor's tadqiqot a'lochilari stipendiyasi (PhD/magistratura)",
+  "provider": "Taylor's University",
+  "website": "https://university.taylors.edu.my/en/research-and-enterprise/research-degrees/taylors-research-excellence-scholarships.html",
+  "university": "Taylor's University",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — xalqaro talabalar ham qatnashadi (xalqaro talaba to'lovlari birinchi yil uchun bekor qilinadi).",
+  "value": {
+   "value_text": "Open to international students.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://university.taylors.edu.my/en/research-and-enterprise/research-degrees/taylors-research-excellence-scholarships.html",
+    "quote": "International Student Charge and International Student Annual Fee are waived for first year of PhD and Master's programmes.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Taylor's Research Excellence Scholarships",
+  "name_uz": "Taylor's tadqiqot a'lochilari stipendiyasi (PhD/magistratura)",
+  "provider": "Taylor's University",
+  "website": "https://university.taylors.edu.my/en/research-and-enterprise/research-degrees/taylors-research-excellence-scholarships.html",
+  "university": "Taylor's University",
+  "recurring": true,
+  "attribute": "min_gpa",
+  "value_uz": "A sxema: bakalavr CGPA kamida 3.33/4.00 (~4.2/5); A+: 3.50; magistratura (B): 3.00.",
+  "value": {
+   "value_text": "Bachelor CGPA 3.33/4 for Scheme A (~4.2/5).",
+   "number_min": 4.2,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://university.taylors.edu.my/en/research-and-enterprise/research-degrees/taylors-research-excellence-scholarships.html",
+    "quote": "Bachelor’s Degree: Minimum CGPA 3.33 AND;",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Taylor's Research Excellence Scholarships",
+  "name_uz": "Taylor's tadqiqot a'lochilari stipendiyasi (PhD/magistratura)",
+  "provider": "Taylor's University",
+  "website": "https://university.taylors.edu.my/en/research-and-enterprise/research-degrees/taylors-research-excellence-scholarships.html",
+  "university": "Taylor's University",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Yil davomida 5 ta oqim: 2027-yil fevral oqimi uchun muddat 3-yanvar 2027, aprel — 7-mart, iyun — 2-may, sentyabr — 1-avgust, noyabr — 26-sentyabr 2027.",
+  "value": {
+   "value_text": "Next deadline 03/01/2027 (Feb 2027 intake); five intakes per year.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-03",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://university.taylors.edu.my/en/research-and-enterprise/research-degrees/taylors-research-excellence-scholarships.html",
+    "quote": "February 2027 (Conventional, Online Learning) 03/01/2027 21/01/2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "Taylor's Research Excellence Scholarships",
+  "name_uz": "Taylor's tadqiqot a'lochilari stipendiyasi (PhD/magistratura)",
+  "provider": "Taylor's University",
+  "website": "https://university.taylors.edu.my/en/research-and-enterprise/research-degrees/taylors-research-excellence-scholarships.html",
+  "university": "Taylor's University",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Hujjatlar ko'rib chiqiladi, saralanganlar suhbatga chaqiriladi; stipendiya miqdori stipendiya boshqarmasi qaroriga ko'ra.",
+  "value": {
+   "value_text": "Shortlisting and interview.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://university.taylors.edu.my/en/research-and-enterprise/research-degrees/taylors-research-excellence-scholarships.html",
+    "quote": "Interview is applicable for shortlisted candidates only",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "UPM International Graduate Student Scholarship (IGSS)",
+  "name_uz": "UPM xalqaro aspirantlar stipendiyasi (IGSS)",
+  "provider": "Universiti Putra Malaysia",
+  "website": "https://sgs.upm.edu.my/financial_assistance_scholarships/scholarship_financial_assistance_upm/international_graduate_student_scholarship_igss-1402",
+  "university": "Universiti Putra Malaysia",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Universiti Putra Malaysia, Graduate Studies maktabi (SGS).",
+  "value": {
+   "value_text": "UPM School of Graduate Studies",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sgs.upm.edu.my/financial_assistance_scholarships/scholarship_financial_assistance_upm/international_graduate_student_scholarship_igss-1402",
+    "quote": "School of Graduate Studies (SGS), Universiti Putra Malaysia (UPM) is pleased to announce that the International Graduate Student Scholarship (IGSS) is now open",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "UPM International Graduate Student Scholarship (IGSS)",
+  "name_uz": "UPM xalqaro aspirantlar stipendiyasi (IGSS)",
+  "provider": "Universiti Putra Malaysia",
+  "website": "https://sgs.upm.edu.my/financial_assistance_scholarships/scholarship_financial_assistance_upm/international_graduate_student_scholarship_igss-1402",
+  "university": "Universiti Putra Malaysia",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Qisman: o'qish to'lovidan 30–50% chegirma, 3 yilgacha (6 semestr).",
+  "value": {
+   "value_text": "30–50% tuition fee waiver up to 3 years.",
+   "number_min": 30,
+   "number_max": 50,
+   "unit": "% tuition",
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sgs.upm.edu.my/financial_assistance_scholarships/scholarship_financial_assistance_upm/international_graduate_student_scholarship_igss-1402",
+    "quote": "Recipients will be granted a 30-50% tuition fee waiver.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "UPM International Graduate Student Scholarship (IGSS)",
+  "name_uz": "UPM xalqaro aspirantlar stipendiyasi (IGSS)",
+  "provider": "Universiti Putra Malaysia",
+  "website": "https://sgs.upm.edu.my/financial_assistance_scholarships/scholarship_financial_assistance_upm/international_graduate_student_scholarship_igss-1402",
+  "university": "Universiti Putra Malaysia",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat PhD (magistr darajasi talab qilinadi).",
+  "value": {
+   "value_text": "PhD only.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sgs.upm.edu.my/financial_assistance_scholarships/scholarship_financial_assistance_upm/international_graduate_student_scholarship_igss-1402",
+    "quote": "This scheme provides a financial incentive for PhD students with excellent academic records",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "UPM International Graduate Student Scholarship (IGSS)",
+  "name_uz": "UPM xalqaro aspirantlar stipendiyasi (IGSS)",
+  "provider": "Universiti Putra Malaysia",
+  "website": "https://sgs.upm.edu.my/financial_assistance_scholarships/scholarship_financial_assistance_upm/international_graduate_student_scholarship_igss-1402",
+  "university": "Universiti Putra Malaysia",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — Markaziy Osiyo davlatlari fuqarolari uchun mo'ljallangan.",
+  "value": {
+   "value_text": "For PhD students from Southeast Asia, South Asia, Central Asia, the Middle East and Africa.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://sgs.upm.edu.my/financial_assistance_scholarships/scholarship_financial_assistance_upm/international_graduate_student_scholarship_igss-1402",
+    "quote": "from countries within Southeast Asia, South Asia, Central Asia, the Middle East, and Africa",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "UPM International Graduate Student Scholarship (IGSS)",
+  "name_uz": "UPM xalqaro aspirantlar stipendiyasi (IGSS)",
+  "provider": "Universiti Putra Malaysia",
+  "website": "https://sgs.upm.edu.my/financial_assistance_scholarships/scholarship_financial_assistance_upm/international_graduate_student_scholarship_igss-1402",
+  "university": "Universiti Putra Malaysia",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2026/2027 1-semestr uchun ariza 2026-yil 1–31-avgust. Har semestr e'lon qilinadi.",
+  "value": {
+   "value_text": "Applications 01–31 August 2026 for Semester 1 2026/2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-08-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sgs.upm.edu.my/financial_assistance_scholarships/scholarship_financial_assistance_upm/international_graduate_student_scholarship_igss-1402",
+    "quote": "now open for application for the First Semester 2026/2027 starting from 01 - 31 August 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "UPM International Graduate Student Scholarship (IGSS)",
+  "name_uz": "UPM xalqaro aspirantlar stipendiyasi (IGSS)",
+  "provider": "Universiti Putra Malaysia",
+  "website": "https://sgs.upm.edu.my/financial_assistance_scholarships/scholarship_financial_assistance_upm/international_graduate_student_scholarship_igss-1402",
+  "university": "Universiti Putra Malaysia",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "Magistr diplomi, kamida bitta ilmiy maqola yoki kuchli tavsiyanomalar, ilmiy rahbar xati, elchixonadan boshqa stipendiya olmaslik haqida xat; onlayn ariza SGS portalida.",
+  "value": {
+   "value_text": "Master's degree, publication or strong recommendations, supervisor support letter, embassy letter on no other funding.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master's degree",
+    "publication or recommendations",
+    "supervisor letter",
+    "embassy letter"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sgs.upm.edu.my/financial_assistance_scholarships/scholarship_financial_assistance_upm/international_graduate_student_scholarship_igss-1402",
+    "quote": "The applicant must have a support letter from an advisor/supervisor;",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "USMCARE Scholarship",
+  "name_uz": "USMCARE stipendiyasi (USM PhD)",
+  "provider": "Universiti Sains Malaysia",
+  "website": "https://admission.usm.my/index.php/postgraduate/financial-assistance",
+  "university": "Universiti Sains Malaysia",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Universiti Sains Malaysia, aspirantura instituti.",
+  "value": {
+   "value_text": "Universiti Sains Malaysia",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.usm.my/index.php/postgraduate/financial-assistance",
+    "quote": "USMCARE SCHOLARSHIP Application is closed. GENERAL INFORMATION",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "USMCARE Scholarship",
+  "name_uz": "USMCARE stipendiyasi (USM PhD)",
+  "provider": "Universiti Sains Malaysia",
+  "website": "https://admission.usm.my/index.php/postgraduate/financial-assistance",
+  "university": "Universiti Sains Malaysia",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Faqat o'qish to'lovi (nafaqa yo'q), 36 oygacha, har semestr uzaytiriladi.",
+  "value": {
+   "value_text": "Tuition fee only, no allowance; up to 36 months.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.usm.my/index.php/postgraduate/financial-assistance",
+    "quote": "Only tuition fee will be covered – No Allowance Provided.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "USMCARE Scholarship",
+  "name_uz": "USMCARE stipendiyasi (USM PhD)",
+  "provider": "Universiti Sains Malaysia",
+  "website": "https://admission.usm.my/index.php/postgraduate/financial-assistance",
+  "university": "Universiti Sains Malaysia",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat to'liq kunduzgi tadqiqot PhD.",
+  "value": {
+   "value_text": "Full-time research-mode PhD only.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.usm.my/index.php/postgraduate/financial-assistance",
+    "quote": "Only open to registered FULL-TIME RESEARCH MODE PhD postgraduate students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "USMCARE Scholarship",
+  "name_uz": "USMCARE stipendiyasi (USM PhD)",
+  "provider": "Universiti Sains Malaysia",
+  "website": "https://admission.usm.my/index.php/postgraduate/financial-assistance",
+  "university": "Universiti Sains Malaysia",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — past va o'rtadan past daromadli davlatlar fuqarolari uchun ochiq (O'zbekiston Jahon banki tasnifida o'rtadan past daromadli).",
+  "value": {
+   "value_text": "Open to international students from low or lower-middle income countries (Uzbekistan is lower-middle income).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://admission.usm.my/index.php/postgraduate/financial-assistance",
+    "quote": "Open to Malaysian Students and International Students from LOW OR LOWER-MIDDLE INCOME COUNTRIES.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "USMCARE Scholarship",
+  "name_uz": "USMCARE stipendiyasi (USM PhD)",
+  "provider": "Universiti Sains Malaysia",
+  "website": "https://admission.usm.my/index.php/postgraduate/financial-assistance",
+  "university": "Universiti Sains Malaysia",
+  "recurring": true,
+  "attribute": "min_gpa",
+  "value_uz": "Bakalavr CGPA 3.00/4.00 dan yuqori (~3.75/5) yoki kurs magistraturasi CGPA 3.50; WoS/Scopus jurnalida kamida bitta maqola.",
+  "value": {
+   "value_text": "Bachelor CGPA >3.00/4 (~3.75/5); at least one WoS/Scopus paper.",
+   "number_min": 3.75,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.usm.my/index.php/postgraduate/financial-assistance",
+    "quote": "Bachelor’s Degree with CGPA>3.00/4.00 or an equivalent qualification recognized by the Malaysian Government.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "MY",
+  "name": "USMCARE Scholarship",
+  "name_uz": "USMCARE stipendiyasi (USM PhD)",
+  "provider": "Universiti Sains Malaysia",
+  "website": "https://admission.usm.my/index.php/postgraduate/financial-assistance",
+  "university": "Universiti Sains Malaysia",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2025/2026 o'quv yili uchun qabul yopilgan (oktyabr 2025 va mart 2026 da ro'yxatdan o'tganlar uchun edi); keyingi tur e'lon qilinishi kutilmoqda.",
+  "value": {
+   "value_text": "Closed; previous round for students registered Oct 2025 / Mar 2026.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-03-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.usm.my/index.php/postgraduate/financial-assistance",
+    "quote": "Eligible for students who have registered in Semester I 2025/2026 (October 2025) and Semester ll 2025/2026 (March 2026) .",
+    "language": "en"
+   }
+  ]
+ }
+]

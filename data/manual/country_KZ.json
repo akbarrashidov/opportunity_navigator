@@ -1,0 +1,548 @@
+[
+ {
+  "entity": "country",
+  "iso2": "KZ",
+  "attribute": "safety",
+  "value_uz": "Qozog'iston umuman xavfsiz va jinoyatchilik darajasi past deb hisoblanadi; lekin Almati, Astana va g'arbiy shaharlarda chet elliklarga nisbatan zo'ravon o'g'irlik holatlari qayd etilgan, terror xavfini istisno qilib bo'lmaydi; ruxsatsiz mitinglarda qatnashish hibsga olinishga olib kelishi mumkin.",
+  "value": {
+   "value_text": "Generally safe, low crime; occasional violent thefts in Almaty/Astana/west; terrorism cannot be ruled out; unauthorised protests risky.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/kazakhstan/safety-and-security",
+    "quote": "There have been violent thefts in expatriate communities in Atyrau and Aktau in western Kazakhstan and in Astana and Almaty.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/kazakhstan/safety-and-security",
+    "quote": "Terrorist attacks in Kazakhstan cannot be ruled out.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinkz.kz/",
+    "quote": "Kazakhstan is known for its low crime rate and friendly atmosphere, making it a safe destination for students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KZ",
+  "attribute": "student_work_hours",
+  "value_uz": "Talaba vizasi/talabalik TRP bilan umumiy ishlash huquqi yo'q: talaba vizasi bilan ishga joylashish ma'muriy javobgarlikka sabab bo'ladi. Istisno: kunduzgi ta'lim talabalari o'qishdan bo'sh vaqtda Qozog'iston ta'lim muassasalarida (universitet ichida) ruxsatnomasiz ishlashi mumkin. Haftalik soat chegarasi qonunda belgilanmagan.",
+  "value": {
+   "value_text": "No general work right; only full-time students working at Kazakh educational institutions outside study hours are exempt from the work-permit requirement.",
+   "number_min": 0,
+   "number_max": null,
+   "unit": "h/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kstu.kz/wp-content/uploads/2025/04/The-obligation-of-foreign-students-temporarily-residing-in-the-territory-of-the-Republic-of-Kazakhstan.pdf",
+    "quote": "A foreign student is administratively responsible for: — stay in the Republic of Kazakhstan without registration; — non-departure from the Republic of Kazakhstan or evasion of departure after the expiration of the visa or registration; — employment with a study visa.",
+    "language": "en"
+   },
+   {
+    "url": "https://uppersetup.com/en/article/kazakhstans-permit-to-attract-foreign-labour-in-2026-the",
+    "quote": "Full-time students working “at educational institutions of the Republic of Kazakhstan outside study hours”",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KZ",
+  "attribute": "part_time_wage",
+  "value_uz": "2026-yil 1-yanvardan eng kam oylik ish haqi 85 000 tenge (o'zgarmagan); haftasiga 40 soatlik ishda bu ~490 tenge/soat. Yashash minimumi 50 851 tenge.",
+  "value": {
+   "value_text": "Minimum monthly wage KZT 85,000 from 1 Jan 2026 (~KZT 490/hour full-time).",
+   "number_min": 85000,
+   "number_max": 85000,
+   "unit": "KZT/month",
+   "currency": "KZT",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kazakhstan.moore-global.com/key-calculatory-indicators-for-2026/",
+    "quote": "Minimum monthly salary – 85,000 tenge (unchanged)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KZ",
+  "attribute": "post_study_work_visa",
+  "value_uz": "Qozog'istonda o'qishdan keyingi alohida ish vizasi yo'q. Bitiruvchi ishlashi uchun ish beruvchi mahalliy ijroiya organidan chet el ishchi kuchini jalb qilish ruxsatnomasini (kvota doirasida) olishi kerak; 2026-yilda ruxsat yig'imi 137–513 MRP (592 525–2 218 725 tenge). O'zbekiston fuqarolari vizasiz kirsa-da, 30 kundan ortiq qolish uchun TRP kerak.",
+  "value": {
+   "value_text": "No post-study work visa; employment requires employer-obtained foreign labour permit within quota (fee 137–513 MCI in 2026).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uppersetup.com/en/article/kazakhstans-permit-to-attract-foreign-labour-in-2026-the",
+    "quote": "the permit to attract foreign labour is issued by the local executive body to the employer, not to the foreign worker, and without it an employment contract with a foreign national cannot be concluded.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KZ",
+  "attribute": "residence_path",
+  "value_uz": "Talabalikdan doimiy yashashga to'g'ridan-to'g'ri yo'l yo'q: o'qish tugagach ish beruvchi ruxsatnomasi bilan ishlash (TRP), keyin umumiy tartibda yashash ruxsatnomasi. Etnik qozoqlar (qandoslar) uchun soddalashtirilgan yo'l va ish ruxsatnomasidan ozodlik bor.",
+  "value": {
+   "value_text": "No direct student-to-PR route; work via employer permit; ethnic Kazakhs (kandas) have simplified status and are exempt from work permits.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uppersetup.com/en/article/kazakhstans-permit-to-attract-foreign-labour-in-2026-the",
+    "quote": "Kandas Ethnic Kazakhs granted that status",
+    "language": "en"
+   },
+   {
+    "url": "https://kun.uz/en/news/2024/01/31/kazakhstan-ratifies-agreement-allowing-citizens-of-uzbekistan-to-stay-in-its-territory-for-30-days-without-temporary-registration",
+    "quote": "After this period, they are required to obtain a temporary residence permit",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KZ",
+  "attribute": "rent_monthly",
+  "value_uz": "Almatida markazda 1 xonali kvartira oyiga ~354 000 tenge (300–450 ming), markazdan tashqarida ~223 000 tenge (170–270 ming). Universitet yotoqxonalari ancha arzon (oyiga taxminan 20–60 ming tenge, universitetga qarab).",
+  "value": {
+   "value_text": "Almaty 1-bedroom: city centre ~KZT 354,000/month; outside centre ~KZT 223,000. Dorms much cheaper.",
+   "number_min": 170000,
+   "number_max": 450000,
+   "unit": "KZT/month",
+   "currency": "KZT",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Almaty",
+    "quote": "1 Bedroom Apartment in City Centre ₸354,000.00 300,000.00 - 450,000.00 1 Bedroom Apartment Outside of City Centre ₸223,263.16 170,000.00 - 270,000.00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KZ",
+  "attribute": "food_monthly",
+  "value_uz": "Oziq-ovqat: arzon oshxonada ovqat ~6 000 tenge; talaba uchun oyiga taxminan 80 000–120 000 tenge (o'zi pishirsa kamroq).",
+  "value": {
+   "value_text": "Inexpensive restaurant meal ~KZT 6,000; student food budget roughly KZT 80,000–120,000/month.",
+   "number_min": 80000,
+   "number_max": 120000,
+   "unit": "KZT/month",
+   "currency": "KZT",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Almaty",
+    "quote": "Meal at an Inexpensive Restaurant ₸6,000.00 3,000.00 - 8,500.00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KZ",
+  "attribute": "transport_monthly",
+  "value_uz": "Almatida oylik jamoat transporti abonementi ~9 900 tenge (7 200–9 900); bir martalik yo'l 120 tenge. Talabalar uchun imtiyozli tariflar mavjud.",
+  "value": {
+   "value_text": "Almaty monthly public transport pass ~KZT 9,900; single ticket KZT 120.",
+   "number_min": 7200,
+   "number_max": 9900,
+   "unit": "KZT/month",
+   "currency": "KZT",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Almaty",
+    "quote": "One-Way Ticket (Local Transport) ₸120.00 120.00 - 150.00 Monthly Public Transport Pass (Regular Price) ₸9,900.00 7,200.00 - 9,900.00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KZ",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Talaba uchun o'rtacha oylik xarajat ~150 000 tenge (~350 USD; yotoqxona, ovqat, boshqa) — al-Farobi KazNU ma'lumoti; Numbeo bo'yicha Almatida bir kishi uchun ijarasiz ~322 600 tenge. O'zbek fuqarolari (MDH) uchun rasmiy 'proof of funds' talabi yo'q.",
+  "value": {
+   "value_text": "~KZT 150,000 (~USD 350)/month for a student (KazNU); Numbeo single person excl. rent ~KZT 322,600 in Almaty.",
+   "number_min": 150000,
+   "number_max": 322600,
+   "unit": "KZT/month",
+   "currency": "KZT",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ssc.sec.tsukuba.ac.jp/content/uploads/sites/37/2025/01/16e486a5b2024a526291eeffc897bbb2.pdf",
+    "quote": "Average cost of living (e.g. room, food, entertainment, books, etc) 150 000 tenge ($350) per month",
+    "language": "en"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/in/Almaty",
+    "quote": "The estimated monthly costs for a single person are $701.6 (₸322,583.4) , excluding rent.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KZ",
+  "attribute": "tuition_range",
+  "value_uz": "Yillik o'qish narxi: davlat/milliy universitetlarda bakalavr ~1 600–4 500 USD (masalan, KazNU bakalavr 1 700 000 tenge ≈ 4 205 USD, magistratura 2 347 000 tenge), xususiy va xalqaro universitetlarda yuqoriroq; Nazarbayev Universiteti bakalavr 15 000 USD, magistratura 16 000 USD.",
+  "value": {
+   "value_text": "~USD 1,600–4,500/yr at state universities (KazNU bachelor KZT 1.7m ≈ USD 4,205; master KZT 2.35m); Nazarbayev University USD 15,000 (bachelor), 16,000 (master).",
+   "number_min": 1600,
+   "number_max": 16000,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ssc.sec.tsukuba.ac.jp/content/uploads/sites/37/2025/01/16e486a5b2024a526291eeffc897bbb2.pdf",
+    "quote": "Bachelor's degree is 1 700 000 tenge ($4205), for masters 2 347 000 tenge ($5806) and for doctoral studies 2 804 000 tenge ($6937).",
+    "language": "en"
+   },
+   {
+    "url": "https://nu.edu.kz/?p=16326",
+    "quote": "Undergraduate programs $15,000 Master’s degree programs $16,000 Doctoral programs $23,500",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinkz.kz/",
+    "quote": "Materials science and technology of light industry materials 4 Years 1,633.18 USD Kazakh, Russian",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KZ",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'zbekiston fuqarolari Qozog'istonga vizasiz kiradi: chegarani kesib o'tgan kundan 30 kungacha ro'yxatsiz, 180 kun ichida jami 90 kungacha. O'qish uchun kelgach vaqtinchalik yashash ruxsatnomasi (TRP/RVP) rasmiylashtiriladi: pasport, barmoq izi olingani haqida guvohnoma, IIN, kvartira egasining notarial roziligi yoki yotoqxona orderi, manzil RKA kodi. Universitet 3 ish kuni ichida migratsiya xizmatiga kelish haqida xabar beradi (kechiksa 10–20 MRP jarima).",
+  "value": {
+   "value_text": "Visa-free; up to 30 days without registration, max 90 days per 180; students then obtain a temporary residence permit (TRP) via university; arrival notification within 3 working days.",
+   "number_min": 30,
+   "number_max": 90,
+   "unit": "days",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kun.uz/en/news/2024/01/31/kazakhstan-ratifies-agreement-allowing-citizens-of-uzbekistan-to-stay-in-its-territory-for-30-days-without-temporary-registration",
+    "quote": "This document facilitates the 30-day stay of citizens of the two countries without temporary registration. After this period, they are required to obtain a temporary residence permit",
+    "language": "en"
+   },
+   {
+    "url": "https://mnu.kz/en/international-cooperation/visa-and-migration-issues/",
+    "quote": "For foreign nationals arriving from CIS countries, a temporary residence permit (TRP) is issued upon arrival in the Republic of Kazakhstan in accordance with the applicable requirements.",
+    "language": "en"
+   },
+   {
+    "url": "https://welcome.kaznu.kz/en/27198/page",
+    "quote": "List of documents required for temporary registration for citizens of the CIS (Uzbekistan, Kyrgyzstan, Tajikistan, Russia, Azerbaijan, Belarus, Armenia): 1. Original passport",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KZ",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Asosiy muammolar: 30 kundan keyin TRP olinmasligi yoki ro'yxatsiz yashash, viza/ro'yxat muddati tugagach chiqib ketmaslik, talaba maqomida noqonuniy ishlash — ma'muriy javobgarlik, jarima va deportatsiya; kelish haqida kech xabar berish uchun 10–20 MRP jarima.",
+  "value": {
+   "value_text": "Risks: staying without registration/TRP, overstaying, working on a study visa; late arrival notification fined 10–20 MCI.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Staying without registration/TRP",
+    "Overstay after visa/registration expiry",
+    "Working on a study visa",
+    "Late arrival notification"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kstu.kz/wp-content/uploads/2025/04/The-obligation-of-foreign-students-temporarily-residing-in-the-territory-of-the-Republic-of-Kazakhstan.pdf",
+    "quote": "A foreign student is administratively responsible for: — stay in the Republic of Kazakhstan without registration;",
+    "language": "en"
+   },
+   {
+    "url": "https://mnu.kz/en/international-cooperation/visa-and-migration-issues/",
+    "quote": "Failure to submit an arrival notification on time may result in a fine of 10 to 20 MCI .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KZ",
+  "attribute": "language_requirements",
+  "value_uz": "Ta'lim tillari: qozoq, rus va ingliz. Rus/qozoq tilidagi dasturlar uchun tayyorlov til kursi taklif etiladi; ingliz tilli dasturlar (masalan, Nazarbayev Universiteti) uchun IELTS/TOEFL sertifikati talab qilinadi. Davlat stipendiyasi PhD uchun xalqaro til sertifikati shart.",
+  "value": {
+   "value_text": "Instruction in Kazakh, Russian or English; preparatory language courses for Kazakh/Russian programmes; IELTS/TOEFL for English-taught programmes.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ssc.sec.tsukuba.ac.jp/content/uploads/sites/37/2025/01/16e486a5b2024a526291eeffc897bbb2.pdf",
+    "quote": "Preparatory course for Kazakh and Russian language from September 1 to May 30 (for programs implemented in Kazakh and Russi",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinkz.kz/",
+    "quote": "With accredited universities on the Bologna system, English-taught programs, and modern campuses",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KZ",
+  "attribute": "hidden_costs",
+  "value_uz": "Qo'shimcha xarajatlar: barmoq izi/genomik ro'yxatdan o'tish (2024-yildan majburiy), TRP rasmiylashtirish, notarial hujjatlar, tibbiy ma'lumotnoma (086-U, OIV testi), viza taklifnomasi uchun ~0.5 MRP yig'im (vizali davlatlar uchun), StudyInKZ orqali ariza to'lovi 50 000 tenge, tibbiy sug'urta.",
+  "value": {
+   "value_text": "Fingerprint/genomic registration, TRP processing, notarised documents, medical certificate 086-U + HIV test, StudyInKZ application fee KZT 50,000, insurance.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Fingerprint registration",
+    "TRP processing",
+    "Notarised documents",
+    "Medical certificate 086-U and HIV test",
+    "StudyInKZ application fee KZT 50,000",
+    "Health insurance"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://welcome.kaznu.kz/en/27198/page",
+    "quote": "from January 1, 2024, all foreign students are required to undergo fingerprint and genomic registration in the migration service department of the police department",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinkz.kz/",
+    "quote": "One simple application fee Pay once per student profile, then apply to any university on the platform — no repeat StudyInKZ application fee. 50,000 ₸ per student",
+    "language": "en"
+   },
+   {
+    "url": "https://ssc.sec.tsukuba.ac.jp/content/uploads/sites/37/2025/01/16e486a5b2024a526291eeffc897bbb2.pdf",
+    "quote": "Medical certificate 086-U and HIV test (AIDS)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KZ",
+  "attribute": "healthcare_students",
+  "value_uz": "Xorijiy talabalar majburiy ijtimoiy tibbiy sug'urta (OSMS) tizimiga kirmaydi; ixtiyoriy tibbiy sug'urta odatda talab qilinadi yoki universitet/elchixona so'raydi (KazNU: majburiy emas, lekin elchixona so'rashi mumkin). Nazarbayev Universitetida Abay stipendiyasi tibbiy sug'urtani qoplaydi.",
+  "value": {
+   "value_text": "No mandatory national insurance for incoming students at some universities; embassies/universities may require private insurance; NU scholarship includes insurance.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ssc.sec.tsukuba.ac.jp/content/uploads/sites/37/2025/01/16e486a5b2024a526291eeffc897bbb2.pdf",
+    "quote": "There is no mandatory Insurance for incoming students; however, the Embassy might request one.",
+    "language": "en"
+   },
+   {
+    "url": "https://nu.edu.kz/?p=16326",
+    "quote": "This scholarship covers the tuition fee, medical insurance, and a monthly stipend.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KZ",
+  "attribute": "graduate_job_market",
+  "value_uz": "Xorijiy bitiruvchilarni yollash ish beruvchi olgan ruxsatnoma va kvotaga bog'liq; lavozim toifasi va sohaga qarab beriladi. Etnik qozoqlar ruxsatnomasiz ishlay oladi. Eng kam oylik ish haqi 85 000 tenge.",
+  "value": {
+   "value_text": "Foreign hiring depends on quota, position category and sector; employer needs permit (fee KZT 592,525–2,218,725 in 2026).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uppersetup.com/en/article/kazakhstans-permit-to-attract-foreign-labour-in-2026-the",
+    "quote": "What governs entry is not an investment figure but the quota, the category of the position and the sector: in 2026 the fee for a single permit runs from 137 to 513 MRP",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KZ",
+  "attribute": "top_universities_by_field",
+  "value_uz": "Yetakchi universitetlar: Nazarbayev Universiteti (Astana; muhandislik, IT, tibbiyot, biznes — ingliz tilida), al-Farobi nomidagi Qozog'iston milliy universiteti (Almati; keng profil, 2 000 xorijiy talaba), L.N. Gumilyov nomidagi Yevroosiyo milliy universiteti, Satbayev universiteti (muhandislik, kon-geologiya), KBTU va Astana IT University (IT), KIMEP (biznes), Asfendiyarov nomidagi QazMTU (tibbiyot).",
+  "value": {
+   "value_text": "NU, al-Farabi KazNU, Gumilyov ENU, Satbayev University, KBTU, Astana IT University, KIMEP, Asfendiyarov KazNMU.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Nazarbayev University",
+    "Al-Farabi Kazakh National University",
+    "L.N. Gumilyov Eurasian National University",
+    "Satbayev University",
+    "Kazakh-British Technical University",
+    "Astana IT University",
+    "KIMEP University",
+    "Asfendiyarov Kazakh National Medical University"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Nazarbayev_University",
+    "quote": "It is an English-medium institution, with an international faculty and staff.",
+    "language": "en"
+   },
+   {
+    "url": "https://ssc.sec.tsukuba.ac.jp/content/uploads/sites/37/2025/01/16e486a5b2024a526291eeffc897bbb2.pdf",
+    "quote": "Name of University Al-Farabi Kazakh National University",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KZ",
+  "attribute": "country_scholarships",
+  "value_uz": "Asosiy dastur: Qozog'iston hukumatining xorijiy fuqarolar uchun stipendiya dasturi (2019-yildan, Bolashak'dan alohida) — o'qish to'liq bepul + oylik stipendiya; 2026/27 da 550 o'rin (490 bakalavr, 50 magistratura, 10 PhD), arizalar studyin.kz orqali (30-mart–31-may). O'zbekistonliklar eng ko'p ariza beruvchilar qatorida. Shuningdek: Nazarbayev Universiteti Abay Kunanbayev stipendiyasi.",
+  "value": {
+   "value_text": "Kazakhstan Government Scholarship for foreign citizens (550 places 2026/27, full tuition + monthly allowance); NU Abai Kunanbayev scholarship.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Kazakhstan Government Scholarship Program for Foreign Citizens",
+    "Nazarbayev University Abai Kunanbayev Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://qazinform.com/news/kazakhstan-awards-over-500-scholarships-to-international-students-04ad2b",
+    "quote": "A total of 550 international students have been awarded scholarships to study in Kazakhstan for the 2026–2027 academic year under the country's state scholarship program for foreign nationals",
+    "language": "en"
+   },
+   {
+    "url": "https://oq.gov.kz/en/b-ship",
+    "quote": "Scholarship COVERS: – full cost of tuition fees; – monthly allowance, depending on the academic progress.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KZ",
+  "attribute": "uzbek_community",
+  "value_uz": "Qozog'istonda ~695 600 etnik o'zbek yashaydi (2026) — asosan janubda (Turkiston viloyati, Shymkent). O'zbekistonliklar davlat stipendiyasiga eng ko'p ariza beruvchi 5 davlat qatorida.",
+  "value": {
+   "value_text": "~695,557 ethnic Uzbeks in Kazakhstan (2026); Uzbekistan among top applicant countries for KZ scholarships.",
+   "number_min": 695557,
+   "number_max": null,
+   "unit": "people",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Uzbeks_in_Kazakhstan",
+    "quote": "Kazakhstan 695,557(2026)",
+    "language": "en"
+   },
+   {
+    "url": "https://qazinform.com/news/kazakhstan-awards-over-500-scholarships-to-international-students-04ad2b",
+    "quote": "The largest numbers of applications came from citizens of Palestine, Indonesia, Russia, Uzbekistan, and Afghanistan.",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,529 @@
+[
+ {
+  "entity": "country",
+  "iso2": "QA",
+  "attribute": "safety",
+  "value_uz": "Qatarda jinoyatchilik past, zo'ravonlik kam (karta firibgarligi uchraydi). 2026 yilda mintaqaviy keskinlik (raketa va dron hujumlari) sababli Kanada 'yuqori ehtiyotkorlik' darajasini bergan; terrorizm xavfi istisno qilinmaydi. Qonunlar qattiq.",
+  "value": {
+   "value_text": "Low crime, rare violence; Canada 'high degree of caution' (2026) due to regional security; strict laws.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://travel.gc.ca/destinations/qatar",
+    "quote": "The crime rate is low and violence is rare. However, credit card fraud does take place.",
+    "language": "en"
+   },
+   {
+    "url": "https://travel.gc.ca/destinations/qatar",
+    "quote": "Exercise a high degree of caution in Qatar] due to the volatile security situation in the region.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "QA",
+  "attribute": "student_work_hours",
+  "value_uz": "Talabalar asosan universitet ichidagi 'Student Employment' dasturlarida haftasiga 20 soatgacha ishlaydi (Qatar University: maksimal 20 soat). Kampusdan tashqarida ishlash uchun alohida Mehnat vazirligi ruxsati/ish vizasi kerak va qiyin; ta'tilda ruxsat bilan 40 soatgacha.",
+  "value": {
+   "value_text": "Mainly on-campus student employment up to 20 h/week; off-campus requires Ministry of Labour authorisation; up to 40 h/week in breaks with authorisation.",
+   "number_min": null,
+   "number_max": 20,
+   "unit": "h/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/cost-studying-living-qatar/",
+    "quote": "Qatar University limits participants in its Student Employment Program to a maximum of 20 working hours per week",
+    "language": "en"
+   },
+   {
+    "url": "https://expatica.com/qa/education/higher-education/studying-in-qatar-72155",
+    "quote": "However, foreign students can’t work off-campus on a student visa.",
+    "language": "en"
+   },
+   {
+    "url": "https://leverageedu.com/explore/visa/can-i-work-in-qatar-with-studen-visa",
+    "quote": "Working hours permitted during normal university/school timings 20 hours per week Full-time working permitted with prior work authorisation (during semester breaks) 40 hours per week",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "QA",
+  "attribute": "part_time_wage",
+  "value_uz": "Qatarda barcha millatlar uchun eng kam ish haqi: oyiga 1 000 QAR asosiy maosh + ish beruvchi ta'minlamasa ovqat uchun 300 QAR va uy-joy uchun 500 QAR (2021-yildan). Talabalar uchun soatbay stavka universitetga bog'liq.",
+  "value": {
+   "value_text": "Minimum wage QAR 1,000/month basic + QAR 300 food + QAR 500 housing allowances if not provided.",
+   "number_min": 1000,
+   "number_max": 1800,
+   "unit": "QAR/month",
+   "currency": "QAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ilo.org/resource/news/qatars-new-minimum-wage-enters-force",
+    "quote": "In addition to the minimum monthly basic wage of 1,000 Qatari riyals QAR (275 USD), the legislation stipulates that employers must pay allowances of at least QAR 300 and QAR 500 for food and housing respectively",
+    "language": "en"
+   },
+   {
+    "url": "https://www.aljazeera.com/news/2021/3/19/qatars-enforces-new-minimum-wage-legislation",
+    "quote": "The new legislation ensures all employees receive a minimum monthly wage of 1,000 Qatari riyals ($275), as well as a minimum allowance of 300 riyals for food and 500 riyals for housing, unless their employer provides both.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "QA",
+  "attribute": "post_study_work_visa",
+  "value_uz": "Qatarda o'qishdan keyingi ish vizasi yo'q: bitirgandan keyin vatanga qaytish yoki ish beruvchi orqali ish ruxsatnomasi olish kerak.",
+  "value": {
+   "value_text": "No post-study work permit; must leave or obtain employer work permit.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://leverageedu.com/explore/visa/can-i-work-in-qatar-with-studen-visa",
+    "quote": "Unfortunately, Qatar doesn’t grant post-study work permits.",
+    "language": "en"
+   },
+   {
+    "url": "https://leverageedu.com/explore/visa/can-i-work-in-qatar-with-studen-visa",
+    "quote": "This means if you have completed your studies in the country you will have to return to your home country or apply for a work permit.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "QA",
+  "attribute": "residence_path",
+  "value_uz": "Talabalikdan doimiy yashashga yo'l yo'q: rezidentlik homiy (universitet/Qatar Foundation, keyin ish beruvchi) bilan bog'liq. Bitiruvchilar faqat ish ruxsatnomasi bilan qoladi.",
+  "value": {
+   "value_text": "No path from student status to PR; residence tied to sponsor (university/QF, then employer).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://guq.qatar.georgetown.edu/?p=118700",
+    "quote": "All non-Qatari students attending GU-Q require sponsorship to live in Qatar.",
+    "language": "en"
+   },
+   {
+    "url": "https://leverageedu.com/explore/visa/can-i-work-in-qatar-with-studen-visa",
+    "quote": "This means if you have completed your studies in the country you will have to return to your home country or apply for a work permit.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "QA",
+  "attribute": "rent_monthly",
+  "value_uz": "Talaba yotoqxonasi: Qatar University – oyiga 1 100–1 300 QAR (ikki kishilik), 2 000–2 600 QAR (bir kishilik), 3 mahal ovqat va transport bilan; Education City (Qatar Foundation) – semestriga 10 100–13 002 QAR (~2 500–3 250 QAR/oy).",
+  "value": {
+   "value_text": "QU housing QAR 1,100-1,300 shared / 2,000-2,600 single per month incl. meals; Qatar Foundation housing QAR 10,100-13,002 per semester.",
+   "number_min": 1100,
+   "number_max": 3250,
+   "unit": "QAR/month",
+   "currency": "QAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/cost-studying-living-qatar/",
+    "quote": "Qatar University currently publishes monthly residence rates of QAR 1,100–1,300 for shared rooms and QAR 2,000–2,600 for single rooms for students admitted from Fall 2023 onward.",
+    "language": "en"
+   },
+   {
+    "url": "https://guq.qatar.georgetown.edu/?p=117709",
+    "quote": "Housing Fee (rate per semester) * $2,767 to $3,562 (QAR10,100 to QAR13,002)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "QA",
+  "attribute": "food_monthly",
+  "value_uz": "Ovqat: Qatar University yotoqxonasida kuniga 3 mahal ovqat narxga kiradi; Education City (NU-Q) kampus ovqatlanish rejasi yiliga ~5 123 USD (~1 550 QAR/oy).",
+  "value": {
+   "value_text": "QU housing includes 3 meals/day; NU-Q on-campus board ~USD 5,123/yr (~QAR 1,550/month).",
+   "number_min": null,
+   "number_max": 1550,
+   "unit": "QAR/month",
+   "currency": "QAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/cost-studying-living-qatar/",
+    "quote": "Its student housing services include three meals per day and daily transportation between the residence and the university.",
+    "language": "en"
+   },
+   {
+    "url": "https://my.qatar.northwestern.edu/finance/tuition.html",
+    "quote": "On-Campus Board (i.e. Meals) $5,123",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "QA",
+  "attribute": "transport_monthly",
+  "value_uz": "Doha metrosi va Lusail tramvayida standart klass kuniga maksimal 6 QAR (oyiga ~180 QAR gacha); QU yotoqxonasidan universitetga transport bepul.",
+  "value": {
+   "value_text": "Doha Metro/Lusail Tram capped at QAR 6/day (~QAR 180/month max).",
+   "number_min": null,
+   "number_max": 180,
+   "unit": "QAR/month",
+   "currency": "QAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/cost-studying-living-qatar/",
+    "quote": "Standard-class travel on the Doha Metro and Lusail Tram is capped at QAR 6 per day.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "QA",
+  "attribute": "tuition_range",
+  "value_uz": "Yillik o'qish narxi: Qatar University – kredit soati 1 100–1 400 QAR (~33 000–42 000 QAR/yil), UDST – ~45 000–52 000 QAR, HBKU bakalavr 2 250 QAR/kredit; Education City AQSh filiallari – ~270 000 QAR/yil (Georgetown 271 998 QAR, Northwestern 269 324 QAR). Ko'pchilik grant/yordam oladi.",
+  "value": {
+   "value_text": "QU QAR 1,100-1,400/credit; UDST ~QAR 45,000-52,000/yr; Education City US branches ~QAR 270,000/yr.",
+   "number_min": 33000,
+   "number_max": 272000,
+   "unit": "QAR/year",
+   "currency": "QAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/cost-studying-living-qatar/",
+    "quote": "Qatar University Most programs: QAR 1,100–1,400 per credit hour",
+    "language": "en"
+   },
+   {
+    "url": "https://guq.qatar.georgetown.edu/?p=117709",
+    "quote": "Tuition (Full-time student) $74,520 (QAR271,998)",
+    "language": "en"
+   },
+   {
+    "url": "https://my.qatar.northwestern.edu/finance/tuition.html",
+    "quote": "The total tuition and fees for the 2026-27 academic year are US $ 73,990 or QAR 269,324.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "QA",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Oylik xarajat yotoqxona turiga bog'liq: Qatar University yotoqxonasida (ovqat va transport bilan) ~1 100–2 600 QAR + shaxsiy xarajatlar; Education City'da yotoqxona + ovqat + shaxsiy ~4 500–5 500 QAR/oy. Rasmiy 'mablag' isboti' summasi e'lon qilinmagan (viza universitet/QF homiyligida).",
+  "value": {
+   "value_text": "Depends on housing: QU residence incl. meals QAR 1,100-2,600 + personal; Education City ~QAR 4,500-5,500/month.",
+   "number_min": 1500,
+   "number_max": 5500,
+   "unit": "QAR/month",
+   "currency": "QAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/cost-studying-living-qatar/",
+    "quote": "Food, telephone service, personal items, and entertainment costs depend on each student’s housing arrangement and spending habits",
+    "language": "en"
+   },
+   {
+    "url": "https://my.qatar.northwestern.edu/finance/tuition.html",
+    "quote": "On-Campus Board (i.e. Meals) $5,123 varies Personal Expenses $2,093 $2,093",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "QA",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "Qatarda o'qish uchun universitet (yoki Education City'da Qatar Foundation) homiyligida talaba vizasi va rezidentlik ruxsatnomasi (RP) olinadi; ariza universitetga topshirish bilan bir vaqtda boshlanadi. Attestat O'zbekiston Ta'lim vazirligi va Qatar elchixonasida tasdiqlanishi kerak bo'lishi mumkin. RP rasmiylashtirish 4–6 hafta, bu davrda mamlakatdan chiqib bo'lmaydi.",
+  "value": {
+   "value_text": "Student visa + residence permit sponsored by university/Qatar Foundation; diploma attestation by MoE and Qatari embassy may be needed; RP takes 4-6 weeks.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://expatica.com/qa/education/higher-education/studying-in-qatar-72155",
+    "quote": "If you don’t have one (or are applying from outside Qatar) you will have to apply for a student visa at the same time you make your university application.",
+    "language": "en"
+   },
+   {
+    "url": "https://guq.qatar.georgetown.edu/?p=118700",
+    "quote": "The process of obtaining a residency permit takes 4-6 weeks, and you will not be able to leave Qatar until the process is complete, unless there is an emergency.",
+    "language": "en"
+   },
+   {
+    "url": "https://expatica.com/qa/education/higher-education/studying-in-qatar-72155",
+    "quote": "If you have a high school diploma from a different system, it may need to be attested by the Ministry of Education and your local Qatari embassy.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "QA",
+  "attribute": "language_requirements",
+  "value_uz": "Ko'pchilik universitetlarda o'qitish ingliz tilida – IELTS yoki TOEFL talab qilinadi; Education City (Georgetown va b.) – SAT/ACT ham. Qatar University'ning ayrim dasturlari arab tilida.",
+  "value": {
+   "value_text": "English main language; IELTS/TOEFL required; Education City branches also SAT/ACT; some QU programmes in Arabic.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://expatica.com/qa/education/higher-education/studying-in-qatar-72155",
+    "quote": "English is the main language in Qatari universities. Therefore, international students must show strong English skills to study in Qatar.",
+    "language": "en"
+   },
+   {
+    "url": "https://expatica.com/qa/education/higher-education/studying-in-qatar-72155",
+    "quote": "Students also need to show proof of their English skills with IELTS or TOEFL scores, along with SAT or ACT grades.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "QA",
+  "attribute": "hidden_costs",
+  "value_uz": "Qo'shimcha xarajatlar: tibbiy sug'urta (Georgetown – 2 738 QAR/yil), darsliklar (~4 453 QAR/yil), faoliyat to'lovi, yotoqxona depoziti 2 000 QAR (qaytariladi), RP yangilash to'lovi, hujjatlar attestatsiyasi, ariza to'lovi (UDST – 300 QAR).",
+  "value": {
+   "value_text": "Insurance (~QAR 2,738/yr at GU-Q), textbooks (~QAR 4,453/yr), housing deposit QAR 2,000, RP renewal fees, attestation, application fee (UDST QAR 300).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Health insurance",
+    "Textbooks fee",
+    "Housing deposit QAR 2,000",
+    "Residence permit renewal",
+    "Document attestation",
+    "Application fee"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://guq.qatar.georgetown.edu/?p=117709",
+    "quote": "Insurance $750 (QAR2,738) charged to all students except those who waived it",
+    "language": "en"
+   },
+   {
+    "url": "https://guq.qatar.georgetown.edu/?p=117709",
+    "quote": "Security Deposit (Refundable) $548 (QAR2,000)",
+    "language": "en"
+   },
+   {
+    "url": "https://globalscholarships.com/cost-studying-living-qatar/",
+    "quote": "the University of Doha for Science and Technology charges an application fee of QAR 300",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "QA",
+  "attribute": "healthcare_students",
+  "value_uz": "Ko'pchilik universitetlarda kampus klinikasi bor; Education City universitetlarida tibbiy sug'urta/sog'liq to'lovi majburiy (NU-Q: 894 USD/yil, GU-Q: 750 USD/yil).",
+  "value": {
+   "value_text": "Campus clinics; insurance/health fees charged at Education City (NU-Q USD 894/yr, GU-Q USD 750/yr).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://expatica.com/qa/education/higher-education/studying-in-qatar-72155",
+    "quote": "Most universities in Qatar have their own health clinics on campus.",
+    "language": "en"
+   },
+   {
+    "url": "https://my.qatar.northwestern.edu/finance/tuition.html",
+    "quote": "Health Fees $894 $894",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "QA",
+  "attribute": "graduate_job_market",
+  "value_uz": "Bitiruvchilar uchun ish topish oson emas: raqobat yuqori, mahalliy kadrlarga ustunlik; talab gaz, neft, sog'liqni saqlash, ta'lim va qurilish sohalarida; ish ruxsatnomasi kerak.",
+  "value": {
+   "value_text": "Competitive; preference for locals; demand in gas/oil, healthcare, education, construction; work permit needed.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://leverageedu.com/explore/visa/can-i-work-in-qatar-with-studen-visa",
+    "quote": "Finding a job in Qatar is not easy. The job market is highly competitive, and the demand for certain types of labour has decreased after major infrastructure projects have been completed.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "QA",
+  "attribute": "top_universities_by_field",
+  "value_uz": "Keng profil – Qatar University; tadqiqot/magistratura – Hamad Bin Khalifa University; Education City: muhandislik – Texas A&M Qatar (2028 gacha yopilmoqda), IT/biznes – Carnegie Mellon Qatar, xalqaro munosabatlar – Georgetown Qatar, tibbiyot – Weill Cornell Medicine-Qatar, jurnalistika – Northwestern Qatar.",
+  "value": {
+   "value_text": "QU (comprehensive), HBKU (research/grad), Education City branches: TAMUQ (engineering), CMU-Q, GU-Q, WCM-Q (medicine), NU-Q (journalism).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Qatar University",
+    "Hamad Bin Khalifa University",
+    "Weill Cornell Medicine-Qatar",
+    "Carnegie Mellon University in Qatar",
+    "Georgetown University in Qatar"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.expat.com/en/guide/middle-east/qatar/doha/21910-studying-in-doha.html",
+    "quote": "Research universities such as Qatar University, Hamad Bin Khalifa University, and Texas A&M University at Qatar are known for their academic excellence.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "QA",
+  "attribute": "country_scholarships",
+  "value_uz": "Qatarda universitetlar va Qatar Foundation grantlari: Qatar University xalqaro talabalar granti (bakalavr: o'qish, kitoblar, oyiga 500 QAR, yotoqxona, aviachipta, RP), HBKU magistr/PhD o'qish to'lovidan ozod qilish va stipendiyalar, UDST Amiri granti, Education City'da QF ehtiyojga asoslangan yordam (ko'pincha qaytariladigan foizsiz qarz).",
+  "value": {
+   "value_text": "QU International Students Scholarship; HBKU graduate waivers/stipends; UDST Amiri Scholarship; QF need-based aid (often interest-free loans).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Qatar University International Students Scholarship",
+    "HBKU graduate scholarships",
+    "UDST Amiri Scholarship",
+    "Qatar Foundation financial aid"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/cost-studying-living-qatar/",
+    "quote": "Universities and Qatar Foundation offer several forms of support, including scholarships, tuition waivers, stipends, assistantships, and interest-free financial-aid loans.",
+    "language": "en"
+   },
+   {
+    "url": "https://globalscholarships.com/cost-studying-living-qatar/",
+    "quote": "International Students Scholarship (B; competitive award covering tuition, textbooks, a QAR 500 monthly stipend, shared housing and transportation, annual round-trip airfare, and a residence permit)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "QA",
+  "attribute": "uzbek_community",
+  "value_uz": "Qatarda ~600 nafar O'zbekiston fuqarosi (2026-yil mart), shulardan ~40 nafari Dohada talaba; Dohada O'zbekiston elchixonasi talabalar bilan muntazam uchrashuvlar o'tkazadi (2026-yil oktyabr – ~40 talaba, arab tili tayyorlov dasturi ishtirokchilari ham).",
+  "value": {
+   "value_text": "~600 Uzbek citizens in Qatar (Mar 2026), ~40 students in Doha; embassy organises student meetings.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://dunyo.info/en/sootechestvenniki--/posolstvo-uzbekistana-v-katare-okazyvaet-pomoshch-sootechestvennikam",
+    "quote": "According to the Embassy, as of March 1, approximately 600 citizens of Uzbekistan are in Qatar.",
+    "language": "en"
+   },
+   {
+    "url": "https://dunyo.info/en/daty/v-dohe-po-sluchayu-dnya-uzbekskogo-yazyka-proshla-vstrecha-so-studentami",
+    "quote": "Event was attended by around 40 students from prestigious universities in Qatar, as well as participants in the preparatory program for the study of the Arabic language.",
+    "language": "en"
+   }
+  ]
+ }
+]

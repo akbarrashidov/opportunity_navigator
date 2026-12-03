@@ -1,0 +1,439 @@
+[
+ {
+  "entity": "country",
+  "iso2": "CN",
+  "attribute": "food_monthly",
+  "value_uz": "Xitoyda talabaning oylik oziq-ovqat xarajati: universitet oshxonasida ovqatlansa oyiga taxminan 600–900 yuan (SJTU, Shanxay; bir mahal 5–8 yuan), o'rtacha 900–1 500 yuan; Pekin universiteti hisobi bo'yicha yiliga taxminan 15 000 yuan (~1 500 yuan/oy); Suzhouda 1 300–3 000 yuan/oy.",
+  "value": {
+   "value_text": "About CNY 600–900/month eating in campus canteens (SJTU; CNY 5–8 per meal); typical CNY 900–1,500; PKU estimate CNY 15,000 per academic year; XJTLU Suzhou CNY 1,300–3,000/month.",
+   "number_min": 600,
+   "number_max": 1500,
+   "unit": "per month",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tw.seiee.sjtu.edu.cn/english/info/8380.htm",
+    "quote": "Total meal expenses 600-700 yuan/month 800-900 yuan/month",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-china/costs-and-funding/",
+    "quote": "Food 600–900 900–1,500 1,500–2,500",
+    "language": "en"
+   },
+   {
+    "url": "https://isd.pku.edu.cn/en/detail.php?id=534",
+    "quote": "Food expenses are roughly RMB 15,000 per academic year",
+    "language": "en"
+   },
+   {
+    "url": "https://www.xjtlu.edu.cn/en/campus-life/suzhou-life/living-costs",
+    "quote": "Food 1,300 1,800 3,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CN",
+  "attribute": "transport_monthly",
+  "value_uz": "Xitoyda jamoat transporti arzon: talaba uchun oyiga taxminan 100–300 yuan (avtobus/metro); bir martalik metro 3–7 yuan, avtobus 2 yuan atrofida. Ko'pchilik shaharlarda talabalar uchun maxsus oylik abonement keng tarqalmagan.",
+  "value": {
+   "value_text": "Public transport about CNY 100–300/month for a student; metro CNY 3–7 per ride, city bus CNY 2–8.",
+   "number_min": 100,
+   "number_max": 300,
+   "unit": "per month",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xjtlu.edu.cn/en/campus-life/suzhou-life/living-costs",
+    "quote": "Transport 100 300 300",
+    "language": "en"
+   },
+   {
+    "url": "https://ido.bnbu.edu.cn/info/1076/1514.htm",
+    "quote": "Transportation: 100 RMB/month (By public bus, roughly).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-china/costs-and-funding/",
+    "quote": "Transport 100–200 200–400 400–800",
+    "language": "en"
+   },
+   {
+    "url": "https://tw.seiee.sjtu.edu.cn/english/info/8380.htm",
+    "quote": "Metro 3-7 yuan/ticket City bus 2-8 yuan/ticket",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CN",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'zbekiston fuqarolari uchun Xitoy talaba vizasi: 180 kundan ortiq o'qish uchun X1 viza. Hujjatlar: qabul xati (asl va nusxa), JW201 yoki JW202 shakli, kamida 6 oy amal qiladigan va 2 bo'sh sahifali pasport, anketa va foto, bankda har o'quv yili uchun 2 500 AQSh dollaridan ortiq depozit yoki stipendiya hujjati. Ariza Toshkentdagi Xitoy viza markazida, oldindan onlayn anketa va navbat bilan topshiriladi. Elchixona to'lovi (2026-yil 31-dekabrgacha pasaytirilgan): bir martalik 700 000 so'm. Kirgandan keyin 30 kun ichida mahalliy migratsiya organida yashash ruxsatnomasi olish shart.",
+  "value": {
+   "value_text": "X1 visa (>180 days). Admission letter, JW201/JW202 form, passport valid ≥6 months with 2 blank pages, application form + photo, bank deposit > USD 2,500 × study years or scholarship certificate. Apply at Chinese Visa Application Center Tashkent by online form + appointment. Fee for Uzbek citizens (reduced until 31 Dec 2026): single entry UZS 700,000. Residence permit within 30 days of entry.",
+   "number_min": 2500,
+   "number_max": null,
+   "unit": "USD per study year",
+   "currency": "USD",
+   "date": null,
+   "items": [
+    "Admission letter",
+    "JW201 or JW202 form",
+    "Passport valid 6+ months, 2 blank pages",
+    "Visa application form and photo",
+    "Bank deposit > USD 2,500 x study years or scholarship certificate",
+    "Online appointment at Tashkent visa center",
+    "Fee UZS 700,000 (single entry)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.visaforchina.cn/TAS4_EN/qianzhengyewu/jichuzhishi/banliliucheng/552382625898172433.html",
+    "quote": "(3) Proof of fund s ($2500 per year based on length of study) or scholarship certificate .",
+    "language": "en"
+   },
+   {
+    "url": "https://biohk.visaforchina.cn/TAS4_EN/qianzhengyewu/jichuzhishi/banliliucheng/552382625898172433.html",
+    "quote": "Original passport with at least six months of remaining validity and with at least 2 pieces of blank visa page.",
+    "language": "en"
+   },
+   {
+    "url": "https://biohk.visaforchina.cn/TAS4_EN/qianzhengyewu/jichuzhishi/banliliucheng/552382625898172433.html",
+    "quote": "The visa application center does not accept handwritten visa application forms and does not accept applications without appointments.",
+    "language": "en"
+   },
+   {
+    "url": "https://uz.china-embassy.gov.cn/rus/lsfw/lszj/qz/202301/t20230119_11012158.htm",
+    "quote": "X1 Для направляющихся в Китай на долгосрочное обучение (срок пребывания более 180 дней) ① извещения о зачислении ② Visa Application for Study in China (форма JW201 илиформа JW202); ③ Справка с банка о",
+    "language": "ru"
+   },
+   {
+    "url": "https://uz.china-embassy.gov.cn/rus/lsfw/lszj/qz/",
+    "quote": "Тарифы сбора для граждан Узбекистана указаны ниже: Срок и кратность визы Стоимость (сум) Однократная 700000",
+    "language": "ru"
+   },
+   {
+    "url": "https://english.beijing.gov.cn/studyinginbeijing/visaapplications/202306/t20230614_3134241.html",
+    "quote": "The original copy and a photocopy of the Visa Application for Study in China (JW201 or JW202 form) are needed.",
+    "language": "en"
+   },
+   {
+    "url": "https://english.beijing.gov.cn/studyinginbeijing/visaapplications/202306/t20230614_3134241.html",
+    "quote": "it is mandatory for the visa holder to obtain a residence permit from the Exit-Entry Administration of the public security organ of the local people's government at or above the county level within 30 days.",
+    "language": "en"
+   },
+   {
+    "url": "https://english.shanghai.gov.cn/en-FAQs-StudyinShanghai/20250819/90ff9277ce954fb69d648ad19e4ab4a1.html",
+    "quote": "Visa Application for Study in China Form (JW201/JW202) for X1 visas.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CN",
+  "attribute": "language_requirements",
+  "value_uz": "Xitoy universitetlariga til talablari (har bir universitet o'zi belgilaydi): xitoy tilidagi bakalavr – odatda HSK 4 (180+ ball), ko'plab yetakchi universitetlar va iqtisod/huquq/gumanitar yo'nalishlar uchun HSK 5 (180+); xitoy tilidagi magistratura – HSK 5. Ingliz tilidagi dasturlar – IELTS 5.5–6.0 (TOEFL 70–80). 2026/2027-o'quv yilidan bakalavrga barcha xorijiy abituriyentlardan CSCA (xalqaro talabalar uchun akademik test) natijasi talab qilinadi.",
+  "value": {
+   "value_text": "Set by each university. Chinese-taught bachelor: HSK 4 (≥180), HSK 5 (≥180) at many top universities/humanities; Chinese-taught master: HSK 5. English-taught: IELTS 5.5–6.0 / TOEFL 70–80. From 2026/2027 all international bachelor applicants need CSCA results.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Chinese-taught bachelor: HSK 4 (180+), often HSK 5 at top universities",
+    "Chinese-taught master: HSK 5",
+    "English-taught: IELTS 5.5–6.0 / TOEFL 70–80",
+    "CSCA test required for bachelor applicants from 2026/2027"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cic.wzu.edu.cn/prospective/EntryRequirements.htm",
+    "quote": "Chinese-taught bachelor programs: HSK 4 or higher is required.Chinese-taught master programs: HSK 5 or higher is required.",
+    "language": "en"
+   },
+   {
+    "url": "https://cic.wzu.edu.cn/prospective/EntryRequirements.htm",
+    "quote": "starting from the 2026/2027 academic year, all international students applying for undergraduate programs must provide valid CSCA transcripts.",
+    "language": "en"
+   },
+   {
+    "url": "https://iso.hust.edu.cn/info/1194/4638.htm",
+    "quote": "HSK4 with scores 180 or above for programs of Science, Engineering and Medicine; HSK5 with scores 180 or above for programs of Economics, Management, Literature, Education, Philosophy, Arts and Law",
+    "language": "en"
+   },
+   {
+    "url": "https://english.dhu.edu.cn/2025/1121/c5218a369002/page.htm",
+    "quote": "For Chinese-taught programs: Chinese proficiency must reach a level equivalent to HSK Level 5 (with a minimum score of 180) or above.",
+    "language": "en"
+   },
+   {
+    "url": "https://enenv.hit.edu.cn/Bachelor/list.htm",
+    "quote": "English-taught programs: TOEFL≥80 scores, academic IELTS≥6.0(no subtest lower than 5.5).",
+    "language": "en"
+   },
+   {
+    "url": "https://study.sdufe.edu.cn/info/1007/1005.htm",
+    "quote": "Chinese-Taught Program : Valid HSK Level 4 (minimum score of 180) or equivalent Chinese proficiency certificate. - English-Taught Program : Valid IELTS (minimum score of 5.5) or equivalent English proficiency certificate",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CN",
+  "attribute": "uzbek_community",
+  "value_uz": "Xitoyda o'zbek talabalari soni bo'yicha rasmiy statistika e'lon qilinmagan: YUNESKO va Xitoy Ta'lim vazirligi ma'lumotiga ko'ra 2017-yilda 4 171 nafar (Markaziy Osiyoda 1-o'rin); taxminlarga ko'ra 2023-yilda 6 500 nafardan oshgan, viza vositachilari baholashicha taxminan 5 000 nafar, ularning ~30% stipendiyada. O'zbekistonning Pekindagi elchixonasi va Shanxaydagi Bosh konsulxonasi talabalar bilan muntazam uchrashuvlar o'tkazadi.",
+  "value": {
+   "value_text": "No official current statistics; 4,171 Uzbek students in China in 2017 (UNESCO/MOE data, 1st in Central Asia); estimated >6,500 in 2023; visa facilitators estimate ~5,000 with ~30% on scholarships. Embassy in Beijing and Consulate General in Shanghai meet with students.",
+   "number_min": 4171,
+   "number_max": 6500,
+   "unit": "students",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oriens.uz/media/conferencearticles/107_Wang_ZiLu_806-814.pdf",
+    "quote": "yilda Xitoyda o‘qigan o‘zbekistonlik talabalar soni 4171 nafarga yetgan va",
+    "language": "uz"
+   },
+   {
+    "url": "https://oriens.uz/media/conferencearticles/107_Wang_ZiLu_806-814.pdf",
+    "quote": "tahsil olayotgan o‘zbekistonlik talabalar soni o‘sishda davom etmoqda va 2023-",
+    "language": "uz"
+   },
+   {
+    "url": "https://eurasianet.org/for-coveted-spots-in-china-uzbek-students-study-like-crazy",
+    "quote": "Though no official statistics are available on Uzbek students in China, third parties that facilitate visas estimates the number is around 5,000, with about 30 percent on scholarships or grants offered by Chinese universities.",
+    "language": "en"
+   },
+   {
+    "url": "https://dunyo.info/uz/sootechestvenniki--/%D0%8Ezbekiston-diplomatlari-hitoyning-yanchzhou-sha%D2%B3rida-ta%D2%B3sil-olaetgan-vatandoshlar-bilan-uchrashdilar",
+    "quote": "O'zbekistonning Shanxay shahridagi Bosh konsulxonasi xodimlari Xitoyning Yanchjou universitetida tahsil olayotgan vatandosh talabalar bilan muloqot qildilar",
+    "language": "uz"
+   },
+   {
+    "url": "https://gov.uz/oz/news/view/4151",
+    "quote": "Bugunga kunda Xitoy OTMlarida tahsil olayotgan o‘zbekistonlik yoshlar soni yildan-yilga oshib bormoqda.",
+    "language": "uz"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CN",
+  "attribute": "post_study_work_visa",
+  "value_uz": "Xitoyda maxsus 'o'qishdan keyingi ish vizasi' yo'q: o'qish avtomatik ishlash huquqini bermaydi. Xitoy universitetini so'nggi 1 yil ichida magistr yoki undan yuqori daraja bilan tamomlaganlar ish tajribasisiz ishga olinishi mumkin (o'rtacha baho ≥80/100, ish beruvchi va mutaxassislikka mos lavozim, maosh mahalliy o'rtacha ish haqidan kam emas) – ish ruxsatnomasi va Z viza/ish uchun yashash ruxsatnomasi orqali. 2025-yildan STEM bo'yicha bakalavr va undan yuqori darajali yosh mutaxassislar uchun yangi K viza joriy etildi.",
+  "value": {
+   "value_text": "No dedicated post-study work visa; study does not grant work rights. Master's+ graduates of Chinese universities within 1 year may be employed without work experience (average ≥80/100, job matching major, salary ≥ local average) via work permit + Z visa/residence permit. New K visa (2025) for young STEM talents with bachelor's or higher from well-known universities.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studycn.com.cn/latest-updates-on-chinas-post-study-work-visa-policies-in-2025/",
+    "quote": "Studying in China does not automatically give you the right to work there after graduation.",
+    "language": "en"
+   },
+   {
+    "url": "https://invest.beijing.gov.cn/english/Choose/Policies/202012/t20201216_2165990.html",
+    "quote": "Foreign college graduates include foreign students who have obtained a master's degree or above within one year and graduated from a university in China",
+    "language": "en"
+   },
+   {
+    "url": "https://invest.beijing.gov.cn/english/Choose/Policies/202012/t20201216_2165990.html",
+    "quote": "Excellent academic performance, with an average score of not less than 80 points",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mfa.gov.cn/web/wjb_673085/zzjg_673183/lss_674689/xgxw_674691/202508/t20250814_11690096.shtml",
+    "quote": "K字签证签发给从境内外知名高校或者科研机构科学、技术、工程、数学学科领域专业毕业并获得相应学历学位证书（学士学位及以上），或者在上述机构从事相关专业教育、科研工作的外国青年科技人才。",
+    "language": "zh"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CN",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Xitoy vizasi berilmaydigan holatlar (Kirish-chiqish to'g'risidagi qonun, 21-modda): ilgari deportatsiya qilingan va kirish taqiqi muddati tugamagan; og'ir ruhiy kasallik, sil yoki boshqa xavfli yuqumli kasallik; milliy xavfsizlik yoki jamoat tartibiga tahdid; ariza topshirishda firibgarlik yoki Xitoyda yashash xarajatlarini kafolatlay olmaslik; talab qilingan hujjatlarni taqdim etmaslik; boshqa holatlar. Viza organi rad etish sababini tushuntirishga majbur emas.",
+  "value": {
+   "value_text": "Grounds under Exit and Entry Administration Law Art. 21: previous deportation with unexpired entry ban; serious mental disorder, infectious TB or other serious infectious disease; threat to national security/public order; fraud in application or inability to guarantee expenses in China; failure to submit required information; other circumstances. No reasons need be given.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Previous deportation / entry ban not expired",
+    "Serious mental disorder or infectious disease (e.g. TB)",
+    "Threat to national security or public order",
+    "Fraud in application or insufficient funds for stay",
+    "Failure to submit required documents",
+    "Other circumstances (no reason given)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.snnu.edu.cn/en/info/1085/1220.htm",
+    "quote": "(4) Resort to fraudulent acts in visa application or cannot guarantee expected expenditures during their stay in China; (5) Fail to submit relevant information required by the visa-issuing authorities;",
+    "language": "en"
+   },
+   {
+    "url": "https://study.snnu.edu.cn/en/info/1085/1220.htm",
+    "quote": "The visa-issuing authorities are not required to give reasons for refusing the issuance of a visa.",
+    "language": "en"
+   },
+   {
+    "url": "https://xsc.xmu.edu.cn/info/1032/7779.htm",
+    "quote": "(1) Was deported, or was repatriated upon decision, and the No-Entry-into-China period has not expired; (2) Is suffering from serious mental disorders, infectious tuberculosis or other infectious diseases that may severely jeopardize the public health;",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CN",
+  "attribute": "graduate_job_market",
+  "value_uz": "Xitoyda bitiruvchilar uchun mehnat bozori raqobatli: 16–24 yoshli yoshlar (talabalardan tashqari) ishsizligi 2026-yil sentabrda 18% (avgustda 18,9%), umumiy shahar ishsizligi 5,2%. Xorijiy bitiruvchilarga talab asosan STEM sohalarida (yangi K viza yosh STEM mutaxassislari uchun); ish ruxsatnomasi uchun mutaxassislikka mos lavozim va mahalliy o'rtacha ish haqidan kam bo'lmagan maosh talab etiladi. Ko'p lavozimlar uchun xitoy tili zarur.",
+  "value": {
+   "value_text": "Competitive market: youth (16–24, excl. students) unemployment 18% in Sept 2026 (18.9% in Aug); overall urban 5.2%. Demand for foreign graduates mainly in STEM (new K visa for young STEM talent); work permit requires job matching major and salary ≥ local average wage.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tradingeconomics.com/china/youth-unemployment-rate/news/593601",
+    "quote": "China's urban youth unemployment rate for people aged 16–24, excluding students, eased to 18% in September 2026 from 18.9% in August",
+    "language": "en"
+   },
+   {
+    "url": "https://invest.beijing.gov.cn/english/Choose/Policies/202012/t20201216_2165990.html",
+    "quote": "In principle, the remuneration should not be lower than the average wage of employees in local urban units.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mfa.gov.cn/web/wjb_673085/zzjg_673183/lss_674689/xgxw_674691/202508/t20250814_11690096.shtml",
+    "quote": "新增K字签证，明确发给入境的外国青年科技人才",
+    "language": "zh"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CN",
+  "attribute": "top_universities_by_field",
+  "value_uz": "Yo'nalishlar bo'yicha yetakchi universitetlar: Ko'p tarmoqli tadqiqot (C9 ligasi) – Pekin universiteti, Tsinghua universiteti, Fudan universiteti; Muhandislik va texnika – Tsinghua, Shanxay Jiao Tong, Chjetszyan universiteti; Tibbiyot – Pekin Union tibbiyot kolleji (Xitoy tibbiyot fanlari akademiyasi); Xitoy tili – Pekin til va madaniyat universiteti (BLCU).",
+  "value": {
+   "value_text": "Comprehensive research (C9 League): Peking University, Tsinghua, Fudan; Engineering: Tsinghua, Shanghai Jiao Tong, Zhejiang University; Medicine: Peking Union Medical College; Chinese language: Beijing Language and Culture University.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Comprehensive: Peking University (C9)",
+    "Science & engineering: Tsinghua University (C9)",
+    "Comprehensive: Fudan University (C9)",
+    "Comprehensive/engineering: Zhejiang University",
+    "Medicine: Peking Union Medical College",
+    "Chinese language: BLCU"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tsinghua_University",
+    "quote": "The university has 22 schools and 59 departments, with faculties in science, engineering, humanities, law, medicine",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Peking_University",
+    "quote": "It is also a member of the C9 League . Founded in 1898 as the Imperial University of Peking",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Fudan_University",
+    "quote": "It is a member of the C9 League .",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Zhejiang_University",
+    "quote": "The university is part of Project 211 , Project 985 , and Double First-Class Construction .",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Peking_Union_Medical_College",
+    "quote": "Peking Union Medical College , concurrently known as the Chinese Academy of Medical Sciences , is a public medical college in Dongcheng, Beijing",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Beijing_Language_and_Culture_University",
+    "quote": "The university has the main aim of teaching the Chinese language and culture to foreign students .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "CN",
+  "attribute": "residence_path",
+  "value_uz": "Xitoyda talabalik maqomidan doimiy yashashga to'g'ridan-to'g'ri yo'l yo'q. Doimiy yashash ('Xitoy green card') asosan: Xitoyda kamida 4 yil uzluksiz ishlab (yuqori lavozim yoki dotsent/ilmiy daraja), so'nggi 4 yilda kamida 3 yil yashagan va soliq tarixi yaxshi bo'lganlarga; Xitoy fuqarosi yoki doimiy rezidentning turmush o'rtog'iga (nikoh ≥5 yil, Xitoyda 5 yil uzluksiz, har yili ≥9 oy yashash); investorlar va alohida hissa qo'shganlarga beriladi. Arizani ko'rib chiqish 6 oygacha. Odatiy yo'l: talaba → ish ruxsatnomasi → 4+ yil ish → doimiy yashash.",
+  "value": {
+   "value_text": "No direct student-to-PR path. Permanent residence mainly for: senior staff/associate professors who served ≥4 consecutive years with ≥3 years' residence in the last 4 and good tax record; spouses of Chinese citizens/PR holders (marriage ≥5 yrs, 5 yrs continuous residence, ≥9 months/yr); investors; outstanding contributors. Decision within 6 months.",
+   "number_min": 4,
+   "number_max": 5,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Chinese_Green_Card",
+    "quote": "Have served continuously for at least four years, resided in China for a cumulative period of no less than three years within the past four years, and maintained a good tax record.",
+    "language": "en"
+   },
+   {
+    "url": "https://isdplus.pku.edu.cn/info/1294/2626.htm",
+    "quote": "中国公民或者在中国获得永久居留资格的外国人的配偶，婚姻关系存续满5年、已在中国连续居留满5年、每年在中国居留不少于9个月且有稳定生活保障和住所的",
+    "language": "zh"
+   },
+   {
+    "url": "https://en.nia.gov.cn/n147423/n147478/n147715/c158291/content.html",
+    "quote": "Public security organs shall make decisions on approval or disapproval within six months from the date of accepting applications from foreign nationals for permanent residence in China.",
+    "language": "en"
+   }
+  ]
+ }
+]

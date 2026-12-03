@@ -1,0 +1,2972 @@
+[
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Politecnico di Torino",
+  "name_uz": "Turin politexnika universiteti",
+  "city": "Turin",
+  "website": "https://www.polito.it/en",
+  "attribute": "tuition",
+  "value_uz": "EIdan tashqari fuqarolar uchun yillik to'lov fuqarolik mamlakatining YaIM (PPP)ga bog'liq: minimal 600 EUR, maksimal 3 600 EUR. O'zbekiston fuqarolari uchun (2025/26 dan kirganlar, bakalavr va magistratura) — yiliga 761 EUR (mintaqaviy soliq va gerb yig'imi bilan). ISEE asosida kamaytirish ham mumkin.",
+  "value": {
+   "value_text": "Non-EU fee by citizenship GDP; Uzbekistan EUR 761/year (min 600, max 3,600)",
+   "number_min": 761,
+   "number_max": 761,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polito.it/sites/default/files/2025-10/ENG_Regolamento%20contribuz_immatricolati_post%20CDA_from25-26.pdf",
+    "quote": "UZBEKISTAN € 761.00",
+    "language": "en"
+   },
+   {
+    "url": "https://www.polito.it/sites/default/files/2025-10/ENG_Regolamento%20contribuz_immatricolati_post%20CDA_from25-26.pdf",
+    "quote": "the amount of the yearly comprehensive fee due may not be less than €600.00 (Tmin) and more than €3,600.00 (Tmax)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Milan",
+  "name_uz": "Milan universiteti (La Statale)",
+  "city": "Milan",
+  "website": "https://www.unimi.it/en",
+  "attribute": "official_website",
+  "value_uz": "Xorijiy diplomli abituriyentlar uchun xalqaro qabul portali (DreamApply): https://apply.unimi.it/ — bir o'quv yilida 3 tagacha dasturga ariza.",
+  "value": {
+   "value_text": "https://apply.unimi.it/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unimi.it/",
+    "quote": "This platform is designed exclusively for prospective students who hold a qualification issued by a non-Italian institution",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unimi.it/",
+    "quote": "You can apply for up to three degree programmes per academic year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Milan",
+  "name_uz": "Milan universiteti (La Statale)",
+  "city": "Milan",
+  "website": "https://www.unimi.it/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Xorijiy diplom bilan apply.unimi.it orqali ariza; magistratura uchun akademik tayyorgarlik va til ko'nikmalari akademik kengash tomonidan baholanadi, so'ng diplom tekshiruvi (credentials evaluation). Viza uchun ta'lim tiliga mos ravishda ingliz yoki italyan tili B2 darajasi talab qilinadi. Ariza to'lovi 30 EUR.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unimi.it/news/new/9-notice-all-visa-applicants",
+    "quote": "visa applicants are required to demonstrate a B2 level of proficiency in either Italian or English in order to obtain a study visa",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unimi.it/contents/content/6-evaluation-steps-open-enrolment-masters-degree-programmes",
+    "quote": "your academic background , i.e. whether you meet the qualification requirements for the Master’s degree in question",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Milan",
+  "name_uz": "Milan universiteti (La Statale)",
+  "city": "Milan",
+  "website": "https://www.unimi.it/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Cheklangan qabulli bakalavr (2026-yil mart) va magistratura (2026-yil 24-mart) chaqiruvlari bahorda ochiladi, aniq muddatlar har bir dastur chaqiruvida. Viza uchun Universitaly pre-enrolment 2026/27 uchun 2026-yil 31-iyulgacha. 2027/28 uchun ham shunga o'xshash jadval kutiladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unimi.it/news/new/8-universitaly---202627-pre-enrolment",
+    "quote": "the pre-enrolment application for the 2026/27 academic year must be submitted via the Universitaly platform by 31 July 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unimi.it/news/new/7-limited-enrolment-masters-degree-programmes-apply-now",
+    "quote": "This document contains all essential information, including application deadlines, the number of places available",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Florence",
+  "name_uz": "Florensiya universiteti",
+  "city": "Florence",
+  "website": "https://www.unifi.it/en",
+  "attribute": "official_website",
+  "value_uz": "Magistratura uchun xalqaro ariza portali: https://apply.unifi.it/ (xorijiy bakalavr diplomi bilan, erkin qabulli magistratura dasturlari).",
+  "value": {
+   "value_text": "https://apply.unifi.it/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unifi.it/",
+    "quote": "If you are a non-EU or a EU citizen holding a bachelor’s degree obtained outside Italy and you wish to apply for admission to non-restricted access master programs",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Florence",
+  "name_uz": "Florensiya universiteti",
+  "city": "Florence",
+  "website": "https://www.unifi.it/en",
+  "attribute": "application_deadlines",
+  "value_uz": "2026/27 magistratura: 1-qabul 2025-yil 10-dekabr – 2026-yil 6-fevral; 2-qabul 2026-yil 16-fevral – 17-aprel (vizaga muhtojlar uchun oxirgi imkoniyat); 3-qabul (15-iyun – 31-avgust) faqat EI fuqarolari va Italiyada yashovchilar uchun. 2027/28 muddatlari tez orada e'lon qilinadi (odatda dekabr–aprel).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-04-17",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unifi.it/news/new/28-20262027-academic-year-intake-rounds",
+    "quote": "First intake : from December 10, 2025 to February 6, 2026.",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unifi.it/news/new/28-20262027-academic-year-intake-rounds",
+    "quote": "Second intake : from February 16 to April 17, 2026.",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unifi.it/news/new/53-202728-academic-year-intake-rounds-coming-soon",
+    "quote": "We will soon publish the intake rounds for the 2027/28 academic year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Florence",
+  "name_uz": "Florensiya universiteti",
+  "city": "Florence",
+  "website": "https://www.unifi.it/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: bakalavr diplomi, akademik transkript, syllabus (bo'lsa), til sertifikati (bo'lsa), arxitektura uchun portfolio; EIdan tashqari nomzodlar — pasport. Hujjatlar ingliz, fransuz yoki ispan tilida bo'lmasa — italyancha rasmiy tarjima. Ariza to'lovi 20 EUR. Ingliz tilidagi dasturlar odatda B2 talab qiladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unifi.it/news/new/11-list-required-documents-application",
+    "quote": "Bachelor’s degree certificate (official provisional certificates of award may be accepted); Transcript of academic records; Syllabus (if available); Certificate of language proficiency (if any)",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unifi.it/contents/content/8-application-fee-payment-guide",
+    "quote": "Pay the 20 EUR application fee",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Turin",
+  "name_uz": "Turin universiteti",
+  "city": "Turin",
+  "website": "https://www.unito.it/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul portali Apply@UniTo: https://apply.unito.it/",
+  "value": {
+   "value_text": "https://apply.unito.it/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unito.it/en_GB/news/new/26-admission-rounds",
+    "quote": "Starting from the 2027–2028 academic year, the University will accept through Apply@Unito a maximum number of applications equal to four times the quota",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Turin",
+  "name_uz": "Turin universiteti",
+  "city": "Turin",
+  "website": "https://www.unito.it/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/28: 1-chaqiruv 2026-yil 25-noyabr – 2027-yil 29-yanvar (magistratura); 2-chaqiruv 2027-yil 19-fevral – 15-aprel (bakalavr va erkin qabulli 5–6 yillik dasturlar). Vizaga muhtojlar uchun har dasturda kvota; arizalar soni kvotaning 4 baravari bilan cheklanadi — erta topshiring.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-29",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unito.it/en_GB/news/new/26-admission-rounds",
+    "quote": "First admission call: November 25, 2026 – January 29, 2027 (open to all applicants wishing to apply for postgraduate degree programs ).",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unito.it/en_GB/news/new/26-admission-rounds",
+    "quote": "Second admission call: February 19 – April 15, 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Turin",
+  "name_uz": "Turin universiteti",
+  "city": "Turin",
+  "website": "https://www.unito.it/",
+  "attribute": "tuition",
+  "value_uz": "Yillik to'lov oilaviy moliyaviy holatga qarab: 2026/27 da 156 EUR dan 2 800 EUR gacha. Ariza to'lovi 70 EUR (bir yoki ikki dastur uchun).",
+  "value": {
+   "value_text": null,
+   "number_min": 156,
+   "number_max": 2800,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unito.it/courses/course/222",
+    "quote": "For the academic year 2026-27 the tuition fees ranged from 156€ to 2.800€ per year, depending on the student’s financial situation.",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unito.it/courses/course/222",
+    "quote": "Application fee €70 one-time",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Turin",
+  "name_uz": "Turin universiteti",
+  "city": "Turin",
+  "website": "https://www.unito.it/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ariza bilan birga xorijiy ta'lim tizimiga mos hujjatlar; magistratura uchun motivatsiya xati (ingliz/italyan), ayrim dasturlar uchun kredit talablari va ingliz tili sertifikati. Hujjatlar italyan, ingliz, fransuz yoki ispan tilida qabul qilinadi; keyinroq CIMEA hujjatlari so'ralishi mumkin.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unito.it/en_GB/news/new/13-required-documentation",
+    "quote": "motivation letter in English/Italian; additional documents required by some specific postgraduate degree programmes",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unito.it/en_GB/news/new/13-required-documentation",
+    "quote": "All documents uploaded in your online application are accepted in Italian, English, French or Spanish",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Pavia",
+  "name_uz": "Paviya universiteti",
+  "city": "Pavia",
+  "website": "https://portale.unipv.it/en",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar ariza portali: https://apply.unipv.eu/ (faqat xorijiy diplom egalari uchun; 3 tagacha dastur).",
+  "value": {
+   "value_text": "https://apply.unipv.eu/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unipv.eu/",
+    "quote": "This portal is ONLY for students holding a non-Italian diploma or degree who wish to apply for a Bachelor’s, Master’s or Single-Cycle Degree program at the University of Pavia.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Pavia",
+  "name_uz": "Paviya universiteti",
+  "city": "Pavia",
+  "website": "https://portale.unipv.it/en",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/28 (erkin qabulli dasturlar): 1-chaqiruv 2026-yil 12–18-noyabr; 2-chaqiruv 2027-yil 12–20-yanvar (EIdan tashqari nomzodlar uchun oxirgi); 3-chaqiruv (12–22-mart) faqat EI va Italiyada yashovchilar uchun. Ariza to'lovi 35 EUR.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-20",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unipv.eu/en_GB/news/new/93-application-calendar-202728",
+    "quote": "2nd CALL Opening Date: 12 January 2027 Deadline: 20 January 2027 at 23:59 ( CET )",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unipv.eu/en_GB/news/new/93-application-calendar-202728",
+    "quote": "1st CALL Opening Date: 12 November 2026 Deadline: 18 November 2026 at 23:59 ( CET )",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unipv.eu/en_GB/news/new/93-application-calendar-202728",
+    "quote": "Call dedicated to EU applicants . Non-EU applicants living in Italy with a regular residence permit can also apply",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Pavia",
+  "name_uz": "Paviya universiteti",
+  "city": "Pavia",
+  "website": "https://portale.unipv.it/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr/yagona sikl: kamida 12 yillik ta'limdan keyingi o'rta maktab diplomi; magistratura: kamida 3 yillik bakalavr diplomi. Mamlakatga xos hujjat talablari portalda.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unipv.eu/",
+    "quote": "you must hold a Secondary School Diploma awarded after a minimum of 12 years of education in total",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unipv.eu/",
+    "quote": "you must hold a Bachelor’s Degree (minimum 3 years of Higher Education studies)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Pavia",
+  "name_uz": "Paviya universiteti",
+  "city": "Pavia",
+  "website": "https://portale.unipv.it/en",
+  "attribute": "programs",
+  "value_uz": "30 ta ingliz tilidagi dastur: sun'iy intellekt (BSc/MSc), iqtisod va siyosat (MIBE, MEDIP, Finance, World Politics), muhandislik (Computer, Electrical, Electronic, Civil, Industrial Automation va b.), 6 yillik Harvey Medicine and Surgery, psixologiya, biotexnologiya, molekulyar biologiya, fizika, kimyo va b.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "B.Sc. Artificial Intelligence",
+    "M.Sc. Computer Engineering",
+    "M.Sc. Electronic Engineering",
+    "MA International Business & Entrepreneurship",
+    "Ma in Finance",
+    "Harvey Medicine and Surgery (6-year)",
+    "M.Sc. Molecular Biology and Genetics",
+    "BA Social Sciences for Global Challenges"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unipv.eu/en_GB/news/new/55-discover-our-english-taught-programs",
+    "quote": "At the University of Pavia, you will find 30 Programs taught in English.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Pavia",
+  "name_uz": "Paviya universiteti",
+  "city": "Pavia",
+  "website": "https://portale.unipv.it/en",
+  "attribute": "tuition",
+  "value_uz": "Viza bilan keladigan EIdan tashqari talabalar fuqarolikka bog'liq qat'iy stavka (flat rate) yoki oila daromadiga asoslangan to'lovni tanlashi mumkin (portal ma'lumotiga ko'ra qat'iy stavka yiliga ~390–4 550 EUR, daromadga asoslangan 156–3 985 EUR). Ariza to'lovi 35 EUR.",
+  "value": {
+   "value_text": null,
+   "number_min": 390,
+   "number_max": 4550,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unipv.eu/courses/course/70",
+    "quote": "Students may be eligible to apply for a flat rate or to tuition fees calculated according to their family income.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Milano-Bicocca",
+  "name_uz": "Milan-Bikokka universiteti",
+  "city": "Milan",
+  "website": "https://en.unimib.it/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul portali: https://apply.unimib.it/",
+  "value": {
+   "value_text": "https://apply.unimib.it/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unimib.it/en_GB/contents/content/10-fees-and-funding",
+    "quote": "Contribution for International Students (students with a non-italian citizenship, an access qualification achieved abroad and a foreign residence)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Milano-Bicocca",
+  "name_uz": "Milan-Bikokka universiteti",
+  "city": "Milan",
+  "website": "https://en.unimib.it/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun: 150 EUR depozit + 146 EUR (1-qism, 2026-yil 6-oktabrgacha) + yashash mamlakati guruhi (YaIM bo'yicha 3 guruh) va dastur sohasiga bog'liq qat'iy universitet to'lovi (2- va 3-qismlar: 15-yanvar va 14-may). Magistratura ariza to'lovi 30 EUR.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unimib.it/en_GB/contents/content/10-fees-and-funding",
+    "quote": "Fixed University Tuition Fee, determined according to the student's country of residence and the contribution area of the degree programme attended",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unimib.it/en_GB/contents/content/10-fees-and-funding",
+    "quote": "Countries are classified into three groups according to national GDP.",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unimib.it/en_GB/contents/content/10-fees-and-funding",
+    "quote": "A non-refundable fee of €150 must be paid either upon acceptance of the admission offer",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Milano-Bicocca",
+  "name_uz": "Milan-Bikokka universiteti",
+  "city": "Milan",
+  "website": "https://en.unimib.it/",
+  "attribute": "university_scholarships",
+  "value_uz": "Bicocca International Scholarship: har bir ingliz tilidagi bakalavr/magistratura dasturining eng yaxshi talabasiga yiliga 10 000 EUR (brutto) + o'qish to'lovidan ozod qilish, alohida ariza shart emas. Shuningdek DSU (daromadga asoslangan stipendiya, yotoqxona, oshxona).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bicocca International Scholarship (EUR 10,000/yr + fee waiver)",
+    "DSU Benefits (need-based)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unimib.it/en_GB/news/new/38-scholarship-programs",
+    "quote": "The scholarship amounts to €10,000 per year (gross) , plus an exemption from tuition fees.",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unimib.it/en_GB/news/new/38-scholarship-programs",
+    "quote": "No separate application is required: all applicants to eligible programmes are automatically considered for the scholarship.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Milano-Bicocca",
+  "name_uz": "Milan-Bikokka universiteti",
+  "city": "Milan",
+  "website": "https://en.unimib.it/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/28: cheklanmagan o'rinli dasturlar uchun 1-chaqiruv 2026-yil 22-oktabr – 22-dekabr; cheklangan o'rinli dasturlar uchun arizalar yanvarda ochiladi. Ingliz tili sertifikati 2027-yil 5-fevralgacha; Italiyaga kelish (viza) 2028-yil 31-yanvargacha.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-22",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unimib.it/en_GB/news/new/39-202728-applications-now-open",
+    "quote": "1st CALL : October 22nd, 2026/ December 22nd, 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unimib.it/en_GB/news/new/39-202728-applications-now-open",
+    "quote": "Applications will open in January.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Milano-Bicocca",
+  "name_uz": "Milan-Bikokka universiteti",
+  "city": "Milan",
+  "website": "https://en.unimib.it/",
+  "attribute": "admission_requirements",
+  "value_uz": "2027/28 dan boshlab ta'lim mamlakatiga qarab maxsus kirish talablari qo'llaniladi; bakalavr uchun TOLC/CEnT-S testi talab qilinishi mumkin; ingliz tili sertifikati (5 yil amal qiladi) yoki italyan tili (TOLC ITA L2 ≥48).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unimib.it/en_GB/news/new/64-revised-entry-requirements",
+    "quote": "Starting from the 2027/28 academic year, specific entry requirements will be applied to international students.",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unimib.it/en_GB/news/new/39-202728-applications-now-open",
+    "quote": "Italian language certificate or TOLC ITA L2 (minimum score required 48)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Ca' Foscari University of Venice",
+  "name_uz": "Venetsiya Ka' Foskari universiteti",
+  "city": "Venice",
+  "website": "https://www.unive.it/",
+  "attribute": "tuition",
+  "value_uz": "2026/27 EIdan tashqari talabalar uchun qat'iy to'lov (flat tax): OECD mamlakatlari — bakalavr 2 100 EUR, magistratura 2 300 EUR; MUR ro'yxatidagi past inson taraqqiyoti mamlakatlari — 700 EUR; qolgan mamlakatlar (O'zbekiston odatda shu toifada) — 1 300 EUR. Mintaqaviy soliq (192 EUR) va gerb yig'imi kiradi. Mintaqaviy stipendiyaga ariza berish mumkin.",
+  "value": {
+   "value_text": null,
+   "number_min": 700,
+   "number_max": 1300,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unive.it/pag/50473/",
+    "quote": "you are subject to a flat tax of 1,300 EUR for the 2026/2027 academic year",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unive.it/pag/50473/",
+    "quote": "you are subject to a flat fee of 700 EUR for the academic year 2026/2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unive.it/pag/50473/",
+    "quote": "All the amounts indicated above include regional tax for the right to study of 192.00 EUR as well as 16 EUR in stamp duty.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Ca' Foscari University of Venice",
+  "name_uz": "Venetsiya Ka' Foskari universiteti",
+  "city": "Venice",
+  "website": "https://www.unive.it/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: kamida 12 yillik maktab ta'limi va o'rta ma'lumot attestati; magistratura: Italiya bakalavriga teng diplom (kamida 3 yil, 180 ECTS). Dastur talab qilsa — til sertifikati. Ariza apply.unive.it orqali.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unive.it/pag/41327/",
+    "quote": "Applicants to bachelor's degree programmes must have completed at least 12 years of schooling and obtained a secondary school leaving qualification.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unive.it/pag/41327/",
+    "quote": "Applicants to master’s degree programmes must have obtained a bachelor’s degree that is equivalent to an Italian bachelor's degree (at least 3 years, 180 ECTS or equivalent).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Ca' Foscari University of Venice",
+  "name_uz": "Venetsiya Ka' Foskari universiteti",
+  "city": "Venice",
+  "website": "https://www.unive.it/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/28 qabul uchun arizalar 2026-yil dekabridan qabul qilinadi (fuqarolikka qarab bir necha raund, apply.unive.it). 2026/27 da vizaga muhtojlar uchun ro'yxatdan o'tishning oxirgi muddati 2026-yil 18-dekabr edi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unive.it/pag/12520/",
+    "quote": "For students wishing to apply for admission to begin a bachelor’s or master’s degree in the 2027/2028 academic year , Ca’ Foscari will begin accepting applications starting from December 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unive.it/pag/40976/",
+    "quote": "Final deadline to enrol in the 2026/2027 academic year: 18 December 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Ca' Foscari University of Venice",
+  "name_uz": "Venetsiya Ka' Foskari universiteti",
+  "city": "Venice",
+  "website": "https://www.unive.it/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar ariza portali: https://apply.unive.it/ ; xalqaro diplomlarni oldindan baholash sahifasi.",
+  "value": {
+   "value_text": "https://apply.unive.it/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unive.it/pag/12520/",
+    "quote": "The Welcome Unit verifies that applicants with an international entry qualification are eligible to enrol in their chosen programme(s) of study.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Università Cattolica del Sacro Cuore",
+  "name_uz": "Muqaddas Yurak katolik universiteti",
+  "city": "Milan",
+  "website": "https://international.unicatt.it/",
+  "attribute": "tuition",
+  "value_uz": "2 yillik magistratura (MSc): oila daromadi EIdan tashqarida bo'lsa — qat'iy yiliga 9 370 EUR; UCSC International Scholarship bilan 6 700 EUR gacha kamayadi. (Italiyada daromad: 3 800–11 500 EUR.)",
+  "value": {
+   "value_text": null,
+   "number_min": 6700,
+   "number_max": 9370,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.unicatt.it/ucscinternational-admission-and-tuition-tuition-fee-and-scholarships-4717",
+    "quote": "If your family's income is produced outside the European Union and associated states , the tuition fee is a flat rate of € 9,370 per year .",
+    "language": "en"
+   },
+   {
+    "url": "https://international.unicatt.it/ucscinternational-admission-and-tuition-tuition-fee-and-scholarships-4717",
+    "quote": "This scholarship provides a reduction on the full tuition fee, lowering it to € 6,700 per year .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Università Cattolica del Sacro Cuore",
+  "name_uz": "Muqaddas Yurak katolik universiteti",
+  "city": "Milan",
+  "website": "https://international.unicatt.it/",
+  "attribute": "university_scholarships",
+  "value_uz": "UCSC International Scholarship (EIdan tashqari daromadli talabalar uchun, onlayn arizada so'raladi; to'lovni 6 700 EUR gacha tushiradi, har yili yangilanadi), Invernizzi Foundation merit stipendiyalari, EDUCatt (DSU).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "UCSC International Scholarship",
+    "Invernizzi Foundation merit scholarships",
+    "EDUCatt DSU scholarships"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.unicatt.it/ucscinternational-admission-and-tuition-tuition-fee-and-scholarships-4717",
+    "quote": "You can apply for the UCSC International Scholarship during the online application.",
+    "language": "en"
+   },
+   {
+    "url": "https://international.unicatt.it/ucscinternational-admission-and-tuition-tuition-fee-and-scholarships-4717",
+    "quote": "Merit-based Invernizzi Foundation Scholarships",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Università Cattolica del Sacro Cuore",
+  "name_uz": "Muqaddas Yurak katolik universiteti",
+  "city": "Milan",
+  "website": "https://international.unicatt.it/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/28: bakalavr (masalan, Finance) — 2026-yil 4-noyabr – 2027-yil 17-fevral; 1 yillik Specialising Master — 4 raund (1-raund 2027-yil 10-mart – 5-may, 2-raund 6-may – 23-iyun ...). Vizaga muhtojlarga birinchi raundlarda topshirish tavsiya etiladi; muddatlar dasturga qarab farq qiladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-17",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.unicatt.it/ucscinternational-admission-and-tuition-application-timeline-finance",
+    "quote": "The application process opens on 4 November 2026, and closes on 17 February 2027.",
+    "language": "en"
+   },
+   {
+    "url": "https://international.unicatt.it/ucscinternational-applications-tuitions-application-timeline",
+    "quote": "We advise non-EU students who need a study visa to submit their application within the first three rounds.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Università Cattolica del Sacro Cuore",
+  "name_uz": "Muqaddas Yurak katolik universiteti",
+  "city": "Milan",
+  "website": "https://international.unicatt.it/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar sayti (ingliz tilidagi dasturlar, qabul va to'lovlar): https://international.unicatt.it/",
+  "value": {
+   "value_text": "https://international.unicatt.it/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.unicatt.it/ucscinternational-admission-and-tuition-tuition-fee-and-scholarships-4717",
+    "quote": "The tuition structure is not based on citizenship, but on where the student’s family income is produced.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Università Cattolica del Sacro Cuore",
+  "name_uz": "Muqaddas Yurak katolik universiteti",
+  "city": "Milan",
+  "website": "https://international.unicatt.it/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ariza faqat to'liq hujjatlar bilan qabul qilinadi; natija raund tugaganidan 4–8 hafta ichida. Joylar cheklangan, kuchli raqobat; ba'zi arizachilar kutish ro'yxatiga qo'yiladi. Kirish talablari (diplom, ingliz tili) dastur sahifasida.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.unicatt.it/ucscinternational-admission-and-tuition-application-timeline-finance",
+    "quote": "Your application will be accepted only if it is complete. Because there are limited spots and high competition , some applications may be placed on a waiting list .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Genoa",
+  "name_uz": "Genuya universiteti",
+  "city": "Genoa",
+  "website": "https://unige.it/en",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul (UniGeApply) sahifasi: https://unige.it/en/international-enrolment",
+  "value": {
+   "value_text": "https://unige.it/en/international-enrolment",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unige.it/en/international-enrolment",
+    "quote": "UniGeApply mandatory pre-selections for students with non-Italian qualifications",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Genoa",
+  "name_uz": "Genuya universiteti",
+  "city": "Genoa",
+  "website": "https://unige.it/en",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/28: vizaga muhtoj xorijiy diplomli talabalar uchun UniGeApply majburiy pre-seleksiyasi taxminan 2026-yil dekabr o'rtasidan 2027-yil mart oxirigacha (ariza to'lovi 30 EUR, 2 tagacha ariza). Aniq sanalar keyinroq e'lon qilinadi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unige.it/en/international-enrolment",
+    "quote": "EXPECTED OPENING: mid-December 2026 EXPECTED CLOSURE: end of March 2027 Submission fees (up to two assessment applications): 30 €",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Genoa",
+  "name_uz": "Genuya universiteti",
+  "city": "Genoa",
+  "website": "https://unige.it/en",
+  "attribute": "tuition",
+  "value_uz": "To'lov = gerb yig'imi (16 EUR) + mintaqaviy soliq + universitet hissasi; universitet hissasi ISEE-U bo'yicha hisoblanadi — xorijdagi oilalar uchun ISEE-U parificato (Italiyadagi CAF orqali). Aliseo stipendiyasi egalari faqat 16 EUR to'laydi. Hujjat taqdim etilmasa maksimal to'lov.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unige.it/en/fees-and-benefits",
+    "quote": "The university fee you have to pay is calculated according to the ISEE for university benefits (ISEE-U).",
+    "language": "en"
+   },
+   {
+    "url": "https://corsi.unige.it/en/corsi/11927/prospective-students-fees-taxes",
+    "quote": "you have to pay a student contribution (tuition fees), which consists of stamp tax , regional tax and university contribution and is paid in three instalments",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Genoa",
+  "name_uz": "Genuya universiteti",
+  "city": "Genoa",
+  "website": "https://unige.it/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Xorijiy diplom bilan barcha kurslarga kirish uchun UniGeApply pre-seleksiyasi majburiy; ingliz tilidagi kurslar uchun italyan tili talab qilinmaydi. Viza bilan kelganlar 2027-yil 25-yanvargacha Italiyaga kelishi va hujjatlarni topshirishi kerak (2026/27 misolida).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unige.it/en/international-enrolment",
+    "quote": "Knowledge of the Italian language is not required in the case of courses taught in English.",
+    "language": "en"
+   },
+   {
+    "url": "https://unige.it/en/international-enrolment",
+    "quote": "Deadline for arrival in Italy for visa applicant students : 25th January 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Rome Tor Vergata",
+  "name_uz": "Rim Tor Vergata universiteti",
+  "city": "Rome",
+  "website": "https://en.uniroma2.it/",
+  "attribute": "tuition",
+  "value_uz": "Xorijda daromadli xalqaro talabalar (2020/21 dan): ingliz tilidagi Business Administration, Finance and Banking, Economics, Global Governance, Farmatsiya, Tibbiyot kabi dasturlarda qat'iy yiliga 2 500 EUR; boshqa dasturlarda — rivojlanayotgan mamlakatlar uchun 500 EUR, qolganlar uchun 1 000 EUR (mintaqaviy soliq va gerb yig'imi alohida). ISEE parificato bilan qayta hisoblash mumkin.",
+  "value": {
+   "value_text": null,
+   "number_min": 500,
+   "number_max": 2500,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://farmacia.uniroma2.it/wp-content/uploads/2026/02/STUDENT-HANDBOOK-TOR-VERGATA-20252026.pdf",
+    "quote": "a fixed annual all-inclusive contribution of €2,500.00, even if they hold a Discolazio scholarship",
+    "language": "en"
+   },
+   {
+    "url": "https://farmacia.uniroma2.it/wp-content/uploads/2026/02/STUDENT-HANDBOOK-TOR-VERGATA-20252026.pdf",
+    "quote": "€500.00 for students from so-called developing countries as defined by MUR Decree No. 166 of March 3, 2025",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Rome Tor Vergata",
+  "name_uz": "Rim Tor Vergata universiteti",
+  "city": "Rome",
+  "website": "https://en.uniroma2.it/",
+  "attribute": "admission_requirements",
+  "value_uz": "Vizaga muhtoj EIdan tashqari nomzodlar pre-enrolment arizasini faqat Universitaly orqali topshiradi; xorijiy diplom formal baholanadi (ta'lim davomiyligi, muassasa, haqiqiylik). Italyan tilidagi dasturlar uchun italyan tili sinovi; viza uchun oyiga 534,41 EUR (yiliga 6 947,33 EUR) mablag' isboti.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://farmacia.uniroma2.it/wp-content/uploads/2026/02/STUDENT-HANDBOOK-TOR-VERGATA-20252026.pdf",
+    "quote": "Non-EU citizens residing abroad must submit their pre-enrollment application exclusively on the Universitaly platform",
+    "language": "en"
+   },
+   {
+    "url": "https://farmacia.uniroma2.it/wp-content/uploads/2026/02/STUDENT-HANDBOOK-TOR-VERGATA-20252026.pdf",
+    "quote": "This amount is quantified as €534.41 per month for each month of the academic year, totaling €6,947.33 annually.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Rome Tor Vergata",
+  "name_uz": "Rim Tor Vergata universiteti",
+  "city": "Rome",
+  "website": "https://en.uniroma2.it/",
+  "attribute": "official_website",
+  "value_uz": "Ingliz tilidagi sayt va kurslar katalogi: https://en.uniroma2.it/ (catalogocorsi.uniroma2.it); xalqaro arizalar applynow.uniroma2.it orqali.",
+  "value": {
+   "value_text": "https://en.uniroma2.it/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.uniroma2.it/",
+    "quote": "CATALOGO CORSI - COURSES CATALOGUE",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Camerino",
+  "name_uz": "Kamerino universiteti",
+  "city": "Camerino",
+  "website": "https://international.unicam.it/",
+  "attribute": "tuition",
+  "value_uz": "2025/26 to'liq yillik to'lov: EIdan tashqari va OECDga a'zo bo'lmagan mamlakatlar fuqarolari (O'zbekiston) — 556 EUR; MUR ro'yxatidagi kambag'al/rivojlanayotgan mamlakatlar — 456 EUR; EI/OECD — 956 EUR. Juda arzon.",
+  "value": {
+   "value_text": null,
+   "number_min": 456,
+   "number_max": 556,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.unicam.it/admissions/tuition-fees-2025-26",
+    "quote": "Non-EU and extra-OCSE CITIZENS The total tuition fee amount is €5 56",
+    "language": "en"
+   },
+   {
+    "url": "https://miiscrivo.unicam.it/fees-foreign-students",
+    "quote": "students from non-OECD countries that are not identified by the Ministry of Educations, Research, and University as “particularly poor and developing countries”: an annual fee of € 300 shall apply",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Camerino",
+  "name_uz": "Kamerino universiteti",
+  "city": "Camerino",
+  "website": "https://international.unicam.it/",
+  "attribute": "application_deadlines",
+  "value_uz": "2026/27 pre-admission (dastlabki baholash) arizasi muddati 2026-yil 31-mart edi (EIdan tashqari uchun yopilgan). 2027/28 uchun ham shunga o'xshash — mart oxirigacha kutiladi; baholash 3–4 hafta.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-03-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.unicam.it/admissions/pre-admissions-2026-2027",
+    "quote": "PRELIMINARY EVALUATION APPLICATION FOR PRE-ADMISSION - ACADEMIC YEAR 26/27 (deadline 31 March 2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Camerino",
+  "name_uz": "Kamerino universiteti",
+  "city": "Camerino",
+  "website": "https://international.unicam.it/",
+  "attribute": "admission_requirements",
+  "value_uz": "Onlayn ro'yxatdan o'tib 'Domanda di valutazione preventiva' topshiriladi (to'lov 20 EUR); mamlakatga xos hujjatlar ro'yxati. Ingliz tilidagi kurslar uchun Cambridge/IELTS/TOEFL ixtiyoriy (MOI qabul qilinmaydi); italyan tilidagi kurslar uchun italyan B2.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.unicam.it/admissions/pre-admissions-2026-2027",
+    "quote": "For courses taught in English applicants can upload one of the following certificates (not mandatory): Cambridge, IELTS, TOEFL.",
+    "language": "en"
+   },
+   {
+    "url": "https://international.unicam.it/admissions/pre-admissions-2026-2027",
+    "quote": "Submit your application and pay the fee of 20€.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Camerino",
+  "name_uz": "Kamerino universiteti",
+  "city": "Camerino",
+  "website": "https://international.unicam.it/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilidagi magistratura: Biological Sciences (Molecular Diagnostics and Biotechnology; Nutrition), Chemistry, Computer Science (4 yo'nalish), Geoenvironmental Resources and Risks, Mathematics and Applications, Physics.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Computer Science",
+    "MSc Mathematics and Applications",
+    "MSc Physics",
+    "MSc Chemistry",
+    "MSc Geoenvironmental Resources and Risks",
+    "MSc Biological Sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.unicam.it/courses/master",
+    "quote": "Computer Science in English (4 curricula)",
+    "language": "en"
+   },
+   {
+    "url": "https://international.unicam.it/courses/master",
+    "quote": "Mathematics and Applications in English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Camerino",
+  "name_uz": "Kamerino universiteti",
+  "city": "Camerino",
+  "website": "https://international.unicam.it/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar sayti: https://international.unicam.it/",
+  "value": {
+   "value_text": "https://international.unicam.it/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.unicam.it/admissions-info",
+    "quote": "This section provides information to prospective International students on applying for undergraduate and graduate degrees",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Parma",
+  "name_uz": "Parma universiteti",
+  "city": "Parma",
+  "website": "https://en.unipr.it/",
+  "attribute": "official_website",
+  "value_uz": "Vizaga muhtoj xalqaro talabalar uchun ariza portali: https://apply.unipr.it/",
+  "value": {
+   "value_text": "https://apply.unipr.it/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unipr.it/",
+    "quote": "THIS IS UNIVERSITY OF PARMA ’S APPLICATION PORTAL FOR INTERNATIONAL STUDENTS WHO NEED A STUDY VISA",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Parma",
+  "name_uz": "Parma universiteti",
+  "city": "Parma",
+  "website": "https://en.unipr.it/",
+  "attribute": "tuition",
+  "value_uz": "Yillik to'lov oila moliyaviy holatiga qarab 0 dan maksimal 2 000 EUR gacha; ro'yxatdan o'tishda qat'iy 156 EUR ma'muriy to'lov; ariza to'lovi 30 EUR (bir chaqiruvda 3 tagacha ariza). ER.GO mintaqaviy stipendiyasi mavjud.",
+  "value": {
+   "value_text": null,
+   "number_min": 0,
+   "number_max": 2000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unipr.it/courses/course/1",
+    "quote": "Tuition fees range from 0 to 2000 euros maximum, depending on the family’s financial situation.",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unipr.it/courses/course/1",
+    "quote": "Administration fee €156 one-time",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Parma",
+  "name_uz": "Parma universiteti",
+  "city": "Parma",
+  "website": "https://en.unipr.it/",
+  "attribute": "admission_requirements",
+  "value_uz": "Hujjatlar: pasport, transkript, o'rta maktab attestati/diplom, CV, motivatsiya xati, til sertifikati. Ingliz tilidagi dasturlar uchun masalan FCE/CAE, IELTS 5.5+ yoki TOEFL 69+.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unipr.it/courses/course/1",
+    "quote": "Accepted proof of proficiency: FCE or CAE, IELTS 5.5+ or TOEFL 69+",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unipr.it/courses/course/1",
+    "quote": "• Valid Passport • Academic transcript/Marksheet;",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Parma",
+  "name_uz": "Parma universiteti",
+  "city": "Parma",
+  "website": "https://en.unipr.it/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/28 uchun qabul tartibi, muddatlar va talablar bir necha hafta ichida apply.unipr.it'da e'lon qilinadi (2026-yil noyabr holatiga). Odatda qishdan bahorgacha bir necha chaqiruv.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unipr.it/news/new/8-next-call-27-28",
+    "quote": "All information about admission procedures, deadlines and entry requirements for the 2027/2028 academic year will be available on this website in a few weeks.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Parma",
+  "name_uz": "Parma universiteti",
+  "city": "Parma",
+  "website": "https://en.unipr.it/",
+  "attribute": "university_scholarships",
+  "value_uz": "Mintaqaviy ER.GO stipendiyasi va boshqa imtiyozlar (yotoqxona va b.) — xorijdagi oila daromad/mulk hujjatlari asosida.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "ER.GO regional scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipr.it/en/node/112079",
+    "quote": "The agency responsible for the right to higher education in Emilia-Romagna is called Er.go.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Bergamo",
+  "name_uz": "Bergamo universiteti",
+  "city": "Bergamo",
+  "website": "https://en.unibg.it/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro ariza portali: https://apply.unibg.it/",
+  "value": {
+   "value_text": "https://apply.unibg.it/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unibg.it/news/new/6-fees-grants-and-scholarships",
+    "quote": "The University of Bergamo supports international students through scholarships and tuition fee waivers.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Bergamo",
+  "name_uz": "Bergamo universiteti",
+  "city": "Bergamo",
+  "website": "https://en.unibg.it/",
+  "attribute": "tuition",
+  "value_uz": "O'qish to'lovi oila daromadiga bog'liq: 1-qism 0–200 EUR, 2-qism 0–2 600 EUR (jami ~0–2 800 EUR/yil) + kelganda ro'yxatdan o'tish solig'i 130/160/190 EUR + 16 EUR gerb yig'imi. Pre-evaluation 30 EUR, pre-enrolment 52 EUR.",
+  "value": {
+   "value_text": null,
+   "number_min": 0,
+   "number_max": 2800,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unibg.it/courses/course/14",
+    "quote": "Tuition Fee – second instalment: from €0.00 to € 2,600.00 depending on the student’s family income",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unibg.it/courses/course/14",
+    "quote": "Tuition Fee – first instalment: from €0.00 to € 200.00 depending on the student’s family income",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Bergamo",
+  "name_uz": "Bergamo universiteti",
+  "city": "Bergamo",
+  "website": "https://en.unibg.it/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: bakalavr diplomi (yoki bitirish kutilayotgani haqida ma'lumotnoma); ingliz tili B2 (IELTS 5.5–6.5, TOEFL iBT 79–95 va b.). Hujjatlar ingliz yoki italyan tilida; asl nusxalar kelganda ko'rsatiladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unibg.it/courses/course/14",
+    "quote": "Language requirements English B2 Level. Below certificates are accepted: IELTS 5.5 – 6.5 TOEFL IBT 79 – 95",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Bergamo",
+  "name_uz": "Bergamo universiteti",
+  "city": "Bergamo",
+  "website": "https://en.unibg.it/",
+  "attribute": "university_scholarships",
+  "value_uz": "Xalqaro talabalar uchun stipendiyalar va o'qish to'lovidan ozod qilish, universitet yotoqxonalari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "UniBG scholarships for international students",
+    "Tuition fee waivers"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unibg.it/news/new/6-fees-grants-and-scholarships",
+    "quote": "The University of Bergamo supports international students through scholarships and tuition fee waivers.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Free University of Bozen-Bolzano",
+  "name_uz": "Botsen-Boltsano erkin universiteti",
+  "city": "Bolzano",
+  "website": "https://www.unibz.it/en/",
+  "attribute": "tuition",
+  "value_uz": "O'qish to'lovi yiliga taxminan 1 200 EUR (ikki qismda). Yashash xarajati oyiga kamida ~800 EUR. Xorijda yashovchi EIdan tashqari talabalar viloyat stipendiyasiga faqat 1 yildan keyin ariza bera oladi.",
+  "value": {
+   "value_text": null,
+   "number_min": 1200,
+   "number_max": 1200,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibz.it/applicants/international/international-degree-seeking-applicants/degree-seeking-non-eu-citizens-living-abroad",
+    "quote": "Tuition fees for studying at unibz amount to ca. 1200€ per year (to be paid in two instalments).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unibz.it/applicants/international/international-degree-seeking-applicants/degree-seeking-non-eu-citizens-living-abroad",
+    "quote": "you will need at least € 800 per month for living",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Free University of Bozen-Bolzano",
+  "name_uz": "Botsen-Boltsano erkin universiteti",
+  "city": "Bolzano",
+  "website": "https://www.unibz.it/en/",
+  "attribute": "official_website",
+  "value_uz": "EIdan tashqari (xorijda yashovchi) abituriyentlar sahifasi: https://www.unibz.it/applicants/international/international-degree-seeking-applicants/degree-seeking-non-eu-citizens-living-abroad",
+  "value": {
+   "value_text": "https://www.unibz.it/applicants/international/international-degree-seeking-applicants/degree-seeking-non-eu-citizens-living-abroad",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibz.it/applicants/international/international-degree-seeking-applicants/degree-seeking-non-eu-citizens-living-abroad",
+    "quote": "Non-EU citizens living in Italy should check the specific page .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Free University of Bozen-Bolzano",
+  "name_uz": "Botsen-Boltsano erkin universiteti",
+  "city": "Bolzano",
+  "website": "https://www.unibz.it/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Xorijda yashovchi EIdan tashqari fuqarolar faqat Early Bird bosqichida ariza bera oladi (odatda mart–aprel). 2027/28 misol: Master in Energy Engineering — 2027-yil 1-mart – 28-aprel (peshingacha); EIdan tashqari uchun atigi 10 o'rin. Ariza to'lovi 50 EUR.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-28",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibz.it/applicants/international/international-degree-seeking-applicants/degree-seeking-non-eu-citizens-living-abroad",
+    "quote": "Non-EU citizens living abroad can only apply during the Early Bird Application (usually from March to April). The application fee is 50€.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unibz.it/assets/CoursesPDF/master-in-energy-engineering_admission-information_en_GB.pdf",
+    "quote": "Early Bird Application Application: 01/03 - 28/04/2027 (by noon local time)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Free University of Bozen-Bolzano",
+  "name_uz": "Botsen-Boltsano erkin universiteti",
+  "city": "Bolzano",
+  "website": "https://www.unibz.it/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: kamida 12 yillik o'rta ta'limdan keyingi diplom; magistratura: dastur talablariga mos bakalavr. Tillar — birinchi talab: dastur sahifasidagi til darajasi (masalan Energy Engineering uchun ingliz B2), tan olingan sertifikat yoki unibz til imtihoni.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibz.it/applicants/international/international-degree-seeking-applicants/degree-seeking-non-eu-citizens-living-abroad",
+    "quote": "You need to have a qualification that is equivalent to the Italian secondary school diploma and that has been or will be obtained at the end of at least 12 years of secondary education.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unibz.it/assets/CoursesPDF/master-in-energy-engineering_admission-information_en_GB.pdf",
+    "quote": "Entry level (to gain admission) English: B2",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Naples Federico II",
+  "name_uz": "Neapol Federiko II universiteti",
+  "city": "Naples",
+  "website": "https://www.unina.it/en/home",
+  "attribute": "tuition",
+  "value_uz": "EIdan tashqari talabalar uchun deyarli bepul: faqat mintaqaviy soliq 140 EUR/yil + 16 EUR gerb yig'imi (universitet to'lovi yo'q). EI talabalari qo'shimcha 200 EUR to'laydi.",
+  "value": {
+   "value_text": null,
+   "number_min": 156,
+   "number_max": 156,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.international.unina.it/admission-regulation/",
+    "quote": "Non-european students €140/year regional fee (compulsory) + €16.00 legal stamp (compulsory)",
+    "language": "en"
+   },
+   {
+    "url": "https://eeit.dieti.unina.it/index.php/tuition-fees",
+    "quote": "The University of Naples Federico II encourages and supports international non-EU students with very affordable (almost null) tuition fees",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Naples Federico II",
+  "name_uz": "Neapol Federiko II universiteti",
+  "city": "Naples",
+  "website": "https://www.unina.it/en/home",
+  "attribute": "application_deadlines",
+  "value_uz": "EIdan tashqari nomzodlar uchun Universitaly orqali universitetga pre-enrolment muddati 2026-yil 15-iyun (2026/27); Italiya elchixonasiga viza arizasi 2026-yil 30-noyabrgacha. Universitet viza uchun qabul xati bermaydi — dastur talablari alohida tekshiriladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-06-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.international.unina.it/admission-regulation/",
+    "quote": "JUNE – 15 – 2026 – Pre-enrolment application deadline to University of Naples Federico II.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.international.unina.it/admission-regulation/",
+    "quote": "NOVEMBER – 30 – 2026 – Deadline for submitting the Visa Application at Iyalian Embassies /Consulates.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Naples Federico II",
+  "name_uz": "Neapol Federiko II universiteti",
+  "city": "Naples",
+  "website": "https://www.unina.it/en/home",
+  "attribute": "admission_requirements",
+  "value_uz": "Pre-enrolment faqat Universitaly orqali; italyan tilidagi kurslar uchun italyan B2 (CLIQ sertifikati yoki test); ingliz tilidagi kurslar uchun italyan B2 talab qilinmaydi (viza uchun IELTS/TOEFL foydali). Xorijiy diplom, tarjima/legalizatsiya, CIMEA yoki 'dichiarazione di valore'.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.international.unina.it/admission-regulation/",
+    "quote": "The pre-enrolment application is made exclusively through the Universitaly portal",
+    "language": "en"
+   },
+   {
+    "url": "https://www.international.unina.it/admission-regulation/",
+    "quote": "If you choose a three-year, five-year or single-cycle degree course in ENGLISH , level B2 Italian language proficiency is not required .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Naples Federico II",
+  "name_uz": "Neapol Federiko II universiteti",
+  "city": "Naples",
+  "website": "https://www.unina.it/en/home",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar sayti: https://www.international.unina.it/ (qabul qoidalari: /admission-regulation/)",
+  "value": {
+   "value_text": "https://www.international.unina.it/admission-regulation/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.international.unina.it/admission-regulation/",
+    "quote": "Do you want to enroll at the University of Naples and are you a NON-EUROPEAN STUDENT?",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Siena",
+  "name_uz": "Siyena universiteti",
+  "city": "Siena",
+  "website": "https://en.unisi.it/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul ma'lumot portali: https://admission.unisi.it/ ; ariza portali: https://apply.unisi.it/ (yiliga 3 tagacha dastur).",
+  "value": {
+   "value_text": "https://admission.unisi.it/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unisi.it/news/new/45-questions-read-our-guide",
+    "quote": "Check our new information portal entirely dedicated to internationals interested in becoming students at the University of Siena.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Siena",
+  "name_uz": "Siyena universiteti",
+  "city": "Siena",
+  "website": "https://en.unisi.it/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/28 qabul arizalari 2026-yil noyabrda ochiladi (apply.unisi.it). Pre-deadline'gacha topshirilgan arizalarga 4 hafta ichida javob beriladi; cheklangan qabulli dasturlar uchun alohida chaqiruv.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unisi.it/",
+    "quote": "The next intake for admissions 2027/28 will open in November 2026.",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unisi.it/news/new/51-pre-deadline",
+    "quote": "Students who submit their application by the pre-deadline will receive a response within four weeks of that date.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Siena",
+  "name_uz": "Siyena universiteti",
+  "city": "Siena",
+  "website": "https://en.unisi.it/",
+  "attribute": "tuition",
+  "value_uz": "Yillik to'lov Talabalar hissasi reglamentiga (Regolamento per la Contribuzione Studentesca) ko'ra hisoblanadi va qismlarga bo'lib to'lanadi; miqdorni onlayn simulyatorda hisoblash mumkin. Ariza to'lovi har bir dastur uchun ~49,90 EUR; to'lovdan ozod qilish faqat stipendiyalar orqali.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.unisi.it/?p=1204",
+    "quote": "Annual tuition fees and instalments can be calculated using the online simulator .",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.unisi.it/?p=1204",
+    "quote": "Fee waivers are not available, except through the scholarships and funding programmes listed on the Scholarship web page.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Siena",
+  "name_uz": "Siyena universiteti",
+  "city": "Siena",
+  "website": "https://en.unisi.it/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tilidagi dasturlar uchun kamida B2 ingliz tili (italyan tilidagilar uchun A2 ingliz + italyan tili); tan olingan sertifikat yoki ingliz tilida o'qiganlik isboti. Qabul xati asosida Universitaly orqali viza.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.unisi.it/?p=1944",
+    "quote": "For programs taught in English , fluency in the language is required and a minimum B2 level English proficiency is required.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Siena",
+  "name_uz": "Siyena universiteti",
+  "city": "Siena",
+  "website": "https://en.unisi.it/",
+  "attribute": "university_scholarships",
+  "value_uz": "Siena International Excellence Scholarships (tanlangan magistratura dasturlari uchun), DSU Toscana mintaqaviy stipendiyasi (bepul ovqat va yotoqxona; chaqiruv odatda iyul–sentabr), qochqinlar uchun stipendiyalar, Italiya hukumati (MAECI) stipendiyalari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Siena International Excellence Scholarships",
+    "DSU Toscana scholarship",
+    "MAECI Italian Government scholarships"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.unisi.it/?p=1218",
+    "quote": "the University of Siena is providing grants to honor distinguished international students and encourage their enrolment in selected Master’s degree programs",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.unisi.it/?p=1218",
+    "quote": "Scholarship winners receive free access to the dining services of DSU Toscana (university canteen) and are entitled to free accommodation (subject to availability).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Siena",
+  "name_uz": "Siyena universiteti",
+  "city": "Siena",
+  "website": "https://en.unisi.it/",
+  "attribute": "dorm_cost",
+  "value_uz": "Siyenada universitet yotoqxonasi oyiga ~200–400 EUR, talabalar kvartirasida xona 300–450 EUR.",
+  "value": {
+   "value_text": null,
+   "number_min": 200,
+   "number_max": 400,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.unisi.it/?p=1226",
+    "quote": "a room in a university dormitory might cost between €200 and €400 per month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Trieste",
+  "name_uz": "Triyest universiteti",
+  "city": "Trieste",
+  "website": "https://portale.units.it/en",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar ariza portali: https://apply.units.it/",
+  "value": {
+   "value_text": "https://apply.units.it/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.units.it/",
+    "quote": "If you have obtained your entry qualification outside Italy, and you wish to apply for admission to a bachelor’s or master’s degree programme, here is where you have to apply.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Trieste",
+  "name_uz": "Triyest universiteti",
+  "city": "Trieste",
+  "website": "https://portale.units.it/en",
+  "attribute": "tuition",
+  "value_uz": "Barcha kurslar uchun bir xil tizim: mintaqaviy soliq 0–160 EUR + umumiy hissa 0–3 105 EUR + gerb yig'imi. Xorijda yashovchilar uchun to'lov avtomatik ravishda qat'iy va kamaytirilgan stavkada hisoblanadi (oldingi yillarda ~300 EUR + soliqlar).",
+  "value": {
+   "value_text": null,
+   "number_min": 0,
+   "number_max": 3105,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://degree.units.it/en/node/799",
+    "quote": "If you are resident abroad your taxes will automatically be calculated at a flat and reduced rate",
+    "language": "en"
+   },
+   {
+    "url": "https://degree.units.it/en/node/799",
+    "quote": "all-inclusive contribution : from 0.00 to 3.105,00 euro",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Trieste",
+  "name_uz": "Triyest universiteti",
+  "city": "Trieste",
+  "website": "https://portale.units.it/en",
+  "attribute": "application_deadlines",
+  "value_uz": "2026/27 malaka baholash arizalari 2 raundda: 2025-yil 15-dekabr – 2026-yil 15-yanvar va 2026-yil 15-fevral – 30-aprel (40 EUR, 3 tagacha dastur). Yozgi qabul (31-avgustgacha) faqat EI va Italiyada yashovchilar uchun. 2027/28 uchun ham dekabr–aprel kutiladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-04-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.units.it/news/new/26-2026-2027-intake",
+    "quote": "Prospective students can apply for an assessment during 2 rounds: 1) 15th December 2025-15th January 2026 2) 15th February-30th April 2026 An application fee of €40,00 will be charged.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Trieste",
+  "name_uz": "Triyest universiteti",
+  "city": "Trieste",
+  "website": "https://portale.units.it/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Har bir dastur uchun CEnT-S, TOLC va til talablari qabul bo'limida; ariza to'lovi invoys chiqqanidan 7 kun ichida to'lanishi shart. Ustuvor mamlakatlar ro'yxati (Albaniya, Serbiya, Vyetnam, Braziliya va b.) — O'zbekiston kirmaydi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.units.it/news/new/29-admission-requirements",
+    "quote": "For information about each programme admission requirements, such as CENTS , TOLC , and language requirements, please contact the Admission office.",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.units.it/news/new/27-application-fee-deadline",
+    "quote": "The application fee deadline is 7 days after the fee was issued.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Bari Aldo Moro",
+  "name_uz": "Bari Aldo Moro universiteti",
+  "city": "Bari",
+  "website": "https://www.uniba.it/en",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro ariza portali (DreamApply): https://apply.uniba.it/",
+  "value": {
+   "value_text": "https://apply.uniba.it/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uniba.it/it/studenti/segreterie-studenti/studenti-stranieri/brochure-uniba-2026-2027.pdf",
+    "quote": "Pre-enrolment and visa-related procedures (for non-EU students) Universitaly",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Bari Aldo Moro",
+  "name_uz": "Bari Aldo Moro universiteti",
+  "city": "Bari",
+  "website": "https://www.uniba.it/en",
+  "attribute": "tuition",
+  "value_uz": "To'lov: gerb yig'imi + mintaqaviy soliq + yillik umumiy hissa (4 qismda); miqdor ISEE / ISEE parificato (xorijdagi oila daromadi) va akademik natijaga qarab hisoblanadi. Tafsilotlar Talabalar hissasi reglamentida.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uniba.it/it/studenti/segreterie-studenti/studenti-stranieri/brochure-uniba-2026-2027.pdf",
+    "quote": "The total amount of tuition fees and contributions is calculated based on: • ISEE / Parified ISEE • Academic merit, where applicable",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Bari Aldo Moro",
+  "name_uz": "Bari Aldo Moro universiteti",
+  "city": "Bari",
+  "website": "https://www.uniba.it/en",
+  "attribute": "university_scholarships",
+  "value_uz": "Vizaga muhtoj xorijdagi EIdan tashqari talabalar uchun 40 ta yillik stipendiya: yiliga 5 000 EUR (brutto), 3 yilgacha; 2026/27 ariza muddati 2026-yil 31-iyul. ADISU mintaqaviy stipendiya va yotoqxona.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "UniBa 40 annual scholarships for non-EU students (EUR 5,000/yr)",
+    "ADISU Puglia regional scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uniba.it/it/studenti/segreterie-studenti/studenti-stranieri/call-for-applications-40-annual-scholarships-for-international-students-2026-27.pdf",
+    "quote": "The University recognizes a flat rate scholarship for the amount of € 5,000.00 (gross of charges to be borne by the beneficiary) for each year and up to a maximum of three years.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uniba.it/it/studenti/segreterie-studenti/studenti-stranieri/call-for-applications-40-annual-scholarships-for-international-students-2026-27.pdf",
+    "quote": "Applications can be submitted in response to this Call within the deadline, no later than 11:59 p.m. CEST on July 31st, 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Bari Aldo Moro",
+  "name_uz": "Bari Aldo Moro universiteti",
+  "city": "Bari",
+  "website": "https://www.uniba.it/en",
+  "attribute": "application_deadlines",
+  "value_uz": "DreamApply'da xorijiy diplomni oldindan baholash, so'ng Universitaly pre-enrolment (vazirlik muddatlari, odatda iyulgacha). Xalqaro stipendiya arizasi 2026/27 uchun 2026-yil 31-iyulgacha; stipendiya uchun 2026-yil 30-noyabrgacha ro'yxatdan o'tish shart.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uniba.it/it/studenti/segreterie-studenti/studenti-stranieri/call-for-applications-40-annual-scholarships-for-international-students-2026-27.pdf",
+    "quote": "Applications can be submitted in response to this Call within the deadline, no later than 11:59 p.m. CEST on July 31st, 2026.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uniba.it/it/studenti/segreterie-studenti/studenti-stranieri/brochure-uniba-2026-2027.pdf",
+    "quote": "Book a visa appointment following the official deadlines set by the Ministry of University and Research.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Bari Aldo Moro",
+  "name_uz": "Bari Aldo Moro universiteti",
+  "city": "Bari",
+  "website": "https://www.uniba.it/en",
+  "attribute": "admission_requirements",
+  "value_uz": "DreamApply'da diplomlarni oldindan baholash (ariza to'lovi bilan), qabul/shartli qabuldan keyin Universitaly orqali viza; italyan tilidagi kurslar uchun italyan tili sinovi. Ingliz tilidagi bakalavr, yagona sikl va magistratura dasturlari mavjud.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uniba.it/it/studenti/segreterie-studenti/studenti-stranieri/brochure-uniba-2026-2027.pdf",
+    "quote": "An application fee must be paid via bank transfer through the DreamApply platform for the pre-evaluation of foreign qualifications.",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.uniba.it/",
+    "quote": "If you are an Extra – Eu student residing abroad and you want to enroll in a course of study taught in italian, you have to demonstrate that you have a suitable level of italian language proficiency",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Cagliari",
+  "name_uz": "Kalyari universiteti",
+  "city": "Cagliari",
+  "website": "https://www.unica.it/",
+  "attribute": "tuition",
+  "value_uz": "To'lov oila daromadiga bog'liq: yiliga 0 – 3 447,10 EUR; ISEE ≤ 24 335,11 EUR bo'lsa 1-yil bepul. Gerb yig'imi 16 EUR har doim. Juda kambag'al mamlakatlar ro'yxatidagilar to'liq ozod (O'zbekiston ro'yxatda yo'q). ERSU stipendiyasi egalari ozod.",
+  "value": {
+   "value_text": null,
+   "number_min": 0,
+   "number_max": 3447.1,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.unica.it/sites/international/files/2026-01/Enrollment%20fees%20University%20of%20Cagliari%202026.pdf",
+    "quote": "The enrolment fees depend on the student family income, and range between 0 and 3447.10 €/year",
+    "language": "en"
+   },
+   {
+    "url": "https://en.unica.it/sites/international/files/2026-01/Enrollment%20fees%20University%20of%20Cagliari%202026.pdf",
+    "quote": "for an ISEE “Equivalent Economic Situation Indicator” ≤ 24,335.11 € no enrolment fee is due for the first year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Cagliari",
+  "name_uz": "Kalyari universiteti",
+  "city": "Cagliari",
+  "website": "https://www.unica.it/",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura (2026/27): majburiy malaka oldindan baholash 2026-yil 5-iyulgacha (DreamApply yoki onlayn forma); o'rinlardan ko'p ariza tushgani sababli muddatidan oldin yopilgan. 2027/28 uchun ham bahor–yoz, erta topshirish tavsiya etiladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-05",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://segreterie.unica.it/scienzepolitiche/?p=5755",
+    "quote": "MANDATORY PRE-ASSESSMENT OF QUALIFICATIONS: by 5 July 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://segreterie.unica.it/scienzepolitiche/?p=5755",
+    "quote": "As we have received more applications than the number of places available for international students, it is no longer possible to apply for admission to Master’s degree programmes for the 2026/2027 academic year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Cagliari",
+  "name_uz": "Kalyari universiteti",
+  "city": "Cagliari",
+  "website": "https://www.unica.it/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: kamida 12 yillik maktab attestati va bakalavr diplomi (EQF 6) — tarjima va apostil yoki CIMEA tasdiqnomasi, 'dichiarazione di valore' yoki CIMEA comparability; xalqaro talabalar uchun o'rinlar cheklangan.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://segreterie.unica.it/scienzepolitiche/?p=5755",
+    "quote": "Original first-cycle (Bachelor’s) degree (EQF level 6), accompanied by an official translation and legalization/apostille",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Cagliari",
+  "name_uz": "Kalyari universiteti",
+  "city": "Cagliari",
+  "website": "https://www.unica.it/",
+  "attribute": "official_website",
+  "value_uz": "Ingliz tilidagi xalqaro sayt: https://en.unica.it/ ; magistraturaga ariza qo'llanmasi segreterie.unica.it.",
+  "value": {
+   "value_text": "https://en.unica.it/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://segreterie.unica.it/scienzepolitiche/?p=5755",
+    "quote": "To access a Master’s Degree Programme (LM) , a mandatory pre-assessment of qualifications is required.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Trento",
+  "name_uz": "Trento universiteti",
+  "city": "Trento",
+  "website": "https://www.unitn.it/en",
+  "attribute": "tuition",
+  "value_uz": "EIdan tashqari talabalar uchun maksimal to'lov yiliga 10 000 EUR, lekin 1-yilda ariza balliga qarab kamayadi: 90–100 ball — to'liq ozod, 70–89,9 — 1 000 EUR, 60–69,9 — 3 000 EUR, 50–59,9 — 6 500 EUR. 2-yildan kreditlar soniga bog'liq. Eng yaxshi nomzodlarga stipendiya + to'lovdan ozod.",
+  "value": {
+   "value_text": null,
+   "number_min": 0,
+   "number_max": 10000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-hci-26-27.pdf",
+    "quote": "The maximum tuition fees for Non-Europeans is €10,000 per academic year",
+    "language": "en"
+   },
+   {
+    "url": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-hci-26-27.pdf",
+    "quote": "Tuition waiver Application score between 90/100 and 100/100 € 1.000 Application score between 70/100 and 89,9/100",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Trento",
+  "name_uz": "Trento universiteti",
+  "city": "Trento",
+  "website": "https://www.unitn.it/en",
+  "attribute": "application_deadlines",
+  "value_uz": "EIdan tashqari nomzodlar uchun magistratura 1-chaqiruvi: 2025-yil 17-dekabr – 2026-yil 4-mart 12:00 CET (2026/27); reyting 20-maygacha; bakalavrni 30-iyungacha tugatish. 2027/28 uchun ham dekabr–mart kutiladi. Ariza to'lovi 30 EUR.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-03-04",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-hci-26-27.pdf",
+    "quote": "First call: between 17 December 2025 and 04 March 2026, 12.00 (CET) for Non-Europeans",
+    "language": "en"
+   },
+   {
+    "url": "https://corsi.unitn.it/en/agrifood-innovation-management/enrollment/admission-non-europeans",
+    "quote": "Application : by March 4, 2026 at 12:00 CET Rankings: by May 20, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Trento",
+  "name_uz": "Trento universiteti",
+  "city": "Trento",
+  "website": "https://www.unitn.it/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: tegishli bakalavr diplomi, ingliz tili kamida B2 (sertifikat, B2 imtihoni yoki ingliz tilida o'qiganlik), ariza to'lovi 30 EUR; qabul qilinganlar 100 EUR tasdiqlash to'lovi, Universitaly orqali pre-enrolment va 20-sentabrgacha viza.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-hci-26-27.pdf",
+    "quote": "a good knowledge of the English language, at least B2 level of the Common European Framework of Reference for Languages",
+    "language": "en"
+   },
+   {
+    "url": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-hci-26-27.pdf",
+    "quote": "Applicants are required to pay an application fee of 30.00 euros",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Trento",
+  "name_uz": "Trento universiteti",
+  "city": "Trento",
+  "website": "https://www.unitn.it/en",
+  "attribute": "university_scholarships",
+  "value_uz": "UniTrento stipendiyasi: kamida 70/100 ball olgan eng yaxshi EIdan tashqari nomzodlarga (to'lovdan ozod + mobilitet xarajatlari uchun qisman yordam, ayrim dasturlarda yiliga ~7 200 EUR); Opera Universitaria mintaqaviy stipendiyasi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "UniTrento scholarship for non-Europeans",
+    "Opera Universitaria scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-hci-26-27.pdf",
+    "quote": "University of Trento will grant scholarships to top scored Non-Europeans applicants provided that they get an admission score at least 70/100.",
+    "language": "en"
+   },
+   {
+    "url": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-hci-26-27.pdf",
+    "quote": "Students who benefit from the UniTrento scholarship are waived from tuition fees.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Trento",
+  "name_uz": "Trento universiteti",
+  "city": "Trento",
+  "website": "https://www.unitn.it/en",
+  "attribute": "official_website",
+  "value_uz": "Dastur sahifalari va EIdan tashqari nomzodlar uchun qabul: https://corsi.unitn.it/en",
+  "value": {
+   "value_text": "https://corsi.unitn.it/en",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://corsi.unitn.it/en/agrifood-innovation-management/enrollment/admission-non-europeans",
+    "quote": "Deadline: 4 March 2026 at 12:00 CET Application fee: € 30,00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Rome Tor Vergata",
+  "name_uz": "Rim Tor Vergata universiteti",
+  "city": "Rome",
+  "website": "https://en.uniroma2.it/",
+  "attribute": "application_deadlines",
+  "value_uz": "Dasturga qarab. Misol: MSc Biotechnology 2027/28 — vizaga muhtojlar faqat 1-davrda (2027-yil 20-yanvar – 30-aprel) ariza beradi; Universitaly pre-enrolment 2027-yil 31-iyulgacha. Global Governance bakalavri 2027/28 da vizaga muhtojlar uchun 75 o'rin, bir necha raundda.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://biotechnology.uniroma2.it/?p=84",
+    "quote": "FIRST PERIOD : January 20, 2027 – April 30, 2027 Non-EU applicants requiring a visa may apply ONLY during this period.",
+    "language": "en"
+   },
+   {
+    "url": "https://biotechnology.uniroma2.it/?p=84",
+    "quote": "Pre-enrollment procedures on this portal must be completed by 31 July 2027 .",
+    "language": "en"
+   },
+   {
+    "url": "https://economia.uniroma2.it/ba/globalgovernance/admission-procedure-in-brief/",
+    "quote": "b) 75 places for non-EU citizens residing abroad who require a visa.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Verona",
+  "name_uz": "Verona universiteti",
+  "city": "Verona",
+  "website": "https://www.univr.it/en",
+  "attribute": "tuition",
+  "value_uz": "Viza/yashash ruxsatnomasi bilan o'qiydigan xalqaro talabalar differensial qat'iy to'lovga ariza berishi mumkin: Jahon banki bo'yicha past va o'rtadan past daromadli mamlakatlar (O'zbekiston — o'rtadan past) — yiliga 500 EUR; o'rtadan yuqori daromadli mamlakatlar — 1 000 EUR.",
+  "value": {
+   "value_text": null,
+   "number_min": 500,
+   "number_max": 1000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.univr.it/en/our-services/student-fees",
+    "quote": "€500 for students from Low-income and Lower-middle-income countries, according to the World Bank country classification.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.univr.it/en/our-services/student-fees",
+    "quote": "€1,000 for students from Upper-middle-income countries, according to the World Bank country classification.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Verona",
+  "name_uz": "Verona universiteti",
+  "city": "Verona",
+  "website": "https://www.univr.it/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Xalqaro magistratura dasturlariga pre-admission, stipendiya va qat'iy to'lov chaqiruvi 2026/27 uchun 2026-yil 31-martda yopildi; 2027/28 uchun ham shunga o'xshash (qish–mart oxiri) kutiladi. Keyin Universitaly orqali pre-enrolment va viza.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-03-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.univr.it/en/our-services/international-degree-seeking-students/",
+    "quote": "applying for International Master’s degrees at the University of Verona for a.y. 2026/2027 closed on 31 March 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Verona",
+  "name_uz": "Verona universiteti",
+  "city": "Verona",
+  "website": "https://www.univr.it/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Italiya universitetiga kirish uchun kamida 12 yillik maktab ta'limi; magistratura uchun xorijiy bakalavr diplomi. Italyan tilidagi kurslar uchun italyan B2 sertifikati yoki test; pre-enrolment va viza Universitaly orqali.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.univr.it/en/our-services/international-degree-seeking-students/",
+    "quote": "in order to apply successfully to any Italian university you will need to have completed at least 12 years of school .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Verona",
+  "name_uz": "Verona universiteti",
+  "city": "Verona",
+  "website": "https://www.univr.it/en",
+  "attribute": "university_scholarships",
+  "value_uz": "Xalqaro magistratura dasturlari chaqiruvi doirasida stipendiyalar va kamaytirilgan qat'iy ro'yxatdan o'tish to'lovi beriladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "UniVR scholarships for international Master's students",
+    "Reduced flat-rate fee"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.univr.it/en/our-services/international-degree-seeking-students/",
+    "quote": "The Call for applications for pre-admission and for the award of scholarships and reduced student registration fees (flat rate)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Verona",
+  "name_uz": "Verona universiteti",
+  "city": "Verona",
+  "website": "https://www.univr.it/en",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar sahifasi: https://www.univr.it/en/our-services/international-degree-seeking-students/",
+  "value": {
+   "value_text": "https://www.univr.it/en/our-services/international-degree-seeking-students/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.univr.it/en/our-services/international-degree-seeking-students/",
+    "quote": "You are an “International student” if you hold a foreign university degree (or equivalent qualification) and you are not an italian citizen.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Macerata",
+  "name_uz": "Macherata universiteti",
+  "city": "Macerata",
+  "website": "https://www.unimc.it/en",
+  "attribute": "tuition",
+  "value_uz": "Xorijda yashovchi chet ellik talabalar to'lovni kamaytirishni so'rashi mumkin: OECDga a'zo bo'lmagan mamlakatlar (O'zbekiston) va kambag'al mamlakatlar uchun 1-yil jami 140 EUR + 16 EUR (keyingi yillar — kredit talablari bajarilsa xuddi shunday). Faqat to'liq kunduzgi ta'lim uchun.",
+  "value": {
+   "value_text": null,
+   "number_min": 156,
+   "number_max": 156,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unimc.it/en/enrolment/financial-support/fees-reduction",
+    "quote": "If you hold foreign citizenship and reside abroad , you may apply for a reduction in the yearly tuition fees .",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unimc.it/en/enrolment/financial-support/fees-reduction",
+    "quote": "If you come from a NON-OECD member country",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Macerata",
+  "name_uz": "Macherata universiteti",
+  "city": "Macerata",
+  "website": "https://www.unimc.it/en",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/28 uchun pre-admission arizalari 2026-yil noyabridan boshlanadi (har bir dastur uchun bir necha qabul oynasi, taqvim apply.unimc.it'da). 2026/27 da viza uchun pre-enrolment muddati 2026-yil 29-iyulgacha uzaytirilgan edi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unimc.it/en_GB/news/new/94-applications-unimc-20272028-start-november-2026",
+    "quote": "Starting from November 2026, you can submit your pre-admission applications for the academic year 2027/2028, within one of the available intakes for each programme.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Macerata",
+  "name_uz": "Macherata universiteti",
+  "city": "Macerata",
+  "website": "https://www.unimc.it/en",
+  "attribute": "programs",
+  "value_uz": "Gumanitar va ijtimoiy fanlar; ingliz tilidagi dasturlar: International, European and Comparative Legal Studies (bakalavr), International Finance and Economics, International Relations, International Tourism and Destination Management (magistratura).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "IECoLS International, European and Comparative Legal Studies (BA)",
+    "International Finance and Economics (MA)",
+    "International Relations (MA)",
+    "International Tourism and Destination Management (MA)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unimc.it/",
+    "quote": "IECoLS International, European and Comparative Legal Studies Bachelor, full-time",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unimc.it/",
+    "quote": "Are you an international student wishing to study humanities and social sciences at one of the oldest Universities in Italy?",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Macerata",
+  "name_uz": "Macherata universiteti",
+  "city": "Macerata",
+  "website": "https://www.unimc.it/en",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro ariza portali: https://apply.unimc.it/",
+  "value": {
+   "value_text": "https://apply.unimc.it/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unimc.it/",
+    "quote": "WELCOME TO THE OFFICIAL APPLICATION PORTAL OF THE UNIVERSITY OF MACERATA !",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Macerata",
+  "name_uz": "Macherata universiteti",
+  "city": "Macerata",
+  "website": "https://www.unimc.it/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Xorijiy malaka bilan apply.unimc.it orqali pre-admission arizasi; so'ng Universitaly orqali pre-enrolment va viza. Italyan tilidagi kurslar uchun italyan tili sinovi talab qilinadi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unimc.it/",
+    "quote": "If you hold or are about to obtain a qualification outside Italy, this is the right starting point to apply to the University of Macerata!",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Ferrara",
+  "name_uz": "Ferrara universiteti",
+  "city": "Ferrara",
+  "website": "https://www.unife.it/en",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro ariza portali: https://apply.unife.it/ (faqat Universitaly'da ham Ferrara'ni tanlaganlar baholanadi).",
+  "value": {
+   "value_text": "https://apply.unife.it/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unife.it/",
+    "quote": "Due to the high number of requests, ONLY the candidates that have also applied on Universitaly for our University of Ferrara will be evaluated.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Ferrara",
+  "name_uz": "Ferrara universiteti",
+  "city": "Ferrara",
+  "website": "https://www.unife.it/en",
+  "attribute": "application_deadlines",
+  "value_uz": "2026/27: ingliz tilidagi magistratura arizalari 2026-yil 12-yanvardan, italyan tilidagi magistratura 2-martdan, bakalavr va yagona sikl 7-apreldan qabul qilindi. 2027/28 uchun ham shunga o'xshash (yanvardan) kutiladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unife.it/",
+    "quote": "you will be able to submit your application here starting from January 12th, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Ferrara",
+  "name_uz": "Ferrara universiteti",
+  "city": "Ferrara",
+  "website": "https://www.unife.it/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Ariza to'lovi 20 EUR (qaytarilmaydi); magistratura uchun bakalavr fanlari batafsil syllabusi (ingliz yoki italyan tilida, universitet muhri bilan); apply.unife.it, Universitaly va sos.unife.it'da bir xil email.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.unife.it/news/new/3-important-information-candidates---english-version",
+    "quote": "you need to pay a one-time non-reimbursable application fee of 20EUR by the intake deadline",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unife.it/news/new/3-important-information-candidates---english-version",
+    "quote": "When applying for our master’s degree courses you need to upload the detailed programme of your bachelor’s degree course",
+    "language": "en"
+   }
+  ]
+ }
+]

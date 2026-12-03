@@ -1,0 +1,1233 @@
+[
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Ankara University",
+  "name_uz": "Anqara universiteti",
+  "city": "Ankara",
+  "website": "https://www.ankara.edu.tr/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://isoidb.ankara.edu.tr/",
+  "value": {
+   "value_text": "https://isoidb.ankara.edu.tr/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isoidb.ankara.edu.tr/nasil-basvuru-yapilir/",
+    "quote": "Başvurular ugadmissions.ankara.edu.tr adresinden yapılmaktadır.",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Ankara University",
+  "name_uz": "Anqara universiteti",
+  "city": "Ankara",
+  "website": "https://www.ankara.edu.tr/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 697-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 697,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Ankara_University",
+    "quote": "QS World [ 34 ] =697 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Ankara University",
+  "name_uz": "Anqara universiteti",
+  "city": "Ankara",
+  "website": "https://www.ankara.edu.tr/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: tibbiyot, huquq, muhandislik, IT/informatika, qishloq xo'jaligi, ijtimoiy fanlar, gumanitar fanlar, pedagogika, tabiiy fanlar.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine",
+    "law",
+    "engineering",
+    "it",
+    "agriculture",
+    "social_sciences",
+    "humanities",
+    "education",
+    "natural_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isoidb.ankara.edu.tr/wp-content/uploads/sites/381/2026/08/TRY-2026-2027-Katki-Payi-Ucretleri.pdf",
+    "quote": "Hukuk Fakültesi Faculty of Law Hukuk Law 4 USD 3.600,00",
+    "language": "tr"
+   },
+   {
+    "url": "https://isoidb.ankara.edu.tr/wp-content/uploads/sites/381/2026/08/TRY-2026-2027-Katki-Payi-Ucretleri.pdf",
+    "quote": "Tıp Fakültesi Faculty of Medicine Tıp Medicine 6 USD 9.900,00",
+    "language": "tr"
+   },
+   {
+    "url": "https://isoidb.ankara.edu.tr/wp-content/uploads/sites/381/2026/08/TRY-2026-2027-Katki-Payi-Ucretleri.pdf",
+    "quote": "Ziraat Fakültesi Faculty of Agriculture Bahçe Bitkileri Garden Plants 4 USD 2.700,00",
+    "language": "tr"
+   },
+   {
+    "url": "https://isoidb.ankara.edu.tr/wp-content/uploads/sites/381/2026/08/TRY-2026-2027-Katki-Payi-Ucretleri.pdf",
+    "quote": "Siyasal Bilgiler Fakültesi Faculty of Political Sciences",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Ankara University",
+  "name_uz": "Anqara universiteti",
+  "city": "Ankara",
+  "website": "https://www.ankara.edu.tr/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr: Tibbiyot (ingliz/turk, 6 yil), Stomatologiya (ingliz), Farmatsevtika (ingliz), Huquq (ingliz/turk), Kompyuter muhandisligi (ingliz), Biotibbiyot muhandisligi (ingliz), Siyosiy fanlar (Siyasal Bilgiler), Qishloq xo'jaligi yo'nalishlari (turk).",
+  "value": {
+   "value_text": "MD Medicine (EN, 6 yrs); MD Medicine (TR, 6 yrs); DDS Dentistry (EN); BPharm Pharmacy (EN); LLB Law (EN); LLB Law (TR); BSc Computer Engineering (EN); BSc Biomedical Engineering (EN); BA Political Science / International Relations (TR/EN); BSc Agriculture programmes (TR)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MD Medicine (EN, 6 yrs)",
+    "MD Medicine (TR, 6 yrs)",
+    "DDS Dentistry (EN)",
+    "BPharm Pharmacy (EN)",
+    "LLB Law (EN)",
+    "LLB Law (TR)",
+    "BSc Computer Engineering (EN)",
+    "BSc Biomedical Engineering (EN)",
+    "BA Political Science / International Relations (TR/EN)",
+    "BSc Agriculture programmes (TR)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isoidb.ankara.edu.tr/wp-content/uploads/sites/381/2026/08/TRY-2026-2027-Katki-Payi-Ucretleri.pdf",
+    "quote": "Tıp (İngilizce) Medicine (English) 6 USD 14.850,00",
+    "language": "tr"
+   },
+   {
+    "url": "https://isoidb.ankara.edu.tr/wp-content/uploads/sites/381/2026/08/TRY-2026-2027-Katki-Payi-Ucretleri.pdf",
+    "quote": "Bilgisayar Mühendisliği (İngilizce) Computer Engineering (English) 4 USD 5.400,00 Biyomedikal Mühendisliği (İngilizce)",
+    "language": "tr"
+   },
+   {
+    "url": "https://isoidb.ankara.edu.tr/wp-content/uploads/sites/381/2026/08/TRY-2026-2027-Katki-Payi-Ucretleri.pdf",
+    "quote": "Hukuk (İngilizce) Law (English) 4 USD 5.400,00",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Ankara University",
+  "name_uz": "Anqara universiteti",
+  "city": "Ankara",
+  "website": "https://www.ankara.edu.tr/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun 2026-27 yillik to'lov (USD): tibbiyot (turk) 9 900, tibbiyot (ingliz) 14 850; stomatologiya (ingliz) 10 150; farmatsevtika (ingliz) 9 450; huquq 3 600 (ingliz 5 400); kompyuter muhandisligi 3 600 (ingliz 5 400); qishloq xo'jaligi 2 700; masofaviy ta'lim 1 800.",
+  "value": {
+   "value_text": "International tuition 2026-27 (USD/year): Medicine 9,900 (EN 14,850); Dentistry EN 10,150; Law 3,600 (EN 5,400); Computer Eng 3,600 (EN 5,400); Agriculture 2,700",
+   "number_min": 1800,
+   "number_max": 14850,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isoidb.ankara.edu.tr/wp-content/uploads/sites/381/2026/08/TRY-2026-2027-Katki-Payi-Ucretleri.pdf",
+    "quote": "2026-2027 Academic Year Tuition Fees (USD)",
+    "language": "tr"
+   },
+   {
+    "url": "https://isoidb.ankara.edu.tr/wp-content/uploads/sites/381/2026/08/TRY-2026-2027-Katki-Payi-Ucretleri.pdf",
+    "quote": "Tıp Fakültesi Faculty of Medicine Tıp Medicine 6 USD 9.900,00 Tıp (İngilizce) Medicine (English) 6 USD 14.850,00",
+    "language": "tr"
+   },
+   {
+    "url": "https://isoidb.ankara.edu.tr/wp-content/uploads/sites/381/2026/08/TRY-2026-2027-Katki-Payi-Ucretleri.pdf",
+    "quote": "Bilgisayar Mühendisliği Computer Engineering 4 USD 3.600,00",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Ankara University",
+  "name_uz": "Anqara universiteti",
+  "city": "Ankara",
+  "website": "https://www.ankara.edu.tr/",
+  "attribute": "admission_requirements",
+  "value_uz": "Xalqaro qabul imtihon/diplom natijalari asosida (TR-YÖS, SAT va b.). TR-YÖS minimal ball: tibbiyot, stomatologiya, kompyuter/elektr/dasturiy muhandislik - 440; boshqa dasturlar uchun (farmatsevtika, huquq, hamshiralik, veterinariya va b.) - 275-400 ball.",
+  "value": {
+   "value_text": "Admission on TR-YÖS/SAT etc.; TR-YÖS min 440 (medicine, dentistry, CS/EE); 275-400 for other programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isoidb.ankara.edu.tr/wp-content/uploads/sites/381/2026/07/GECERLI-SINAVLAR-VE-PUANLAR-2026-9.pdf",
+    "quote": "Tıp, TR-YÖS’ ten En Az 440 Puan ve üzeri",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Hacettepe University",
+  "name_uz": "Hacettepe universiteti",
+  "city": "Ankara",
+  "website": "https://www.hacettepe.edu.tr/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://internationalstudent.hacettepe.edu.tr/",
+  "value": {
+   "value_text": "https://internationalstudent.hacettepe.edu.tr/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://internationalstudent.hacettepe.edu.tr/en/important_announcement_regardi-120",
+    "quote": "Hacettepe University 2026–2027 International Student Applications are ongoing.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Hacettepe University",
+  "name_uz": "Hacettepe universiteti",
+  "city": "Ankara",
+  "website": "https://www.hacettepe.edu.tr/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 571-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 571,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hacettepe_University",
+    "quote": "QS World [ 8 ] =571",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Hacettepe University",
+  "name_uz": "Hacettepe universiteti",
+  "city": "Ankara",
+  "website": "https://www.hacettepe.edu.tr/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: tibbiyot, tabiiy fanlar, muhandislik, san'at, huquq, ijtimoiy fanlar, biznes, pedagogika, gumanitar fanlar.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine",
+    "natural_sciences",
+    "engineering",
+    "arts",
+    "law",
+    "social_sciences",
+    "business",
+    "education",
+    "humanities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://fs.hacettepe.edu.tr/intstudent/008_EN_Ogrenim_Ucretleri.pdf",
+    "quote": "FACULTY OF MEDICINE 12,000.00 FACULTY OF DENTISTRY FACULTY OF PHARMACY FACULTY OF ENGINEERING ANKARA STATE CONSERVATORY FACULTY OF FINE ARTS FACULTY OF SCIENCE FACULTY OF LAW",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Hacettepe_University",
+    "quote": "Faculty of Medicine (in English and Turkish ) Faculty of Dentistry Faculty of Pharmacy Faculty of Communication Faculty of Economics and Administrative Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Hacettepe University",
+  "name_uz": "Hacettepe universiteti",
+  "city": "Ankara",
+  "website": "https://www.hacettepe.edu.tr/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr: Tibbiyot (ingliz va turk), Stomatologiya, Farmatsevtika, Kompyuter muhandisligi, Elektr-elektronika muhandisligi, Iqtisodiyot, Xalqaro munosabatlar, Biznes boshqaruvi, Huquq. Ta'lim tili dasturga qarab (ingliz yoki turk, tayyorlov yili bilan).",
+  "value": {
+   "value_text": "MD Medicine (EN); MD Medicine (TR); DDS Dentistry (TR); BPharm Pharmacy (TR); BSc Computer Engineering (EN); BSc Electrical and Electronics Engineering (EN); BA Economics (EN); BA International Relations (EN); BA Business Administration (EN); LLB Law (TR)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MD Medicine (EN)",
+    "MD Medicine (TR)",
+    "DDS Dentistry (TR)",
+    "BPharm Pharmacy (TR)",
+    "BSc Computer Engineering (EN)",
+    "BSc Electrical and Electronics Engineering (EN)",
+    "BA Economics (EN)",
+    "BA International Relations (EN)",
+    "BA Business Administration (EN)",
+    "LLB Law (TR)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hacettepe_University",
+    "quote": "Faculty of Economics and Administrative Sciences : Economics, Business Administration, Family and Consumer Sciences, Health Administration, International Relations, Political Sciences and Public Administration",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Hacettepe University",
+  "name_uz": "Hacettepe universiteti",
+  "city": "Ankara",
+  "website": "https://www.hacettepe.edu.tr/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun yillik o'qish haqi (2025-26, USD): tibbiyot 12 000; boshqa fakultetlar 4 000-8 000 (stomatologiya, farmatsevtika, muhandislik va b.); kasb-hunar maktablari 3 000. To'lov har yili avgustdagi kurs bo'yicha TL ga aylantiriladi.",
+  "value": {
+   "value_text": "International tuition 2025-26: Medicine USD 12,000; other faculties USD 4,000-8,000; vocational USD 3,000",
+   "number_min": 3000,
+   "number_max": 12000,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://fs.hacettepe.edu.tr/intstudent/008_EN_Ogrenim_Ucretleri.pdf",
+    "quote": "FACULTY OF MEDICINE 12,000.00",
+    "language": "en"
+   },
+   {
+    "url": "https://fs.hacettepe.edu.tr/intstudent/008_EN_Ogrenim_Ucretleri.pdf",
+    "quote": "VOCATIONAL SCHOOLS 3,000.00",
+    "language": "en"
+   },
+   {
+    "url": "https://fs.hacettepe.edu.tr/intstudent/008_EN_Ogrenim_Ucretleri.pdf",
+    "quote": "Every year, the tuition fees of international students are determined by converting USD to TRY",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Hacettepe University",
+  "name_uz": "Hacettepe universiteti",
+  "city": "Ankara",
+  "website": "https://www.hacettepe.edu.tr/",
+  "attribute": "admission_requirements",
+  "value_uz": "Onlayn ariza (xizmat to'lovi 2 000 TL), qabul TR-YÖS, SAT, GCE A-Level va boshqa xalqaro imtihon/diplomlar asosida; tibbiyot, stomatologiya, huquq, farmatsevtika uchun 10% kvota qoidasi; ro'yxatdan o'tish shaxsan amalga oshiriladi.",
+  "value": {
+   "value_text": "Online application (fee 2,000 TL); TR-YÖS/SAT/A-Level etc.; in-person registration",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://internationalstudent.hacettepe.edu.tr/en/important_announcement_regardi-120",
+    "quote": "the application service fee for the admission of international students for the 2025–2026 Academic Year has been set at 2000 TL",
+    "language": "en"
+   },
+   {
+    "url": "https://internationalstudent.hacettepe.edu.tr/en/hacettepe_university_2025_–_-132",
+    "quote": "In cases where candidates admitted or to be admitted to our university based on their anticipated GCE A-Level results",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Gazi University",
+  "name_uz": "G'oziy universiteti",
+  "city": "Ankara",
+  "website": "https://gazi.edu.tr/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://ogris.gazi.edu.tr/view/announcement/324384?type=1",
+  "value": {
+   "value_text": "https://ogris.gazi.edu.tr/view/announcement/324384?type=1",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ogris.gazi.edu.tr/view/announcement/324384?type=1",
+    "quote": "APPLICATION ANNOUNCEMENT FOR INTERNATIONAL STUDENT ADMISSION TO ASSOCIATE AND UNDERGRADUATE PROGRAMS",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Gazi University",
+  "name_uz": "G'oziy universiteti",
+  "city": "Ankara",
+  "website": "https://gazi.edu.tr/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 901-950-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 901,
+   "number_max": 950,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Gazi_University",
+    "quote": "QS World [ 2 ] 901-950 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Gazi University",
+  "name_uz": "G'oziy universiteti",
+  "city": "Ankara",
+  "website": "https://gazi.edu.tr/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: san'at, tibbiyot, muhandislik, tabiiy fanlar, pedagogika, IT/informatika.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "arts",
+    "medicine",
+    "engineering",
+    "natural_sciences",
+    "education",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Gazi_University",
+    "quote": "Faculty of Architecture Faculty of Dentistry Faculty of Engineering Faculty of Fine Arts Faculty of Health Sciences Faculty of Medicine Faculty of Pharmacy Faculty of Sciences Faculty of Technical Education Faculty of Technology Gazi Faculty of Education",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Gazi University",
+  "name_uz": "G'oziy universiteti",
+  "city": "Ankara",
+  "website": "https://gazi.edu.tr/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (asosan turk tilida): Tibbiyot, Stomatologiya, Farmatsevtika, Kompyuter muhandisligi, Elektr-elektronika muhandisligi, Mexanika muhandisligi, Arxitektura, Pedagogika yo'nalishlari, Tasviriy san'at.",
+  "value": {
+   "value_text": "MD Medicine (TR); DDS Dentistry (TR); BPharm Pharmacy (TR); BSc Computer Engineering (TR); BSc Electrical and Electronics Engineering (TR); BSc Mechanical Engineering (TR); BArch Architecture (TR); BA Education programmes (TR); BFA Fine Arts (TR)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MD Medicine (TR)",
+    "DDS Dentistry (TR)",
+    "BPharm Pharmacy (TR)",
+    "BSc Computer Engineering (TR)",
+    "BSc Electrical and Electronics Engineering (TR)",
+    "BSc Mechanical Engineering (TR)",
+    "BArch Architecture (TR)",
+    "BA Education programmes (TR)",
+    "BFA Fine Arts (TR)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Gazi_University",
+    "quote": "Faculty of Architecture Faculty of Dentistry Faculty of Engineering Faculty of Fine Arts",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Gazi University",
+  "name_uz": "G'oziy universiteti",
+  "city": "Ankara",
+  "website": "https://gazi.edu.tr/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr (xalqaro talabalar, 2026-27): onlayn ariza 2026-yil 19-29-iyun; natijalar 3-avgust. Har yili iyun oyida.",
+  "value": {
+   "value_text": "2026: applications 19-29 June; results 3 August",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-06-29",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ogris.gazi.edu.tr/view/announcement/324384?type=1",
+    "quote": "Application Dates Start Finish 19.06.2026 (08.30) 29.06.2026 (16.00) Announcement of Evaluation Results 03.08.2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Gazi University",
+  "name_uz": "G'oziy universiteti",
+  "city": "Ankara",
+  "website": "https://gazi.edu.tr/",
+  "attribute": "admission_requirements",
+  "value_uz": "TR-YÖS o'tkaziladigan mamlakatlarda o'qiganlar 2 yil amal qiladigan TR-YÖS natijasini topshiradi; boshqalar ro'yxatdagi milliy yoki xalqaro imtihon/diplomlardan biri (SAT, GCE AL va b.) bilan. Ariza va imtihon to'lovi 100 USD.",
+  "value": {
+   "value_text": "TR-YÖS (valid 2 yrs) or listed national/international exams; application fee USD 100",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ogris.gazi.edu.tr/view/announcement/324384?type=1",
+    "quote": "Applicants who completed their secondary education in countries where the TR-YÖS is administered must submit a TR-YÖS score report valid for two years",
+    "language": "en"
+   },
+   {
+    "url": "https://ogris.gazi.edu.tr/view/announcement/324384?type=1",
+    "quote": "they have deposited 100 U.S. dollars (USD) as the “application and exam fee”",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Marmara University",
+  "name_uz": "Marmara universiteti",
+  "city": "Istanbul",
+  "website": "https://www.marmara.edu.tr/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://muyos.marmara.edu.tr/",
+  "value": {
+   "value_text": "https://muyos.marmara.edu.tr/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://muyos.marmara.edu.tr/dosya/muyos/2026%20TR%20Y%C3%96S/2026_Kontenjan_%C4%B0lan.pdf",
+    "quote": "PROGRAMME TUITION FEES (Semester)",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Marmara University",
+  "name_uz": "Marmara universiteti",
+  "city": "Istanbul",
+  "website": "https://www.marmara.edu.tr/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 1001-1200-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 1001,
+   "number_max": 1200,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Marmara_University",
+    "quote": "QS World [ 4 ] 1001-1200",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Marmara University",
+  "name_uz": "Marmara universiteti",
+  "city": "Istanbul",
+  "website": "https://www.marmara.edu.tr/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: tibbiyot, huquq, biznes, ijtimoiy fanlar, pedagogika, tabiiy fanlar, san'at, gumanitar fanlar, muhandislik, IT/informatika.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine",
+    "law",
+    "business",
+    "social_sciences",
+    "education",
+    "natural_sciences",
+    "arts",
+    "humanities",
+    "engineering",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Marmara_University",
+    "quote": "Faculty of Medicine Faculty of Dentistry Faculty of Law Faculty of Economics and Administrative Sciences Atatürk Faculty of Education Faculty of Pharmacy Faculty of Arts and Sciences Faculty of Fine Arts Faculty of Theology Faculty of Communication Faculty of Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Marmara University",
+  "name_uz": "Marmara universiteti",
+  "city": "Istanbul",
+  "website": "https://www.marmara.edu.tr/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr: Tibbiyot (ingliz, 6 yil), Stomatologiya (ingliz), Elektr-elektronika muhandisligi (ingliz), Biznes boshqaruvi (ingliz), Siyosatshunoslik va xalqaro munosabatlar (ingliz), Iqtisodiyot (ingliz), Huquq (turk), Biologiya (turk), Kompyuter ta'limi (turk).",
+  "value": {
+   "value_text": "MD Medicine (EN, 6 yrs); DDS Dentistry (EN); BSc Electrical and Electronics Engineering (EN); BA Business Administration (EN); BA Political Science and International Relations (EN); BA Economics (EN); LLB Law (TR); BSc Biology (TR); BEd Computer Education and Instructional Technology (TR)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MD Medicine (EN, 6 yrs)",
+    "DDS Dentistry (EN)",
+    "BSc Electrical and Electronics Engineering (EN)",
+    "BA Business Administration (EN)",
+    "BA Political Science and International Relations (EN)",
+    "BA Economics (EN)",
+    "LLB Law (TR)",
+    "BSc Biology (TR)",
+    "BEd Computer Education and Instructional Technology (TR)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://muyos.marmara.edu.tr/dosya/muyos/2026%20TR%20Y%C3%96S/2026_Kontenjan_%C4%B0lan.pdf",
+    "quote": "Tıp Fakültesi Tıp (İngilizce) Faculty of Medicine Medicine (English) Lisans İngilizce TR-YÖS 6 5 450",
+    "language": "tr"
+   },
+   {
+    "url": "https://muyos.marmara.edu.tr/dosya/muyos/2026%20TR%20Y%C3%96S/2026_Kontenjan_%C4%B0lan.pdf",
+    "quote": "Elektrik-Elektronik Mühendisliği (İngilizce) Faculty of Engineering Electrical and Electronics Engineering (English) Lisans İngilizce TR-YÖS 4 1 450",
+    "language": "tr"
+   },
+   {
+    "url": "https://muyos.marmara.edu.tr/dosya/muyos/2026%20TR%20Y%C3%96S/2026_Kontenjan_%C4%B0lan.pdf",
+    "quote": "Political Science and International Relations (English) Lisans İngilizce TR-YÖS 4 2 400",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Marmara University",
+  "name_uz": "Marmara universiteti",
+  "city": "Istanbul",
+  "website": "https://www.marmara.edu.tr/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun semestr to'lovi (2026, TL): biznes (ingliz) 29 268; xalqaro munosabatlar, biologiya, pedagogika 34 945; huquq 46 400; elektr-elektronika muhandisligi 58 580; stomatologiya 98 745; tibbiyot (ingliz) 177 715. Yillik = semestr x 2 (~58 500-355 400 TL).",
+  "value": {
+   "value_text": "International tuition per semester 2026 (TRY): 29,268 (Business EN) - 177,715 (Medicine EN); per year ~58,536-355,430",
+   "number_min": 58536,
+   "number_max": 355430,
+   "unit": "TRY/year",
+   "currency": "TRY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://muyos.marmara.edu.tr/dosya/muyos/2026%20TR%20Y%C3%96S/2026_Kontenjan_%C4%B0lan.pdf",
+    "quote": "Business Administration (English) Lisans İngilizce TR-YÖS 4 3 400 ₺29.268",
+    "language": "tr"
+   },
+   {
+    "url": "https://muyos.marmara.edu.tr/dosya/muyos/2026%20TR%20Y%C3%96S/2026_Kontenjan_%C4%B0lan.pdf",
+    "quote": "Medicine (English) Lisans İngilizce TR-YÖS 6 5 450 ₺177.715",
+    "language": "tr"
+   },
+   {
+    "url": "https://muyos.marmara.edu.tr/dosya/muyos/2026%20TR%20Y%C3%96S/2026_Kontenjan_%C4%B0lan.pdf",
+    "quote": "Dentistry (English) Lisans İngilizce TR-YÖS 5 4 450 ₺98.745",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Marmara University",
+  "name_uz": "Marmara universiteti",
+  "city": "Istanbul",
+  "website": "https://www.marmara.edu.tr/",
+  "attribute": "admission_requirements",
+  "value_uz": "Qabul TR-YÖS (yoki Marmara MÜYÖS/ekvivalent imtihonlar) asosida; minimal ball: tibbiyot, stomatologiya, elektr-elektronika muhandisligi - 450; ko'pchilik boshqa dasturlar - 400. Ingliz tilidagi dasturlar uchun til sertifikati yoki tayyorlov yili.",
+  "value": {
+   "value_text": "TR-YÖS base points: 450 (medicine, dentistry, EEE), 400 (most others)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://muyos.marmara.edu.tr/dosya/muyos/2026%20TR%20Y%C3%96S/2026_Kontenjan_%C4%B0lan.pdf",
+    "quote": "Base Point Program Öğrenim Ücretleri (Dönemlik) PROGRAMME TUITION FEES (Semester)",
+    "language": "tr"
+   },
+   {
+    "url": "https://muyos.marmara.edu.tr/dosya/muyos/2026%20TR%20Y%C3%96S/2026_Kontenjan_%C4%B0lan.pdf",
+    "quote": "Dentistry (English) Lisans İngilizce TR-YÖS 5 4 450",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Gebze Technical University",
+  "name_uz": "Gebze texnika universiteti",
+  "city": "Gebze (Kocaeli)",
+  "website": "https://www.gtu.edu.tr/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://www.gtu.edu.tr/en/kategori/7286/0/display.aspx",
+  "value": {
+   "value_text": "https://www.gtu.edu.tr/en/kategori/7286/0/display.aspx",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gtu.edu.tr/en/kategori/7286/0/display.aspx",
+    "quote": "Applicants’ Online Applications March 9, 2026 July 3, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Gebze Technical University",
+  "name_uz": "Gebze texnika universiteti",
+  "city": "Gebze (Kocaeli)",
+  "website": "https://www.gtu.edu.tr/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 1001-1200-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 1001,
+   "number_max": 1200,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Gebze_Technical_University",
+    "quote": "QS World [ 5 ] 1001-1200 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Gebze Technical University",
+  "name_uz": "Gebze texnika universiteti",
+  "city": "Gebze (Kocaeli)",
+  "website": "https://www.gtu.edu.tr/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, IT/informatika, tabiiy fanlar, biznes, san'at.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gtu.edu.tr/en/kategori/8336/0/display.aspx",
+    "quote": "Faculty of Engineering ₺42.885,00 ~€ 920 Aerospace Faculty ₺51.462,00 ~€ 1100 Faculty of Architecture ₺42.885,00 ~€ 920 Faculty of Science ₺38.599,20 ~€ 825 Faculty of Business Administration",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Gebze Technical University",
+  "name_uz": "Gebze texnika universiteti",
+  "city": "Gebze (Kocaeli)",
+  "website": "https://www.gtu.edu.tr/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr: Kompyuter muhandisligi, Elektronika muhandisligi, Materialshunoslik va muhandislik, Aviatsiya muhandisligi (Aerokosmik fakultet), Fizika, Matematika, Arxitektura, Biznes boshqaruvi; Kiberxavfsizlik (kasb-hunar maktabi).",
+  "value": {
+   "value_text": "BSc Computer Engineering; BSc Electronics Engineering; BSc Materials Science and Engineering; BSc Aeronautical Engineering (Aerospace Faculty); BSc Physics; BSc Mathematics; BArch Architecture; BA Business Administration; Associate degree Cybersecurity",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Computer Engineering",
+    "BSc Electronics Engineering",
+    "BSc Materials Science and Engineering",
+    "BSc Aeronautical Engineering (Aerospace Faculty)",
+    "BSc Physics",
+    "BSc Mathematics",
+    "BArch Architecture",
+    "BA Business Administration",
+    "Associate degree Cybersecurity"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Gebze_Technical_University",
+    "quote": "it expanded to include undergraduate programs in the departments of Physics, Mathematics, Materials Science and Engineering, Computer Engineering, and Electronics Engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Gebze_Technical_University",
+    "quote": "The most recent addition is the Department of Aeronautical Engineering, established in 2021.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Gebze Technical University",
+  "name_uz": "Gebze texnika universiteti",
+  "city": "Gebze (Kocaeli)",
+  "website": "https://www.gtu.edu.tr/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavrlar uchun 2026-27 semestr to'lovi: muhandislik va arxitektura 42 885 TL (~920 EUR), aerokosmik 51 462 TL (~1 100 EUR), fan va biznes 38 599 TL (~825 EUR), kiberxavfsizlik maktabi 11 430 TL. Yillik = x2 (~22 860-102 924 TL).",
+  "value": {
+   "value_text": "International tuition 2026-27 per semester: Engineering TRY 42,885; Aerospace 51,462; Science/Business 38,599; per year ~TRY 77,000-103,000",
+   "number_min": 22860,
+   "number_max": 102924,
+   "unit": "TRY/year",
+   "currency": "TRY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gtu.edu.tr/en/kategori/8336/0/display.aspx",
+    "quote": "Faculty of Engineering ₺42.885,00 ~€ 920 Aerospace Faculty ₺51.462,00 ~€ 1100",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gtu.edu.tr/en/kategori/8336/0/display.aspx",
+    "quote": "Cybersecurity Vocational School ₺11.430,00 ~€ 245",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Gebze Technical University",
+  "name_uz": "Gebze texnika universiteti",
+  "city": "Gebze (Kocaeli)",
+  "website": "https://www.gtu.edu.tr/",
+  "attribute": "application_deadlines",
+  "value_uz": "2026-27 bakalavr: onlayn ariza 2026-yil 9-mart - 3-iyul (bir nechta joylashtirish bosqichi: aprel, may, iyun, iyul); ikkinchi ariza 3-14-avgust. Har yili mart-iyul. Ariza bepul.",
+  "value": {
+   "value_text": "Applications 9 Mar - 3 Jul 2026 (rolling placements); second round 3-14 Aug",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-03",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gtu.edu.tr/en/kategori/7286/0/display.aspx",
+    "quote": "Applicants’ Online Applications March 9, 2026 July 3, 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gtu.edu.tr/en/kategori/7286/0/display.aspx",
+    "quote": "Second Application Results (if any) (for applications between 03 August – 14 August 2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Gebze Technical University",
+  "name_uz": "Gebze texnika universiteti",
+  "city": "Gebze (Kocaeli)",
+  "website": "https://www.gtu.edu.tr/",
+  "attribute": "admission_requirements",
+  "value_uz": "Faqat milliy maktab diplomi va transkript bilan ham ariza berish mumkin; TR-YÖS, SAT, ACT, ENT, EGE va boshqa standart test natijalari (2 yil amal qiladi) imkoniyatni oshiradi. Ingliz va turk tili sertifikati (agar mavjud bo'lsa), pasport. Ariza to'lovi yo'q; qabul qilinganlar 5 000 TL oldindan to'lov qiladi.",
+  "value": {
+   "value_text": "Diploma + transcript sufficient; TR-YÖS/SAT/ACT/EGE/ENT optional (valid 2 yrs); no application fee; 5,000 TL pre-registration",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gtu.edu.tr/en/kategori/7286/0/display.aspx",
+    "quote": "You may apply using only your national high school diploma grades and official transcript",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gtu.edu.tr/en/kategori/7286/0/display.aspx",
+    "quote": "Standardised test scores (e.g., TR-YÖS, SAT, ACT, MCAT, AP, EGE, ENT, CBSE, CISCE, ATAR, etc.) are valid for two years.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gtu.edu.tr/en/kategori/7286/0/display.aspx",
+    "quote": "are not required to pay any application fee",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Ege University",
+  "name_uz": "Ege universiteti",
+  "city": "Izmir",
+  "website": "https://ege.edu.tr/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://yutys.ege.edu.tr/",
+  "value": {
+   "value_text": "https://yutys.ege.edu.tr/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oidb.ege.edu.tr/files/oidb/icerik/2026_7_EGE_UNIVERSITESI_YOS_KILAVUZ_TR.pdf",
+    "quote": "1. BAŞVURU ve TERCİH: 22 Haziran 2026 Türkiye saati ile 09.00’da başlar.",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Ege University",
+  "name_uz": "Ege universiteti",
+  "city": "Izmir",
+  "website": "https://ege.edu.tr/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 1001-1200-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 1001,
+   "number_max": 1200,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Ege_University",
+    "quote": "QS World [ 2 ] 1001-1200 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Ege University",
+  "name_uz": "Ege universiteti",
+  "city": "Izmir",
+  "website": "https://ege.edu.tr/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: tibbiyot, qishloq xo'jaligi, muhandislik, IT/informatika.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine",
+    "agriculture",
+    "engineering",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Ege_University",
+    "quote": "It was founded in 1955 with the faculties of Medicine and Agriculture.",
+    "language": "en"
+   },
+   {
+    "url": "https://oidb.ege.edu.tr/files/oidb/icerik/2026_7_EGE_UNIVERSITESI_YOS_KILAVUZ_TR.pdf",
+    "quote": "Tıp Fakültesi Programını tercih edecek adayların 400 ve üzeri, Mühendislik Fakültesi/ Bilgisayar Mühendisliği Programını tercih edecek adayların 380 ve üzeri",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Ege University",
+  "name_uz": "Ege universiteti",
+  "city": "Izmir",
+  "website": "https://ege.edu.tr/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (turk tilida, tayyorlov yili bilan): Tibbiyot, Kompyuter muhandisligi, Stomatologiya, Farmatsevtika, Qishloq xo'jaligi yo'nalishlari. Har bir abituriyent 5 tagacha dasturni tanlay oladi.",
+  "value": {
+   "value_text": "MD Medicine (TR); BSc Computer Engineering (TR); DDS Dentistry (TR); BPharm Pharmacy (TR); BSc Agriculture programmes (TR)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MD Medicine (TR)",
+    "BSc Computer Engineering (TR)",
+    "DDS Dentistry (TR)",
+    "BPharm Pharmacy (TR)",
+    "BSc Agriculture programmes (TR)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oidb.ege.edu.tr/files/oidb/icerik/2026_7_EGE_UNIVERSITESI_YOS_KILAVUZ_TR.pdf",
+    "quote": "Mühendislik Fakültesi/ Bilgisayar Mühendisliği Programını tercih edecek adayların 380 ve üzeri, Diş Hekimliği, Eczacılık Fakültesi",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Ege University",
+  "name_uz": "Ege universiteti",
+  "city": "Izmir",
+  "website": "https://ege.edu.tr/",
+  "attribute": "application_deadlines",
+  "value_uz": "2026-27: 1-bosqich ariza 2026-yil 22-26-iyun (natija 17-iyul); 2-bosqich avgust boshida (natija 21-avgust); 3-bosqich sentabrda (natija 18-sentabr). Ariza yutys.ege.edu.tr orqali. Har yili iyun-sentabr.",
+  "value": {
+   "value_text": "2026: round 1 22-26 June; round 2 early Aug; round 3 Sep",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-06-26",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oidb.ege.edu.tr/files/oidb/icerik/2026_7_EGE_UNIVERSITESI_YOS_KILAVUZ_TR.pdf",
+    "quote": "1. BAŞVURU ve TERCİH: 22 Haziran 2026 Türkiye saati ile 09.00’da başlar. 26 Haziran 2026 Türkiye saati ile 17.00’da biter.",
+    "language": "tr"
+   },
+   {
+    "url": "https://oidb.ege.edu.tr/files/oidb/icerik/2026_7_EGE_UNIVERSITESI_YOS_KILAVUZ_TR.pdf",
+    "quote": "2. Yerleştirme Sonuç İlanı: 21 Ağustos 2026– 16:00",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Ege University",
+  "name_uz": "Ege universiteti",
+  "city": "Izmir",
+  "website": "https://ege.edu.tr/",
+  "attribute": "admission_requirements",
+  "value_uz": "Qabul TR-YÖS (yoki TR-YÖS shkalasiga o'tkazilgan GCE AL) bo'yicha: umumiy minimal 200 ball; tibbiyot - 400+, kompyuter muhandisligi - 380+. 5 tagacha dastur tanlash mumkin; turk/chet tili bo'yicha yetarlilik talab qilinadi.",
+  "value": {
+   "value_text": "TR-YÖS ≥200 overall; Medicine ≥400; Computer Eng ≥380; up to 5 choices",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oidb.ege.edu.tr/files/oidb/icerik/2026_7_EGE_UNIVERSITESI_YOS_KILAVUZ_TR.pdf",
+    "quote": "TR YÖS Sınavından 200 ve üzeri puan almış olması",
+    "language": "tr"
+   },
+   {
+    "url": "https://oidb.ege.edu.tr/files/oidb/icerik/2026_7_EGE_UNIVERSITESI_YOS_KILAVUZ_TR.pdf",
+    "quote": "Tıp Fakültesi Programını tercih edecek adayların 400 ve üzeri",
+    "language": "tr"
+   }
+  ]
+ }
+]

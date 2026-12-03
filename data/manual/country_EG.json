@@ -1,0 +1,555 @@
+[
+ {
+  "entity": "country",
+  "iso2": "EG",
+  "attribute": "safety",
+  "value_uz": "Misr umuman xavfsiz: oddiy jinoyatchilik darajasi past, lekin terror xavfi saqlanadi (2024-yilda Iskandariyada hujum bo'lgan); ayollar ko'chada bezovtalanishga (catcalling) ko'proq duch keladi. Kechqurun Uber/Careem ishlatish tavsiya etiladi.",
+  "value": {
+   "value_text": "Crime rate generally low; terrorist attacks likely to be attempted (recent attacks in Alexandria 2023–2024); street harassment of women common; use Uber/Careem at night.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security",
+    "quote": "The crime rate is generally low, but visitors should take sensible precautions as they would in the UK.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security",
+    "quote": "Terrorists are likely to try to carry out attacks in Egypt.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/living-in-egypt/",
+    "quote": "Egypt is generally safe for international students in major cities. A few practical notes: Use Uber or Careem at night rather than hailing taxis Women face more street harassment (catcalling) than in many countries",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "EG",
+  "attribute": "student_work_hours",
+  "value_uz": "Misrda talaba vizasi bilan rasmiy yarim stavka ishlash huquqi deyarli yo'q: Yevropadagi 'haftasiga 20 soat' qoidasiga o'xshash umumiy qoida mavjud emas, kampusdan tashqarida ishlash ruxsat etilmaydi. Ish faqat qo'shimcha daromad bo'lishi mumkin, o'qish pulini qoplashga hisoblamang.",
+  "value": {
+   "value_text": "No formal part-time work right on a student residence; no 20 h/week rule; off-campus work not permitted.",
+   "number_min": 0,
+   "number_max": 0,
+   "unit": "h/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/costs-and-funding/",
+    "quote": "Part-time work for international students on a student visa is restricted in Egypt and not straightforward. There is no broad equivalent of the European 20-hour-per-week rule.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/work-and-career/",
+    "quote": "Off-campus work is not permitted — fund your studies independently",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "EG",
+  "attribute": "part_time_wage",
+  "value_uz": "Xususiy sektorda eng kam ish haqi 2025-yil martidan oyiga 7 000 EGP; 2027-yil 1-yanvardan 8 500 EGP (~158 USD). Yarim stavka uchun eng kam soatlik ish haqi 28 EGP (2027-yildan 34 EGP). Eslatma: chet ellik talabalar rasman ishlay olmaydi.",
+  "value": {
+   "value_text": "Private-sector minimum wage EGP 7,000/month since March 2025, rising to EGP 8,500 (~USD 158) from 1 Jan 2027; minimum hourly wage for part-time work EGP 28 (EGP 34 from 2027).",
+   "number_min": 28,
+   "number_max": 34,
+   "unit": "EGP/hour",
+   "currency": "EGP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://thenationalnews.com/business/economy/2026/11/18/egypt-raises-minimum-wage-but-millions-of-workers-tell-a-different-story",
+    "quote": "approved a raise in the private-sector minimum wage to 8,500 pounds ($158) a month from January 1, up from 7,000 pounds since March 2025.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "EG",
+  "attribute": "post_study_work_visa",
+  "value_uz": "Misrda o'qishdan keyingi ish vizasi yo'q (Buyuk Britaniya Graduate Route kabi). Qolib ishlash uchun ish beruvchi Ishchi kuchi vazirligi orqali ish ruxsatnomasi olishi va chet ellikni misrlik o'rniga yollashni asoslashi kerak; jarayon bir necha oy davom etadi.",
+  "value": {
+   "value_text": "No post-study work visa. Staying requires an employer-sponsored work permit from the Ministry of Manpower; employer must justify hiring a foreigner; quotas favour locals.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/work-and-career/",
+    "quote": "Egypt has no broad post-study work visa — there is no equivalent of the UK Graduate Route or Germany's job-seeker visa that lets you stay on freely to job-hunt.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/work-and-career/",
+    "quote": "Work permits in Egypt are issued by the Ministry of Manpower and sponsored by your Egyptian employer .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "EG",
+  "attribute": "residence_path",
+  "value_uz": "Talabalikdan doimiy yashashga aniq yo'l yo'q: bitiruvdan keyin faqat ish beruvchi homiyligidagi ish ruxsatnomasi orqali qolish mumkin; ko'p sohalarda chet elliklar uchun kvotalar bor. Uzoq muddatli rejani Misrdan ketish asosida tuzish tavsiya etiladi.",
+  "value": {
+   "value_text": "No clear student-to-PR pathway; staying depends on employer-sponsored work permits with foreign-hiring quotas.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/work-and-career/",
+    "quote": "You should not assume you can simply stay on. Plan your finances around leaving unless you have a clear regional career strategy.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/work-and-career/",
+    "quote": "Staying on depends entirely on an employer sponsoring a work permit",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "EG",
+  "attribute": "rent_monthly",
+  "value_uz": "Qohirada umumiy kvartirada xona yoki talabalar turar joyi oyiga 4 000–8 000 EGP; Iskandariya va viloyat shaharlarida 2 500–5 000 EGP (2026).",
+  "value": {
+   "value_text": "Cairo: room in shared flat/student housing EGP 4,000–8,000/month; Alexandria/regional EGP 2,500–5,000.",
+   "number_min": 2500,
+   "number_max": 8000,
+   "unit": "EGP/month",
+   "currency": "EGP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/costs-and-funding/",
+    "quote": "Cairo (highest costs) Cairo (highest costs) Expense Monthly cost (EGP) Room in shared flat / student housing 4,000-8,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/living-in-egypt/",
+    "quote": "Rent (shared flat) EGP 3,000-6,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "EG",
+  "attribute": "food_monthly",
+  "value_uz": "Oziq-ovqat oyiga Qohirada 2 000–3 500 EGP (mahalliy taomlar bilan), viloyatlarda 1 500–2 800 EGP.",
+  "value": {
+   "value_text": "Food EGP 2,000–3,500/month in Cairo; EGP 1,500–2,800 in regional cities.",
+   "number_min": 1500,
+   "number_max": 3500,
+   "unit": "EGP/month",
+   "currency": "EGP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/costs-and-funding/",
+    "quote": "Food (incl. local meals) 2,000-3,500",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/living-in-egypt/",
+    "quote": "Food EGP 2,500-4,500",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "EG",
+  "attribute": "transport_monthly",
+  "value_uz": "Transport (metro, mikroavtobus, ba'zan taksi) Qohirada oyiga 500–1 000 EGP; metro bir safari bir necha funt.",
+  "value": {
+   "value_text": "Transport (metro, microbus, occasional taxi) EGP 500–1,000/month in Cairo.",
+   "number_min": 500,
+   "number_max": 1000,
+   "unit": "EGP/month",
+   "currency": "EGP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/costs-and-funding/",
+    "quote": "Transport (metro, microbus, occasional taxi) 500-1,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/living-in-egypt/",
+    "quote": "Cairo Metro — fast, cheap (a few EGP per ride)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "EG",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Qohirada oylik umumiy xarajat taxminan 8 000–15 000 EGP (~165–310 USD); Iskandariya/viloyatlarda 5 500–10 500 EGP. Misr talabalar uchun rasmiy 'proof of funds' miqdorini e'lon qilmaydi — bank ko'chirmasi so'raladi.",
+  "value": {
+   "value_text": "Total ~EGP 8,000–15,000/month in Cairo (~USD 165–310); EGP 5,500–10,500 in regional cities. No official fixed proof-of-funds amount.",
+   "number_min": 8000,
+   "number_max": 15000,
+   "unit": "EGP/month",
+   "currency": "EGP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/costs-and-funding/",
+    "quote": "Total ~EGP 8,000-15,000 That is roughly USD 165-310 at recent exchange rates",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/living-in-egypt/",
+    "quote": "Plan for roughly EGP 8,000-15,000 per month in Cairo (roughly USD 200-400 at current rates), and less elsewhere.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "EG",
+  "attribute": "tuition_range",
+  "value_uz": "Study in Egypt platformasi bo'yicha bakalavr narxi yiliga 3 500–8 000 USD: davlat universitetlarida tibbiyot 6 000–8 000 USD, boshqa amaliy yo'nalishlar 5 000–8 000 USD, gumanitar ~3 500 USD; xususiy universitetlarda tibbiyot 10 000–12 000 USD, muhandislik 7 000–10 000 USD; ingliz tilli xususiy universitetlar (GUC, BUE, MUST, MIU) yiliga ~5 000–15 000+ USD; AUC yiliga ~25 000–40 000 USD.",
+  "value": {
+   "value_text": "Public universities lowest (medicine higher); English-medium private (GUC, BUE, MUST, MIU) ~USD 5,000–15,000+/year (medicine USD 12,000–20,000+); AUC ~USD 25,000–40,000/year.",
+   "number_min": 3500,
+   "number_max": 40000,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/costs-and-funding/",
+    "quote": "Most subjects USD 5,000-15,000+ Medicine / dentistry / pharmacy Higher (often USD 12,000-20,000+) GUC, BUE, MUST, MIU, Heliopolis, Future University",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/costs-and-funding/",
+    "quote": "American University in Cairo (AUC) Field Annual tuition (international) Most subjects ~USD 25,000-40,000",
+    "language": "en"
+   },
+   {
+    "url": "https://enterpriseam.com/egypt/blackboards/egypts-higher-education-export-strategy-comes-with-both-low-prices-and-low-bars-for-admission/",
+    "quote": "The “Study in Egypt” platform lists bachelor’s tuition at USD 3.5k-8k",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "EG",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "2026-yil 1-noyabrdan O'zbekiston fuqarolari Misrga kirish vizasini oldindan Misr diplomatik vakolatxonasida (Toshkentdagi elchixona) olishi shart; aeroportda viza berilmaydi va turistik vizani Misr ichida boshqa turga o'zgartirib bo'lmaydi. Shuning uchun talaba universitet qabul xati bilan talaba vizasini oldindan olishi kerak; kelgach universitetning xorijiy talabalar bo'limi orqali Mogamma/pasport idorasida talaba yashash ruxsatnomasi rasmiylashtiriladi. Al-Azhar uchun O'zbekiston Din ishlari qo'mitasi tavsiyasi talab qilinadi.",
+  "value": {
+   "value_text": "From 1 Nov 2026 Uzbek citizens must obtain a visa in advance from an Egyptian mission; tourist visas cannot be converted inside Egypt. Student residence permit is then processed via the university's foreign-students office.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://daryo.uz/en/2026/10/09/egypt-to-introduce-new-visa-and-entry-requirements-for-uzbekistan/",
+    "quote": "Under the new procedure, Uzbekistan citizens will be required to obtain an entry visa through Egyptian diplomatic missions before departure.",
+    "language": "en"
+   },
+   {
+    "url": "https://caspianpost.com/uzbekistan/uzbek-travelers-face-new-egypt-entry-requirements-from-nov-1",
+    "quote": "The new rules also stipulate that tourists will not be allowed to apply to change their tourist visa to another type of visa while in Egypt.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/visa-and-arrival/",
+    "quote": "the student residence is arranged once you are on the ground through your university.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "EG",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Asosiy rad etish/kirishga ruxsat bermaslik sabablari: talab qilingan hujjatlar to'liq bo'lmasligi (mehmonxona broni, aloqa ma'lumotlari, moliyaviy imkoniyat dalili); turistik vizada kelib o'qishga o'tishga urinish (2026-yildan taqiqlangan); Al-Azhar uchun Din ishlari qo'mitasi tavsiyasi yo'qligi.",
+  "value": {
+   "value_text": "Incomplete documents (accommodation, contacts, proof of funds) lead to refusal of entry; tourist-to-student switching not allowed; Al-Azhar needs Uzbek Religious Affairs Committee recommendation.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Incomplete documents / no proof of funds",
+    "Trying to switch from tourist visa inside Egypt",
+    "No Religious Affairs Committee recommendation (Al-Azhar)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://caspianpost.com/uzbekistan/uzbek-travelers-face-new-egypt-entry-requirements-from-nov-1",
+    "quote": "People who fail to provide all required documents and information may be refused entry and returned on the airline they used to arrive in Egypt.",
+    "language": "en"
+   },
+   {
+    "url": "https://kun.uz/en/news/2021/06/24/citizens-of-uzbekistan-to-be-admitted-to-al-azhar-institutions-only-on-recommendation-of-the-committee-on-religious-affairs",
+    "quote": "From 2021, citizens of Uzbekistan will be admitted to all institutions of Al-Azhar in Egypt only on the recommendation of the Committee on Religious Affairs under the Cabinet of Ministers.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "EG",
+  "attribute": "language_requirements",
+  "value_uz": "Ingliz tilli dasturlar uchun odatda IELTS Academic 6.0–6.5 (AUC yuqoriroq) yoki TOEFL iBT 79–95; avvalgi ta'lim ingliz tilida bo'lsa, istisno so'rash mumkin. Arab tilidagi davlat universitetlari va Al-Azhar diniy fakultetlari uchun arab tili bilimi talab qilinadi.",
+  "value": {
+   "value_text": "English-medium programmes: IELTS 6.0–6.5 (AUC higher), TOEFL iBT 79–95; Arabic-taught programmes and Al-Azhar require Arabic proficiency.",
+   "number_min": 6.0,
+   "number_max": 6.5,
+   "unit": "IELTS",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/admissions-and-application/",
+    "quote": "Language requirement Test Typical minimum IELTS Academic 6.0-6.5 (AUC at the higher end) TOEFL iBT 79-95",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "EG",
+  "attribute": "hidden_costs",
+  "value_uz": "Qo'shimcha majburiy xarajatlar: universitet ro'yxatdan o'tish to'lovlari, Mogamma yashash ruxsatnomasi to'lovlari (bir necha marta), hujjatlarni apostil/konsullik legalizatsiyasi, tarjima, ko'p foto; tibbiy sug'urta (ko'pincha universitet orqali); kelgandagi zaxira 500–1 000 USD.",
+  "value": {
+   "value_text": "University registration fees, Mogamma residence fees (multiple payments), document legalisation, translation, photos, medical insurance, USD 500–1,000 settling-in buffer.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "University registration fees",
+    "Residence permit fees (Mogamma)",
+    "Document legalisation/apostille",
+    "Translations",
+    "Medical insurance",
+    "Settling-in buffer USD 500–1,000"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/visa-and-arrival/",
+    "quote": "University registration fees beyond tuition (varies by institution) Mogamma residence fees — modest in EGP but multiple payments Document authentication at home (apostille / consular legalisation)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/costs-and-funding/",
+    "quote": "A settling-in buffer (USD 500-1,000 equivalent) for a deposit, transport, and first-week costs",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "EG",
+  "attribute": "healthcare_students",
+  "value_uz": "Xorijiy talabalar odatda tibbiy sug'urtaga ega bo'lishi shart, u ko'pincha universitet orqali rasmiylashtiriladi (ayniqsa AUC, GUC, BUE). Davlat tibbiyoti sekin; ko'pchilik xususiy klinikalardan foydalanadi.",
+  "value": {
+   "value_text": "Medical insurance generally required, often via the university; most students use private clinics.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/costs-and-funding/",
+    "quote": "International students in Egypt are generally required to hold medical insurance , often arranged through the university (especially at AUC, GUC, BUE, and other private universities).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "EG",
+  "attribute": "graduate_job_market",
+  "value_uz": "Talab yuqori sohalar: turizm, neft-gaz, IT autsorsing (Qohira BPO va dasturlash markazi), moliya, xalqaro maktablar, qayta tiklanuvchi energiya. Boshlang'ich maoshlar Qohirada oyiga 15 000–30 000 EGP; ko'pchilik Misr tajribasidan Fors ko'rfazi davlatlariga o'tish uchun foydalanadi.",
+  "value": {
+   "value_text": "Demand in tourism, oil & gas, tech outsourcing, finance, international schools, renewables; entry-level EGP 15,000–30,000/month in Cairo.",
+   "number_min": 15000,
+   "number_max": 30000,
+   "unit": "EGP/month",
+   "currency": "EGP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/work-and-career/",
+    "quote": "entry-level professional roles often pay EGP 15,000-30,000 per month in Cairo",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/work-and-career/",
+    "quote": "Technology outsourcing — Cairo is growing as a BPO and software development hub , with English skills in demand",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "EG",
+  "attribute": "top_universities_by_field",
+  "value_uz": "Yetakchi universitetlar: davlat — Qohira, Ayn Shams, Iskandariya, Mansura, Asyut universitetlari (tibbiyot, muhandislik, fanlar); ingliz tilli — Qohiradagi Amerika universiteti (AUC; biznes, ijtimoiy fanlar), Qohiradagi Nemis universiteti (GUC; muhandislik), Misrdagi Britaniya universiteti (BUE); islomshunoslik va arab tili — Al-Azhar.",
+  "value": {
+   "value_text": "Public: Cairo, Ain Shams, Alexandria, Mansoura, Assiut; English-medium: AUC, GUC, BUE; Islamic studies: Al-Azhar.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Cairo University",
+    "Ain Shams University",
+    "Alexandria University",
+    "Mansoura University",
+    "Assiut University",
+    "American University in Cairo",
+    "German University in Cairo",
+    "British University in Egypt",
+    "Al-Azhar University"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/costs-and-funding/",
+    "quote": "The cheapest formal route, led by Cairo University, Ain Shams, Alexandria, Mansoura, and Assiut.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/work-and-career/",
+    "quote": "AUC, GUC, and BUE graduates carry recognised credentials regionally",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "EG",
+  "attribute": "country_scholarships",
+  "value_uz": "Asosiy imkoniyatlar: Al-Azhar — ko'plab musulmon xorijiy talabalar uchun bepul ta'lim, ko'pincha yotoqxona va kichik stipendiya bilan (O'zbekiston fuqarolari Din ishlari qo'mitasi tavsiyasi orqali); AUC xalqaro talabalar uchun qisman va to'liq grantlari; GUC, BUE va boshqa xususiy universitetlarning qisman chegirmalari; ayrim davlatlararo kelishuvlar bo'yicha davlat universitetlarida bepul o'rinlar.",
+  "value": {
+   "value_text": "Al-Azhar free tuition (often housing + stipend) for many Muslim international students; AUC merit/need scholarships; partial merit discounts at private universities; bilateral fully funded places.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Al-Azhar scholarships for foreign students",
+    "AUC international scholarships",
+    "Private-university merit discounts",
+    "Bilateral agreement places"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/costs-and-funding/",
+    "quote": "Al-Azhar is free for many Muslim international students under long-running Egyptian government support, often including accommodation and a modest stipend.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/costs-and-funding/",
+    "quote": "AUC runs a substantial merit and need-based scholarship program for outstanding international students, ranging from partial tuition discounts to full scholarships.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "EG",
+  "attribute": "uzbek_community",
+  "value_uz": "Misrda o'zbek talabalari asosan Al-Azhar universitetida o'qiydi: 2025-yil aprelida O'zbekiston elchixonasi Al-Azharda o'qiyotgan ~130 o'zbek talabasi bilan uchrashgan va o'zbek talabalar uyushmasini tuzish rejasi muhokama qilingan. Qohirada O'zbekiston elchixonasi ishlaydi.",
+  "value": {
+   "value_text": "~130 Uzbek students at Al-Azhar met the Embassy of Uzbekistan in Cairo (April 2025); an Uzbek student association is being formed.",
+   "number_min": 130,
+   "number_max": null,
+   "unit": "students",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://dunyo.info/en/sootechestvenniki--/misrda-%D0%8Ezbekistonlik-talabalar-uyushmasi-tashkil-etilishi-mumkin",
+    "quote": "The event gathered around 130 young Uzbek students enrolled in various faculties and academic programs at the university.",
+    "language": "en"
+   }
+  ]
+ }
+]

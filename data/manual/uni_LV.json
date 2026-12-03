@@ -1,0 +1,1210 @@
+[
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "University of Latvia",
+  "name_uz": "Latviya universiteti",
+  "city": "Riga",
+  "website": "https://www.lu.lv/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar uchun qabul sahifasi: https://www.lu.lv/en/admissions/degree-studies/",
+  "value": {
+   "value_text": "https://www.lu.lv/en/admissions/degree-studies/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lu.lv/en/admissions/degree-studies/",
+    "quote": "Applying for a bachelor’s, master’s, or PhD programme requires the completed application form and upload of the following documents",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "University of Latvia",
+  "name_uz": "Latviya universiteti",
+  "city": "Riga",
+  "website": "https://www.lu.lv/en/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilidagi dasturlar: bakalavr — Computer Science, Business Administration, International Economics and Commercial Diplomacy, International Finance, Biotechnology, Optometry va b.; Medicine, Dentistry; magistratura — Business Administration, Cybersecurity Management, Mathematics and Data Science, International Business, Chemistry va b.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Computer Science (BSc, EN)",
+    "Business Administration (BA/MBA, EN)",
+    "International Economics and Commercial Diplomacy",
+    "International Finance",
+    "Biotechnology and Bioengineering",
+    "Medicine (EN)",
+    "Dentistry (EN)",
+    "Cybersecurity Management (MSc)",
+    "Mathematics and Data Science (MSc)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lu.lv/en/admissions/degree-studies/",
+    "quote": "Asian and Intercultural Studies (East-West Intercultural Studies) Biotechnology and Bioengineering Business Administration Business Process Management Computer Science Cultural and Social Anthropology",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "University of Latvia",
+  "name_uz": "Latviya universiteti",
+  "city": "Riga",
+  "website": "https://www.lu.lv/en/",
+  "attribute": "tuition",
+  "value_uz": "2026/27: Computer Science (bakalavr) — 3 340 EUR/yil; Medicine — EI fuqarolari 13 000 EUR, boshqa mamlakatlar (shu jumladan O'zbekiston) fuqarolari uchun 13 600 EUR/yil. Ariza to'lovi 170 EUR.",
+  "value": {
+   "value_text": null,
+   "number_min": 3340,
+   "number_max": 13600,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lu.lv/en/studies/study-programmes-1/bachelors-study-programmes/computer-science-en/",
+    "quote": "Tuition fee: 3340 EUR Number of study places: 100 for tuition fee",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lu.lv/en/studies/study-programmes-1/bachelors-study-programmes/medicine-en/",
+    "quote": "13 600 EUR for citizens of other countries",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "University of Latvia",
+  "name_uz": "Latviya universiteti",
+  "city": "Riga",
+  "website": "https://www.lu.lv/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "O'rta maktab/bakalavr diplomi va ilovasi (notarial ingliz tarjimasi bilan), ingliz tili sertifikati (odatda B2), motivatsiya xati va CV (talab qilinsa), pasport. Tibbiyot uchun EIdan tashqari abituriyentlarga biologiya va kimyo bo'yicha 10 ballik tizimda kamida 8.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lu.lv/en/admissions/degree-studies/",
+    "quote": "General secondary school diploma/certificate in the original language and a notarised copy in English (for Bachelor's degree applicants); Bachelor’s degree diploma in the original language and a notarised copy in English (for Master's degree applicants)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lu.lv/en/studies/study-programmes-1/bachelors-study-programmes/medicine-en/",
+    "quote": "Grades in Biology and Chemistry or Natural sciences must be no less than 8 on a 10-point grading scale",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "University of Latvia",
+  "name_uz": "Latviya universiteti",
+  "city": "Riga",
+  "website": "https://www.lu.lv/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 sentabr qabuli uchun muddatlar hali e'lon qilinmagan (odatda bahor–yoz; vizaga muhtojlar uchun ertaroq). Qabul odatda 1-yanvardan ochiladi. Fevral qabuli faqat EI/EEA fuqarolari uchun (15-yanvar).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lu.lv/en/admissions/degree-studies/",
+    "quote": "September intake 2027 Application deadlines: to be announced",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lu.lv/en/studies/study-programmes-1/bachelors-study-programmes/medicine-en/",
+    "quote": "Admissions open: 1 January 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Rīga Stradiņš University",
+  "name_uz": "Riga Stradinsh universiteti",
+  "city": "Riga",
+  "website": "https://www.rsu.lv/en",
+  "attribute": "official_website",
+  "value_uz": "Qabul sahifasi: https://www.rsu.lv/en/node/4937",
+  "value": {
+   "value_text": "https://www.rsu.lv/en/node/4937",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.rsu.lv/en/node/4937",
+    "quote": "For the September 2027 int",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Rīga Stradiņš University",
+  "name_uz": "Riga Stradinsh universiteti",
+  "city": "Riga",
+  "website": "https://www.rsu.lv/en",
+  "attribute": "tuition",
+  "value_uz": "2026/27 yillik to'lov: Medicine — 13 500 EUR, Dentistry — 15 500 EUR, International Business and Start-up Entrepreneurship (bakalavr) — 3 300 EUR.",
+  "value": {
+   "value_text": null,
+   "number_min": 3300,
+   "number_max": 15500,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.rsu.lv/en/node/4941",
+    "quote": "Medicine 13,500 EUR 13,500 EUR 13,500 EUR 13,500 EUR 13,500 EUR 13,500 EUR Dentistry 15,500 EUR",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Rīga Stradiņš University",
+  "name_uz": "Riga Stradinsh universiteti",
+  "city": "Riga",
+  "website": "https://www.rsu.lv/en",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilidagi dasturlar: Medicine, Dentistry, International Business and Start-up Entrepreneurship (bakalavr); magistratura — Health Management, Digital Strategy and AI Management, International Relations and Diplomacy, Biostatistics; doktorantura.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Medicine (EN)",
+    "Dentistry (EN)",
+    "International Business and Start-up Entrepreneurship",
+    "Health Management (MSc)",
+    "Digital Strategy and AI Management (MSc)",
+    "International Relations and Diplomacy (MSc)",
+    "Biostatistics (MSc)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.rsu.lv/sites/default/files/imce/SSD/admissions_procedure_2026_2027_eng.pdf",
+    "quote": "7.3. bachelor's study programme “International Business and Start-up Entrepreneurship”; 7.4. master's study programme “Health Management”; 7.5. master's study programme “Digital Strategy and Artificial Intelligence Management” 7.6. master's study programme “International Relations and Diplomacy”",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Rīga Stradiņš University",
+  "name_uz": "Riga Stradinsh universiteti",
+  "city": "Riga",
+  "website": "https://www.rsu.lv/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tili: IELTS kamida 6.0 yoki TOEFL iBT 80 (so'nggi 5 yil ichida); tibbiyot/stomatologiya uchun biologiya, kimyo va boshqa fanlar baholari baholanadi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.rsu.lv/sites/default/files/imce/SSD/admissions_procedure_2026_2027_eng.pdf",
+    "quote": "IELTS 6.0 2 TOEFL iBT 80",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Rīga Stradiņš University",
+  "name_uz": "Riga Stradinsh universiteti",
+  "city": "Riga",
+  "website": "https://www.rsu.lv/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Sentabr 2027: Medicine/Dentistry — EI fuqarolari 1-iyul; 'qo'shimcha tekshiruv' mamlakatlari fuqarolari 1-mart–1-aprel; boshqa EIdan tashqari fuqarolar 1-mart–1-may 2027. Medicine/Dentistry fevral qabuli ham bor.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.rsu.lv/en/node/4937",
+    "quote": "1 Mar 2027 – 1 Apr 2027 Applicants who are citizens of Additional Assessment Countries 1 Mar 2027 – 1 May 2027 Application period for other non-EU/EEA citizens",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Rīga Stradiņš University",
+  "name_uz": "Riga Stradinsh universiteti",
+  "city": "Riga",
+  "website": "https://www.rsu.lv/en",
+  "attribute": "university_scholarships",
+  "value_uz": "RSU o'qish to'lovi chegirmasi: yiliga 3 500 EUR (semestrga 1 750 EUR) — a'lochi talabalar, sportchilar va ijtimoiy ehtiyojmandlar uchun.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "RSU tuition fee discount (EUR 3,500/year)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.rsu.lv/en/node/138",
+    "quote": "The tuition fee discount may be set at EUR 3,500 per academic year or EUR 1,750 per semester, but cannot exceed the total tuition fee.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Riga Technical University",
+  "name_uz": "Riga texnika universiteti",
+  "city": "Riga",
+  "website": "https://www.rtu.lv/en",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul portali: https://apply.rtu.lv/",
+  "value": {
+   "value_text": "https://apply.rtu.lv/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.rtu.lv/",
+    "quote": "BSc Engineering Technology, Mechanics and Mechanical Engineering Undergraduate, full-time Riga Technical University",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Riga Technical University",
+  "name_uz": "Riga texnika universiteti",
+  "city": "Riga",
+  "website": "https://www.rtu.lv/en",
+  "attribute": "tuition",
+  "value_uz": "Ingliz tilidagi bakalavr (masalan, Civil Engineering) — 3 720 EUR/yil; magistratura (masalan, MSc Computer Systems) — 6 150 EUR. Ariza to'lovi 165 EUR, depozit 250 EUR.",
+  "value": {
+   "value_text": null,
+   "number_min": 3720,
+   "number_max": 6150,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.rtu.lv/courses/course/12-bsc-civil-engineering",
+    "quote": "Tuition fee €3,720 per year Application fee €165 one-time Deposit €250 one-time",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.rtu.lv/courses/course/16-msc-computer-systems",
+    "quote": "Tuition fee €6,150 Application fee €165 one-time",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Riga Technical University",
+  "name_uz": "Riga texnika universiteti",
+  "city": "Riga",
+  "website": "https://www.rtu.lv/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: o'rta ta'lim attestati; magistratura: tegishli bakalavr diplomi. Ingliz tili: IELTS 5.5+ yoki TOEFL iBT 72+; kamida 1 tavsiyanoma, motivatsiya xati va onlayn intervyu.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.rtu.lv/courses/course/16-msc-computer-systems",
+    "quote": "IELTS (5.5 or above); TOEFL iBT (72 or above)*",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.rtu.lv/courses/course/16-msc-computer-systems",
+    "quote": "At least 1 reference(s) should be provided. A motivation letter must be added to your application.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Riga Technical University",
+  "name_uz": "Riga texnika universiteti",
+  "city": "Riga",
+  "website": "https://www.rtu.lv/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Bahor 2027 (fevral) qabuli: 2026-yil 1-dekabr. Kuzgi qabul uchun (2026 namunasi): 'boshqa mamlakatlar' fuqarolari uchun 15-iyul, ayrim mamlakatlar uchun 1-may, EI uchun 1-avgust; ariza 1-yanvardan ochiladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.rtu.lv/courses/course/16-msc-computer-systems",
+    "quote": "Spring semester 2026/27 Application deadline 1 Dec 2026, 23:59:59 Eastern European Time",
+    "language": "en"
+   },
+   {
+    "url": "https://bi.rtu.lv/en/application-deadlines-for-autumn-2026/",
+    "quote": "15 July, 2026 Application deadline for applicants from other countries",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Riga Technical University",
+  "name_uz": "Riga texnika universiteti",
+  "city": "Riga",
+  "website": "https://www.rtu.lv/en",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: bakalavr — Civil Engineering, Medical Engineering and Physics, Mechanical Engineering, Entrepreneurship and Management, Environmental Engineering va b.; magistratura — Computer Systems, Business Informatics va b.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Civil Engineering (BSc)",
+    "Medical Engineering and Physics (BSc)",
+    "Mechanical Engineering (BSc)",
+    "Entrepreneurship and Management (BSc)",
+    "Computer Systems (MSc)",
+    "Business Informatics (MSc)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.rtu.lv/",
+    "quote": "BSc Entrepreneurship and Management Undergraduate, full-time Riga Technical University, Faculty of Engineering Economics and Management BSc Environmental Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Stockholm School of Economics in Riga",
+  "name_uz": "Riga Stokgolm iqtisodiyot maktabi (SSE Riga)",
+  "city": "Riga",
+  "website": "https://www.sseriga.edu/",
+  "attribute": "official_website",
+  "value_uz": "Qabul portali: https://admission.sseriga.edu/",
+  "value": {
+   "value_text": "https://www.sseriga.edu/education/bachelor/admission",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.sseriga.edu/courses/course/7",
+    "quote": "Fall semester 2027/28 Application deadline 6 Apr 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Stockholm School of Economics in Riga",
+  "name_uz": "Riga Stokgolm iqtisodiyot maktabi (SSE Riga)",
+  "city": "Riga",
+  "website": "https://www.sseriga.edu/",
+  "attribute": "tuition",
+  "value_uz": "BSc Economics and Business (2027/28): EI/EEA/EFTAdan tashqari talabalar uchun 8 350 EUR/yil (3 yil davomida o'zgarmaydi); EI fuqarolari 5 950 EUR.",
+  "value": {
+   "value_text": null,
+   "number_min": 8350,
+   "number_max": 8350,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sseriga.edu/education/bachelor/tuition-fee",
+    "quote": "Students from outside the EU, EEA, and EFTA countries pay the full annual tuition fee of EUR 8350.",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.sseriga.edu/courses/course/7",
+    "quote": "The tuition fee of € 8,350 per year applies to all other students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Stockholm School of Economics in Riga",
+  "name_uz": "Riga Stokgolm iqtisodiyot maktabi (SSE Riga)",
+  "city": "Riga",
+  "website": "https://www.sseriga.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "O'rta ta'lim attestati; matematika va ingliz tili baholari 10 ballik tizimda kamida 6; xalqaro ingliz tili sertifikati talab qilinadi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.sseriga.edu/courses/course/7",
+    "quote": "1. Minimum grades in Mathematics and English: 6 on a scale of 10, or equivalent on a comparable scale.",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.sseriga.edu/courses/course/7",
+    "quote": "An internationally recognized foreign language certificate is required for international applicants.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Stockholm School of Economics in Riga",
+  "name_uz": "Riga Stokgolm iqtisodiyot maktabi (SSE Riga)",
+  "city": "Riga",
+  "website": "https://www.sseriga.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "BSc 2027/28 kuzgi qabul: 2027-yil 6-aprel (23:59 EET); o'qish 2027-yil 23-avgustda boshlanadi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-06",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.sseriga.edu/courses/course/7",
+    "quote": "Fall semester 2027/28 Application deadline 6 Apr 2027, 23:59:59 Eastern European Time",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Stockholm School of Economics in Riga",
+  "name_uz": "Riga Stokgolm iqtisodiyot maktabi (SSE Riga)",
+  "city": "Riga",
+  "website": "https://www.sseriga.edu/",
+  "attribute": "university_scholarships",
+  "value_uz": "SSE Riga, SSE Riga Foundation va Bitiruvchilar assotsiatsiyasi stipendiyalari: 2026-yilda 51 bakalavr talabaga jami 235 810 EUR.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "SSE Riga / SSE Riga Foundation / Alumni scholarships"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sseriga.edu/education/bachelor/tuition-fee",
+    "quote": "In 2026, this increased to 51 students and EUR 235 810 in scholarship support.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Stockholm School of Economics in Riga",
+  "name_uz": "Riga Stokgolm iqtisodiyot maktabi (SSE Riga)",
+  "city": "Riga",
+  "website": "https://www.sseriga.edu/",
+  "attribute": "programs",
+  "value_uz": "BSc in Economics and Business (ingliz tilida, 3 yil); Executive MBA.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Economics and Business (EN)",
+    "Executive MBA"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.sseriga.edu/courses/course/7",
+    "quote": "BSc (Bachelor of social science in economics)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "RISEBA University of Applied Sciences",
+  "name_uz": "RISEBA biznes, san'at va texnologiyalar universiteti",
+  "city": "Riga",
+  "website": "https://riseba.lv/en/",
+  "attribute": "official_website",
+  "value_uz": "https://riseba.lv/en/",
+  "value": {
+   "value_text": "https://riseba.lv/en/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://riseba.lv/en/program/international-business/",
+    "quote": "Tuition fee per year (for the 2026/2027 academic year)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "RISEBA University of Applied Sciences",
+  "name_uz": "RISEBA biznes, san'at va texnologiyalar universiteti",
+  "city": "Riga",
+  "website": "https://riseba.lv/en/",
+  "attribute": "tuition",
+  "value_uz": "2026/27: magistratura International Business — boshqa mamlakatlar fuqarolari uchun 6 200 EUR/yil (EI: 4 700 EUR); BA Architecture — xorijliklar uchun 8 400 EUR/yil.",
+  "value": {
+   "value_text": null,
+   "number_min": 6200,
+   "number_max": 8400,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://riseba.lv/en/program/international-business/",
+    "quote": "Other countries: 6200 EUR ( Full-time evening studies, English )",
+    "language": "en"
+   },
+   {
+    "url": "https://architecture.riseba.lv/en/apply/fees-slash-financial-aid",
+    "quote": "Tuition fee: 8400 EUR (Foreigners, residents of other countries)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "RISEBA University of Applied Sciences",
+  "name_uz": "RISEBA biznes, san'at va texnologiyalar universiteti",
+  "city": "Riga",
+  "website": "https://riseba.lv/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tilidagi dasturlar uchun kamida B2 darajasi (IELTS, TOEFL, PTE, Cambridge va b.); ayrim dasturlarda kirish imtihoni (masalan, arxitekturada chizmachilik).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://riseba.lv/wp-content/uploads/2025/11/nt0002-42_admissions-requirements_-2026_2027_final.pdf",
+    "quote": "2.5.5. English knowledge equivalent to or above the B2 level, if applying for studies in English;",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "RISEBA University of Applied Sciences",
+  "name_uz": "RISEBA biznes, san'at va texnologiyalar universiteti",
+  "city": "Riga",
+  "website": "https://riseba.lv/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Qabul yil davomida ochiq; kuzgi va bahorgi semestr uchun muddatlar rektor buyrug'i bilan belgilanadi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://riseba.lv/wp-content/uploads/2025/11/nt0002-42_admissions-requirements_-2026_2027_final.pdf",
+    "quote": "RISEBA University ensures the registration of applicants and their admission is organised all year round with studies starting in the fall or spring semester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "RISEBA University of Applied Sciences",
+  "name_uz": "RISEBA biznes, san'at va texnologiyalar universiteti",
+  "city": "Riga",
+  "website": "https://riseba.lv/en/",
+  "attribute": "university_scholarships",
+  "value_uz": "RISEBA o'qish to'lovi chegirmalari: 10% dan 100% gacha (2026/27 nizomi).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "RISEBA tuition fee discounts (10–100%)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://riseba.lv/wp-content/uploads/2026/03/nl0026-09_regulation-on-the-granting-of-riseba-tuition-fee-discounts-2026_2027.pdf",
+    "quote": "tuition fee discount",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Turība University",
+  "name_uz": "Turiba universiteti",
+  "city": "Riga",
+  "website": "https://www.turiba.lv/en/",
+  "attribute": "official_website",
+  "value_uz": "https://www.turiba.lv/en/admission/admission",
+  "value": {
+   "value_text": "https://www.turiba.lv/en/admission/admission",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.turiba.lv/en/admission/admission",
+    "quote": "After successfully passed entrance test(s), the applicant shall pay the application fee EUR 250",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Turība University",
+  "name_uz": "Turiba universiteti",
+  "city": "Riga",
+  "website": "https://www.turiba.lv/en/",
+  "attribute": "tuition",
+  "value_uz": "MDH (shu jumladan O'zbekiston) fuqarolari uchun yillik to'lov: bakalavr (Business Administration, Logistics, Tourism va b.) — 2 990 EUR, Computer Systems — 2 550 EUR; magistratura — 3 090 EUR. Boshqa mamlakatlar uchun 3 990 EUR.",
+  "value": {
+   "value_text": null,
+   "number_min": 2550,
+   "number_max": 3990,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.turiba.lv/en/tuition-fees-1",
+    "quote": "Per year for EU/EEA, Switzerland, CIS countries, Georgia and Ukraine citizens Per year for citizens of other countries",
+    "language": "en"
+   },
+   {
+    "url": "https://www.turiba.lv/en/tuition-fees-1",
+    "quote": "Bachelor studies Business Administration 2990 EUR 3990 EUR Business Logistics Management 2990 EUR 3990 EUR Computer Systems 2550 EUR 3990 EUR",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Turība University",
+  "name_uz": "Turiba universiteti",
+  "city": "Riga",
+  "website": "https://www.turiba.lv/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Oxirgi ta'lim hujjatida kamida 60% ball; ingliz tili: IELTS 5.5 / TOEFL iBT 72 / FCE 160; onlayn kirish testlari va intervyu; ariza to'lovi 250 EUR.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.turiba.lv/en/admission/admission",
+    "quote": "*We require minimum score of 60% for the last obtained applicable education. **We accept following certificates with minimum score mentioned in the brackets: IELTS – (5.5 score) TOEFL IBT – (72 points)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Turība University",
+  "name_uz": "Turiba universiteti",
+  "city": "Riga",
+  "website": "https://www.turiba.lv/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuzgi qabul (sentabr oxiri): 1-fevraldan 1-avgustgacha; qishki qabul (fevral): 2-avgustdan 1-dekabrgacha. Keyingi muddat: 2026-yil 1-dekabr.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.turiba.lv/en/admission/admission",
+    "quote": "Application deadline: From February 1 to August 1 All study programs are available in the Autumn intake. Application deadline: From August 2 to December 1",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Turība University",
+  "name_uz": "Turiba universiteti",
+  "city": "Riga",
+  "website": "https://www.turiba.lv/en/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: bakalavr — Business Administration, Business Logistics Management, Computer Systems, Tourism and Hospitality Management, International Communication Management; magistratura — Business Administration, Information Technology va b.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Business Administration",
+    "Business Logistics Management",
+    "Computer Systems",
+    "Tourism and Hospitality Management",
+    "International Communication Management",
+    "Information Technology (MSc)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.turiba.lv/en/tuition-fees-1",
+    "quote": "Master studies Business Administration 3090 EUR 3990 EUR Business Psychology and Human Resource Management 3090 EUR 3990 EUR",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Transport and Telecommunication Institute",
+  "name_uz": "Transport va telekommunikatsiya instituti (TSI)",
+  "city": "Riga",
+  "website": "https://tsi.lv/",
+  "attribute": "official_website",
+  "value_uz": "https://tsi.lv/future-students/admission/",
+  "value": {
+   "value_text": "https://tsi.lv/future-students/admission/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tsi.lv/future-students/admission/",
+    "quote": "Admission deadlines 2027/2028 Deadline for admission",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Transport and Telecommunication Institute",
+  "name_uz": "Transport va telekommunikatsiya instituti (TSI)",
+  "city": "Riga",
+  "website": "https://tsi.lv/",
+  "attribute": "tuition",
+  "value_uz": "Masalan, Computer Engineering and Electronics: EI/Ukraina fuqarolari uchun 2 700 EUR/yil, boshqa mamlakatlar uchun 4 500 EUR/yil.",
+  "value": {
+   "value_text": null,
+   "number_min": 2700,
+   "number_max": 4500,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tsi.lv/study_programmes/computer-engineering-and-electronics/",
+    "quote": "€4500 /year 🌏︎ 1.5 - 2 years Designed for working professionals",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Transport and Telecommunication Institute",
+  "name_uz": "Transport va telekommunikatsiya instituti (TSI)",
+  "city": "Riga",
+  "website": "https://tsi.lv/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tili B2 yoki ingliz tilidagi oldingi ta'lim hujjati, ro'yxatdan o'tish to'lovi, kirish testi va onlayn intervyu, hujjatlarni tekshirish, so'ng shartnoma va to'lov.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tsi.lv/future-students/admission/",
+    "quote": "language proficiency at B2 level or document on previous education in English Make a payment of registration fee Complete an entrance test and an online interview",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Transport and Telecommunication Institute",
+  "name_uz": "Transport va telekommunikatsiya instituti (TSI)",
+  "city": "Riga",
+  "website": "https://tsi.lv/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/28: Gruziya va MDH mamlakatlari (O'zbekiston) abituriyentlari uchun — 2026-yil 13-dekabr; boshqa mamlakatlar — 15-noyabr 2026; Latviya/EI/Ukraina — 31-yanvar 2027.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tsi.lv/future-students/admission/",
+    "quote": "For applicants from Georgia and CIS countries 13.12.2026 For applicants from other countries of the World 15.11.2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Latvia University of Life Sciences and Technologies",
+  "name_uz": "Latviya hayot fanlari va texnologiyalar universiteti (LBTU)",
+  "city": "Jelgava",
+  "website": "https://www.lbtu.lv/en",
+  "attribute": "official_website",
+  "value_uz": "https://www.lbtu.lv/en/how-to-apply",
+  "value": {
+   "value_text": "https://www.lbtu.lv/en/how-to-apply",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lbtu.lv/en/how-to-apply",
+    "quote": "Application deadlines for Autumn semester (studies start in September)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Latvia University of Life Sciences and Technologies",
+  "name_uz": "Latviya hayot fanlari va texnologiyalar universiteti (LBTU)",
+  "city": "Jelgava",
+  "website": "https://www.lbtu.lv/en",
+  "attribute": "tuition",
+  "value_uz": "Magistratura Information Technologies — 3 300 EUR/yil; Veterinariya (2-bosqich bakalavr) — 9 600 EUR/yil. Ariza to'lovi 160–300 EUR, depozit 500 EUR.",
+  "value": {
+   "value_text": null,
+   "number_min": 3300,
+   "number_max": 9600,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.lbtu.lv/courses/course/18-master-information-technologies",
+    "quote": "Tuition fee €3,300 per year Application fee €160 one-time",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.lbtu.lv/courses/course/15-2nd-level-bachelor-veterinary-medicine",
+    "quote": "Tuition fee €9,600 per year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Latvia University of Life Sciences and Technologies",
+  "name_uz": "Latviya hayot fanlari va texnologiyalar universiteti (LBTU)",
+  "city": "Jelgava",
+  "website": "https://www.lbtu.lv/en",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona: 1-oy to'lovi 150 EUR + 150 EUR qaytariladigan depozit (jami 300 EUR, o'zgarishi mumkin).",
+  "value": {
+   "value_text": null,
+   "number_min": 150,
+   "number_max": 150,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lbtu.lv/en/how-to-apply",
+    "quote": "Dormitory 1st month fee 150€ + Dormitory deposit 150€ (refundable) total 300 EUR (May change)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Latvia University of Life Sciences and Technologies",
+  "name_uz": "Latviya hayot fanlari va texnologiyalar universiteti (LBTU)",
+  "city": "Jelgava",
+  "website": "https://www.lbtu.lv/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Ta'lim hujjatlari, ingliz tili sertifikati (magistratura IT uchun IELTS 6.0 yoki TOEFL), ariza to'lovi kvitansiyasi (vizaga muhtojlar uchun 300 EUR).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.lbtu.lv/courses/course/18-master-information-technologies",
+    "quote": "IELTS – (6.0 score)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lbtu.lv/en/how-to-apply",
+    "quote": "300 EUR - for applicants from countries that require a visa or residence permit to reside in the Republic of Latvia",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LV",
+  "name": "Latvia University of Life Sciences and Technologies",
+  "name_uz": "Latviya hayot fanlari va texnologiyalar universiteti (LBTU)",
+  "city": "Jelgava",
+  "website": "https://www.lbtu.lv/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuzgi semestr: vizaga muhtojlar uchun 15-iyun, vizasizlar 15-iyul; bahorgi semestr (fevral): 15-noyabr. Keyingi asosiy muddat (kuz 2027): 2027-yil 15-iyun.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-06-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lbtu.lv/en/how-to-apply",
+    "quote": "June 15 - for applicants who need a visa July 15 - for applicants who do not need a visa",
+    "language": "en"
+   }
+  ]
+ }
+]

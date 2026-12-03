@@ -1,0 +1,2078 @@
+[
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Edinburgh",
+  "name_uz": "Edinburg universiteti",
+  "city": "Edinburgh",
+  "website": "https://www.ed.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.ed.ac.uk/ ; bakalavriatga qabul bo'yicha sahifa: https://study.ed.ac.uk/undergraduate (ariza UCAS orqali topshiriladi).",
+  "value": {
+   "value_text": "https://study.ed.ac.uk/undergraduate/applying/making-an-application/when-to-apply",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.ed.ac.uk/undergraduate/applying/making-an-application/when-to-apply",
+    "quote": "When to apply You should apply by the relevant deadline to make sure your application is considered.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Edinburgh",
+  "name_uz": "Edinburg universiteti",
+  "city": "Edinburgh",
+  "website": "https://www.ed.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun bakalavriat (2026/27 yilda boshlaganlar uchun qat'iy yillik to'lov, butun o'qish davomida o'zgarmaydi): auditoriya (gumanitar/ijtimoiy) yo'nalishlar yiliga 29 600 GBP, laboratoriya (fan/muhandislik) yo'nalishlari yiliga 38 900 GBP. 2027/28 yangi talabalar stavkasi rasmiy sahifada jadval shaklida e'lon qilingan, taxminan shu darajada yoki biroz yuqori. Magistratura (PGT) narxi dasturga qarab farq qiladi (odatda 30 000–45 000 GBP). To'liq yil uchun tashrif buyuruvchi (visiting) xalqaro talaba: 27 500 GBP (2027/28).",
+  "value": {
+   "value_text": "International UG fixed annual fee for 2026 entrants: classroom £29,600, laboratory £38,900; visiting student full year 2027/28 £27,500",
+   "number_min": 29600,
+   "number_max": 38900,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://registryservices.ed.ac.uk/tuition-fees/find/undergraduate/2027-2028/full-time-current-students",
+    "quote": "Classroom £23,100 £24,500 £26,500 £28,000 £29,600 Laboratory £30,400 £32,200 £34,800 £36,800 £38,900",
+    "language": "en"
+   },
+   {
+    "url": "https://registryservices.ed.ac.uk/tuition-fees/find/undergraduate/2027-2028/visiting-student",
+    "quote": "Full academic year September 2027 to May 2028 £27,500",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Edinburgh",
+  "name_uz": "Edinburg universiteti",
+  "city": "Edinburgh",
+  "website": "https://www.ed.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "O'zbekistonlik abituriyentlar: maktab attestati (o'rtacha 70% va undan yuqori) bilan to'g'ridan-to'g'ri bakalavriatga qabul qilinmaydi — avval tan olingan foundation (tayyorlov) yilini tugatish kerak; alternativa: A-Level, IB, SAT/ACT/AP. Magistratura: O'zbekiston diplomi bo'yicha UK 2:1 ga teng — 5 ballik tizimda 4.0 yoki 100 ballikda 70%. Ingliz tili: odatda IELTS Academic 6.5 (har bir qism kamida 6.0), dasturga qarab yuqoriroq bo'lishi mumkin.",
+  "value": {
+   "value_text": "UZ school certificate (70%+) plus recognised foundation year; or A Levels/IB/SAT. PG: 2:1 = 4.0/5 or 70%. IELTS typically 6.5 (6.0 each).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ed.ac.uk/studying/international/country/asia/central-west-asia/uzbekistan",
+    "quote": "Applicants from Uzbekistan with a Certificate of Secondary Education would normally be required to complete a foundation year before beginning an undergraduate programme at Edinburgh.",
+    "language": "en"
+   },
+   {
+    "url": "https://study.ed.ac.uk/programmes/regions/uzbekistan",
+    "quote": "If the programme requires a 2:1 honours degree 4.0 70%",
+    "language": "en"
+   },
+   {
+    "url": "https://study.ed.ac.uk/programmes/postgraduate-taught/51-sound-design",
+    "quote": "IELTS Academic : total 6.5 with at least 6.0 in each component.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Edinburgh",
+  "name_uz": "Edinburg universiteti",
+  "city": "Edinburgh",
+  "website": "https://www.ed.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 kuzgi qabul (bakalavriat, UCAS orqali): tibbiyot va veterinariya — 15-oktabr 2026 (o'tgan); qolgan barcha yo'nalishlar — 13-yanvar 2027 (UCAS 'equal consideration' muddati, 18:00 UK vaqti). Magistratura: har bir dastur o'z muddatlariga ega, ko'pincha bosqichlar (round) bo'yicha; masalan, Sound Design MSc — 14-dekabr 2026 va 31-may 2027; MBA — 6 bosqich (27-yanvar, 3-mart, 21-aprel, 9-iyun 2027 va h.k.). Iloji boricha erta topshirish tavsiya etiladi.",
+  "value": {
+   "value_text": "UG 2027 entry: 15 Oct 2026 (medicine/vet), 13 Jan 2027 (all others, UCAS). PGT: programme-specific rounds, e.g. 14 Dec 2026 / 31 May 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.ed.ac.uk/undergraduate/applying/making-an-application/when-to-apply",
+    "quote": "15 October 2026 Deadline for all applications to medicine and veterinary medicine. 13 January 2027 UCAS equal consideration deadline.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+    "quote": "Applications for all 2027 entry undergraduate courses, except those with a 15 October deadline, should arrive at UCAS by 18:00 (UK time) on 13 January 2027. This is our 'equal consideration' deadline",
+    "language": "en"
+   },
+   {
+    "url": "https://study.ed.ac.uk/programmes/postgraduate-taught/51-sound-design",
+    "quote": "Selection deadlines Round Apply by Receive decision no later than 1 Monday 14 December 2026 Thursday 18 March 2027 2 Monday 31 May 2027 Wednesday 30 June 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Edinburgh",
+  "name_uz": "Edinburg universiteti",
+  "city": "Edinburgh",
+  "website": "https://www.ed.ac.uk/",
+  "attribute": "dorm_cost",
+  "value_uz": "Universitet yotoqxonasi (2026/27): turar joy va kommunal xarajatlar oyiga 752–1 249 GBP; universitetning o'zini o'zi ta'minlaydigan (self-catered) xonalari o'rtacha oyiga ~925 GBP, ovqatli (catered) ~1 169 GBP (kommunal to'lovlar bilan, 39 haftalik shartnoma). Edinburgda umumiy yashash xarajati oyiga ~1 546 GBP.",
+  "value": {
+   "value_text": "University accommodation 2026/27: £752–£1,249/month incl. utilities; self-catered avg £925/month, catered £1,169",
+   "number_min": 752,
+   "number_max": 1249,
+   "unit": "GBP/month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.ed.ac.uk/undergraduate/fees-funding/living-costs",
+    "quote": "Accommodation and utilities: £752 to £1,249 per month",
+    "language": "en"
+   },
+   {
+    "url": "https://unifresher.co.uk/universities/university-of-edinburgh/",
+    "quote": "University self-catered rent averages £925 a month and catered £1,169, including bills.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Glasgow",
+  "name_uz": "Glazgo universiteti",
+  "city": "Glasgow",
+  "website": "https://www.gla.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.gla.ac.uk/ ; bakalavriat qabuli: https://www.gla.ac.uk/undergraduate/ , magistratura: https://www.gla.ac.uk/postgraduate/ .",
+  "value": {
+   "value_text": "https://www.gla.ac.uk/undergraduate/entryrequirements/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gla.ac.uk/undergraduate/entryrequirements/",
+    "quote": "You can find the entry requirements for the programme you are applying to on each individual programme page.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Glasgow",
+  "name_uz": "Glazgo universiteti",
+  "city": "Glasgow",
+  "website": "https://www.gla.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro (va EI) talabalar uchun 2027/28 bakalavriat: san'at va ijtimoiy fanlar — yiliga 28 275 GBP; tabiiy fanlar, muhandislik, hamshiralik va tibbiyot-biologiya (klinik bo'lmagan) — 33 708 GBP; stomatologiya (BDS) — 60 255 GBP; tibbiyot (MBChB) — 67 112 GBP. Magistratura (2026/27): odatda 26 460–33 210 GBP (masalan, Applied Linguistics MSc 27 720 GBP, Food Security MSc 33 210 GBP).",
+  "value": {
+   "value_text": "Intl UG 2027/28: £28,275 (arts/social sciences), £33,708 (science/engineering), £60,255 BDS, £67,112 MBChB; PGT 2026/27 approx £26,460–£33,210",
+   "number_min": 26460,
+   "number_max": 67112,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gla.ac.uk/undergraduate/fees/eufees",
+    "quote": "Arts and Social Sciences programmes £28,275 Science, Engineering, Nursing and College of Medical, Veterinary and Life Sciences programmes £33,708 Bachelor of Dental Surgery (BDS) £60,255 MBChB and College of Medical, Veterinary and Life Sciences clinical programmes £67,112",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gla.ac.uk/postgraduate/feesandfunding/feetable/2026-27/",
+    "quote": "Applied Linguistics MSc £11,367 £27,720",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gla.ac.uk/postgraduate/feesandfunding/feetable/2026-27/",
+    "quote": "Food Security MSc £11,367 £33,210",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Glasgow",
+  "name_uz": "Glazgo universiteti",
+  "city": "Glasgow",
+  "website": "https://www.gla.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "World Changers Global Excellence Scholarship — xalqaro talabalar uchun o'qish to'lovidan yillik chegirma: san'at/gumanitar va ijtimoiy fanlar kollejlarida yiliga 7 000 GBP, fan-muhandislik va tibbiyot-veterinariya kollejlarida yiliga 10 000 GBP (jami 40 000 GBP gacha, akademik o'zlashtirishga bog'liq).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "World Changers Global Excellence Scholarship: £7,000–£10,000 tuition discount per year (up to £40,000)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gla.ac.uk/undergraduate/fees/eufees",
+    "quote": "Eligible International and EU students can receive annual tuition fee discounts of £7,000 to £10,000 per year of study.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Glasgow",
+  "name_uz": "Glazgo universiteti",
+  "city": "Glasgow",
+  "website": "https://www.gla.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavriat: talablar har bir dastur sahifasida ko'rsatiladi; akademik darajasi yetarli bo'lmagan xalqaro talabalar hamkor Glasgow International College'da foundation sertifikatini o'tashi mumkin (O'zbekiston attestati odatda foundation talab qiladi). Ingliz tili: masalan, Computing Science uchun IELTS Academic 6.5, hech bir qism 6.0 dan past emas (bitta test bilan). Magistratura: odatda UK 2:1 ga teng bakalavr diplomi va IELTS 6.5.",
+  "value": {
+   "value_text": "Programme-specific; foundation via Glasgow International College; IELTS e.g. 6.5 with no subtest under 6.0.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gla.ac.uk/undergraduate/degrees/computingscience/",
+    "quote": "International students with academic qualifications below those required should contact our partner institution, Glasgow International College , who offer a range of foundation certificates.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gla.ac.uk/undergraduate/degrees/computingscience/",
+    "quote": "6.5 with no subtests under 6.0 IELTS One Skill Retake Accepted",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Glasgow",
+  "name_uz": "Glazgo universiteti",
+  "city": "Glasgow",
+  "website": "https://www.gla.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 kuzgi qabul, bakalavriat (UCAS): tibbiyot/stomatologiya/veterinariya — 15-oktabr 2026; Buyuk Britaniya abituriyentlari — 13-yanvar 2027; xalqaro talabalar — 30-iyun 2027 (lekin erta topshirish tavsiya etiladi). Magistratura: dasturga qarab, xalqaro abituriyentlar uchun bosqichlar (masalan, Methods in Applied Mathematics: 1-bosqich 1-okt–5-noy 2026, 2-bosqich 6-noy–17-dek 2026, 3-bosqich 4-fevral 2027 gacha va h.k.).",
+  "value": {
+   "value_text": "UG 2027: 15 Oct 2026 (medicine etc.), 13 Jan 2027 (UK applicants), 30 June 2027 (international). PGT: programme rounds.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gla.ac.uk/undergraduate/degrees/computingscience/",
+    "quote": "15 October : if including Dentistry, Medicine, Veterinary Medicine or also applying to Oxford or Cambridge 13 January : all other UK applicants (unless otherwise stated on the UCAS website) 30 June : international students.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+    "quote": "Applications for all 2027 entry undergraduate courses, except those with a 15 October deadline, should arrive at UCAS by 18:00 (UK time) on 13 January 2027. This is our 'equal consideration' deadline",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gla.ac.uk/postgraduate/taught/methods-in-applied-mathematics/applicationdeadlines/",
+    "quote": "Round 1: 1 October 2026 to 5 November 2026 You will receive our decision on your application by 18 December 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Glasgow",
+  "name_uz": "Glazgo universiteti",
+  "city": "Glasgow",
+  "website": "https://www.gla.ac.uk/",
+  "attribute": "dorm_cost",
+  "value_uz": "Universitet yotoqxonalari 2026/27: haftasiga 129,92–239,40 GBP (oyiga taxminan 563–1 037 GBP, haftalik narx × 4,33); standart bir kishilik xona haftasiga 168 GBP (~727 GBP/oy), en-suite ~210 GBP/hafta (~907 GBP/oy). Ko'p xonalar 39 haftalik shartnoma (11-sentabr 2026 – 11-iyun 2027), kommunal va Wi-Fi narxga kiradi.",
+  "value": {
+   "value_text": "University halls 2026/27: £129.92–£239.40 per week (~£563–£1,037/month); standard single £168/week",
+   "number_min": 563,
+   "number_max": 1037,
+   "unit": "GBP/month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gla.ac.uk/undergraduate/accommodation/fees",
+    "quote": "Cairncross House Room type Total Fee for Period 11/9/2026 - 11/6/2027 Weekly Rates Single £6,552.00 £168.00 Large Single £6,939.66 £177.94 Shared £5,066.88 £129.92",
+    "language": "en"
+   },
+   {
+    "url": "https://unifresher.co.uk/universities/university-of-glasgow/",
+    "quote": "University halls cost £129.92–£239.40 per week",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of St Andrews",
+  "name_uz": "Sent-Endryus universiteti",
+  "city": "St Andrews",
+  "website": "https://www.st-andrews.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.st-andrews.ac.uk/ ; O'zbekiston abituriyentlari uchun maxsus sahifa: https://www.st-andrews.ac.uk/subjects/entry/uzbekistan/ (akademik va til talablari, to'lovlar, stipendiyalar, viza).",
+  "value": {
+   "value_text": "https://www.st-andrews.ac.uk/subjects/entry/uzbekistan/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.st-andrews.ac.uk/subjects/entry/uzbekistan/",
+    "quote": "This page outlines the entry requirements for students who normally live in Uzbekistan and wish to study at the University of St Andrews.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of St Andrews",
+  "name_uz": "Sent-Endryus universiteti",
+  "city": "St Andrews",
+  "website": "https://www.st-andrews.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro (overseas) talabalar uchun bakalavriat: San'at, Ilohiyot va Tabiiy fanlar fakultetlarida 2026/27 yilda yiliga 33 250 GBP (har yili ~3–5% oshadi; 2027/28 stavkasi hali e'lon qilinmagan), Tibbiyot fakulteti — 39 620 GBP. Magistratura (PGT, overseas) 2027/28: A guruh (gumanitar, matematika, iqtisod) — yiliga 27 750 GBP; B guruh (biologiya, kimyo, informatika, xalqaro munosabatlar, menejment, moliya va h.k.) — 32 700 GBP.",
+  "value": {
+   "value_text": "Overseas UG 2026/27: £33,250 (Arts/Divinity/Science), £39,620 Medicine; PGT overseas 2027/28: £27,750 (Band A) – £32,700 (Band B)",
+   "number_min": 27750,
+   "number_max": 39620,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.st-andrews.ac.uk/study/undergraduate/fees/world/",
+    "quote": "If you are studying in the Faculty of Arts, Divinity or Science, tuition fees for 2026-2027 will be £33,250.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.st-andrews.ac.uk/study/undergraduate/fees/world/",
+    "quote": "If you are studying in the Faculty of Medicine, tuition fees for entrant students in 2026-2027 will be £39,620.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.st-andrews.ac.uk/study/tuition-fees/postgraduate/",
+    "quote": "Department of Finance £29,990 £31,450 £32,700",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of St Andrews",
+  "name_uz": "Sent-Endryus universiteti",
+  "city": "St Andrews",
+  "website": "https://www.st-andrews.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavriat: O'zbekiston maktab attestati bilan bevosita qabul qilinmaydi — Foundation dasturi sertifikati yoki IB (36–38 ball) yoxud A-Level kerak. Magistratura: akkreditatsiyalangan OTMning Magistr diplomi yoki Mutaxassis diplomi, o'rtacha ball kamida 4.5/5.0 yoki 80%. Ingliz tili sertifikati majburiy; viza uchun UKVI tasdiqlagan SELT (masalan, IELTS for UKVI) talab qilinadi.",
+  "value": {
+   "value_text": "UG: foundation certificate, IB 36-38 or A Levels; PG: Magistr/Specialist Diploma with GPA 4.5/5.0 or 80%; English proof + SELT for visa",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.st-andrews.ac.uk/subjects/entry/uzbekistan/",
+    "quote": "If you have graduated from a high school with a national school leaving certificate, we would also expect you to have one of the following: Foundation programme certificate",
+    "language": "en"
+   },
+   {
+    "url": "https://www.st-andrews.ac.uk/subjects/entry/uzbekistan/",
+    "quote": "Postgraduate candidates will be expected to hold a Magistr diplomi or Specialist Diploma from an accredited institution with a minimum GPA of 4.5/5.0, or 80%.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of St Andrews",
+  "name_uz": "Sent-Endryus universiteti",
+  "city": "St Andrews",
+  "website": "https://www.st-andrews.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "International Excellence Scholarship — 2027 yilda bakalavriatni boshlaydigan xalqaro (overseas) talabalar uchun to'liq o'qish to'lovini qoplaydi (1 ta grant, butun o'qish davomida); ariza 17-avgust 2026 – 27-yanvar 2027, natija mart 2027 o'rtasida. Shuningdek International Undergraduate Scholarship va boshqa grantlar mavjud.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "International Excellence Scholarship: full tuition fees (one award), deadline 27 January 2027"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/undergraduate-scholarships/international-excellence-scholarship/",
+    "quote": "Value of award Full tuition fees (one award).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/undergraduate-scholarships/international-excellence-scholarship/",
+    "quote": "Application period closes Wednesday 27 January 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of St Andrews",
+  "name_uz": "Sent-Endryus universiteti",
+  "city": "St Andrews",
+  "website": "https://www.st-andrews.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 kuzgi qabul: bakalavriat — UCAS asosiy muddati 13-yanvar 2027 (tibbiyot va Oksford/Kembrij bilan — 15-oktabr 2026). Magistratura (PGT): 2027 yil yanvar qabuli — 8-yanvar 2027; 2027 sentabr qabuli — ko'pchilik dasturlar uchun 5-avgust 2027 (masalan, International Business MSc), joylar to'lsa oldinroq yopilishi mumkin.",
+  "value": {
+   "value_text": "UG: 13 Jan 2027 (UCAS), 15 Oct 2026 medicine. PGT: 8 Jan 2027 (January start), 5 Aug 2027 (September start).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.st-andrews.ac.uk/semester-dates/2026-2027/key-date-students/",
+    "quote": "Friday 8 January 2027 Main deadline for January 2027 start PGT applications Applications Wednesday 13 January 2027 Main UCAS application deadline",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+    "quote": "Applications for all 2027 entry undergraduate courses, except those with a 15 October deadline, should arrive at UCAS by 18:00 (UK time) on 13 January 2027. This is our 'equal consideration' deadline",
+    "language": "en"
+   },
+   {
+    "url": "https://www.st-andrews.ac.uk/study/pg/taught-programmes/international-business/",
+    "quote": "International Business (MSc) 2027 entry...Application deadline Thursday 5 August 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of St Andrews",
+  "name_uz": "Sent-Endryus universiteti",
+  "city": "St Andrews",
+  "website": "https://www.st-andrews.ac.uk/",
+  "attribute": "dorm_cost",
+  "value_uz": "Universitet yotoqxonalari 2026/27: haftasiga taxminan 154–341 GBP (oyiga ~667–1 477 GBP, haftalik narx × 4,33). Masalan, Agnes Blackadder Hall yoki Fife Park bir kishilik xona — 38 hafta uchun 9 286 GBP (~1 060 GBP/oy); ovqatli zallarda ovqat bilan 38 hafta uchun 12 611 GBP. Kommunal va internet narxga kiradi.",
+  "value": {
+   "value_text": "Halls 2026/27 approx £154–£341/week (~£667–£1,477/month); self-catered single £9,286 for 38 weeks",
+   "number_min": 667,
+   "number_max": 1477,
+   "unit": "GBP/month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.st-andrews.ac.uk/accommodation/undergraduate/fees/",
+    "quote": "Agnes Blackadder Hall Single £9,286 Shared £8,001",
+    "language": "en"
+   },
+   {
+    "url": "https://unifresher.co.uk/universities/university-of-st-andrews/",
+    "quote": "University halls cost about £154–£341 per week",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Aberdeen",
+  "name_uz": "Aberdin universiteti",
+  "city": "Aberdeen",
+  "website": "https://www.abdn.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.abdn.ac.uk/ ; O'zbekiston uchun qabul talablari: https://www.abdn.ac.uk/study/international/inmycountry/uzbekistan/entry ; bakalavriatga ariza UCAS orqali.",
+  "value": {
+   "value_text": "https://www.abdn.ac.uk/study/international/inmycountry/uzbekistan/entry",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.abdn.ac.uk/study/international/inmycountry/uzbekistan/entry",
+    "quote": "Please note that the information below is provided as a guide only and does not guarantee entry to the University of Aberdeen.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Aberdeen",
+  "name_uz": "Aberdin universiteti",
+  "city": "Aberdeen",
+  "website": "https://www.abdn.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun bakalavriat (2026/27): san'at va ijtimoiy fanlar (buxgalteriya, biznes, antropologiya va h.k.) — yiliga 20 800 GBP; tabiiy fanlar va muhandislik — 24 800 GBP (tibbiyot va stomatologiya qimmatroq). Magistratura: masalan, Data Science MSc — 2026/27 va 2027/28 yillar uchun 26 250 GBP; o'z hisobidan o'qiydigan xalqaro talabalarga avtomatik 8 000 GBP chegirma (Aberdeen Global Scholarship), ya'ni amalda ~18 250 GBP.",
+  "value": {
+   "value_text": "Intl UG 2026/27: £20,800 (arts & social sciences) – £24,800 (sciences/engineering); PGT e.g. MSc Data Science £26,250 (2027/28), £18,250 after Global Scholarship",
+   "number_min": 20800,
+   "number_max": 26250,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.abdn.ac.uk/media/site/students/documents/UG--Full-time-Tuition-Fees-2026-27.pdf",
+    "quote": "ACCOUNTANCY ARTS & SOCIAL SCIENCES £1,820 £9,790 £20,800 £20,800",
+    "language": "en"
+   },
+   {
+    "url": "https://www.abdn.ac.uk/media/site/students/documents/UG--Full-time-Tuition-Fees-2026-27.pdf",
+    "quote": "CHEMICAL ENGINEERING ENGINEERING £1,820 £9,790 £24,800 £24,800",
+    "language": "en"
+   },
+   {
+    "url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/1198/data-science/",
+    "quote": "EU / International students Tuition Fees for 2027/28 Academic Year £26,250",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Aberdeen",
+  "name_uz": "Aberdin universiteti",
+  "city": "Aberdeen",
+  "website": "https://www.abdn.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "Aberdeen Global Scholarship — o'z hisobidan o'qiydigan xalqaro talabalarga avtomatik chegirma: bakalavriatda yiliga 6 000 GBP (tibbiyot, stomatologiya va DPLP bundan mustasno), magistraturada 8 000 GBP (2027/28 uchun ham 8 000 GBP).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Aberdeen Global Scholarship: £6,000/year UG, £8,000 PGT tuition waiver for self-funded international students"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.abdn.ac.uk/students/finance/tuition-fees/",
+    "quote": "Aberdeen Global Scholarship provides a £6,000 annual tuition waiver for self-funded international undergraduate students (excluding DPLP, Dentistry, and Medicine) and an £8,000 tuition waiver for self-funded international postgraduate taught students",
+    "language": "en"
+   },
+   {
+    "url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/1198/data-science/",
+    "quote": "All eligible self-funded international Postgraduate Masters students will receive an £8,000 scholarship.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Aberdeen",
+  "name_uz": "Aberdin universiteti",
+  "city": "Aberdeen",
+  "website": "https://www.abdn.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavriat: O'zbekistonlik abituriyentlar avval Foundation yilini (universitetning International Study Centre'ida) o'tashi shart; muqobil ravishda A-Level, IB, Amerika yoki Yevropa ta'lim tizimi sertifikatlari ko'rib chiqiladi. Magistratura: yaxshi reytingli OTMdan 80–90% ball UK 2:1 ga, 75–80% esa 2:2 ga teng hisoblanadi. Ingliz tili talablari dasturga qarab (odatda IELTS 6.0–6.5).",
+  "value": {
+   "value_text": "UG: foundation year required (or A Levels/IB); PG: 80-90% ≈ UK 2:1, 75-80% ≈ 2:2",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.abdn.ac.uk/study/international/inmycountry/uzbekistan/entry",
+    "quote": "Applicants from your country will be required to take a Foundation Year before progressing to an Undergraduate degree.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.abdn.ac.uk/study/international/inmycountry/uzbekistan/entry",
+    "quote": "A score of 80-90% from a well ranked university is considered comparable to a UK 2.1, while a score of 75-80% is considered comparable to a UK 2.2.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Aberdeen",
+  "name_uz": "Aberdin universiteti",
+  "city": "Aberdeen",
+  "website": "https://www.abdn.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavriat 2027 sentabr: xalqaro abituriyentlar UCAS orqali 30-iyun 2027 gacha (kech natijalar uchun 13-avgustgacha); UK abituriyentlari — 13-yanvar 2027, tibbiyot — 15-oktabr 2026. Magistratura: 2027 yanvar qabuli (viza kerak bo'lsa) — 30-noyabr 2026; 2027 sentabr qabuli (viza kerak bo'lsa) — 1-avgust 2027 gacha tavsiya etiladi.",
+  "value": {
+   "value_text": "UG intl: 30 June 2027 (UCAS); PGT visa applicants: 30 Nov 2026 (Jan 2027), by 1 Aug 2027 (Sep 2027)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-06-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.abdn.ac.uk/study/undergraduate/info/key-dates/",
+    "quote": "Applications must be made through UCAS. Applications must be submitted by Wednesday 30 June for September 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+    "quote": "Applications for all 2027 entry undergraduate courses, except those with a 15 October deadline, should arrive at UCAS by 18:00 (UK time) on 13 January 2027. This is our 'equal consideration' deadline",
+    "language": "en"
+   },
+   {
+    "url": "https://www.abdn.ac.uk/study/postgraduate-taught/dates/september-dates",
+    "quote": "We recommend you apply as soon as possible and preferably by Sunday 1 August for September 2027 entry.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Aberdeen",
+  "name_uz": "Aberdin universiteti",
+  "city": "Aberdeen",
+  "website": "https://www.abdn.ac.uk/",
+  "attribute": "dorm_cost",
+  "value_uz": "Universitet yotoqxonalari 2026/27: haftasiga 111–191 GBP (oyiga taxminan 481–827 GBP, haftalik narx × 4,33), shartnoma 40–50 hafta. Ko'pchilik birinchi kurs talabalari Hillhead Student Village'da yashaydi.",
+  "value": {
+   "value_text": "Halls 2026/27: £111–£191 per week (~£481–£827/month)",
+   "number_min": 481,
+   "number_max": 827,
+   "unit": "GBP/month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unifresher.co.uk/universities/university-of-aberdeen/",
+    "quote": "University halls cost £111–£191 per week (2026/27, 40–50-week leases)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Strathclyde",
+  "name_uz": "Stratklayd universiteti",
+  "city": "Glasgow",
+  "website": "https://www.strath.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.strath.ac.uk/ ; xalqaro talabalar uchun: https://www.strath.ac.uk/studywithus/internationalstudents/ . Xalqaro abituriyentlar bakalavriatga to'g'ridan-to'g'ri (Direct Application) yoki UCAS orqali ariza topshirishi mumkin.",
+  "value": {
+   "value_text": "https://www.strath.ac.uk/studywithus/internationalstudents/entryrequirements/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.strath.ac.uk/professionalservices/studentexperience/admissions/undergraduateadmissionsstatement/",
+    "quote": "There are two ways to apply to the University of Strathclyde for undergraduate study: Direct Applications (for international applicants)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Strathclyde",
+  "name_uz": "Stratklayd universiteti",
+  "city": "Glasgow",
+  "website": "https://www.strath.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun 2027/28: bakalavriat — gumanitar va ijtimoiy fanlar 24 100 GBP, biznes maktabi 23 200 GBP (BBA 25 800), tabiiy fanlar va muhandislik 31 100 GBP, informatika 30 300 GBP, farmatsiya 33 600 GBP. Magistratura (PGT) — gumanitar/ijtimoiy fanlar 24 950 GBP, muhandislik 32 800 GBP, informatika/fizika 32 100 GBP, farmatsiya va biomeditsina 34 800 GBP.",
+  "value": {
+   "value_text": "Intl 2027/28: UG £23,200–£33,600 (most £24,100–£31,100); PGT £24,950–£34,800",
+   "number_min": 23200,
+   "number_max": 34800,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.strath.ac.uk/media/1newwebsite/documents/tuitionfees/UG_Fees_2027-2028_Entry_070926.pdf",
+    "quote": "Full-time programmes in Strathclyde Business School (except those below) £23,200",
+    "language": "en"
+   },
+   {
+    "url": "https://www.strath.ac.uk/media/1newwebsite/documents/tuitionfees/UG_Fees_2027-2028_Entry_070926.pdf",
+    "quote": "Full-time programmes in the Faculty of Science (except those below) £31,100",
+    "language": "en"
+   },
+   {
+    "url": "https://www.strath.ac.uk/media/1newwebsite/documents/tuitionfees/PG_Fees_2027-2028_Entry_250826_v.05.pdf",
+    "quote": "Postgraduate Taught Degrees Faculty of Humanities & Social Sciences £24,950",
+    "language": "en"
+   },
+   {
+    "url": "https://www.strath.ac.uk/media/1newwebsite/documents/tuitionfees/PG_Fees_2027-2028_Entry_250826_v.05.pdf",
+    "quote": "Faculty of Engineering (except those below and on pages 15-16) £32,800",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Strathclyde",
+  "name_uz": "Stratklayd universiteti",
+  "city": "Glasgow",
+  "website": "https://www.strath.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "Magistratura: xalqaro talabalarga avtomatik 6 000–9 000 GBP stipendiya, ayrimlari 12 000 GBP gacha. Bakalavriat: Faculty of Engineering International Scholarship — har yili o'qish to'lovining 15% (odatda 1-yil uchun 4 670 GBP), 2027 sentabr uchun ariza muddati 13-sentabr 2027.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Automatic PGT international scholarships £6,000–£9,000 (up to £12,000)",
+    "Faculty of Engineering International Scholarship (UG): 15% of fees, typically £4,670"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.strath.ac.uk/studywithus/postgraduatetaught/",
+    "quote": "Automatic scholarships of £6,000 to £9,000 are available to eligible international students beginning Postgraduate Taught courses.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.strath.ac.uk/studywithus/scholarships/facultyofengineeringinternationalscholarship-undergraduate-september2027/",
+    "quote": "Value: 15% of tuition fees for each year of study - typically £4,670 for first year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Strathclyde",
+  "name_uz": "Stratklayd universiteti",
+  "city": "Glasgow",
+  "website": "https://www.strath.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "O'zbekiston uchun: bakalavriatga — tan olingan Foundation dasturi yoki O'zbekistondagi universitetda kamida 1 yil muvaffaqiyatli o'qish; IB/A-Level bilan ham mumkin. Talablarga javob bermaganlar uchun Strathclyde International Study Centre'da Foundation dasturi bor. Magistratura (MSc, MLitt): akkreditatsiyalangan OTMdan Bakalavr, Mutaxassis diplomi yoki Magistr, o'rtacha ball ~4.0/5.0. PhD: tegishli sohada Magistr yoki fan nomzodi.",
+  "value": {
+   "value_text": "UG: foundation programme or 1 year of university in Uzbekistan; PGT: Bakalavr/Specialist/Magistr with ~4.0/5.0",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.strath.ac.uk/studywithus/internationalstudents/entryrequirements/",
+    "quote": "For entry on to an undergraduate degree programme, we will consider the following: completion of a recognised Foundation Programme successful completion of at least one year of university study in Uzbekistan",
+    "language": "en"
+   },
+   {
+    "url": "https://www.strath.ac.uk/studywithus/internationalstudents/entryrequirements/",
+    "quote": "we would usually accept a Bakalavr, Specialist Diploma or Magistr from an accredited higher education institution with an average grade around 4.0/5.0.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Strathclyde",
+  "name_uz": "Stratklayd universiteti",
+  "city": "Glasgow",
+  "website": "https://www.strath.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavriat 2027: UCAS 'equal consideration' muddati 13-yanvar 2027 (ko'p kurslar shundan keyin 'gathered field' tarzida ko'riladi); xalqaro abituriyentlar to'g'ridan-to'g'ri ariza ham topshirishi mumkin. Magistratura 2027 yanvar qabuli: Fan fakulteti va ayrim davlatlar uchun 11-dekabr 2026; muhandislik, gumanitar-ijtimoiy fanlar va biznes maktabi (boshqa davlatlar, jumladan O'zbekiston) — 8-yanvar 2027. Sentabr 2027 qabuli uchun dastur sahifasidagi muddatlarni tekshiring.",
+  "value": {
+   "value_text": "UG: 13 Jan 2027 (UCAS) or direct application; PGT Jan 2027: 11 Dec 2026 (Science) / 8 Jan 2027 (others)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.strath.ac.uk/studywithus/postgraduatetaught/applicationdeadlines/",
+    "quote": "8 January 2027 for applicants to Faculty of Engineering, Faculty of Humanities & Social Sciences and Strathclyde Business School from all other countries",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+    "quote": "Applications for all 2027 entry undergraduate courses, except those with a 15 October deadline, should arrive at UCAS by 18:00 (UK time) on 13 January 2027. This is our 'equal consideration' deadline",
+    "language": "en"
+   },
+   {
+    "url": "https://www.strath.ac.uk/professionalservices/studentexperience/admissions/undergraduateadmissionsstatement/",
+    "quote": "we consider the majority of applications after the UCAS equal consideration deadline in January.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Strathclyde",
+  "name_uz": "Stratklayd universiteti",
+  "city": "Glasgow",
+  "website": "https://www.strath.ac.uk/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampus yotoqxonalari (Campus Village) 2026/27: haftasiga 133,49–182,00 GBP (oyiga taxminan 578–788 GBP, haftalik narx × 4,33), 39 haftalik shartnoma; kommunal, Wi-Fi, sug'urta va sport zali a'zoligi narxga kiradi.",
+  "value": {
+   "value_text": "Campus halls 2026/27: £133.49–£182.00 per week (~£578–£788/month), bills included",
+   "number_min": 578,
+   "number_max": 788,
+   "unit": "GBP/month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unifresher.co.uk/universities/university-of-strathclyde/",
+    "quote": "University halls cost £133.49–£182.00 per week (2026/27 undergraduate rooms, 39-week contracts, bills included)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Heriot-Watt University",
+  "name_uz": "Heriot-Uott universiteti",
+  "city": "Edinburgh",
+  "website": "https://www.hw.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.hw.ac.uk/ ; bakalavriat dasturlari (masalan, BSc Computer Science (Data Science), UCAS kodi G450): https://www.hw.ac.uk/study/undergraduate/ . Asosiy kampus Edinburgda (Riccarton).",
+  "value": {
+   "value_text": "https://www.hw.ac.uk/study/undergraduate/computer-science-data-science",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hw.ac.uk/study/undergraduate/computer-science-data-science",
+    "quote": "UCAS code G450 Level Undergraduate Delivery type Full Time Degree qualification BSc (Hons) Mode of delivery On-Campus Duration 3-4 years Location Edinburgh",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Heriot-Watt University",
+  "name_uz": "Heriot-Uott universiteti",
+  "city": "Edinburgh",
+  "website": "https://www.hw.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun bakalavriat: 2026/27 — matematika, biznes va ijtimoiy fanlar yiliga 20 080 GBP, informatika/muhandislik yo'nalishlari 25 808 GBP; 2027 sentabr qabuli — masalan, BSc Computer Science (Data Science) yiliga 26 840 GBP. Magistratura: MSc Data Science — 2027 sentabr qabuli uchun 27 080 GBP (2027 yanvar qabuli 26 296 GBP).",
+  "value": {
+   "value_text": "Intl UG 2026/27 £20,080–£25,808; Sep 2027 BSc CS (Data Science) £26,840; MSc Data Science Sep 2027 £27,080",
+   "number_min": 20080,
+   "number_max": 27080,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hw.ac.uk/document-library/fees/tuitionfees-2627macs-ug.pdf",
+    "quote": "MACS F111-MAT Mathematics, BSc £1,820 £910 £228 £9,790 £4,895 £1,224 £20,080",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hw.ac.uk/document-library/fees/tuitionfees-2627macs-ug.pdf",
+    "quote": "MACS F291-COS Computer Science, BSc £1,820 £910 £228 £9,790 £4,895 £1,224 £25,808",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hw.ac.uk/study/undergraduate/computer-science-data-science",
+    "quote": "September 2027 intake tuition fees Status Fee Scotland Paid by SAAS England / Wales / N Ireland / Rep of Ireland £10,050 International £26,840",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hw.ac.uk/study/postgraduate/data-science",
+    "quote": "September 2027 / January 2028 intake tuition fees Status Full Time Part Time UK £12,960 £6,480 International £27,080",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Heriot-Watt University",
+  "name_uz": "Heriot-Uott universiteti",
+  "city": "Edinburgh",
+  "website": "https://www.hw.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavriat (2027 sentabr, masalan BSc Computer Science (Data Science)): A-Level BBC (matematika B bilan) yoki IB 28 ball (HL matematika 5); O'zbekiston attestati bilan odatda foundation dasturi talab etiladi. Magistratura (masalan, MSc Data Science): informatika va dasturlash komponentlari bo'lgan ikkinchi darajali (second class) honours diplom yoki xorijiy ekvivalenti. Ingliz tili: odatda IELTS 6.0–6.5 (dasturga qarab).",
+  "value": {
+   "value_text": "UG e.g. A-Levels BBC / IB 28; PGT: second class honours degree or equivalent",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hw.ac.uk/study/undergraduate/computer-science-data-science",
+    "quote": "A-Levels BBC. Must include Maths achieved at B. International Baccalaureate 28 points.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hw.ac.uk/study/postgraduate/data-science",
+    "quote": "Admission requires a second class honours degree or non-UK equivalent that includes substantial components of computer science and programming.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Heriot-Watt University",
+  "name_uz": "Heriot-Uott universiteti",
+  "city": "Edinburgh",
+  "website": "https://www.hw.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavriat 2027 sentabr qabuli: UCAS orqali, 'equal consideration' muddati 13-yanvar 2027 (tibbiyot yo'q). Magistratura: yanvar va sentabr qabullari bor; 2027 sentabr uchun rasmiy sanani dastur sahifasidan tekshiring (odatda yoz oxirigacha qabul davom etadi, viza uchun erta topshirish tavsiya etiladi).",
+  "value": {
+   "value_text": "UG: 13 Jan 2027 (UCAS). PGT: January and September intakes, rolling.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+    "quote": "Applications for all 2027 entry undergraduate courses, except those with a 15 October deadline, should arrive at UCAS by 18:00 (UK time) on 13 January 2027. This is our 'equal consideration' deadline",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hw.ac.uk/study/postgraduate/data-science",
+    "quote": "For students starting in September 2027 or later, refer to the table below.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Heriot-Watt University",
+  "name_uz": "Heriot-Uott universiteti",
+  "city": "Edinburgh",
+  "website": "https://www.hw.ac.uk/",
+  "attribute": "dorm_cost",
+  "value_uz": "Universitet yotoqxonalari (Edinburg kampusi): 2027/28 uchun haftasiga 196–231 GBP (oyiga taxminan 849–1 000 GBP, haftalik narx × 4,33), 40 haftalik shartnoma (4-sentabr 2027 – 10-iyun 2028); 2026/27 da 189–224 GBP/hafta.",
+  "value": {
+   "value_text": "Halls 2027/28: £196–£231 per week (~£849–£1,000/month), 40-week contract",
+   "number_min": 849,
+   "number_max": 1000,
+   "unit": "GBP/month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unifresher.co.uk/universities/heriot-watt-university/",
+    "quote": "University halls cost £196–£231 per week (2027/28 undergraduate rooms, 40-week contract, 4 September 2027 to 10 June 2028).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Manchester",
+  "name_uz": "Manchester universiteti",
+  "city": "Manchester",
+  "website": "https://www.manchester.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.manchester.ac.uk/ ; bakalavriatga ariza UCAS orqali (muassasa kodi M20 MANU): https://www.manchester.ac.uk/study/undergraduate/applications/how-to-apply/",
+  "value": {
+   "value_text": "https://www.manchester.ac.uk/study/undergraduate/applications/how-to-apply/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.manchester.ac.uk/study/undergraduate/applications/how-to-apply/",
+    "quote": "You make your undergraduate application via UCAS . The UCAS code to apply to The University of Manchester is M20 MANU.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Manchester",
+  "name_uz": "Manchester universiteti",
+  "city": "Manchester",
+  "website": "https://www.manchester.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun 2027/28: bakalavriat — masalan, BSc Computer Science yiliga 39 700 GBP (keyingi yillarda har yili 7% gacha oshishi mumkin; gumanitar yo'nalishlar arzonroq). Magistratura (2027 qabuli): MSc Urban Design and International Planning — 32 000 GBP, MSc Communications and Signal Processing — 40 300 GBP.",
+  "value": {
+   "value_text": "Intl 2027/28: BSc Computer Science £39,700; MSc £32,000–£40,300 (examples)",
+   "number_min": 32000,
+   "number_max": 40300,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00560/bsc-computer-science/fees-and-funding/",
+    "quote": "Tuition fees for international students will be £39,700 for the 2027/28 academic year.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.manchester.ac.uk/study/masters/courses/list/09915/msc-urban-design-and-international-planning/",
+    "quote": "International, including EU, students (per annum): £32,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.manchester.ac.uk/study/masters/courses/list/12034/msc-communications-and-signal-processing/",
+    "quote": "International, including EU, students (per annum): £40,300",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Manchester",
+  "name_uz": "Manchester universiteti",
+  "city": "Manchester",
+  "website": "https://www.manchester.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavriat (masalan, BSc Computer Science 2027): A-Level A*AA yoki IB 37 ball (HL 7,6,6), IELTS 6.5 (har bir qism kamida 6.5); O'zbekiston attestati bilan odatda foundation yili kerak. Magistratura (masalan, MSc Communications and Signal Processing): UK 'Upper Second Class' (2:1) diplomi yoki xalqaro ekvivalenti, IELTS kamida 6.5 (har bir qism 6.0 dan past emas).",
+  "value": {
+   "value_text": "UG e.g. A*AA / IB 37, IELTS 6.5; PGT: 2:1 or international equivalent, IELTS 6.5 (6.0 each)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00560/bsc-computer-science/fees-and-funding/",
+    "quote": "Typical International Baccalaureate offer : 37 points overall with 7,6,6 at HL",
+    "language": "en"
+   },
+   {
+    "url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00560/bsc-computer-science/fees-and-funding/",
+    "quote": "IELTS 6.5 overall, with no subskill below 6.5",
+    "language": "en"
+   },
+   {
+    "url": "https://www.manchester.ac.uk/study/masters/courses/list/12034/msc-communications-and-signal-processing/",
+    "quote": "We require an Upper Second Class Honours degree or international equivalent in an electrical and electronic engineering discipline.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Manchester",
+  "name_uz": "Manchester universiteti",
+  "city": "Manchester",
+  "website": "https://www.manchester.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavriat 2027: tibbiyot/stomatologiya va Oksford/Kembrij — 15-oktabr 2026; qolganlari — 13-yanvar 2027, 18:00 (UCAS 'equal consideration'); bo'sh joy bo'lsa 30-iyun 2027 gacha qabul qilinadi, keyin Clearing. Magistratura: bosqichli qabul, masalan MSc Communications and Signal Processing — 23-okt 2026, 11-dek 2026, 26-fev 2027, 30-apr 2027; MSc Urban Design — 6-dek 2026, 1-mart, 4-may, 4-iyul 2027.",
+  "value": {
+   "value_text": "UG: 15 Oct 2026 (medicine), 13 Jan 2027 (equal consideration), up to 30 June 2027 if vacancies. PGT staged deadlines (e.g. 11 Dec 2026, 26 Feb, 30 Apr 2027).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.manchester.ac.uk/study/undergraduate/applications/how-to-apply/",
+    "quote": "For 2027 entry, the closing date for receipt of applications to be given equal consideration is 13 January 2027 at 6pm (GMT). After this date, you can still apply if courses have vacancies, up to 30 June 2027.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+    "quote": "Applications for all 2027 entry undergraduate courses, except those with a 15 October deadline, should arrive at UCAS by 18:00 (UK time) on 13 January 2027. This is our 'equal consideration' deadline",
+    "language": "en"
+   },
+   {
+    "url": "https://www.manchester.ac.uk/study/masters/courses/list/12034/msc-communications-and-signal-processing/",
+    "quote": "Stage 2 : Application received by 11 December 2026; Decision by 5 February 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Manchester",
+  "name_uz": "Manchester universiteti",
+  "city": "Manchester",
+  "website": "https://www.manchester.ac.uk/",
+  "attribute": "dorm_cost",
+  "value_uz": "Universitet yotoqxonalari 2026/27: haftasiga 122–314 GBP (oyiga taxminan 528–1 360 GBP, haftalik narx × 4,33), 41–42 haftalik shartnoma. Yangi bakalavrlar va xalqaro magistrantlarga yotoqxona kafolatlanadi (muddatda ariza bersa).",
+  "value": {
+   "value_text": "Halls 2026/27: £122–£314 per week (~£528–£1,360/month)",
+   "number_min": 528,
+   "number_max": 1360,
+   "unit": "GBP/month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unifresher.co.uk/universities/university-of-manchester/",
+    "quote": "University halls cost £122–£314 per week (2026/27 undergraduate rooms, 41–42-week contracts)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Leeds",
+  "name_uz": "Lids universiteti",
+  "city": "Leeds",
+  "website": "https://www.leeds.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.leeds.ac.uk/ ; O'zbekiston abituriyentlari uchun talablar: https://www.leeds.ac.uk/dir-record/profiles/21952/uzbekistan ; kurslar katalogi: https://courses.leeds.ac.uk/",
+  "value": {
+   "value_text": "https://www.leeds.ac.uk/dir-record/profiles/21952/uzbekistan",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.leeds.ac.uk/mastersapply",
+    "quote": "Applications for the 2027/28 academic year open on 1 October 2026 .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Leeds",
+  "name_uz": "Lids universiteti",
+  "city": "Leeds",
+  "website": "https://www.leeds.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun: bakalavriat 2027/28 — masalan, Computer Science (Industrial) BSc yiliga 33 700 GBP (2026/27 da Computer Science BSc 32 750 GBP); xalqaro talabalar uchun to'lov butun o'qish davomida o'zgarmaydi; amaliyot/chet elda o'qish yili 4 575 GBP. Magistratura 2027/28: Advanced Computer Science MSc — jami 34 600 GBP.",
+  "value": {
+   "value_text": "Intl UG 2027/28 e.g. Computer Science (Industrial) BSc £33,700/yr (fixed); placement year £4,575; MSc Advanced CS £34,600 total",
+   "number_min": 32750,
+   "number_max": 34600,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://courses.leeds.ac.uk/202728/3262/computer-science-industrial-bsc",
+    "quote": "Fees UK: £10,050 International: £33,700 (per year)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.leeds.ac.uk/undergraduatefees",
+    "quote": "For international students, the reduced fee for a work or study abroad placement year for 2027/28 will be £4,575.",
+    "language": "en"
+   },
+   {
+    "url": "https://courses.leeds.ac.uk/202728/f753/advanced-computer-science-msc",
+    "quote": "Fees UK: £14,700 (Total) International: £34,600 (Total)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Leeds",
+  "name_uz": "Lids universiteti",
+  "city": "Leeds",
+  "website": "https://www.leeds.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "O'zbekistonlik abituriyentlar: bakalavriatga — foundation dasturi (masalan, University of Leeds International Foundation Year) yoki A-Level/IB; ingliz tili IELTS 6.0. Magistratura: 4–5 yillik Bakalavr diplomi yoki 5 yillik Mutaxassis diplomi; UK 2:1 talab qilinsa — GPA 4.0 yoki 80%, 1-daraja — 4.5 yoki 90%, 2:2 — 3.0 yoki 70%; ingliz tili IELTS 6.5.",
+  "value": {
+   "value_text": "UG: foundation year or A-levels/IB, IELTS 6.0; PG: Bakalavr/Specialist diploma, 2:1 = GPA 4.0 or 80%, IELTS 6.5",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://leeds.ac.uk/dir-record/profiles/21952/uzbekistan",
+    "quote": "If we ask for 2.1, you need: 4.0 GPA 80%",
+    "language": "en"
+   },
+   {
+    "url": "https://leeds.ac.uk/dir-record/profiles/21952/uzbekistan",
+    "quote": "You will need to complete a foundation programme, such as the University of Leeds International Foundation Year , or other level 3 qualifications such as A-levels or the International Baccalaureate",
+    "language": "en"
+   },
+   {
+    "url": "https://leeds.ac.uk/dir-record/profiles/21952/uzbekistan",
+    "quote": "You will need IELTS 6.5 overall",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Leeds",
+  "name_uz": "Lids universiteti",
+  "city": "Leeds",
+  "website": "https://www.leeds.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavriat 2027: UCAS 'equal consideration' muddati 13-yanvar 2027 (tibbiyot/stomatologiya — 15-oktabr 2026). Magistratura 2027/28: ariza 1-oktabr 2026 dan; xalqaro talabalar uchun odatiy muddat — 30-iyul 2027 (ayrim kurslarda ertaroq).",
+  "value": {
+   "value_text": "UG: 13 Jan 2027 (UCAS). PGT international: typically 30 July 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.leeds.ac.uk/mastersapply",
+    "quote": "If you are an international student, you will typically need to apply by the deadline of 30 July 2027 .",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+    "quote": "Applications for all 2027 entry undergraduate courses, except those with a 15 October deadline, should arrive at UCAS by 18:00 (UK time) on 13 January 2027. This is our 'equal consideration' deadline",
+    "language": "en"
+   },
+   {
+    "url": "https://courses.leeds.ac.uk/202728/3262/computer-science-industrial-bsc",
+    "quote": "Apply to this course through UCAS. Check the deadline for applications on the UCAS website .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Leeds",
+  "name_uz": "Lids universiteti",
+  "city": "Leeds",
+  "website": "https://www.leeds.ac.uk/",
+  "attribute": "dorm_cost",
+  "value_uz": "Universitet yotoqxonalari 2026/27 (dastlabki narxlar): haftasiga 125–283 GBP (oyiga taxminan 541–1 225 GBP, haftalik narx × 4,33); o'zini o'zi ta'minlaydigan xonalar o'rtacha 198 GBP/hafta (~857 GBP/oy), ovqatli — 248 GBP/hafta (~1 074 GBP/oy).",
+  "value": {
+   "value_text": "Halls 2026/27: £125–£283 per week (~£541–£1,225/month); self-catered avg £198/week",
+   "number_min": 541,
+   "number_max": 1225,
+   "unit": "GBP/month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unifresher.co.uk/universities/university-of-leeds/",
+    "quote": "University halls cost £125–£283 per week (2026/27 provisional rents; self-catered average £198, catered average £248)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Sheffield",
+  "name_uz": "Sheffild universiteti",
+  "city": "Sheffield",
+  "website": "https://www.sheffield.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.sheffield.ac.uk/ ; xalqaro talabalar uchun to'lovlar: https://sheffield.ac.uk/international/fees-and-funding/tuition-fees ; magistratura muddatlari: https://sheffield.ac.uk/postgraduate/taught/apply/deadlines",
+  "value": {
+   "value_text": "https://sheffield.ac.uk/postgraduate/taught/apply/deadlines",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sheffield.ac.uk/postgraduate/taught/apply/deadlines",
+    "quote": "This page lists the standard key dates and deadlines for applications to postgraduate courses.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Sheffield",
+  "name_uz": "Sheffild universiteti",
+  "city": "Sheffield",
+  "website": "https://www.sheffield.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro (overseas) talabalar uchun bakalavriat: 2027/28 yilda yangi talabalar uchun yiliga 27 650–34 670 GBP (2026/27: 25 000–32 100 GBP); to'lov birinchi yildagidek butun o'qish davomida qat'iy. Tibbiyot 2027/28 — yiliga 51 380 GBP, stomatologiya — 55 000 GBP. Magistratura narxi dasturga qarab (fee look-up tool orqali).",
+  "value": {
+   "value_text": "Overseas UG 2027/28: £27,650–£34,670 (fixed), Medicine £51,380, Dentistry £55,000",
+   "number_min": 27650,
+   "number_max": 34670,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sheffield.ac.uk/registration/tuitionfees/undergraduate_overseas_students",
+    "quote": "For the 2027/28 academic year, the University of Sheffield will charge new full-time overseas undergraduates, tuition fees between £27,650 and £34,670 (except for Medicine and Dentistry courses, see below).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sheffield.ac.uk/registration/tuitionfees/undergraduate_overseas_students",
+    "quote": "2027/28 students: Medicine students will pay £51,380 per year for five years",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Sheffield",
+  "name_uz": "Sheffild universiteti",
+  "city": "Sheffield",
+  "website": "https://www.sheffield.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "International Undergraduate Scholarship 2027 — xalqaro bakalavrlarga har yili 2 500 GBP (o'rtacha baho 60% va yuqori bo'lsa), 4 yillik dasturda jami 10 000 GBP gacha; avtomatik ravishda o'qish to'lovidan chegirma sifatida beriladi (tibbiyot va stomatologiya bundan mustasno).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "International Undergraduate Scholarship 2027: £2,500 per year, up to £10,000 (automatic)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sheffield.ac.uk/international/fees-and-funding/scholarships/undergraduate/international-undergraduate-scholarship-2027",
+    "quote": "We are offering scholarships of £2,500 for each year (subject to an average of 60% or above) of your undergraduate degree. The maximum value is £10,000 for four year programmes.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Sheffield",
+  "name_uz": "Sheffild universiteti",
+  "city": "Sheffield",
+  "website": "https://www.sheffield.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavriat (masalan, BSc Computer Science): A-Level AAA/AAB yoki IB 34–36 ball (HL matematika 6), IELTS 6.5 (har bir qism kamida 6.0); O'zbekiston attestati bilan odatda International Foundation Year kerak. Magistratura (masalan, MSc Advanced Computer Science): tegishli sohada kamida 2:1 honours diplom yoki ekvivalenti, IELTS 6.5 (har bir qism 6).",
+  "value": {
+   "value_text": "UG e.g. AAA/AAB or IB 34-36, IELTS 6.5 (6.0 each); PGT: min 2:1, IELTS 6.5",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-bsc",
+    "quote": "IELTS grade of 6.5 with a minimum of 6.0 in each component",
+    "language": "en"
+   },
+   {
+    "url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/advanced-computer-science-msc",
+    "quote": "Minimum 2:1 undergraduate honours degree in a relevant subject.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Sheffield",
+  "name_uz": "Sheffild universiteti",
+  "city": "Sheffield",
+  "website": "https://www.sheffield.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavriat 2027: UCAS 'equal consideration' muddati 13-yanvar 2027 (tibbiyot/stomatologiya — 15-oktabr 2026). Magistratura 2027 sentabr qabuli: arizalar 15-sentabr 2026 dan ochiq, 3-sentabr 2027 (17:00) da yopiladi; viza kerak bo'lganlar CAS'ni 6-sentabr 2027 gacha so'rashi tavsiya etiladi.",
+  "value": {
+   "value_text": "UG: 13 Jan 2027 (UCAS). PGT Sep 2027: applications close 3 Sep 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sheffield.ac.uk/postgraduate/taught/apply/deadlines",
+    "quote": "Friday 3 September 2027 (17:00 British Summer Time) Applications close for September 2027 entry",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+    "quote": "Applications for all 2027 entry undergraduate courses, except those with a 15 October deadline, should arrive at UCAS by 18:00 (UK time) on 13 January 2027. This is our 'equal consideration' deadline",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-the-universities-of-oxford-and-cambridge-and-most-courses-in-medicine-475536",
+    "quote": "Applications for any 2027 entry course at the universities of Oxford and Cambridge, or for most courses in medicine, veterinary medicine/science, and dentistry, should arrive at UCAS by 18:00 (UK time) today to guarantee equal consideration.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Sheffield",
+  "name_uz": "Sheffild universiteti",
+  "city": "Sheffield",
+  "website": "https://www.sheffield.ac.uk/",
+  "attribute": "dorm_cost",
+  "value_uz": "Universitet yotoqxonalari 2026/27: haftasiga 151–240 GBP (oyiga taxminan 654–1 039 GBP, haftalik narx × 4,33); standart 42 haftalik shartnomada 151–228 GBP/hafta.",
+  "value": {
+   "value_text": "Halls 2026/27: £151–£240 per week (~£654–£1,039/month)",
+   "number_min": 654,
+   "number_max": 1039,
+   "unit": "GBP/month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unifresher.co.uk/universities/university-of-sheffield/",
+    "quote": "University halls cost £151–£240 per week (2026/27 undergraduate rooms; £151–£228 on standard 42-week contracts",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Liverpool",
+  "name_uz": "Liverpul universiteti",
+  "city": "Liverpool",
+  "website": "https://www.liverpool.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.liverpool.ac.uk/ ; O'zbekiston abituriyentlari uchun sahifa: https://www.liverpool.ac.uk/international/countries/uzbekistan.php",
+  "value": {
+   "value_text": "https://www.liverpool.ac.uk/international/countries/uzbekistan.php",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.liverpool.ac.uk/international/countries/uzbekistan.php",
+    "quote": "You'll also need to check our course pages to view the specific entry requirements, including any additional criteria, for your intended course.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Liverpool",
+  "name_uz": "Liverpul universiteti",
+  "city": "Liverpool",
+  "website": "https://www.liverpool.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun 2027/28: bakalavriat — masalan, BSc Computer Science yiliga 33 000 GBP (sanoat amaliyoti yili 2 010 GBP); magistratura — masalan, MSc Advanced Data Science and Artificial Intelligence yiliga 32 000 GBP. To'lovlar har yili oshishi mumkin.",
+  "value": {
+   "value_text": "Intl 2027/28: BSc Computer Science £33,000/yr; MSc Advanced Data Science & AI £32,000",
+   "number_min": 32000,
+   "number_max": 33000,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.liverpool.ac.uk/courses/computer-science-bsc-hons/2027",
+    "quote": "International fees Full-time place, per year - £33,000 Year in industry fee - £2,010",
+    "language": "en"
+   },
+   {
+    "url": "https://www.liverpool.ac.uk/courses/advanced-data-science-and-artificial-intelligence-msc/2027",
+    "quote": "International fees Full-time place, per year - £32,000 The tuition fees shown are for the academic year 2027/28.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Liverpool",
+  "name_uz": "Liverpul universiteti",
+  "city": "Liverpool",
+  "website": "https://www.liverpool.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "O'zbekistonlik abituriyentlar: maktab attestati (Umumiy o'rta ta'lim to'g'risida attestat) bilan University of Liverpool International College'da Foundation sertifikatini o'tash tavsiya etiladi; A-Level, IB (kamida 28 ball) yoki SAT bilan 1-kursga to'g'ridan-to'g'ri qabul mumkin. Magistratura: 4–5 yillik Bakalavr yoki Mutaxassis diplomi, GPA kamida 3.5/5.0 yoki 75%. Ingliz tili: bakalavriat odatda IELTS 6.0 (har qism 5.5), magistratura 6.5.",
+  "value": {
+   "value_text": "UG: Foundation Certificate (or A levels / IB 28 / SAT); PG: Bakalavr/Specialist diploma GPA 3.5/5 or 75%; IELTS 6.0–6.5",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.liverpool.ac.uk/international/countries/uzbekistan.php",
+    "quote": "are advised to complete a Foundation Certificate at University of Liverpool International College",
+    "language": "en"
+   },
+   {
+    "url": "https://www.liverpool.ac.uk/international/countries/uzbekistan.php",
+    "quote": "We require a four to five year Diploma, Bakalavr Diploma or Diplomi (Specialist Diploma) from a recognised insitution with a minimum GPA of 3.5 out of 5.0, or 75%.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.liverpool.ac.uk/courses/computer-science-bsc-hons/2027",
+    "quote": "IELTS 6.0 overall, with no component below 5.5",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Liverpool",
+  "name_uz": "Liverpul universiteti",
+  "city": "Liverpool",
+  "website": "https://www.liverpool.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavriat 2027 (UCAS): Buyuk Britaniya abituriyentlari — 13-yanvar 2027; xalqaro abituriyentlar — 30-iyun 2027 (masalan, Computer Science G400, o'qish 27-sentabr 2027 da boshlanadi). Magistratura: masalan, MSc Advanced Data Science and AI — 17-sentabr 2027 gacha ariza (yanvar qabuli ham bor), viza uchun erta topshirish tavsiya etiladi.",
+  "value": {
+   "value_text": "UG: 13 Jan 2027 (UK), 30 June 2027 (international). PGT e.g. apply by 17 Sep 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-06-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.liverpool.ac.uk/courses/computer-science-bsc-hons/2027",
+    "quote": "The deadline for UK students to apply for this course is 13 January 2027 . The deadline for international students is 30 June 2027 .",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+    "quote": "Applications for all 2027 entry undergraduate courses, except those with a 15 October deadline, should arrive at UCAS by 18:00 (UK time) on 13 January 2027. This is our 'equal consideration' deadline",
+    "language": "en"
+   },
+   {
+    "url": "https://www.liverpool.ac.uk/courses/advanced-data-science-and-artificial-intelligence-msc/2027",
+    "quote": "Apply by: 17 September 2027 Starts on: 27 September 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Liverpool",
+  "name_uz": "Liverpul universiteti",
+  "city": "Liverpool",
+  "website": "https://www.liverpool.ac.uk/",
+  "attribute": "dorm_cost",
+  "value_uz": "Universitet yotoqxonalari 2026/27: haftasiga 181,93–274,68 GBP (oyiga taxminan 788–1 189 GBP, haftalik narx × 4,33), 39 haftalik shartnoma; birinchi kurs bakalavrlariga yotoqxona kafolatlanadi.",
+  "value": {
+   "value_text": "Halls 2026/27: £181.93–£274.68 per week (~£788–£1,189/month)",
+   "number_min": 788,
+   "number_max": 1189,
+   "unit": "GBP/month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unifresher.co.uk/universities/university-of-liverpool/",
+    "quote": "University halls cost £181.93–£274.68 per week (2026/27, 39-week undergraduate contracts)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Newcastle University",
+  "name_uz": "Nyukasl universiteti",
+  "city": "Newcastle upon Tyne",
+  "website": "https://www.ncl.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.ncl.ac.uk/ ; bakalavriatga ariza UCAS orqali (muassasa kodi NEWC / N21).",
+  "value": {
+   "value_text": "https://www.ncl.ac.uk/undergraduate/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ncl.ac.uk/undergraduate/degrees/tl12",
+    "quote": "UCAS institution name and code NEWC / N21 Next start date September 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Newcastle University",
+  "name_uz": "Nyukasl universiteti",
+  "city": "Newcastle upon Tyne",
+  "website": "https://www.ncl.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun bakalavriat 2027 sentabr qabuli: masalan, Modern Languages and International Relations BA — 1-yil uchun 24 500–25 350 GBP oralig'ida (aniq: 25 350 GBP). Fan va muhandislik yo'nalishlari odatda qimmatroq. Magistratura narxi dastur sahifasida ko'rsatiladi.",
+  "value": {
+   "value_text": "Intl UG Sep 2027 e.g. BA Modern Languages & International Relations £25,350 (Year 1)",
+   "number_min": 25350,
+   "number_max": 25350,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ncl.ac.uk/undergraduate/degrees/tl12",
+    "quote": "Tuition fees (Year 1) FT Home: £10,050 FT International: £25,350",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Newcastle University",
+  "name_uz": "Nyukasl universiteti",
+  "city": "Newcastle upon Tyne",
+  "website": "https://www.ncl.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavriat (masalan, Modern Languages and International Relations BA, 2027): A-Level ABB yoki IB 32 ball; O'zbekiston attestati bilan odatda Newcastle University International Study Centre'dagi pathway/foundation kursi talab etiladi. Magistratura: odatda UK 2:1 ekvivalenti va IELTS 6.5.",
+  "value": {
+   "value_text": "UG e.g. A-Level ABB / IB 32; international pathway via INTO Newcastle",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ncl.ac.uk/undergraduate/degrees/tl12",
+    "quote": "Typical entry requirements A-Level: ABB IB: 32 points",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ncl.ac.uk/undergraduate/degrees/tl12",
+    "quote": "International Pathway courses are specialist programmes designed for international students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Newcastle University",
+  "name_uz": "Nyukasl universiteti",
+  "city": "Newcastle upon Tyne",
+  "website": "https://www.ncl.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavriat 2027 (UCAS): asosiy muddat 13-yanvar 2027, 18:00; tibbiyot/stomatologiya — 15-oktabr 2026. Bo'sh joylar qolsa iyun oxirigacha va keyin Clearing orqali qabul qilinadi. Magistratura: dastur sahifasidagi muddatlar (odatda yoz oxirigacha).",
+  "value": {
+   "value_text": "UG: 13 Jan 2027 (UCAS), 15 Oct 2026 medicine/dentistry.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+    "quote": "Applications for all 2027 entry undergraduate courses, except those with a 15 October deadline, should arrive at UCAS by 18:00 (UK time) on 13 January 2027. This is our 'equal consideration' deadline",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-the-universities-of-oxford-and-cambridge-and-most-courses-in-medicine-475536",
+    "quote": "Applications for any 2027 entry course at the universities of Oxford and Cambridge, or for most courses in medicine, veterinary medicine/science, and dentistry, should arrive at UCAS by 18:00 (UK time) today to guarantee equal consideration.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Newcastle University",
+  "name_uz": "Nyukasl universiteti",
+  "city": "Newcastle upon Tyne",
+  "website": "https://www.ncl.ac.uk/",
+  "attribute": "dorm_cost",
+  "value_uz": "Universitet yotoqxonalari 2026/27: haftasiga 117,60–242,55 GBP (oyiga taxminan 509–1 050 GBP, haftalik narx × 4,33), kommunal to'lovlar narxga kiradi.",
+  "value": {
+   "value_text": "Halls 2026/27: £117.60–£242.55 per week (~£509–£1,050/month), bills included",
+   "number_min": 509,
+   "number_max": 1050,
+   "unit": "GBP/month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unifresher.co.uk/universities/newcastle-university/",
+    "quote": "University halls cost £117.60–£242.55 per week (2026/27 undergraduate rooms, bills included; full-year contracts)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Durham University",
+  "name_uz": "Darem universiteti",
+  "city": "Durham",
+  "website": "https://www.durham.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.durham.ac.uk/ ; bakalavriat kurslari (masalan, Computer Science G400, UCAS muassasa kodi D86): https://www.durham.ac.uk/study/courses/g400",
+  "value": {
+   "value_text": "https://www.durham.ac.uk/study/undergraduate/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.durham.ac.uk/study/courses/g400",
+    "quote": "From AI to VR, explore contemporary technological applications on a course informed by developments in research and industry.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Durham University",
+  "name_uz": "Darem universiteti",
+  "city": "Durham",
+  "website": "https://www.durham.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun 2027/28 bakalavriat: masalan, BSc Computer Science — yiliga 35 000 GBP. 2025/26 va undan keyin boshlaganlar uchun to'lov har yili inflyatsiya bo'yicha oshadi. Magistratura narxi dastur sahifasida (odatda 30 000–36 000 GBP atrofida).",
+  "value": {
+   "value_text": "Intl UG 2027 entry e.g. BSc Computer Science £35,000/yr; annual inflationary increases",
+   "number_min": 35000,
+   "number_max": 35000,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.durham.ac.uk/study/courses/g400",
+    "quote": "Tuition Fees Home (full-time): £10,050 per year International (full-time): £35,000 per year",
+    "language": "en"
+   },
+   {
+    "url": "https://dur.ac.uk/study/undergraduate/fees-and-funding/tuition-fees/",
+    "quote": "For students starting their programme in 2025/26 (and later), fees will be subject to an annual inflationary increase and are expected to rise throughout the programme of study.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Durham University",
+  "name_uz": "Darem universiteti",
+  "city": "Durham",
+  "website": "https://www.durham.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavriat: xalqaro abituriyentlar uchun A-Level (A*A*A – ABB), IB (34–38 ball) yoki tan olingan UK Foundation dasturi; IELTS 6.5–7.0 (hech bir qism 6.0 dan past emas). O'zbekiston attestati bilan Durham University International Study Centre'da International Foundation Year o'tash mumkin.",
+  "value": {
+   "value_text": "UG: A-levels A*A*A–ABB, IB 34-38 or UK Foundation; IELTS 6.5–7.0 (no element below 6.0)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.durham.ac.uk/study/courses/g400",
+    "quote": "International Baccalaureate (38-34 points) A recognised UK Foundation Programme IELTS score of band 6.5 – 7.0 (no element below band 6.0) or equivalent.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Durham University",
+  "name_uz": "Darem universiteti",
+  "city": "Durham",
+  "website": "https://www.durham.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavriat 2027 (UCAS): asosiy 'equal consideration' muddati 13-yanvar 2027, 18:00; tibbiyot va Oksford/Kembrij bilan — 15-oktabr 2026. O'qish sentabr 2027 da boshlanadi. Magistratura: dastur bo'yicha, ariza to'lovi 60 GBP.",
+  "value": {
+   "value_text": "UG: 13 Jan 2027 (UCAS); start September 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+    "quote": "Applications for all 2027 entry undergraduate courses, except those with a 15 October deadline, should arrive at UCAS by 18:00 (UK time) on 13 January 2027. This is our 'equal consideration' deadline",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-the-universities-of-oxford-and-cambridge-and-most-courses-in-medicine-475536",
+    "quote": "Applications for any 2027 entry course at the universities of Oxford and Cambridge, or for most courses in medicine, veterinary medicine/science, and dentistry, should arrive at UCAS by 18:00 (UK time) today to guarantee equal consideration.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Durham University",
+  "name_uz": "Darem universiteti",
+  "city": "Durham",
+  "website": "https://www.durham.ac.uk/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kollej yotoqxonalari 2026/27 (yangi bakalavrlar): haftasiga 169–308 GBP (oyiga taxminan 732–1 334 GBP, haftalik narx × 4,33), 39 haftalik shartnoma; ovqatli kollejlarda narxga ovqat kiradi. Har bir talaba 17 kollejdan biriga a'zo bo'ladi.",
+  "value": {
+   "value_text": "College rooms 2026/27: £169–£308 per week (~£732–£1,334/month), 39 weeks",
+   "number_min": 732,
+   "number_max": 1334,
+   "unit": "GBP/month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unifresher.co.uk/universities/durham-university/",
+    "quote": "University halls cost £169–£308 per week (2026/27 new undergraduate rooms, 39-week contracts; catered prices include the catering charge)",
+    "language": "en"
+   }
+  ]
+ }
+]

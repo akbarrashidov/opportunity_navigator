@@ -1,0 +1,343 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "RO",
+  "name": "Romanian Government Scholarships for Foreign Citizens (MFA)",
+  "name_uz": "Ruminiya hukumati stipendiyalari (Tashqi ishlar vazirligi)",
+  "provider": "Ministry of Foreign Affairs of Romania",
+  "website": "https://scholarships.studyinromania.gov.ro/scholarship-about",
+  "attribute": "provider",
+  "value_uz": "Ruminiya Tashqi ishlar vazirligi (Ta'lim vazirligi bilan), HG 288/1993 asosida.",
+  "value": {
+   "value_text": "Romanian Ministry of Foreign Affairs",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarships.studyinromania.gov.ro/scholarship-about",
+    "quote": "The annual scholarship programme for foreign citizens offered by Romania, through the Ministry of Foreign Affairs, based on Government Decision no. 288/1993",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RO",
+  "name": "Romanian Government Scholarships for Foreign Citizens (MFA)",
+  "name_uz": "Ruminiya hukumati stipendiyalari (Tashqi ishlar vazirligi)",
+  "provider": "Ministry of Foreign Affairs of Romania",
+  "website": "https://scholarships.studyinromania.gov.ro/scholarship-about",
+  "attribute": "official_url",
+  "value_uz": "https://scholarships.studyinromania.gov.ro/",
+  "value": {
+   "value_text": "https://scholarships.studyinromania.gov.ro/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarships.studyinromania.gov.ro/scholarship-about",
+    "quote": "The scholarship application can be sent ONLY through the Study in Romania platform.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RO",
+  "name": "Romanian Government Scholarships for Foreign Citizens (MFA)",
+  "name_uz": "Ruminiya hukumati stipendiyalari (Tashqi ishlar vazirligi)",
+  "provider": "Ministry of Foreign Affairs of Romania",
+  "website": "https://scholarships.studyinromania.gov.ro/scholarship-about",
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovi (rumin tili tayyorlov yili ham), yotoqxona (subsidiya doirasida, joy bo'lsa), oylik stipendiya; viza to'lovi ham olinmaydi.",
+  "value": {
+   "value_text": "Full: tuition + dorm + monthly stipend",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarships.studyinromania.gov.ro/scholarship-faq",
+    "quote": "The scholarship, including the preparatory year where applicable, consists of: • financing tuition fees; • financing the accommodation expenses in the student dormitories",
+    "language": "en"
+   },
+   {
+    "url": "https://24.kg/english/367056_Kyrgyz_applicants_can_receive_scholarships_to_study_at_Romanias_universities",
+    "quote": "Scholarship recipients receive free tuition, dormitory accommodation, and monthly stipends.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RO",
+  "name": "Romanian Government Scholarships for Foreign Citizens (MFA)",
+  "name_uz": "Ruminiya hukumati stipendiyalari (Tashqi ishlar vazirligi)",
+  "provider": "Ministry of Foreign Affairs of Romania",
+  "website": "https://scholarships.studyinromania.gov.ro/scholarship-about",
+  "attribute": "amount",
+  "value_uz": "Oylik moddiy yordam amaldagi qonunchilikka muvofiq (miqdori kichik — bir necha o'n EUR atrofida, rasmiy saytda e'lon qilinadi) + bepul o'qish va yotoqxona.",
+  "value": {
+   "value_text": "Monthly financial aid per legislation + free tuition and dorm",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarships.studyinromania.gov.ro/scholarship-faq",
+    "quote": "granting a monthly financial aid, in accordance with the legislation in force",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RO",
+  "name": "Romanian Government Scholarships for Foreign Citizens (MFA)",
+  "name_uz": "Ruminiya hukumati stipendiyalari (Tashqi ishlar vazirligi)",
+  "provider": "Ministry of Foreign Affairs of Romania",
+  "website": "https://scholarships.studyinromania.gov.ro/scholarship-about",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr, magistratura, doktorantura (+ rumin tili tayyorlov yili).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarships.studyinromania.gov.ro/scholarship-about",
+    "quote": "The scholarship applicant can choose from any of the following three study cycles in accredited higher education institutions in Romania: bachelor’s degree",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RO",
+  "name": "Romanian Government Scholarships for Foreign Citizens (MFA)",
+  "name_uz": "Ruminiya hukumati stipendiyalari (Tashqi ishlar vazirligi)",
+  "provider": "Ministry of Foreign Affairs of Romania",
+  "website": "https://scholarships.studyinromania.gov.ro/scholarship-about",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar, TIBBIYOT, STOMATOLOGIYA va FARMATSIYA bundan mustasno. Bakalavr/magistratura faqat rumin tilida (tayyorlov yili beriladi); PhD ingliz tilida ham mumkin.",
+  "value": {
+   "value_text": "All fields except medicine, dental medicine, pharmacy",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education",
+    "arts",
+    "agriculture"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarships.studyinromania.gov.ro/scholarship-about",
+    "quote": "Please note that scholarships are NOT awarded in the fields of MEDICINE, DENTAL MEDICINE and PHARMACY .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RO",
+  "name": "Romanian Government Scholarships for Foreign Citizens (MFA)",
+  "name_uz": "Ruminiya hukumati stipendiyalari (Tashqi ishlar vazirligi)",
+  "provider": "Ministry of Foreign Affairs of Romania",
+  "website": "https://scholarships.studyinromania.gov.ro/scholarship-about",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — EI dan tashqari barcha davlatlar fuqarolari (O'zbekiston ham) uchun ochiq; istisnolar: rumin millatiga mansublar, Ruminiyada himoya olganlar, diplomatlar oilasi va b.",
+  "value": {
+   "value_text": "Open to citizens of all non-EU countries (incl. Uzbekistan)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://scholarships.studyinromania.gov.ro/scholarship-about",
+    "quote": "Foreign citizens from all non-EU countries , with the following exceptions: citizens of Romanian origin",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RO",
+  "name": "Romanian Government Scholarships for Foreign Citizens (MFA)",
+  "name_uz": "Ruminiya hukumati stipendiyalari (Tashqi ishlar vazirligi)",
+  "provider": "Ministry of Foreign Affairs of Romania",
+  "website": "https://scholarships.studyinromania.gov.ro/scholarship-about",
+  "attribute": "min_gpa",
+  "value_uz": "Oxirgi bitirgan ta'lim muassasasi bo'yicha o'rtacha baho Ruminiya 10 ballik tizimida kamida 7 (yoki 'Yaxshi'); 5 ballik tizimda taxminan 3.5+.",
+  "value": {
+   "value_text": "Min average 7/10 (Romanian scale) ≈ 3.5/5",
+   "number_min": 3.5,
+   "number_max": null,
+   "unit": "5-point scale",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarships.studyinromania.gov.ro/scholarship-about",
+    "quote": "Only candidates having good results in education, respectively an average of the study years, for the last graduated school, of at least 7 (seven) corresponding to the scoring system in Romania",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RO",
+  "name": "Romanian Government Scholarships for Foreign Citizens (MFA)",
+  "name_uz": "Ruminiya hukumati stipendiyalari (Tashqi ishlar vazirligi)",
+  "provider": "Ministry of Foreign Affairs of Romania",
+  "website": "https://scholarships.studyinromania.gov.ro/scholarship-about",
+  "attribute": "deadline",
+  "value_uz": "2026/27 uchun ariza 16-fevral – 31-mart 2026 (faqat onlayn); natijalar ~15-iyul 2026. Har yili fevral–mart oylarida takrorlanadi (2027/28 uchun ham shunday kutiladi).",
+  "value": {
+   "value_text": "16 Feb – 31 Mar 2026; recurs yearly",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-03-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarships.studyinromania.gov.ro/scholarship-about",
+    "quote": "Applications can be submitted only via the online platform, between 16 February 2026 and 31 March 2026, with the selection results being announced around 15 July 2026.",
+    "language": "en"
+   },
+   {
+    "url": "https://uluslararasi.yok.gov.tr/en/announcements-detail/265",
+    "quote": "Applications must be submitted by candidates online between 16 February 2026 and 31 March 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RO",
+  "name": "Romanian Government Scholarships for Foreign Citizens (MFA)",
+  "name_uz": "Ruminiya hukumati stipendiyalari (Tashqi ishlar vazirligi)",
+  "provider": "Ministry of Foreign Affairs of Romania",
+  "website": "https://scholarships.studyinromania.gov.ro/scholarship-about",
+  "attribute": "required_documents",
+  "value_uz": "Diplomlar (attestat, bakalavr/magistr diplomi) va tasdiqlangan tarjimasi; baholar varaqasi (transkript) va tarjimasi; tug'ilganlik guvohnomasi va tarjimasi; pasportning birinchi 3 beti; CV (ingliz/fransuz/rumin tilida); PhD uchun — ilmiy reja va ilmiy rahbar roziligi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Diplomas + certified translations",
+    "Transcripts + translations",
+    "Birth certificate + translation",
+    "Passport (first 3 pages)",
+    "CV",
+    "PhD: research proposal + supervisor agreement"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarships.studyinromania.gov.ro/scholarship-about",
+    "quote": "3.4.\tCopy of the first three pages of the valid passport. 3.5.\tCurriculum Vitae in English, French or Romanian.",
+    "language": "en"
+   },
+   {
+    "url": "https://scholarships.studyinromania.gov.ro/scholarship-about",
+    "quote": "Copies of transcripts of the completed studies and their authorized translation into English, French, Spanish or Romanian, if applicable.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "RO",
+  "name": "Romanian Government Scholarships for Foreign Citizens (MFA)",
+  "name_uz": "Ruminiya hukumati stipendiyalari (Tashqi ishlar vazirligi)",
+  "provider": "Ministry of Foreign Affairs of Romania",
+  "website": "https://scholarships.studyinromania.gov.ro/scholarship-about",
+  "attribute": "selection_process",
+  "value_uz": "Hujjatlar tanlovi (TIV va Ta'lim vazirligi komissiyasi); natijalar elektron pochta orqali (~iyul); taklifni email orqali qabul qilish, so'ng viza (to'lovsiz). Elchixona yoki email orqali yuborilgan arizalar ko'rib chiqilmaydi.",
+  "value": {
+   "value_text": "File competition by MFA + Ministry of Education; results by email ~July.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarships.studyinromania.gov.ro/scholarship-about",
+    "quote": "Scholarships for studies in accredited higher education institutions in Romania are awarded through a competition of files based on the regulations in force",
+    "language": "en"
+   },
+   {
+    "url": "https://scholarships.studyinromania.gov.ro/scholarship-faq",
+    "quote": "You will receive an email notification, through your email address registered in the system, informing you on the evaluation results.",
+    "language": "en"
+   }
+  ]
+ }
+]

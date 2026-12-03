@@ -1,0 +1,1003 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Banach NAWA Scholarship Programme",
+  "name_uz": "Stefan Banach nomidagi NAWA stipendiya dasturi",
+  "website": "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme",
+  "provider": "Polish National Agency for Academic Exchange (NAWA) and Ministry of Foreign Affairs of Poland",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Polsha Akademik almashinuv milliy agentligi (NAWA) va Polsha Tashqi ishlar vazirligi (Polish Aid rivojlanish hamkorligi dasturi doirasida).",
+  "value": {
+   "value_text": "NAWA jointly with the Polish Ministry of Foreign Affairs (Polish Aid)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme/about-the-programme",
+    "quote": "The Programme is a joint initiative of the Ministry of Foreign Affairs and the Polish National Agency for Academic Exchange in the form of Polish development aid.",
+    "language": "en"
+   },
+   {
+    "url": "https://study.gov.pl/banach",
+    "quote": "The Banach NAWA Programme is a scholarship programme jointly implemented by the Ministry of Foreign Affairs of the Republic of Poland and the Polish National Agency for Academic Exchange (NAWA)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Banach NAWA Scholarship Programme",
+  "name_uz": "Stefan Banach nomidagi NAWA stipendiya dasturi",
+  "website": "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme",
+  "provider": "Polish National Agency for Academic Exchange (NAWA) and Ministry of Foreign Affairs of Poland",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme",
+  "value": {
+   "value_text": "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme/about-the-programme",
+    "quote": "Banach NAWA programme offers scholarships for full-time second-cycle studies conducted in Polish or English at universities supervised by the Minister of Science and Higher Education.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Banach NAWA Scholarship Programme",
+  "name_uz": "Stefan Banach nomidagi NAWA stipendiya dasturi",
+  "website": "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme",
+  "provider": "Polish National Agency for Academic Exchange (NAWA) and Ministry of Foreign Affairs of Poland",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: oyiga 2 500 PLN stipendiya, davlat universitetlarida o'qish to'lovidan ozod qilish, 2 500 PLN yo'l puli; polyak tilida o'qiganlar uchun bir yillik tayyorlov kursi ham NAWA hisobidan.",
+  "value": {
+   "value_text": "Full: monthly stipend PLN 2,500, tuition exemption at public universities, travel lump sum PLN 2,500, NAWA-funded preparatory course",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme/about-the-programme",
+    "quote": "monthly scholarship of PLN 2,500 exemption from tuition fees at public universities preparatory course funded by NAWA (Polish-track) travel allowance (PLN 2,500)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.pl/web/polishaid/call-for-applications-for-the-stefan-banach-scholarship-programme-announced",
+    "quote": "The programme offers a monthly scholarship for full-time second-cycle (Master's) studies conducted in Polish or English at universities supervised by the Minister of Science and Higher Education. In addition, it provides free education at public universities.",
+    "language": "en"
+   },
+   {
+    "url": "https://study.gov.pl/banach",
+    "quote": "The scholarship includes: a monthly stipend, exemption from tuition fees at public universities or for the preparatory course, a travel allowance to Poland.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Banach NAWA Scholarship Programme",
+  "name_uz": "Stefan Banach nomidagi NAWA stipendiya dasturi",
+  "website": "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme",
+  "provider": "Polish National Agency for Academic Exchange (NAWA) and Ministry of Foreign Affairs of Poland",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oyiga 2 500 PLN (o'quv yilida ko'pi bilan 12 oy) + bir martalik 2 500 PLN yo'l xarajatlari uchun.",
+  "value": {
+   "value_text": "PLN 2,500 per month (max 12 months/year) + one-off PLN 2,500 travel allowance",
+   "number_min": 2500,
+   "number_max": 2500,
+   "unit": "PLN/month",
+   "currency": "PLN",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nawa.gov.pl/images/Banach/2026/Banach-2026---Call-for-applications-EN.pdf",
+    "quote": "The monthly scholarship amounts to PLN 2,500 per month and is paid for a maximum of 12 months in the academic year",
+    "language": "en"
+   },
+   {
+    "url": "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme/about-the-programme",
+    "quote": "monthly scholarship of PLN 2,500",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Banach NAWA Scholarship Programme",
+  "name_uz": "Stefan Banach nomidagi NAWA stipendiya dasturi",
+  "website": "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme",
+  "provider": "Polish National Agency for Academic Exchange (NAWA) and Ministry of Foreign Affairs of Poland",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat magistratura (ikkinchi bosqich, to'liq kunduzgi) — ixtiyoriy ravishda oldidan bir yillik polyak tili tayyorlov kursi bilan.",
+  "value": {
+   "value_text": "Master's (second-cycle) only, optionally preceded by a preparatory course",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nawa.gov.pl/images/Banach/2026/Banach-2026---Call-for-applications-EN.pdf",
+    "quote": "scholarships for second-cycle studies or preparatory course from the winter semester 2026/27",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.pl/web/polishaid/call-for-applications-for-the-stefan-banach-scholarship-programme-announced",
+    "quote": "The programme offers a monthly scholarship for full-time second-cycle (Master's) studies",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Banach NAWA Scholarship Programme",
+  "name_uz": "Stefan Banach nomidagi NAWA stipendiya dasturi",
+  "website": "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme",
+  "provider": "Polish National Agency for Academic Exchange (NAWA) and Ministry of Foreign Affairs of Poland",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "2026-yilgi tanlovda soha cheklovi yo'q: NAWA bilan shartnoma tuzgan universitetlardagi istalgan magistratura yo'nalishi (polyak yoki ingliz tilida).",
+  "value": {
+   "value_text": "All fields offered by eligible universities (2026 call)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nawa.gov.pl/images/Banach/2026/Banach-2026---Call-for-applications-EN.pdf",
+    "quote": "The Applicant selects the field of study based on the offer of universities supervised by the Minister of Science and Higher Education which have concluded a framework agreement with NAWA.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Banach NAWA Scholarship Programme",
+  "name_uz": "Stefan Banach nomidagi NAWA stipendiya dasturi",
+  "website": "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme",
+  "provider": "Polish National Agency for Academic Exchange (NAWA) and Ministry of Foreign Affairs of Poland",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — O'zbekiston fuqarolari 2026-yilgi tanlovda qatnashish huquqiga ega 36 davlat ro'yxatida (2-guruh).",
+  "value": {
+   "value_text": "Yes, Uzbekistan is among the 36 eligible countries (country group 2)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://nawa.gov.pl/images/Banach/2026/Banach-2026---Call-for-applications-EN.pdf",
+    "quote": "Group 2: Armenia, Georgia, India, Indonesia, Iraq, Iran, Kazakhstan, Mongolia, Papua New Guinea, Philippines, Uzbekistan, Vietnam",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.pl/web/polishaid/call-for-applications-for-the-stefan-banach-scholarship-programme-announced",
+    "quote": "Senegal, Serbia, Tanzania, Tunisia, Ukraine, Uzbekistan, and Vietnam.",
+    "language": "en"
+   },
+   {
+    "url": "https://study.gov.pl/banach",
+    "quote": "Senegal, Serbia, Tanzania, Tunisia, Ukraine, Uzbekistan, Vietnam.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Banach NAWA Scholarship Programme",
+  "name_uz": "Stefan Banach nomidagi NAWA stipendiya dasturi",
+  "website": "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme",
+  "provider": "Polish National Agency for Academic Exchange (NAWA) and Ministry of Foreign Affairs of Poland",
+  "recurring": true,
+  "attribute": "min_ielts",
+  "value_uz": "O'qish tilida kamida B2 daraja talab qilinadi (ingliz tili uchun B2 ≈ IELTS 5.5–6.0; tan olinadigan sertifikatlar ro'yxati NAWA ilovasida). Tayyorlov kursi uchun polyak tili B1.",
+  "value": {
+   "value_text": "English (or Polish) at minimum B2 level (≈ IELTS 5.5)",
+   "number_min": 5.5,
+   "number_max": null,
+   "unit": "IELTS",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nawa.gov.pl/images/Banach/2026/Banach-2026---Call-for-applications-EN.pdf",
+    "quote": "c) English at a minimum level of B2 to begin second-cycle studies in English.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Banach NAWA Scholarship Programme",
+  "name_uz": "Stefan Banach nomidagi NAWA stipendiya dasturi",
+  "website": "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme",
+  "provider": "Polish National Agency for Academic Exchange (NAWA) and Ministry of Foreign Affairs of Poland",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Oxirgi tanlov muddati: 2026-yil 8-may, 15:00 (Varshava vaqti) yoki har bir davlatlar guruhida 300 ta ariza yig'ilguncha. Tanlov har yili bahorda (aprel–may) e'lon qilinadi; natijalar iyul oxirigacha.",
+  "value": {
+   "value_text": "2026 call closed 8 May 2026 15:00 Warsaw time; recurs yearly in spring (April-May)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-05-08",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nawa.gov.pl/images/Banach/2026/Banach-2026---Call-for-applications-EN.pdf",
+    "quote": "The call for applications will continue until May 8, 2026, 3:00:00 p.m. local time (Warsaw)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.pl/web/polishaid/call-for-applications-for-the-stefan-banach-scholarship-programme-announced",
+    "quote": "Applications must be submitted electronically via the NAWA ICT system by 8 May 2026 (3:00 PM) or until the application limit is reached.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Banach NAWA Scholarship Programme",
+  "name_uz": "Stefan Banach nomidagi NAWA stipendiya dasturi",
+  "website": "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme",
+  "provider": "Polish National Agency for Academic Exchange (NAWA) and Ministry of Foreign Affairs of Poland",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "Pasport sahifasi; bakalavr diplomi va baholar ilovasi (yoki universitetdan o'rtacha ball haqida ma'lumotnoma); tanlangan Polsha universitetiga qabul jarayonida qatnashganlikni tasdiqlovchi hujjat; til sertifikati (B2); 1–3 daqiqalik video-taqdimot; ixtiyoriy — Polsha elchixonasi tavsiyanomasi.",
+  "value": {
+   "value_text": "Passport; bachelor diploma + transcript; proof of participation in admission at Polish university; language certificate; 1-3 min video self-presentation; optional embassy recommendation",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "passport",
+    "bachelor diploma with transcript",
+    "proof of university admission process",
+    "language certificate (B2)",
+    "video self-presentation",
+    "optional embassy recommendation"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nawa.gov.pl/images/Banach/2026/Banach-2026---Call-for-applications-EN.pdf",
+    "quote": "List of required attachments to the application: 1) the passport2 page with the Applicant's personal data,",
+    "language": "en"
+   },
+   {
+    "url": "https://nawa.gov.pl/images/Banach/2026/Banach-2026---Call-for-applications-EN.pdf",
+    "quote": "5) a file with a video recording of the Applicant's self-presentation in Polish or English.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Banach NAWA Scholarship Programme",
+  "name_uz": "Stefan Banach nomidagi NAWA stipendiya dasturi",
+  "website": "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme",
+  "provider": "Polish National Agency for Academic Exchange (NAWA) and Ministry of Foreign Affairs of Poland",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Formal va mazmuniy baholash: bakalavr o'rtacha bali (0–70 ball), video-taqdimotdagi asoslash (0–30), Polsha elchixonasi tavsiyasi (0–10). O'tish uchun kamida 70 ball (shundan baholar bo'yicha ≥50, asoslash bo'yicha ≥20). O'rinlar davlatlar kvotasi bo'yicha taqsimlanadi.",
+  "value": {
+   "value_text": "Formal + merit assessment: GPA 0-70 pts, motivation video 0-30, embassy recommendation 0-10; min 70 pts (≥50 GPA, ≥20 motivation); country quotas",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nawa.gov.pl/images/Banach/2026/Banach-2026---Call-for-applications-EN.pdf",
+    "quote": "The condition for obtaining a positive substantive assessment by the Applicant is to obtain at least 70 points, including: a. minimum 50 points in criterion 1; b. minimum 20 points in criterion 2.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Poland My First Choice NAWA Programme",
+  "name_uz": "Poland My First Choice NAWA dasturi",
+  "website": "https://nawa.gov.pl/en/students/foreign-students/poland-my-first-choice-programme",
+  "provider": "Polish National Agency for Academic Exchange (NAWA)",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Polsha Akademik almashinuv milliy agentligi (NAWA).",
+  "value": {
+   "value_text": "NAWA",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nawa.gov.pl/en/students/foreign-students/poland-my-first-choice-programme/about-the-programme",
+    "quote": "The Poland My First Choice NAWA programme aims to encourage young talented people from the countries listed below to pursue studies at the Polish university-type higher education institutions (HEIs).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Poland My First Choice NAWA Programme",
+  "name_uz": "Poland My First Choice NAWA dasturi",
+  "website": "https://nawa.gov.pl/en/students/foreign-students/poland-my-first-choice-programme",
+  "provider": "Polish National Agency for Academic Exchange (NAWA)",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Yo'q — dastur faqat EI/OECD tipidagi rivojlangan davlatlar (Avstraliya, AQSh, Yaponiya, Koreya, Yevropa davlatlari va h.k.) fuqarolari uchun; O'zbekiston ro'yxatda yo'q. O'zbekistonliklar Banach NAWA dasturiga murojaat qilishi kerak.",
+  "value": {
+   "value_text": "No, Uzbekistan is not on the eligible country list (developed countries only)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": false
+  },
+  "sources": [
+   {
+    "url": "https://nawa.gov.pl/images/Poland-My-first-choice/2026/PMFC-2026---Ogloszenie-EN.pdf",
+    "quote": "The scholarship offer is addressed to citizens of the following countries: Australia, Austria, Belgium, Bulgaria, Croatia, Chile, Cyprus, the Czech Republic, Denmark, Estonia, Finland, France, Greece, Spain,",
+    "language": "en"
+   },
+   {
+    "url": "https://nawa.gov.pl/en/students/foreign-students/poland-my-first-choice-programme/about-the-programme",
+    "quote": "The scholarship offer is addressed to foreigners – the citizens of the following countries and territories: Australia Finland Japan Republic of Korea",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Poland My First Choice NAWA Programme",
+  "name_uz": "Poland My First Choice NAWA dasturi",
+  "website": "https://nawa.gov.pl/en/students/foreign-students/poland-my-first-choice-programme",
+  "provider": "Polish National Agency for Academic Exchange (NAWA)",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: oyiga 2 000 PLN stipendiya, davlat universitetlarida o'qish to'lovidan ozod qilish va bir martalik yo'l puli.",
+  "value": {
+   "value_text": "Monthly stipend PLN 2,000 + tuition exemption at public HEIs + travel lump sum",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nawa.gov.pl/en/students/foreign-students/poland-my-first-choice-programme/about-the-programme",
+    "quote": "The Programme offers a scholarship during the statutory period of full-time second-cycle studies at academic HEIs (both public and non-public) supervised by the Minister of Science and Higher Education. In addition, the Programme provides an exemption from tuition fees at public universities.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Poland My First Choice NAWA Programme",
+  "name_uz": "Poland My First Choice NAWA dasturi",
+  "website": "https://nawa.gov.pl/en/students/foreign-students/poland-my-first-choice-programme",
+  "provider": "Polish National Agency for Academic Exchange (NAWA)",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oyiga 2 000 PLN (o'quv yilida ko'pi bilan 12 oy).",
+  "value": {
+   "value_text": "PLN 2,000 per month",
+   "number_min": 2000,
+   "number_max": 2000,
+   "unit": "PLN/month",
+   "currency": "PLN",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nawa.gov.pl/images/Poland-My-first-choice/2026/PMFC-2026---Ogloszenie-EN.pdf",
+    "quote": "The monthly scholarship amount is PLN 2,000.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Poland My First Choice NAWA Programme",
+  "name_uz": "Poland My First Choice NAWA dasturi",
+  "website": "https://nawa.gov.pl/en/students/foreign-students/poland-my-first-choice-programme",
+  "provider": "Polish National Agency for Academic Exchange (NAWA)",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat magistratura (to'liq kunduzgi ikkinchi bosqich).",
+  "value": {
+   "value_text": "Master's only",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nawa.gov.pl/en/students/foreign-students/poland-my-first-choice-programme/about-the-programme",
+    "quote": "The Programme offers a scholarship during the statutory period of full-time second-cycle studies",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Poland My First Choice NAWA Programme",
+  "name_uz": "Poland My First Choice NAWA dasturi",
+  "website": "https://nawa.gov.pl/en/students/foreign-students/poland-my-first-choice-programme",
+  "provider": "Polish National Agency for Academic Exchange (NAWA)",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2026-yilgi tanlov muddati: 2026-yil 29-may, 15:00 (Varshava vaqti). Har yili bahorda e'lon qilinadi.",
+  "value": {
+   "value_text": "29 May 2026, 3 p.m. Warsaw; yearly in spring",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-05-29",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nawa.gov.pl/images/Poland-My-first-choice/2026/PMFC-2026---Ogloszenie-EN.pdf",
+    "quote": "The call for applications will be open until 29 May 2026, 3:00:00 p.m. local time (Warsaw).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Lane Kirkland Scholarship Program",
+  "name_uz": "Leyn Kirklend stipendiya dasturi",
+  "website": "https://kirkland.edu.pl/en/",
+  "provider": "Polish-American Freedom Foundation (administered by the Leaders of Change Foundation)",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Lane Kirkland dasturi — Polsha-Amerika Erkinlik jamg'armasi tomonidan moliyalashtiriladigan 9 oylik malaka oshirish stipendiyasi (Polsha universitetlarida 2 semestr).",
+  "value": {
+   "value_text": "Lane Kirkland Scholarship Program (Polish-American Freedom Foundation)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kirkland.edu.pl/en/",
+    "quote": "A 9-month training scholarship for persons with at least 2 years of professional experience.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Lane Kirkland Scholarship Program",
+  "name_uz": "Leyn Kirklend stipendiya dasturi",
+  "website": "https://kirkland.edu.pl/en/",
+  "provider": "Polish-American Freedom Foundation (administered by the Leaders of Change Foundation)",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://kirkland.edu.pl/en/for-candidates/",
+  "value": {
+   "value_text": "https://kirkland.edu.pl/en/for-candidates/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kirkland.edu.pl/en/for-candidates/",
+    "quote": "Scholarships under the Lane Kirkland Scholarship Program and the Kirkland Research Program are awarded in the course of a competition announced every year in December.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Lane Kirkland Scholarship Program",
+  "name_uz": "Leyn Kirklend stipendiya dasturi",
+  "website": "https://kirkland.edu.pl/en/",
+  "provider": "Polish-American Freedom Foundation (administered by the Leaders of Change Foundation)",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — tanlov Armaniston, Ozarbayjon, Belarus, Gruziya, Qozog'iston, Qirg'iziston, Moldova, Tojikiston, Ukraina va O'zbekiston fuqarolari uchun.",
+  "value": {
+   "value_text": "Yes, Uzbekistan is an eligible country",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://kirkland.edu.pl/en/for-candidates/",
+    "quote": "The competition is addressed at applicants from Armenia, Azerbaijan, Belarus, Georgia, Kazakhstan, Kyrgyz Republic, Moldova, Russia*, Tajikistan, Ukraine and Uzbekistan.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Lane Kirkland Scholarship Program",
+  "name_uz": "Leyn Kirklend stipendiya dasturi",
+  "website": "https://kirkland.edu.pl/en/",
+  "provider": "Polish-American Freedom Foundation (administered by the Leaders of Change Foundation)",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: 9 oy davomida 25 200 PLN stipendiya, turar joy, sug'urta, polyak tili kursi, yo'l, viza va o'quv materiallari xarajatlari (oyiga taxminan 4 500 PLN qiymatidagi xizmatlar) qoplanadi; universitet kurslari bepul.",
+  "value": {
+   "value_text": "Full: PLN 25,200 stipend + accommodation, insurance, Polish course, travel, visa (~PLN 4,500/month services); free university courses",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kirkland.edu.pl/en/for-candidates/",
+    "quote": "Free access to university courses at prestigious Polish universities.",
+    "language": "en"
+   },
+   {
+    "url": "https://kirkland.edu.pl/en/for-candidates/",
+    "quote": "accommodation in Poland for the period of 9 months a Polish language course (in the period from October to June)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Lane Kirkland Scholarship Program",
+  "name_uz": "Leyn Kirklend stipendiya dasturi",
+  "website": "https://kirkland.edu.pl/en/",
+  "provider": "Polish-American Freedom Foundation (administered by the Leaders of Change Foundation)",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Stipendiya 25 200 PLN (9 bo'lib to'lanadi, ya'ni oyiga 2 800 PLN) + oyiga taxminan 4 500 PLN qiymatidagi xizmatlar. Kirkland Research (4 oy): 10 800 PLN.",
+  "value": {
+   "value_text": "PLN 25,200 paid in 9 instalments (PLN 2,800/month) plus ~PLN 4,500/month in services",
+   "number_min": 25200,
+   "number_max": 25200,
+   "unit": "PLN total (9 months)",
+   "currency": "PLN",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kirkland.edu.pl/en/for-candidates/",
+    "quote": "A scholarship of PLN 25,200 paid in 9 installments",
+    "language": "en"
+   },
+   {
+    "url": "https://kirkland.edu.pl/en/",
+    "quote": "PLN 6000 per month Support worth PLN 6000 per month.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Lane Kirkland Scholarship Program",
+  "name_uz": "Leyn Kirklend stipendiya dasturi",
+  "website": "https://kirkland.edu.pl/en/",
+  "provider": "Polish-American Freedom Foundation (administered by the Leaders of Change Foundation)",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Diplomdan keyingi qisqa muddatli (9 oylik, darajasiz) malaka oshirish; Kirkland Research — PhD (fan nomzodi) darajasiga ega olimlar uchun 4 oylik tadqiqot stajirovkasi. Magistr darajasi talab qilinadi.",
+  "value": {
+   "value_text": "Non-degree 9-month postgraduate training (Master's required); Kirkland Research for PhD holders",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "short"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kirkland.edu.pl/en/for-candidates/",
+    "quote": "Formal criteria under the Kirkland Program: Higher education (Master's degree or equivalent).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Lane Kirkland Scholarship Program",
+  "name_uz": "Leyn Kirklend stipendiya dasturi",
+  "website": "https://kirkland.edu.pl/en/",
+  "provider": "Polish-American Freedom Foundation (administered by the Leaders of Change Foundation)",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Iqtisodiyot va menejment, davlat boshqaruvi, huquq, ijtimoiy fanlar, siyosatshunoslik va xalqaro munosabatlar, rivojlanish siyosati, ekologiya, xavfsizlik, inqirozni boshqarish.",
+  "value": {
+   "value_text": "Economics/management, public administration, law, social sciences, political science/IR, environment, security",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "social_sciences",
+    "law"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kirkland.edu.pl/en/for-candidates/",
+    "quote": "Economics and management Business management, NGOs, culture, education, environmental protection, healthcare Public administration (government and local government) Law Social Sciences (Social Psychology, Sociology) Political science and international relations",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Lane Kirkland Scholarship Program",
+  "name_uz": "Leyn Kirklend stipendiya dasturi",
+  "website": "https://kirkland.edu.pl/en/",
+  "provider": "Polish-American Freedom Foundation (administered by the Leaders of Change Foundation)",
+  "recurring": true,
+  "attribute": "min_ielts",
+  "value_uz": "Ingliz yoki polyak tilida kamida B2 (ingliz tilida o'qiganlar uchun polyak tili A1 ham kerak). B2 ≈ IELTS 5.5–6.0.",
+  "value": {
+   "value_text": "B2 in Polish or English (≈ IELTS 5.5) + basic Polish A1",
+   "number_min": 5.5,
+   "number_max": null,
+   "unit": "IELTS",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kirkland.edu.pl/en/for-candidates/",
+    "quote": "The required level of language proficiency is B2.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Lane Kirkland Scholarship Program",
+  "name_uz": "Leyn Kirklend stipendiya dasturi",
+  "website": "https://kirkland.edu.pl/en/",
+  "provider": "Polish-American Freedom Foundation (administered by the Leaders of Change Foundation)",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Har yili 1-mart gacha ariza topshiriladi (tanlov dekabrda e'lon qilinadi). Keyingi muddat: 2027-yil 1-mart.",
+  "value": {
+   "value_text": "Every year 1 March; next 1 March 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kirkland.edu.pl/en/for-candidates/",
+    "quote": "Every year the deadline for submitting application is March 1st.",
+    "language": "en"
+   },
+   {
+    "url": "https://kirkland.edu.pl/en/for-candidates/",
+    "quote": "Applications are to be submitted until March 1st.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Lane Kirkland Scholarship Program",
+  "name_uz": "Leyn Kirklend stipendiya dasturi",
+  "website": "https://kirkland.edu.pl/en/",
+  "provider": "Polish-American Freedom Foundation (administered by the Leaders of Change Foundation)",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "Onlayn ariza (shaxsiy ma'lumotlar, motivatsiya, 4000–6000 belgilik loyiha rejasi); ikkita tavsiyanoma (polyak, ingliz yoki rus tilida); magistr (yoki PhD) diplomi nusxasi. Shartlar: 40 yoshgacha, kamida 2 yil ish tajribasi.",
+  "value": {
+   "value_text": "Online form with project outline; two reference letters; Master's/PhD diploma copy; age ≤40, ≥2 years work experience",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "online application form with project outline",
+    "two letters of reference",
+    "copy of Master's or PhD diploma"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kirkland.edu.pl/en/for-candidates/",
+    "quote": "Two letters of reference (in Polish, English or Russian), describing the achievements and qualifications of the candidate",
+    "language": "en"
+   },
+   {
+    "url": "https://kirkland.edu.pl/en/for-candidates/",
+    "quote": "Up to 40 years of age. Professional experience - minimum 2 years.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "Lane Kirkland Scholarship Program",
+  "name_uz": "Leyn Kirklend stipendiya dasturi",
+  "website": "https://kirkland.edu.pl/en/",
+  "provider": "Polish-American Freedom Foundation (administered by the Leaders of Change Foundation)",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "1-bosqich: formal tekshiruv; 2-bosqich: ekspertlar baholashi (25-martgacha xabar); 3-bosqich: suhbat (mart oxiri/aprel). Natijalar may oxirigacha, iyun o'rtasida til imtihoni.",
+  "value": {
+   "value_text": "Formal check, expert evaluation, interview (late March/April); results by end of May",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kirkland.edu.pl/en/for-candidates/",
+    "quote": "Persons invited to Stage 3 will be notified via email until March 25th.",
+    "language": "en"
+   },
+   {
+    "url": "https://kirkland.edu.pl/en/for-candidates/",
+    "quote": "Information on the final results of the competition will be sent via email until the end of May.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "General Anders Programme for Polish Diaspora (NAWA)",
+  "name_uz": "General Anders nomidagi NAWA dasturi (polyak diasporasi uchun)",
+  "website": "https://nawa.gov.pl/en/students/foreign-students",
+  "provider": "Polish National Agency for Academic Exchange (NAWA)",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "NAWA — polyak kelib chiqishiga ega xorijliklar uchun bakalavr/magistratura stipendiyasi.",
+  "value": {
+   "value_text": "NAWA",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://welcome.uw.edu.pl/scholarships-delivered-by-nawa/",
+    "quote": "The programme allows young people of Polish origin to study for a Bachelor's or Master's degree at universities in Poland.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "General Anders Programme for Polish Diaspora (NAWA)",
+  "name_uz": "General Anders nomidagi NAWA dasturi (polyak diasporasi uchun)",
+  "website": "https://nawa.gov.pl/en/students/foreign-students",
+  "provider": "Polish National Agency for Academic Exchange (NAWA)",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Faqat polyak kelib chiqishi hujjat bilan tasdiqlangan yoki Karta Polaka (Polyak kartasi) egasi bo'lgan O'zbekiston fuqarolari uchun; boshqa o'zbekistonliklarga ochiq emas.",
+  "value": {
+   "value_text": "Only for Uzbek citizens of documented Polish origin / Pole's Card holders",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://welcome.uw.edu.pl/scholarships-delivered-by-nawa/",
+    "quote": "Who can apply? Foreigners with documented Polish origin and holders of the Pole's Card ( Karta Polaka ).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "General Anders Programme for Polish Diaspora (NAWA)",
+  "name_uz": "General Anders nomidagi NAWA dasturi (polyak diasporasi uchun)",
+  "website": "https://nawa.gov.pl/en/students/foreign-students",
+  "provider": "Polish National Agency for Academic Exchange (NAWA)",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr, magistratura va yagona magistratura (uzluksiz); oldidan bir yillik tayyorlov kursi mumkin.",
+  "value": {
+   "value_text": "Bachelor, Master, long-cycle Master",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://welcome.uw.edu.pl/scholarships-delivered-by-nawa/",
+    "quote": "They can apply for: f irst-cycle (Bachelor's) degree studies, s econd-cycle (Master's) degree studies, l ong-cycle (uniform Master's) degree studies.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "PL",
+  "name": "General Anders Programme for Polish Diaspora (NAWA)",
+  "name_uz": "General Anders nomidagi NAWA dasturi (polyak diasporasi uchun)",
+  "website": "https://nawa.gov.pl/en/students/foreign-students",
+  "provider": "Polish National Agency for Academic Exchange (NAWA)",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2026/27 o'quv yili uchun: bakalavr va yagona magistratura — 2026-yil 9-iyul; magistratura — 2026-yil 21-may. Har yili e'lon qilinadi.",
+  "value": {
+   "value_text": "2026/27: Bachelor/long-cycle 9 Jul 2026; Master 21 May 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-09",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://welcome.uw.edu.pl/scholarships-delivered-by-nawa/",
+    "quote": "Applications deadline for 2026/27: Bachelor's and long-cycle Master's programmes: 9.07.2026; Master's programmes: 21.05.2026",
+    "language": "en"
+   }
+  ]
+ }
+]

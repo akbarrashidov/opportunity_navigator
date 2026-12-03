@@ -1,0 +1,978 @@
+[
+ {
+  "iso2": "KZ",
+  "name": "Nazarbayev University",
+  "name_uz": "Nazarboyev universiteti",
+  "city": "Astana",
+  "website": "https://nu.edu.kz/",
+  "entity": "university",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar uchun to'lovlar va stipendiyalar sahifasi: https://nu.edu.kz/?p=16326 ; savollar: international.admissions@nu.edu.kz",
+  "value": {
+   "value_text": "https://nu.edu.kz/?p=16326",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nu.edu.kz/?p=16326",
+    "quote": "To learn more about tuition fees, please contact us by email at international.admissions@nu.edu.kz .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Nazarbayev University",
+  "name_uz": "Nazarboyev universiteti",
+  "city": "Astana",
+  "website": "https://nu.edu.kz/",
+  "entity": "university",
+  "attribute": "world_ranking",
+  "value_uz": "THE 2027 reytingida 376–400-o'rinlar (QS ma'lumoti manbada yo'q).",
+  "value": {
+   "value_text": "THE 2027",
+   "number_min": 376,
+   "number_max": 400,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Nazarbayev_University",
+    "quote": "University rankings Global – Overall THE World [ 27 ] 376-400 (2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Nazarbayev University",
+  "name_uz": "Nazarboyev universiteti",
+  "city": "Astana",
+  "website": "https://nu.edu.kz/",
+  "entity": "university",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, it, tabiiy fanlar, tibbiyot, biznes, ijtimoiy fanlar, gumanitar fanlar, ta'lim.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Nazarbayev_University",
+    "quote": "School of Engineering and Digital Sciences (SEDS) [ 19 ] Mechanical and Aerospace Engineering Chemical Engineering and Materials Science Electrical and Computer Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Nazarbayev University",
+  "name_uz": "Nazarboyev universiteti",
+  "city": "Astana",
+  "website": "https://nu.edu.kz/",
+  "entity": "university",
+  "attribute": "programs",
+  "value_uz": "Hammasi ingliz tilida. Tayyorlov: Foundation Year (NUFYP). Bakalavr: Computer Science, Robotics and Mechatronics, Electrical & Computer Engineering, Mechanical & Aerospace Engineering, Chemical Engineering, Civil & Environmental Engineering, Petroleum Engineering, Mining Engineering, Geology, Economics, BBA, Political Science & IR, Biological Sciences, Nursing (BSN). Magistratura/PhD: MPP, MEd, MBA, MSc muhandislik va fanlar; Doctor of Medicine (MD).",
+  "value": {
+   "value_text": "English-medium: Foundation Year; BSc/BA in engineering, CS, robotics, geology, petroleum & mining, sciences, economics, BBA, political science; master's (MPP, MEd, MBA, MSc), PhD, MD.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Foundation Year Program (EN)",
+    "BSc Computer Science (EN)",
+    "BEng Robotics and Mechatronics (EN)",
+    "BEng Electrical and Computer Engineering (EN)",
+    "BEng Mechanical and Aerospace Engineering (EN)",
+    "BEng Chemical Engineering (EN)",
+    "BSc Petroleum Engineering (EN)",
+    "BSc Geology (EN)",
+    "BA Economics (EN)",
+    "BBA Business Administration (EN)",
+    "BA Political Science and International Relations (EN)",
+    "BSN Nursing (EN)",
+    "MPP Public Policy (EN)",
+    "MBA (EN)",
+    "MD Doctor of Medicine (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Nazarbayev_University",
+    "quote": "School of Mining and Geosciences (SMG) [ 18 ] BSc in Geology BSc in Petroleum Engineering BSc in Mining Engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Nazarbayev_University",
+    "quote": "Computer Science Robotics and Mechatronics School of Sciences and Humanities (SSH) [ 20 ] Political Science & International Relations Sociology",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Nazarbayev University",
+  "name_uz": "Nazarboyev universiteti",
+  "city": "Astana",
+  "website": "https://nu.edu.kz/",
+  "entity": "university",
+  "attribute": "tuition",
+  "value_uz": "Bir o'quv yili uchun (mahalliy va xalqaro talabalar uchun bir xil): Foundation 12 000 USD, bakalavr 15 000 USD, magistratura 16 000 USD, doktorantura 23 500 USD, Doctor of Medicine 25 000 / 30 000 USD (norezidentlar), rezidentura 11 200 USD.",
+  "value": {
+   "value_text": "Per year: Foundation USD 12,000; bachelor USD 15,000; master USD 16,000; doctoral USD 23,500; MD USD 25,000/30,000 (non-residents).",
+   "number_min": 15000,
+   "number_max": 23500,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nu.edu.kz/?p=16326",
+    "quote": "Foundation Year Program $12,000 Undergraduate programs $15,000 Master’s degree programs $16,000 Doctoral programs $23,500 Doctor of Medicine $25,000/$30,000 (for non-residents)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Nazarbayev University",
+  "name_uz": "Nazarboyev universiteti",
+  "city": "Astana",
+  "website": "https://nu.edu.kz/",
+  "entity": "university",
+  "attribute": "university_scholarships",
+  "value_uz": "Abay Kunanbayev stipendiyasi — eng yaxshi xalqaro nomzodlar uchun: o'qish puli, tibbiy sug'urta va oylik stipendiya (alohida ariza shart emas, qabul komissiyasi tavsiyasi bilan). 15 yillik munosabati bilan 200 ta PhD stipendiyasi.",
+  "value": {
+   "value_text": "Abai Kunanbayev Scholarship (tuition + medical insurance + monthly stipend) for top international candidates; 200 PhD scholarships.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Abai Kunanbayev Scholarship (full)",
+    "NU PhD Scholarships (200)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nu.edu.kz/?p=16326",
+    "quote": "There are merit-based Abay Kunanbayev scholarships available for top international candidates, as recommended by the admissions committee of each school. This scholarship covers the tuition fee, medical insurance, and a monthly stipend.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Nazarbayev University",
+  "name_uz": "Nazarboyev universiteti",
+  "city": "Astana",
+  "website": "https://nu.edu.kz/",
+  "entity": "university",
+  "attribute": "admission_requirements",
+  "value_uz": "Barcha minimal qabul talablariga (akademik natijalar, IELTS/TOEFL, bakalavr uchun NUET/SAT, magistratura uchun GRE/GMAT ayrim dasturlarda) javob beruvchilar to'lov asosida qabul qilinadi; har yili pullik o'rinlar uchun kvota belgilanadi. Ko'pchilik bakalavr talabalari avval bir yillik Foundation dasturini o'taydi.",
+  "value": {
+   "value_text": "Must meet all minimum requirements (academic record, IELTS/TOEFL, NUET/SAT or GRE/GMAT where applicable); annual quotas for fee-paying places; most undergraduates start with Foundation Year.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nu.edu.kz/?p=16326",
+    "quote": "Admission to fee-paying programs is available to applicants who meet all minimum admission requirements. Each year, the University determines quotas for admission to programs on a fee-paying basis.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Nazarbayev_University",
+    "quote": "Most students undergo one-year intensive foundation course at the Center for Preparatory Studies before entering undergraduate programs.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Al-Farabi Kazakh National University",
+  "name_uz": "Al-Farobiy nomidagi Qozog'iston milliy universiteti (KazNU)",
+  "city": "Almaty",
+  "website": "https://www.kaznu.kz/en",
+  "entity": "university",
+  "attribute": "official_website",
+  "value_uz": "Xorijiy abituriyentlar sahifasi: https://welcome.kaznu.kz/en/19388/page (to'lovlar va qo'shimcha xarajatlar).",
+  "value": {
+   "value_text": "https://welcome.kaznu.kz/en/19388/page",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://welcome.kaznu.kz/en/19388/page",
+    "quote": "Foreign students are accepted to study at KazNU. al-Farabi on a paid basis, with the exception of students applying on the basis of intergovernmental agreements.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Al-Farabi Kazakh National University",
+  "name_uz": "Al-Farobiy nomidagi Qozog'iston milliy universiteti (KazNU)",
+  "city": "Almaty",
+  "website": "https://www.kaznu.kz/en",
+  "entity": "university",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 166-o'rin — Qozog'istonda eng yuqori.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 166,
+   "number_max": 166,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Al-Farabi_Kazakh_National_University",
+    "quote": "University rankings Global – Overall QS World [ 18 ] 166 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Al-Farabi Kazakh National University",
+  "name_uz": "Al-Farobiy nomidagi Qozog'iston milliy universiteti (KazNU)",
+  "city": "Almaty",
+  "website": "https://www.kaznu.kz/en",
+  "entity": "university",
+  "attribute": "fields_offered",
+  "value_uz": "Tabiiy fanlar, it, gumanitar fanlar, ijtimoiy fanlar, huquq, biznes, muhandislik, ta'lim.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "it",
+    "humanities",
+    "social_sciences",
+    "law",
+    "business",
+    "engineering",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Al-Farabi_Kazakh_National_University",
+    "quote": "3.1 Faculty of Biology and Biotechnology 3.2 Faculty of Physics and Technology 3.3 Faculty of Chemistry and Chemical Technology 3.4 Faculty of Philology and World Languages 3.5 Faculty of Journalism 3.6 Faculty of Information Technology",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Al-Farabi Kazakh National University",
+  "name_uz": "Al-Farobiy nomidagi Qozog'iston milliy universiteti (KazNU)",
+  "city": "Almaty",
+  "website": "https://www.kaznu.kz/en",
+  "entity": "university",
+  "attribute": "programs",
+  "value_uz": "Asosan qozoq va rus tillarida, ayrim dasturlar ingliz tilida. Bakalavr/Magistratura: Biologiya va biotexnologiya, Fizika-texnika, Kimyo va kimyoviy texnologiya, Axborot texnologiyalari, Filologiya va jahon tillari, Jurnalistika, Tarix, Falsafa va politologiya, Xalqaro munosabatlar, Iqtisodiyot va biznes, Huquq. Farabi Business School MBA/DBA.",
+  "value": {
+   "value_text": "Mostly Kazakh/Russian, some English: biology & biotech, physics & technology, chemistry, IT, philology, journalism, history, philosophy & political science, IR, economics & business, law; Farabi Business School MBA.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Biology and Biotechnology (KZ/RU)",
+    "BSc Physics and Technology (KZ/RU)",
+    "BSc Chemistry and Chemical Technology (KZ/RU)",
+    "BSc Information Technology (KZ/RU/EN)",
+    "BA Philology and World Languages",
+    "BA Journalism",
+    "BA International Relations",
+    "BA Economics and Business",
+    "LLB Law",
+    "MBA Farabi Business School"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Al-Farabi_Kazakh_National_University",
+    "quote": "3.7 Faculty of History, Archaeology and Ethnology 3.8 Faculty of Philosophy and Political Science",
+    "language": "en"
+   },
+   {
+    "url": "https://welcome.kaznu.kz/en/19388/page",
+    "quote": "Master's degree Farabi Business School.pdf Doctoral degree Farabi Business School.pdf",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Al-Farabi Kazakh National University",
+  "name_uz": "Al-Farobiy nomidagi Qozog'iston milliy universiteti (KazNU)",
+  "city": "Almaty",
+  "website": "https://www.kaznu.kz/en",
+  "entity": "university",
+  "attribute": "tuition",
+  "value_uz": "Xorijiy (almashinuvdan tashqari) talabalar uchun yillik narx: bakalavr 1 700 000 tenge (~4 205 USD), magistratura 2 347 000 tenge (~5 806 USD), doktorantura 2 804 000 tenge (~6 937 USD) (2023/24 ma'lumoti; yangilangan jadvallar universitet sahifasida PDF).",
+  "value": {
+   "value_text": "Bachelor KZT 1,700,000 (~USD 4,205); master KZT 2,347,000; doctoral KZT 2,804,000 per year (2023/24).",
+   "number_min": 1700000,
+   "number_max": 2804000,
+   "unit": "KZT/year",
+   "currency": "KZT",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ssc.sec.tsukuba.ac.jp/content/uploads/sites/37/2025/01/16e486a5b2024a526291eeffc897bbb2.pdf",
+    "quote": "Bachelor's degree is 1 700 000 tenge ($4205), for masters 2 347 000 tenge ($5806) and for doctoral studies 2 804 000 tenge ($6937).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Al-Farabi Kazakh National University",
+  "name_uz": "Al-Farobiy nomidagi Qozog'iston milliy universiteti (KazNU)",
+  "city": "Almaty",
+  "website": "https://www.kaznu.kz/en",
+  "entity": "university",
+  "attribute": "admission_requirements",
+  "value_uz": "Xorijiy fuqarolar pullik asosda (davlatlararo kelishuvlar bundan mustasno) qabul qilinadi; qozoq va rus tillari bo'yicha tayyorlov kurslari mavjud. Hujjatlarning notarial tarjimasi (~10 000 tenge). O'zbekiston fuqarolari kelgach TRP rasmiylashtiradi.",
+  "value": {
+   "value_text": "Fee-paying admission for foreigners except intergovernmental quotas; Kazakh/Russian preparatory courses; notarised translations required.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://welcome.kaznu.kz/en/19388/page",
+    "quote": "There are also special courses of the Kazakh and Russian languages.",
+    "language": "en"
+   },
+   {
+    "url": "https://welcome.kaznu.kz/en/19388/page",
+    "quote": "Notarized translation of documents on education and passport - about 10,000 tenge ≈25 USD.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Al-Farabi Kazakh National University",
+  "name_uz": "Al-Farobiy nomidagi Qozog'iston milliy universiteti (KazNU)",
+  "city": "Almaty",
+  "website": "https://www.kaznu.kz/en",
+  "entity": "university",
+  "attribute": "university_scholarships",
+  "value_uz": "Hukumat stipendiyasi (xorijiy fuqarolar uchun davlat dasturi) orqali bepul o'qish; davlatlararo kelishuvlar bo'yicha o'rinlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Kazakhstan Government Scholarship for foreign citizens",
+    "Intergovernmental agreement places"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://welcome.kaznu.kz/en/19388/page",
+    "quote": "with the exception of students applying on the basis of intergovernmental agreements.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "L.N. Gumilyov Eurasian National University",
+  "name_uz": "L.N. Gumilyov nomidagi Yevroosiyo milliy universiteti (ENU)",
+  "city": "Astana",
+  "website": "https://enu.kz/",
+  "entity": "university",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://enu.kz/ ; xalqaro bo'lim: https://ino.enu.kz/",
+  "value": {
+   "value_text": "https://enu.kz/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/L._N._Gumilyov_Eurasian_National_University",
+    "quote": "School of Information Technologies School of Natural Sciences School of Economics",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "L.N. Gumilyov Eurasian National University",
+  "name_uz": "L.N. Gumilyov nomidagi Yevroosiyo milliy universiteti (ENU)",
+  "city": "Astana",
+  "website": "https://enu.kz/",
+  "entity": "university",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings bo'yicha 317-o'rin (teng); QS Top 50 Under 50 da 35-o'rin.",
+  "value": {
+   "value_text": "QS",
+   "number_min": 317,
+   "number_max": 317,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/L._N._Gumilyov_Eurasian_National_University",
+    "quote": "QS World University Ranking - 317 (tie) [ 6 ] QS Top 50 Under 50 - 35",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "L.N. Gumilyov Eurasian National University",
+  "name_uz": "L.N. Gumilyov nomidagi Yevroosiyo milliy universiteti (ENU)",
+  "city": "Astana",
+  "website": "https://enu.kz/",
+  "entity": "university",
+  "attribute": "fields_offered",
+  "value_uz": "It, tabiiy fanlar, biznes, gumanitar fanlar, huquq, ijtimoiy fanlar, muhandislik.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "it",
+    "natural_sciences",
+    "business",
+    "humanities",
+    "law",
+    "social_sciences",
+    "engineering"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/L._N._Gumilyov_Eurasian_National_University",
+    "quote": "School of Information Technologies School of Natural Sciences School of Economics School of Philology School of Law School of Mechanics and Mathematics School of Journalism and Political Science School of Transport and Energy School of Architecture and Construction School of International Relations",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "L.N. Gumilyov Eurasian National University",
+  "name_uz": "L.N. Gumilyov nomidagi Yevroosiyo milliy universiteti (ENU)",
+  "city": "Astana",
+  "website": "https://enu.kz/",
+  "entity": "university",
+  "attribute": "programs",
+  "value_uz": "Asosan qozoq va rus tillarida (ba'zi dasturlar ingliz tilida). Bakalavr/Magistratura: Axborot texnologiyalari, Matematika va mexanika, Fizika-texnika, Tabiiy fanlar, Iqtisodiyot, Huquq, Xalqaro munosabatlar, Jurnalistika va politologiya, Filologiya, Transport va energetika, Arxitektura va qurilish.",
+  "value": {
+   "value_text": "Mostly Kazakh/Russian: IT, mechanics & mathematics, physics & technical sciences, natural sciences, economics, law, IR, journalism & political science, philology, transport & energy, architecture & construction.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Information Technologies",
+    "BSc Mathematics and Mechanics",
+    "BSc Physics and Technical Sciences",
+    "BA Economics",
+    "LLB Law",
+    "BA International Relations",
+    "BA Journalism and Political Science",
+    "BEng Transport and Energy",
+    "BArch Architecture and Construction"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/L._N._Gumilyov_Eurasian_National_University",
+    "quote": "School of International Relations School of Physics and Technical Sciences School of Social Sciences School of History",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Satbayev University",
+  "name_uz": "Satbayev universiteti",
+  "city": "Almaty",
+  "website": "https://satbayev.university/",
+  "entity": "university",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://satbayev.university/ (xorijiy abituriyentlar: /en/foreignApplicants-guide).",
+  "value": {
+   "value_text": "https://satbayev.university/en/foreignApplicants-guide",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Satbayev_University",
+    "quote": "Campus Urban Website satbayev.university",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Satbayev University",
+  "name_uz": "Satbayev universiteti",
+  "city": "Almaty",
+  "website": "https://satbayev.university/",
+  "entity": "university",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 331-o'rin; QS Rivojlanayotgan Yevropa va Markaziy Osiyo reytingida 64-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 331,
+   "number_max": 331,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Satbayev_University",
+    "quote": "QS World [ 1 ] 331 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Satbayev University",
+  "name_uz": "Satbayev universiteti",
+  "city": "Almaty",
+  "website": "https://satbayev.university/",
+  "entity": "university",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, it, tabiiy fanlar, biznes.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Satbayev_University",
+    "quote": "The Institute of Digital Engineering and Technologies The Parasat National Scientific and Technological Center",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Satbayev_University",
+    "quote": "The K. I. Satpayev Institute of Geological Sciences The Institute of Seismology The Institute of Metallurgy and Enrichment",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Satbayev University",
+  "name_uz": "Satbayev universiteti",
+  "city": "Almaty",
+  "website": "https://satbayev.university/",
+  "entity": "university",
+  "attribute": "programs",
+  "value_uz": "Muhandislik va texnologiyalar (qozoq/rus/ingliz): Computer Science, Automation and Robotization, Robotics and Mechatronics, Space Engineering, Petroleum & Mining Engineering, Geology, Metallurgy, Architecture & Civil Engineering, Business Engineering, Mathematical Economics and Data Analysis.",
+  "value": {
+   "value_text": "Engineering-focused: computer science, robotics, space engineering, petroleum/mining, geology, metallurgy, architecture & civil engineering, business engineering.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Computer Science",
+    "BEng Automation and Robotization",
+    "BEng Robotics and Mechatronics",
+    "BEng Space Engineering and Technologies",
+    "BEng Petroleum Engineering",
+    "BEng Mining Engineering",
+    "BSc Geology",
+    "BEng Metallurgy",
+    "BArch Architecture and Civil Engineering",
+    "BSc Mathematical Economics and Data Analysis"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Satbayev_University",
+    "quote": "The T. Basenov Institute of Architecture and Civil Engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Satbayev_University",
+    "quote": "established the Kazakh Mining and Metallurgical Institute (KazMMI) with two faculties: mining and non-ferrous metals",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Kazakh-British Technical University",
+  "name_uz": "Qozog'iston-Britaniya texnika universiteti (KBTU)",
+  "city": "Almaty",
+  "website": "https://kbtu.edu.kz/",
+  "entity": "university",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://kbtu.edu.kz/",
+  "value": {
+   "value_text": "https://kbtu.edu.kz/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Kazakh-British_Technical_University",
+    "quote": "Kazakh-British Technical University ( KBTU ) is a public university located in Almaty",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Kazakh-British Technical University",
+  "name_uz": "Qozog'iston-Britaniya texnika universiteti (KBTU)",
+  "city": "Almaty",
+  "website": "https://kbtu.edu.kz/",
+  "entity": "university",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2025 reytingida 1001–1200-o'rinlar; QS Asia 2025 da 230-o'rin.",
+  "value": {
+   "value_text": "QS 2025",
+   "number_min": 1001,
+   "number_max": 1200,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Kazakh-British_Technical_University",
+    "quote": "QS World [ 1 ] 1001-1200 (2025) Regional – Overall QS Asia [ 2 ] =230 (2025)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Kazakh-British Technical University",
+  "name_uz": "Qozog'iston-Britaniya texnika universiteti (KBTU)",
+  "city": "Almaty",
+  "website": "https://kbtu.edu.kz/",
+  "entity": "university",
+  "attribute": "fields_offered",
+  "value_uz": "It, muhandislik, tabiiy fanlar, biznes.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "it",
+    "engineering",
+    "natural_sciences",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Kazakh-British_Technical_University",
+    "quote": "‘A.B. Bekturov Institute of Chemical Sciences’ that was founded in 1945 and ‘D.V. Sokolsky Institute of Fuel, Catalysis and Elect",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Kazakh-British_Technical_University",
+    "quote": "Since 2005, KBTU is awarding double undergraduate degrees in partnership with the University of London.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Kazakh-British Technical University",
+  "name_uz": "Qozog'iston-Britaniya texnika universiteti (KBTU)",
+  "city": "Almaty",
+  "website": "https://kbtu.edu.kz/",
+  "entity": "university",
+  "attribute": "programs",
+  "value_uz": "Asosan ingliz tilida. Bakalavr: Information Systems, Computer Science, Software Engineering, Petroleum Engineering, Chemical Engineering, Energy, Business Administration, Finance/Economics (London universiteti/LSE bilan qo'shma diplom); magistratura: IT, neft-gaz, biznes; Northampton, Geneva Business School bilan qo'shma dasturlar.",
+  "value": {
+   "value_text": "Mostly English: IT/CS/software engineering, petroleum & chemical engineering, energy, business/finance (University of London/LSE double degree); joint degrees with Northampton, Geneva BS.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Information Systems (EN)",
+    "BSc Computer Science (EN)",
+    "BSc Software Engineering (EN)",
+    "BEng Petroleum Engineering (EN)",
+    "BEng Chemical Engineering (EN)",
+    "BSc Economics/Finance – University of London double degree (EN)",
+    "BBA Business Administration (EN)",
+    "MSc IT (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Kazakh-British_Technical_University",
+    "quote": "Under the program students receive London School of Economics and Political Science and KBTU degrees while studying at the KBTU in Almaty.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Kazakh-British_Technical_University",
+    "quote": "Dual-degree diploma programs with: London School of Economics , UK Geneva Business School, Switzerland University of Northampton , UK",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "KIMEP University",
+  "name_uz": "KIMEP universiteti",
+  "city": "Almaty",
+  "website": "https://www.kimep.kz/",
+  "entity": "university",
+  "attribute": "official_website",
+  "value_uz": "Abituriyentlar sahifasi: https://www.kimep.kz/prospective-students/en/",
+  "value": {
+   "value_text": "https://www.kimep.kz/prospective-students/en/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/KIMEP_University",
+    "quote": "Campus Urban Colors Blue, burgundy, gold Website www .kimep .kz",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "KIMEP University",
+  "name_uz": "KIMEP universiteti",
+  "city": "Almaty",
+  "website": "https://www.kimep.kz/",
+  "entity": "university",
+  "attribute": "fields_offered",
+  "value_uz": "Biznes, ijtimoiy fanlar, huquq, gumanitar fanlar, ta'lim.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "social_sciences",
+    "law",
+    "humanities",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/KIMEP_University",
+    "quote": "The School of Law ,  established in 2010, is a member of the International Association of Law Schools.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/KIMEP_University",
+    "quote": "The first MBA and MA in Economics programs were launched in 1992",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "KIMEP University",
+  "name_uz": "KIMEP universiteti",
+  "city": "Almaty",
+  "website": "https://www.kimep.kz/",
+  "entity": "university",
+  "attribute": "programs",
+  "value_uz": "Hammasi ingliz tilida (AQSh uslubi). Bakalavr: BBA (Accounting, Finance, Marketing, Management), BSc Economics, BA International Relations, BA Journalism, LLB Law, Bachelor of International Law. Magistratura: MBA, Executive MBA, MA Economics, MA International Relations, Education Policy and Management.",
+  "value": {
+   "value_text": "English-taught: BBA, Economics, IR, Journalism, LLB, Bachelor of International Law; MBA, EMBA, MA Economics, MA IR.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BBA Accounting/Finance/Marketing/Management (EN)",
+    "BSc Economics (EN)",
+    "BA International Relations (EN)",
+    "BA Journalism (EN)",
+    "LLB Law (EN)",
+    "Bachelor of International Law (EN)",
+    "MBA (EN)",
+    "Executive MBA (EN)",
+    "MA Economics (EN)",
+    "MA International Relations (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/KIMEP_University",
+    "quote": "It offers two undergraduate Law degree programs: a Bachelor of Laws (LL.B.) and a Bachelor of International Law (B.I.L.).",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/KIMEP_University",
+    "quote": "The first MBA and MA in Economics programs were launched in 1992",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "KIMEP University",
+  "name_uz": "KIMEP universiteti",
+  "city": "Almaty",
+  "website": "https://www.kimep.kz/",
+  "entity": "university",
+  "attribute": "tuition",
+  "value_uz": "2026/27: bakalavr uchun 1 kredit 163 230 tenge; yiliga 30–36 kredit = 4 896 900–5 876 280 tenge (~9 600–11 500 USD); 4 yillik (146 kredit) dastur jami 23 831 580 tenge. Foundation English (har daraja) 682 320 tenge.",
+  "value": {
+   "value_text": "2026/27: KZT 163,230 per credit; KZT 4,896,900–5,876,280 per year (30–36 credits); full 4-year degree KZT 23,831,580.",
+   "number_min": 4896900,
+   "number_max": 5876280,
+   "unit": "KZT/year",
+   "currency": "KZT",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kimep.kz/prospective-students/files/2026/05/tuition_fees_ugrad_eng.pdf",
+    "quote": "KZT 163 230 30-36 credits 10-12 courses 4 years (146 credits) KZT 4 896 900 – 5 876 280 KZT 23 831 580",
+    "language": "en"
+   }
+  ]
+ }
+]

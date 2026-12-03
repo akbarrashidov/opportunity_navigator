@@ -1,0 +1,476 @@
+[
+ {
+  "entity": "country",
+  "iso2": "FR",
+  "attribute": "student_work_hours",
+  "value_uz": "Talaba vizasi (VLS-TS) yoki talabalik yashash kartasi bilan yiliga 964 soatgacha (yillik qonuniy ish vaqtining 60%, o'rtacha haftasiga ~18–20 soat) alohida ruxsatsiz ishlash mumkin. O'quv rejasidagi amaliyot (stage) bu limitga kirmaydi. Limitdan oshsa yashash ruxsatnomasi bekor qilinishi mumkin.",
+  "value": {
+   "value_text": "964 hours/year (60% of legal annual working time, ~18-20 h/week) without separate work permit.",
+   "number_min": 18,
+   "number_max": 20,
+   "unit": "hours/week (964 h/year)",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://service-public.fr/particuliers/vosdroits/F2713?lang=en",
+    "quote": "The student can work a maximum of 964 hours per year ( 60% the annual legal working time).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ouzbekistan.campusfrance.org/rabota-vo-francii",
+    "quote": "(964 часа в год) , при этом не требуется предварительное административное разрешения. В среднем студент может работать не более 18-20 часов в неделю.",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FR",
+  "attribute": "part_time_wage",
+  "value_uz": "Fransiyada minimal ish haqi (SMIC) 2026: soatiga 12,31 EUR brutto (≈9,74 EUR netto); oyiga 1 867,02 EUR brutto. Talabalar ishiga ham SMIC qo'llaniladi.",
+  "value": {
+   "value_text": "SMIC 2026: EUR 12.31 gross/hour (EUR 9.74 net).",
+   "number_min": 12.31,
+   "number_max": 12.31,
+   "unit": "EUR/hour",
+   "currency": "EUR",
+   "date": "2026-01-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2300",
+    "quote": "Smic horaire 12,31 € 9,74 € Smic mensuel 1 867,02 € 1 477,93 €",
+    "language": "fr"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FR",
+  "attribute": "post_study_work_visa",
+  "value_uz": "Fransiyada magistr (yoki unga teng: licence professionnelle, Mastère Spécialisé, MSc) olgan bitiruvchilar 'recherche d'emploi / création d'entreprise' yashash kartasini (APS) olishi mumkin: 1 yil, uzaytirilmaydi; mutaxassislikka mos ish (oyiga 2 800,53 EUR brutto dan yuqori) uchun ish ruxsatnomasi kerak emas, 964 soat limiti amal qilmaydi. Chet elga qaytgan bitiruvchilar diplomdan keyin 4 yil ichida so'rashi mumkin.",
+  "value": {
+   "value_text": "Job search/company creation card: 1 year, non-renewable, for master-level graduates; job related to studies paying > EUR 2,800.53 gross/month.",
+   "number_min": 12,
+   "number_max": 12,
+   "unit": "months",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17319?lang=en",
+    "quote": "The residence card or VLS-TS is valid 1 year . Renewal is not possible.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17319?lang=en",
+    "quote": "Have a gross monthly remuneration greater than €2,800.53 .",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ouzbekistan.campusfrance.org/rabota-vo-francii",
+    "quote": "могут просить о выдаче им временного разрешения на работу во Франции",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FR",
+  "attribute": "residence_path",
+  "value_uz": "Uzoq muddatli EI rezidenti kartasi (10 yil): Fransiyada kamida 5 yil uzluksiz qonuniy yashash (6 oydan ortiq ketmaslik, jami 10 oy), barqaror daromad, frantsuz tili va integratsiya talablari. Odatiy yo'l: talaba → APS (1 yil) → 'salarié'/'talent' kartasi → 5 yildan so'ng rezident kartasi.",
+  "value": {
+   "value_text": "EU long-term resident card after 5 years continuous legal residence.",
+   "number_min": 5,
+   "number_max": 5,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17359?lang=en",
+    "quote": "If you have resided legally and continuously for at least 5 years in France or if you have a european blue card , you can get a resident mention card long-term resident - EU",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FR",
+  "attribute": "rent_monthly",
+  "value_uz": "CROUS yotoqxonasi: Parijda oyiga ~450 EUR, boshqa shaharlarda o'rtacha ~350 EUR (joy kam). Xususiy talabalar rezidensiyalari: Parij ~600 EUR, boshqa joylarda ~400 EUR. Garov (depozit) va birinchi oy ijarasi oldindan; CAF orqali APL uy-joy yordami mumkin.",
+  "value": {
+   "value_text": "CROUS: ~EUR 450 Paris / ~EUR 350 elsewhere; private residences ~EUR 600 Paris / ~EUR 400 elsewhere.",
+   "number_min": 350,
+   "number_max": 600,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.campusfrance.org/en/student-housing-France",
+    "quote": "CROUS buildings are the first choice of many students for the advantages they offer : the monthly rent is low (€450 in Paris; €350 on average elsewhere in France).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.campusfrance.org/en/student-housing-France",
+    "quote": "Expect to pay about €600 in Paris; €400 elsewhere.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FR",
+  "attribute": "food_monthly",
+  "value_uz": "Oziq-ovqat: o'rtacha oyiga ~300 EUR; universitet oshxonasida (RU) ovqat 1 EUR.",
+  "value": {
+   "value_text": "~EUR 300/month; university restaurant meal EUR 1.",
+   "number_min": 300,
+   "number_max": 300,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://campusfrance.org/en/preparing-budget-student-France",
+    "quote": "In average, the French dedicate about 300€/month to food expenses.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FR",
+  "attribute": "transport_monthly",
+  "value_uz": "Parijda talabalar uchun yillik transport abonementi 374,40 EUR (~31 EUR/oy); boshqa shaharlarda yiliga 250–300 EUR (~21–25 EUR/oy).",
+  "value": {
+   "value_text": "Paris student annual pass EUR 374.40; elsewhere EUR 250-300/year.",
+   "number_min": 21,
+   "number_max": 31,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://campusfrance.org/en/preparing-budget-student-France",
+    "quote": "an annual transit subscription in Paris at the student rate: 374,4 Euros; an annual transit subscription outside of Paris at the student rate: between 250 and 300 Euros",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FR",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Talabalik yashash ruxsatnomasi uchun moliyaviy kafolat: oyiga kamida 877,50 EUR (service-public.fr, 2026). Campus France hisobiga ko'ra oziq-ovqat, transport va turar joy uchun oyiga 600–800 EUR (Parijda ko'proq).",
+  "value": {
+   "value_text": "Proof of resources: at least EUR 877.50/month; Campus France budget EUR 600-800/month.",
+   "number_min": 600,
+   "number_max": 877.5,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231?lang=en",
+    "quote": "You must be able to justify resources at least equal to €877.5 per month.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.campusfrance.org/en/faq/what-is-the-cost-of-life-in-france",
+    "quote": "To live in France, you have a monthly budget of 600 to 800 Euros to cover food, transport and housing expenses.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FR",
+  "attribute": "tuition_range",
+  "value_uz": "Davlat oliy ta'lim muassasalarida EI dan tashqari talabalar uchun differensial to'lov (2026/27): bakalavr (Licence) 2 902 EUR, magistratura 3 950 EUR, doktorantura 398 EUR yiliga (ko'p universitetlar chegirma beradi). Xususiy (biznes) maktablar: yiliga ~6 000–18 000+ EUR.",
+  "value": {
+   "value_text": "Public: bachelor EUR 2,902, master EUR 3,950, PhD EUR 398 (2026-27, non-EU); private EUR 6,000-18,000+.",
+   "number_min": 2902,
+   "number_max": 18000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.campusfrance.org/en/tuition-fees-france",
+    "quote": "For the 2026–2027 academic year, tuition fees are: €2,902 per year for a Bachelor's degree program; €3,950 per year for a Master's degree program; €398 per year for a Doctoral (PhD) program.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.campusfrance.org/en/tuition-fees-france",
+    "quote": "In most cases, annual tuition fees range from approximately €6,000 to €18,000 or more.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FR",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'zbekiston fuqarolari uzoq muddatli talaba vizasi (VLS-TS 'étudiant') oladi: avval Campus France (Toshkent) orqali 'Études en France' tartibi va suhbat, so'ng elchixonaga hujjatlar: viza anketasi, foto, qabul/oldindan ro'yxatdan o'tganlik xati, diplom, tug'ilganlik guvohnomasi, pasport, Fransiyada turar joy tasdig'i, mablag' isboti (oyiga kamida 615 EUR — 2026 dan yashash kartasi uchun 877,50 EUR), Campus France suhbati xulosasi. Fransiyaga kelgach VLS-TS onlayn tasdiqlanadi.",
+  "value": {
+   "value_text": "VLS-TS student visa via Campus France Tashkent (Études en France + interview) and embassy; proof of funds, admission, accommodation.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ouzbekistan.campusfrance.org/dolgosrochnaya-viza-dlya-poezdki-na-uchyobu",
+    "quote": "Справка о зачислении или предварительном зачислении в учебное заведение во Франции (оригинал сохраняется в досье), с указанием уплаты сборов на зачисление.",
+    "language": "ru"
+   },
+   {
+    "url": "https://www.ouzbekistan.campusfrance.org/dolgosrochnaya-viza-dlya-poezdki-na-uchyobu",
+    "quote": "Письменная оценка отдела культуры после собеседования",
+    "language": "ru"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231?lang=en",
+    "quote": "You must be registered (or pre-registered): In a public or private institution of higher education or initial training (university, major school, etc.)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FR",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Asosiy sabablar: mablag' yetarli emasligi (oyiga 877,50 EUR dan kam) yoki homiyning daromadi barqaror emasligi; qabul hujjati yo'qligi; Campus France suhbatida o'quv loyihasi izchil emasligi; uzaytirishda o'qishning 'real va jiddiy' emasligi (davomat, imtihon natijalari, diplom); 964 soatdan ortiq ishlash.",
+  "value": {
+   "value_text": "Insufficient resources; weak study project at Campus France interview; lack of real and serious studies on renewal; over-working.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Insufficient proof of funds",
+    "Incoherent study project (Campus France interview)",
+    "Missing admission/pre-registration",
+    "Studies not real and serious (attendance, exam results) on renewal",
+    "Working over 964 h/year"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231?lang=en",
+    "quote": "You must also justify the real and serious nature of your studies.",
+    "language": "en"
+   },
+   {
+    "url": "https://service-public.fr/particuliers/vosdroits/F2713?lang=en",
+    "quote": "If he does not comply with this limit, he risks the withdrawal and refusal of renewal of his residence permit.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FR",
+  "attribute": "language_requirements",
+  "value_uz": "Frantsuz tilidagi davlat universitetlari (1-kurs Licence) uchun odatda B2 daraja (TCF DAP yoki DELF/DALF); ingliz tilidagi dasturlar uchun IELTS/TOEFL (odatda IELTS 6.0–6.5).",
+  "value": {
+   "value_text": "French-taught L1: French B2 (TCF DAP mandatory unless DALF C1).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ouzbekistan.campusfrance.org/zapis-na-1-kurs-licence",
+    "quote": "Самым главным условием при поступлении на первый курс обучения в государственные университеты Франции является хорошее владение французским языком (от уровня В2).",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FR",
+  "attribute": "hidden_costs",
+  "value_uz": "Majburiy qo'shimcha xarajatlar: CVEC (talabalik hayoti badali) 105 EUR (2026/27); talabalik yashash ruxsatnomasi soliq va boj 150 EUR; viza yig'imi; turar joy garovi + 1-oy ijara; Campus France 'Études en France' to'lovi; qo'shimcha tibbiy sug'urta (mutuelle) ixtiyoriy.",
+  "value": {
+   "value_text": "CVEC EUR 105; residence permit tax + stamp EUR 150; visa fee; housing deposit; Campus France fee.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "CVEC EUR 105",
+    "Residence permit tax+stamp EUR 150",
+    "Visa fee",
+    "Housing deposit + first month",
+    "Campus France procedure fee",
+    "Complementary health insurance (mutuelle)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.etudiant.gouv.fr/fr/cvec-une-demarche-de-rentree-incontournable-955",
+    "quote": "Le montant de la CVEC est de 105 € pour l'année universitaire 2026/2027.",
+    "language": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231?lang=en",
+    "quote": "You must pay a tax and a stamp duty of €150 by tax stamps .",
+    "language": "en"
+   },
+   {
+    "url": "https://www.campusfrance.org/en/student-housing-France",
+    "quote": "You should be prepared to pay the first month’s rent and security deposit upon signing the rental agreement.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FR",
+  "attribute": "healthcare_students",
+  "value_uz": "Fransiyaga kelgach xalqaro talabalar frantsuz ijtimoiy sug'urtasiga (Assurance Maladie) etudiant-etranger.ameli.fr saytida bepul ro'yxatdan o'tadi; xarajatlarning bir qismi qoplanadi, qolganiga ixtiyoriy 'mutuelle' olish tavsiya etiladi. Sector 1 shifokor ko'rigi 30 EUR (19 EUR qaytariladi).",
+  "value": {
+   "value_text": "Free registration with French social security via ameli; complementary mutuelle recommended.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F675?lang=en",
+    "quote": "Registration of a foreigner student in Social Security You have no documents You must register on the site student-foreigner.ameli.fr .",
+    "language": "en"
+   },
+   {
+    "url": "https://campusfrance.org/en/preparing-budget-student-France",
+    "quote": "check up with a GP: 30 Euros (19 Euros reimbursed)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FR",
+  "attribute": "safety",
+  "value_uz": "Fransiya umuman xavfsiz, lekin terror tahdidi yuqori deb baholanadi; Parij metrosi, RER va vokzallarda cho'ntak o'g'rilari faol. Hujjat va qimmatbaho narsalarni alohida saqlash tavsiya etiladi.",
+  "value": {
+   "value_text": "Generally safe; high terrorism threat; pickpocketing in Paris metro/RER/stations.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/france/safety-and-security",
+    "quote": "Terrorists are very likely to try to carry out attacks in France.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/france/safety-and-security",
+    "quote": "Thieves and pickpockets operate on the Paris Métro, on RER (train) lines and at mainline stations.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FR",
+  "attribute": "graduate_job_market",
+  "value_uz": "Magistr darajasidagi bitiruvchilar 1 yillik APS bilan ish qidiradi; mutaxassislikka mos va oyiga 2 800,53 EUR brutto dan yuqori maoshli ishga ish ruxsatnomasisiz kirish mumkin. Muhandislik, IT, biznes yo'nalishlarida talab yuqori; ko'p ish joylarida frantsuz tili muhim.",
+  "value": {
+   "value_text": "Graduates may work in job related to studies paying > EUR 2,800.53 without work permit during 1-year APS.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17319?lang=en",
+    "quote": "During its validity , this card allows you to work as an employee. The employer is exempted from applying for a work permit.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FR",
+  "attribute": "uzbek_community",
+  "value_uz": "Toshkentda Campus France O'zbekiston byurosi va Fransiya elchixonasi ishlaydi (Études en France, suhbat, viza). Toshkentdagi Alliance Française TCF imtihonlarini o'tkazadi.",
+  "value": {
+   "value_text": "Campus France office and French Embassy in Tashkent; Alliance Française Tashkent.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ouzbekistan.campusfrance.org/zapis-na-1-kurs-licence",
+    "quote": "Экзамен состоится во Французском альянсе Ташкента.",
+    "language": "ru"
+   },
+   {
+    "url": "https://www.ouzbekistan.campusfrance.org/zapis-na-1-kurs-licence",
+    "quote": "в бюро Кампюс Франс Ташкент",
+    "language": "ru"
+   }
+  ]
+ }
+]

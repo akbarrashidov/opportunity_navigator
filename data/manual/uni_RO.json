@@ -1,0 +1,1197 @@
+[
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Carol Davila University of Medicine and Pharmacy",
+  "name_uz": "Karol Davila nomidagi tibbiyot va farmatsevtika universiteti",
+  "city": "Bucharest",
+  "website": "https://umfcd.ro/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar qabuli: https://umfcd.ro/en/international-students/",
+  "value": {
+   "value_text": "https://umfcd.ro/en/international-students/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://umfcd.ro/en/wp-content/uploads/2026/INTERNATIONAL_STUDENTS/ADMISSION_2026/DOCUMENTS/Taxe_UMFCD_2026-2027_studenti_internationali_EN.pdf",
+    "quote": "UMFCD FEES 2026-2027 International Students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Carol Davila University of Medicine and Pharmacy",
+  "name_uz": "Karol Davila nomidagi tibbiyot va farmatsevtika universiteti",
+  "city": "Bucharest",
+  "website": "https://umfcd.ro/en/",
+  "attribute": "fields_offered",
+  "value_uz": "tibbiyot (umumiy tibbiyot, stomatologiya, farmatsiya, hamshiralik).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://umfcd.ro/en/wp-content/uploads/2026/INTERNATIONAL_STUDENTS/ADMISSION_2026/DOCUMENTS/Taxe_UMFCD_2026-2027_studenti_internationali_EN.pdf",
+    "quote": "Medicine – English taught program 10.000 euro/year Dentistry – English taught program 10.000 euro/year Pharmacy – French taught program 8.500 euro/year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Carol Davila University of Medicine and Pharmacy",
+  "name_uz": "Karol Davila nomidagi tibbiyot va farmatsevtika universiteti",
+  "city": "Bucharest",
+  "website": "https://umfcd.ro/en/",
+  "attribute": "programs",
+  "value_uz": "Integratsiyalashgan (bakalavr+magistr) dasturlar: Umumiy tibbiyot — ingliz tilida (6 yil), Stomatologiya — ingliz tilida (6 yil), Farmatsiya — fransuz tilida; shuningdek rumin tilidagi variantlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Medicine (EN, 6 years)",
+    "Dental Medicine (EN, 6 years)",
+    "Pharmacy (FR, 5 years)",
+    "Medicine (RO)",
+    "Dental Medicine (RO)",
+    "Pharmacy (RO)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://umfcd.ro/en/wp-content/uploads/2026/INTERNATIONAL_STUDENTS/ADMISSION_2026/DOCUMENTS/Taxe_UMFCD_2026-2027_studenti_internationali_EN.pdf",
+    "quote": "Tuition fees for studies in English/French language (INTERNATIONAL STUDENTS – NON-EU citizens) Medicine – English taught program 10.000 euro/year",
+    "language": "en"
+   },
+   {
+    "url": "https://umfcd.ro/en/wp-content/uploads/2026/INTERNATIONAL_STUDENTS/ADMISSION_2026/DOCUMENTS/METHODOLOGY/Methodology_EN_2026-2027%20ENGLISH.pdf",
+    "quote": "For the study programs – Medicine - in English and Dental Medicine - in English – under sectorial",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Carol Davila University of Medicine and Pharmacy",
+  "name_uz": "Karol Davila nomidagi tibbiyot va farmatsevtika universiteti",
+  "city": "Bucharest",
+  "website": "https://umfcd.ro/en/",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari (2026-27): Tibbiyot va Stomatologiya (ingliz tilida) — yiliga 10 000 EUR; Farmatsiya (fransuz tilida) — 8 500 EUR. Til testi to'lovi 500 EUR.",
+  "value": {
+   "value_text": "Medicine/Dentistry (EN) €10,000/year; Pharmacy (FR) €8,500/year.",
+   "number_min": 8500,
+   "number_max": 10000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://umfcd.ro/en/wp-content/uploads/2026/INTERNATIONAL_STUDENTS/ADMISSION_2026/DOCUMENTS/Taxe_UMFCD_2026-2027_studenti_internationali_EN.pdf",
+    "quote": "Medicine – English taught program 10.000 euro/year Dentistry – English taught program 10.000 euro/year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Carol Davila University of Medicine and Pharmacy",
+  "name_uz": "Karol Davila nomidagi tibbiyot va farmatsevtika universiteti",
+  "city": "Bucharest",
+  "website": "https://umfcd.ro/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tilidagi dasturlarga qabul 3 bosqichda: onlayn hujjat topshirish, ingliz tilida onlayn intervyu (fan mavzulari bo'yicha), hujjatlar baholash; til testi to'lovi 500 EUR.",
+  "value": {
+   "value_text": "3-stage admission: online file, online interview in English, evaluation.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://umfcd.ro/en/wp-content/uploads/2026/INTERNATIONAL_STUDENTS/ADMISSION_2026/DOCUMENTS/METHODOLOGY/Methodology_EN_2026-2027%20ENGLISH.pdf",
+    "quote": "Admission to study programs taught in English is carried out in three stages, respectively:",
+    "language": "en"
+   },
+   {
+    "url": "https://umfcd.ro/en/wp-content/uploads/2026/INTERNATIONAL_STUDENTS/ADMISSION_2026/DOCUMENTS/ANNEXES/UMFCD_Admission_Schedule_2026_RO-EN_extension.pdf",
+    "quote": "Online interview conducted in English (based on appointments)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Carol Davila University of Medicine and Pharmacy",
+  "name_uz": "Karol Davila nomidagi tibbiyot va farmatsevtika universiteti",
+  "city": "Bucharest",
+  "website": "https://umfcd.ro/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "2026/27 uchun ro'yxatdan o'tish: 1-aprel – 13-iyul 2026; onlayn intervyular 10-aprel – 20-iyul 2026; sentyabrda 2-sessiya. 2027/28 uchun ham aprel–iyul kutiladi.",
+  "value": {
+   "value_text": "Registration 1 Apr – 13 Jul 2026 (recurs yearly Apr–Jul)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://umfcd.ro/en/wp-content/uploads/2026/INTERNATIONAL_STUDENTS/ADMISSION_2026/DOCUMENTS/ANNEXES/UMFCD_Admission_Schedule_2026_RO-EN_extension.pdf",
+    "quote": "Registration for the admission competition:...01.04.2026, 10:00 (Local time Romania) – 13.07.2026. 10:00 (Local time Romania)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Iuliu Hațieganu University of Medicine and Pharmacy",
+  "name_uz": "Iuliu Xatsiyeganu nomidagi tibbiyot va farmatsevtika universiteti",
+  "city": "Cluj-Napoca",
+  "website": "https://umfcluj.ro/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://umfcluj.ro/en/study-programmes/admission-undergraduate-studies/admission-international-candidates/",
+  "value": {
+   "value_text": "https://umfcluj.ro/en/study-programmes/admission-undergraduate-studies/admission-international-candidates/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://umfcluj.ro/en/study-programmes/admission-undergraduate-studies/admission-international-candidates/",
+    "quote": "Study Programs: Medicine, Dental Medicine, Pharmacy, Nursing Session: April-July 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Iuliu Hațieganu University of Medicine and Pharmacy",
+  "name_uz": "Iuliu Xatsiyeganu nomidagi tibbiyot va farmatsevtika universiteti",
+  "city": "Cluj-Napoca",
+  "website": "https://umfcluj.ro/en/",
+  "attribute": "fields_offered",
+  "value_uz": "tibbiyot (umumiy tibbiyot, stomatologiya, farmatsiya, hamshiralik).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://umfcluj.ro/en/study-programmes/admission-undergraduate-studies/admission-international-candidates/",
+    "quote": "Study Programs: Medicine, Dental Medicine, Pharmacy, Nursing",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Iuliu Hațieganu University of Medicine and Pharmacy",
+  "name_uz": "Iuliu Xatsiyeganu nomidagi tibbiyot va farmatsevtika universiteti",
+  "city": "Cluj-Napoca",
+  "website": "https://umfcluj.ro/en/",
+  "attribute": "programs",
+  "value_uz": "Tibbiyot (6 yil), Stomatologiya (6 yil), Farmatsiya (5 yil), Hamshiralik (4 yil) — ingliz, fransuz yoki rumin tilida.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Medicine (EN/FR/RO, 6 years)",
+    "Dental Medicine (EN/FR/RO, 6 years)",
+    "Pharmacy (EN/FR/RO, 5 years)",
+    "General Nursing (EN, 4 years)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://umfcluj.ro/en/study-programmes/admission-undergraduate-studies/admission-international-candidates/",
+    "quote": "Teaching languages: English (EU, non-EU), French (EU, non-EU), Romanian (non-EU) Duration of studies: 6 years (Medicine, Dental Medicine), 5 years",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Iuliu Hațieganu University of Medicine and Pharmacy",
+  "name_uz": "Iuliu Xatsiyeganu nomidagi tibbiyot va farmatsevtika universiteti",
+  "city": "Cluj-Napoca",
+  "website": "https://umfcluj.ro/en/",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari (2026-27, 1-kurs): Tibbiyot/Stomatologiya/Farmatsiya — yiliga 10 000 EUR; General Nursing (ingliz tilida) — 3 500 EUR.",
+  "value": {
+   "value_text": "€10,000/year (Medicine, Dentistry, Pharmacy, year I); Nursing EN €3,500.",
+   "number_min": 3500,
+   "number_max": 10000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cdn.umfcluj.ro/uploads/2026/05/TUITION-FEES-FOR-THE-ACADEMIC-YEAR-2026_2027.pdf",
+    "quote": "The citizens of the Third States of the European Union will pay the following tuition fees:",
+    "language": "en"
+   },
+   {
+    "url": "https://cdn.umfcluj.ro/uploads/2026/05/TUITION-FEES-FOR-THE-ACADEMIC-YEAR-2026_2027.pdf",
+    "quote": "I* 10000 euro 10000 euro 10000 euro 3500 euro***",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Iuliu Hațieganu University of Medicine and Pharmacy",
+  "name_uz": "Iuliu Xatsiyeganu nomidagi tibbiyot va farmatsevtika universiteti",
+  "city": "Cluj-Napoca",
+  "website": "https://umfcluj.ro/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Xalqaro nomzodlar uchun hujjatlar asosida tanlov; ingliz/fransuz tilidagi dasturlar uchun til darajasi talab qilinadi; qabul sessiyasi aprel–iyul.",
+  "value": {
+   "value_text": "File-based selection; language proficiency for EN/FR tracks.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://umfcluj.ro/en/study-programmes/admission-undergraduate-studies/admission-international-candidates/",
+    "quote": "Teaching languages: English (EU, non-EU), French (EU, non-EU), Romanian (non-EU)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Iuliu Hațieganu University of Medicine and Pharmacy",
+  "name_uz": "Iuliu Xatsiyeganu nomidagi tibbiyot va farmatsevtika universiteti",
+  "city": "Cluj-Napoca",
+  "website": "https://umfcluj.ro/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Xalqaro nomzodlar sessiyasi: aprel–iyul 2026 (har yili takrorlanadi; 2027 uchun aprel–iyul kutiladi).",
+  "value": {
+   "value_text": "Session April–July (2026)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://umfcluj.ro/en/study-programmes/admission-undergraduate-studies/admission-international-candidates/",
+    "quote": "Session: April-July 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "University of Bucharest",
+  "name_uz": "Buxarest universiteti",
+  "city": "Bucharest",
+  "website": "https://unibuc.ro/?lang=en",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar: https://unibuc.ro/international/studenti-internationali/?lang=en",
+  "value": {
+   "value_text": "https://unibuc.ro/international/studenti-internationali/?lang=en",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Bucharest",
+    "quote": "The University of Bucharest has 19 faculties",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "University of Bucharest",
+  "name_uz": "Buxarest universiteti",
+  "city": "Bucharest",
+  "website": "https://unibuc.ro/?lang=en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 761–770-o'rinlar.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 761,
+   "number_max": 770,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Bucharest",
+    "quote": "QS World [ 8 ] 761–770 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "University of Bucharest",
+  "name_uz": "Buxarest universiteti",
+  "city": "Bucharest",
+  "website": "https://unibuc.ro/?lang=en",
+  "attribute": "fields_offered",
+  "value_uz": "tabiiy fanlar, IT/informatika, biznes/iqtisodiyot, huquq, ijtimoiy fanlar, gumanitar fanlar, pedagogika.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "it",
+    "business",
+    "law",
+    "social_sciences",
+    "humanities",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Bucharest",
+    "quote": "The Faculty of Business and Administration The Faculty of Biology The Faculty of Chemistry The Faculty of Law",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Bucharest",
+    "quote": "The Faculty of Mathematics and Computer Science The Faculty of Psychology and Education Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "University of Bucharest",
+  "name_uz": "Buxarest universiteti",
+  "city": "Bucharest",
+  "website": "https://unibuc.ro/?lang=en",
+  "attribute": "programs",
+  "value_uz": "19 fakultet: Matematika va informatika, Biznes va boshqaruv, Huquq, Siyosatshunoslik, Jurnalistika, Xorijiy tillar, Psixologiya va pedagogika, Biologiya, Kimyo, Fizika, Geografiya va b. Davlat stipendiatlari uchun rumin tili tayyorlov yili.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc/MSc Mathematics and Computer Science (RO/EN)",
+    "BSc Business and Administration (RO/EN)",
+    "Law (RO)",
+    "Political Science (RO/EN)",
+    "Journalism and Communication Studies (RO)",
+    "Foreign Languages and Literatures (RO/EN)",
+    "Romanian Language Preparatory Year"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Bucharest",
+    "quote": "The Faculty of Journalism and Communication Studies The Faculty of Foreign Languages and Literatures The Faculty of Letters The Faculty of Mathematics and Computer Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Babeș-Bolyai University",
+  "name_uz": "Babesh-Boyoi universiteti",
+  "city": "Cluj-Napoca",
+  "website": "https://www.ubbcluj.ro/en/",
+  "attribute": "official_website",
+  "value_uz": "https://www.ubbcluj.ro/en/",
+  "value": {
+   "value_text": "https://www.ubbcluj.ro/en/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Babe%C8%99-Bolyai_University",
+    "quote": "QS World [ 30 ] 761-770 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Babeș-Bolyai University",
+  "name_uz": "Babesh-Boyoi universiteti",
+  "city": "Cluj-Napoca",
+  "website": "https://www.ubbcluj.ro/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 761–770-o'rinlar.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 761,
+   "number_max": 770,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Babe%C8%99-Bolyai_University",
+    "quote": "QS World [ 30 ] 761-770 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Babeș-Bolyai University",
+  "name_uz": "Babesh-Boyoi universiteti",
+  "city": "Cluj-Napoca",
+  "website": "https://www.ubbcluj.ro/en/",
+  "attribute": "fields_offered",
+  "value_uz": "IT/informatika, tabiiy fanlar, biznes/iqtisodiyot, ijtimoiy fanlar, gumanitar fanlar, huquq, pedagogika, tibbiyot (rumin, venger, nemis va ingliz tillarida).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "it",
+    "natural_sciences",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Babe%C8%99-Bolyai_University",
+    "quote": "Faculty of Mathematics and Informatics 1 Mihail Kogălniceanu Street 3 Mathematics (ro, hu) Mathematical informatics (ro, hu, en) Informatics (ro, hu, de, en)",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Babe%C8%99-Bolyai_University",
+    "quote": "Faculty of Economics and Business Administration 58–60 Teodor Mihali Street 11 Management (ro, hu, en)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Babeș-Bolyai University",
+  "name_uz": "Babesh-Boyoi universiteti",
+  "city": "Cluj-Napoca",
+  "website": "https://www.ubbcluj.ro/en/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilidagi yo'nalishlar: Informatics, Mathematical Informatics, Management, Finance and Banking, Accounting and MIS, International Relations and European Studies, American Studies, sog'liqni saqlash siyosati.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Informatics (EN)",
+    "BSc Mathematical Informatics (EN)",
+    "BSc Management (EN)",
+    "BSc Finance and Banking (EN)",
+    "BSc Accounting and Management Information Systems (EN)",
+    "BA International Relations and European Studies (EN)",
+    "BA American Studies (EN)",
+    "Health policies and public health (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Babe%C8%99-Bolyai_University",
+    "quote": "Informatics (ro, hu, de, en)",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Babe%C8%99-Bolyai_University",
+    "quote": "Finance and banking (ro, hu, en) Accounting and management information systems (ro, fr, en)",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Babe%C8%99-Bolyai_University",
+    "quote": "International relations and European studies (ro, de, en)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Alexandru Ioan Cuza University",
+  "name_uz": "Aleksandru Ioan Kuza universiteti",
+  "city": "Iași",
+  "website": "https://www.uaic.ro/en/",
+  "attribute": "official_website",
+  "value_uz": "https://www.uaic.ro/en/",
+  "value": {
+   "value_text": "https://www.uaic.ro/en/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Alexandru_Ioan_Cuza_University",
+    "quote": "QS World [ 2 ] 1001-1200 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Alexandru Ioan Cuza University",
+  "name_uz": "Aleksandru Ioan Kuza universiteti",
+  "city": "Iași",
+  "website": "https://www.uaic.ro/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 1001–1200-o'rinlar.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 1001,
+   "number_max": 1200,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Alexandru_Ioan_Cuza_University",
+    "quote": "QS World [ 2 ] 1001-1200 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Gheorghe Asachi Technical University of Iași",
+  "name_uz": "Georgiy Asaki nomidagi Yassi texnika universiteti",
+  "city": "Iași",
+  "website": "https://www.tuiasi.ro/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://study.tuiasi.ro/",
+  "value": {
+   "value_text": "https://study.tuiasi.ro/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.tuiasi.ro/?p=321",
+    "quote": "The submission period for non-EU students spans from April 15, 2026 to July 15, 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Gheorghe Asachi Technical University of Iași",
+  "name_uz": "Georgiy Asaki nomidagi Yassi texnika universiteti",
+  "city": "Iași",
+  "website": "https://www.tuiasi.ro/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2024 reytingida 1201–1400-o'rinlar.",
+  "value": {
+   "value_text": "QS 2024",
+   "number_min": 1201,
+   "number_max": 1400,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Gheorghe_Asachi_Technical_University_of_Ia%C8%99i",
+    "quote": "QS World [ 2 ] 1201–1400 (2024)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Gheorghe Asachi Technical University of Iași",
+  "name_uz": "Georgiy Asaki nomidagi Yassi texnika universiteti",
+  "city": "Iași",
+  "website": "https://www.tuiasi.ro/",
+  "attribute": "fields_offered",
+  "value_uz": "muhandislik, IT/informatika, tabiiy fanlar, san'at/dizayn (avtomatika va kompyuter muhandisligi, qurilish, arxitektura).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.tuiasi.ro/?p=321",
+    "quote": "Faculty of Automatic Control and Computer Engineering (Master Programs) Candidates will pass an online interview. Faculty of Civil Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Gheorghe Asachi Technical University of Iași",
+  "name_uz": "Georgiy Asaki nomidagi Yassi texnika universiteti",
+  "city": "Iași",
+  "website": "https://www.tuiasi.ro/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilidagi dasturlar (B2 talab): Avtomatika va kompyuter muhandisligi (bakalavr/magistratura), Structural Engineering magistraturasi; qolganlari rumin tilida (tayyorlov yili bilan).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Automatic Control and Computer Engineering (EN, BSc/MSc)",
+    "MSc Structural Engineering (EN)",
+    "Civil Engineering (RO)",
+    "Electrical Engineering (RO)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.tuiasi.ro/?p=321",
+    "quote": "In order to apply for the master of Structural Engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://study.tuiasi.ro/?p=321",
+    "quote": "Faculty of Automatic Control and Computer Engineering (Master Programs)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Gheorghe Asachi Technical University of Iași",
+  "name_uz": "Georgiy Asaki nomidagi Yassi texnika universiteti",
+  "city": "Iași",
+  "website": "https://www.tuiasi.ro/",
+  "attribute": "admission_requirements",
+  "value_uz": "Hujjatlar: attestat (bakalavr uchun) yoki bakalavr diplomi (magistratura uchun) + tasdiqlangan tarjima; ingliz tilidagi dasturlar uchun TOEFL/IELTS/Cambridge kamida B2; ayrim magistraturalarda onlayn intervyu; 80 EUR ariza to'lovi.",
+  "value": {
+   "value_text": "Diplomas + B2 English certificate for EN programmes; €80 fee.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.tuiasi.ro/?p=321",
+    "quote": "Candidates need International language certificates (TOEFL, IELTS, Cambridge) with a minimum B2 level",
+    "language": "en"
+   },
+   {
+    "url": "https://study.tuiasi.ro/?p=321",
+    "quote": "The 80 Euros application fee is non-refundable.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Gheorghe Asachi Technical University of Iași",
+  "name_uz": "Georgiy Asaki nomidagi Yassi texnika universiteti",
+  "city": "Iași",
+  "website": "https://www.tuiasi.ro/",
+  "attribute": "application_deadlines",
+  "value_uz": "EI dan tashqari talabalar uchun ariza: 15-aprel – 15-iyul 2026 (har yili aprel–iyul).",
+  "value": {
+   "value_text": "15 Apr – 15 Jul 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.tuiasi.ro/?p=321",
+    "quote": "The submission period for non-EU students spans from April 15, 2026 to July 15, 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Politehnica University of Timișoara",
+  "name_uz": "Timishoara politexnika universiteti",
+  "city": "Timișoara",
+  "website": "https://www.upt.ro/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar: https://international.upt.ro/",
+  "value": {
+   "value_text": "https://international.upt.ro/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.upt.ro/?p=3996",
+    "quote": "The Visa you are looking for is called D/SD",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Politehnica University of Timișoara",
+  "name_uz": "Timishoara politexnika universiteti",
+  "city": "Timișoara",
+  "website": "https://www.upt.ro/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2024 reytingida 1401+ o'rin.",
+  "value": {
+   "value_text": "QS 2024",
+   "number_min": 1401,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Politehnica_University_of_Timi%C8%99oara",
+    "quote": "QS World [ 2 ] 1401+ (2024)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Politehnica University of Timișoara",
+  "name_uz": "Timishoara politexnika universiteti",
+  "city": "Timișoara",
+  "website": "https://www.upt.ro/",
+  "attribute": "fields_offered",
+  "value_uz": "muhandislik, IT/informatika, san'at/dizayn, ijtimoiy fanlar (arxitektura, avtomatika va kompyuterlar, elektronika, kimyo muhandisligi, kommunikatsiya fanlari).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "arts",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Politehnica_University_of_Timi%C8%99oara",
+    "quote": "Architecture and Urbanism arh .upt .ro",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Politehnica_University_of_Timi%C8%99oara",
+    "quote": "Automation and Computers ac .upt .ro",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Politehnica University of Timișoara",
+  "name_uz": "Timishoara politexnika universiteti",
+  "city": "Timișoara",
+  "website": "https://www.upt.ro/",
+  "attribute": "programs",
+  "value_uz": "Fakultetlar: Avtomatika va kompyuterlar; Elektronika, telekommunikatsiya va IT; Arxitektura va urbanistika; Qurilish; Elektrotexnika va energetika; Sanoat kimyosi va ekologiya muhandisligi; Kommunikatsiya fanlari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Automation and Computers (BSc/MSc)",
+    "Electronics, Telecommunications and IT (BSc/MSc)",
+    "Architecture and Urbanism",
+    "Civil Engineering (Constructions)",
+    "Electrical Engineering and Power Engineering",
+    "Industrial Chemistry and Environmental Engineering",
+    "Communication Sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Politehnica_University_of_Timi%C8%99oara",
+    "quote": "Electronics, Telecommunications and Information Technology etc .upt .ro",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Politehnica_University_of_Timi%C8%99oara",
+    "quote": "Constructions ct .upt .ro",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Politehnica University of Timișoara",
+  "name_uz": "Timishoara politexnika universiteti",
+  "city": "Timișoara",
+  "website": "https://www.upt.ro/",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari talabalar: yiliga taxminan 2 430 EUR (viza rad etilsa 5% ushlab qolinib qaytariladi).",
+  "value": {
+   "value_text": "~€2,430/year (non-EU).",
+   "number_min": 2430,
+   "number_max": 2430,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.upt.ro/?p=3996",
+    "quote": "For example, in the case of a tuition fee of 2430 Euro, you will receive back 2308 EUR",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Politehnica University of Timișoara",
+  "name_uz": "Timishoara politexnika universiteti",
+  "city": "Timișoara",
+  "website": "https://www.upt.ro/",
+  "attribute": "dorm_cost",
+  "value_uz": "UPT barcha xalqaro talabalarga arzon narxda yotoqxona kafolatlaydi.",
+  "value": {
+   "value_text": "Accommodation guaranteed for all international students at affordable price.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.upt.ro/?p=3996",
+    "quote": "UPT assures accommodation for all international students at an aff",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "National University of Political Studies and Public Administration",
+  "name_uz": "Milliy siyosiy tadqiqotlar va davlat boshqaruvi universiteti (SNSPA)",
+  "city": "Bucharest",
+  "website": "https://snspa.ro/en/",
+  "attribute": "official_website",
+  "value_uz": "EI dan tashqari talabalar: https://snspa.ro/en/non-eu-students/",
+  "value": {
+   "value_text": "https://snspa.ro/en/non-eu-students/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://snspa.ro/en/non-eu-students/",
+    "quote": "Study Fees for International Students Bachelor Programs: 1980 Euros/year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "National University of Political Studies and Public Administration",
+  "name_uz": "Milliy siyosiy tadqiqotlar va davlat boshqaruvi universiteti (SNSPA)",
+  "city": "Bucharest",
+  "website": "https://snspa.ro/en/",
+  "attribute": "fields_offered",
+  "value_uz": "ijtimoiy fanlar (siyosatshunoslik, xalqaro munosabatlar, davlat boshqaruvi, kommunikatsiya), menejment.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "social_sciences",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://snspa.ro/en/non-eu-students/",
+    "quote": "Faculty of Management – click here Faculty of Political Science – click here Department of International Relations and European Integration",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "National University of Political Studies and Public Administration",
+  "name_uz": "Milliy siyosiy tadqiqotlar va davlat boshqaruvi universiteti (SNSPA)",
+  "city": "Bucharest",
+  "website": "https://snspa.ro/en/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilidagi dasturlar: Communication and Emerging Media (bakalavr), Siyosatshunoslik, Xalqaro munosabatlar va Yevropa integratsiyasi, Menejment, Davlat boshqaruvi (bakalavr/magistratura).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BA Communication and Emerging Media (EN)",
+    "Political Science (EN)",
+    "International Relations and European Integration (EN)",
+    "Management (EN)",
+    "Public Administration (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://snspa.ro/en/non-eu-students/",
+    "quote": "Bachelor Program Communication and Emerging Media (CEM)",
+    "language": "en"
+   },
+   {
+    "url": "https://snspa.ro/en/non-eu-students/",
+    "quote": "Faculty of Management – click here Faculty of Political Science – click here Department of International Relations and European Integration",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "National University of Political Studies and Public Administration",
+  "name_uz": "Milliy siyosiy tadqiqotlar va davlat boshqaruvi universiteti (SNSPA)",
+  "city": "Bucharest",
+  "website": "https://snspa.ro/en/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar: bakalavr va magistratura — yiliga 1 980 EUR; doktorantura — 2 160 EUR.",
+  "value": {
+   "value_text": "Bachelor/Master €1,980/yr; PhD €2,160/yr.",
+   "number_min": 1980,
+   "number_max": 2160,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://snspa.ro/en/non-eu-students/",
+    "quote": "Study Fees for International Students Bachelor Programs: 1980 Euros/year Master Programs: 1980 Euros/year Doctoral Programs: 2160 Euros/year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "National University of Political Studies and Public Administration",
+  "name_uz": "Milliy siyosiy tadqiqotlar va davlat boshqaruvi universiteti (SNSPA)",
+  "city": "Bucharest",
+  "website": "https://snspa.ro/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "EI dan tashqari nomzodlar: hujjatlar + onlayn intervyu (bakalavr va magistratura).",
+  "value": {
+   "value_text": "File + online interview.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://snspa.ro/en/non-eu-students/",
+    "quote": "Online Interview Results for Non-EU Master’s Applicants",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,503 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "LV",
+  "name": "Latvian State Scholarships for Studies",
+  "name_uz": "Latviya davlat stipendiyasi (o'qish uchun)",
+  "provider": "State Education Development Agency (VIAA), Ministry of Education and Science of Latvia",
+  "website": "https://www.viaa.gov.lv/en/studies",
+  "attribute": "provider",
+  "value_uz": "Latviya Ta'lim va fan vazirligi; boshqaruvchi — Davlat ta'limni rivojlantirish agentligi (VIAA).",
+  "value": {
+   "value_text": "VIAA / Ministry of Education and Science of Latvia",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.viaa.gov.lv/en/latvian-state-scholarships",
+    "quote": "istry of Education and Science of Latvia has delegated the administration of the Latvian state scholarships to the State Education Development Agency",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "LV",
+  "name": "Latvian State Scholarships for Studies",
+  "name_uz": "Latviya davlat stipendiyasi (o'qish uchun)",
+  "provider": "State Education Development Agency (VIAA), Ministry of Education and Science of Latvia",
+  "website": "https://www.viaa.gov.lv/en/studies",
+  "attribute": "official_url",
+  "value_uz": "https://www.viaa.gov.lv/en/studies",
+  "value": {
+   "value_text": "https://www.viaa.gov.lv/en/studies",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.viaa.gov.lv/en/studies",
+    "quote": "Citizens from countries that have signed an agreement with Latvia or offer scholarships for Latvian citizens can apply for the Latvian state scholarships.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "LV",
+  "name": "Latvian State Scholarships for Studies",
+  "name_uz": "Latviya davlat stipendiyasi (o'qish uchun)",
+  "provider": "State Education Development Agency (VIAA), Ministry of Education and Science of Latvia",
+  "website": "https://www.viaa.gov.lv/en/studies",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha. O'zbekiston Latviya bilan ta'lim va fan sohasida hamkorlik shartnomasi imzolagan mamlakatlar ro'yxatida (2026/27). 2026/27 yilda O'zbekiston fuqarolariga 9 ta stipendiya berilgan.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.viaa.gov.lv/en/latvian-state-scholarships",
+    "quote": "Tajikistan The People`s Republic of China Turkey Turkmenistan Ukraine Uzbekistan Vietnam Intergovernmental agreement",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinlatvia.eu/article/news/results-of-the-latvian-state-scholarships-for-studies-20262027",
+    "quote": "Azerbaijan: 10 scholarships Uzbekistan: 9 scholarships",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sammu.uz/en/announcements/2573220",
+    "quote": "the Embassy of Latvia in Tashkent provides students and faculty of the Republic of Uzbekistan with the opportunity to study at Latvian higher educational institutions",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "LV",
+  "name": "Latvian State Scholarships for Studies",
+  "name_uz": "Latviya davlat stipendiyasi (o'qish uchun)",
+  "provider": "State Education Development Agency (VIAA), Ministry of Education and Science of Latvia",
+  "website": "https://www.viaa.gov.lv/en/studies",
+  "attribute": "amount",
+  "value_uz": "Oylik stipendiya: bakalavr — 500 EUR (10 oy), magistr — 600 EUR (10 oy), doktorant — 700 EUR (11 oy).",
+  "value": {
+   "value_text": null,
+   "number_min": 500,
+   "number_max": 700,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cu.edu.ge/en/international-relations/cu-ir-call/cu-ir-call-open/latvian-state-scholarships-2026-2027",
+    "quote": "For bachelors - 500 euros, duration - 10 months; For master's - 600 euros, duration - 10 months; For doctoral students - 700 euros, duration - 11 months.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "LV",
+  "name": "Latvian State Scholarships for Studies",
+  "name_uz": "Latviya davlat stipendiyasi (o'qish uchun)",
+  "provider": "State Education Development Agency (VIAA), Ministry of Education and Science of Latvia",
+  "website": "https://www.viaa.gov.lv/en/studies",
+  "attribute": "coverage",
+  "value_uz": "Qisman: oylik stipendiya o'qish to'lovi yoki yashash/ovqatga ishlatiladi; barcha xarajatlarni qoplamaydi (ingliz tilidagi dasturlar pullik).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.viaa.gov.lv/en/studies",
+    "quote": "The Latvian scholarship holder can use the scholarship for covering of the tuition fee or for accommodation and meals. Please take into account that the amount of the scholarship is not high enough to cover all expenses in Latvia.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "LV",
+  "name": "Latvian State Scholarships for Studies",
+  "name_uz": "Latviya davlat stipendiyasi (o'qish uchun)",
+  "provider": "State Education Development Agency (VIAA), Ministry of Education and Science of Latvia",
+  "website": "https://www.viaa.gov.lv/en/studies",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr, magistr (1 o'quv yili, 10 oygacha) va doktorantlar (11 oygacha); kamida 1 yil o'qigan bo'lish kerak. Bir bosqichda ko'pi bilan 2 marta.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.viaa.gov.lv/en/studies",
+    "quote": "Scholarships for bachelor`s and master`s studies are granted for one academic year – a time period up to 10 months (for PhD-students – up to 11 months).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "LV",
+  "name": "Latvian State Scholarships for Studies",
+  "name_uz": "Latviya davlat stipendiyasi (o'qish uchun)",
+  "provider": "State Education Development Agency (VIAA), Ministry of Education and Science of Latvia",
+  "website": "https://www.viaa.gov.lv/en/studies",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.viaa.gov.lv/en/studies",
+    "quote": "Citizens from countries that have signed an agreement with Latvia or offer scholarships for Latvian citizens can apply",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "LV",
+  "name": "Latvian State Scholarships for Studies",
+  "name_uz": "Latviya davlat stipendiyasi (o'qish uchun)",
+  "provider": "State Education Development Agency (VIAA), Ministry of Education and Science of Latvia",
+  "website": "https://www.viaa.gov.lv/en/studies",
+  "attribute": "deadline",
+  "value_uz": "2026/27 uchun: ariza 2026-yil 1-fevraldan 1-aprelgacha. Har yili fevral–aprelda (keyingi muddat taxminan 2027-yil 1-aprel).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-04-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.viaa.gov.lv/en/studies",
+    "quote": "Application procedure (open call 1 st February 2026, deadline 1 st April 2026)",
+    "language": "en"
+   },
+   {
+    "url": "https://cu.edu.ge/en/international-relations/cu-ir-call/cu-ir-call-open/latvian-state-scholarships-2026-2027",
+    "quote": "The deadline for submitting applications is April 1, 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "LV",
+  "name": "Latvian State Scholarships for Studies",
+  "name_uz": "Latviya davlat stipendiyasi (o'qish uchun)",
+  "provider": "State Education Development Agency (VIAA), Ministry of Education and Science of Latvia",
+  "website": "https://www.viaa.gov.lv/en/studies",
+  "attribute": "required_documents",
+  "value_uz": "Latviya oliygohidan yagona shablondagi tasdiq xati, tavsiyanoma, Europass CV, o'quv rejasi, chet tili sertifikati, pasport nusxasi; hujjatlar latish yoki ingliz tilida.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "HEI confirmation letter",
+    "recommendation",
+    "Europass CV",
+    "study plan",
+    "language certificate",
+    "passport copy"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.viaa.gov.lv/en/studies",
+    "quote": "Only confirmation letter prepared by the contact person of the HEI using a unified template letter will be considered as valid.",
+    "language": "en"
+   },
+   {
+    "url": "https://cu.edu.ge/en/international-relations/cu-ir-call/cu-ir-call-open/latvian-state-scholarships-2026-2027",
+    "quote": "Curriculum vitae form; Copy of a foreign language certificate; Copy of an ID card or passport;",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "LV",
+  "name": "Latvian State Scholarships for Studies",
+  "name_uz": "Latviya davlat stipendiyasi (o'qish uchun)",
+  "provider": "State Education Development Agency (VIAA), Ministry of Education and Science of Latvia",
+  "website": "https://www.viaa.gov.lv/en/studies",
+  "attribute": "selection_process",
+  "value_uz": "Onlayn ariza VIAA tizimida; sifat baholash mezonlari bo'yicha tanlov. 2026/27: 33 mamlakatdan 427 ariza, 104 g'olib.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinlatvia.eu/article/news/results-of-the-latvian-state-scholarships-for-studies-20262027",
+    "quote": "The State Education Development Agency received 427 applications from 33 different countries. A total of 104 applicants from 22 nationalities have been awarded study scholarships.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "LV",
+  "name": "Latvian State Scholarships for Summer Schools",
+  "name_uz": "Latviya davlat stipendiyasi (yozgi maktablar uchun)",
+  "provider": "State Education Development Agency (VIAA)",
+  "website": "https://www.viaa.gov.lv/en/summer-schools",
+  "attribute": "provider",
+  "value_uz": "VIAA (Latviya Davlat ta'limni rivojlantirish agentligi).",
+  "value": {
+   "value_text": "VIAA",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.viaa.gov.lv/en/summer-schools",
+    "quote": "The amount of the Latvian scholarship granted by the VIAA for summer school is 1000 EUR per person",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "LV",
+  "name": "Latvian State Scholarships for Summer Schools",
+  "name_uz": "Latviya davlat stipendiyasi (yozgi maktablar uchun)",
+  "provider": "State Education Development Agency (VIAA)",
+  "website": "https://www.viaa.gov.lv/en/summer-schools",
+  "attribute": "amount",
+  "value_uz": "Har bir ishtirokchi uchun 1 000 EUR (yozgi maktab tashkilotchisiga to'lanadi); yo'l xarajati ishtirokchi zimmasida.",
+  "value": {
+   "value_text": null,
+   "number_min": 1000,
+   "number_max": 1000,
+   "unit": "EUR/total",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.viaa.gov.lv/en/summer-schools",
+    "quote": "The amount of the Latvian scholarship granted by the VIAA for summer school is 1000 EUR per person for the duration of the summer school.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "LV",
+  "name": "Latvian State Scholarships for Summer Schools",
+  "name_uz": "Latviya davlat stipendiyasi (yozgi maktablar uchun)",
+  "provider": "State Education Development Agency (VIAA)",
+  "website": "https://www.viaa.gov.lv/en/summer-schools",
+  "attribute": "coverage",
+  "value_uz": "Qisman: yozgi maktab to'lovi qoplanadi, yo'l xarajati qoplanmaydi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.viaa.gov.lv/en/summer-schools",
+    "quote": "The scholarships will be transferred by the VIAA to the summer school organizers, no money will be handed out to the Latvian scholarship winners.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "LV",
+  "name": "Latvian State Scholarships for Summer Schools",
+  "name_uz": "Latviya davlat stipendiyasi (yozgi maktablar uchun)",
+  "provider": "State Education Development Agency (VIAA)",
+  "website": "https://www.viaa.gov.lv/en/summer-schools",
+  "attribute": "eligible_levels",
+  "value_uz": "Qisqa muddatli yozgi maktablar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "short"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.viaa.gov.lv/en/summer-schools",
+    "quote": "The amount of the Latvian scholarship granted by the VIAA for summer school",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "LV",
+  "name": "Latvian State Scholarships for Summer Schools",
+  "name_uz": "Latviya davlat stipendiyasi (yozgi maktablar uchun)",
+  "provider": "State Education Development Agency (VIAA)",
+  "website": "https://www.viaa.gov.lv/en/summer-schools",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha. Davlat stipendiyasi ro'yxatidagi mamlakatlar (shu jumladan O'zbekiston) fuqarolari uchun; Latviyaning Toshkentdagi elchixonasi e'lon qiladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.sammu.uz/en/announcements/2573220",
+    "quote": "Applications for participation in summer school programs are accepted within the framework of the Latvian State Scholarship program of the Government of Latvia.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.viaa.gov.lv/en/latvian-state-scholarships",
+    "quote": "Turkmenistan Ukraine Uzbekistan Vietnam Intergovernmental agreement",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "LV",
+  "name": "Latvian State Scholarships for Summer Schools",
+  "name_uz": "Latviya davlat stipendiyasi (yozgi maktablar uchun)",
+  "provider": "State Education Development Agency (VIAA)",
+  "website": "https://www.viaa.gov.lv/en/summer-schools",
+  "attribute": "deadline",
+  "value_uz": "2026: ariza 1-fevraldan 1-aprelgacha. Har yili shu davrda.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-04-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.viaa.gov.lv/en/summer-schools",
+    "quote": "The call for applications is open on 1 February 2026 , the deadline is 1 April 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "LV",
+  "name": "Latvian State Scholarships for Summer Schools",
+  "name_uz": "Latviya davlat stipendiyasi (yozgi maktablar uchun)",
+  "provider": "State Education Development Agency (VIAA)",
+  "website": "https://www.viaa.gov.lv/en/summer-schools",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar (yozgi maktablar ro'yxati bo'yicha).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.viaa.gov.lv/en/summer-schools",
+    "quote": "To the list of Summer Schools 2026",
+    "language": "en"
+   }
+  ]
+ }
+]

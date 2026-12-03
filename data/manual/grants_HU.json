@@ -1,0 +1,351 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "HU",
+  "name": "Stipendium Hungaricum Scholarship",
+  "name_uz": "Stipendium Hungaricum stipendiyasi",
+  "website": "https://stipendiumhungaricum.hu/",
+  "provider": "Government of Hungary (Ministry of Foreign Affairs and Trade), managed by Tempus Public Foundation",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Vengriya Hukumati; Tashqi ishlar vazirligi nazoratida, Tempus jamoat fondi boshqaradi. O'zbekistonda nomzodlarni Oliy ta'lim, fan va innovatsiyalar vazirligi tavsiya etadi.",
+  "value": {
+   "value_text": "Hungarian Government (MFA), managed by Tempus Public Foundation",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://stipendiumhungaricum.hu/about/",
+    "quote": "The programme, founded by the Hungarian Government in 2013, is supervised by the Ministry of Foreign Affairs, and managed by the Tempus Public Foundation.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HU",
+  "name": "Stipendium Hungaricum Scholarship",
+  "name_uz": "Stipendium Hungaricum stipendiyasi",
+  "website": "https://stipendiumhungaricum.hu/",
+  "provider": "Government of Hungary (Ministry of Foreign Affairs and Trade), managed by Tempus Public Foundation",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sayt: https://stipendiumhungaricum.hu/apply/ (ariza: apply.stipendiumhungaricum.hu)",
+  "value": {
+   "value_text": "https://stipendiumhungaricum.hu/apply/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://stipendiumhungaricum.hu/apply/",
+    "quote": "All applications shall be submitted through the online application system of Tempus Public Foundation.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HU",
+  "name": "Stipendium Hungaricum Scholarship",
+  "name_uz": "Stipendium Hungaricum stipendiyasi",
+  "website": "https://stipendiumhungaricum.hu/",
+  "provider": "Government of Hungary (Ministry of Foreign Affairs and Trade), managed by Tempus Public Foundation",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq (qisman yashash xarajati bilan): o'qish to'lovidan to'liq ozod qilish, oylik stipendiya, bepul yotoqxona yoki oyiga 40 000 HUF turar joy uchun yordam, tibbiy sug'urta. Stipendiya yashash xarajatlarining faqat bir qismini qoplaydi.",
+  "value": {
+   "value_text": "Tuition-free + monthly stipend + free dorm or HUF 40,000/month housing contribution + medical insurance",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://stipendiumhungaricum.hu/about/",
+    "quote": "Tuition-free education – exemption from the payment of tuition fee Monthly stipend",
+    "language": "en"
+   },
+   {
+    "url": "https://gov.uz/oz/edu/news/view/207779",
+    "quote": "Vengriya Hukumatining “Stipendium Hungaricum” stipendiya dasturi doirasida ta’lim olish huquqini qo‘lga kiritgan yoshlar",
+    "language": "en"
+   },
+   {
+    "url": "https://stipendiumhungaricum.hu/",
+    "quote": "as all your tuition fees will be covered, and your accommodation costs will be supported as well.",
+    "language": "en"
+   },
+   {
+    "url": "https://uza.uz/en/posts/meeting-conducted-with-recipients-of-the-stipendium-hungaricum-scholarship_897256",
+    "quote": "It covers tuition fees, a monthly stipend, housing (either dormitory accommodation or a housing allowance), and medical insurance.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HU",
+  "name": "Stipendium Hungaricum Scholarship",
+  "name_uz": "Stipendium Hungaricum stipendiyasi",
+  "website": "https://stipendiumhungaricum.hu/",
+  "provider": "Government of Hungary (Ministry of Foreign Affairs and Trade), managed by Tempus Public Foundation",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Bakalavr/magistratura: oyiga 43 700 HUF (~110 EUR) 12 oy davomida + yotoqxona yoki oyiga 40 000 HUF (~100 EUR). Doktorantura: oyiga 140 000 HUF (~355 EUR) birinchi 4 semestr, 180 000 HUF (~460 EUR) keyingi 4 semestr.",
+  "value": {
+   "value_text": "BA/MA: HUF 43,700/month (~EUR 110); PhD: HUF 140,000-180,000/month; + housing HUF 40,000/month or free dorm",
+   "number_min": 43700,
+   "number_max": 180000,
+   "unit": "HUF/month",
+   "currency": "HUF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://stipendiumhungaricum.hu/about/",
+    "quote": "monthly amount of HUF 43,700 (cca EUR 110) contribution to the living expenses in Hungary, for 12 months a year",
+    "language": "en"
+   },
+   {
+    "url": "https://stipendiumhungaricum.hu/about/",
+    "quote": "the monthly amount of scholarship is HUF 140,000 (cca EUR 355 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 460) for the second phase",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HU",
+  "name": "Stipendium Hungaricum Scholarship",
+  "name_uz": "Stipendium Hungaricum stipendiyasi",
+  "website": "https://stipendiumhungaricum.hu/",
+  "provider": "Government of Hungary (Ministry of Foreign Affairs and Trade), managed by Tempus Public Foundation",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr, magistratura, uzluksiz magistratura (one-tier), doktorantura, shuningdek qisqa muddatli (non-degree) va vengr tili tayyorlov kursi.",
+  "value": {
+   "value_text": "Bachelor, master, one-tier master, doctoral, non-degree",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd",
+    "short"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://stipendiumhungaricum.hu/about/",
+    "quote": "Applicants are offered around 900 full degree programmes, covering all higher education fields at all degree levels, including part-time and doctoral programmes.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HU",
+  "name": "Stipendium Hungaricum Scholarship",
+  "name_uz": "Stipendium Hungaricum stipendiyasi",
+  "website": "https://stipendiumhungaricum.hu/",
+  "provider": "Government of Hungary (Ministry of Foreign Affairs and Trade), managed by Tempus Public Foundation",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha sohalar (taxminan 900 dastur); O'zbekiston uchun ruxsat etilgan yo'nalishlar ikki tomonlama kelishuvda belgilanadi.",
+  "value": {
+   "value_text": "All fields (subject to bilateral agreement)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://stipendiumhungaricum.hu/about/",
+    "quote": "covering all higher education fields at all degree levels",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HU",
+  "name": "Stipendium Hungaricum Scholarship",
+  "name_uz": "Stipendium Hungaricum stipendiyasi",
+  "website": "https://stipendiumhungaricum.hu/",
+  "provider": "Government of Hungary (Ministry of Foreign Affairs and Trade), managed by Tempus Public Foundation",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — O'zbekiston hamkor (Sending Partner) davlat. 2026/2027-o'quv yilida 110 nafar o'zbekistonlik grant oldi; kvota yiliga 200 taga oshirilishi rejalashtirilgan. Nomzodlarni O'zbekiston Oliy ta'lim, fan va innovatsiyalar vazirligi tavsiya etadi.",
+  "value": {
+   "value_text": "Yes, Uzbekistan is a Sending Partner; 110 Uzbek awardees in 2026/27, quota planned at 200",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://stipendiumhungaricum.hu/wp-content/uploads/2025/10/BA_MA_OTM_Call_for_Applications_2026_27.pdf",
+    "quote": "Republic of Uganda, Republic of Uzbekistan, Republic of Yemen, Russian Federation, Saint Lucia,",
+    "language": "en"
+   },
+   {
+    "url": "https://gov.uz/en/edu/news/view/207779",
+    "quote": "110 Uzbek students have been awarded the opportunity to study at leading Hungarian universities",
+    "language": "en"
+   },
+   {
+    "url": "https://gov.uz/oz/edu/news/view/207779",
+    "quote": "110 nafar o‘zbekistonlik yosh Vengriyaning nufuzli oliy ta’lim muassasalarida tahsil olish imkoniyatini qo‘lga kiritdi",
+    "language": "uz"
+   },
+   {
+    "url": "https://uza.uz/en/posts/meeting-conducted-with-recipients-of-the-stipendium-hungaricum-scholarship_897256",
+    "quote": "In the 2026/2027 academic year, 110 Uzbekistan citizens had the opportunity to study at Hungarian universities, with plans to raise the annual scholarship quota to 200 slots.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.samdu.uz/en/announcements/62814",
+    "quote": "Coordinator (“Sending Partner”) from the Uzbek side is the Ministry of Higher Education, Science and Innovation of the Republic of Uzbekistan.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HU",
+  "name": "Stipendium Hungaricum Scholarship",
+  "name_uz": "Stipendium Hungaricum stipendiyasi",
+  "website": "https://stipendiumhungaricum.hu/",
+  "provider": "Government of Hungary (Ministry of Foreign Affairs and Trade), managed by Tempus Public Foundation",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Oxirgi muddat (2026/27 uchun): 2026-yil 15-yanvar, 14:00 (CET). Har yili noyabr–yanvar oralig'ida qabul qilinadi; 2027/28 uchun ariza tez orada ochiladi (odatda 15-yanvar atrofida yopiladi). O'zbekiston vazirligi o'z ichki muddatlarini belgilashi mumkin.",
+  "value": {
+   "value_text": "15 Jan 2026 14:00 CET (2026/27); yearly mid-January; 2027/28 call opening soon",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://stipendiumhungaricum.hu/wp-content/uploads/2025/10/BA_MA_OTM_Call_for_Applications_2026_27.pdf",
+    "quote": "The deadline for submitting the complete application: 15 January 2026, 2 p.m. (Central European Time)",
+    "language": "en"
+   },
+   {
+    "url": "https://stipendiumhungaricum.hu/apply/",
+    "quote": "2026-01-15 Submitting application: to TPF and to Sendiong partner",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HU",
+  "name": "Stipendium Hungaricum Scholarship",
+  "name_uz": "Stipendium Hungaricum stipendiyasi",
+  "website": "https://stipendiumhungaricum.hu/",
+  "provider": "Government of Hungary (Ministry of Foreign Affairs and Trade), managed by Tempus Public Foundation",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "Onlayn ariza (ingliz tilida, foto bilan); motivatsion xat (kamida 1 bet); til sertifikati (universitet talab qilgan darajada); diplom/attestat va baholar; pasport nusxasi; tibbiy ma'lumotnoma (Vengriyaga kelganda). Hammasi 15-yanvar 14:00 gacha yuklanadi.",
+  "value": {
+   "value_text": "Online form, motivation letter, language proficiency proof, diplomas/transcripts, passport, medical certificate",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "online application form",
+    "motivation letter",
+    "proof of language proficiency",
+    "diplomas and transcripts",
+    "passport copy",
+    "medical certificate"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://stipendiumhungaricum.hu/wp-content/uploads/2025/10/BA_MA_OTM_Call_for_Applications_2026_27.pdf",
+    "quote": "Motivation Letter - minimum 1 page, typed in Times New Roman 12-point letters",
+    "language": "en"
+   },
+   {
+    "url": "https://stipendiumhungaricum.hu/wp-content/uploads/2025/10/BA_MA_OTM_Call_for_Applications_2026_27.pdf",
+    "quote": "All of the following documents are compulsory and must be submitted to the online application system by all applicants by 15 January 2026, 2 p.m.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HU",
+  "name": "Stipendium Hungaricum Scholarship",
+  "name_uz": "Stipendium Hungaricum stipendiyasi",
+  "website": "https://stipendiumhungaricum.hu/",
+  "provider": "Government of Hungary (Ministry of Foreign Affairs and Trade), managed by Tempus Public Foundation",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "1) Texnik tekshiruv va O'zbekiston vazirligi tomonidan nominatsiya (fevral oxirigacha); 2) Universitet qabul imtihoni/suhbati (mart–may); 3) Natijalar iyun oxiri–iyul o'rtasida.",
+  "value": {
+   "value_text": "Technical check + nomination by sending partner; institutional admission (Mar-May); results end June",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://stipendiumhungaricum.hu/apply/",
+    "quote": "2026-02-28 First selection point: technical check and nomination process",
+    "language": "en"
+   },
+   {
+    "url": "https://stipendiumhungaricum.hu/wp-content/uploads/2025/10/BA_MA_OTM_Call_for_Applications_2026_27.pdf",
+    "quote": "Applications will be considered eligible only if the responsible authorities of the Sending Partner nominate the applicant.",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,769 @@
+[
+ {
+  "entity": "country",
+  "iso2": "PL",
+  "attribute": "student_work_hours",
+  "value_uz": "Polshada kunduzgi (stacjonarne) ta'limdagi xorijiy talabalar o'qish vizasi yoki o'qish uchun vaqtinchalik yashash ruxsatnomasi bilan alohida ish ruxsatnomasisiz ishlashi mumkin; haftalik soat cheklovi qonunda belgilanmagan (o'qish asosiy maqsad bo'lib qolishi shart). Sirtqi (niestacjonarne) talabalarga bu imtiyoz berilmaydi.",
+  "value": {
+   "value_text": "Full-time students on a study visa or temporary residence permit for studies may work without a work permit; no statutory weekly hour cap (studies must remain main purpose). Part-time (extramural) students are not exempt.",
+   "number_min": null,
+   "number_max": null,
+   "unit": "hours/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.gov.pl/node/78",
+    "quote": "If you are a non-EU/EEA citizen studying full-time in Poland and your stay is based on a Polish national visa issued for the purpose of studies or a temporary residence permit for studies, you may also work without obtaining a separate work permit.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.pl/web/udsc-en/work-student",
+    "quote": "If your stay is based on the Polish visa given for your studies (art. 60(1)(9) of the Law on Foreign Nationals) or on a permit for temporary residence (art. 144(1) of the Law on Foreign Nationals), you may work without a work permit",
+    "language": "en"
+   },
+   {
+    "url": "https://zielonalinia.gov.pl/cudzoziemcy-studenci-a-zezwolenie-na-prace/",
+    "quote": "Cudzoziemcy – studenci studiów stacjonarnych w Polsce mogą pracować bez zezwolenia na pracę lub oświadczenia o powierzeniu pracy.",
+    "language": "pl"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "PL",
+  "attribute": "part_time_wage",
+  "value_uz": "2026-yil 1-yanvardan Polshada minimal soatlik stavka 31,40 PLN brutto (taxminan 25,36 PLN netto); oylik minimal ish haqi 4806 PLN brutto.",
+  "value": {
+   "value_text": "Minimum hourly rate from 1 Jan 2026: PLN 31.40 gross (approx. PLN 25.36 net); minimum monthly wage PLN 4,806 gross.",
+   "number_min": 31.4,
+   "number_max": 31.4,
+   "unit": "per hour (gross)",
+   "currency": "PLN",
+   "date": "2026-01-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://zielonalinia.gov.pl/wynagrodzenie-minimalne-w-2026-1/",
+    "quote": "Od dnia 1 stycznia 2026 r. ustala się minimalną stawkę godzinową w wysokości 31,40 zł.",
+    "language": "pl"
+   },
+   {
+    "url": "https://krakow.kbw.gov.pl/uploaded_files/1785992524_minimalne-wynagrodzenie-2026.pdf",
+    "quote": "§ 2. Od dnia 1 stycznia 2026 r. ustala się minimalną stawkę godzinową w wysokości 31,40 zł.",
+    "language": "pl"
+   },
+   {
+    "url": "https://www.money.pl/gospodarka/placa-minimalna-i-stawka-godzinowa-w-polsce-oto-kwoty-na-rok-2026-7238666721393152a.html",
+    "quote": "Zmiana ta wprowadza również wyższą minimalną stawkę godzinową, która wynosi teraz 31,40 zł brutto.",
+    "language": "pl"
+   },
+   {
+    "url": "https://bezprawnik.pl/rzad-potwierdzil-nowa-stawke-godzinowa-i-place-minimalna-na-2026-rok/",
+    "quote": "Równolegle wzrosła również minimalna stawka godzinowa, która w 2026 roku wyniesie 31,40 zł brutto.",
+    "language": "pl"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "PL",
+  "attribute": "post_study_work_visa",
+  "value_uz": "Polsha universitetini tamomlagan bitiruvchi ish qidirish yoki biznes boshlash uchun bir martalik 9 oylik vaqtinchalik yashash ruxsatnomasini olishi mumkin (art. 186(1)(6)); ariza o'qish tugagach darhol, Polshada qonuniy turgan paytda topshiriladi. Kunduzgi ta'lim bitiruvchilari ish ruxsatnomasisiz ishlay oladi.",
+  "value": {
+   "value_text": "Temporary residence permit for graduates seeking a job (art. 186(1)(6) Act on Foreigners): granted once, for 9 months, applied for directly after graduation; requires health insurance, address and sufficient funds. Full-time graduates exempt from work permit.",
+   "number_min": 9,
+   "number_max": 9,
+   "unit": "months",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gov.pl/web/udsc-en/permit-for-temporary-residence--graduate",
+    "quote": "A permit for temporary residence for this purpose is granted only once, for 9 months.",
+    "language": "en"
+   },
+   {
+    "url": "https://zielonalinia.gov.pl/zezwolenie-na-pobyt-czasowy-dla-absolwenta-polskiej-uczelni-poszukujacego-pracy/",
+    "quote": "Zezwolenie na pobyt czasowy udzielane jest jednorazowo, bezpośrednio po zakończeniu studiów na okres 9 miesięcy.",
+    "language": "pl"
+   },
+   {
+    "url": "https://en.migrant.wsc.mazowieckie.pl/pl/procedure/university-graduates-looking-for-a-job",
+    "quote": "A temporary residence permit is granted once, immediately after graduation, for a period of 9 months.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "PL",
+  "attribute": "residence_path",
+  "value_uz": "Doimiy yashash: Yevropa Ittifoqi uzoq muddatli rezidenti ruxsatnomasi (muddatsiz) — Polshada kamida 5 yil uzluksiz qonuniy yashash talab qilinadi; o'qish vizasi/ruxsatnomasi bilan o'tgan davrning faqat yarmi hisoblanadi. Shuningdek, polyak tili B1 sertifikati, barqaror daromad (2025-yildan yolg'iz shaxs uchun oyiga 1010 PLN dan yuqori) va tibbiy sug'urta kerak. Yo'l: o'qish -> bitiruvchi 9 oylik ruxsatnoma -> ish uchun vaqtinchalik ruxsatnoma -> 5 yildan so'ng LTR.",
+  "value": {
+   "value_text": "EU long-term resident permit (indefinite): 5 years of continuous legal residence; only half of time on a study visa/study residence permit counts; Polish B1 certificate, stable income (> PLN 1,010/month for a single person from 2025) and health insurance required.",
+   "number_min": 5,
+   "number_max": 5,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gov.pl/web/udsc-en/permit-for-residence-of-a-long-term-eu-resident",
+    "quote": "You need to have resided in Poland at least 5 years uninterruptedly to get the permit for residence of a long-term EU resident.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.pl/web/udsc-en/permit-for-residence-of-a-long-term-eu-resident",
+    "quote": "One half of the residence under a visa for studies or under a permit for temporary residence for studies or for vocational training",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-for-residence-of-a-long-term-eu-resident/",
+    "quote": "half the period of stay in Poland on the basis of a visa issued for the purpose of studies, education in a toctoral school or vocational training",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-for-residence-of-a-long-term-eu-resident/",
+    "quote": "the foreigner has a certified knowledge of Polish at least at level B1",
+    "language": "en"
+   },
+   {
+    "url": "https://www.careersinpoland.com/article/arrival-and-stay/uninterrupted-stay-in-poland",
+    "quote": "Staying on the grounds of visa for bachelors, masters or PhD students; Staying on the grounds of visa for pursuing vocational education; Temporary residence permit for the purpose of pursuing higher education",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "PL",
+  "attribute": "rent_monthly",
+  "value_uz": "Yotoqxona: oyiga taxminan 480–1100 PLN (Varshava), 500–700 PLN (Gdansk), 500–600 PLN (Krakov); xususiy kvartirada xona: 900–2500 PLN (2025/2026).",
+  "value": {
+   "value_text": "Student dormitory approx. PLN 480–1,100/month (Warsaw), PLN 500–700 (Gdańsk), PLN 500–600 (Kraków); room in a private/shared flat PLN 900–2,500/month.",
+   "number_min": 480,
+   "number_max": 2500,
+   "unit": "per month",
+   "currency": "PLN",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://welcome.uw.edu.pl/?p=48",
+    "quote": "Rent in a shared flat: from PLN 1600 Rent in a student residence hall: PLN 480 – 1100",
+    "language": "en"
+   },
+   {
+    "url": "https://pg.edu.pl/en/international/welcome-office-0/living-poland/cost-living",
+    "quote": "Monthly rent for a room in a dormitory is about PLN 500-700, in a private flat it varies from 1500 to 2500 PLN.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ignatianum.edu.pl/cost-of-living-in-krakow",
+    "quote": "accommodation at the university dormitory: 500-600 PLN renting a room: 900 PLN up to 2000 PLN",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kozminski.edu.pl/en/student-living-costs",
+    "quote": "Rented room in a shared flat ~ from 1400–2200 PLN/month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "PL",
+  "attribute": "food_monthly",
+  "value_uz": "Oziq-ovqat: oyiga taxminan 600–900 PLN (Krakov), Varshavada 700 PLN dan; katta shaharlarda 1000–2000 PLN gacha.",
+  "value": {
+   "value_text": "Food approx. PLN 600–900/month (Kraków), from PLN 700 (Warsaw); up to PLN 1,000–2,000 in big cities.",
+   "number_min": 600,
+   "number_max": 2000,
+   "unit": "per month",
+   "currency": "PLN",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ignatianum.edu.pl/cost-of-living-in-krakow",
+    "quote": "food expenses: 600 - 900 PLN",
+    "language": "en"
+   },
+   {
+    "url": "https://welcome.uw.edu.pl/?p=48",
+    "quote": "Food: from PLN 700 monthly",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni.lodz.pl/en/international-researchers/cost-of-living",
+    "quote": "Food : 1,000–1,500 PLN / 220–330 EUR",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kozminski.edu.pl/en/student-living-costs",
+    "quote": "Estimated monthly food budget for a student: 1200–2000 PLN/month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "PL",
+  "attribute": "transport_monthly",
+  "value_uz": "Oylik jamoat transporti abonementi talabalar uchun (chegirma bilan): Varshavada 55 PLN (to'liq narx 110 PLN), Gdanskda 58,50 PLN (to'liq 117 PLN), Krakovda taxminan 60 PLN.",
+  "value": {
+   "value_text": "Monthly public transport pass, student reduced fare: Warsaw PLN 55 (full PLN 110), Gdańsk PLN 58.50 (full PLN 117), Kraków approx. PLN 60.",
+   "number_min": 55,
+   "number_max": 60,
+   "unit": "per month (student)",
+   "currency": "PLN",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://welcome.uw.edu.pl/?p=48",
+    "quote": "monthly pass for all means of transport in Warsaw: full fare – 110 PLN, reduced (for students) – 55 PLN",
+    "language": "en"
+   },
+   {
+    "url": "https://pg.edu.pl/en/international/welcome-office-0/living-poland/cost-living",
+    "quote": "monthly ticket: PLN 117 (regular), 58,50 (dicount)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ignatianum.edu.pl/cost-of-living-in-krakow",
+    "quote": "public transport: about 60 PLN",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "PL",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Viza/yashash ruxsatnomasi uchun moliyaviy kafolat: oyiga 1010 PLN (yolg'iz yashovchi talaba) + ijara va kommunal to'lovlar, birinchi kurs uchun 15 oyga; qaytish yo'li uchun Yevropa Ittifoqidan tashqaridagi davlatdan kelganlar 2500 PLN. Amaldagi umumiy xarajat: oyiga taxminan 2000–3500 PLN.",
+  "value": {
+   "value_text": "Proof of funds: PLN 1,010/month (single-person household) + rent and utilities, for 15 months for first-year students, plus PLN 2,500 for return travel from a non-EU, non-neighbouring country. Realistic total living cost approx. PLN 2,000–3,500/month.",
+   "number_min": 1010,
+   "number_max": 3500,
+   "unit": "per month",
+   "currency": "PLN",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://wggg.pwr.edu.pl/d/uGBUKOTtQKxVvA010ShNuClBQSX55QU8OS39DVAhVVm8QRQxpXhsJFXkSGQcBBxNZBUpKeXpdXx8/how_to_calculate_the_amount_of_sufficient_funds.pdf",
+    "quote": "[number of months] x 1,010 PLN if the student is a single-person household",
+    "language": "en"
+   },
+   {
+    "url": "https://welcome.uw.edu.pl/?p=12425",
+    "quote": "if you are a first-year student you should have a minimum amount of PLN 1 010 (for persons living alone) or PLN 823 (for persons living in a family) + rental and utility fees for each month of stay for the period of 15 months of stay",
+    "language": "en"
+   },
+   {
+    "url": "https://student.sum.edu.pl/wp-content/uploads/2025/12/Documents-proving-sufficient-financial-means.pdf",
+    "quote": "the income criterion for a person running a household alone is PLN 1010, and for a person in a family - PLN 823 of the net amount",
+    "language": "en"
+   },
+   {
+    "url": "https://pg.edu.pl/en/international/welcome-office-0/living-poland/cost-living",
+    "quote": "The monthly cost of living of a student in Poland (accommodation, food, other expenses) is PLN 2000-3500.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "PL",
+  "attribute": "tuition_range",
+  "value_uz": "Xorijiy (YI dan tashqari) talabalar uchun yillik kontrakt universitet va dasturga qarab farqlanadi: xususiy universitetlarda bakalavr semestriga 899 EUR dan (yiliga ~1800 EUR), davlat universitetlarida ingliz tilidagi bakalavr semestriga 1500 EUR (Wrocław Politexnika, yiliga 3000 EUR), magistratura semestriga 2000 EUR (yiliga 4000 EUR), SGH Varshavada semestriga 2500 EUR (yiliga 5000 EUR). Doktorantura bepul. 2025/2026–2026/2027.",
+  "value": {
+   "value_text": "No national fee; set by each university. Approx. EUR 1,800–5,000/year: private (WSB) from EUR 899/semester (bachelor), EUR 1,049/semester (master); PWr English bachelor EUR 1,500/semester, master EUR 2,000/semester; SGH English bachelor EUR 2,500/semester; Univ. of Wrocław non-EU EUR 3,750 first year. Doctoral schools tuition-free.",
+   "number_min": 1800,
+   "number_max": 5000,
+   "unit": "per year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sgh.waw.pl/en/table-fees-undergraduate-studies",
+    "quote": "full-time studies in English EUR 2,500 (one-time fee per semester)",
+    "language": "en"
+   },
+   {
+    "url": "https://rekrutacja.pwr.edu.pl/en/for-foreigners/fee-paying-basis-of-studies-and-scholarship-holders/after-admission/payments/",
+    "quote": "Full-time studies with English as medium of instruction 2 000 9 400 20 85",
+    "language": "en"
+   },
+   {
+    "url": "https://wsb.edu.pl/en/fields-of-study/bachelor-s-degree-in-national-security.html",
+    "quote": "Bachelor's degree - TUITION FEE FROM 899 EUR per semester* Master's degree - TUITION FEE FROM 1049 EUR per semester*",
+    "language": "en"
+   },
+   {
+    "url": "https://idiks.uwr.edu.pl/en/oplaty/",
+    "quote": "Non-EU Students: 1st year: EUR 3750 2nd year: EUR 3600",
+    "language": "en"
+   },
+   {
+    "url": "https://study.gov.pl/tuition-fees",
+    "quote": "Education in doctoral schools in Poland is tuition-free, including for international doctoral candidates.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "PL",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'zbekiston fuqarolari Toshkentdagi Polsha elchixonasida D turidagi milliy o'qish vizasini oladi: ariza e-konsulat tizimida ro'yxatdan o'tkaziladi; konsullik yig'imi 200 EUR (naqd, qaytarilmaydi). Hujjatlar: pasport, 2 ta foto, kamida 30 000 EUR lik tibbiy sug'urta, universitetning qabul haqidagi ma'lumotnomasi (polyak tilida), kontrakt to'langanligi haqida bank hujjati, o'rta maktab/diplom nusxasi (apostil bilan; 1-kurs bakalavr uchun NAWA 'pisemna informacja' yoki kurator qarori), o'qish tilini B2 darajasida bilish sertifikati, bank ma'lumotnomasi (moliyaviy kafolat), chipta bron qilinganligi. Viza 30 kungacha ko'rib chiqiladi; ko'pi bilan 1 yilga beriladi.",
+  "value": {
+   "value_text": "National D visa (studies) at the Polish Embassy in Tashkent via e-konsulat; fee EUR 200 (cash, non-refundable). Documents: application, 2 photos, passport, medical insurance ≥ EUR 30,000, university admission certificate (in Polish), proof of tuition payment, school certificate/diploma (apostilled; NAWA written information or kurator decision for first-year bachelor), B2 certificate in language of instruction, bank proof of funds, ticket reservation. Decision within 30 days; visa valid up to 1 year.",
+   "number_min": 200,
+   "number_max": 200,
+   "unit": "visa fee",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gov.pl/web/uzbekistan/studia-wyzsze",
+    "quote": "Opłata konsularna za złożenie aplikacji wizowej wynosi 200 euro i nie podlega zwrotowi niezależnie od decyzji konsula.",
+    "language": "pl"
+   },
+   {
+    "url": "https://www.gov.pl/web/uzbekistan/studia-wyzsze",
+    "quote": "ubezpieczenie medyczne ważne przez cały okres wnioskowanej wizy na terytorium Polski, pokrywające wydatki na kwotę nie mniejszą niż 30 000 euro oraz kserokopia ubezpieczenia.",
+    "language": "pl"
+   },
+   {
+    "url": "https://www.gov.pl/web/uzbekistan/nowe-zasady-wydawania1-wiz-na-studia-od-4-wrzesnia-2024-r--ambasada-rp-w-taszkencie",
+    "quote": "Wszystkie uzbeckie i tadżyckie dokumenty edukacyjne muszą posiadać apostille",
+    "language": "pl"
+   },
+   {
+    "url": "https://www.gov.pl/web/uzbekistan/informacja-o-zmianach-w-wydawaniu-wiz-studenckich",
+    "quote": "brak możliwości przedstawienia dokumentu wskazanego powyżej będzie skutkował odmową wydania wizy studenckiej.",
+    "language": "pl"
+   },
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-poland_en",
+    "quote": "A national visa or a decision refusing to issue this visa shall be issued within 30 days from the date of submission of the application",
+    "language": "en"
+   },
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-poland_en",
+    "quote": "National visas are issued for up to 1 year validity.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ncl.ac.uk/mobility/go-abroad/advice-and-resources/visas/poland/",
+    "quote": "Non-EU/non-EEA/UK students studying for a duration of more than 90 days are required to apply for a national visa type D .",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ncl.ac.uk/mobility/go-abroad/advice-and-resources/visas/poland/",
+    "quote": "Healthcare insurance, valid across the EU for an amount no lower than EUR 30,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "PL",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Polsha milliy vizasini rad etishning asosiy sabablari (Chet elliklar to'g'risidagi qonun, 65-modda): yetarli mablag' yo'qligi; tibbiy sug'urta yo'qligi; soxta ma'lumot yoki hujjat; safar maqsadi va shartlarini asoslay olmaslik; e'lon qilingan maqsad (o'qish) haqiqiy maqsad emasligiga shubha; SIS/nomaqbul shaxslar ro'yxatida bo'lish; 1-kurs uchun NAWA ma'lumotnomasi yo'qligi; oldingi vizadan boshqa maqsadda foydalanish yoki talabalar ro'yxatidan chiqarilganlik.",
+  "value": {
+   "value_text": "Main refusal grounds (art. 65 Act on Foreigners): insufficient funds; no health insurance; false data/documents; failure to justify purpose/conditions of stay; doubts that the real purpose is studying; SIS/undesirable-person entry; missing NAWA written information for first-year students; previous visa used for another purpose or removal from student list.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Insufficient funds for stay and return",
+    "No health/medical insurance",
+    "False data or forged documents",
+    "Purpose/conditions of stay not justified",
+    "Doubts that studying is the real purpose",
+    "Entry in SIS / list of undesirable foreigners",
+    "Missing NAWA written information on school certificate (first-year students, from 1 July 2025)",
+    "Previous visa used for another purpose or removal from student list"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://powroty.gov.pl/kiedy-konsul-rp-odmawia-wydania-wizy/",
+    "quote": "cudzoziemiec nie posiada wystarczających środków finansowych na czas planowanego pobytu oraz na podróż powrotną do państwa pochodzenia lub zamieszkania",
+    "language": "pl"
+   },
+   {
+    "url": "https://powroty.gov.pl/kiedy-konsul-rp-odmawia-wydania-wizy/",
+    "quote": "zachodzą uzasadnione wątpliwości co do wiarygodności złożonych przez cudzoziemca oświadczeń odnośnie celu jego pobytu na terytorium Rzeczypospolitej Polskiej",
+    "language": "pl"
+   },
+   {
+    "url": "https://powroty.gov.pl/kiedy-konsul-rp-odmawia-wydania-wizy/",
+    "quote": "okoliczności sprawy wskazują, że wcześniej wydana wiza była wykorzystana w innym niż deklarowany celu lub gdy cudzoziemiec został skreślony z listy studentów lub doktorantów",
+    "language": "pl"
+   },
+   {
+    "url": "https://www.gov.pl/web/uzbekistan/informacja-o-zmianach-w-wydawaniu-wiz-studenckich",
+    "quote": "brak możliwości przedstawienia dokumentu wskazanego powyżej będzie skutkował odmową wydania wizy studenckiej.",
+    "language": "pl"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "PL",
+  "attribute": "language_requirements",
+  "value_uz": "2025-yil 1-avgustdan YI fuqarosi bo'lmagan abituriyentlar o'qish tilini kamida B2 darajasida tasdiqlovchi tashqi sertifikat taqdim etishi shart (universitet o'zi test o'tkaza olmaydi). Ingliz tili uchun masalan: IELTS kamida 5,5, TOEFL iBT kamida 72; polyak tili uchun B2 davlat sertifikati yoki 9 oylik tayyorlov kursi.",
+  "value": {
+   "value_text": "From 1 Aug 2025 (Regulation of 30 July 2025, Dz.U. 2025 poz. 1045) non-EU candidates must prove the language of instruction at B2 or higher with listed documents: e.g. IELTS ≥ 5.5, TOEFL iBT ≥ 72; Polish B2 state certificate.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://eli.gov.pl/api/acts/DU/2025/1045/text/O/D20251045.pdf",
+    "quote": "języka obcego na poziomie biegłości językowej nie niższym niż B2 – określa załącznik nr 2 do rozporządzenia",
+    "language": "pl"
+   },
+   {
+    "url": "https://rekrutacja.us.edu.pl/wp-content/uploads/2026/05/Dokumenty-poswiadczajace-znajomosc-jezyka-angielskiego.pdf",
+    "quote": "International English Language Testing System IELTS – co najmniej 5,5 pkt",
+    "language": "pl"
+   },
+   {
+    "url": "https://rekrutacja.us.edu.pl/wp-content/uploads/2026/05/Dokumenty-poswiadczajace-znajomosc-jezyka-angielskiego.pdf",
+    "quote": "Test of English as a Foreign Language (TOEFL) w wersji Internet-Based Test (iBT) – co",
+    "language": "pl"
+   },
+   {
+    "url": "https://www.nawa.gov.pl/images/Banach/2026/Banach-2026---Call-for-applications-EN.pdf",
+    "quote": "they will be required to submit documents certifying their knowledge of the language of instruction at a level of at least B2",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "PL",
+  "attribute": "hidden_costs",
+  "value_uz": "Majburiy qo'shimcha xarajatlar: viza yig'imi 200 EUR (Toshkent); vaqtinchalik yashash ruxsatnomasi uchun davlat boji 340 PLN + karta 100 PLN; NFZ ixtiyoriy tibbiy sug'urtasi talabalar uchun oyiga 55,80 PLN (yoki kamida 30 000 EUR lik xususiy sug'urta); qabul (ro'yxatdan o'tish) to'lovi 85 PLN dan 250 EUR gacha; ijara depoziti odatda 1 oylik ijara; qaytish yo'li uchun 2500 PLN mablag' ko'rsatish.",
+  "value": {
+   "value_text": "Visa fee EUR 200; temporary residence permit stamp duty PLN 340 + residence card PLN 100; NFZ voluntary health insurance for non-EU students PLN 55.80/month (or private insurance ≥ EUR 30,000); application fee PLN 85 – EUR 250; rental deposit usually 1 month's rent; PLN 2,500 return-travel funds to show.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Visa fee EUR 200",
+    "Residence permit stamp duty PLN 340 + card PLN 100",
+    "NFZ health insurance PLN 55.80/month",
+    "Application fee PLN 85 – EUR 250",
+    "Rental deposit ~1 month",
+    "Return-travel funds PLN 2,500"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gov.pl/web/uzbekistan/studia-wyzsze",
+    "quote": "Opłata konsularna za złożenie aplikacji wizowej wynosi 200 euro",
+    "language": "pl"
+   },
+   {
+    "url": "https://www.mos.cudzoziemcy.gov.pl/artyku-y/informacje-o-oplatach-oplacie-skarbowej-za-udzielenie-zezwolenia-na-pobyt-oraz-oplacie-za-wydanie-karty-pobytu/",
+    "quote": "(w wysokości zależnej od rodzaju zezwolenia – od 340 zł do 640 zł) oraz opłaty za wydanie karty pobytu (100 zł)",
+    "language": "pl"
+   },
+   {
+    "url": "https://bip.lubuskie.uw.gov.pl/sprawy_obywatelskie/Zezwolenie_na_pobyt_czasowy_-_nauka",
+    "quote": "opłaty skarbowej w wysokości 340 zł w za udzielenie zezwolenia",
+    "language": "pl"
+   },
+   {
+    "url": "https://www.nfz.gov.pl/dla-pacjenta/ubezpieczenia-w-nfz/jak-sie-ubezpieczyc-dobrowolnie/",
+    "quote": "dla cudzoziemców, którzy są studentami spoza UE",
+    "language": "pl"
+   },
+   {
+    "url": "https://www.nfz.gov.pl/dla-pacjenta/ubezpieczenia-w-nfz/jak-sie-ubezpieczyc-dobrowolnie/",
+    "quote": "podstawa wymiaru składki wynosi 620 zł, a wysokość składki: 55,80 zł. miesięcznie",
+    "language": "pl"
+   },
+   {
+    "url": "https://www.kozminski.edu.pl/en/student-living-costs",
+    "quote": "A refundable deposit for accommodation, usually equal to 1 month’s rent, is typically required when signing the rental agreement.",
+    "language": "en"
+   },
+   {
+    "url": "https://wsb.edu.pl/en/fields-of-study/bachelor-s-degree-in-national-security.html",
+    "quote": "Admission Fee 250 EUR**",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "PL",
+  "attribute": "healthcare_students",
+  "value_uz": "Xorijiy talabalar NFZ (Milliy sog'liqni saqlash jamg'armasi) bilan ixtiyoriy sug'urta shartnomasi tuzishi mumkin: YI dan tashqaridagi talabalar uchun badal oyiga 55,80 PLN; bu davlat tibbiy xizmatlaridan Polsha fuqarolari bilan teng sharoitda foydalanish huquqini beradi. Viza uchun kamida 30 000 EUR lik tibbiy sug'urta talab qilinadi.",
+  "value": {
+   "value_text": "Non-EU students can sign a voluntary NFZ health insurance contract: PLN 55.80/month (base PLN 620), giving access to all publicly funded healthcare on equal terms; visa requires insurance ≥ EUR 30,000.",
+   "number_min": 55.8,
+   "number_max": 55.8,
+   "unit": "per month",
+   "currency": "PLN",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nfz.gov.pl/dla-pacjenta/ubezpieczenia-w-nfz/jak-sie-ubezpieczyc-dobrowolnie/",
+    "quote": "podstawa wymiaru składki wynosi 620 zł, a wysokość składki: 55,80 zł. miesięcznie",
+    "language": "pl"
+   },
+   {
+    "url": "https://www.nfz.gov.pl/dla-pacjenta/ubezpieczenia-w-nfz/jak-sie-ubezpieczyc-dobrowolnie/",
+    "quote": "wszelkich świadczeń opieki zdrowotnej finansowanych ze środków publicznych na takich samych zasadach, jak w przypadku pozostałych ubezpieczonych",
+    "language": "pl"
+   },
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-poland_en",
+    "quote": "travel medical insurance for a minimum sum insured of 30000 euros",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "PL",
+  "attribute": "country_scholarships",
+  "value_uz": "Asosiy davlat stipendiyalari: 1) Banach NAWA dasturi — magistratura uchun, O'zbekiston fuqarolari ishtirok eta oladi; oyiga 2500 PLN stipendiya, davlat universitetlarida bepul ta'lim, yo'l xarajati (2026-yil arizalar muddati 8-may). 2) Zawacka NAWA ikki tomonlama almashinuv — O'zbekiston uchun 5 tagacha bakalavr/magistr o'rni (stipendiyani O'zbekiston tomoni to'laydi). Rasmiy sayt: nawa.gov.pl.",
+  "value": {
+   "value_text": "Banach NAWA Programme (master's; Uzbekistan eligible; PLN 2,500/month, tuition-free at public universities, travel allowance; 2026 deadline 8 May); Zawacka NAWA bilateral exchange (up to 5 places for Uzbekistan, stipend paid by Uzbek side). Official: nawa.gov.pl",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Banach NAWA Programme – master's, PLN 2,500/month + free tuition – https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme/landing",
+    "Zawacka NAWA bilateral exchange – up to 5 places for Uzbekistan – https://nawa.gov.pl"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nawa.gov.pl/images/Banach/2026/Banach-2026---Call-for-applications-EN.pdf",
+    "quote": "Tunisia, Ukraine, Uzbekistan, Vietnam.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.nawa.gov.pl/images/Banach/2026/Banach-2026---Call-for-applications-EN.pdf",
+    "quote": "The call for applications will continue until May 8, 2026, 3:00:00 p.m. local",
+    "language": "en"
+   },
+   {
+    "url": "https://up.poznan.pl/en/news/banach-nawa-scholarship-programme-masters-degree-poland-now-open",
+    "quote": "monthly scholarship of PLN 2,500 tuition-free studies at public universities travel allowance",
+    "language": "en"
+   },
+   {
+    "url": "https://www.nawa.gov.pl/images/ZAWACKA-NAWA/2026/ENG_Appendix-1.-The-incoming-offer-for-the-academic-year-2026-2027---List-of-countries-with-the-bilateral-exchange.pdf",
+    "quote": "Uzbekistan. Scholarships are paid by the Uzbek side.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "PL",
+  "attribute": "safety",
+  "value_uz": "Polsha umuman xavfsiz: Kanada hukumati 'odatiy xavfsizlik choralarini ko'ring' (eng past xavf darajasi) deb baholaydi. Chet elliklarga qarshi jiddiy jinoyat kam uchraydi, lekin ba'zan irqiy sabablarga ko'ra hujumlar bo'ladi; gavjum joylar, vokzal va poyezdlarda cho'ntakkesarlik, barlarda ichimlikka dori qo'shish holatlari bor; terakt ehtimolini istisno etib bo'lmaydi. Jamoat joylarida spirtli ichimlik ichish taqiqlangan.",
+  "value": {
+   "value_text": "Generally safe: Canada advises 'take normal security precautions'. Serious crime against foreigners is rare though some attacks have been racially motivated; petty theft in crowded areas/stations/trains, drink spiking in bars; terrorism cannot be ruled out. Drinking alcohol in public is illegal.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://travel.gc.ca/destinations/poland",
+    "quote": "Take normal security precautions in Poland.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/poland/safety-and-security",
+    "quote": "Serious crime against foreigners is rare, but crimes do occur and in some cases attacks have been racially motivated.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/poland/safety-and-security",
+    "quote": "Be alert to street crime and petty theft. Criminals view foreigners as easy targets.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/poland/safety-and-security",
+    "quote": "It is illegal to drink alcohol in public places.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "PL",
+  "attribute": "graduate_job_market",
+  "value_uz": "Polsha YI ning 6-yirik iqtisodiyoti (2025): IT va ICT, biznes xizmatlari, muhandislik, ishlab chiqarish, avtomobilsozlik, farmatsevtika sohalarida imkoniyatlar ko'p. Xalqaro kompaniyalarda polyak tilisiz ish topish mumkin, ammo polyak tili imkoniyatlarni sezilarli oshiradi. Kunduzgi ta'lim bitiruvchilari ish ruxsatnomasisiz ishlay oladi. 2026-yil 3-choragida korxonalar sektorida o'rtacha oylik ish haqi 9386,28 PLN brutto; minimal oylik 4806 PLN.",
+  "value": {
+   "value_text": "Sixth-largest EU economy (2025); demand in IT/ICT, business services, engineering, manufacturing, automotive, pharmaceuticals. Some jobs without Polish in international companies, but Polish greatly widens options. Full-time graduates exempt from work permits. Average enterprise-sector wage Q3 2026: PLN 9,386.28 gross/month; minimum wage PLN 4,806.",
+   "number_min": 4806,
+   "number_max": 9386.28,
+   "unit": "per month (gross)",
+   "currency": "PLN",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.gov.pl/node/78",
+    "quote": "Poland has one of the largest economies in the European Union and a diverse labour market, with opportunities in areas such as IT and ICT, business services, engineering, manufacturing, automotive, pharmaceuticals and other technology-based industries.",
+    "language": "en"
+   },
+   {
+    "url": "https://study.gov.pl/node/78",
+    "quote": "However, learning Polish can significantly increase the number of opportunities available to you.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.pl/web/udsc-en/permit-for-temporary-residence--graduate",
+    "quote": "The work permit requirement has been waived for graduates of full-time university studies.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.nfz.gov.pl/dla-pacjenta/ubezpieczenia-w-nfz/jak-sie-ubezpieczyc-dobrowolnie/",
+    "quote": "przeciętne miesięczne wynagrodzenie w sektorze przedsiębiorstw, włącznie z wypłatami z zysku, w trzecim kwartale 2026 r. wyniosło 9386,28 zł",
+    "language": "pl"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "PL",
+  "attribute": "top_universities_by_field",
+  "value_uz": "Polsha Fan va oliy ta'lim vazirligining 'Tadqiqot universiteti' (IDUB II, 2027–2032) maqomini olgan 10 ta yetakchi universitet: texnika/muhandislik — AGH (Krakov), Varshava, Gdansk, Vrotslav va Sileziya politexnika universitetlari; klassik/gumanitar va tabiiy fanlar — Varshava universiteti, Yagellon universiteti (Krakov), Adam Mitskevich universiteti (Poznan), Vrotslav universiteti; tibbiyot — Belostok tibbiyot universiteti.",
+  "value": {
+   "value_text": "10 'research universities' (IDUB II 2027–2032, Ministry of Science, 5 Nov 2026): engineering – AGH Kraków, Warsaw, Gdańsk, Wrocław and Silesian Universities of Technology; comprehensive/sciences/humanities – University of Warsaw, Jagiellonian University, Adam Mickiewicz University Poznań, University of Wrocław; medicine – Medical University of Białystok.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Engineering: AGH University of Krakow",
+    "Engineering: Warsaw University of Technology",
+    "Engineering: Gdańsk University of Technology",
+    "Engineering: Wrocław University of Science and Technology",
+    "Engineering: Silesian University of Technology",
+    "Comprehensive: University of Warsaw",
+    "Comprehensive: Jagiellonian University",
+    "Comprehensive: Adam Mickiewicz University, Poznań",
+    "Comprehensive: University of Wrocław",
+    "Medicine: Medical University of Białystok"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gov.pl/web/nauka/poznalismy-laureatow-ii-edycji-programu-inicjatywa-doskonalosci--uczelnia-badawcza",
+    "quote": "Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie, Politechnika Gdańska, Politechnika Śląska, Politechnika Warszawska, Politechnika Wrocławska, Uniwersytet im. Adama Mickiewicza w Poznaniu, Uniwersytet Jagielloński w Krakowie, Uniwersytet Medyczny w Białymstoku, Uniwersytet Warszawski oraz Uniwersytet Wrocławski - oto 10 uczelni",
+    "language": "pl"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "PL",
+  "attribute": "uzbek_community",
+  "value_uz": "O'zbekiston Polshada 1-bosqich (bakalavr) xorijiy talabalari eng ko'p keladigan 10 ta davlat qatorida (2024 hisoboti). Polshada Markaziy Osiyodan 30 000 gacha muhojir yashaydi, ularning eng katta guruhi o'zbeklar; 2026-yil 1-choragida o'zbek fuqarolariga qariyb 16 000 ish ruxsatnomasi berilgan. O'zbekiston elchixonasi: Varshava, Kraski 21, tel. +48 22 894 62 30, pl.consulate@mfa.uz.",
+  "value": {
+   "value_text": "Uzbekistan is among top-10 origin countries of first-cycle foreign students in Poland (RAD-on 2024 report). Up to 30,000 Central Asian migrants live in Poland, Uzbeks the largest group; ~16,000 work permits issued to Uzbeks in Q1 2026. Embassy of Uzbekistan: Kraski 21, 02-804 Warsaw, +48 22 894 62 30.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://radon.nauka.gov.pl/opendata/reports/download/pdf/Cudzoziemcy_na_uczelniach_w_Polsce_2024.pdf",
+    "quote": "stopniu studiów znajdują się także Turcja, Zimbabwe, Chiny",
+    "language": "pl"
+   },
+   {
+    "url": "https://daryo.uz/en/2026/05/27/more-central-asian-migrants-choose-poland-for-work-as-interest-in-russia-declines/",
+    "quote": "At present, up to 30,000 migrants from Central Asia are estimated to be living in Poland. Uzbek citizens make up the largest group",
+    "language": "en"
+   },
+   {
+    "url": "https://daryo.uz/en/2026/05/27/more-central-asian-migrants-choose-poland-for-work-as-interest-in-russia-declines/",
+    "quote": "In the first quarter of 2026, Poland issued nearly 16,000 work permits to Uzbek citizens.",
+    "language": "en"
+   },
+   {
+    "url": "https://gov.uz/en/mfa/sections/view/52426",
+    "quote": "in 2003 the Embassy of the Republic of Uzbekistan in Poland was opened in the city of Warsaw",
+    "language": "en"
+   },
+   {
+    "url": "https://gov.uz/en/mfa/sections/view/52426",
+    "quote": "📍 Kraski 21, 02-804 Warsaw",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,466 @@
+[
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "University of Groningen",
+  "name_uz": "Groningen universiteti (RUG)",
+  "city": "Groningen",
+  "website": "https://www.rug.nl/?lang=en",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.rug.nl/?lang=en; ariza muddatlari: https://www.rug.nl/education/application-enrolment-tuition-fees/admission/application-deadlines-programmes?lang=en",
+  "value": {
+   "value_text": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/application-deadlines-programmes?lang=en",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/application-deadlines-programmes?lang=en",
+    "quote": "Start date: 1 September Type of Bachelor's programme Deadline (all applicants)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "University of Groningen",
+  "name_uz": "Groningen universiteti (RUG)",
+  "city": "Groningen",
+  "website": "https://www.rug.nl/?lang=en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 147-o'rin (ARWU 2025: 73, THE 2026: 82).",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 147,
+   "number_max": 147,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Groningen",
+    "quote": "QS World [ 26 ] =147 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "University of Groningen",
+  "name_uz": "Groningen universiteti (RUG)",
+  "city": "Groningen",
+  "website": "https://www.rug.nl/?lang=en",
+  "attribute": "fields_offered",
+  "value_uz": "Iqtisod va biznes, ijtimoiy va xulq-atvor fanlari, gumanitar fanlar (Arts), huquq, tibbiyot va stomatologiya, fazoviy fanlar, falsafa, tabiiy fanlar va muhandislik (IT), din va madaniyat.",
+  "value": {
+   "value_text": "Faculties: Economics & Business, Behavioural & Social Sciences, Arts, Law, Medical Sciences, Spatial Sciences, Philosophy, Science & Engineering, Religion Culture & Society.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "medicine",
+    "natural_sciences",
+    "engineering",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://rug.nl/education/application-enrolment-tuition-fees/tuition-fee/bachelor?lang=en",
+    "quote": "University tuition fees II for non-EU/EER students Faculty Academic year 2026-2027 Academic year 2027-2028 Economics and Business € 14,000 € 14,400 Behavioural and Social Sciences € 14,000 € 14,400",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "University of Groningen",
+  "name_uz": "Groningen universiteti (RUG)",
+  "city": "Groningen",
+  "website": "https://www.rug.nl/?lang=en",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari talabalar uchun bakalavr (2027/28): ko'p fakultetlarda 14 400 EUR; Science and Engineering va Human Movement Sciences 19 800 EUR; tibbiyot/stomatologiya 32 000 EUR; University College Groningen 17 700 EUR yiliga. EI talabalari: 2 771 EUR.",
+  "value": {
+   "value_text": "Non-EU bachelor 2027-28: EUR 14,400 (most faculties), EUR 19,800 (Science & Engineering), EUR 32,000 (Medicine).",
+   "number_min": 14400,
+   "number_max": 32000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://rug.nl/education/application-enrolment-tuition-fees/tuition-fee/bachelor?lang=en",
+    "quote": "Law € 14,000 € 14,400 Spatial Sciences € 14,000 € 14,400 Philosophy € 14,000 € 14,400 Science and Engineering € 19,800 € 19,800",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "University of Groningen",
+  "name_uz": "Groningen universiteti (RUG)",
+  "city": "Groningen",
+  "website": "https://www.rug.nl/?lang=en",
+  "attribute": "application_deadlines",
+  "value_uz": "1-sentyabr qabuli: bakalavr — numerus fixus dasturlar (International Business, Psychology va b.) 15-yanvar, oddiy dasturlar 1-may; magistratura (xorijiy diplom) — ko'pchilik dasturlar 1-may (ayrimlari 1-mart/1-aprel). EI dan tashqari arizachilar shartlarni 1-iyungacha bajarishi kerak (viza). Fevral qabuli: 1-noyabr/1-oktabr. Keyingi: 2027-yil 15-yanvar (numerus fixus), 2027-yil 1-may.",
+  "value": {
+   "value_text": "Bachelor: fixed-quota 15 Jan, regular 1 May; Master (intl prior education): most 1 May.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-05-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/application-deadlines-programmes?lang=en",
+    "quote": "Fixed-quota programmes : International Business Geneeskunde Psychologie Psychology Tandheelkunde 15 January Regular Bachelor's programmes 1 May",
+    "language": "en"
+   },
+   {
+    "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/application-deadlines-programmes?lang=en",
+    "quote": "Water Technology (joint degree) 15 April 15 June All other programmes 1 May 1 May",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "University of Groningen",
+  "name_uz": "Groningen universiteti (RUG)",
+  "city": "Groningen",
+  "website": "https://www.rug.nl/?lang=en",
+  "attribute": "admission_requirements",
+  "value_uz": "Ariza Studielink va RUG Progress Portal orqali; ariza to'lovi; hujjatlar (faqat ingliz tilida) muddatgacha yuklanadi; xorijiy diplom ekvivalentligi baholanadi; ingliz tili sertifikati. EI dan tashqari arizachilar shartli qabul shartlarini 1-iyungacha bajarishi kerak; viza/ruxsatnomani universitetning Immigration Service Desk'i rasmiylashtiradi.",
+  "value": {
+   "value_text": "Apply via Studielink + Progress Portal; non-EU must meet conditions before 1 June.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/non-dutch-qualification/master-non-dutch-qualification?lang=en",
+    "quote": "Als je een niet-EU-nationaliteit hebt en een voorwaardelijk toelating van ons hebt ontvangen, moet je vóór 1 juni aan je voorwaarden voldoen",
+    "language": "nl"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "University of Groningen",
+  "name_uz": "Groningen universiteti (RUG)",
+  "city": "Groningen",
+  "website": "https://www.rug.nl/?lang=en",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): Applied Mathematics, Applied Physics, Astronomy, Business Administration, Chemical Engineering, Econometrics Operations Research and Actuarial Studies, Economics, Finance, International Business and Management, International Relations, Marketing, Marine Biology, Water Technology.",
+  "value": {
+   "value_text": "Master's examples",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Applied Mathematics (EN)",
+    "MSc Applied Physics (EN)",
+    "MSc Astronomy (EN)",
+    "MSc Business Administration (EN)",
+    "MSc Chemical Engineering (EN)",
+    "MSc Econometrics, Operations Research and Actuarial Studies (EN)",
+    "MSc Economics (EN)",
+    "MSc Finance (EN)",
+    "MSc International Business and Management (EN)",
+    "MA International Relations (EN)",
+    "MSc Marine Biology (EN)",
+    "MSc Water Technology (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/application-deadlines-programmes?lang=en",
+    "quote": "Accountancy and Controlling Applied Mathematics Applied Physics Arts and Culture Landscape History Arts and Culture (research) Astronomy Business administration Chemical Engineering Econometrics, Operations Research and Actuarial Studies Economics",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "University of Groningen",
+  "name_uz": "Groningen universiteti (RUG)",
+  "city": "Groningen",
+  "website": "https://www.rug.nl/?lang=en",
+  "attribute": "dorm_cost",
+  "value_uz": "Groningenda xona (kommunal va internet bilan) oyiga 750–900 EUR, garov ~1 oylik ijara.",
+  "value": {
+   "value_text": "Room EUR 750-900/month incl. utilities.",
+   "number_min": 750,
+   "number_max": 900,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.rug.nl/education/bachelor/international-students/financial-matters/living-expenses",
+    "quote": "Kamerhuur (incl. energie en bijkomende kosten als telefoonrekening, internet, excl. borg van ongeveer 1 maand huur) € 750 tot € 900 per maand",
+    "language": "nl"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Erasmus University Rotterdam",
+  "name_uz": "Rotterdam Erasmus universiteti",
+  "city": "Rotterdam",
+  "website": "https://www.eur.nl/en",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.eur.nl/en; bakalavr qabuli: https://www.eur.nl/en/education/bachelor-programmes/admission-and-application-bachelor",
+  "value": {
+   "value_text": "https://www.eur.nl/en/education/bachelor-programmes/admission-and-application-bachelor",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.eur.nl/en/education/practical-matters/registration/tuition-fee/tuition-fee-2027-2028",
+    "quote": "If you do not meet both conditions, you pay the institutional fee.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Erasmus University Rotterdam",
+  "name_uz": "Rotterdam Erasmus universiteti",
+  "city": "Rotterdam",
+  "website": "https://www.eur.nl/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 140-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 140,
+   "number_max": 140,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Erasmus_University_Rotterdam",
+    "quote": "QS World [ 28 ] 140 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Erasmus University Rotterdam",
+  "name_uz": "Rotterdam Erasmus universiteti",
+  "city": "Rotterdam",
+  "website": "https://www.eur.nl/en",
+  "attribute": "fields_offered",
+  "value_uz": "Iqtisod (ESE), biznes/menejment (RSM), huquq (ESL), ijtimoiy fanlar (ESSB), tarix-madaniyat-kommunikatsiya (ESHCC), falsafa, sog'liqni saqlash siyosati (ESHPM), tibbiyot (Erasmus MC).",
+  "value": {
+   "value_text": "Economics, business (RSM), law, social sciences, humanities, philosophy, health policy, medicine.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "social_sciences",
+    "law",
+    "humanities",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.eur.nl/en/education/practical-matters/registration/tuition-fee/tuition-fee-2027-2028",
+    "quote": "ESSB, ESPhil, ESHCC, ESHPM, ESL, ESE EEA Students: €8.600 Non-EEA Students: €14.700",
+    "language": "en"
+   },
+   {
+    "url": "https://www.eur.nl/en/education/practical-matters/registration/tuition-fee/tuition-fee-2027-2028",
+    "quote": "Erasmus Medical Center EEA Students: €29.300 Non-EEA Students: €35.000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Erasmus University Rotterdam",
+  "name_uz": "Rotterdam Erasmus universiteti",
+  "city": "Rotterdam",
+  "website": "https://www.eur.nl/en",
+  "attribute": "tuition",
+  "value_uz": "2027/28, EI dan tashqari talabalar: bakalavr — 14 700 EUR (ESE, ESL, ESSB va b.), RSM 15 200 EUR, tibbiyot 35 000 EUR; magistratura — 22 800 EUR, RSM MSc 28 000 EUR, CEMS 42 000 EUR; EUC 17 800 EUR. EI talabalari: 2 771 EUR.",
+  "value": {
+   "value_text": "Non-EEA 2027-28: bachelor EUR 14,700 (RSM 15,200; medicine 35,000); master EUR 22,800 (RSM 28,000).",
+   "number_min": 14700,
+   "number_max": 28000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.eur.nl/en/education/practical-matters/registration/tuition-fee/tuition-fee-2027-2028",
+    "quote": "ESSB, ESPhil, ESHCC, ESHPM, ESL, ESE EEA Students: €8.600 Non-EEA Students: €14.700",
+    "language": "en"
+   },
+   {
+    "url": "https://www.eur.nl/en/education/practical-matters/registration/tuition-fee/tuition-fee-2027-2028",
+    "quote": "ESSB, ESPhil, ESHPM, ESE EEA Students: €15.300 Non-EEA Students: €22.800",
+    "language": "en"
+   },
+   {
+    "url": "https://www.rsm.nl/master/msc-programmes/scholarships/",
+    "quote": "The 2027-2028 tuition fee for the MSc programmes is €28,000 for non-EEA students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Erasmus University Rotterdam",
+  "name_uz": "Rotterdam Erasmus universiteti",
+  "city": "Rotterdam",
+  "website": "https://www.eur.nl/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr (masalan, International Bachelor Economics and Business Economics, numerus fixus): IELTS kamida 6.0 yoki TOEFL iBT 80; matematikadan kuchli tayyorgarlik; xalqaro diplom egalari uchun 100 EUR qaytarilmaydigan ariza to'lovi; tanlov asosida.",
+  "value": {
+   "value_text": "IBEB: IELTS 6.0 / TOEFL iBT 80; EUR 100 application fee for international diplomas.",
+   "number_min": 6.0,
+   "number_max": null,
+   "unit": "IELTS",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinnl.org/dutch-education/studies/international-bachelor-economics-and-business-economics-numerus-fixus-5327-erasmus-university-rotterdam",
+    "quote": "Language requirements 6 IELTS overall band 213 TOEFL computer based 80 TOEFL internet based",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Erasmus University Rotterdam",
+  "name_uz": "Rotterdam Erasmus universiteti",
+  "city": "Rotterdam",
+  "website": "https://www.eur.nl/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr (IBEB, 1-sentyabr 2027): EI dan tashqari arizachilar uchun 1-aprel 2027, EI uchun 1-may 2027. Har yili takrorlanadi.",
+  "value": {
+   "value_text": "IBEB start 1 Sep 2027: non-EU 1 Apr 2027, EU 1 May 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinnl.org/dutch-education/studies/international-bachelor-economics-and-business-economics-numerus-fixus-5327-erasmus-university-rotterdam",
+    "quote": "Start date App. deadline EU/EEA App. deadline Non-EU/EEA 1 Sep '27 1 May '27 1 Apr '27",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Erasmus University Rotterdam",
+  "name_uz": "Rotterdam Erasmus universiteti",
+  "city": "Rotterdam",
+  "website": "https://www.eur.nl/en",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): International Bachelor Economics and Business Economics (IBEB); International Bachelor Econometrics and Operations Research; BSc International Business Administration (RSM); Management of International Social Challenges. Magistratura: RSM MSc dasturlari, MSc International Management - CEMS (18 oy).",
+  "value": {
+   "value_text": "Programme examples",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc International Bachelor Economics and Business Economics (EN)",
+    "BSc Econometrics and Operations Research (EN)",
+    "BSc International Business Administration (EN)",
+    "BSc Management of International Social Challenges (EN)",
+    "MSc International Management - CEMS (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinnl.org/dutch-education/studies/international-bachelor-economics-and-business-economics-numerus-fixus-5327-erasmus-university-rotterdam",
+    "quote": "The International Bachelor Economics and Business Economics is a captivating three year prog",
+    "language": "en"
+   },
+   {
+    "url": "https://www.rsm.nl/master/msc-programmes/scholarships/",
+    "quote": "The MSc International Management / CEMS (Community of European Management Schools and International Companies), which runs for 18 months",
+    "language": "en"
+   }
+  ]
+ }
+]

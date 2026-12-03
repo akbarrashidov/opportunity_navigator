@@ -1,0 +1,1042 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "Qatar University International Students Scholarship",
+  "name_uz": "Qatar universiteti xalqaro talabalar granti",
+  "provider": "Qatar University",
+  "website": "https://www.qu.edu.qa/students/admission/scholarships/types",
+  "recurring": true,
+  "university": "Qatar University",
+  "attribute": "provider",
+  "value_uz": "Qatar universiteti.",
+  "value": {
+   "value_text": "Qatar University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/scholarships/international-students-scholarship-6",
+    "quote": "Host institution Qatar University",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "Qatar University International Students Scholarship",
+  "name_uz": "Qatar universiteti xalqaro talabalar granti",
+  "provider": "Qatar University",
+  "website": "https://www.qu.edu.qa/students/admission/scholarships/types",
+  "recurring": true,
+  "university": "Qatar University",
+  "attribute": "official_url",
+  "value_uz": "https://www.qu.edu.qa/students/admission/scholarships/types",
+  "value": {
+   "value_text": "https://www.qu.edu.qa/students/admission/scholarships/types",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/scholarships/international-students-scholarship-6",
+    "quote": "Indicate your interest in the scholarship through the online admission application of the university",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "Qatar University International Students Scholarship",
+  "name_uz": "Qatar universiteti xalqaro talabalar granti",
+  "provider": "Qatar University",
+  "website": "https://www.qu.edu.qa/students/admission/scholarships/types",
+  "recurring": true,
+  "university": "Qatar University",
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish va darsliklar bepul, oyiga 500 QAR stipendiya, yotoqxona va transport, har yili aviachipta, rezidentlik ruxsatnomasi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/scholarships/international-students-scholarship-6",
+    "quote": "Full tuition fees waiver Full textbook fees waiver Monthly stipend of 500 QR Access to student housing and transportation Annual round trip airfare costs Residence Permit",
+    "language": "en"
+   },
+   {
+    "url": "https://globalscholarships.com/cost-studying-living-qatar/",
+    "quote": "International Students Scholarship (B; competitive award covering tuition, textbooks, a QAR 500 monthly stipend, shared housing and transportation, annual round-trip airfare, and a residence permit)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "Qatar University International Students Scholarship",
+  "name_uz": "Qatar universiteti xalqaro talabalar granti",
+  "provider": "Qatar University",
+  "website": "https://www.qu.edu.qa/students/admission/scholarships/types",
+  "recurring": true,
+  "university": "Qatar University",
+  "attribute": "amount",
+  "value_uz": "Oylik stipendiya 500 QAR (+ bepul o'qish, yotoqxona, aviachipta).",
+  "value": {
+   "value_text": "QAR 500/month",
+   "number_min": 500,
+   "number_max": 500,
+   "unit": "QAR/month",
+   "currency": "QAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/scholarships/international-students-scholarship-6",
+    "quote": "Monthly stipend of 500 QR",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "Qatar University International Students Scholarship",
+  "name_uz": "Qatar universiteti xalqaro talabalar granti",
+  "provider": "Qatar University",
+  "website": "https://www.qu.edu.qa/students/admission/scholarships/types",
+  "recurring": true,
+  "university": "Qatar University",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/scholarships/international-students-scholarship-6",
+    "quote": "Eligible degree levels Bachelor's",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "Qatar University International Students Scholarship",
+  "name_uz": "Qatar universiteti xalqaro talabalar granti",
+  "provider": "Qatar University",
+  "website": "https://www.qu.edu.qa/students/admission/scholarships/types",
+  "recurring": true,
+  "university": "Qatar University",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/scholarships/international-students-scholarship-6",
+    "quote": "Eligible programmes All Subjects",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "Qatar University International Students Scholarship",
+  "name_uz": "Qatar universiteti xalqaro talabalar granti",
+  "provider": "Qatar University",
+  "website": "https://www.qu.edu.qa/students/admission/scholarships/types",
+  "recurring": true,
+  "university": "Qatar University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – barcha millatlar uchun ochiq (raqobatli).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/scholarships/international-students-scholarship-6",
+    "quote": "Eligible nationalities All Nationalities",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "Qatar University International Students Scholarship",
+  "name_uz": "Qatar universiteti xalqaro talabalar granti",
+  "provider": "Qatar University",
+  "website": "https://www.qu.edu.qa/students/admission/scholarships/types",
+  "recurring": true,
+  "university": "Qatar University",
+  "attribute": "min_gpa",
+  "value_uz": "O'rta maktab o'rtacha bali kamida 95% (5 ballik shkalada ~4.75).",
+  "value": {
+   "value_text": "Min 95% high-school average",
+   "number_min": 4.75,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/scholarships/international-students-scholarship-6",
+    "quote": "With a minimum high school GPA of 95%",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "Qatar University International Students Scholarship",
+  "name_uz": "Qatar universiteti xalqaro talabalar granti",
+  "provider": "Qatar University",
+  "website": "https://www.qu.edu.qa/students/admission/scholarships/types",
+  "recurring": true,
+  "university": "Qatar University",
+  "attribute": "selection_process",
+  "value_uz": "Universitetning onlayn qabul arizasida grantga qiziqishni belgilash; boshqa grant/homiylik olmagan bo'lish; raqobatli tanlov. Muddat odatda kuzgi qabul uchun bahorda (rasmiy saytdan tekshiring).",
+  "value": {
+   "value_text": "Indicate interest in online admission application; competitive; no other scholarship.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/scholarships/international-students-scholarship-6",
+    "quote": "Indicate your interest in the scholarship through the online admission application of the university",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "HBKU Graduate Scholarship",
+  "name_uz": "HBKU magistratura va PhD granti",
+  "provider": "Hamad Bin Khalifa University (Qatar Foundation)",
+  "website": "https://www.hbku.edu.qa/scholarship",
+  "recurring": true,
+  "university": "Hamad Bin Khalifa University",
+  "attribute": "provider",
+  "value_uz": "Hamad bin Xalifa universiteti (Qatar Foundation).",
+  "value": {
+   "value_text": "HBKU / Qatar Foundation",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hbku.edu.qa/scholarship",
+    "quote": "Graduate student scholarships may include a tuition waiver applied to reduce the tuition costs for the",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "HBKU Graduate Scholarship",
+  "name_uz": "HBKU magistratura va PhD granti",
+  "provider": "Hamad Bin Khalifa University (Qatar Foundation)",
+  "website": "https://www.hbku.edu.qa/scholarship",
+  "recurring": true,
+  "university": "Hamad Bin Khalifa University",
+  "attribute": "official_url",
+  "value_uz": "https://www.hbku.edu.qa/scholarship",
+  "value": {
+   "value_text": "https://www.hbku.edu.qa/scholarship",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hbku.edu.qa/scholarship",
+    "quote": "Tuition waivers are standardized across HBKU.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "HBKU Graduate Scholarship",
+  "name_uz": "HBKU magistratura va PhD granti",
+  "provider": "Hamad Bin Khalifa University (Qatar Foundation)",
+  "website": "https://www.hbku.edu.qa/scholarship",
+  "recurring": true,
+  "university": "Hamad Bin Khalifa University",
+  "attribute": "coverage",
+  "value_uz": "Tanlangan talabalarga: o'qish to'lovidan ozod (PhD 100%, STEM MS 75%, gumanitar MS/MA 60%, LLM va MS Economics 0%) + oylik stipendiya (RA/TA sharti bilan). To'liq paket faqat PhD va ayrim MS uchun.",
+  "value": {
+   "value_text": "Tuition waiver 60-100% (PhD 100%, STEM MS 75%, SHAPE MS 60%) + stipend for selected RA/TA students.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hbku.edu.qa/scholarship",
+    "quote": "PhD STEM (CSE and CHLS) 100% 4,000 QAR PhD SHAPE and S.J.D. (CIS, CHSS, and CL) 100% 2,500 QAR STEM MS Programs (CSE and CHLS) 75% 4,000 QAR",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hbku.edu.qa/scholarship",
+    "quote": "Generally, graduate students receiving a stipend would",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "HBKU Graduate Scholarship",
+  "name_uz": "HBKU magistratura va PhD granti",
+  "provider": "Hamad Bin Khalifa University (Qatar Foundation)",
+  "website": "https://www.hbku.edu.qa/scholarship",
+  "recurring": true,
+  "university": "Hamad Bin Khalifa University",
+  "attribute": "amount",
+  "value_uz": "Oylik stipendiya: xalqaro PhD – 9 000 QAR (45 oy), xalqaro magistr – 7 000 QAR (21 oy).",
+  "value": {
+   "value_text": "Intl PhD QAR 9,000/month; intl Master's QAR 7,000/month.",
+   "number_min": 7000,
+   "number_max": 9000,
+   "unit": "QAR/month",
+   "currency": "QAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hbku.edu.qa/scholarship",
+    "quote": "International PhD 9,000 QAR 108,000 QAR 45 months",
+    "language": "en"
+   },
+   {
+    "url": "https://propakistani.pk/edunation/guides/how-to-study-in-qatar-with-the-hbku-international-phd-scholarship-2027/",
+    "quote": "Selected international PhD students can receive a QAR 9,000 monthly stipend for up to 45 months",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "HBKU Graduate Scholarship",
+  "name_uz": "HBKU magistratura va PhD granti",
+  "provider": "Hamad Bin Khalifa University (Qatar Foundation)",
+  "website": "https://www.hbku.edu.qa/scholarship",
+  "recurring": true,
+  "university": "Hamad Bin Khalifa University",
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura va PhD.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hbku.edu.qa/scholarship",
+    "quote": "International Master’s 7,000 QAR 84,000 QAR 21 months",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "HBKU Graduate Scholarship",
+  "name_uz": "HBKU magistratura va PhD granti",
+  "provider": "Hamad Bin Khalifa University (Qatar Foundation)",
+  "website": "https://www.hbku.edu.qa/scholarship",
+  "recurring": true,
+  "university": "Hamad Bin Khalifa University",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha HBKU yo'nalishlari (STEM, sog'liqni saqlash, islomshunoslik, gumanitar, siyosat, huquq); chegirma darajasi yo'nalishga bog'liq.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hbku.edu.qa/scholarship",
+    "quote": "SHAPE MS and MA Programs (CIS, CHSS, and CPP) 60% 2,500 QAR",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "HBKU Graduate Scholarship",
+  "name_uz": "HBKU magistratura va PhD granti",
+  "provider": "Hamad Bin Khalifa University (Qatar Foundation)",
+  "website": "https://www.hbku.edu.qa/scholarship",
+  "recurring": true,
+  "university": "Hamad Bin Khalifa University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – xalqaro abituriyentlar uchun alohida stipendiya stavkasi va muddat mavjud.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.hbku.edu.qa/scholarship",
+    "quote": "International PhD 9,000 QAR 108,000 QAR 45 months",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hbku.edu.qa/chls/admission-requirements",
+    "quote": "Admission application deadline for international graduate applicants 01 Feb 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "HBKU Graduate Scholarship",
+  "name_uz": "HBKU magistratura va PhD granti",
+  "provider": "Hamad Bin Khalifa University (Qatar Foundation)",
+  "website": "https://www.hbku.edu.qa/scholarship",
+  "recurring": true,
+  "university": "Hamad Bin Khalifa University",
+  "attribute": "min_gpa",
+  "value_uz": "GPA kamida 3.0/4 (5 ballik ~3.75) – CHLS talabi.",
+  "value": {
+   "value_text": "3.0/4",
+   "number_min": 3.75,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hbku.edu.qa/chls/admission-requirements",
+    "quote": "minimum 3.0 GPA out of 4",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "HBKU Graduate Scholarship",
+  "name_uz": "HBKU magistratura va PhD granti",
+  "provider": "Hamad Bin Khalifa University (Qatar Foundation)",
+  "website": "https://www.hbku.edu.qa/scholarship",
+  "recurring": true,
+  "university": "Hamad Bin Khalifa University",
+  "attribute": "min_ielts",
+  "value_uz": "IELTS 6.5 (TOEFL 79).",
+  "value": {
+   "value_text": null,
+   "number_min": 6.5,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hbku.edu.qa/chls/admission-requirements",
+    "quote": "Applicants are required to submit a valid IELTS score of 6.5 or TOEFL score of 79 to demonstrate their proficiency in English.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "HBKU Graduate Scholarship",
+  "name_uz": "HBKU magistratura va PhD granti",
+  "provider": "Hamad Bin Khalifa University (Qatar Foundation)",
+  "website": "https://www.hbku.edu.qa/scholarship",
+  "recurring": true,
+  "university": "Hamad Bin Khalifa University",
+  "attribute": "deadline",
+  "value_uz": "Kuz 2027: xalqaro abituriyentlar uchun 2027-yil 1-fevral. Har yili fevral boshida.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hbku.edu.qa/chls/admission-requirements",
+    "quote": "Admission application deadline for international graduate applicants 01 Feb 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://propakistani.pk/edunation/guides/how-to-study-in-qatar-with-the-hbku-international-masters-scholarship-2027/",
+    "quote": "Admission Deadline: February 01, 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "HBKU Graduate Scholarship",
+  "name_uz": "HBKU magistratura va PhD granti",
+  "provider": "Hamad Bin Khalifa University (Qatar Foundation)",
+  "website": "https://www.hbku.edu.qa/scholarship",
+  "recurring": true,
+  "university": "Hamad Bin Khalifa University",
+  "attribute": "selection_process",
+  "value_uz": "Alohida grant arizasi yo'q – qabul jarayonida ko'rib chiqiladi; stipendiya mablag' mavjudligiga bog'liq va RA/TA ishiga bog'langan; to'liq ishlaydiganlar stipendiya ololmaydi.",
+  "value": {
+   "value_text": "Considered during admission; subject to funds; RA/TA duty.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://propakistani.pk/edunation/guides/how-to-study-in-qatar-with-the-hbku-international-phd-scholarship-2027/",
+    "quote": "Scholarship Application: No separate scholarship application",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hbku.edu.qa/scholarship",
+    "quote": "Stipends are awarded to full-time graduate students who are serving at the university as RA and/or TA, depending on the availability of funds.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "Qatar Foundation Need-Based Grant (Education City)",
+  "name_uz": "Qatar Foundation ehtiyojga asoslangan granti (Education City)",
+  "provider": "Qatar Foundation",
+  "website": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Qatar Foundation (Education City universitetlari: CMU-Q, Georgetown-Q, Northwestern-Q va b.).",
+  "value": {
+   "value_text": "Qatar Foundation",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+    "quote": "The QF need-based grant program for CMU Qatar provides grant aid to students of all nationalities through the financial generosity of Qatar Foundation.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "Qatar Foundation Need-Based Grant (Education City)",
+  "name_uz": "Qatar Foundation ehtiyojga asoslangan granti (Education City)",
+  "provider": "Qatar Foundation",
+  "website": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+  "value": {
+   "value_text": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+    "quote": "Begin your Qatar Foundation need-based grant application.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "Qatar Foundation Need-Based Grant (Education City)",
+  "name_uz": "Qatar Foundation ehtiyojga asoslangan granti (Education City)",
+  "provider": "Qatar Foundation",
+  "website": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Oilaning moliyaviy holatiga qarab to'liq xarajatgacha qaytarilmaydigan grant (CMU-Q). DIQQAT: ba'zi Education City universitetlarida QF yordami foizsiz qaytariladigan qarz shaklida bo'lishi mumkin.",
+  "value": {
+   "value_text": "Need-based, non-repayable up to full cost of attendance (CMU-Q); at some branches QF aid is an interest-free loan.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+    "quote": "Grants (aid with no repayment) of up to the full cost of attendance are made to families based on their unique financial circumstances.",
+    "language": "en"
+   },
+   {
+    "url": "https://globalscholarships.com/cost-studying-living-qatar/",
+    "quote": "Qatar Foundation need-based financial aid (B; interest-free loan assistance that is generally repayable, although qualifying forgiveness arrangements may be available)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "Qatar Foundation Need-Based Grant (Education City)",
+  "name_uz": "Qatar Foundation ehtiyojga asoslangan granti (Education City)",
+  "provider": "Qatar Foundation",
+  "website": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "To'liq xarajatgacha – CMU-Q da yiliga 316 777 QAR (86 788 USD).",
+  "value": {
+   "value_text": "Up to full COA, e.g. CMU-Q QAR 316,777/yr.",
+   "number_min": null,
+   "number_max": 316777,
+   "unit": "QAR/year",
+   "currency": "QAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+    "quote": "Total cost of attendance USD 86,788 QAR 316,777",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "Qatar Foundation Need-Based Grant (Education City)",
+  "name_uz": "Qatar Foundation ehtiyojga asoslangan granti (Education City)",
+  "provider": "Qatar Foundation",
+  "website": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+    "quote": "Qatar Foundation provides a world-class financial aid program for admitted students to Carnegie Mellon University in Qatar.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "Qatar Foundation Need-Based Grant (Education City)",
+  "name_uz": "Qatar Foundation ehtiyojga asoslangan granti (Education City)",
+  "provider": "Qatar Foundation",
+  "website": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Education City universitetlaridagi barcha yo'nalishlar (IT, biznes, biologiya, xalqaro munosabatlar, jurnalistika va b.).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+    "quote": "The QF need-based grant program provides an outstanding opportunity for all students to receive funding for their studies at CMU-Q.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "Qatar Foundation Need-Based Grant (Education City)",
+  "name_uz": "Qatar Foundation ehtiyojga asoslangan granti (Education City)",
+  "provider": "Qatar Foundation",
+  "website": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – barcha millatlar uchun; lekin Qatardan tashqaridagi xalqaro abituriyentlar Early Decision orqali ariza bersa yordam ololmaydi – Regular Decision'da topshirish kerak.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+    "quote": "Qatar Foundation Need-Based Grant Program for Students of All Nationalities",
+    "language": "en"
+   },
+   {
+    "url": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+    "quote": "International applicants outside of Qatar are not eligible for financial aid during the Early Decision round.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "Qatar Foundation Need-Based Grant (Education City)",
+  "name_uz": "Qatar Foundation ehtiyojga asoslangan granti (Education City)",
+  "provider": "Qatar Foundation",
+  "website": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Regular Decision uchun grant arizasining ustuvor muddati – 1-fevral (Kuz 2027: 2027-02-01). Har yili.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+    "quote": "For Regular Decision, the priority deadline for the grant application is February 1.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "UDST Amiri Scholarship",
+  "name_uz": "UDST Amiri granti",
+  "provider": "University of Doha for Science and Technology",
+  "website": "https://www.udst.edu.qa/",
+  "recurring": true,
+  "university": "University of Doha for Science and Technology",
+  "attribute": "provider",
+  "value_uz": "Doha fan va texnologiya universiteti (UDST).",
+  "value": {
+   "value_text": "UDST",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/cost-studying-living-qatar/",
+    "quote": "University of Doha for Science and Technology Amiri Scholarship",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "UDST Amiri Scholarship",
+  "name_uz": "UDST Amiri granti",
+  "provider": "University of Doha for Science and Technology",
+  "website": "https://www.udst.edu.qa/",
+  "recurring": true,
+  "university": "University of Doha for Science and Technology",
+  "attribute": "official_url",
+  "value_uz": "https://www.udst.edu.qa/",
+  "value": {
+   "value_text": "https://www.udst.edu.qa/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/cost-studying-living-qatar/",
+    "quote": "University of Doha for Science and Technology Amiri Scholarship",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "UDST Amiri Scholarship",
+  "name_uz": "UDST Amiri granti",
+  "provider": "University of Doha for Science and Technology",
+  "website": "https://www.udst.edu.qa/",
+  "recurring": true,
+  "university": "University of Doha for Science and Technology",
+  "attribute": "coverage",
+  "value_uz": "To'liq o'qish to'lovi + bo'lishi mumkin: tibbiy sug'urta, stipendiya, darsliklar, yotoqxona va transport, viza to'lovlari, xalqaro grant oluvchilarga yillik aviachipta.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/cost-studying-living-qatar/",
+    "quote": "Amiri Scholarship (B; covers full tuition and provides additional benefits that may include health insurance, a stipend, textbooks, housing and transportation, visa fees, and annual airfare for international recipients)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "UDST Amiri Scholarship",
+  "name_uz": "UDST Amiri granti",
+  "provider": "University of Doha for Science and Technology",
+  "website": "https://www.udst.edu.qa/",
+  "recurring": true,
+  "university": "University of Doha for Science and Technology",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/cost-studying-living-qatar/",
+    "quote": "Amiri Scholarship (B; covers full tuition",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "UDST Amiri Scholarship",
+  "name_uz": "UDST Amiri granti",
+  "provider": "University of Doha for Science and Technology",
+  "website": "https://www.udst.edu.qa/",
+  "recurring": true,
+  "university": "University of Doha for Science and Technology",
+  "attribute": "eligible_fields",
+  "value_uz": "Biznes, IT, muhandislik texnologiyalari, sog'liqni saqlash fanlari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "it",
+    "engineering",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Doha_for_Science_and_Technology",
+    "quote": "the College of Business , College of Computing and Information Technology , College of Engineering and Technology , College of Health Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "QA",
+  "name": "UDST Amiri Scholarship",
+  "name_uz": "UDST Amiri granti",
+  "provider": "University of Doha for Science and Technology",
+  "website": "https://www.udst.edu.qa/",
+  "recurring": true,
+  "university": "University of Doha for Science and Technology",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ehtimol ha – grant 'xalqaro grant oluvchilar' uchun aviachipta ko'zda tutadi, ya'ni chet elliklar ham olishi mumkin; aniq millat shartlarini UDSTdan tekshiring.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/cost-studying-living-qatar/",
+    "quote": "visa fees, and annual airfare for international recipients)",
+    "language": "en"
+   }
+  ]
+ }
+]

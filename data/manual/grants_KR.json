@@ -1,0 +1,4886 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Graduate Degrees (GKS-G) – Embassy Track",
+  "name_uz": "Global Korea Scholarship (GKS-G) magistratura/doktorantura – elchixona yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Koreya Ta'lim vazirligi huzuridagi Xalqaro ta'lim milliy instituti (NIIED) tomonidan boshqariladi; ariza O'zbekistondagi Koreya elchixonasi orqali beriladi.",
+  "value": {
+   "value_text": "National Institute for International Education (NIIED), Ministry of Education, Republic of Korea",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mofa.go.kr/us-boston-en/brd/m_4558/view.do?seq=761392",
+    "quote": "It is administered by Korea’s National Institute for International Education (NIIED).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Graduate Degrees (GKS-G) – Embassy Track",
+  "name_uz": "Global Korea Scholarship (GKS-G) magistratura/doktorantura – elchixona yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: www.studyinkorea.go.kr (Study in Korea, GKS Notice bo'limi). Ariza shu sayt orqali onlayn topshiriladi.",
+  "value": {
+   "value_text": "https://www.studyinkorea.go.kr",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mofa.go.kr/us-boston-en/brd/m_4558/view.do?seq=761392",
+    "quote": "Submit an online application via Study in Korea Website: www.studyinkorea.go.kr",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Graduate Degrees (GKS-G) – Embassy Track",
+  "name_uz": "Global Korea Scholarship (GKS-G) magistratura/doktorantura – elchixona yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq grant: o'qish to'lovi (semestriga 5 mln KRW gacha), borish-qaytish aviachiptasi, 1 yillik koreys tili kursi, oylik stipendiya, tibbiy sug'urta va joylashish puli.",
+  "value": {
+   "value_text": "Full: tuition, round-trip airfare, Korean language course, monthly allowance, insurance, settlement allowance",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mofa.go.kr/us-boston-en/brd/m_4558/view.do?seq=761392",
+    "quote": "GKS provides international students with the opportunity to study at leading Korean universities with comprehensive financial support, including tuition, airfare, and living expenses.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf",
+    "quote": "Economy class flight ticket (Actual expense) Up to 5 million KRW (Admission fee is covered by the university.)",
+    "language": "en"
+   },
+   {
+    "url": "https://isa.ewha.ac.kr/oisa/1445/subview.do",
+    "quote": "Tuition Fees Actual cost (No more than 5 million KRW per semester)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Graduate Degrees (GKS-G) – Embassy Track",
+  "name_uz": "Global Korea Scholarship (GKS-G) magistratura/doktorantura – elchixona yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oylik stipendiya (2026): koreys tili kursida yiliga 14 400 000 KRW (~1 200 000 KRW/oy), magistratura/doktoranturada yiliga 16 560 000 KRW (~1 380 000 KRW/oy), tadqiqot dasturida yiliga 20 880 000 KRW. Qo'shimcha: o'qish to'lovi semestriga 5 mln KRW gacha, til kursi 5,2 mln KRW.",
+  "value": {
+   "value_text": "Monthly allowance: KRW 14.4M/yr (language), 16.56M/yr (degree), 20.88M/yr (research)",
+   "number_min": 14400000,
+   "number_max": 20880000,
+   "unit": "KRW/year",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf",
+    "quote": "Korean language Program: 14,400,000 KRW per year Degree Program: 16,560,000 KRW per year Research Program: 20,880,000 KRW per year",
+    "language": "en"
+   },
+   {
+    "url": "https://isa.ewha.ac.kr/oisa/1445/subview.do",
+    "quote": "Graduate: 14,100,000 per year [Degree-seeking student]",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Graduate Degrees (GKS-G) – Embassy Track",
+  "name_uz": "Global Korea Scholarship (GKS-G) magistratura/doktorantura – elchixona yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura (1 yil til + 2 yil), doktorantura (1 yil til + 3 yil) va 6 oy–1 yillik tadqiqot dasturi.",
+  "value": {
+   "value_text": "Master's, Doctoral, Research (6-12 months)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd",
+    "short"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mofa.go.kr/us-boston-en/brd/m_4558/view.do?seq=761392",
+    "quote": "Master’s Degree: 3 years (1 year Korean language + 2 years degree) ○ Doctoral Degree: 4 years (1 year Korean language + 3 years degree) ○ Research Program: 6 months – 1 year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Graduate Degrees (GKS-G) – Embassy Track",
+  "name_uz": "Global Korea Scholarship (GKS-G) magistratura/doktorantura – elchixona yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar: tanlangan universitetlarning GKS ro'yxatidagi istalgan mutaxassislik (3 tagacha universitet, kamida bittasi B-turdagi).",
+  "value": {
+   "value_text": "All fields offered by participating universities",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mofa.go.kr/us-boston-en/brd/m_4558/view.do?seq=761392",
+    "quote": "Applicants may choose up to three (3) universities when applying",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Graduate Degrees (GKS-G) – Embassy Track",
+  "name_uz": "Global Korea Scholarship (GKS-G) magistratura/doktorantura – elchixona yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha. O'zbekiston GKS-G 2026 elchixona yo'nalishi kvotasida: 13 o'rin (umumiy). Universitet yo'nalishida yana 12 o'rin (6 umumiy + 6 R-GKS).",
+  "value": {
+   "value_text": "Uzbekistan quota 2026: 13 (Embassy Track)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf",
+    "quote": "67 Jordan 4 139 Uzbekistan 13",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Graduate Degrees (GKS-G) – Embassy Track",
+  "name_uz": "Global Korea Scholarship (GKS-G) magistratura/doktorantura – elchixona yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "min_gpa",
+  "value_uz": "Oldingi daraja bo'yicha o'rtacha baho 100 ballik tizimda kamida 80% yoki guruhda top-20%; yoki CGPA ≥ 2.64/4.0, 2.80/4.3, 2.91/4.5, 3.23/5.0. 5 ballik tizimda taxminan 4.0.",
+  "value": {
+   "value_text": "CGPA ≥80% / top 20% / 2.64 of 4.0 / 3.23 of 5.0",
+   "number_min": 4.0,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf",
+    "quote": "Score percentile should be 80% or above on a 100-point scale or be ranked in the top 20% of one’s class",
+    "language": "en"
+   },
+   {
+    "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf",
+    "quote": "CGPA must be equal to or above 2.64/4.0, 2.80/4.3, 2.91/4.5 or 3.23/5.0",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Graduate Degrees (GKS-G) – Embassy Track",
+  "name_uz": "Global Korea Scholarship (GKS-G) magistratura/doktorantura – elchixona yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2026 tanlovi: onlayn ariza 2026-yil 12-fevraldan 25-fevral 18:00 (Koreya vaqti) gacha. Har yili fevral oyida o'tkaziladi; 2027 tanlovi e'loni 2027-yil fevralida kutiladi.",
+  "value": {
+   "value_text": "Embassy track online application Feb 12 – Feb 25, 2026, 18:00 KST; recurs every February",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-02-25",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mofa.go.kr/us-boston-en/brd/m_4558/view.do?seq=761392",
+    "quote": "Application Period: February 12 - February 25, 2026 (Wed), 18:00 (*Korea Standard Time)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf",
+    "quote": "Embassy track: 11am, Thu, February 12 ~ 6pm, Wed, February 25",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Graduate Degrees (GKS-G) – Embassy Track",
+  "name_uz": "Global Korea Scholarship (GKS-G) magistratura/doktorantura – elchixona yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "Ariza shakli, shaxsiy bayonot, o'qish rejasi, 1 ta tavsiyanoma, rozilik shakllari, sog'liq haqida o'z bayonoti, diplom va transkript, fuqarolikni tasdiqlovchi hujjat (o'zi va ota-onasi), ish joyidan ma'lumotnoma (bo'lsa); ixtiyoriy: TOPIK/IELTS/TOEFL sertifikati, nashrlar, mukofotlar.",
+  "value": {
+   "value_text": "Application form, personal statement, study plan, 1 recommendation, consent forms, health statement, diplomas/transcripts, proof of nationality, optional TOPIK/English score",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Application form",
+    "Personal statement",
+    "Study plan",
+    "Recommendation letter",
+    "Consent forms",
+    "Self-health statement",
+    "Degree certificates and transcripts",
+    "Proof of nationality (applicant and parents)",
+    "TOPIK/English test (optional)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mofa.go.kr/us-boston-en/brd/m_4558/view.do?seq=761392",
+    "quote": "Mandatory Documents: Application form/ Personal statement/ Study plan/ One recommendation letter/ Consent forms/ Self-health statement/ Degree certificates and academic transcripts/ Proof of nationality (applicant and parents)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Graduate Degrees (GKS-G) – Embassy Track",
+  "name_uz": "Global Korea Scholarship (GKS-G) magistratura/doktorantura – elchixona yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "3 bosqich: 1) elchixona saralashi (hujjat + suhbat, natija 16-martgacha), 2) NIIED saralashi (may boshi), 3) universitet saralashi (5-iyungacha); yakuniy natija ~30-iyun. Yosh chegarasi: 40 yoshgacha.",
+  "value": {
+   "value_text": "1st round embassy, 2nd NIIED, 3rd university; final results by end of June",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf",
+    "quote": "Result Announcement (By March 16)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf",
+    "quote": "Must be under 40 years of age (born after September 1, 1986)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Graduate Degrees (GKS-G) – University Track",
+  "name_uz": "Global Korea Scholarship (GKS-G) – universitet yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "NIIED (Koreya Ta'lim vazirligi); ariza bevosita GKS'da ishtirok etuvchi Koreya universitetiga topshiriladi.",
+  "value": {
+   "value_text": "NIIED; application directly to participating Korean universities",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf",
+    "quote": "University track: Application deadline are set by each university",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Graduate Degrees (GKS-G) – University Track",
+  "name_uz": "Global Korea Scholarship (GKS-G) – universitet yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "www.studyinkorea.go.kr > Plan your studies > Scholarships > GKS Notice; har bir universitet o'z e'lonini chiqaradi.",
+  "value": {
+   "value_text": "https://www.studyinkorea.go.kr",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf",
+    "quote": "(www.studyinkorea.go.kr > Plan your studies > Scholarships > GKS Notice)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Graduate Degrees (GKS-G) – University Track",
+  "name_uz": "Global Korea Scholarship (GKS-G) – universitet yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq grant (elchixona yo'nalishi bilan bir xil): aviachipta, o'qish to'lovi, koreys tili kursi, oylik stipendiya.",
+  "value": {
+   "value_text": "Full",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf",
+    "quote": "Economy class flight ticket (Actual expense) Up to 5 million KRW (Admission fee is covered by the university.)",
+    "language": "en"
+   },
+   {
+    "url": "https://isa.ewha.ac.kr/oisa/1445/subview.do",
+    "quote": "Tuition Fees Actual cost (No more than 5 million KRW per semester)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Graduate Degrees (GKS-G) – University Track",
+  "name_uz": "Global Korea Scholarship (GKS-G) – universitet yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oylik stipendiya (2026): til kursida yiliga 14 400 000 KRW, darajali dasturda yiliga 16 560 000 KRW (~1 380 000 KRW/oy).",
+  "value": {
+   "value_text": "KRW 14.4M/yr (language), 16.56M/yr (degree)",
+   "number_min": 14400000,
+   "number_max": 16560000,
+   "unit": "KRW/year",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf",
+    "quote": "Korean language Program: 14,400,000 KRW per year Degree Program: 16,560,000 KRW per year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Graduate Degrees (GKS-G) – University Track",
+  "name_uz": "Global Korea Scholarship (GKS-G) – universitet yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura va doktorantura (R&D va Global Network dasturlari ham universitet yo'nalishida).",
+  "value": {
+   "value_text": "Master's, Doctoral",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf",
+    "quote": "Period 1 year of Korean language Program + 2 years of degree program 1 year of Korean language Program + 3 years of degree program",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Graduate Degrees (GKS-G) – University Track",
+  "name_uz": "Global Korea Scholarship (GKS-G) – universitet yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar (universitet taklif qilgan GKS mutaxassisliklari).",
+  "value": {
+   "value_text": "All fields",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf",
+    "quote": "The R&D and Global Network Programs in the University Track are selected by each university",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Graduate Degrees (GKS-G) – University Track",
+  "name_uz": "Global Korea Scholarship (GKS-G) – universitet yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha. 2026 universitet yo'nalishida O'zbekiston uchun 12 o'rin: 6 umumiy + 6 R-GKS (mintaqaviy universitetlar).",
+  "value": {
+   "value_text": "Uzbekistan: General 6 + R-GKS 6 = 12",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf",
+    "quote": "59 Uzbekistan 6 6 12",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Graduate Degrees (GKS-G) – University Track",
+  "name_uz": "Global Korea Scholarship (GKS-G) – universitet yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "min_gpa",
+  "value_uz": "CGPA: 100 ballikda ≥80% yoki top-20%, yoki ≥2.64/4.0 (5 ballikda ~4.0).",
+  "value": {
+   "value_text": "80% / 2.64 of 4.0",
+   "number_min": 4.0,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf",
+    "quote": "CGPA must be equal to or above 2.64/4.0, 2.80/4.3, 2.91/4.5 or 3.23/5.0",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Graduate Degrees (GKS-G) – University Track",
+  "name_uz": "Global Korea Scholarship (GKS-G) – universitet yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Universitet yo'nalishi: har bir universitet o'z muddatini belgilaydi, odatda fevral–aprel (2026: ko'pchiligi mart oyida). Har yili takrorlanadi.",
+  "value": {
+   "value_text": "University track deadlines set by each university, Feb–Apr (2026)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-03-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf",
+    "quote": "University Track February ~April",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Graduate Degrees (GKS-G) – University Track",
+  "name_uz": "Global Korea Scholarship (GKS-G) – universitet yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "1) universitet saralashi (aprelgacha), 2) NIIED saralashi (iyun boshi), yakuniy natija ~30-iyun. Elchixona yo'nalishida 1-bosqichdan o'ta olmaganlar universitet yo'nalishiga qayta topshirishi mumkin.",
+  "value": {
+   "value_text": "University 1st round, NIIED 2nd round",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf",
+    "quote": "The University Track schedule has been adjusted to allow unsuccessful first-round Embassy Track applicants to apply again",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Undergraduate Degrees (GKS-U) – Embassy Track",
+  "name_uz": "Global Korea Scholarship (GKS-U) bakalavriat – elchixona yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "NIIED (Koreya Ta'lim vazirligi huzuridagi Xalqaro ta'lim milliy instituti).",
+  "value": {
+   "value_text": "NIIED",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761813",
+    "quote": "The National Institute for International Education (NIIED) , an organization under the Ministry of Education of the Republic of Korea, administers the Global Korea Scholarship (GKS) program",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Undergraduate Degrees (GKS-U) – Embassy Track",
+  "name_uz": "Global Korea Scholarship (GKS-U) bakalavriat – elchixona yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Ariza: www.studyinkorea.go.kr (onlayn).",
+  "value": {
+   "value_text": "https://www.studyinkorea.go.kr",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761813",
+    "quote": "Online application through the Study in Korea website: www.studyinkorea.go.kr",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Undergraduate Degrees (GKS-U) – Embassy Track",
+  "name_uz": "Global Korea Scholarship (GKS-U) bakalavriat – elchixona yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq grant: o'qish to'lovi, koreys tili kursi, aviachipta va oylik stipendiya (yashash, sug'urta, joylashish puli kiradi).",
+  "value": {
+   "value_text": "Full",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/gksu-2027-what-international-students-need-to-know-before-applying/12878569",
+    "quote": "The scholarship covers tuition, the Korean language program fee and airfare. Scholars also receive a monthly allowance.",
+    "language": "en"
+   },
+   {
+    "url": "https://partiuintercambio.org/wp-content/uploads/2025/09/2026-GKS-U-Application-Guidelines-English-1.pdf",
+    "quote": "Economy class flight ticket (Actual expense)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Undergraduate Degrees (GKS-U) – Embassy Track",
+  "name_uz": "Global Korea Scholarship (GKS-U) bakalavriat – elchixona yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "2027 qabul: koreys tili kursida yiliga 13 560 000 KRW, bakalavriatda yiliga 14 400 000 KRW (~1 200 000 KRW/oy); o'qish to'lovi NIIED tomonidan 5 mln KRW gacha, qolganini universitet qoplaydi.",
+  "value": {
+   "value_text": "KRW 13.56M/yr (language), 14.4M/yr (degree), 2027 intake",
+   "number_min": 13560000,
+   "number_max": 14400000,
+   "unit": "KRW/year",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/gksu-2027-what-international-students-need-to-know-before-applying/12878569",
+    "quote": "They receive 13.56 million won ($9,914) per year during the Korean language program and 14.4 million won per year during the degree program.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Undergraduate Degrees (GKS-U) – Embassy Track",
+  "name_uz": "Global Korea Scholarship (GKS-U) bakalavriat – elchixona yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat (1 yil koreys tili + 4–6 yil o'qish).",
+  "value": {
+   "value_text": "Bachelor",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761813",
+    "quote": "Bachelor’s Degree Program: 1 year of Korean language program+ 4–6 years of degree program",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Undergraduate Degrees (GKS-U) – Embassy Track",
+  "name_uz": "Global Korea Scholarship (GKS-U) bakalavriat – elchixona yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar (GKS ro'yxatidagi universitet va fakultetlar).",
+  "value": {
+   "value_text": "All fields",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mofa.go.kr/ke-en/brd/m_10538/view.do?seq=761541",
+    "quote": "Applicants may only apply to universities and departments included in the official list of eligible universities and departments.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Undergraduate Degrees (GKS-U) – Embassy Track",
+  "name_uz": "Global Korea Scholarship (GKS-U) bakalavriat – elchixona yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha. 2026 GKS-U kvotasida O'zbekiston uchun elchixona yo'nalishida 3 o'rin ajratilgan.",
+  "value": {
+   "value_text": "Uzbekistan quota (2026 GKS-U): 3",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://partiuintercambio.org/wp-content/uploads/2025/09/2026-GKS-U-Application-Guidelines-English-1.pdf",
+    "quote": "67 Uzbekistan 1 1 1 3",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Undergraduate Degrees (GKS-U) – Embassy Track",
+  "name_uz": "Global Korea Scholarship (GKS-U) bakalavriat – elchixona yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "min_gpa",
+  "value_uz": "Maktab attestati o'rtacha bahosi: 100 ballikda ≥80% yoki top-20%, yoki ≥2.64/4.0 (5 ballikda ~4.0). Yosh: 25 yoshgacha.",
+  "value": {
+   "value_text": "80% / top 20% / 2.64 of 4.0",
+   "number_min": 4.0,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://partiuintercambio.org/wp-content/uploads/2025/09/2026-GKS-U-Application-Guidelines-English-1.pdf",
+    "quote": "Score percentile should be 80% or above on a 100-point scale or be ranked within the top",
+    "language": "en"
+   },
+   {
+    "url": "https://partiuintercambio.org/wp-content/uploads/2025/09/2026-GKS-U-Application-Guidelines-English-1.pdf",
+    "quote": "Must be under 25 years of age (born after March 1, 2001)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Undergraduate Degrees (GKS-U) – Embassy Track",
+  "name_uz": "Global Korea Scholarship (GKS-U) bakalavriat – elchixona yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2027 qabul: onlayn ariza 2026-yil 15-sentyabrdan 30-sentyabr 18:00 (Koreya vaqti) gacha. Har yili sentyabr oyida.",
+  "value": {
+   "value_text": "Sep 15 – Sep 30, 2026 18:00 KST (2027 intake); recurs every September",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-09-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761813",
+    "quote": "Application Period: September 15, 2026 (Tue.), 11:00 – September 30, 2026 (Wed.), 18:00",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mofa.go.kr/ke-en/brd/m_10538/view.do?seq=761541",
+    "quote": "Document Submission Deadline: September 30, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Undergraduate Degrees (GKS-U) – Embassy Track",
+  "name_uz": "Global Korea Scholarship (GKS-U) bakalavriat – elchixona yo'nalishi",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "1) elchixona saralashi, 2) NIIED saralashi, 3) universitet saralashi; yakuniy natija 2027-yil 7-yanvar. Ko'pi bilan 3 universitet, kamida bittasi B-turdagi.",
+  "value": {
+   "value_text": "Embassy → NIIED → universities; final results Jan 7, 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761813",
+    "quote": "Applicants selected through the first-round screening by the recommending institution (Embassy) will proceed to the second-round screening conducted by NIIED",
+    "language": "en"
+   },
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/gksu-2027-what-international-students-need-to-know-before-applying/12878569",
+    "quote": "The final announcement is scheduled for Jan. 7, 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Undergraduate Degrees (GKS-U) – University Track",
+  "name_uz": "Global Korea Scholarship (GKS-U) – universitet yo'nalishi (UIC / associate)",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "NIIED; ariza bevosita universitetga beriladi (Universitet–sanoat hamkorligi UIC va associate daraja dasturlari).",
+  "value": {
+   "value_text": "NIIED; apply directly to universities (UIC, associate degree programs)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/gksu-2027-what-international-students-need-to-know-before-applying/12878569",
+    "quote": "the university track, through which applicants apply directly to universities",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Undergraduate Degrees (GKS-U) – University Track",
+  "name_uz": "Global Korea Scholarship (GKS-U) – universitet yo'nalishi (UIC / associate)",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "www.studyinkorea.go.kr (GKS Notice) va universitet saytlari.",
+  "value": {
+   "value_text": "https://www.studyinkorea.go.kr",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761813",
+    "quote": "Online application through the Study in Korea website: www.studyinkorea.go.kr",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Undergraduate Degrees (GKS-U) – University Track",
+  "name_uz": "Global Korea Scholarship (GKS-U) – universitet yo'nalishi (UIC / associate)",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovi, til kursi, aviachipta, oylik stipendiya.",
+  "value": {
+   "value_text": "Full",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/gksu-2027-what-international-students-need-to-know-before-applying/12878569",
+    "quote": "The scholarship covers tuition, the Korean language program fee and airfare. Scholars also receive a monthly allowance.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Undergraduate Degrees (GKS-U) – University Track",
+  "name_uz": "Global Korea Scholarship (GKS-U) – universitet yo'nalishi (UIC / associate)",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "2027: til kursida yiliga 13,56 mln KRW, darajali dasturda yiliga 14,4 mln KRW.",
+  "value": {
+   "value_text": "KRW 13.56M–14.4M per year",
+   "number_min": 13560000,
+   "number_max": 14400000,
+   "unit": "KRW/year",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/gksu-2027-what-international-students-need-to-know-before-applying/12878569",
+    "quote": "They receive 13.56 million won ($9,914) per year during the Korean language program and 14.4 million won per year during the degree program.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Undergraduate Degrees (GKS-U) – University Track",
+  "name_uz": "Global Korea Scholarship (GKS-U) – universitet yo'nalishi (UIC / associate)",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat va associate (2–3 yillik) daraja; UIC dasturi faqat fan va muhandislik yo'nalishlarida.",
+  "value": {
+   "value_text": "Bachelor, associate",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/gksu-2027-what-international-students-need-to-know-before-applying/12878569",
+    "quote": "the UIC program is offered for both bachelor’s and associate degrees, specifically in science and engineering programs",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Undergraduate Degrees (GKS-U) – University Track",
+  "name_uz": "Global Korea Scholarship (GKS-U) – universitet yo'nalishi (UIC / associate)",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "UIC dasturi: muhandislik va tabiiy fanlar (sanoat bilan hamkorlik shartnomasi bo'lgan dasturlar).",
+  "value": {
+   "value_text": "Science and engineering (UIC)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "natural_sciences",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/gksu-2027-what-international-students-need-to-know-before-applying/12878569",
+    "quote": "specifically in science and engineering programs that have signed cooperation agreements with industries",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Undergraduate Degrees (GKS-U) – University Track",
+  "name_uz": "Global Korea Scholarship (GKS-U) – universitet yo'nalishi (UIC / associate)",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha, GKS ishtirokchi davlatlari fuqarolari (O'zbekiston ham, 2026 GKS-U ro'yxatida bor) topshirishi mumkin.",
+  "value": {
+   "value_text": "Uzbekistan is a GKS-U participating country",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://partiuintercambio.org/wp-content/uploads/2025/09/2026-GKS-U-Application-Guidelines-English-1.pdf",
+    "quote": "67 Uzbekistan 1 1 1 3",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Global Korea Scholarship for Undergraduate Degrees (GKS-U) – University Track",
+  "name_uz": "Global Korea Scholarship (GKS-U) – universitet yo'nalishi (UIC / associate)",
+  "provider": "NIIED (Ministry of Education of Korea)",
+  "website": "https://www.studyinkorea.go.kr",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Universitet yo'nalishi: 2026-yil sentyabr–noyabr, aniq muddat universitetga bog'liq. Har yili kuzda.",
+  "value": {
+   "value_text": "University track open through November 2026 (varies by school)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/gksu-2027-what-international-students-need-to-know-before-applying/12878569",
+    "quote": "The other track, the university track, will remain open through November, though specific deadlines vary by school.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KOICA Scholarship Program (Master's & Doctoral)",
+  "name_uz": "KOICA stipendiya dasturi (magistratura va doktorantura)",
+  "provider": "Korea International Cooperation Agency (KOICA)",
+  "website": "https://www.koica.go.kr/ciat/index.do",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Koreya xalqaro hamkorlik agentligi (KOICA) Koreya universitetlari bilan hamkorlikda; O'zbekistonda nomzodlar hukumat tavsiyasi orqali tanlanadi.",
+  "value": {
+   "value_text": "Korea International Cooperation Agency (KOICA)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.samdu.uz/en/grants/60662",
+    "quote": "The Korea International Cooperation Agency (KOICA) is pleased to announce that it is organizing a long-term Master’s and PhD program in collaboration with Korean universities.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KOICA Scholarship Program (Master's & Doctoral)",
+  "name_uz": "KOICA stipendiya dasturi (magistratura va doktorantura)",
+  "provider": "Korea International Cooperation Agency (KOICA)",
+  "website": "https://www.koica.go.kr/ciat/index.do",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: KOICA CIAT (www.koica.go.kr/ciat) – har yili iyun oyida yangi yo'riqnoma (2027 KOICA Scholarship Program Guideline) e'lon qilinadi.",
+  "value": {
+   "value_text": "https://www.koica.go.kr/ciat/index.do",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.koica.go.kr/ciat/7815/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGY2lhdCUyRjE5NTIlMkYzOTA1NTIlMkZhcnRjbFZpZXcuZG8lM0ZwYWdlJTNEMSUyNnNyY2hDb2x1bW4lM0QlMjZzcmNoV3JkJTNEJTI2YmJzQ2xTZXElM0QlMjZiYnNPcGVuV3JkU2VxJTNEJTI2cmdzQmduZGVTdHIlM0QlMjZyZ3NFbmRkZVN0ciUzRCUyNmlzVmlld01pbmUlM0RmYWxzZSUyNnBhc3N3b3JkJTNEJTI2",
+    "quote": "[Scholarship Program] 2027 KOICA Application Guideline and Application Form",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KOICA Scholarship Program (Master's & Doctoral)",
+  "name_uz": "KOICA stipendiya dasturi (magistratura va doktorantura)",
+  "provider": "Korea International Cooperation Agency (KOICA)",
+  "website": "https://www.koica.go.kr/ciat/index.do",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq grant: o'qish to'lovi, oylik stipendiya, aviachipta, yotoqxona, joylashish puli, sug'urta va o'quv tadbirlari.",
+  "value": {
+   "value_text": "Full: tuition, monthly allowance, airfare, accommodation, settlement allowance, insurance",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/2026/06/17/koica-scholarship-program/",
+    "quote": "The scholarships include tuition, monthly allowance, air fare, accommodation, settlement allowance, scholarship competition grants, insurance, and extracurricular activities.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KOICA Scholarship Program (Master's & Doctoral)",
+  "name_uz": "KOICA stipendiya dasturi (magistratura va doktorantura)",
+  "provider": "Korea International Cooperation Agency (KOICA)",
+  "website": "https://www.koica.go.kr/ciat/index.do",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura (asosan 1–2 yillik ingliz tilidagi dasturlar, masalan KDI School) va doktorantura (faqat avval KOICA magistraturasini tamomlaganlar uchun).",
+  "value": {
+   "value_text": "Master's, PhD",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/2026/06/17/koica-scholarship-program/",
+    "quote": "KOICA is offering 11 masters and 4 doctoral programs in this recruitment.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KOICA Scholarship Program (Master's & Doctoral)",
+  "name_uz": "KOICA stipendiya dasturi (magistratura va doktorantura)",
+  "provider": "Korea International Cooperation Agency (KOICA)",
+  "website": "https://www.koica.go.kr/ciat/index.do",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Rivojlanish siyosati, davlat boshqaruvi, iqtisod, qishloq xo'jaligi, sog'liqni saqlash, muhandislik va boshqa KOICA ro'yxatidagi dasturlar (har yili ro'yxat o'zgaradi).",
+  "value": {
+   "value_text": "Development-related programmes listed each year",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "social_sciences",
+    "business",
+    "engineering",
+    "agriculture",
+    "medicine",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/2026/06/17/koica-scholarship-program/",
+    "quote": "See the official website for the programs offered by the participating universities.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KOICA Scholarship Program (Master's & Doctoral)",
+  "name_uz": "KOICA stipendiya dasturi (magistratura va doktorantura)",
+  "provider": "Korea International Cooperation Agency (KOICA)",
+  "website": "https://www.koica.go.kr/ciat/index.do",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha. O'zbekiston fuqarolari (davlat xizmatchilari, davlat muassasalari va ilmiy institutlar xodimlari) O'zbekiston hukumati tavsiyasi bilan topshiradi; yosh 40 gacha tavsiya etiladi.",
+  "value": {
+   "value_text": "Uzbek citizens, public officials, with government recommendation",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.samdu.uz/en/grants/60662",
+    "quote": "Citizens of the Republic of Uzbekistan",
+    "language": "en"
+   },
+   {
+    "url": "https://gov.uz/en/urmon/news/view/93756",
+    "quote": "The Korea International Cooperation Agency (KOICA) is selecting students from Uzbekistan who wish to pursue master's and doctoral studies",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KOICA Scholarship Program (Master's & Doctoral)",
+  "name_uz": "KOICA stipendiya dasturi (magistratura va doktorantura)",
+  "provider": "Korea International Cooperation Agency (KOICA)",
+  "website": "https://www.koica.go.kr/ciat/index.do",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Muddatni KOICA ning mamlakat ofisi belgilaydi: 2027–2028 o'quv yili uchun umumiy muddat ~2026-yil 31-iyul; O'zbekistonda oldingi tanlovlar 2025-yil 18-iyun va 10-noyabrda yopilgan. Har yili yoz/kuzda.",
+  "value": {
+   "value_text": "Around July 31, 2026 (country office sets exact date); recurring annually",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/2026/06/17/koica-scholarship-program/",
+    "quote": "Annual deadline 31 July 2026 Course starts AY 2027/ 2028",
+    "language": "en"
+   },
+   {
+    "url": "https://gov.uz/en/urmon/news/view/93756",
+    "quote": "Application deadline: By 18:00, November 10, 2025",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KOICA Scholarship Program (Master's & Doctoral)",
+  "name_uz": "KOICA stipendiya dasturi (magistratura va doktorantura)",
+  "provider": "Korea International Cooperation Agency (KOICA)",
+  "website": "https://www.koica.go.kr/ciat/index.do",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "KOICA ariza shakli, ish joyidan rasmiy xat, pasport nusxasi, universitetning ariza shakli va u talab qiladigan hujjatlar (diplom, transkript, til sertifikati).",
+  "value": {
+   "value_text": "KOICA application form, official letter from employer, passport copy, university application documents",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "KOICA application form",
+    "Official letter from employer",
+    "Passport copy",
+    "University application form and documents"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.samdu.uz/en/grants/60662",
+    "quote": "-KOICA Application Form Official Letter from the Place of Employment -Scanned Copy of the Applicant's Passport",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KOICA Scholarship Program (Master's & Doctoral)",
+  "name_uz": "KOICA stipendiya dasturi (magistratura va doktorantura)",
+  "provider": "Korea International Cooperation Agency (KOICA)",
+  "website": "https://www.koica.go.kr/ciat/index.do",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Hujjatlar 100 ballik tizimda baholanadi, til sertifikati (IELTS, TOEFL, TOPIK) uchun qo'shimcha ball; so'ng universitet saralashi.",
+  "value": {
+   "value_text": "100-point document evaluation, bonus for language certificates, then university selection",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gov.uz/en/urmon/news/view/93756",
+    "quote": "Total: 100-point system Additional (bonus) points: Language certificate (IELTS, TOEFL, TOPIK, etc.)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Academy of Korean Studies Graduate School Scholarship for International Students",
+  "name_uz": "Koreyashunoslik akademiyasi (AKS) magistratura/doktorantura stipendiyasi",
+  "provider": "The Academy of Korean Studies (AKS)",
+  "website": "https://www.aks.ac.kr",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Koreya Ta'lim vazirligi qoshidagi davlat muassasasi – Koreyashunoslik akademiyasi Koreyashunoslik oliy maktabi.",
+  "value": {
+   "value_text": "The Academy of Korean Studies – Graduate School of Korean Studies",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mofa.go.kr/hk-en/brd/m_1495/view.do?seq=761544",
+    "quote": "The Graduate School of Korean Studies at the Academy of Korean Studies, a public institution under the Ministry of Education",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Academy of Korean Studies Graduate School Scholarship for International Students",
+  "name_uz": "Koreyashunoslik akademiyasi (AKS) magistratura/doktorantura stipendiyasi",
+  "provider": "The Academy of Korean Studies (AKS)",
+  "website": "https://www.aks.ac.kr",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://www.aks.ac.kr (aloqa: admission_intl@aks.ac.kr).",
+  "value": {
+   "value_text": "https://www.aks.ac.kr",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.cakec.com/single-post/the-academy-of-korean-studies-2027-special-admission-guidelines-for-the-graduate-school-of-korean?lang=en",
+    "quote": "Email: admission_intl@aks.ac.kr",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Academy of Korean Studies Graduate School Scholarship for International Students",
+  "name_uz": "Koreyashunoslik akademiyasi (AKS) magistratura/doktorantura stipendiyasi",
+  "provider": "The Academy of Korean Studies (AKS)",
+  "website": "https://www.aks.ac.kr",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Barcha qabul qilingan xorijiy talabalarga butun o'qish davrida o'qish to'lovi to'liq kechiriladi; 15 nafar yangi talabaga 1 yil davomida oylik stipendiya ham beriladi.",
+  "value": {
+   "value_text": "Full tuition waiver for all; living stipend for 15 students (1 year)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.cakec.com/single-post/the-academy-of-korean-studies-2027-special-admission-guidelines-for-the-graduate-school-of-korean?lang=en",
+    "quote": "Full tuition waiver for the entire study period for all admitted students",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mofa.go.kr/hk-en/brd/m_1495/view.do?seq=761544",
+    "quote": "All international students are granted a full tuition waiver",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Academy of Korean Studies Graduate School Scholarship for International Students",
+  "name_uz": "Koreyashunoslik akademiyasi (AKS) magistratura/doktorantura stipendiyasi",
+  "provider": "The Academy of Korean Studies (AKS)",
+  "website": "https://www.aks.ac.kr",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "O'qish to'lovi to'liq; 15 nafar yangi talabaga 1 yil davomida oyiga 800 000 KRW stipendiya.",
+  "value": {
+   "value_text": "Tuition waiver + KRW 800,000/month for 15 students (1 year)",
+   "number_min": 800000,
+   "number_max": null,
+   "unit": "KRW/month",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.cakec.com/single-post/the-academy-of-korean-studies-2027-special-admission-guidelines-for-the-graduate-school-of-korean?lang=en",
+    "quote": "15 newly admitted students will receive a Korean Government Scholarship for one year, including a monthly living stipend of KRW 800,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Academy of Korean Studies Graduate School Scholarship for International Students",
+  "name_uz": "Koreyashunoslik akademiyasi (AKS) magistratura/doktorantura stipendiyasi",
+  "provider": "The Academy of Korean Studies (AKS)",
+  "website": "https://www.aks.ac.kr",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura va doktorantura.",
+  "value": {
+   "value_text": "Master's, PhD",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.cakec.com/single-post/the-academy-of-korean-studies-2027-special-admission-guidelines-for-the-graduate-school-of-korean?lang=en",
+    "quote": "Degree Programs Master’s or Doctoral Degree Program",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Academy of Korean Studies Graduate School Scholarship for International Students",
+  "name_uz": "Koreyashunoslik akademiyasi (AKS) magistratura/doktorantura stipendiyasi",
+  "provider": "The Academy of Korean Studies (AKS)",
+  "website": "https://www.aks.ac.kr",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Koreyaga oid gumanitar va ijtimoiy fanlar bo'yicha 13 ta mutaxassislik.",
+  "value": {
+   "value_text": "Korean-related humanities and social sciences",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.cakec.com/single-post/the-academy-of-korean-studies-2027-special-admission-guidelines-for-the-graduate-school-of-korean?lang=en",
+    "quote": "13 majors in Korean-related humanities and social sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Academy of Korean Studies Graduate School Scholarship for International Students",
+  "name_uz": "Koreyashunoslik akademiyasi (AKS) magistratura/doktorantura stipendiyasi",
+  "provider": "The Academy of Korean Studies (AKS)",
+  "website": "https://www.aks.ac.kr",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – barcha xorijiy fuqarolar (shu jumladan O'zbekiston) va xorijdagi koreyslar uchun ochiq.",
+  "value": {
+   "value_text": "Open to all international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.cakec.com/single-post/the-academy-of-korean-studies-2027-special-admission-guidelines-for-the-graduate-school-of-korean?lang=en",
+    "quote": "Scholarships for International Students and Overseas Koreans",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Academy of Korean Studies Graduate School Scholarship for International Students",
+  "name_uz": "Koreyashunoslik akademiyasi (AKS) magistratura/doktorantura stipendiyasi",
+  "provider": "The Academy of Korean Studies (AKS)",
+  "website": "https://www.aks.ac.kr",
+  "recurring": true,
+  "attribute": "min_ielts",
+  "value_uz": "Korean Cultural Studies uchun: IELTS Academic 6.5 yoki TOEFL iBT 80; boshqa mutaxassisliklar uchun TOPIK 4-daraja.",
+  "value": {
+   "value_text": "IELTS 6.5 (Korean Cultural Studies) / TOPIK 4 for other majors",
+   "number_min": 6.5,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mofa.go.kr/hk-en/brd/m_1495/view.do?seq=761544",
+    "quote": "Applicants for Korean Cultural Studies: TOEFL iBT 80, IELTS Academic 6.5, or TEPS 301",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Academy of Korean Studies Graduate School Scholarship for International Students",
+  "name_uz": "Koreyashunoslik akademiyasi (AKS) magistratura/doktorantura stipendiyasi",
+  "provider": "The Academy of Korean Studies (AKS)",
+  "website": "https://www.aks.ac.kr",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2027 bahor qabuli: 2026-yil 31-avgust – 18-sentyabr; 2027 kuz qabuli: 2027-yil 8–19-mart. Har yili ikki marta (mart va avgust–sentyabr).",
+  "value": {
+   "value_text": "Fall 2027 intake: Mar 8–19, 2027; Spring intake: Aug 31–Sep 18, 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-19",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.cakec.com/single-post/the-academy-of-korean-studies-2027-special-admission-guidelines-for-the-graduate-school-of-korean?lang=en",
+    "quote": "2027 Fall Special Admission (Admission Date: September 1, 2027): March 8 – 19, 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KAIST Scholarship for International Undergraduates",
+  "name_uz": "KAIST xalqaro bakalavrlar stipendiyasi",
+  "provider": "KAIST",
+  "website": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+  "university": "KAIST",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "KAIST (Daejeon) – universitet stipendiyasi.",
+  "value": {
+   "value_text": "KAIST",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+    "quote": "We offer KAIST Scholarships to admitted students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KAIST Scholarship for International Undergraduates",
+  "name_uz": "KAIST xalqaro bakalavrlar stipendiyasi",
+  "provider": "KAIST",
+  "website": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+  "university": "KAIST",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+  "value": {
+   "value_text": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+    "quote": "Just check “KAIST scholarship” on the Statement of Financial Resources section on online application for admission",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KAIST Scholarship for International Undergraduates",
+  "name_uz": "KAIST xalqaro bakalavrlar stipendiyasi",
+  "provider": "KAIST",
+  "website": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+  "university": "KAIST",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: 8 semestr o'qish to'lovidan ozod + oylik yashash puli + tibbiy sug'urta.",
+  "value": {
+   "value_text": "Full",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+    "quote": "Full tuition fee: tuition exemption for 8 semesters Living expenses: 350,000 KRW per month",
+    "language": "en"
+   },
+   {
+    "url": "https://kaistscholarship.com/wp-content/uploads/2026/08/KAIST-Undergraduate-Admissions-Guide-for-2027.pdf",
+    "quote": "All international students receive full financial support, including tuition and living expenses.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KAIST Scholarship for International Undergraduates",
+  "name_uz": "KAIST xalqaro bakalavrlar stipendiyasi",
+  "provider": "KAIST",
+  "website": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+  "university": "KAIST",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oyiga 350 000 KRW stipendiya + o'qish to'lovi (semestriga 3 433 000 KRW) qoplanadi; yiliga jami ~11,7 mln KRW.",
+  "value": {
+   "value_text": "KRW 350,000/month + tuition KRW 6.87M/yr",
+   "number_min": 350000,
+   "number_max": 350000,
+   "unit": "KRW/month",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/coa",
+    "quote": "Monthly Stipend 2,100,000 2,100,000 4,200,000 KRW 350,000 * 12 Months",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+    "quote": "Living expenses: 350,000 KRW per month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KAIST Scholarship for International Undergraduates",
+  "name_uz": "KAIST xalqaro bakalavrlar stipendiyasi",
+  "provider": "KAIST",
+  "website": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+  "university": "KAIST",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat.",
+  "value": {
+   "value_text": "Bachelor",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+    "quote": "Eligibility Applicants of International Student Admission",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KAIST Scholarship for International Undergraduates",
+  "name_uz": "KAIST xalqaro bakalavrlar stipendiyasi",
+  "provider": "KAIST",
+  "website": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+  "university": "KAIST",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Fan va muhandislik (STEM) yo'nalishlari.",
+  "value": {
+   "value_text": "STEM",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kaistscholarship.com/wp-content/uploads/2026/08/KAIST-Undergraduate-Admissions-Guide-for-2027.pdf",
+    "quote": "Students enter KAIST without declaring a major and have the opportunity to explore various STEM fields",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KAIST Scholarship for International Undergraduates",
+  "name_uz": "KAIST xalqaro bakalavrlar stipendiyasi",
+  "provider": "KAIST",
+  "website": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+  "university": "KAIST",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – barcha xalqaro abituriyentlar (Koreya fuqarosi bo'lmaganlar) uchun; qabul qilinganda avtomatik.",
+  "value": {
+   "value_text": "All international applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+    "quote": "Upon being selected for admission, you will automatically be entitled to the KAIST Scholarship.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KAIST Scholarship for International Undergraduates",
+  "name_uz": "KAIST xalqaro bakalavrlar stipendiyasi",
+  "provider": "KAIST",
+  "website": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+  "university": "KAIST",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Qabul muddati bilan bir xil: Regular yo'nalish 2027-yil 14-yanvar 18:00 KST (kuz 2027). Har yili Early (oktyabr) va Regular (yanvar).",
+  "value": {
+   "value_text": "Same as admission: Regular track Jan 14, 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-14",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kaistscholarship.com/wp-content/uploads/2026/08/KAIST-Undergraduate-Admissions-Guide-for-2027.pdf",
+    "quote": "Nov. 10 2026 Jan. 14 2027 (6:00 PM, KST)",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+    "quote": "Application Period Same as Admission Application",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KAIST Scholarship for International Undergraduates",
+  "name_uz": "KAIST xalqaro bakalavrlar stipendiyasi",
+  "provider": "KAIST",
+  "website": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+  "university": "KAIST",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Alohida ariza yo'q; qabul jarayonida baholanadi. Davom ettirish sharti: 1-kursdan keyin GPA ≥2.7/4.3.",
+  "value": {
+   "value_text": "Automatic with admission; keep GPA ≥2.7/4.3",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+    "quote": "Students must maintain GPA over 2.7 out of 4.3 at KAIST after their freshman year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "POSTECH International Undergraduate Scholarship",
+  "name_uz": "POSTECH xalqaro bakalavrlar stipendiyasi",
+  "provider": "POSTECH",
+  "website": "https://postech.ac.kr/eng/admission-aid/scholarship_information.do",
+  "university": "POSTECH",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "POSTECH (Pohang).",
+  "value": {
+   "value_text": "POSTECH",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://postech.ac.kr/eng/admission-aid/scholarship_information.do",
+    "quote": "International students who are admitted through the international undergraduate admission track.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "POSTECH International Undergraduate Scholarship",
+  "name_uz": "POSTECH xalqaro bakalavrlar stipendiyasi",
+  "provider": "POSTECH",
+  "website": "https://postech.ac.kr/eng/admission-aid/scholarship_information.do",
+  "university": "POSTECH",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://postech.ac.kr/eng/admission-aid/scholarship_information.do",
+  "value": {
+   "value_text": "https://postech.ac.kr/eng/admission-aid/scholarship_information.do",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://postech.ac.kr/eng/admission-aid/scholarship_information.do",
+    "quote": "International Undergraduate Scholarships",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "POSTECH International Undergraduate Scholarship",
+  "name_uz": "POSTECH xalqaro bakalavrlar stipendiyasi",
+  "provider": "POSTECH",
+  "website": "https://postech.ac.kr/eng/admission-aid/scholarship_information.do",
+  "university": "POSTECH",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovi 8 semestrgacha + oyiga 500 000 KRW yashash puli.",
+  "value": {
+   "value_text": "Full",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://postech.ac.kr/eng/admission-aid/scholarship_information.do",
+    "quote": "All admitted international students at POSTECH receive full scholarships upon enrollment.",
+    "language": "en"
+   },
+   {
+    "url": "https://adm-iu.postech.ac.kr/user/comm/menu/4a69b7aee6a156d3c2ddb7413544ab2c/content/index.do",
+    "quote": "Living Allowance 3,000,000 3,000,000 6,000,000 KRW 500,000 per month × 12 months",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "POSTECH International Undergraduate Scholarship",
+  "name_uz": "POSTECH xalqaro bakalavrlar stipendiyasi",
+  "provider": "POSTECH",
+  "website": "https://postech.ac.kr/eng/admission-aid/scholarship_information.do",
+  "university": "POSTECH",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oyiga 500 000 KRW + o'qish to'lovi (yiliga 5 580 000 KRW) qoplanadi; yiliga jami 11 580 000 KRW.",
+  "value": {
+   "value_text": "KRW 500,000/month + tuition",
+   "number_min": 500000,
+   "number_max": 500000,
+   "unit": "KRW/month",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://adm-iu.postech.ac.kr/user/comm/menu/4a69b7aee6a156d3c2ddb7413544ab2c/content/index.do",
+    "quote": "Subtotal (B) 5,790,000 5,790,000 11,580,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "POSTECH International Undergraduate Scholarship",
+  "name_uz": "POSTECH xalqaro bakalavrlar stipendiyasi",
+  "provider": "POSTECH",
+  "website": "https://postech.ac.kr/eng/admission-aid/scholarship_information.do",
+  "university": "POSTECH",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat.",
+  "value": {
+   "value_text": "Bachelor",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://postech.ac.kr/eng/admission-aid/scholarship_information.do",
+    "quote": "International students who are admitted through the international undergraduate admission track.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "POSTECH International Undergraduate Scholarship",
+  "name_uz": "POSTECH xalqaro bakalavrlar stipendiyasi",
+  "provider": "POSTECH",
+  "website": "https://postech.ac.kr/eng/admission-aid/scholarship_information.do",
+  "university": "POSTECH",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Fan va muhandislik.",
+  "value": {
+   "value_text": "STEM",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://postech.ac.kr/eng/admission-aid/scholarship_information.do",
+    "quote": "Scholarship system that nurtures global leaders through diverse opportunities",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "POSTECH International Undergraduate Scholarship",
+  "name_uz": "POSTECH xalqaro bakalavrlar stipendiyasi",
+  "provider": "POSTECH",
+  "website": "https://postech.ac.kr/eng/admission-aid/scholarship_information.do",
+  "university": "POSTECH",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – xalqaro qabul orqali kirgan barcha chet elliklar.",
+  "value": {
+   "value_text": "All international admits",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://postech.ac.kr/eng/admission-aid/scholarship_information.do",
+    "quote": "All admitted international students at POSTECH receive full scholarships upon enrollment.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "POSTECH International Undergraduate Scholarship",
+  "name_uz": "POSTECH xalqaro bakalavrlar stipendiyasi",
+  "provider": "POSTECH",
+  "website": "https://postech.ac.kr/eng/admission-aid/scholarship_information.do",
+  "university": "POSTECH",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Qabul bilan bir xil: kuz 2027 – taxminan 2027-yil mart oxiri – aprel boshi (bahor 2027 qabuli 2-sentyabr 2026 yopilgan).",
+  "value": {
+   "value_text": "Fall 2027 admission: late March – early April 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-05",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://adm-iu.postech.ac.kr/user/comm/menu/3317587a17a23d4dacdb9ffc4762bf4a/content/index.do",
+    "quote": "Application Period Late March 2027 – Early April 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "UNIST Global Uni-Star Scholarship",
+  "name_uz": "UNIST Global Uni-Star stipendiyasi",
+  "provider": "UNIST",
+  "website": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+  "university": "UNIST",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "UNIST (Ulsan).",
+  "value": {
+   "value_text": "UNIST",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+    "quote": "All Freshmen gets full scholarship in their 1st term",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "UNIST Global Uni-Star Scholarship",
+  "name_uz": "UNIST Global Uni-Star stipendiyasi",
+  "provider": "UNIST",
+  "website": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+  "university": "UNIST",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+  "value": {
+   "value_text": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+    "quote": "Global Uni-Star Scholarship [Gold] 630,000KRW a month with meals",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "UNIST Global Uni-Star Scholarship",
+  "name_uz": "UNIST Global Uni-Star stipendiyasi",
+  "provider": "UNIST",
+  "website": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+  "university": "UNIST",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovi ozod + oylik yashash puli + ovqat + tibbiy sug'urta qaytariladi.",
+  "value": {
+   "value_text": "Full",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+    "quote": "Tuition Fees Fully waived",
+    "language": "en"
+   },
+   {
+    "url": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+    "quote": "During semester, 2 meals per day will be provided",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "UNIST Global Uni-Star Scholarship",
+  "name_uz": "UNIST Global Uni-Star stipendiyasi",
+  "provider": "UNIST",
+  "website": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+  "university": "UNIST",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oylik: Gold 630 000 KRW, Silver 330 000 KRW, Global Dream 130 000 KRW (ovqat bilan); sug'urta 75 000 KRW/oy qaytariladi.",
+  "value": {
+   "value_text": "KRW 130,000–630,000/month",
+   "number_min": 130000,
+   "number_max": 630000,
+   "unit": "KRW/month",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+    "quote": "Global Uni-Star Scholarship [Silver] 330,000KRW a month with meals",
+    "language": "en"
+   },
+   {
+    "url": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+    "quote": "Global Dream Scholarship 130,000KRW a month with meals",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "UNIST Global Uni-Star Scholarship",
+  "name_uz": "UNIST Global Uni-Star stipendiyasi",
+  "provider": "UNIST",
+  "website": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+  "university": "UNIST",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat.",
+  "value": {
+   "value_text": "Bachelor",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do?mode=download&articleNo=306812&attachNo=591437",
+    "quote": "Fall 2027 Undergraduate Admission Guideline for International Applicants",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "UNIST Global Uni-Star Scholarship",
+  "name_uz": "UNIST Global Uni-Star stipendiyasi",
+  "provider": "UNIST",
+  "website": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+  "university": "UNIST",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Fan, muhandislik va biznes.",
+  "value": {
+   "value_text": "STEM + business",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+    "quote": "Engineering Field: 3,316,500KRW Business Field: 2,795,500KRW",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "UNIST Global Uni-Star Scholarship",
+  "name_uz": "UNIST Global Uni-Star stipendiyasi",
+  "provider": "UNIST",
+  "website": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+  "university": "UNIST",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – barcha xalqaro birinchi kurs talabalari (ota-onasi Koreya fuqarosi bo'lmagan chet elliklar).",
+  "value": {
+   "value_text": "All international freshmen",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do?mode=download&articleNo=306812&attachNo=591437",
+    "quote": "For applicants with Foreign Citizenship: Neither of the applicant’s parents is a Korean citizen.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "UNIST Global Uni-Star Scholarship",
+  "name_uz": "UNIST Global Uni-Star stipendiyasi",
+  "provider": "UNIST",
+  "website": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+  "university": "UNIST",
+  "recurring": true,
+  "attribute": "min_gpa",
+  "value_uz": "Davom ettirish: oldingi semestrda 12 kredit va GPA ≥2.7/4.3 (to'liq), ≥2.0 (yarim). 5 ballik tizimda ~3.1.",
+  "value": {
+   "value_text": "GPA 2.7/4.3 to keep full scholarship",
+   "number_min": 3.1,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+    "quote": "Acquired credits: 12 GPA: 2.7 or above All Freshmen gets full scholarship in their 1st term",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "UNIST Global Uni-Star Scholarship",
+  "name_uz": "UNIST Global Uni-Star stipendiyasi",
+  "provider": "UNIST",
+  "website": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+  "university": "UNIST",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Qabul bilan bir xil: kuz 2027 – 2027-yil 22-yanvar 16:00 KST. Har yili dekabr–yanvar.",
+  "value": {
+   "value_text": "Jan 22, 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-22",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do?mode=download&articleNo=306812&attachNo=591437",
+    "quote": "Online application Dec. 2, 2026 (Wed) 9:00 - Jan. 22, 2027 (Fri) 16:00 (KST)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "GIST International Undergraduate Scholarship",
+  "name_uz": "GIST xalqaro bakalavrlar stipendiyasi",
+  "provider": "GIST",
+  "website": "https://www.gist.ac.kr/iuadm/html/sub03/0301.html",
+  "university": "Gwangju Institute of Science and Technology",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "GIST (Gwangju).",
+  "value": {
+   "value_text": "GIST",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gist.ac.kr/iuadm/html/sub03/0301.html",
+    "quote": "Granted to all international students without any conditions",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "GIST International Undergraduate Scholarship",
+  "name_uz": "GIST xalqaro bakalavrlar stipendiyasi",
+  "provider": "GIST",
+  "website": "https://www.gist.ac.kr/iuadm/html/sub03/0301.html",
+  "university": "Gwangju Institute of Science and Technology",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://www.gist.ac.kr/iuadm/html/sub03/0301.html",
+  "value": {
+   "value_text": "https://www.gist.ac.kr/iuadm/html/sub03/0301.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gist.ac.kr/iuadm/html/sub03/0301.html",
+    "quote": "Tuition fees and allowances are supported for 8 semesters.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "GIST International Undergraduate Scholarship",
+  "name_uz": "GIST xalqaro bakalavrlar stipendiyasi",
+  "provider": "GIST",
+  "website": "https://www.gist.ac.kr/iuadm/html/sub03/0301.html",
+  "university": "Gwangju Institute of Science and Technology",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovi, oylik nafaqalar, ovqat puli, joylashish puli, bir tomonlama aviachipta (8 semestr).",
+  "value": {
+   "value_text": "Full",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gist.ac.kr/iuadm/html/sub03/0301.html",
+    "quote": "Tuition fee Fully waived Granted to all international students without any conditions",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "GIST International Undergraduate Scholarship",
+  "name_uz": "GIST xalqaro bakalavrlar stipendiyasi",
+  "provider": "GIST",
+  "website": "https://www.gist.ac.kr/iuadm/html/sub03/0301.html",
+  "university": "Gwangju Institute of Science and Technology",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oyiga: 130 000 KRW talaba nafaqasi + 270 000 KRW ovqat + 130 000 KRW xalqaro nafaqa (GPA ≥3.0/4.5) = 530 000 KRW gacha; 200 000 KRW joylashish puli.",
+  "value": {
+   "value_text": "Up to KRW 530,000/month",
+   "number_min": 400000,
+   "number_max": 530000,
+   "unit": "KRW/month",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gist.ac.kr/iuadm/html/sub03/0301.html",
+    "quote": "Meal allowance ₩270,000/month International allowance ₩130,000/month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "GIST International Undergraduate Scholarship",
+  "name_uz": "GIST xalqaro bakalavrlar stipendiyasi",
+  "provider": "GIST",
+  "website": "https://www.gist.ac.kr/iuadm/html/sub03/0301.html",
+  "university": "Gwangju Institute of Science and Technology",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat.",
+  "value": {
+   "value_text": "Bachelor",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gist.ac.kr/iuadm/html/sub02/0202.html",
+    "quote": "Online Application 2025.11.24. ~ 2026.1.23.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "GIST International Undergraduate Scholarship",
+  "name_uz": "GIST xalqaro bakalavrlar stipendiyasi",
+  "provider": "GIST",
+  "website": "https://www.gist.ac.kr/iuadm/html/sub03/0301.html",
+  "university": "Gwangju Institute of Science and Technology",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Fan va muhandislik.",
+  "value": {
+   "value_text": "STEM",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gist.ac.kr/iuadm/html/sub03/0301.html",
+    "quote": "Gained at least 11 credits in the previous semester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "GIST International Undergraduate Scholarship",
+  "name_uz": "GIST xalqaro bakalavrlar stipendiyasi",
+  "provider": "GIST",
+  "website": "https://www.gist.ac.kr/iuadm/html/sub03/0301.html",
+  "university": "Gwangju Institute of Science and Technology",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – shartsiz barcha xalqaro talabalarga.",
+  "value": {
+   "value_text": "All international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.gist.ac.kr/iuadm/html/sub03/0301.html",
+    "quote": "Granted to all international students without any conditions",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "GIST International Undergraduate Scholarship",
+  "name_uz": "GIST xalqaro bakalavrlar stipendiyasi",
+  "provider": "GIST",
+  "website": "https://www.gist.ac.kr/iuadm/html/sub03/0301.html",
+  "university": "Gwangju Institute of Science and Technology",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Kuz qabuli: noyabr oxiri – yanvar oxiri (kuz 2026: 23-yanvar 2026); bahor 2027 turi 7-oktyabr 2026 da yopilgan. Kuz 2027 sanalari e'lon qilinadi.",
+  "value": {
+   "value_text": "Spring 2027 round closed Oct 7, 2026; fall cycle ~late January",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-10-07",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/korean-universities-open-spring-2027-admissions-for-international-students/12863631",
+    "quote": "GIST Sept. 7-Oct. 7 Dec. 4",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gist.ac.kr/iuadm/html/sub02/0202.html",
+    "quote": "Online Application 2025.11.24. ~ 2026.1.23.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "SNU Graduate Scholarship for Foreign Students (GSFS)",
+  "name_uz": "SNU xorijlik magistrantlar stipendiyasi (GSFS)",
+  "provider": "Seoul National University",
+  "website": "https://oga.snu.ac.kr/scholarship-finder",
+  "university": "Seoul National University",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Seul milliy universiteti, Xalqaro ishlar boshqarmasi (OGA).",
+  "value": {
+   "value_text": "Seoul National University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf",
+    "quote": "Inquiries about Scholarships Office of Global Affairs (https://oga.snu.ac.kr/scholarship-finder)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "SNU Graduate Scholarship for Foreign Students (GSFS)",
+  "name_uz": "SNU xorijlik magistrantlar stipendiyasi (GSFS)",
+  "provider": "Seoul National University",
+  "website": "https://oga.snu.ac.kr/scholarship-finder",
+  "university": "Seoul National University",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://oga.snu.ac.kr/scholarship-finder",
+  "value": {
+   "value_text": "https://oga.snu.ac.kr/scholarship-finder",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf",
+    "quote": "Inquiries about Scholarships Office of Global Affairs (https://oga.snu.ac.kr/scholarship-finder)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "SNU Graduate Scholarship for Foreign Students (GSFS)",
+  "name_uz": "SNU xorijlik magistrantlar stipendiyasi (GSFS)",
+  "provider": "Seoul National University",
+  "website": "https://oga.snu.ac.kr/scholarship-finder",
+  "university": "Seoul National University",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "4 semestrgacha to'liq o'qish to'lovi + kichik stipendiya (qisman grant: yashash xarajatlari to'liq qoplanmaydi).",
+  "value": {
+   "value_text": "Full tuition up to 4 semesters + small stipend",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf",
+    "quote": "Scholarship details: Full tuition fee for up to four semesters, and a monthly stipend of at least KRW 500,000 per year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "SNU Graduate Scholarship for Foreign Students (GSFS)",
+  "name_uz": "SNU xorijlik magistrantlar stipendiyasi (GSFS)",
+  "provider": "Seoul National University",
+  "website": "https://oga.snu.ac.kr/scholarship-finder",
+  "university": "Seoul National University",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "O'qish to'lovi to'liq (semestriga 3,3–6,1 mln KRW) + yiliga kamida 500 000 KRW stipendiya (fakultetga qarab).",
+  "value": {
+   "value_text": "Full tuition + stipend ≥ KRW 500,000/year",
+   "number_min": 500000,
+   "number_max": null,
+   "unit": "KRW/year",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf",
+    "quote": "Full tuition fee for up to four semesters, and a monthly stipend of at least KRW 500,000 per year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "SNU Graduate Scholarship for Foreign Students (GSFS)",
+  "name_uz": "SNU xorijlik magistrantlar stipendiyasi (GSFS)",
+  "provider": "Seoul National University",
+  "website": "https://oga.snu.ac.kr/scholarship-finder",
+  "university": "Seoul National University",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura va doktorantura (bitiruv dasturlari).",
+  "value": {
+   "value_text": "Master's, PhD",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf",
+    "quote": "Graduate Scholarship for Foreign Students (GSFS):",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "SNU Graduate Scholarship for Foreign Students (GSFS)",
+  "name_uz": "SNU xorijlik magistrantlar stipendiyasi (GSFS)",
+  "provider": "Seoul National University",
+  "website": "https://oga.snu.ac.kr/scholarship-finder",
+  "university": "Seoul National University",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": "All",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf",
+    "quote": "Available during online application.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "SNU Graduate Scholarship for Foreign Students (GSFS)",
+  "name_uz": "SNU xorijlik magistrantlar stipendiyasi (GSFS)",
+  "provider": "Seoul National University",
+  "website": "https://oga.snu.ac.kr/scholarship-finder",
+  "university": "Seoul National University",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – Koreyada avval o'qimagan International Admission I abituriyentlari.",
+  "value": {
+   "value_text": "International Admission I applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf",
+    "quote": "Eligibility: International Admission I applicants who have no prior enrollment or graduation experience at any educational institution in Korea.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "SNU Graduate Scholarship for Foreign Students (GSFS)",
+  "name_uz": "SNU xorijlik magistrantlar stipendiyasi (GSFS)",
+  "provider": "Seoul National University",
+  "website": "https://oga.snu.ac.kr/scholarship-finder",
+  "university": "Seoul National University",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Qabul arizasi bilan birga (stipendiya bo'limida belgilanadi): bahor 2027 – 2026-yil 9-iyul 17:00 KST. Har yili bahor (iyul) va kuz qabullari.",
+  "value": {
+   "value_text": "With admission application: Jul 9, 2026 (Spring 2027)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-09",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf",
+    "quote": "Monday, July 6, 2026, 10:00 – Thursday, July 9, 2026, 17:00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "SNU President Fellowship (SPF)",
+  "name_uz": "SNU Prezident fellowship (SPF)",
+  "provider": "Seoul National University",
+  "website": "https://oga.snu.ac.kr/scholarship-finder",
+  "university": "Seoul National University",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Seul milliy universiteti.",
+  "value": {
+   "value_text": "Seoul National University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf",
+    "quote": "SNU President Fellowship Program (SPF):",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "SNU President Fellowship (SPF)",
+  "name_uz": "SNU Prezident fellowship (SPF)",
+  "provider": "Seoul National University",
+  "website": "https://oga.snu.ac.kr/scholarship-finder",
+  "university": "Seoul National University",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: 6 semestr o'qish to'lovi, oylik stipendiya, aviachipta, sug'urta, koreys tili, bolalar uchun yordam.",
+  "value": {
+   "value_text": "Full",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf",
+    "quote": "round-trip airfare, national health insurance coverage, Korean language training, and child care support.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "SNU President Fellowship (SPF)",
+  "name_uz": "SNU Prezident fellowship (SPF)",
+  "provider": "Seoul National University",
+  "website": "https://oga.snu.ac.kr/scholarship-finder",
+  "university": "Seoul National University",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oyiga 1 500 000–2 000 000 KRW, 3–4 yil.",
+  "value": {
+   "value_text": "KRW 1.5–2.0M/month",
+   "number_min": 1500000,
+   "number_max": 2000000,
+   "unit": "KRW/month",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf",
+    "quote": "monthly stipends ranging from KRW 1,500,000 to 2,000,000 for 3 to 4 years",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "SNU President Fellowship (SPF)",
+  "name_uz": "SNU Prezident fellowship (SPF)",
+  "provider": "Seoul National University",
+  "website": "https://oga.snu.ac.kr/scholarship-finder",
+  "university": "Seoul National University",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat PhD.",
+  "value": {
+   "value_text": "PhD",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf",
+    "quote": "Only Ph.D. program applicants are eligible to apply for the SPF scholarship program.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "SNU President Fellowship (SPF)",
+  "name_uz": "SNU Prezident fellowship (SPF)",
+  "provider": "Seoul National University",
+  "website": "https://oga.snu.ac.kr/scholarship-finder",
+  "university": "Seoul National University",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": "All",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf",
+    "quote": "Only Ph.D. program applicants are eligible to apply for the SPF scholarship program.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "SNU President Fellowship (SPF)",
+  "name_uz": "SNU Prezident fellowship (SPF)",
+  "provider": "Seoul National University",
+  "website": "https://oga.snu.ac.kr/scholarship-finder",
+  "university": "Seoul National University",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – rivojlanayotgan davlat universitetida PhD darajasiz ishlayotgan o'qituvchilar (O'zbekiston kiradi).",
+  "value": {
+   "value_text": "University teaching staff from developing countries",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf",
+    "quote": "International Admission I applicants who are employed as teaching or instructional staff at a university in a developing country without a Ph.D. degree.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "SNU President Fellowship (SPF)",
+  "name_uz": "SNU Prezident fellowship (SPF)",
+  "provider": "Seoul National University",
+  "website": "https://oga.snu.ac.kr/scholarship-finder",
+  "university": "Seoul National University",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Qabul arizasi bilan: bahor 2027 – 2026-yil 9-iyul.",
+  "value": {
+   "value_text": "Jul 9, 2026 (Spring 2027)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-09",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf",
+    "quote": "Monday, July 6, 2026, 10:00 – Thursday, July 9, 2026, 17:00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Korea University International Admission Scholarships (Anam Global / Global Friends)",
+  "name_uz": "Koreya universiteti xalqaro qabul stipendiyalari",
+  "provider": "Korea University",
+  "website": "https://oia.korea.ac.kr/oia2026/KU-Scholarships.do",
+  "university": "Korea University",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Koreya universiteti.",
+  "value": {
+   "value_text": "Korea University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oia.korea.ac.kr/oia2026/KU-Scholarships.do",
+    "quote": "All applicants are automatically eligible and therefore there is no separate application required.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Korea University International Admission Scholarships (Anam Global / Global Friends)",
+  "name_uz": "Koreya universiteti xalqaro qabul stipendiyalari",
+  "provider": "Korea University",
+  "website": "https://oia.korea.ac.kr/oia2026/KU-Scholarships.do",
+  "university": "Korea University",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://oia.korea.ac.kr/oia2026/KU-Scholarships.do",
+  "value": {
+   "value_text": "https://oia.korea.ac.kr/oia2026/KU-Scholarships.do",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oia.korea.ac.kr/oia2026/KU-Scholarships.do",
+    "quote": "Global Leader Scholarship A How to apply",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Korea University International Admission Scholarships (Anam Global / Global Friends)",
+  "name_uz": "Koreya universiteti xalqaro qabul stipendiyalari",
+  "provider": "Korea University",
+  "website": "https://oia.korea.ac.kr/oia2026/KU-Scholarships.do",
+  "university": "Korea University",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Faqat o'qish to'lovi: Anam Global – 8 semestr 100%; Global Leader A/Global Friends – 4 semestr 100%; Global Leader B – 4 semestr 50%.",
+  "value": {
+   "value_text": "Tuition only",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oia.korea.ac.kr/oia2026/KU-Scholarships.do",
+    "quote": "Benefits Full tuition fee for 8 semesters",
+    "language": "en"
+   },
+   {
+    "url": "https://oia.korea.ac.kr/oia2026/KU-Scholarships.do",
+    "quote": "(Freshman) Full tuition fee for 4 semesters",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Korea University International Admission Scholarships (Anam Global / Global Friends)",
+  "name_uz": "Koreya universiteti xalqaro qabul stipendiyalari",
+  "provider": "Korea University",
+  "website": "https://oia.korea.ac.kr/oia2026/KU-Scholarships.do",
+  "university": "Korea University",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "O'qish to'lovi semestriga ~5,8–7,8 mln KRW (50–100% qoplanadi); Bright Futures – semestriga 1 000 000 KRW.",
+  "value": {
+   "value_text": "50–100% tuition (KRW 5.8–7.8M/semester); Bright Futures KRW 1M/semester",
+   "number_min": 5800000,
+   "number_max": 7800000,
+   "unit": "KRW/semester",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oia.korea.ac.kr/oia2026/KU-Scholarships.do",
+    "quote": "KRW 1,000,000 per semester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Korea University International Admission Scholarships (Anam Global / Global Friends)",
+  "name_uz": "Koreya universiteti xalqaro qabul stipendiyalari",
+  "provider": "Korea University",
+  "website": "https://oia.korea.ac.kr/oia2026/KU-Scholarships.do",
+  "university": "Korea University",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat (yangi va transfer talabalar).",
+  "value": {
+   "value_text": "Bachelor",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oia.korea.ac.kr/oia2026/KU-Scholarships.do",
+    "quote": "Anam Global Scholarship How to apply All freshman applicants are automatically eligible",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Korea University International Admission Scholarships (Anam Global / Global Friends)",
+  "name_uz": "Koreya universiteti xalqaro qabul stipendiyalari",
+  "provider": "Korea University",
+  "website": "https://oia.korea.ac.kr/oia2026/KU-Scholarships.do",
+  "university": "Korea University",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": "All",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oia.korea.ac.kr/oia2026/KU-Scholarships.do",
+    "quote": "Evaluation Criteria Admission evaluation",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Korea University International Admission Scholarships (Anam Global / Global Friends)",
+  "name_uz": "Koreya universiteti xalqaro qabul stipendiyalari",
+  "provider": "Korea University",
+  "website": "https://oia.korea.ac.kr/oia2026/KU-Scholarships.do",
+  "university": "Korea University",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – barcha xalqaro abituriyentlar; Global Friends rivojlanayotgan davlatlar (O'zbekiston) uchun.",
+  "value": {
+   "value_text": "All intl applicants; Global Friends for developing countries",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://oia.korea.ac.kr/oia2026/KU-Scholarships.do",
+    "quote": "Applicants from Africa, South America, or other developing countries are automatically eligible",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Korea University International Admission Scholarships (Anam Global / Global Friends)",
+  "name_uz": "Koreya universiteti xalqaro qabul stipendiyalari",
+  "provider": "Korea University",
+  "website": "https://oia.korea.ac.kr/oia2026/KU-Scholarships.do",
+  "university": "Korea University",
+  "recurring": true,
+  "attribute": "min_gpa",
+  "value_uz": "Davom ettirish: Anam Global/Global Leader A – GPA ≥3.5/4.5, boshqalar ≥3.0 (12 kredit). 5 ballik ~3.9.",
+  "value": {
+   "value_text": "Renewal GPA 3.5/4.5",
+   "number_min": 3.9,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oia.korea.ac.kr/oia2026/KU-Scholarships.do",
+    "quote": "Students must have earned at least 12 credits and maintained a GPA of 3.5 or higher in the previous semester.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Korea University International Admission Scholarships (Anam Global / Global Friends)",
+  "name_uz": "Koreya universiteti xalqaro qabul stipendiyalari",
+  "provider": "Korea University",
+  "website": "https://oia.korea.ac.kr/oia2026/KU-Scholarships.do",
+  "university": "Korea University",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Qabul bilan: bahor 2027 – 2026-yil 31-avgust; kuz 2027 – 2027-yil mart (e'lon qilinadi).",
+  "value": {
+   "value_text": "Aug 31, 2026 (Spring 2027); Fall 2027 March",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-08-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oia.korea.ac.kr/oia2026/Admission-Guide.do",
+    "quote": "Online Application Submission August 3 (10:00) - August 31, 2026 (17:00) March, 2027 (TBA)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Ewha Global Partnership Program (EGPP) Scholarship",
+  "name_uz": "Ewha Global Partnership Program (EGPP) stipendiyasi",
+  "provider": "Ewha Womans University",
+  "website": "https://isa.ewha.ac.kr/oisa/1083/subview.do",
+  "university": "Ewha Womans University",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Ewha ayollar universiteti.",
+  "value": {
+   "value_text": "Ewha Womans University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+    "quote": "Scholarships for Incoming International Students Spring Semester 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Ewha Global Partnership Program (EGPP) Scholarship",
+  "name_uz": "Ewha Global Partnership Program (EGPP) stipendiyasi",
+  "provider": "Ewha Womans University",
+  "website": "https://isa.ewha.ac.kr/oisa/1083/subview.do",
+  "university": "Ewha Womans University",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://isa.ewha.ac.kr/oisa/1083/subview.do",
+  "value": {
+   "value_text": "https://isa.ewha.ac.kr/oisa/1083/subview.do",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isa.ewha.ac.kr/oisa/1083/subview.do",
+    "quote": "EGPP (Ewha Global Partnership Program)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Ewha Global Partnership Program (EGPP) Scholarship",
+  "name_uz": "Ewha Global Partnership Program (EGPP) stipendiyasi",
+  "provider": "Ewha Womans University",
+  "website": "https://isa.ewha.ac.kr/oisa/1083/subview.do",
+  "university": "Ewha Womans University",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovi (kirish to'lovi bilan), yotoqxona, stipendiya.",
+  "value": {
+   "value_text": "Full",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+    "quote": "Full tuition (including admission fee), housing fee (for dormitory residents), stipend",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Ewha Global Partnership Program (EGPP) Scholarship",
+  "name_uz": "Ewha Global Partnership Program (EGPP) stipendiyasi",
+  "provider": "Ewha Womans University",
+  "website": "https://isa.ewha.ac.kr/oisa/1083/subview.do",
+  "university": "Ewha Womans University",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat (8 semestr), magistratura (4), doktorantura (6). Faqat ayollar.",
+  "value": {
+   "value_text": "Bachelor, Master's, PhD (women)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+    "quote": "Freshman: max 8 semesters",
+    "language": "en"
+   },
+   {
+    "url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+    "quote": "Doctoral & Combined: max 6 semesters",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Ewha Global Partnership Program (EGPP) Scholarship",
+  "name_uz": "Ewha Global Partnership Program (EGPP) stipendiyasi",
+  "provider": "Ewha Womans University",
+  "website": "https://isa.ewha.ac.kr/oisa/1083/subview.do",
+  "university": "Ewha Womans University",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": "All",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+    "quote": "who apply to the undergraduate or general graduate program under the special admission track",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Ewha Global Partnership Program (EGPP) Scholarship",
+  "name_uz": "Ewha Global Partnership Program (EGPP) stipendiyasi",
+  "provider": "Ewha Womans University",
+  "website": "https://isa.ewha.ac.kr/oisa/1083/subview.do",
+  "university": "Ewha Womans University",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – OECD DAC ro'yxatidagi rivojlanayotgan davlatlar (O'zbekiston kiradi) ayol fuqarolari.",
+  "value": {
+   "value_text": "DAC-list countries (incl. Uzbekistan), women only",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+    "quote": "List of countries for EGPP scholarship can be found on the webpage of OECD > DAC List of ODA Recipients.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Ewha Global Partnership Program (EGPP) Scholarship",
+  "name_uz": "Ewha Global Partnership Program (EGPP) stipendiyasi",
+  "provider": "Ewha Womans University",
+  "website": "https://isa.ewha.ac.kr/oisa/1083/subview.do",
+  "university": "Ewha Womans University",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Qabul arizasi bilan: bahor 2027 – 2026-yil 8-oktyabr 17:00 KST; kuzgi qabul odatda bahorda.",
+  "value": {
+   "value_text": "Oct 8, 2026 (Spring 2027)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-10-08",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+    "quote": "Online Application Wednesday, September 2, 2026 13:00 – Thursday, October 8, 2026 17:00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Kyung Hee University Samsung Dream Scholarship",
+  "name_uz": "Kyung Hee universiteti Samsung Dream stipendiyasi",
+  "provider": "Kyung Hee University / Samsung Dream Scholarship Foundation",
+  "website": "http://iadmission.khu.ac.kr",
+  "university": "Kyung Hee University",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Kyung Hee universiteti (Samsung Dream Scholarship Foundation bilan).",
+  "value": {
+   "value_text": "Kyung Hee University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iadmission.khu.ac.kr/upload/contents/202608/202608140232420750.pdf",
+    "quote": "삼성꿈장학 DAC.List.of.ODA.Recipients에.있는 개발도상국.출신자",
+    "language": "ko"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Kyung Hee University Samsung Dream Scholarship",
+  "name_uz": "Kyung Hee universiteti Samsung Dream stipendiyasi",
+  "provider": "Kyung Hee University / Samsung Dream Scholarship Foundation",
+  "website": "http://iadmission.khu.ac.kr",
+  "university": "Kyung Hee University",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "O'qish to'lovi 100% + o'quv nafaqasi (qisman yashash xarajati).",
+  "value": {
+   "value_text": "Full tuition + study allowance",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iadmission.khu.ac.kr/upload/contents/202608/202608140232420750.pdf",
+    "quote": "수업료.100%, 학업보조비.3,900,000원",
+    "language": "ko"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Kyung Hee University Samsung Dream Scholarship",
+  "name_uz": "Kyung Hee universiteti Samsung Dream stipendiyasi",
+  "provider": "Kyung Hee University / Samsung Dream Scholarship Foundation",
+  "website": "http://iadmission.khu.ac.kr",
+  "university": "Kyung Hee University",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "O'qish to'lovi 100% + 3 900 000 KRW o'quv nafaqasi; shartlar bajarilsa butun o'qish davomida.",
+  "value": {
+   "value_text": "100% tuition + KRW 3,900,000 allowance",
+   "number_min": 3900000,
+   "number_max": 3900000,
+   "unit": "KRW",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iadmission.khu.ac.kr/upload/contents/202608/202608140232420750.pdf",
+    "quote": "수업료.100%, 학업보조비.3,900,000원 (장학지속요건.충족시.정규.수업연한.동안.지급)",
+    "language": "ko"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Kyung Hee University Samsung Dream Scholarship",
+  "name_uz": "Kyung Hee universiteti Samsung Dream stipendiyasi",
+  "provider": "Kyung Hee University / Samsung Dream Scholarship Foundation",
+  "website": "http://iadmission.khu.ac.kr",
+  "university": "Kyung Hee University",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat.",
+  "value": {
+   "value_text": "Bachelor",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iadmission.khu.ac.kr/upload/contents/202608/202608140232420750.pdf",
+    "quote": "2027학년도 1학기 학부 외국인 신·편입학전형 모집요강",
+    "language": "ko"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Kyung Hee University Samsung Dream Scholarship",
+  "name_uz": "Kyung Hee universiteti Samsung Dream stipendiyasi",
+  "provider": "Kyung Hee University / Samsung Dream Scholarship Foundation",
+  "website": "http://iadmission.khu.ac.kr",
+  "university": "Kyung Hee University",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": "All",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iadmission.khu.ac.kr/upload/contents/202608/202608140232420750.pdf",
+    "quote": "삼성꿈장학 DAC.List.of.ODA.Recipients에.있는 개발도상국.출신자",
+    "language": "ko"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Kyung Hee University Samsung Dream Scholarship",
+  "name_uz": "Kyung Hee universiteti Samsung Dream stipendiyasi",
+  "provider": "Kyung Hee University / Samsung Dream Scholarship Foundation",
+  "website": "http://iadmission.khu.ac.kr",
+  "university": "Kyung Hee University",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – OECD DAC ro'yxatidagi rivojlanayotgan davlatlar fuqarolari (O'zbekiston kiradi).",
+  "value": {
+   "value_text": "DAC-list countries",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://iadmission.khu.ac.kr/upload/contents/202608/202608140232420750.pdf",
+    "quote": "삼성꿈장학 DAC.List.of.ODA.Recipients에.있는 개발도상국.출신자",
+    "language": "ko"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Kyung Hee University Samsung Dream Scholarship",
+  "name_uz": "Kyung Hee universiteti Samsung Dream stipendiyasi",
+  "provider": "Kyung Hee University / Samsung Dream Scholarship Foundation",
+  "website": "http://iadmission.khu.ac.kr",
+  "university": "Kyung Hee University",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Qabul bilan: bahor 2027 2-tur – 2026-yil 6-noyabr 17:00.",
+  "value": {
+   "value_text": "Nov 6, 2026 (Spring 2027 round 2)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-06",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000030",
+    "quote": "입학지원서 접수 (인터넷접수) 2026년 10월 26일(월) ~ 11월 6일(금) 17:00",
+    "language": "ko"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Inha University Jeongseok International Scholarship (Graduate)",
+  "name_uz": "Inha universiteti Jeongseok xalqaro granti (magistratura/PhD)",
+  "provider": "Inha University",
+  "website": "https://apply.inha.ac.kr/apply/18403/subview.do",
+  "university": "Inha University",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Inha universiteti magistratura maktabi.",
+  "value": {
+   "value_text": "Inha University Graduate School",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.inha.ac.kr/apply/18403/subview.do",
+    "quote": "Inha University Graduate School offers various scholarships for international students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Inha University Jeongseok International Scholarship (Graduate)",
+  "name_uz": "Inha universiteti Jeongseok xalqaro granti (magistratura/PhD)",
+  "provider": "Inha University",
+  "website": "https://apply.inha.ac.kr/apply/18403/subview.do",
+  "university": "Inha University",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://apply.inha.ac.kr/apply/18403/subview.do",
+  "value": {
+   "value_text": "https://apply.inha.ac.kr/apply/18403/subview.do",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.inha.ac.kr/apply/18403/subview.do",
+    "quote": "Jeongseok International Scholarship Awarded automatically upon admission based on official Korean or English language proficiency test scores.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Inha University Jeongseok International Scholarship (Graduate)",
+  "name_uz": "Inha universiteti Jeongseok xalqaro granti (magistratura/PhD)",
+  "provider": "Inha University",
+  "website": "https://apply.inha.ac.kr/apply/18403/subview.do",
+  "university": "Inha University",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Faqat kontrakt va qabul to'lovi: A tur — 100%, B — 70%, C — 50%, D — 30% (til sertifikatiga qarab).",
+  "value": {
+   "value_text": "Tuition + admission fee waiver 30–100%",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.inha.ac.kr/apply/18403/subview.do",
+    "quote": "100% of the Admission and Tuition Fees",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Inha University Jeongseok International Scholarship (Graduate)",
+  "name_uz": "Inha universiteti Jeongseok xalqaro granti (magistratura/PhD)",
+  "provider": "Inha University",
+  "website": "https://apply.inha.ac.kr/apply/18403/subview.do",
+  "university": "Inha University",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Magistratura kontrakti semestriga 5,9–7,7 mln KRW + qabul to'lovi 1 041 000 KRW ning 30–100%.",
+  "value": {
+   "value_text": "30–100% of KRW 5.9–7.7M per semester",
+   "number_min": 30,
+   "number_max": 100,
+   "unit": "% of tuition",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.inha.ac.kr/apply/18403/subview.do",
+    "quote": "70% of the Admission and Tuition Fees",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.inha.ac.kr/apply/18404/subview.do",
+    "quote": "Admission Fee: KRW 1,041,000 (first semester only)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Inha University Jeongseok International Scholarship (Graduate)",
+  "name_uz": "Inha universiteti Jeongseok xalqaro granti (magistratura/PhD)",
+  "provider": "Inha University",
+  "website": "https://apply.inha.ac.kr/apply/18403/subview.do",
+  "university": "Inha University",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura, PhD, integratsiyalashgan dastur.",
+  "value": {
+   "value_text": "Master, PhD",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.inha.ac.kr/apply/18404/subview.do",
+    "quote": "Master's / PhD / Integrated",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Inha University Jeongseok International Scholarship (Graduate)",
+  "name_uz": "Inha universiteti Jeongseok xalqaro granti (magistratura/PhD)",
+  "provider": "Inha University",
+  "website": "https://apply.inha.ac.kr/apply/18403/subview.do",
+  "university": "Inha University",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar (muhandislik, tabiiy, gumanitar, tibbiyot).",
+  "value": {
+   "value_text": "All",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.inha.ac.kr/apply/18404/subview.do",
+    "quote": "Engineering & Arts Natural Sciences & PE Humanities & Social Sciences Medicine",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Inha University Jeongseok International Scholarship (Graduate)",
+  "name_uz": "Inha universiteti Jeongseok xalqaro granti (magistratura/PhD)",
+  "provider": "Inha University",
+  "website": "https://apply.inha.ac.kr/apply/18403/subview.do",
+  "university": "Inha University",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — barcha xalqaro abituriyentlarga, til sertifikati asosida avtomatik beriladi.",
+  "value": {
+   "value_text": "All international applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://apply.inha.ac.kr/apply/18403/subview.do",
+    "quote": "Recipients are selected automatically based on the official language proficiency certificate submitted during admission application.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Inha University Jeongseok International Scholarship (Graduate)",
+  "name_uz": "Inha universiteti Jeongseok xalqaro granti (magistratura/PhD)",
+  "provider": "Inha University",
+  "website": "https://apply.inha.ac.kr/apply/18403/subview.do",
+  "university": "Inha University",
+  "recurring": true,
+  "attribute": "min_ielts",
+  "value_uz": "A tur (100%): IELTS 7 + TOPIK 3, yoki TOPIK 5–6 + IELTS 5.5; B (70%): IELTS 7; C (50%): IELTS 6; D (30%): IELTS 5.5.",
+  "value": {
+   "value_text": "IELTS 5.5 (30%) – 7.0 (70–100%)",
+   "number_min": 5.5,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.inha.ac.kr/apply/18403/subview.do",
+    "quote": "English: TOEFL iBT 4.5 (or 78), TOEIC 740, or IELTS 6 50% of the Admission and Tuition Fees",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Inha University Jeongseok International Scholarship (Graduate)",
+  "name_uz": "Inha universiteti Jeongseok xalqaro granti (magistratura/PhD)",
+  "provider": "Inha University",
+  "website": "https://apply.inha.ac.kr/apply/18403/subview.do",
+  "university": "Inha University",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Alohida ariza yo'q; magistratura qabuli: bahor — oktyabr o'rtasi – noyabr o'rtasi, kuz — aprel o'rtasi – may o'rtasi (har yili). Keyingi: 2027 kuz, taxminan 2027-yil may o'rtasi.",
+  "value": {
+   "value_text": "With admission: mid-Oct–mid-Nov (spring), mid-Apr–mid-May (fall)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-05-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.inha.ac.kr/apply/18406/subview.do",
+    "quote": "Spring Semester March Intake Application Period Mid-October – Mid-November Fall Semester September Intake Application Period Mid-April – Mid-May",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "HUFS Songdo Campus Scholarship for International Students",
+  "name_uz": "HUFS Songdo kampusi xalqaro talabalar granti",
+  "provider": "Hankuk University of Foreign Studies",
+  "website": "https://international.hufs.ac.kr",
+  "university": "Hankuk University of Foreign Studies",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Hankuk xorijiy tillar universiteti (HUFS).",
+  "value": {
+   "value_text": "HUFS",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.hufs.ac.kr/sites/international/contents/files/2027spring/HUFS_2027-1_Admission_guide(ENG).pdf",
+    "quote": "Songdo Campus Scholarship",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "HUFS Songdo Campus Scholarship for International Students",
+  "name_uz": "HUFS Songdo kampusi xalqaro talabalar granti",
+  "provider": "Hankuk University of Foreign Studies",
+  "website": "https://international.hufs.ac.kr",
+  "university": "Hankuk University of Foreign Studies",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Qisman: kontraktning 50% chegirmasi + semestriga 1,2 mln KRW yashash puli (mutaxassislik tanlaguncha, ko'pi bilan 2 yil).",
+  "value": {
+   "value_text": "50% tuition + KRW 1.2M living allowance per semester, up to 2 years",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.hufs.ac.kr/sites/international/contents/files/2027spring/HUFS_2027-1_Admission_guide(ENG).pdf",
+    "quote": "receive a 50% tuition scholarship and a living allowance of KRW 1.2 million per semester until they",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "HUFS Songdo Campus Scholarship for International Students",
+  "name_uz": "HUFS Songdo kampusi xalqaro talabalar granti",
+  "provider": "Hankuk University of Foreign Studies",
+  "website": "https://international.hufs.ac.kr",
+  "university": "Hankuk University of Foreign Studies",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "50% kontrakt (~2,1–2,8 mln KRW/semestr) + 1 200 000 KRW/semestr yashash puli.",
+  "value": {
+   "value_text": "KRW 1,200,000 per semester + 50% tuition",
+   "number_min": 1200000,
+   "number_max": null,
+   "unit": "KRW/semester",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.hufs.ac.kr/sites/international/contents/files/2027spring/HUFS_2027-1_Admission_guide(ENG).pdf",
+    "quote": "a living allowance of KRW 1.2 million per semester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "HUFS Songdo Campus Scholarship for International Students",
+  "name_uz": "HUFS Songdo kampusi xalqaro talabalar granti",
+  "provider": "Hankuk University of Foreign Studies",
+  "website": "https://international.hufs.ac.kr",
+  "university": "Hankuk University of Foreign Studies",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat (Division of Open Majors for International Students, Songdo).",
+  "value": {
+   "value_text": "Bachelor",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.hufs.ac.kr/sites/international/contents/files/2027spring/HUFS_2027-1_Admission_guide(ENG).pdf",
+    "quote": "Newly admitted students in the Division of Open Majors for International Students are expected to",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "HUFS Songdo Campus Scholarship for International Students",
+  "name_uz": "HUFS Songdo kampusi xalqaro talabalar granti",
+  "provider": "Hankuk University of Foreign Studies",
+  "website": "https://international.hufs.ac.kr",
+  "university": "Hankuk University of Foreign Studies",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha (gumanitar, ijtimoiy, biznes, tabiiy fanlar — keyin mutaxassislik tanlanadi).",
+  "value": {
+   "value_text": "All",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/korean-universities-open-spring-2027-admissions-for-international-students/12863631",
+    "quote": "will be assigned to a major in the humanities, social sciences, business or natural sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "HUFS Songdo Campus Scholarship for International Students",
+  "name_uz": "HUFS Songdo kampusi xalqaro talabalar granti",
+  "provider": "Hankuk University of Foreign Studies",
+  "website": "https://international.hufs.ac.kr",
+  "university": "Hankuk University of Foreign Studies",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — faqat chet el fuqarolari (o'zi va ota-onasi Koreya fuqarosi bo'lmagan) uchun.",
+  "value": {
+   "value_text": "Open to all foreign nationals",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://international.hufs.ac.kr/sites/international/contents/files/2027spring/HUFS_2027-1_Admission_guide(ENG).pdf",
+    "quote": "The KFL Division is only available for international students.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/korean-universities-open-spring-2027-admissions-for-international-students/12863631",
+    "quote": "launch an undeclared major track exclusively for foreign applicants",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "HUFS Songdo Campus Scholarship for International Students",
+  "name_uz": "HUFS Songdo kampusi xalqaro talabalar granti",
+  "provider": "Hankuk University of Foreign Studies",
+  "website": "https://international.hufs.ac.kr",
+  "university": "Hankuk University of Foreign Studies",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Grant qabul vaqtida avtomatik beriladi; 2027 bahor qabuli ariza muddati 2026-yil 20-noyabr. Har yili sentyabr va oktyabr–noyabr oylarida.",
+  "value": {
+   "value_text": "Awarded at admission; Spring 2027 regular deadline Nov 20, 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-20",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.hufs.ac.kr/sites/international/contents/files/2027spring/HUFS_2027-1_Admission_guide(ENG).pdf",
+    "quote": "Freshmen do not need to apply for scholarships separately since scholarships are evaluated at the time of admission.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/korean-universities-open-spring-2027-admissions-for-international-students/12863631",
+    "quote": "HUFS will also open an additional application period from Oct. 19 through Nov. 20.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Woosong University Admission and Merit Scholarships",
+  "name_uz": "Vusong universiteti qabul va a'lochilik stipendiyalari",
+  "provider": "Woosong University",
+  "website": "https://english.wsu.ac.kr",
+  "university": "Woosong University",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Vusong universiteti (Daejeon).",
+  "value": {
+   "value_text": "Woosong University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.wsu.ac.kr/page/index.jsp?code=eng0303",
+    "quote": "Woosong University offers financial aid for all on campus programs in the form of admission scholarships.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Woosong University Admission and Merit Scholarships",
+  "name_uz": "Vusong universiteti qabul va a'lochilik stipendiyalari",
+  "provider": "Woosong University",
+  "website": "https://english.wsu.ac.kr",
+  "university": "Woosong University",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://english.wsu.ac.kr/page/index.jsp?code=eng0303",
+  "value": {
+   "value_text": "https://english.wsu.ac.kr/page/index.jsp?code=eng0303",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.wsu.ac.kr/page/index.jsp?code=eng0303",
+    "quote": "Admission scholarships are evaluated and determined during the application process.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Woosong University Admission and Merit Scholarships",
+  "name_uz": "Vusong universiteti qabul va a'lochilik stipendiyalari",
+  "provider": "Woosong University",
+  "website": "https://english.wsu.ac.kr",
+  "university": "Woosong University",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Faqat kontrakt (tuition) qisman: 1-semestrda 30–70%, keyin GPA bo'yicha 30–100%.",
+  "value": {
+   "value_text": "Tuition only, partial (30–70%; merit up to 100%)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.wsu.ac.kr/page/index.jsp?code=eng0303",
+    "quote": "Admission scholarships are given for your first semester and applied to tuition only.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Woosong University Admission and Merit Scholarships",
+  "name_uz": "Vusong universiteti qabul va a'lochilik stipendiyalari",
+  "provider": "Woosong University",
+  "website": "https://english.wsu.ac.kr",
+  "university": "Woosong University",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Bakalavriat: kontraktning 30–70% (yillik kontrakt 6 792–12 592 USD dan) — 1-semestr; keyingi semestrlar 30–100%.",
+  "value": {
+   "value_text": "30–70% of tuition (first semester); merit 30–100%",
+   "number_min": 30,
+   "number_max": 70,
+   "unit": "% of tuition",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.wsu.ac.kr/page/index.jsp?code=eng0303",
+    "quote": "Undergraduate admission scholarships typically range from 30% 70% of the cost of tuition",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Woosong University Admission and Merit Scholarships",
+  "name_uz": "Vusong universiteti qabul va a'lochilik stipendiyalari",
+  "provider": "Woosong University",
+  "website": "https://english.wsu.ac.kr",
+  "university": "Woosong University",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat, magistratura, PhD (magistratura qabul stipendiyasi 30%).",
+  "value": {
+   "value_text": "Bachelor, master, PhD",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.wsu.ac.kr/page/index.jsp?code=eng0303",
+    "quote": "while eligible graduate students can receive admission scholarships of 30% of tuition",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Woosong University Admission and Merit Scholarships",
+  "name_uz": "Vusong universiteti qabul va a'lochilik stipendiyalari",
+  "provider": "Woosong University",
+  "website": "https://english.wsu.ac.kr",
+  "university": "Woosong University",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Universitetning barcha kampus dasturlari.",
+  "value": {
+   "value_text": "All",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.wsu.ac.kr/page/index.jsp?code=eng0303",
+    "quote": "Woosong University offers financial aid for all on campus programs in the form of admission scholarships.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Woosong University Admission and Merit Scholarships",
+  "name_uz": "Vusong universiteti qabul va a'lochilik stipendiyalari",
+  "provider": "Woosong University",
+  "website": "https://english.wsu.ac.kr",
+  "university": "Woosong University",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — barcha xalqaro abituriyentlar (ingliz tilidagi dasturlar) uchun ochiq; ingliz tili darajasi, akademik natijalar va faoliyatga qarab beriladi.",
+  "value": {
+   "value_text": "Open to all international applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://english.wsu.ac.kr/page/index.jsp?code=eng0303",
+    "quote": "Scholarships are granted on a case-by-case basis depending on the applicant’s English level, academic standing, and extracurricular activities.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "Woosong University Admission and Merit Scholarships",
+  "name_uz": "Vusong universiteti qabul va a'lochilik stipendiyalari",
+  "provider": "Woosong University",
+  "website": "https://english.wsu.ac.kr",
+  "university": "Woosong University",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Alohida ariza yo'q — qabul arizasi bilan: chet eldan bahor (mart) qabuli uchun 16-yanvar, kuz (sentyabr) uchun 10-iyul (har yili).",
+  "value": {
+   "value_text": "With admission application: Jan 16 (spring), Jul 10 (fall)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-16",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.wsu.ac.kr/page/index.jsp?code=eng0301",
+    "quote": "Applications Outside Korea Spring Intake: January 16 Fall Intake: July 10",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KDI School Scholarship for International Students",
+  "name_uz": "KDI maktabi xalqaro talabalar granti",
+  "provider": "KDI School of Public Policy and Management",
+  "website": "https://www.kdischool.ac.kr/admissions/",
+  "university": "KDI School of Public Policy and Management",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "KDI davlat siyosati va boshqaruv maktabi (Koreya Taraqqiyot instituti), hamkorlar: KOICA, NIIED, POSCO TJ Park va b.",
+  "value": {
+   "value_text": "KDI School (with KOICA, NIIED, POSCO TJ Park etc.)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kdischool.ac.kr/menu.es?mid=a40800000000",
+    "quote": "KDI School provides extensive scholarship opportunities for international students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KDI School Scholarship for International Students",
+  "name_uz": "KDI maktabi xalqaro talabalar granti",
+  "provider": "KDI School of Public Policy and Management",
+  "website": "https://www.kdischool.ac.kr/admissions/",
+  "university": "KDI School of Public Policy and Management",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://www.kdischool.ac.kr/menu.es?mid=a40800000000",
+  "value": {
+   "value_text": "https://www.kdischool.ac.kr/menu.es?mid=a40800000000",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kdischool.ac.kr/menu.es?mid=a40800000000",
+    "quote": "For detailed information on scholarships, please refer to the latest school brochure.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KDI School Scholarship for International Students",
+  "name_uz": "KDI maktabi xalqaro talabalar granti",
+  "provider": "KDI School of Public Policy and Management",
+  "website": "https://www.kdischool.ac.kr/admissions/",
+  "university": "KDI School of Public Policy and Management",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Ko'pchilik xalqaro talabalar uchun 100% kontrakt (28 mln KRW) qoplanadi; hamkor stipendiyalari (KOICA, GKS) yashash xarajatlarini ham qoplaydi.",
+  "value": {
+   "value_text": "Up to 100% tuition",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kdischool.ac.kr/menu.es?mid=a40800000000",
+    "quote": "The majority of international students receive 100% scholarship benefits",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KDI School Scholarship for International Students",
+  "name_uz": "KDI maktabi xalqaro talabalar granti",
+  "provider": "KDI School of Public Policy and Management",
+  "website": "https://www.kdischool.ac.kr/admissions/",
+  "university": "KDI School of Public Policy and Management",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "100% gacha kontrakt: 28 000 000 KRW (butun magistratura).",
+  "value": {
+   "value_text": "Up to KRW 28,000,000 (full master's tuition)",
+   "number_min": null,
+   "number_max": 28000000,
+   "unit": "KRW total",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kdischool.ac.kr/menu.es?mid=a10208010400",
+    "quote": "Full-time and part-time students will pay the same amount of 28,000,000 won to complete a Master's degree program.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KDI School Scholarship for International Students",
+  "name_uz": "KDI maktabi xalqaro talabalar granti",
+  "provider": "KDI School of Public Policy and Management",
+  "website": "https://www.kdischool.ac.kr/admissions/",
+  "university": "KDI School of Public Policy and Management",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura va PhD.",
+  "value": {
+   "value_text": "Master, PhD",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kdischool.ac.kr/menu.es?mid=a10208010400",
+    "quote": "Master's Ph.D. MPP MDP MIPD MPM MDS MPPM",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KDI School Scholarship for International Students",
+  "name_uz": "KDI maktabi xalqaro talabalar granti",
+  "provider": "KDI School of Public Policy and Management",
+  "website": "https://www.kdischool.ac.kr/admissions/",
+  "university": "KDI School of Public Policy and Management",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Davlat siyosati, taraqqiyot, boshqaruv, ma'lumotlar fanlari.",
+  "value": {
+   "value_text": "Public policy, development, management, data science",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "social_sciences",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kdischool.ac.kr/menu.es?mid=a10208010400",
+    "quote": "Master's Ph.D. MPP MDP MIPD MPM MDS MPPM",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KDI School Scholarship for International Students",
+  "name_uz": "KDI maktabi xalqaro talabalar granti",
+  "provider": "KDI School of Public Policy and Management",
+  "website": "https://www.kdischool.ac.kr/admissions/",
+  "university": "KDI School of Public Policy and Management",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — barcha qabul qilingan xalqaro talabalar avtomatik ko'rib chiqiladi.",
+  "value": {
+   "value_text": "All admitted international students considered",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.kdischool.ac.kr/menu.es?mid=a40800000000",
+    "quote": "All students who are accepted will be considered for a scholarship at KDI School.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "KR",
+  "name": "KDI School Scholarship for International Students",
+  "name_uz": "KDI maktabi xalqaro talabalar granti",
+  "provider": "KDI School of Public Policy and Management",
+  "website": "https://www.kdischool.ac.kr/admissions/",
+  "university": "KDI School of Public Policy and Management",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Alohida ariza yo'q — qabul arizasi bilan; oxirgi xalqaro onlayn ariza davri 2026-yil 5–14-avgust.",
+  "value": {
+   "value_text": "Apply via admission; last intl window Aug 5–14, 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-08-14",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kdischool.ac.kr/menu.es?mid=a40800000000",
+    "quote": "Separate application for a scholarship cannot be made.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kdischool.ac.kr/menu.es?mid=a40900000000",
+    "quote": "For International Admissions: August 5 (Wed) 09:00 - August 14 (Fri) 18:00, 2026(KST)",
+    "language": "en"
+   }
+  ]
+ }
+]

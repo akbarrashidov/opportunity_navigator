@@ -1,0 +1,303 @@
+[
+ {
+  "entity": "country",
+  "iso2": "ID",
+  "attribute": "safety",
+  "value_uz": "Indoneziya uchun Kanada 'yuqori ehtiyotkorlik' darajasini beradi (siyosiy-ijtimoiy keskinlik, terrorizm xavfi; Papua – zarurat bo'lmasa bormaslik). Shaharlarda sumka tortib olish va cho'ntakkesarlik; namoyishlardan uzoq turish; giyohvandlik uchun o'lim jazosigacha.",
+  "value": {
+   "value_text": "Canada: 'exercise a high degree of caution' (terrorism, tensions; avoid Papua); street crime; zero tolerance on drugs.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://travel.gc.ca/destinations/indonesia",
+    "quote": "Exercise a high degree of caution in Indonesia due to political and social tensions and the threat of terrorism throughout the country.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/indonesia/safety-and-security",
+    "quote": "Be aware of the risk of street crime such as bag-snatching and pickpocketing, particularly in busy tourist areas.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ID",
+  "attribute": "student_work_hours",
+  "value_uz": "Talaba vizasi/KITAS egalariga Indoneziyada ishlash, tovar yoki xizmat sotish va ish haqi olish TAQIQLANGAN (jarima, deportatsiya). Ya'ni yarim stavka ishlash huquqi yo'q.",
+  "value": {
+   "value_text": "Work not permitted on student visa/KITAS.",
+   "number_min": 0,
+   "number_max": 0,
+   "unit": "h/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.ui.ac.id/student-visa-index-e30b/",
+    "quote": "Doing work or employment. Selling goods or services. Receiving rewards or wages from individuals or companies in Indonesia.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ID",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Universitas Indonesia (Depok/Jakarta) bahosi: oyiga ~10 000 000 IDR (~606 USD): kampusdan tashqari turar joy 3,5 mln, ovqat 3,1 mln, transport 0,6 mln, kitob 1 mln, aloqa 0,3 mln, shaxsiy 1 mln, kutilmagan 0,5 mln IDR. Viza uchun kamida 2 000 USD qoldiqli bank ko'chirmasi.",
+  "value": {
+   "value_text": "~IDR 10,000,000/month (~US$606) in Depok/Jakarta; visa requires bank statement ≥US$2,000.",
+   "number_min": 10000000,
+   "number_max": 10000000,
+   "unit": "IDR/month",
+   "currency": "IDR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://advise.science.ust.hk/sites/default/files/UI%20Fact%20Sheet%20Information%202025-2026_For%20student.pdf",
+    "quote": "Total: IDR 10.000.000/USD 606",
+    "language": "en"
+   },
+   {
+    "url": "https://international.ui.ac.id/student-visa-index-e30b/",
+    "quote": "Personal bank statement with minimum amount USD $2000 or equivalent the last 3 months period",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ID",
+  "attribute": "rent_monthly",
+  "value_uz": "Kampusdan tashqari turar joy oyiga ~3 500 000 IDR (~212 USD) – UI bahosi (Depok).",
+  "value": {
+   "value_text": "Off-campus housing ~IDR 3,500,000/month.",
+   "number_min": 3500000,
+   "number_max": 3500000,
+   "unit": "IDR/month",
+   "currency": "IDR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://advise.science.ust.hk/sites/default/files/UI%20Fact%20Sheet%20Information%202025-2026_For%20student.pdf",
+    "quote": "Off-Campus Housing: IDR 3.500.000/USD 212",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ID",
+  "attribute": "food_monthly",
+  "value_uz": "Ovqatlanish oyiga ~3 100 000 IDR (~188 USD) – UI bahosi.",
+  "value": {
+   "value_text": "Meals ~IDR 3,100,000/month.",
+   "number_min": 3100000,
+   "number_max": 3100000,
+   "unit": "IDR/month",
+   "currency": "IDR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://advise.science.ust.hk/sites/default/files/UI%20Fact%20Sheet%20Information%202025-2026_For%20student.pdf",
+    "quote": "Meals: IDR 3.100.000/USD 188",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ID",
+  "attribute": "transport_monthly",
+  "value_uz": "Transport oyiga ~600 000 IDR (~36 USD) – UI bahosi.",
+  "value": {
+   "value_text": "Transport ~IDR 600,000/month.",
+   "number_min": 600000,
+   "number_max": 600000,
+   "unit": "IDR/month",
+   "currency": "IDR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://advise.science.ust.hk/sites/default/files/UI%20Fact%20Sheet%20Information%202025-2026_For%20student.pdf",
+    "quote": "Transportation: IDR 600.000/USD 36",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ID",
+  "attribute": "tuition_range",
+  "value_uz": "Davlat universitetlarida xalqaro talabalar to'lovi semestriga taxminan 16,6–64,5 mln IDR (~1 000–3 900 USD); masalan, UI FEB xalqaro dasturi semestriga 29 300 000 IDR + birinchi semestrda 60 000 000 IDR qabul to'lovi (2026).",
+  "value": {
+   "value_text": "Public universities ~IDR 16.6–64.5m per semester; UI FEB IDR 29.3m/semester + IDR 60m admission fee (2026).",
+   "number_min": 16600000,
+   "number_max": 64500000,
+   "unit": "IDR/semester",
+   "currency": "IDR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.ui.ac.id/?p=10478",
+    "quote": "For International Students Tuition Fee at UI (per semester) IDR 29,300,000/semester (excluding study abroad) Admission Fee*: IDR 60,000,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ID",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "Daraja uchun talaba vizasi (E30B indeksi, 1 yilgacha, uzaytiriladi): avval Oliy ta'lim vazirligidan o'qish ruxsatnomasi (study permit), so'ng universitet homiyligida viza; viza va KITAS to'lovi ~6 000 000 IDR. Hujjatlar: foto, pasport, so'nggi 3 oylik kamida 2 000 USD qoldiqli bank ko'chirmasi, diplom, CV, sug'urta. Butun jarayon 60–90 kun. Kelgach vizani KITAS (vaqtinchalik yashash ruxsatnomasi)ga aylantirish kerak.",
+  "value": {
+   "value_text": "Student visa E30B via university sponsor after study permit; fee ~IDR 6,000,000; bank statement ≥US$2,000; 60–90 days; convert to KITAS on arrival.",
+   "number_min": 6000000,
+   "number_max": null,
+   "unit": "IDR",
+   "currency": "IDR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.ui.ac.id/student-visa-index-e30b/",
+    "quote": "Visa Fee : IDR 6,000,000 (Visa and Limited Stay Permit Fees) Duration  : Up to 1 Year (Extendable)",
+    "language": "en"
+   },
+   {
+    "url": "https://io.binus.ac.id/visaforstudy",
+    "quote": "BINUS University will handle the visa application after you obtain the study permit.",
+    "language": "en"
+   },
+   {
+    "url": "https://advise.science.ust.hk/sites/default/files/UI%20Fact%20Sheet%20Information%202025-2026_For%20student.pdf",
+    "quote": "The process to obtain this immigration document will take about 60 to 90 days",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ID",
+  "attribute": "hidden_costs",
+  "value_uz": "Qo'shimcha xarajatlar: birinchi semestrda katta qabul to'lovi (UI FEB – 60 mln IDR); viza va KITAS ~6 mln IDR (har yili uzaytirish); tibbiy sug'urta; kitob va materiallar oyiga ~1 mln IDR.",
+  "value": {
+   "value_text": "Admission fee (e.g. IDR 60m at UI FEB); visa+KITAS ~IDR 6m; insurance; books ~IDR 1m/month.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Admission fee (first semester)",
+    "Visa + KITAS ~IDR 6,000,000",
+    "Insurance",
+    "Books ~IDR 1,000,000/month"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.ui.ac.id/?p=10478",
+    "quote": "Admission Fee*: IDR 60,000,000 *only paid in the first semester",
+    "language": "en"
+   },
+   {
+    "url": "https://international.ui.ac.id/student-visa-index-e30b/",
+    "quote": "Visa Fee : IDR 6,000,000 (Visa and Limited Stay Permit Fees)",
+    "language": "en"
+   },
+   {
+    "url": "https://advise.science.ust.hk/sites/default/files/UI%20Fact%20Sheet%20Information%202025-2026_For%20student.pdf",
+    "quote": "Books, photocopies, and supplies: IDR 1.000.000/USD 61",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ID",
+  "attribute": "country_scholarships",
+  "value_uz": "Davlat stipendiyalari: KNB (Kemitraan Negara Berkembang) – rivojlanayotgan mamlakatlar uchun bakalavr/magistr/PhD to'liq stipendiyasi (2006-yildan 97 mamlakatdan 1 608 kishi); Darmasiswa – Indoneziya bilan diplomatik aloqasi bor mamlakatlar yoshlari uchun 1 yillik indonez tili/madaniyati dasturi (oyiga 4,7 mln IDR).",
+  "value": {
+   "value_text": "KNB (developing countries, degree); Darmasiswa (language/culture, IDR 4.7m/month).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "KNB Scholarship",
+    "Darmasiswa"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unit.usd.ac.id/en/kemitraan-negara-berkembang-knb/",
+    "quote": "offered by the government of Republic of Indonesia to selected applicants originating from developing countries",
+    "language": "en"
+   },
+   {
+    "url": "https://darmasiswa.kemendikdasmen.go.id/regulations/",
+    "quote": "Awardees will receive an IDR 4,700,000/month living allowance",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "ID",
+  "attribute": "uzbek_community",
+  "value_uz": "Indoneziya Toshkentda elchixonaga ega, O'zbekiston esa Jakartada elchixonaga ega (diplomatik aloqalar 1992-yildan). Samarqandda Indoneziyani o'rganish markazi va indonez tili ta'limi mavjud.",
+  "value": {
+   "value_text": "Indonesian embassy in Tashkent; Uzbek embassy in Jakarta; Indonesian studies centre in Samarkand.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Indonesia%E2%80%93Uzbekistan_relations",
+    "quote": "Indonesia has an embassy in Tashkent , while Uzbekistan has an embassy in Jakarta .",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Indonesia%E2%80%93Uzbekistan_relations",
+    "quote": "In 2001, the Center for Indonesian Study of was established in Samarkand",
+    "language": "en"
+   }
+  ]
+ }
+]

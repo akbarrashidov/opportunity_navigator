@@ -1,0 +1,347 @@
+[
+ {
+  "entity": "country",
+  "iso2": "BN",
+  "attribute": "safety",
+  "value_uz": "Bruney juda xavfsiz: jinoyatchilik darajasi past, ba'zan mayda o'g'irlik va uy o'g'riligi uchraydi. Qonunlar qattiq: giyohvandlik uchun o'lim jazosigacha, alkogol savdosi taqiqlangan; shariat jinoyat kodeksi amal qiladi.",
+  "value": {
+   "value_text": "Very low crime (occasional petty theft, burglaries); strict laws — severe drug penalties incl. death penalty, alcohol sales banned.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/brunei/safety-and-security",
+    "quote": "Crime levels are low, but there are occasional incidents of petty crime against tourists as well as house burglaries.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/brunei/safety-and-security",
+    "quote": "There are severe penalties for drug offences in Brunei including, in some cases, the death penalty.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "BN",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Yashash xarajatlari 'mo''tadil' — qo'shni Malayziyadan taxminan 25% yuqori. Rasmiy 'proof of funds' miqdori topilmadi; BDGS stipendiyasi oyiga 650 BND (shaxsiy 500 + ovqat 150) to'laydi, bu talaba uchun asosiy xarajatlar mezoni sifatida qaralishi mumkin.",
+  "value": {
+   "value_text": "Living costs about 25% higher than Malaysia; BDGS pays BND 650/month (personal + meals) as a benchmark.",
+   "number_min": 650,
+   "number_max": 650,
+   "unit": "BND/month",
+   "currency": "BND",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/applying-university-brunei-all-you-need-know",
+    "quote": "living costs are relatively modest – about 25 per cent higher than neighbouring Malaysia.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.scholarshipscentral.com/blog/brunei-darussalam-government-scholarship",
+    "quote": "Students could receive BND 650 per month in combined personal and meal allowances",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "BN",
+  "attribute": "rent_monthly",
+  "value_uz": "UBD yotoqxonasi pullik talabalar uchun kuniga 10 BND (~300 BND/oy); BDGS stipendiatlariga yotoqxona bepul.",
+  "value": {
+   "value_text": "UBD accommodation for fee-paying students B$10/night (~BND 300/month); free for BDGS scholars.",
+   "number_min": 300,
+   "number_max": 300,
+   "unit": "BND/month",
+   "currency": "BND",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ubd.edu.bn/admission/undergraduate/undergraduate-why-ubd/gennext-degree-programme/undergraduate-fees-funding/",
+    "quote": "Accommodation (for fee-paying students only) B$10.00 / night",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "BN",
+  "attribute": "food_monthly",
+  "value_uz": "Ovqat: UBD dala kurslarida kuniga 20 BND; BDGS ovqat nafaqasi oyiga 150 BND — talaba oshxonalarida oyiga taxminan 150–400 BND.",
+  "value": {
+   "value_text": "BDGS meal allowance BND 150/month; UBD field-course meals B$20/day; roughly BND 150–400/month.",
+   "number_min": 150,
+   "number_max": 400,
+   "unit": "BND/month",
+   "currency": "BND",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholarshipscentral.com/blog/brunei-darussalam-government-scholarship",
+    "quote": "Recipients also receive a BND 150 monthly meal allowance",
+    "language": "en"
+   },
+   {
+    "url": "https://ubd.edu.bn/admission/undergraduate/undergraduate-why-ubd/gennext-degree-programme/undergraduate-fees-funding/",
+    "quote": "Meals (for all students) B$20.00 / day",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "BN",
+  "attribute": "tuition_range",
+  "value_uz": "Xalqaro talabalar uchun yillik o'qish narxi: UBD laboratoriyasiz dasturlar 3 000 BND dan, stomatologiya 40 000 BND gacha; UTB biznes 8 000 BND, muhandislik 13 500 BND; UNISSA islomiy moliya/biznes ~12 000 BND.",
+  "value": {
+   "value_text": "UBD from BND 3,000 (non-lab) to BND 40,000 (dentistry) per year; UTB BND 8,000–13,500; UNISSA ~BND 12,000.",
+   "number_min": 3000,
+   "number_max": 40000,
+   "unit": "BND/year",
+   "currency": "BND",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/applying-university-brunei-all-you-need-know",
+    "quote": "Annual tuition fees range from $3,000 BND (about £1,750) for non-laboratory-based degrees and up to $40,000BND (approximately £24,000) for dentistry.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/applying-university-brunei-all-you-need-know",
+    "quote": "Annual international tuition fees range from $8,000BND (roughly £4,700) a year for business degrees to $13,500BND (approximately £8,000) a year for engineering degrees.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "BN",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'zbekiston fuqarolari uchun Bruneyga viza talab qilinadi (aeroportda viza yo'q). Talaba qabul qilingach o'quv muassasasi orqali Student Pass va viza uchun ariza beradi; tasdiqlansa viza kelganda beriladi. Jarayon 3–8 hafta; pasport, tug'ilganlik guvohnomasi va tibbiy sug'urta talab qilinadi.",
+  "value": {
+   "value_text": "Uzbek citizens need a visa; student pass and visa applied for through the institution; visa issued on arrival once approved; 3–8 weeks; passport, birth certificate, health insurance.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbek_citizens",
+    "quote": "Brunei Visa required",
+    "language": "en"
+   },
+   {
+    "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/applying-university-brunei-all-you-need-know",
+    "quote": "Once accepted into a Brunei educational institution, students can apply for a student pass and visa through their institution. Assuming it is approved, students will be given their visa on arrival. The visa application process usually takes between three and eight weeks.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "BN",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Asosiy sabablar: muassasadan qabul xati yo'qligi, hujjatlar (pasport, tug'ilganlik guvohnomasi) va tibbiy sug'urta dalilining to'liq emasligi; giyohvandlik va boshqa qonunbuzarliklar uchun qattiq jazolar.",
+  "value": {
+   "value_text": "Missing institutional acceptance, incomplete documents or no health-insurance evidence.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "No institutional acceptance",
+    "Incomplete documents",
+    "No proof of health insurance"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/applying-university-brunei-all-you-need-know",
+    "quote": "Students will need to provide their passport details, birth certificate and evidence of medical health insurance.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "BN",
+  "attribute": "language_requirements",
+  "value_uz": "Asosiy ta'lim tili ingliz (UBD, UTB); UNISSA da ingliz, arab va malay. IELTS 6.0 yoki TOEFL 550 (BDGS), IGCSE/O-level ingliz tilidan C va yuqori baho bo'lsa ozod qilinishi mumkin.",
+  "value": {
+   "value_text": "English medium (UBD, UTB); UNISSA English/Arabic/Malay; IELTS 6.0 / TOEFL 550; O-level/IGCSE English C exemption.",
+   "number_min": 6.0,
+   "number_max": null,
+   "unit": "IELTS",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/applying-university-brunei-all-you-need-know",
+    "quote": "Language proficiency tests, such as IELTS or TOEFL, may be required for non-native English speakers. However, exemptions are often available for students with a C or above in IGCSE or O-level English.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.scholarshipscentral.com/blog/brunei-darussalam-government-scholarship",
+    "quote": "IELTS 6.0 TOEFL Minimum 550",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "BN",
+  "attribute": "hidden_costs",
+  "value_uz": "Qo'shimcha to'lovlar (UBD): qabulni tasdiqlash 100 BND, ro'yxatdan o'tish 100 BND, qaytariladigan depozit 250 BND; Discovery Year uchun sug'urta to'lovi; viza/Student Pass to'lovi millatga qarab; tibbiy sug'urta majburiy.",
+  "value": {
+   "value_text": "UBD acceptance fee B$100, registration B$100, refundable deposit B$250; student pass/visa fees; health insurance.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Acceptance fee B$100",
+    "Registration fee B$100",
+    "Programme deposit B$250 (refundable)",
+    "Student pass/visa fees",
+    "Health insurance"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ubd.edu.bn/admission/undergraduate/undergraduate-why-ubd/gennext-degree-programme/undergraduate-fees-funding/",
+    "quote": "Acceptance Fee Fees Payable by all students on accepting the offer of admission B$100.00",
+    "language": "en"
+   },
+   {
+    "url": "https://ubd.edu.bn/admission/undergraduate/undergraduate-why-ubd/gennext-degree-programme/undergraduate-fees-funding/",
+    "quote": "Programme Deposit – Refundable (Payable on admission) Fees Diploma / Advanced Diploma / First Degree / Graduate Diploma B$250.00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "BN",
+  "attribute": "healthcare_students",
+  "value_uz": "Viza uchun tibbiy sug'urta dalili talab qilinadi. BDGS stipendiatlari Bruney davlat shifoxonalarida qo'shimcha bepul davolanadi; sug'urta stipendiyaga kiradi.",
+  "value": {
+   "value_text": "Health insurance evidence required; BDGS scholars get complementary treatment at government hospitals.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ubd.edu.bn/admission/undergraduate/undergraduate-why-ubd/gennext-degree-programme/undergraduate-fees-funding/",
+    "quote": "complementary medical treatment at any Brunei Government hospital",
+    "language": "en"
+   },
+   {
+    "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/applying-university-brunei-all-you-need-know",
+    "quote": "evidence of medical health insurance",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "BN",
+  "attribute": "top_universities_by_field",
+  "value_uz": "Universiti Brunei Darussalam (UBD; biznes, fanlar, sog'liqni saqlash — tibbiyot/stomatologiya, san'at, muhandislik), Universiti Teknologi Brunei (UTB; muhandislik, IT, biznes), Universiti Islam Sultan Sharif Ali (UNISSA; islomshunoslik, islomiy moliya), KUPU SB (diniy ta'lim), Politeknik Brunei (diplom).",
+  "value": {
+   "value_text": "UBD (business, science, health, arts, engineering); UTB (engineering, computing, business); UNISSA (Islamic studies/finance); KUPU SB; Politeknik Brunei.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Universiti Brunei Darussalam",
+    "Universiti Teknologi Brunei",
+    "Universiti Islam Sultan Sharif Ali",
+    "Kolej Universiti Perguruan Ugama Seri Begawan",
+    "Politeknik Brunei"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/applying-university-brunei-all-you-need-know",
+    "quote": "offers undergraduate degrees in the fields of business, science, health science (including dentistry and medicine), arts and engineering.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/applying-university-brunei-all-you-need-know",
+    "quote": "offers undergraduate degrees in science, business and engineering.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "BN",
+  "attribute": "country_scholarships",
+  "value_uz": "Bruney Dorussalom hukumati stipendiyasi (BDGS) — xorijiy talabalar uchun to'liq: o'qish, yotoqxona, aviachipta, sug'urta, oyiga 650 BND nafaqa; diplom, bakalavr, magistratura (UBD, UTB, UNISSA, KUPU SB, PB). Muddat har yili fevral boshi/o'rtasi. UBD PhD uchun: UBD Graduate Research Scholarship.",
+  "value": {
+   "value_text": "BDGS (full) for diploma/bachelor/master; UBD Graduate Research Scholarship for PhD.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Brunei Darussalam Government Scholarship (BDGS)",
+    "UBD Graduate Research Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ubd.edu.bn/admission/undergraduate/undergraduate-why-ubd/gennext-degree-programme/undergraduate-fees-funding/",
+    "quote": "Brunei Darussalam Government Scholarship for Foreign Students Tenable in Brunei Darussalam (for international students) – BDGS (IS)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/applying-university-brunei-all-you-need-know",
+    "quote": "the deadline for the foreign scholarships is the start of February for admission in July/August.",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,854 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "Ernst Mach Grant – Worldwide",
+  "name_uz": "Ernst Max granti – butun dunyo uchun",
+  "website": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant",
+  "provider": "OeAD on behalf of the Austrian Federal Ministry of Women, Science and Research (BMFWF)",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "OeAD (Avstriya ta'lim va xalqarolashtirish agentligi) — Avstriya Fan vazirligi (BMFWF) nomidan moliyalashtiriladi.",
+  "value": {
+   "value_text": "OeAD-GmbH on behalf of BMFWF",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://austria.org.pl/en/scholarships/ernst-mach-grant-2025-2026",
+    "quote": "Awarding organisation: OeAD-GmbH – Austria’s Agency for Education and Internationalisation",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "Ernst Mach Grant – Worldwide",
+  "name_uz": "Ernst Max granti – butun dunyo uchun",
+  "website": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant",
+  "provider": "OeAD on behalf of the Austrian Federal Ministry of Women, Science and Research (BMFWF)",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant",
+  "value": {
+   "value_text": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant",
+    "quote": "Target group: young researchers from all disciplines and countries (except Austria) Duration: 1 to 9 months Age limit: 35 years",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "Ernst Mach Grant – Worldwide",
+  "name_uz": "Ernst Max granti – butun dunyo uchun",
+  "website": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant",
+  "provider": "OeAD on behalf of the Austrian Federal Ministry of Women, Science and Research (BMFWF)",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Qisman (to'ldiruvchi) grant: oylik stipendiya; o'qish to'lovi yo'q (tadqiqot safari), o'z mablag'i ham talab qilinadi. OeAD turar joy va sug'urta topishga yordam beradi; yo'l xarajati subsidiyasi bo'lishi mumkin.",
+  "value": {
+   "value_text": "Supplementary monthly grant; own funds required",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://austria.org.pl/en/scholarships/ernst-mach-grant-2025-2026",
+    "quote": "Grant benefit paid: Supplementary grant, own funds are required",
+    "language": "en"
+   },
+   {
+    "url": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant/faq-ernst-mach-grant-worldwide",
+    "quote": "Our grant rates are based on the assumption that actual living costs in Austria are higher than the grant itself. Hence own funds are required.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "Ernst Mach Grant – Worldwide",
+  "name_uz": "Ernst Max granti – butun dunyo uchun",
+  "website": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant",
+  "provider": "OeAD on behalf of the Austrian Federal Ministry of Women, Science and Research (BMFWF)",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oyiga 1 300 EUR (1–9 oy).",
+  "value": {
+   "value_text": "EUR 1,300 per month for 1–9 months",
+   "number_min": 1300,
+   "number_max": 1300,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://austria.org.pl/en/scholarships/ernst-mach-grant-2025-2026",
+    "quote": "Monthly grant rate: 1,300 Euro",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "Ernst Mach Grant – Worldwide",
+  "name_uz": "Ernst Max granti – butun dunyo uchun",
+  "website": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant",
+  "provider": "OeAD on behalf of the Austrian Federal Ministry of Women, Science and Research (BMFWF)",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "PhD (doktorantlar — Avstriyadan tashqaridagi PhD dasturida) va postdoklar; 1–9 oylik tadqiqot safari (to'liq daraja uchun emas). Yosh chegarasi — 35.",
+  "value": {
+   "value_text": "PhD students abroad, recent graduates/postdocs; short research stays",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "phd",
+    "short"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant/faq-ernst-mach-grant-worldwide",
+    "quote": "Postgraduates pursuing a doctoral/PhD programme outside Austria; Postgraduates and post-docs who want to do research in Austria with a view to an academic career",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "Ernst Mach Grant – Worldwide",
+  "name_uz": "Ernst Max granti – butun dunyo uchun",
+  "website": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant",
+  "provider": "OeAD on behalf of the Austrian Federal Ministry of Women, Science and Research (BMFWF)",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha sohalar.",
+  "value": {
+   "value_text": "All disciplines",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant",
+    "quote": "Target group: young researchers from all disciplines and countries (except Austria)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "Ernst Mach Grant – Worldwide",
+  "name_uz": "Ernst Max granti – butun dunyo uchun",
+  "website": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant",
+  "provider": "OeAD on behalf of the Austrian Federal Ministry of Women, Science and Research (BMFWF)",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — Avstriyadan tashqari barcha davlatlar fuqarolari (shu jumladan O'zbekiston) topshirishi mumkin.",
+  "value": {
+   "value_text": "Yes, all countries except Austria",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant",
+    "quote": "Target group: young researchers from all disciplines and countries (except Austria)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "Ernst Mach Grant – Worldwide",
+  "name_uz": "Ernst Max granti – butun dunyo uchun",
+  "website": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant",
+  "provider": "OeAD on behalf of the Austrian Federal Ministry of Women, Science and Research (BMFWF)",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2027/28 o'quv yili uchun muddat — 2026-yil 1-dekabr (muddat oldinga surildi; har yili sentyabr–1-dekabr onlayn ariza).",
+  "value": {
+   "value_text": "1 December 2026 for 2027/28; yearly Sep–1 Dec",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/news/article/2026/08/ernst-mach-stipendium-weltweit-bewerbung-bis-1-dezember-2026",
+    "quote": "The new application deadline for the Ernst Mach Scholarship – Worldwide for the 2027/28 academic year is 1 December 2026 .",
+    "language": "en"
+   },
+   {
+    "url": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant",
+    "quote": "Closing date for applications: online application is possible from September to December 1st",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "Ernst Mach Grant – Worldwide",
+  "name_uz": "Ernst Max granti – butun dunyo uchun",
+  "website": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant",
+  "provider": "OeAD on behalf of the Austrian Federal Ministry of Women, Science and Research (BMFWF)",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "Onlayn ariza (scholarships.at), 2 ta tavsiyanoma (universitet o'qituvchilaridan, imzo va muhr bilan), Avstriyadagi ilmiy rahbarning roziligi, biometrik pasport, diplom va transkriptlar (ingliz/nemis tilida yoki tarjimasi bilan). Rasmiy til sertifikati shart emas.",
+  "value": {
+   "value_text": "Online application, 2 recommendation letters, Austrian supervisor confirmation, passport, diplomas",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "online application",
+    "two letters of recommendation",
+    "statement of supervision from Austrian supervisor",
+    "biometric passport",
+    "diplomas/transcripts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://austria.org.pl/en/scholarships/ernst-mach-grant-2025-2026",
+    "quote": "Two letters of recommendation by university lecturers",
+    "language": "en"
+   },
+   {
+    "url": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant/faq-ernst-mach-grant-worldwide",
+    "quote": "A valid, biometric passport must be uploaded.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "Ernst Mach Grant – Worldwide",
+  "name_uz": "Ernst Max granti – butun dunyo uchun",
+  "website": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant",
+  "provider": "OeAD on behalf of the Austrian Federal Ministry of Women, Science and Research (BMFWF)",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Muddatdan keyin arizalarni ekspertlar baholaydi; natijalar e-pochta orqali; g'oliblar Award Letter oladi va darhol vizaga murojaat qiladi (6 oydan ortiq safar uchun viza jarayoni bir necha oy davom etishi mumkin).",
+  "value": {
+   "value_text": "Expert evaluation after deadline; award letter; then visa",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant/faq-ernst-mach-grant-worldwide",
+    "quote": "you will receive a Letter of Award including information regarding the next steps",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "CEU Master's Financial Aid",
+  "name_uz": "CEU magistratura moliyaviy yordami (Tuition va Stipend Award)",
+  "website": "https://www.ceu.edu/admissions/financial-aid",
+  "provider": "Central European University",
+  "recurring": true,
+  "university": "Central European University",
+  "attribute": "provider",
+  "value_uz": "Markaziy Yevropa universiteti (CEU), Vena.",
+  "value": {
+   "value_text": "Central European University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ceu.edu/admissions/financial-aid",
+    "quote": "Financial Aid for Master’s student is awarded only by academic merit.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "CEU Master's Financial Aid",
+  "name_uz": "CEU magistratura moliyaviy yordami (Tuition va Stipend Award)",
+  "website": "https://www.ceu.edu/admissions/financial-aid",
+  "provider": "Central European University",
+  "recurring": true,
+  "university": "Central European University",
+  "attribute": "official_url",
+  "value_uz": "https://www.ceu.edu/admissions/financial-aid",
+  "value": {
+   "value_text": "https://www.ceu.edu/admissions/financial-aid",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ceu.edu/admissions/financial-aid",
+    "quote": "Financial Aid for Master’s student is awarded only by academic merit.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "CEU Master's Financial Aid",
+  "name_uz": "CEU magistratura moliyaviy yordami (Tuition va Stipend Award)",
+  "website": "https://www.ceu.edu/admissions/financial-aid",
+  "provider": "Central European University",
+  "recurring": true,
+  "university": "Central European University",
+  "attribute": "coverage",
+  "value_uz": "Qisman: o'qish to'lovining 50–80% (istisno hollarda 100%) + oyiga 300–750 EUR stipendiya.",
+  "value": {
+   "value_text": "Tuition award 50–80% (full only exceptionally) + stipend EUR 300–750/month",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ceu.edu/admissions/financial-aid",
+    "quote": "Master’s Tuition Award (may cover 50% - up to 80% of the tuition fee) Full Tuition Award is possible only in exceptional cases. Master’s Stipend Award (300 EUR/month up to 750 EUR/month)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "CEU Master's Financial Aid",
+  "name_uz": "CEU magistratura moliyaviy yordami (Tuition va Stipend Award)",
+  "website": "https://www.ceu.edu/admissions/financial-aid",
+  "provider": "Central European University",
+  "recurring": true,
+  "university": "Central European University",
+  "attribute": "amount",
+  "value_uz": "Stipendiya oyiga 300–750 EUR; o'qish to'lovi chegirmasi 50–80% (12 000 EUR/yil to'lovdan).",
+  "value": {
+   "value_text": "Stipend EUR 300–750/month + 50–80% tuition waiver",
+   "number_min": 300,
+   "number_max": 750,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ceu.edu/admissions/financial-aid",
+    "quote": "Master’s Stipend Award (300 EUR/month up to 750 EUR/month)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "CEU Master's Financial Aid",
+  "name_uz": "CEU magistratura moliyaviy yordami (Tuition va Stipend Award)",
+  "website": "https://www.ceu.edu/admissions/financial-aid",
+  "provider": "Central European University",
+  "recurring": true,
+  "university": "Central European University",
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura (bakalavr uchun alohida — 50% gacha, yiliga 4 000 EUR gacha).",
+  "value": {
+   "value_text": "Master's",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ceu.edu/admissions/financial-aid",
+    "quote": "Financial Aid for Master’s Programs Financial Aid for Master’s student is awarded only by academic merit.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "CEU Master's Financial Aid",
+  "name_uz": "CEU magistratura moliyaviy yordami (Tuition va Stipend Award)",
+  "website": "https://www.ceu.edu/admissions/financial-aid",
+  "provider": "Central European University",
+  "recurring": true,
+  "university": "Central European University",
+  "attribute": "eligible_fields",
+  "value_uz": "CEU dasturlari: ijtimoiy fanlar, gumanitar fanlar, huquq, biznes/moliya, ma'lumotlar fani.",
+  "value": {
+   "value_text": "CEU programme fields",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "social_sciences",
+    "humanities",
+    "law",
+    "business",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ceu.edu/admissions/master",
+    "quote": "MS in Environmental Sciences and Policy, MA in Public Policy, MA and LLM in Human Rights, LLM in Global Business Law and Regulation",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "CEU Master's Financial Aid",
+  "name_uz": "CEU magistratura moliyaviy yordami (Tuition va Stipend Award)",
+  "website": "https://www.ceu.edu/admissions/financial-aid",
+  "provider": "Central European University",
+  "recurring": true,
+  "university": "Central European University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — 1-bosqichda barcha abituriyentlar moliyaviy yordamga da'vogar bo'lishi mumkin (2-bosqich 'visa-sensitive' davlatlar uchun emas).",
+  "value": {
+   "value_text": "Yes, all applicants in Round 1",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.ceu.edu/admissions/master",
+    "quote": "Admission decisions: December 1, 2026 – January 15, 2027 Application for CEU financial aid: open Applicable to: all applicants",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "CEU Master's Financial Aid",
+  "name_uz": "CEU magistratura moliyaviy yordami (Tuition va Stipend Award)",
+  "website": "https://www.ceu.edu/admissions/financial-aid",
+  "provider": "Central European University",
+  "recurring": true,
+  "university": "Central European University",
+  "attribute": "min_ielts",
+  "value_uz": "IELTS Academic 6.5 (yoki TOEFL iBT 88).",
+  "value": {
+   "value_text": "IELTS 6.5",
+   "number_min": 6.5,
+   "number_max": 6.5,
+   "unit": "IELTS",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ceu.edu/admissions/master",
+    "quote": "IELTS (Academic; not older than two years at the time of application) 6.5",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "CEU Master's Financial Aid",
+  "name_uz": "CEU magistratura moliyaviy yordami (Tuition va Stipend Award)",
+  "website": "https://www.ceu.edu/admissions/financial-aid",
+  "provider": "Central European University",
+  "recurring": true,
+  "university": "Central European University",
+  "attribute": "deadline",
+  "value_uz": "Moliyaviy yordam bilan 1-bosqich muddati — har yili oktabr o'rtasi (2026-yil 15-oktabr); 2-bosqich — 2027-yil 2-fevral (visa-sensitive davlatlar uchun emas). Keyingi: 2027-yil 2-fevral / 2027-yil oktabr.",
+  "value": {
+   "value_text": "Round 1 15 Oct 2026; Round 2 2 Feb 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-02",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ceu.edu/admissions/master",
+    "quote": "Admission Round 2 Deadline: February 2, 2027 (23:59, Central European Time)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ceu.edu/admissions/master",
+    "quote": "Admission Round 1 Deadline: October 15, 2026 (23:59, Central European Time)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "CEU Master's Financial Aid",
+  "name_uz": "CEU magistratura moliyaviy yordami (Tuition va Stipend Award)",
+  "website": "https://www.ceu.edu/admissions/financial-aid",
+  "provider": "Central European University",
+  "recurring": true,
+  "university": "Central European University",
+  "attribute": "selection_process",
+  "value_uz": "Faqat akademik yutuqlar asosida; qabul arizasi bilan birga ko'rib chiqiladi; 1-bosqich qarorlari 1-dekabr – 15-yanvar.",
+  "value": {
+   "value_text": "Merit-based, decided with admission",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ceu.edu/admissions/financial-aid",
+    "quote": "Financial Aid for Master’s student is awarded only by academic merit.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "CEU Doctoral Scholarship",
+  "name_uz": "CEU doktorantura stipendiyasi",
+  "website": "https://www.ceu.edu/admissions/financial-aid",
+  "provider": "Central European University",
+  "recurring": true,
+  "university": "Central European University",
+  "attribute": "provider",
+  "value_uz": "Markaziy Yevropa universiteti (CEU), Vena.",
+  "value": {
+   "value_text": "Central European University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ceu.edu/admissions/financial-aid",
+    "quote": "automatically considered for the CEU Doctoral Scholarship",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "CEU Doctoral Scholarship",
+  "name_uz": "CEU doktorantura stipendiyasi",
+  "website": "https://www.ceu.edu/admissions/financial-aid",
+  "provider": "Central European University",
+  "recurring": true,
+  "university": "Central European University",
+  "attribute": "official_url",
+  "value_uz": "https://www.ceu.edu/admissions/financial-aid",
+  "value": {
+   "value_text": "https://www.ceu.edu/admissions/financial-aid",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ceu.edu/admissions/financial-aid",
+    "quote": "automatically considered for the CEU Doctoral Scholarship",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "CEU Doctoral Scholarship",
+  "name_uz": "CEU doktorantura stipendiyasi",
+  "website": "https://www.ceu.edu/admissions/financial-aid",
+  "provider": "Central European University",
+  "recurring": true,
+  "university": "Central European University",
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovi to'liq qoplanadi + oylik stipendiya (48 oy).",
+  "value": {
+   "value_text": "Full tuition + monthly stipend for 48 months",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ceu.edu/admissions/financial-aid",
+    "quote": "covering the full cost of tuition, complete with a monthly stipend to assist with housing and living costs",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "CEU Doctoral Scholarship",
+  "name_uz": "CEU doktorantura stipendiyasi",
+  "website": "https://www.ceu.edu/admissions/financial-aid",
+  "provider": "Central European University",
+  "recurring": true,
+  "university": "Central European University",
+  "attribute": "amount",
+  "value_uz": "Oyiga 2 002 EUR (brutto), 48 oy; Avstriyada soliq va SVS sug'urta to'lanadi.",
+  "value": {
+   "value_text": "EUR 2,002 gross/month for 48 months",
+   "number_min": 2002,
+   "number_max": 2002,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ceu.edu/admissions/financial-aid",
+    "quote": "The Doctoral Stipend is 2,002 EUR/gross/month , and it is awarded for a period of 48 months in total.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "CEU Doctoral Scholarship",
+  "name_uz": "CEU doktorantura stipendiyasi",
+  "website": "https://www.ceu.edu/admissions/financial-aid",
+  "provider": "Central European University",
+  "recurring": true,
+  "university": "Central European University",
+  "attribute": "eligible_levels",
+  "value_uz": "Doktorantura (PhD).",
+  "value": {
+   "value_text": "PhD",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ceu.edu/admissions/financial-aid",
+    "quote": "automatically considered for the CEU Doctoral Scholarship",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "CEU Doctoral Scholarship",
+  "name_uz": "CEU doktorantura stipendiyasi",
+  "website": "https://www.ceu.edu/admissions/financial-aid",
+  "provider": "Central European University",
+  "recurring": true,
+  "university": "Central European University",
+  "attribute": "eligible_fields",
+  "value_uz": "CEU doktorantura dasturlari (ijtimoiy, gumanitar fanlar, iqtisod, huquq va b.).",
+  "value": {
+   "value_text": "CEU doctoral fields",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "social_sciences",
+    "humanities",
+    "law",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ceu.edu/admissions/tuition-fees",
+    "quote": "Doctoral program in Economics (first 18 months) 17,000 EUR 8,500 EUR",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "CEU Doctoral Scholarship",
+  "name_uz": "CEU doktorantura stipendiyasi",
+  "website": "https://www.ceu.edu/admissions/financial-aid",
+  "provider": "Central European University",
+  "recurring": true,
+  "university": "Central European University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — moliyaviy yordam muddatigacha topshirgan barcha abituriyentlar avtomatik ko'rib chiqiladi.",
+  "value": {
+   "value_text": "Yes, all applicants who meet the financial aid deadline",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.ceu.edu/admissions/financial-aid",
+    "quote": "tes who apply by the financial aid deadline are automatically considered for the CEU Doctoral Scholarship",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "AT",
+  "name": "CEU Doctoral Scholarship",
+  "name_uz": "CEU doktorantura stipendiyasi",
+  "website": "https://www.ceu.edu/admissions/financial-aid",
+  "provider": "Central European University",
+  "recurring": true,
+  "university": "Central European University",
+  "attribute": "deadline",
+  "value_uz": "Doktorantura arizalari odatda dekabr–fevral oralig'ida (dasturga qarab); aniq muddatni CEU doktorantura sahifasidan tekshiring.",
+  "value": {
+   "value_text": "Varies by programme (usually winter)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ceu.edu/admissions/financial-aid",
+    "quote": "apply by the financial aid deadline are automatically considered for the CEU Doctoral Scholarship",
+    "language": "en"
+   }
+  ]
+ }
+]

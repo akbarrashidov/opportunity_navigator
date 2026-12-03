@@ -1,0 +1,1271 @@
+[
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "PSL University",
+  "name_uz": "PSL universiteti (Paris Sciences et Lettres)",
+  "city": "Paris",
+  "website": "https://psl.eu/en",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://psl.eu/en",
+  "value": {
+   "value_text": "https://psl.eu/en",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/PSL_University",
+    "quote": "PSL awards Bachelor's , Master's , and PhD diplomas for its constituent schools and institutes.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "PSL University",
+  "name_uz": "PSL universiteti (Paris Sciences et Lettres)",
+  "city": "Paris",
+  "website": "https://psl.eu/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2025 reytingida 24-o'rin (Fransiyada 1-o'rin).",
+  "value": {
+   "value_text": "QS 2025",
+   "number_min": 24,
+   "number_max": 24,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/PSL_University",
+    "quote": "QS World [ 36 ] 24 (2025)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "PSL University",
+  "name_uz": "PSL universiteti (Paris Sciences et Lettres)",
+  "city": "Paris",
+  "website": "https://psl.eu/en",
+  "attribute": "fields_offered",
+  "value_uz": "11 ta tarkibiy maktab (ENS, Mines Paris, Dauphine, Chimie ParisTech, ESPCI, Observatoire va b.): tabiiy fanlar, muhandislik, iqtisod va boshqaruv (Dauphine), gumanitar va ijtimoiy fanlar, san'at.",
+  "value": {
+   "value_text": "Collegiate university with 11 constituent schools: sciences, engineering, economics/management, humanities, arts.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "engineering",
+    "business",
+    "humanities",
+    "social_sciences",
+    "arts",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/PSL_University",
+    "quote": "It is a collegiate university with 11 constituent schools, with the oldest founded in 1530.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Institut Polytechnique de Paris",
+  "name_uz": "Parij politexnika instituti (IP Paris)",
+  "city": "Palaiseau",
+  "website": "https://www.ip-paris.fr/en",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.ip-paris.fr/en",
+  "value": {
+   "value_text": "https://www.ip-paris.fr/en",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Institut_Polytechnique_de_Paris",
+    "quote": "The project integrates several engineering schools and research centers that are part of the world's top research organizations in various fields.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Institut Polytechnique de Paris",
+  "name_uz": "Parij politexnika instituti (IP Paris)",
+  "city": "Palaiseau",
+  "website": "https://www.ip-paris.fr/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 41-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 41,
+   "number_max": 41,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Institut_Polytechnique_de_Paris",
+    "quote": "QS World [ 19 ] 41 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Institut Polytechnique de Paris",
+  "name_uz": "Parij politexnika instituti (IP Paris)",
+  "city": "Palaiseau",
+  "website": "https://www.ip-paris.fr/en",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik maktablari birlashmasi (École polytechnique, ENSTA, ENSAE, Télécom Paris, Télécom SudParis): muhandislik, IT, matematika va tabiiy fanlar, iqtisod/statistika.",
+  "value": {
+   "value_text": "Engineering schools: engineering, IT, natural sciences, economics/statistics.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Institut_Polytechnique_de_Paris",
+    "quote": "The project integrates several engineering schools and research centers",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Paris-Saclay University",
+  "name_uz": "Parij-Sakle universiteti",
+  "city": "Gif-sur-Yvette",
+  "website": "https://www.universite-paris-saclay.fr/en",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.universite-paris-saclay.fr/en",
+  "value": {
+   "value_text": "https://www.universite-paris-saclay.fr/en",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://universite-paris-saclay.fr/en/admission-help/tuition-fees",
+    "quote": "Exemption You may be exempted, either fully or partially, from paying tuition fees",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Paris-Saclay University",
+  "name_uz": "Parij-Sakle universiteti",
+  "city": "Gif-sur-Yvette",
+  "website": "https://www.universite-paris-saclay.fr/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2025 reytingida 73-o'rin; ARWU 2024 da 12-o'rin.",
+  "value": {
+   "value_text": "QS 2025",
+   "number_min": 73,
+   "number_max": 73,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Paris-Saclay_University",
+    "quote": "QS World [ 63 ] 73 [ i ] (2025)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Paris-Saclay University",
+  "name_uz": "Parij-Sakle universiteti",
+  "city": "Gif-sur-Yvette",
+  "website": "https://www.universite-paris-saclay.fr/en",
+  "attribute": "fields_offered",
+  "value_uz": "Tabiiy fanlar (fizika, matematika — kuchli), muhandislik (CentraleSupélec), IT, tibbiyot va farmatsiya, huquq va iqtisod, agronomiya (AgroParisTech).",
+  "value": {
+   "value_text": "Sciences, engineering, IT, medicine/pharmacy, law & economics, agronomy.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "engineering",
+    "it",
+    "medicine",
+    "law",
+    "business",
+    "agriculture"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Paris-Saclay_University",
+    "quote": "The Faculty of Sciences was joined by the Faculty of Medicine at Kremlin-Bicêtre , the Jean Monnet Faculty of Law and Economics at Sceaux and the Faculty of Pharmacy at Châtenay-Malabry",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Paris-Saclay University",
+  "name_uz": "Parij-Sakle universiteti",
+  "city": "Gif-sur-Yvette",
+  "website": "https://www.universite-paris-saclay.fr/en",
+  "attribute": "tuition",
+  "value_uz": "Differensial to'lovga tushadigan EI dan tashqari talabalar qisman ozod qilinadi — to'lov mahalliy talabalar darajasiga tushiriladi (2025/26: bakalavr 178 EUR, magistratura 254 EUR, doktorantura 397 EUR). Milliy differensial stavka: 2 902 / 3 950 EUR.",
+  "value": {
+   "value_text": "Partial exemption aligns non-EU fees with domestic fees (EUR 178 / 254 / 397 in 2025-26).",
+   "number_min": 178,
+   "number_max": 3950,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://universite-paris-saclay.fr/en/admission-help/tuition-fees",
+    "quote": "non-EU students who are subject to differentiated fees are eligible for a partial exemption, which brings the differentiated registration fees in line with the fees applicable to domestic students",
+    "language": "en"
+   },
+   {
+    "url": "https://universite-paris-saclay.fr/en/admission-help/tuition-fees",
+    "quote": "Bachelor level Master level Doctoral level €178 €254 €397",
+    "language": "en"
+   },
+   {
+    "url": "https://www.campusfrance.org/en/tuition-fees-france",
+    "quote": "For the 2026–2027 academic year, tuition fees are: €2,902 per year for a Bachelor's degree program; €3,950 per year for a Master's degree program; €398 per year for a Doctoral (PhD) program.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Sorbonne University",
+  "name_uz": "Sorbonna universiteti",
+  "city": "Paris",
+  "website": "https://www.sorbonne-universite.fr/en",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.sorbonne-universite.fr/en/education/study-sorbonne-university/enrolment-procedures-and-tuition-fees",
+  "value": {
+   "value_text": "https://www.sorbonne-universite.fr/en/education/study-sorbonne-university/enrolment-procedures-and-tuition-fees",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sorbonne-universite.fr/en/news/governing-board-sorbonne-university-unanimously-approves-its-exemption-policy-international",
+    "quote": "Welcoming international students is a cornerstone of Sorbonne University’s mission.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Sorbonne University",
+  "name_uz": "Sorbonna universiteti",
+  "city": "Paris",
+  "website": "https://www.sorbonne-universite.fr/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2024 reytingida 59-o'rin.",
+  "value": {
+   "value_text": "QS 2024",
+   "number_min": 59,
+   "number_max": 59,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sorbonne_University",
+    "quote": "QS World [ 24 ] 59 (2024)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Sorbonne University",
+  "name_uz": "Sorbonna universiteti",
+  "city": "Paris",
+  "website": "https://www.sorbonne-universite.fr/en",
+  "attribute": "fields_offered",
+  "value_uz": "Fan va muhandislik (sobiq UPMC), gumanitar fanlar (Sorbonne), tibbiyot fakultetlari.",
+  "value": {
+   "value_text": "Science & Engineering, Humanities, Medicine.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "engineering",
+    "it",
+    "humanities",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sorbonne_University",
+    "quote": "Marie Skłodowska-Curie and her husband Pierre Curie are considered the founders of the modern-day Faculty of Science and Engineering of Sorbonne University .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Sorbonne University",
+  "name_uz": "Sorbonna universiteti",
+  "city": "Paris",
+  "website": "https://www.sorbonne-universite.fr/en",
+  "attribute": "tuition",
+  "value_uz": "2026/27: universitet mezonlarga javob beradigan va ariza bergan barcha EI dan tashqari talabalarni differensial to'lovdan ozod qila oladi — amalda mahalliy talabalar bilan bir xil to'lov (bakalavr ~178 EUR, magistratura ~255 EUR). Milliy differensial stavka: 2 902 / 3 950 EUR.",
+  "value": {
+   "value_text": "Sorbonne can exempt all non-EU students who apply and meet criteria (2026-27).",
+   "number_min": 178,
+   "number_max": 3950,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sorbonne-universite.fr/en/news/governing-board-sorbonne-university-unanimously-approves-its-exemption-policy-international",
+    "quote": "As a result, Sorbonne University is therefore able to exempt all non-EU students who apply for the exemption and who meet the criteria approved by the Governing Board on 7 July 2026.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.campusfrance.org/en/tuition-fees-france",
+    "quote": "For the 2026–2027 academic year, tuition fees are: €2,902 per year for a Bachelor's degree program; €3,950 per year for a Master's degree program; €398 per year for a Doctoral (PhD) program.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Sorbonne University",
+  "name_uz": "Sorbonna universiteti",
+  "city": "Paris",
+  "website": "https://www.sorbonne-universite.fr/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Fan fakulteti magistraturasi (L3 → M1): 2026 da 17-fevral – 16-mart (Mon Master); M1 → M2: 26-mart – 11-iyun. Chet eldan (Études en France mamlakatlari, shu jumladan O'zbekiston) — Campus France orqali, odatda dekabr–yanvar. 2027 sanalari hali e'lon qilinmagan.",
+  "value": {
+   "value_text": "Science master L3->M1: 17 Feb - 16 Mar 2026; M1->M2: 26 Mar - 11 Jun 2026.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-03-16",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sciences.sorbonne-universite.fr/formation-sciences/candidatures-et-inscriptions/master",
+    "quote": "Candidature de L3 vers M1 Du 17 février au 16 mars 2026 inclus",
+    "language": "fr"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Paris Cité University",
+  "name_uz": "Parij Site universiteti",
+  "city": "Paris",
+  "website": "https://u-paris.fr/en/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://u-paris.fr/en/",
+  "value": {
+   "value_text": "https://u-paris.fr/en/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Paris_Cit%C3%A9_University",
+    "quote": "It is the main successor to the University of Paris Faculty of Medicine , founded around 1200 , along with Sorbonne University .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Paris Cité University",
+  "name_uz": "Parij Site universiteti",
+  "city": "Paris",
+  "website": "https://u-paris.fr/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 300-o'rin (THE 2024: 152).",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 300,
+   "number_max": 300,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Paris_Cit%C3%A9_University",
+    "quote": "QS World [ 22 ] 300 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Paris Cité University",
+  "name_uz": "Parij Site universiteti",
+  "city": "Paris",
+  "website": "https://u-paris.fr/en/",
+  "attribute": "fields_offered",
+  "value_uz": "3 fakultet: fan (tabiiy fanlar, IT), sog'liqni saqlash (tibbiyot, stomatologiya, farmatsiya), gumanitar va ijtimoiy fanlar.",
+  "value": {
+   "value_text": "Science, Health, Humanities & Social Sciences.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "it",
+    "medicine",
+    "humanities",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Paris_Cit%C3%A9_University",
+    "quote": "Alain Zider, dean of the Faculty of Science, Xavier Jeunemaitre, dean of the Faculty of Health, and Sylvain Moutier, dean of the Faculty of Humanities and Social Sciences.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Paris Cité University",
+  "name_uz": "Parij Site universiteti",
+  "city": "Paris",
+  "website": "https://u-paris.fr/en/",
+  "attribute": "tuition",
+  "value_uz": "Davlat muassasasi: EI dan tashqari talabalar uchun differensial to'lov (2026/27) — bakalavr 2 902 EUR, magistratura 3 950 EUR, doktorantura 398 EUR yiliga. Universitet qisman ozod qilish siyosatiga ega bo'lishi mumkin (2026/27 dan har universitet non-EU talabalarning ko'pi bilan 30% ini ozod qila oladi).",
+  "value": {
+   "value_text": "Non-EU differentiated fees 2026-27: bachelor EUR 2,902, master EUR 3,950, PhD EUR 398.",
+   "number_min": 2902,
+   "number_max": 3950,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.campusfrance.org/en/tuition-fees-france",
+    "quote": "For the 2026–2027 academic year, tuition fees are: €2,902 per year for a Bachelor's degree program; €3,950 per year for a Master's degree program; €398 per year for a Doctoral (PhD) program.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Grenoble Alpes University",
+  "name_uz": "Grenobl Alp universiteti",
+  "city": "Grenoble",
+  "website": "https://www.univ-grenoble-alpes.fr/english/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.univ-grenoble-alpes.fr/english/",
+  "value": {
+   "value_text": "https://www.univ-grenoble-alpes.fr/english/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Grenoble_Alpes_University",
+    "quote": "[ 15 ] The faculties were formally inaugurated as the University of Grenoble in 1879",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Grenoble Alpes University",
+  "name_uz": "Grenobl Alp universiteti",
+  "city": "Grenoble",
+  "website": "https://www.univ-grenoble-alpes.fr/english/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 321-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 321,
+   "number_max": 321,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Grenoble_Alpes_University",
+    "quote": "QS World [ 51 ] 321 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Grenoble Alpes University",
+  "name_uz": "Grenobl Alp universiteti",
+  "city": "Grenoble",
+  "website": "https://www.univ-grenoble-alpes.fr/english/",
+  "attribute": "fields_offered",
+  "value_uz": "Huquq, gumanitar fanlar, tabiiy fanlar, muhandislik (Grenoble INP), IT, tibbiyot, iqtisod va boshqaruv.",
+  "value": {
+   "value_text": "Law, letters, science, engineering, IT, medicine, economics.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "law",
+    "humanities",
+    "natural_sciences",
+    "engineering",
+    "it",
+    "medicine",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Grenoble_Alpes_University",
+    "quote": "In 1805–1808, Napoleon reestablished faculties of law, letters, and science.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Grenoble Alpes University",
+  "name_uz": "Grenobl Alp universiteti",
+  "city": "Grenoble",
+  "website": "https://www.univ-grenoble-alpes.fr/english/",
+  "attribute": "tuition",
+  "value_uz": "Davlat muassasasi: EI dan tashqari talabalar uchun differensial to'lov (2026/27) — bakalavr 2 902 EUR, magistratura 3 950 EUR, doktorantura 398 EUR yiliga. ",
+  "value": {
+   "value_text": "Non-EU differentiated fees 2026-27: bachelor EUR 2,902, master EUR 3,950, PhD EUR 398.",
+   "number_min": 2902,
+   "number_max": 3950,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.campusfrance.org/en/tuition-fees-france",
+    "quote": "For the 2026–2027 academic year, tuition fees are: €2,902 per year for a Bachelor's degree program; €3,950 per year for a Master's degree program; €398 per year for a Doctoral (PhD) program.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Aix-Marseille University",
+  "name_uz": "Eks-Marsel universiteti",
+  "city": "Marseille",
+  "website": "https://www.univ-amu.fr/en",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.univ-amu.fr/en",
+  "value": {
+   "value_text": "https://www.univ-amu.fr/en",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Aix-Marseille_University",
+    "quote": "resulting in the creation of the largest university in the French-speaking world in terms of its student body",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Aix-Marseille University",
+  "name_uz": "Eks-Marsel universiteti",
+  "city": "Marseille",
+  "website": "https://www.univ-amu.fr/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS reytingida taxminan 443-o'rin (ARWU: 151–200).",
+  "value": {
+   "value_text": "QS (latest per Wikipedia)",
+   "number_min": 443,
+   "number_max": 443,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Aix-Marseille_University",
+    "quote": "QS [ 147 ] =443",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Aix-Marseille University",
+  "name_uz": "Eks-Marsel universiteti",
+  "city": "Marseille",
+  "website": "https://www.univ-amu.fr/en",
+  "attribute": "fields_offered",
+  "value_uz": "Frankofon dunyodagi eng katta universitet: huquq, iqtisod va boshqaruv, gumanitar va ijtimoiy fanlar, tabiiy fanlar, muhandislik, tibbiyot va sog'liq.",
+  "value": {
+   "value_text": "Comprehensive.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "law",
+    "business",
+    "humanities",
+    "social_sciences",
+    "natural_sciences",
+    "engineering",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Aix-Marseille_University",
+    "quote": "The institution came into its current form in 2012 following the reunification of the University of Provence, the University of the Mediterranean and Paul Cézanne University",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Aix-Marseille University",
+  "name_uz": "Eks-Marsel universiteti",
+  "city": "Marseille",
+  "website": "https://www.univ-amu.fr/en",
+  "attribute": "tuition",
+  "value_uz": "Davlat muassasasi: EI dan tashqari talabalar uchun differensial to'lov (2026/27) — bakalavr 2 902 EUR, magistratura 3 950 EUR, doktorantura 398 EUR yiliga. ",
+  "value": {
+   "value_text": "Non-EU differentiated fees 2026-27: bachelor EUR 2,902, master EUR 3,950, PhD EUR 398.",
+   "number_min": 2902,
+   "number_max": 3950,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.campusfrance.org/en/tuition-fees-france",
+    "quote": "For the 2026–2027 academic year, tuition fees are: €2,902 per year for a Bachelor's degree program; €3,950 per year for a Master's degree program; €398 per year for a Doctoral (PhD) program.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "University of Strasbourg",
+  "name_uz": "Strasburg universiteti",
+  "city": "Strasbourg",
+  "website": "https://en.unistra.fr/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://en.unistra.fr/",
+  "value": {
+   "value_text": "https://en.unistra.fr/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.unistra.fr/en/node/1781/tuition-fees",
+    "quote": "They include a €23 administration fee, which is non-refundable if you cancel your enrolment",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "University of Strasbourg",
+  "name_uz": "Strasburg universiteti",
+  "city": "Strasbourg",
+  "website": "https://en.unistra.fr/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 420-o'rin; 18 Nobel laureati bilan bog'liq.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 420,
+   "number_max": 420,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Strasbourg",
+    "quote": "QS World [ 17 ] =420 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "University of Strasbourg",
+  "name_uz": "Strasburg universiteti",
+  "city": "Strasbourg",
+  "website": "https://en.unistra.fr/",
+  "attribute": "fields_offered",
+  "value_uz": "35 fakultet, maktab va institut: tabiiy fanlar (kimyo — kuchli), farmatsiya, tibbiyot, huquq, iqtisod, gumanitar fanlar, muhandislik.",
+  "value": {
+   "value_text": "35 faculties/schools/institutes.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "medicine",
+    "law",
+    "business",
+    "humanities",
+    "engineering"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Strasbourg",
+    "quote": "The current University of Strasbourg comprises 35 academic faculties, schools, and institutes, as well as 71 research laboratories spread across six campuses",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "University of Strasbourg",
+  "name_uz": "Strasburg universiteti",
+  "city": "Strasbourg",
+  "website": "https://en.unistra.fr/",
+  "attribute": "tuition",
+  "value_uz": "Davlat muassasasi: EI dan tashqari talabalar uchun differensial to'lov (2026/27) — bakalavr 2 902 EUR, magistratura 3 950 EUR, doktorantura 398 EUR yiliga. Muhandislik magistraturasi (Master in Engineering) 630 EUR.",
+  "value": {
+   "value_text": "Non-EU differentiated fees 2026-27: bachelor EUR 2,902, master EUR 3,950, PhD EUR 398.",
+   "number_min": 2902,
+   "number_max": 3950,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.campusfrance.org/en/tuition-fees-france",
+    "quote": "For the 2026–2027 academic year, tuition fees are: €2,902 per year for a Bachelor's degree program; €3,950 per year for a Master's degree program; €398 per year for a Doctoral (PhD) program.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "University of Bordeaux",
+  "name_uz": "Bordo universiteti",
+  "city": "Bordeaux",
+  "website": "https://www.u-bordeaux.fr/en",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.u-bordeaux.fr/en",
+  "value": {
+   "value_text": "https://www.u-bordeaux.fr/en",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.u-bordeaux.fr/en/education/admissions/tuition-fees/international-non-eu-students",
+    "quote": "Exemptions from tuition fees are available under certain conditions.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "University of Bordeaux",
+  "name_uz": "Bordo universiteti",
+  "city": "Bordeaux",
+  "website": "https://www.u-bordeaux.fr/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 494-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 494,
+   "number_max": 494,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Bordeaux",
+    "quote": "QS World [ 9 ] =494 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "University of Bordeaux",
+  "name_uz": "Bordo universiteti",
+  "city": "Bordeaux",
+  "website": "https://www.u-bordeaux.fr/en",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari talabalar (2026/27): bakalavr 2 902 EUR, magistratura 3 950 EUR, doktorantura 398 EUR; muayyan shartlarda qisman ozod qilish mumkin (2025/26 da ozod qilinganlar qayta ro'yxatda differensial to'lamaydi).",
+  "value": {
+   "value_text": "Non-EU: EUR 2,902 / 3,950 / 398; partial exemptions possible.",
+   "number_min": 2902,
+   "number_max": 3950,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.u-bordeaux.fr/en/education/admissions/tuition-fees/international-non-eu-students",
+    "quote": "International non-EU students 2 902 € 3 950 € 398 € Fee amounts published on June 23 rd 2026 by the French government.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "University of Montpellier",
+  "name_uz": "Monpelye universiteti",
+  "city": "Montpellier",
+  "website": "https://www.umontpellier.fr/en/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.umontpellier.fr/en/",
+  "value": {
+   "value_text": "https://www.umontpellier.fr/en/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Montpellier",
+    "quote": "QS World [ 15 ] 473 (2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "University of Montpellier",
+  "name_uz": "Monpelye universiteti",
+  "city": "Montpellier",
+  "website": "https://www.umontpellier.fr/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 473-o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 473,
+   "number_max": 473,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Montpellier",
+    "quote": "QS World [ 15 ] 473 (2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "University of Montpellier",
+  "name_uz": "Monpelye universiteti",
+  "city": "Montpellier",
+  "website": "https://www.umontpellier.fr/en/",
+  "attribute": "tuition",
+  "value_uz": "Davlat muassasasi: EI dan tashqari talabalar uchun differensial to'lov (2026/27) — bakalavr 2 902 EUR, magistratura 3 950 EUR, doktorantura 398 EUR yiliga. ",
+  "value": {
+   "value_text": "Non-EU differentiated fees 2026-27: bachelor EUR 2,902, master EUR 3,950, PhD EUR 398.",
+   "number_min": 2902,
+   "number_max": 3950,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.campusfrance.org/en/tuition-fees-france",
+    "quote": "For the 2026–2027 academic year, tuition fees are: €2,902 per year for a Bachelor's degree program; €3,950 per year for a Master's degree program; €398 per year for a Doctoral (PhD) program.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Claude Bernard University Lyon 1",
+  "name_uz": "Lion 1 Klod Bernar universiteti",
+  "city": "Lyon",
+  "website": "https://www.univ-lyon1.fr/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.univ-lyon1.fr/",
+  "value": {
+   "value_text": "https://www.univ-lyon1.fr/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.univ-lyon1.fr/formation/inscription-et-scolarite/international-students-differential-tuition-fees-and-exemptions-for-academic-year-2026-2027",
+    "quote": "To assist you with your administrative procedures, a dedicated welcome desk for non-EU students has been set up.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Claude Bernard University Lyon 1",
+  "name_uz": "Lion 1 Klod Bernar universiteti",
+  "city": "Lyon",
+  "website": "https://www.univ-lyon1.fr/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 587-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 587,
+   "number_max": 587,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Claude_Bernard_University_Lyon_1",
+    "quote": "QS World [ 5 ] =587 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Claude Bernard University Lyon 1",
+  "name_uz": "Lion 1 Klod Bernar universiteti",
+  "city": "Lyon",
+  "website": "https://www.univ-lyon1.fr/",
+  "attribute": "tuition",
+  "value_uz": "2026-yil 19-maydagi dekretdan keyin EI dan tashqari talabalar (alohida holatlardan tashqari) differensial to'lov to'laydi: bakalavr 2 902 EUR, magistratura 3 950 EUR (2026/27); avvalgi ozod qilish sxemalari endi qo'llanilmaydi.",
+  "value": {
+   "value_text": "Since Decree of 19 May 2026 non-EU students pay differentiated fees (EUR 2,902 / 3,950).",
+   "number_min": 2902,
+   "number_max": 3950,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.univ-lyon1.fr/formation/inscription-et-scolarite/international-students-differential-tuition-fees-and-exemptions-for-academic-year-2026-2027",
+    "quote": "non-European students (i.e. students from countries outside the European Union, the European Economic Area and Switzerland) are, except in specific cases, required to pay differential tuition fees.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.campusfrance.org/en/tuition-fees-france",
+    "quote": "For the 2026–2027 academic year, tuition fees are: €2,902 per year for a Bachelor's degree program; €3,950 per year for a Master's degree program; €398 per year for a Doctoral (PhD) program.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Claude Bernard University Lyon 1",
+  "name_uz": "Lion 1 Klod Bernar universiteti",
+  "city": "Lyon",
+  "website": "https://www.univ-lyon1.fr/",
+  "attribute": "fields_offered",
+  "value_uz": "Fan va texnologiya, tibbiyot va sog'liq (tibbiyot, farmatsiya, stomatologiya), sport fanlari, muhandislik (Polytech Lyon).",
+  "value": {
+   "value_text": "Science & technology, health.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "medicine",
+    "engineering",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Claude_Bernard_University_Lyon_1",
+    "quote": "QS World [ 5 ] =587 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Côte d'Azur University",
+  "name_uz": "Kot-d'Azur universiteti",
+  "city": "Nice",
+  "website": "https://univ-cotedazur.eu/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://univ-cotedazur.eu/",
+  "value": {
+   "value_text": "https://univ-cotedazur.eu/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/C%C3%B4te_d%27Azur_University",
+    "quote": "QS World [ 7 ] =688 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Côte d'Azur University",
+  "name_uz": "Kot-d'Azur universiteti",
+  "city": "Nice",
+  "website": "https://univ-cotedazur.eu/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 688-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 688,
+   "number_max": 688,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/C%C3%B4te_d%27Azur_University",
+    "quote": "QS World [ 7 ] =688 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Côte d'Azur University",
+  "name_uz": "Kot-d'Azur universiteti",
+  "city": "Nice",
+  "website": "https://univ-cotedazur.eu/",
+  "attribute": "tuition",
+  "value_uz": "Davlat muassasasi: EI dan tashqari talabalar uchun differensial to'lov (2026/27) — bakalavr 2 902 EUR, magistratura 3 950 EUR, doktorantura 398 EUR yiliga. ",
+  "value": {
+   "value_text": "Non-EU differentiated fees 2026-27: bachelor EUR 2,902, master EUR 3,950, PhD EUR 398.",
+   "number_min": 2902,
+   "number_max": 3950,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.campusfrance.org/en/tuition-fees-france",
+    "quote": "For the 2026–2027 academic year, tuition fees are: €2,902 per year for a Bachelor's degree program; €3,950 per year for a Master's degree program; €398 per year for a Doctoral (PhD) program.",
+    "language": "en"
+   }
+  ]
+ }
+]

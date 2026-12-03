@@ -1,0 +1,641 @@
+[
+ {
+  "entity": "country",
+  "iso2": "LT",
+  "attribute": "safety",
+  "value_uz": "Litva xavfsiz mamlakat: Kanada hukumati 'oddiy ehtiyot choralari' darajasini beradi (2026). Asosiy xavf — gavjum joylar va jamoat transportida cho'ntakkesarlik; kechasi yoritilmagan ko'cha va parklardan qochish tavsiya etiladi.",
+  "value": {
+   "value_text": "Safe: Canada advises 'take normal security precautions' (2026). Main risk is petty crime/pickpocketing in busy places and public transport.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://travel.gc.ca/destinations/lithuania",
+    "quote": "Lithuania - Take normal security precautions Take normal security precautions in Lithuania.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/lithuania/safety-and-security",
+    "quote": "Petty crime is common. To reduce your risk: beware of pickpockets in busy locations and on public transport",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LT",
+  "attribute": "student_work_hours",
+  "value_uz": "2026-yil 22-maydan: bakalavrning 1–2-kurs talabalari mehnat shartnomasi bo'yicha haftasiga ko'pi bilan 20 soat ishlashi mumkin (yozgi ta'til va majburiy amaliyot hisobga kirmaydi); 3-kursdan boshlab, magistr va doktorantlar — haftasiga 40 soatgacha. Alohida ish ruxsatnomasi kerak emas (TRP yetarli). Cheklovni buzish TRP uzaytirilmasligi yoki bekor qilinishiga olib keladi.",
+  "value": {
+   "value_text": "From 22 May 2026: 1st–2nd-year bachelor students max 20 h/week (summer holidays and mandatory practice excluded); from 3rd year, master's and PhD students up to 40 h/week. No separate work permit needed with study TRP. Breaching the limit → TRP not renewed/revoked.",
+   "number_min": 20,
+   "number_max": 40,
+   "unit": "h/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://smk.lt/en/naujienos/work-and-study-in-lithuania-smk/",
+    "quote": "From May 22, 2026, Bachelor’s year 1-2 students working under employment contracts can work up to 20 hours per week; from year 3, they can work up to 40 hours per week.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sorainen.com/publications/significant-changes-in-employing-foreign-nationals-what-should-employers-be-aware-of/",
+    "quote": "Such students will be permitted to work no more than 20 hours per week, except during the summer holiday period as determined by the educational institution and during the practical training period specified in the study programmes.",
+    "language": "en"
+   },
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-lithuania_en",
+    "quote": "You have the right to work up to 20 hours per week with the exception of the summer holiday period set by the educational establishment or science and technology institutions.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyin.lt/faq/am-i-allowed-to-work-as-a-student/",
+    "quote": "Students are allowed to work 20 hours per week in accordance with the legislation of Lithuania.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LT",
+  "attribute": "part_time_wage",
+  "value_uz": "2026-yilda eng kam ish haqi: soatiga €7.05 yoki oyiga €1,153 (brutto); 2027-yildan €7.61/soat va €1,245/oy rejalashtirilgan.",
+  "value": {
+   "value_text": "Statutory minimum 2026: €7.05/hour gross, €1,153/month gross (2027: €7.61/h, €1,245/month planned).",
+   "number_min": 7.05,
+   "number_max": 7.05,
+   "unit": "per hour",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://wageindicator.org/work/minimum-wage/updates/2026/minimum-wage-updated-in-lithuania-from-01-january-2026-january-01-2026/",
+    "quote": "The minimum wages are increased from €6.35 to €7.05 per hour and €1,038.00 to €1,153.00 per month.",
+    "language": "en"
+   },
+   {
+    "url": "https://arlettipartners.com/lithuania-minimum-wage-to-increase-by-11-1-as-of-1-january-2026/",
+    "quote": "From 1 January , the gross monthly minimum wage will be set at €1,153 , up from €1,038 in 2025. At the same time, the minimum hourly rate will rise from €6.35 to €7.05 .",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lrt.lt/naujienos/verslas/4/2977214/vyriausybe-pritare-kitu-metu-mma-didinti-8-proc-iki-1245-euru-popieriuje",
+    "quote": "Minimalų valandinį atlygį (MVA) didinti nuo 7,05 iki 7,61 euro",
+    "language": "lt"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LT",
+  "attribute": "post_study_work_visa",
+  "value_uz": "O'qishni tugatgach, ish qidirish va o'zini o'zi band qilish uchun 12 oylik vaqtinchalik yashash ruxsatnomasi (TRP) so'rash mumkin; bu davrda alohida ish ruxsatnomasi kerak emas. Bundan tashqari talabalik TRP o'qish tugaganidan keyin 3 oy amal qiladi. Ish topilgach — mehnat shartnomasi asosida TRP.",
+  "value": {
+   "value_text": "12-month temporary residence permit for job search and self-employment after graduation; no work permit needed during it; study TRP valid 3 months after studies end. Then switch to employment-based TRP.",
+   "number_min": 12,
+   "number_max": 12,
+   "unit": "months",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-lithuania_en",
+    "quote": "After completing your studies, you have the opportunity to apply for a temporary residence permit for 12 months for job search and self-employment.",
+    "language": "en"
+   },
+   {
+    "url": "https://smk.lt/en/naujienos/work-and-study-in-lithuania-smk/",
+    "quote": "Graduates may apply for a 12 month temporary residence permit for job search and self employment.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.vdu.lt/?p=167663",
+    "quote": "After graduation, non-EU students can apply for a Temporary Residence Permit for 12 additional months for job search and self-employment purposes. During these 12 additional months, no additional work permit is required from the recent graduates.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LT",
+  "attribute": "residence_path",
+  "value_uz": "Yo'l: talabalik TRP → bitirgach 12 oylik ish qidirish TRP → mehnat shartnomasi asosida TRP → Litvada 5 yil uzluksiz qonuniy yashagach doimiy yashash maqomi (permanent residence). Buning uchun litva tili imtihoni va Konstitutsiya asoslari imtihonidan o'tish talab etiladi. Eslatma: 2026-yil 22-maydan yangi beriladigan o'qish asosidagi TRPlar jami 8 yil bilan cheklangan.",
+  "value": {
+   "value_text": "Study TRP → 12-month job-search TRP → employment TRP → permanent residence after 5 years of continuous legal residence, with Lithuanian language and Constitution exams. From 22 May 2026, study-based TRPs capped at 8 cumulative years.",
+   "number_min": 5,
+   "number_max": 5,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-lithuania_en",
+    "quote": "If you have been residing in a continuous and legal manner for five years in Lithuania, you can obtain a permanent resident’s status.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.vdu.lt/?p=167663",
+    "quote": "Later, if employment in Lithuania continues, the graduate should timely apply to renew his/her Temporary Residence Permit on the grounds of the Employment contract",
+    "language": "en"
+   },
+   {
+    "url": "https://armenian-lawyer.com/business-immigration/from-temporary-to-permanent-the-5-year-roadmap-to-secure-status-in-lithuania-and-the-eu/",
+    "quote": "Complete 5-year residence history Language proficiency preparation Constitutional knowledge study",
+    "language": "en"
+   },
+   {
+    "url": "https://smk.lt/en/naujienos/work-and-study-in-lithuania-smk/",
+    "quote": "plan studies responsibly under the 8-year cumulative study based TRP limit that applies to newly issued permits from May 22, 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LT",
+  "attribute": "rent_monthly",
+  "value_uz": "Universitet yotoqxonasi oyiga taxminan €120–220 (Kaunas LSU €120–140; Vilnius LMTA €160 ikki kishilik, €220 bir kishilik); xususiy kvartira €300–600; Vilniusda co-living xona €200–650.",
+  "value": {
+   "value_text": "Dormitory approx. €120–220/month; private flat €300–600/month; Vilnius co-living rooms €200–650.",
+   "number_min": 120,
+   "number_max": 600,
+   "unit": "per month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lsu.lt/en/studies/practical-information/cost-of-living/",
+    "quote": "Dormitory : €120–140/month Private 1‑bedroom flat : €300–450/month in city outskirts",
+    "language": "en"
+   },
+   {
+    "url": "https://lmta.lt/en/english-lmta-welcomes-foreign-students/english-practical-information/english-living-costs/",
+    "quote": "Accommodation in LMTA dormitory: €160 (twin room), €220 (single room) Rent of apartment: from €300 to €600",
+    "language": "en"
+   },
+   {
+    "url": "https://smk.lt/en/naujienos/how-much-does-it-cost-to-study-in-lithuania/",
+    "quote": "In Vilnius, listed options include co-living rooms from EUR 200 to EUR 650, shared rooms from around EUR 330, and single rooms or studios starting at EUR 500.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LT",
+  "attribute": "food_monthly",
+  "value_uz": "Oziq-ovqat oyiga taxminan €180–250 (VMU so'roviga ko'ra haftasiga €35–100).",
+  "value": {
+   "value_text": "Food approx. €180–250/month.",
+   "number_min": 180,
+   "number_max": 250,
+   "unit": "per month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lsu.lt/en/studies/practical-information/cost-of-living/",
+    "quote": "Groceries + occasional meals out: €180–220/month",
+    "language": "en"
+   },
+   {
+    "url": "https://lmta.lt/en/english-lmta-welcomes-foreign-students/english-practical-information/english-living-costs/",
+    "quote": "(depends on district and number of rooms) Food: €250 Study materials: €20",
+    "language": "en"
+   },
+   {
+    "url": "https://bsu.vdu.lt/?p=362010",
+    "quote": "dormitory VMU/private 25-210 EUR food 35-100 EUR leisure 10-90 EUR",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LT",
+  "attribute": "transport_monthly",
+  "value_uz": "Vilnius: 30 kunlik to'liq abonement €38; oliy o'quv yurti kunduzgi talabalari uchun 80% chegirma bilan €7.60 (xorijiy talabalar uchun ISIC kerak bo'lishi mumkin). Kaunasda talaba oylik chiptasi €5.60.",
+  "value": {
+   "value_text": "Vilnius 30-day pass €38 full; €7.60 with 80% student discount (full-time HEI students); Kaunas student monthly pass €5.60.",
+   "number_min": 5.6,
+   "number_max": 38,
+   "unit": "per month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://judu.lt/en/for-public-transport-passengers/bilietu-rusys-ir-kainos",
+    "quote": "80% 80% discount 30 days Full 7,60 €",
+    "language": "en"
+   },
+   {
+    "url": "https://judu.lt/en/for-public-transport-passengers/bilietu-rusys-ir-kainos",
+    "quote": "Standard price Standard price 30 days Full 38,00 €",
+    "language": "en"
+   },
+   {
+    "url": "https://judu.lt/en/naudinga-informacija-studentams",
+    "quote": "Students are eligible for an 80% discount on single and time-based tickets",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lsu.lt/en/studies/practical-information/cost-of-living/",
+    "quote": "Student monthly pass: €5.60 (Kaunas students)",
+    "language": "en"
+   },
+   {
+    "url": "https://lmta.lt/en/english-lmta-welcomes-foreign-students/english-practical-information/english-living-costs/",
+    "quote": "Public transport (with student discount): €5.80",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LT",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Oylik yashash xarajati taxminan €500–800 (Yevropa Komissiyasi). TRP uchun moliyaviy kafolat: oyiga kamida €577 × 12 oy + qaytish uchun €1,153 = jami €8,077 (2026); 2027-yildan €623/oy + €1,245.",
+  "value": {
+   "value_text": "Living costs €500–800/month (European Commission). Proof of funds for TRP: €577/month ×12 + €1,153 return = €8,077 (2026); from 2027 €623/month + €1,245.",
+   "number_min": 500,
+   "number_max": 800,
+   "unit": "per month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://education.ec.europa.eu/mt/study-in-europe/country-profiles/lithuania",
+    "quote": "Living costs in Lithuania are estimated at €500 - €800 per month, covering accommodation, food, study materials, transport, and personal expenses.",
+    "language": "en"
+   },
+   {
+    "url": "https://vu.lt/en/studies/master-studies/living-in-lithuania/visa-residence-permit",
+    "quote": "Proofs of sufficient amount of funds for subsistence (at least €577 x 12 months + €1153 for the return to the state of origin );",
+    "language": "en"
+   },
+   {
+    "url": "https://vilniustech.lt/en/international-students/immigration-regulations/immigration-regulations-full-time/",
+    "quote": "Proof of sufficient funds: EUR 8,077 for one year.",
+    "language": "en"
+   },
+   {
+    "url": "https://lmta.lt/en/english-lmta-welcomes-foreign-students/english-practical-information/english-living-costs/",
+    "quote": "TOTAL: € ~600",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LT",
+  "attribute": "tuition_range",
+  "value_uz": "Yillik o'qish narxi: o'rtacha bakalavr €1,300 dan, magistratura €2,300 dan; Yevropa Ittifoqidan tashqari talabalar uchun odatda bakalavr €3,950–6,250 (VILNIUS TECH, 2027/28), magistratura €5,450–7,950; tibbiyot (LSMU 2026/27) €12,800–13,300.",
+  "value": {
+   "value_text": "Average from €1,300/yr (bachelor) and €2,300/yr (master); non-EU examples: VILNIUS TECH bachelor €3,950–6,250, master €5,450–7,950; LSMU medicine €12,800–13,300/yr.",
+   "number_min": 1300,
+   "number_max": 13300,
+   "unit": "per year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyin.lt/tuition-fees/",
+    "quote": "from 1.300 EUR per year for Bachelor studies; from 2.300 EUR per year for Master studies",
+    "language": "en"
+   },
+   {
+    "url": "https://education.ec.europa.eu/mt/study-in-europe/country-profiles/lithuania",
+    "quote": "Bachelor’s: from €1 300 per year Master’s: from €2 300 per year",
+    "language": "en"
+   },
+   {
+    "url": "https://vilniustech.lt/en/international-students/full-time-students/tuition-and-other-fees/",
+    "quote": "Bachelor's degree programmes in Engineering/IT/Technologies 4950 EUR",
+    "language": "en"
+   },
+   {
+    "url": "https://lsmu.lt/en/admission/tuition-fees/",
+    "quote": "MEDICINE €12,800 / I – III study year €13,300 / IV – VI study year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LT",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "2023-yil 1-iyuldan kunduzgi talabalarga milliy D viza berilmaydi — vaqtinchalik yashash ruxsatnomasi (TRP) olinadi. Ariza MIGRIS (migracija.lt) orqali, hujjatlar VFS Global markazida (O'zbekistonda topshirish cheklangan — oldindan tekshiring). Hujjatlar: pasport (TRP tugashidan 6 oy ortiq), universitetning vositachilik xati raqami, moliyaviy kafolat €8,077 (oxirgi 6 oylik bank ko'chirmasi), sudlanmaganlik haqida apostillangan va litva tiliga tarjima qilingan ma'lumotnoma, kamida €30,000 qoplamali sug'urta, turar joy hujjati. Davlat boji €110 (shoshilinch €440) + VFS xizmati €110; ko'rib chiqish 2 oygacha (amalda 7–9 oy bo'lishi mumkin).",
+  "value": {
+   "value_text": "Full-time students need a Temporary Residence Permit (no D visa since 1 July 2023). Apply via MIGRIS, submit at VFS Global (Uzbekistan submissions restricted). Docs: passport, mediation letter no., funds €8,077, apostilled police certificate translated to Lithuanian, insurance ≥€30,000, accommodation proof. State fee €110 (urgent €440) + VFS €110; up to 2 months.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://vilniustech.lt/en/international-students/immigration-regulations/immigration-regulations-full-time/",
+    "quote": "Starting from 1 July 2023, national visas (type D) are no longer issued to full-time students arriving to study at registered and operating higher education institutions in the Republic of Lithuania.",
+    "language": "en"
+   },
+   {
+    "url": "https://vilniustech.lt/en/international-students/immigration-regulations/immigration-regulations-full-time/",
+    "quote": "Health Insurance Requirement International travel health insurance valid in Lithuania, covering one year of stay abroad, with minimum coverage of EUR 30,000.",
+    "language": "en"
+   },
+   {
+    "url": "https://vu.lt/en/studies/master-studies/living-in-lithuania/visa-residence-permit",
+    "quote": "Cost: State Fee: €110 (General process) VFS Service Fee: €110",
+    "language": "en"
+   },
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-lithuania_en",
+    "quote": "be enrolled in a higher educational institution recognised in Lithuania or participate in a student exchange programme; obtain a national long-term visa or a temporary residence permit.",
+    "language": "en"
+   },
+   {
+    "url": "https://trans.info/lt/keiciasi-uzsienieciu-idarbinimo-tvarka-lietuvoje-ka-svarbu-zinoti-darbdaviams-476169",
+    "quote": "Kazachstane, Kirgizijoje, Uzbekistane ir Zimbabvėje prašymų pateikimas stipriai apribotas.",
+    "language": "lt"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LT",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Asosiy sabablar: Davlat xavfsizlik departamenti (VSD) xulosasiga ko'ra milliy xavfsizlikka tahdid; migratsiya qonunlarini buzish yoki maqomni suiiste'mol qilish (masalan, Litvada yashamaslik); o'qishni bahona qilish — darsga qatnashmaslik, kredit to'plamaslik (2025-yilda 780 talabaning TRP bekor qilingan); 1–2-kursda haftasiga 20 soatdan ko'p ishlash (TRP uzaytirilmaydi); yetarli mablag' yo'qligi.",
+  "value": {
+   "value_text": "National security threat (VSD assessment) is the main criterion; breaches of migration law / abuse of status; using studies as pretext (no attendance/credits; 780 student TRPs revoked in 2025); exceeding 20 h/week work limit; insufficient funds.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Threat to national security (State Security Department assessment)",
+    "Breach of migration law or abuse of status (not actually living/studying in Lithuania)",
+    "Studies used as a pretext: abandoned studies, no credits",
+    "Exceeding 20 h/week work limit (1st–2nd-year bachelor) → no renewal/revocation",
+    "Insufficient proof of funds"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lrt.lt/en/news-in-english/19/2820226/new-migration-chief-how-lithuania-decides-who-gets-to-stay",
+    "quote": "If a third-country national seeking to obtain or extend a temporary residence permit poses a threat to national security, this is the primary reason for refusing to issue or extend such a permit.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lrt.lt/en/news-in-english/19/2820226/new-migration-chief-how-lithuania-decides-who-gets-to-stay",
+    "quote": "These may include breaches of migration legislation or abuse of the status granted.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lrt.lt/en/news-in-english/19/2664618/lithuanian-universities-pressed-to-tighten-oversight-of-foreign-students",
+    "quote": "This year alone, authorities have revoked 780 residence permits for students who abandoned their studies.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sorainen.com/publications/significant-changes-in-employing-foreign-nationals-what-should-employers-be-aware-of/",
+    "quote": "failure to comply with this restriction will have serious consequences – in such cases, it will not be permitted to renew a temporary residence permit, and existing permits will be revoked.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LT",
+  "attribute": "language_requirements",
+  "value_uz": "Ingliz tilidagi dasturlar uchun odatda B2 daraja: IELTS Academic 5.5–6.5 (VILNIUS TECH — 5.5, har bir bo'lim kamida 5.5; VMU — 5.5–6.5; LSU — 6.0), TOEFL iBT ~70–87, Duolingo 100. Ingliz tilida o'qiganlar ozod qilinishi mumkin. Litva tili talab qilinmaydi (litva tilidagi dasturlardan tashqari).",
+  "value": {
+   "value_text": "English-taught programmes typically require B2: IELTS Academic 5.5–6.5 (VILNIUS TECH 5.5 no band below 5.5; VMU 5.5–6.5; LSU 6.0), TOEFL iBT ~70–87, Duolingo 100. Exemption if previous studies fully in English.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://vilniustech.lt/en/international-students/admission-requirements/",
+    "quote": "IELTS academic 5.5 (no section below 5.5)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.vdu.lt/?p=176366",
+    "quote": "Proof of English proficiency B2 level. The following certificates and scores are acceptable: TOEFL 4,5-5,5 (new scale), 87-109 iBT/534-633 PBT (previous scale); IELTS 5,5-6,5;",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lsu.lt/en/general-admission-requirements/",
+    "quote": "Proof of English language proficiency (mandatory): IELTS Academic – 6.0;",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LT",
+  "attribute": "hidden_costs",
+  "value_uz": "Majburiy qo'shimcha xarajatlar: TRP davlat boji €110 (shoshilinch €440) + VFS xizmati €110 + pochta €30–100; ariza to'lovi (masalan VILNIUS TECH €100) va ro'yxatga olish to'lovi €200; tibbiy sug'urta yiliga ~€50–150; sudlanmaganlik ma'lumotnomasini apostillash va litva tiliga tarjima; moliyaviy kafolat sifatida €8,077 bank hisobida.",
+  "value": {
+   "value_text": "TRP state fee €110 (urgent €440) + VFS fee €110 + VFS postal €30–100; application fee ~€100 and registration fee €200 (VILNIUS TECH); health insurance ~€50–150/yr; police certificate apostille + certified translation; €8,077 funds on account.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "TRP state fee €110 (urgent €440)",
+    "VFS Global service fee €110; postal €30–100",
+    "University application fee (e.g. €100)",
+    "Registration fee (e.g. €200)",
+    "Health insurance ~€50–150/year (min. €30,000 coverage)",
+    "Apostille + Lithuanian translation of police certificate",
+    "Proof of funds €8,077 on account"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://vu.lt/en/studies/master-studies/living-in-lithuania/visa-residence-permit",
+    "quote": "State fee in the amount of € 110(in general order) / €440 (in urgent order). The fee for VFS Global services shall be paid additionally",
+    "language": "en"
+   },
+   {
+    "url": "https://vilniustech.lt/en/international-students/immigration-regulations/immigration-regulations-full-time/",
+    "quote": "VFS Global offices may apply extra charges for postal services , ranging from EUR 30 to EUR 100.",
+    "language": "en"
+   },
+   {
+    "url": "https://vilniustech.lt/en/international-students/full-time-students/tuition-and-other-fees/",
+    "quote": "All applicants must pay the 100 EUR non-refundable application fee.",
+    "language": "en"
+   },
+   {
+    "url": "https://vilniustech.lt/en/international-students/full-time-students/tuition-and-other-fees/",
+    "quote": "A 200 EUR registration fee is paid with the first tuition fee after receiving the official acceptance letter.",
+    "language": "en"
+   },
+   {
+    "url": "https://smk.lt/en/naujienos/how-much-does-it-cost-to-study-in-lithuania/",
+    "quote": "SMK application fee EUR 70, EUR 120, or EUR 200 depending on citizenship category",
+    "language": "en"
+   },
+   {
+    "url": "https://www.vu.lt/en/health-matters",
+    "quote": "The cost of health insurance obtained in Lithuania may vary from around 50 to 150 EUR per year depending on the insurance policy",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LT",
+  "attribute": "healthcare_students",
+  "value_uz": "Yevropa Ittifoqidan tashqari talabalar davlat majburiy tibbiy sug'urtasiga (PSD) kirmaydi: o'z mamlakatida yoki Litvada xususiy sug'urta olishi shart (Litvada yiliga ~€50–150). TRP uchun sug'urta kamida €30,000 qoplamali bo'lishi va qaytarish (repatriatsiya) xarajatlarini qoplashi kerak. Doimiy yashash ruxsatnomasi bo'lsa — hududiy kasalxona kassasi (THIF) orqali.",
+  "value": {
+   "value_text": "Non-EU students must buy private health insurance (home country or Lithuania, ~€50–150/yr); TRP requires coverage ≥€30,000 incl. repatriation. State insurance (via THIF) only with permanent residence.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.vu.lt/en/health-matters",
+    "quote": "All students who are citizens of non-EU member countries are required to obtain health insurance either in their home country or Lithuania.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.vu.lt/en/health-matters",
+    "quote": "This has to be done by contacting one of the private insurance companies if the student does not have a Permanent Residency Permit",
+    "language": "en"
+   },
+   {
+    "url": "https://education.ec.europa.eu/mt/study-in-europe/country-profiles/lithuania",
+    "quote": "Yes, health insurance is mandatory for international students in Lithuania.",
+    "language": "en"
+   },
+   {
+    "url": "https://vilniustech.lt/en/international-students/immigration-regulations/immigration-regulations-full-time/",
+    "quote": "with minimum coverage of EUR 30,000.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LT",
+  "attribute": "graduate_job_market",
+  "value_uz": "Talab yuqori sohalar: IT/ICT mutaxassislari (xorijiy investitsiyalar, xizmat markazlari, fintech), muhandislar (maoshi o'rtachadan ancha yuqori), sanoat va qurilish. 2026-yilda ~110 ta kasb tanqis ro'yxatida. Ish beruvchilar ingliz va boshqa xorijiy tillarni talab qiladi; ko'p ishlar uchun litva tili afzallik. Eng kam ish haqi €1,153/oy (2026).",
+  "value": {
+   "value_text": "Shortages: ICT professionals (FDI, shared services, fintech), engineers (wages well above average), manufacturing and construction; ~110 shortage occupations in 2026. English plus other foreign languages valued; Lithuanian often needed. Minimum wage €1,153/month (2026).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.cedefop.europa.eu/en/data-insights/lithuania-mismatch-priority-occupations",
+    "quote": "ICT professionals face very high demand due to the significant inflow of foreign direct investment in shared services, ICT and financial services outsourcing.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.cedefop.europa.eu/en/data-insights/lithuania-mismatch-priority-occupations",
+    "quote": "Wages in these occupations are well above average, which reflects their critical role in the further expansion of the Lithuanian engineering industry.",
+    "language": "en"
+   },
+   {
+    "url": "https://nairametrics.com/2026/01/07/lithuania-revises-work-visa-rules-to-attract-skilled-foreign-workers-from-2026/",
+    "quote": "Data from Lithuania’s Employment Service shows that about 110 occupations are classified as shortage or high-demand roles for 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "LT",
+  "attribute": "country_scholarships",
+  "value_uz": "Litva davlat stipendiyalari (Ta'lim almashinuvlarini qo'llab-quvvatlash fondi, smpf.lt): to'liq kunduzgi magistratura uchun — O'zbekiston fuqarolari ham ishtirok etadi; oylik stipendiya €592 (2026) + o'qish narxini qoplash; jami 70 grant, bir davlatga ko'pi bilan 10 ta; muddat odatda aprel. Qisqa muddatli (1 semestr) o'qish stipendiyalari ham O'zbekistonga ochiq. Vilnius universiteti non-EU magistrlar uchun 5 ta 100% o'qish to'lovidan ozod qilish beradi. Sahifa: studyin.lt/scholarships.",
+  "value": {
+   "value_text": "Lithuanian state scholarships (Education Exchanges Support Foundation): full-time master's — Uzbekistan eligible; €592/month (2026) + tuition grant; 70 grants, ≤10 per country; April deadline. Short-term (1 semester) scholarships also open to Uzbekistan. VU: 5 full tuition waivers for non-EU master's.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Lithuanian State Scholarship for full-time Master's (Uzbekistan eligible, €592/month + tuition) – https://studyin.lt/scholarships/",
+    "State scholarship for short-term studies (1 semester; Uzbekistan eligible)",
+    "Vilnius University 100% tuition fee waiver for non-EU master's (5 places)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyin.lt/scholarships/",
+    "quote": "Funding under the 2026 Call will be provided to the citizens of Armenia, Azerbaijan, China (People’s Republic of China and Taiwan), Georgia, Indonesia, Israel, Japan, Kazakhstan, Moldova, New Zealand, Philippines, South Korea, Ukraine, The United States of America, Uzbekistan, Vietnam",
+    "language": "en"
+   },
+   {
+    "url": "https://studyin.lt/scholarships/",
+    "quote": "A monthly scholarship is set to 8 Basic Social Amounts which is equal to 592 EUR in 2026.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyin.lt/tuition-fees/",
+    "quote": "Citizens of several selected non-EU countries are eligible to apply for scholarships for the full-time Master degree studies",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,915 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "Hong Kong PhD Fellowship Scheme (HKPFS)",
+  "name_uz": "Gonkong PhD stipendiyasi (HKPFS)",
+  "provider": "Research Grants Council (RGC), Hong Kong",
+  "website": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+  "attribute": "provider",
+  "value_uz": "Gonkong Tadqiqot grantlari kengashi (RGC) / Universitetlar grant qo'mitasi (UGC).",
+  "value": {
+   "value_text": "Research Grants Council (RGC), UGC Hong Kong",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+    "quote": "Fellowship Scheme (HKPFS) aims at attracting the best and brightest students in the world to pursue their PhD studies in Hong Kong's universities.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "Hong Kong PhD Fellowship Scheme (HKPFS)",
+  "name_uz": "Gonkong PhD stipendiyasi (HKPFS)",
+  "provider": "Research Grants Council (RGC), Hong Kong",
+  "website": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+  "attribute": "official_url",
+  "value_uz": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+  "value": {
+   "value_text": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cerg1.ugc.edu.hk/hkpfs/apply.html",
+    "quote": "Eligible candidates should first make an Initial Application online through the Hong Kong PhD Fellowship Scheme Electronic System (HKPFSES)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "Hong Kong PhD Fellowship Scheme (HKPFS)",
+  "name_uz": "Gonkong PhD stipendiyasi (HKPFS)",
+  "provider": "Research Grants Council (RGC), Hong Kong",
+  "website": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+  "attribute": "coverage",
+  "value_uz": "To'liq: yillik stipendiya + konferensiya/safar nafaqasi 3 yilgacha (universitetlar ko'pincha o'qish to'lovidan ham ozod qiladi).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+    "quote": "In the 2026/27 academic year, the Fellowship provides an annual stipend of HK$344,400 (approximately US$44,150) and a conference and research-related travel allowance of HK$14,400",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "Hong Kong PhD Fellowship Scheme (HKPFS)",
+  "name_uz": "Gonkong PhD stipendiyasi (HKPFS)",
+  "provider": "Research Grants Council (RGC), Hong Kong",
+  "website": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+  "attribute": "amount",
+  "value_uz": "Yiliga 344 400 HKD (~44 150 USD) stipendiya (oyiga ~28 700 HKD) + yiliga 14 400 HKD konferensiya/safar nafaqasi, 3 yilgacha. 2027/28 uchun 400 ta o'rin.",
+  "value": {
+   "value_text": "HK$344,400/yr + HK$14,400 travel/yr, up to 3 years.",
+   "number_min": 344400,
+   "number_max": null,
+   "unit": "HKD/year",
+   "currency": "HKD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+    "quote": "the Fellowship provides an annual stipend of HK$344,400 (approximately US$44,150) and a conference and research-related travel allowance of HK$14,400 (approximately US$1,840) per year for each awardee for a period up to three years. 400 PhD Fellowships will be awarded in the 2027/28 academic year",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+    "quote": "the Fellowship Scheme provides an annual stipend of HK$344,400 (approximately US$44,150)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "Hong Kong PhD Fellowship Scheme (HKPFS)",
+  "name_uz": "Gonkong PhD stipendiyasi (HKPFS)",
+  "provider": "Research Grants Council (RGC), Hong Kong",
+  "website": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat PhD (kunduzgi, 8 ta UGC universitetidan birida).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+    "quote": "Candidates who are seeking admission as new full time PhD students in the following eight universities",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "Hong Kong PhD Fellowship Scheme (HKPFS)",
+  "name_uz": "Gonkong PhD stipendiyasi (HKPFS)",
+  "provider": "Research Grants Council (RGC), Hong Kong",
+  "website": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar (ikki panel: fan/tibbiyot/muhandislik va gumanitar/ijtimoiy/biznes).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+    "quote": "Sciences, Medicine, Engineering and Technology Humanities, Social Sciences and Business Studies",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "Hong Kong PhD Fellowship Scheme (HKPFS)",
+  "name_uz": "Gonkong PhD stipendiyasi (HKPFS)",
+  "provider": "Research Grants Council (RGC), Hong Kong",
+  "website": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – kelib chiqish mamlakatidan qat'i nazar barcha nomzodlar uchun ochiq.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+    "quote": "irrespective of their country of origin, prior work experience and ethnic background, should be eligible to apply",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "Hong Kong PhD Fellowship Scheme (HKPFS)",
+  "name_uz": "Gonkong PhD stipendiyasi (HKPFS)",
+  "provider": "Research Grants Council (RGC), Hong Kong",
+  "website": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+  "attribute": "deadline",
+  "value_uz": "Dastlabki onlayn ariza (HKPFS raqami olish) – 2026-yil 1-dekabr, 12:00 (Gonkong vaqti); universitetlarga ariza ham 1-dekabrgacha. Har yili 1-dekabr.",
+  "value": {
+   "value_text": "Initial application 1 Dec 2026 (yearly).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cerg1.ugc.edu.hk/hkpfs/apply.html",
+    "quote": "to obtain an HKPFS Reference Number by 1 December 2026 at Hong Kong Time 12:00:00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "Hong Kong PhD Fellowship Scheme (HKPFS)",
+  "name_uz": "Gonkong PhD stipendiyasi (HKPFS)",
+  "provider": "Research Grants Council (RGC), Hong Kong",
+  "website": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+  "attribute": "selection_process",
+  "value_uz": "1) HKPFSES tizimida dastlabki ariza → raqam; 2) tanlangan universitet(lar)ga PhD arizasi; 3) universitetlar saralaydi; 4) RGC panellari baholaydi: akademik a'lochilik, tadqiqot salohiyati, muloqot va liderlik.",
+  "value": {
+   "value_text": "Initial application → university applications → shortlisting → RGC panels.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+    "quote": "Academic excellence; Research ability and potential; Communication and interpersonal skills; and Leadership abilities.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "HKSAR Government Scholarship Fund – Scholarship for Outstanding Performance",
+  "name_uz": "Gonkong hukumati stipendiyasi (Outstanding Performance)",
+  "provider": "HKSAR Government Scholarship Fund",
+  "website": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+  "attribute": "provider",
+  "value_uz": "Gonkong hukumati stipendiya jamg'armasi (HKSAR Government Scholarship Fund).",
+  "value": {
+   "value_text": "HKSAR Government Scholarship Fund",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+    "quote": "The HKSAR Government Scholarship Fund provides scholarships/awards to outstanding local and non-local students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "HKSAR Government Scholarship Fund – Scholarship for Outstanding Performance",
+  "name_uz": "Gonkong hukumati stipendiyasi (Outstanding Performance)",
+  "provider": "HKSAR Government Scholarship Fund",
+  "website": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+  "attribute": "coverage",
+  "value_uz": "Qisman: yiliga belgilangan summa (o'qish to'lovining bir qismini qoplaydi).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+    "quote": "is the Scholarship for Outstanding Performance, which is HK$80,000 (approximately US$10,300) per year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "HKSAR Government Scholarship Fund – Scholarship for Outstanding Performance",
+  "name_uz": "Gonkong hukumati stipendiyasi (Outstanding Performance)",
+  "provider": "HKSAR Government Scholarship Fund",
+  "website": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+  "attribute": "amount",
+  "value_uz": "Yiliga 80 000 HKD (~10 300 USD).",
+  "value": {
+   "value_text": "HK$80,000/yr",
+   "number_min": 80000,
+   "number_max": null,
+   "unit": "HKD/year",
+   "currency": "HKD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+    "quote": "is the Scholarship for Outstanding Performance, which is HK$80,000 (approximately US$10,300) per year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "HKSAR Government Scholarship Fund – Scholarship for Outstanding Performance",
+  "name_uz": "Gonkong hukumati stipendiyasi (Outstanding Performance)",
+  "provider": "HKSAR Government Scholarship Fund",
+  "website": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat va undan yuqori (UGC moliyalashtiradigan 8 universitetda kunduzgi).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+    "quote": "One of the scholarships offered under the above fund to non-local students pursuing degree and above level programmes",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "HKSAR Government Scholarship Fund – Scholarship for Outstanding Performance",
+  "name_uz": "Gonkong hukumati stipendiyasi (Outstanding Performance)",
+  "provider": "HKSAR Government Scholarship Fund",
+  "website": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+    "quote": "pursuing full-time publicly-funded programmes at sub-degree or above levels in the eight University Grants Committee-funded universities",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "HKSAR Government Scholarship Fund – Scholarship for Outstanding Performance",
+  "name_uz": "Gonkong hukumati stipendiyasi (Outstanding Performance)",
+  "provider": "HKSAR Government Scholarship Fund",
+  "website": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – xalqaro (non-local) talabalarga beriladi; universitet nomzod qilib ko'rsatadi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+    "quote": "One of the scholarships offered under the above fund to non-local students pursuing degree and above level programmes",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "HKSAR Government Scholarship Fund – Scholarship for Outstanding Performance",
+  "name_uz": "Gonkong hukumati stipendiyasi (Outstanding Performance)",
+  "provider": "HKSAR Government Scholarship Fund",
+  "website": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+  "attribute": "selection_process",
+  "value_uz": "Alohida ariza odatda yo'q – UGC universitetlari a'lochi xalqaro talabalarni nomzod qilib ko'rsatadi; batafsil universitet talabalar bo'limida.",
+  "value": {
+   "value_text": "Nominated by institutions.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+    "quote": "Other scholarships and award schemes are administered by the institutions themselves.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "Belt and Road Scholarship (Hong Kong)",
+  "name_uz": "'Bir makon, bir yo'l' stipendiyasi (Gonkong)",
+  "provider": "HKSAR Government Scholarship Fund",
+  "website": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+  "attribute": "provider",
+  "value_uz": "Gonkong hukumati stipendiya jamg'armasi.",
+  "value": {
+   "value_text": "HKSAR Government Scholarship Fund",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+    "quote": "Funding Source: HKSAR Government Scholarship Fund (iii) Belt and Road Scholarship (Research Postgraduate)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "Belt and Road Scholarship (Hong Kong)",
+  "name_uz": "'Bir makon, bir yo'l' stipendiyasi (Gonkong)",
+  "provider": "HKSAR Government Scholarship Fund",
+  "website": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+  "attribute": "coverage",
+  "value_uz": "O'qish to'lovini qoplaydi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+    "quote": "All awardees would receive a scholarship to cover their tuition fees.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "Belt and Road Scholarship (Hong Kong)",
+  "name_uz": "'Bir makon, bir yo'l' stipendiyasi (Gonkong)",
+  "provider": "HKSAR Government Scholarship Fund",
+  "website": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+  "attribute": "amount",
+  "value_uz": "To'liq o'qish to'lovi (UGC universitetlarida xalqaro talabalar uchun yiliga 230 000–280 000 HKD).",
+  "value": {
+   "value_text": "Full tuition (HK$230,000–280,000/yr at UGC universities).",
+   "number_min": 230000,
+   "number_max": 280000,
+   "unit": "HKD/year",
+   "currency": "HKD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+    "quote": "All awardees would receive a scholarship to cover their tuition fees.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "Belt and Road Scholarship (Hong Kong)",
+  "name_uz": "'Bir makon, bir yo'l' stipendiyasi (Gonkong)",
+  "provider": "HKSAR Government Scholarship Fund",
+  "website": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+  "attribute": "eligible_levels",
+  "value_uz": "Birinchi kurs bakalavriat va tadqiqot aspiranturasi (MPhil/PhD).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+    "quote": "to pursue first-year full-time publicly-funded undergraduate studies in Hong Kong. Funding Source: HKSAR Government Scholarship Fund (iii) Belt and Road Scholarship (Research Postgraduate)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "Belt and Road Scholarship (Hong Kong)",
+  "name_uz": "'Bir makon, bir yo'l' stipendiyasi (Gonkong)",
+  "provider": "HKSAR Government Scholarship Fund",
+  "website": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+    "quote": "to pursue full-time publicly-funded university studies in Hong Kong",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "Belt and Road Scholarship (Hong Kong)",
+  "name_uz": "'Bir makon, bir yo'l' stipendiyasi (Gonkong)",
+  "provider": "HKSAR Government Scholarship Fund",
+  "website": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – O'zbekiston 'Bir makon, bir yo'l' tashabbusi davlati; 2019/20 dan stipendiya barcha B&R mamlakatlarini qamrab oladi ('Other Countries' toifasi). Alohida ariza yo'q – qabul qilingan universitetga murojaat qilinadi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+    "quote": "it now covers all Belt and Road countries*, as well as research postgraduate students",
+    "language": "en"
+   },
+   {
+    "url": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+    "quote": "scholarships would be offered annually to outstanding students from other Belt and Road countries not covered by Belt and Road Scholarship (Designated Countries)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "Belt and Road Scholarship (Hong Kong)",
+  "name_uz": "'Bir makon, bir yo'l' stipendiyasi (Gonkong)",
+  "provider": "HKSAR Government Scholarship Fund",
+  "website": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+  "attribute": "selection_process",
+  "value_uz": "Davlat moliyalashtiradigan universitetga qabul qilingach, universitet orqali ko'rib chiqiladi; batafsil ma'lumot uchun universitetga murojaat.",
+  "value": {
+   "value_text": "Via admitting publicly-funded institution.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyinhongkong.edu.hk/en/hong-kong-education/scholarships.php",
+    "quote": "Interested students who are admitted to the publicly-funded local degree-awarding institutions may make enquiry to the institutions concerned on matters relating to the Scholarship.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "CityUHK Entrance Scholarships for International Students",
+  "name_uz": "CityUHK xalqaro talabalar uchun kirish stipendiyalari",
+  "provider": "City University of Hong Kong",
+  "website": "https://www.cityu.edu.hk/admo/fees-and-scholarships",
+  "university": "City University of Hong Kong",
+  "attribute": "provider",
+  "value_uz": "Gonkong shahar universiteti (CityUHK).",
+  "value": {
+   "value_text": "City University of Hong Kong",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+    "quote": "All non-local applicants are automatically considered for the scholarships",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "CityUHK Entrance Scholarships for International Students",
+  "name_uz": "CityUHK xalqaro talabalar uchun kirish stipendiyalari",
+  "provider": "City University of Hong Kong",
+  "website": "https://www.cityu.edu.hk/admo/fees-and-scholarships",
+  "university": "City University of Hong Kong",
+  "attribute": "coverage",
+  "value_uz": "Top Scholarship – to'liq (100% to'lov + yashash nafaqasi); Full Tuition – 100% to'lov; Half Tuition – 50%.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full",
+    "tuition",
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+    "quote": "TOP SCHOLARSHIP 100% TUITION FEE + LIVING ALLOWANCE FULL TUITION SCHOLARSHIP 100% TUITION FEE HALF TUITION SCHOLARSHIP 50% TUITION FEE",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "CityUHK Entrance Scholarships for International Students",
+  "name_uz": "CityUHK xalqaro talabalar uchun kirish stipendiyalari",
+  "provider": "City University of Hong Kong",
+  "website": "https://www.cityu.edu.hk/admo/fees-and-scholarships",
+  "university": "City University of Hong Kong",
+  "attribute": "amount",
+  "value_uz": "To'lovning 50–100% (yiliga 120 000–240 000 HKD) + Top uchun yashash nafaqasi; kam vakillik qilingan millatlar uchun Diversity Grant yiliga 30 000 HKD.",
+  "value": {
+   "value_text": "50–100% of HK$240,000 tuition; Diversity Grant HK$30,000/yr.",
+   "number_min": 120000,
+   "number_max": 240000,
+   "unit": "HKD/year",
+   "currency": "HKD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+    "quote": "Tuition Fee Approx. USD 30,770* HKD 240,000 per annum",
+    "language": "en"
+   },
+   {
+    "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+    "quote": "DIVERSITY GRANT 1 APPROX. USD 3,850 HKD 30,000 per annum",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "CityUHK Entrance Scholarships for International Students",
+  "name_uz": "CityUHK xalqaro talabalar uchun kirish stipendiyalari",
+  "provider": "City University of Hong Kong",
+  "website": "https://www.cityu.edu.hk/admo/fees-and-scholarships",
+  "university": "City University of Hong Kong",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+    "quote": "Applicant may choose up to TWO programmes.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "CityUHK Entrance Scholarships for International Students",
+  "name_uz": "CityUHK xalqaro talabalar uchun kirish stipendiyalari",
+  "provider": "City University of Hong Kong",
+  "website": "https://www.cityu.edu.hk/admo/fees-and-scholarships",
+  "university": "City University of Hong Kong",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+    "quote": "All non-local applicants are automatically considered for the scholarships",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "CityUHK Entrance Scholarships for International Students",
+  "name_uz": "CityUHK xalqaro talabalar uchun kirish stipendiyalari",
+  "provider": "City University of Hong Kong",
+  "website": "https://www.cityu.edu.hk/admo/fees-and-scholarships",
+  "university": "City University of Hong Kong",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – barcha xalqaro abituriyentlar avtomatik ko'rib chiqiladi; CGPA ≥2.5 bo'lsa har yili yangilanadi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+    "quote": "All non-local applicants are automatically considered for the scholarships, which are renewable annually for recipients with CGPA ≥ 2.5 while studying in CityUHK.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "CityUHK Entrance Scholarships for International Students",
+  "name_uz": "CityUHK xalqaro talabalar uchun kirish stipendiyalari",
+  "provider": "City University of Hong Kong",
+  "website": "https://www.cityu.edu.hk/admo/fees-and-scholarships",
+  "university": "City University of Hong Kong",
+  "attribute": "min_ielts",
+  "value_uz": "IELTS 6.5 (qabul talabi).",
+  "value": {
+   "value_text": null,
+   "number_min": 6.5,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+    "quote": "IELTS: OVERALL BAND SCORE OF 6.5 OR ABOVE",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "HK",
+  "recurring": true,
+  "name": "CityUHK Entrance Scholarships for International Students",
+  "name_uz": "CityUHK xalqaro talabalar uchun kirish stipendiyalari",
+  "provider": "City University of Hong Kong",
+  "website": "https://www.cityu.edu.hk/admo/fees-and-scholarships",
+  "university": "City University of Hong Kong",
+  "attribute": "deadline",
+  "value_uz": "Qabul arizasi bilan: erta 2026-yil 15-noyabr, asosiy 2027-yil 15-yanvar (har yili).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+    "quote": "EARLY APPLICATION DEADLINE 15 NOV 2026 REGULAR APPLICATION DEADLINE 15 JAN 2027",
+    "language": "en"
+   }
+  ]
+ }
+]

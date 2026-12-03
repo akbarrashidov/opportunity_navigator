@@ -1,0 +1,936 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "KNB Scholarship (Kemitraan Negara Berkembang)",
+  "name_uz": "KNB stipendiyasi (Rivojlanayotgan mamlakatlar hamkorligi)",
+  "provider": "Ministry of Higher Education, Science and Technology of Indonesia",
+  "website": "https://knb.kemdiktisaintek.go.id/",
+  "attribute": "provider",
+  "value_uz": "Indoneziya hukumati – Oliy ta'lim, fan va texnologiya vazirligi (Oliy ta'lim bosh direktorati).",
+  "value": {
+   "value_text": "Government of Indonesia, Directorate General of Higher Education",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unit.usd.ac.id/en/kemitraan-negara-berkembang-knb/",
+    "quote": "Managed by the Directorate General of Higher Education, Research and Technology",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "KNB Scholarship (Kemitraan Negara Berkembang)",
+  "name_uz": "KNB stipendiyasi (Rivojlanayotgan mamlakatlar hamkorligi)",
+  "provider": "Ministry of Higher Education, Science and Technology of Indonesia",
+  "website": "https://knb.kemdiktisaintek.go.id/",
+  "attribute": "official_url",
+  "value_uz": "https://knb.kemdiktisaintek.go.id/",
+  "value": {
+   "value_text": "https://knb.kemdiktisaintek.go.id/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unit.usd.ac.id/en/kemitraan-negara-berkembang-knb/",
+    "quote": "Please visit https://knb.kemdiktisaintek.go.id/ to conduct the application.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "KNB Scholarship (Kemitraan Negara Berkembang)",
+  "name_uz": "KNB stipendiyasi (Rivojlanayotgan mamlakatlar hamkorligi)",
+  "provider": "Ministry of Higher Education, Science and Technology of Indonesia",
+  "website": "https://knb.kemdiktisaintek.go.id/",
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovi, oylik yashash nafaqasi, sug'urta va boshqa yordam (34 ta hamkor universitetda).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://mofa.gov.bs/?p=237130",
+    "quote": "providing opportunities for undergraduate and graduate study, including tuition coverage, monthly allowances, and additional academic support.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "KNB Scholarship (Kemitraan Negara Berkembang)",
+  "name_uz": "KNB stipendiyasi (Rivojlanayotgan mamlakatlar hamkorligi)",
+  "provider": "Ministry of Higher Education, Science and Technology of Indonesia",
+  "website": "https://knb.kemdiktisaintek.go.id/",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr (21 yoshgacha), magistr (35 yoshgacha), PhD (40 yoshgacha).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iliauni.edu.ge/en/siaxleebi-8/stipendiebi-da-gacvliti-programebi-studentebistvis-49/indonesian-government-scholarship-program.page",
+    "quote": "Maximum age for applying for an undergraduate degree scholarship – 21 years. Maximum age for applying for a master’s degree scholarship – 35 years. Maximum age for applying for a doctoral degree scholarship – 40 years.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "KNB Scholarship (Kemitraan Negara Berkembang)",
+  "name_uz": "KNB stipendiyasi (Rivojlanayotgan mamlakatlar hamkorligi)",
+  "provider": "Ministry of Higher Education, Science and Technology of Indonesia",
+  "website": "https://knb.kemdiktisaintek.go.id/",
+  "attribute": "eligible_fields",
+  "value_uz": "Yo'nalishlar ro'yxati har yili e'lon qilinadi (2026: huquq, menejment, buxgalteriya, kommunikatsiya, ingliz tili, matematika, boshlang'ich ta'lim, indonez tili, qurilish muhandisligi, farmatsiya; magistr – huquq, menejment, qurilish va elektrotexnika).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "law",
+    "business",
+    "social_sciences",
+    "humanities",
+    "natural_sciences",
+    "education",
+    "engineering",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iliauni.edu.ge/en/siaxleebi-8/stipendiebi-da-gacvliti-programebi-studentebistvis-49/indonesian-government-scholarship-program.page",
+    "quote": "For undergraduate students: Law, Management, Accounting, Communications, English Language/Literature, Mathematics, Primary Education, Indonesian Language and Literature, Civil Engineering, Pharmacy.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "KNB Scholarship (Kemitraan Negara Berkembang)",
+  "name_uz": "KNB stipendiyasi (Rivojlanayotgan mamlakatlar hamkorligi)",
+  "provider": "Ministry of Higher Education, Science and Technology of Indonesia",
+  "website": "https://knb.kemdiktisaintek.go.id/",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha (ehtimoliy): KNB rivojlanayotgan mamlakatlar fuqarolari uchun – 2006-yildan 97 mamlakatdan 1 608 kishi; O'zbekiston rivojlanayotgan mamlakat va Indoneziya bilan diplomatik aloqalarga ega (Toshkentda Indoneziya elchixonasi). Rasmiy mamlakatlar ro'yxatini KNB portalida tekshirish kerak.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://unit.usd.ac.id/en/kemitraan-negara-berkembang-knb/",
+    "quote": "offered by the government of Republic of Indonesia to selected applicants originating from developing countries",
+    "language": "en"
+   },
+   {
+    "url": "https://unit.usd.ac.id/en/kemitraan-negara-berkembang-knb/",
+    "quote": "the scholarship has been disbursed since 2006 to 1,608 recipients from 97 countries",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "KNB Scholarship (Kemitraan Negara Berkembang)",
+  "name_uz": "KNB stipendiyasi (Rivojlanayotgan mamlakatlar hamkorligi)",
+  "provider": "Ministry of Higher Education, Science and Technology of Indonesia",
+  "website": "https://knb.kemdiktisaintek.go.id/",
+  "attribute": "min_ielts",
+  "value_uz": "Minimal ingliz tili: IELTS 6.0 yoki TOEFL iBT 61 / ITP 500 / TOEIC 575.",
+  "value": {
+   "value_text": null,
+   "number_min": 6.0,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iliauni.edu.ge/en/siaxleebi-8/stipendiebi-da-gacvliti-programebi-studentebistvis-49/indonesian-government-scholarship-program.page",
+    "quote": "TOEFL ITP: 500, TOEFL IBT: 61, IELTS: 6.0, TOEIC: 575",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "KNB Scholarship (Kemitraan Negara Berkembang)",
+  "name_uz": "KNB stipendiyasi (Rivojlanayotgan mamlakatlar hamkorligi)",
+  "provider": "Ministry of Higher Education, Science and Technology of Indonesia",
+  "website": "https://knb.kemdiktisaintek.go.id/",
+  "attribute": "deadline",
+  "value_uz": "Har yili taxminan fevral–mart; 2026 tsikli 2026-yil 31-martda yopildi (2027 uchun shunga o'xshash kutilmoqda).",
+  "value": {
+   "value_text": "Yearly ~Feb–Mar; 2026 deadline 31 Mar 2026.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-03-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unit.usd.ac.id/en/kemitraan-negara-berkembang-knb/",
+    "quote": "applications for the KNB scholarship will remain open until March 31, 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://iliauni.edu.ge/en/siaxleebi-8/stipendiebi-da-gacvliti-programebi-studentebistvis-49/indonesian-government-scholarship-program.page",
+    "quote": "The deadline for submitting applications is March 31, 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "KNB Scholarship (Kemitraan Negara Berkembang)",
+  "name_uz": "KNB stipendiyasi (Rivojlanayotgan mamlakatlar hamkorligi)",
+  "provider": "Ministry of Higher Education, Science and Technology of Indonesia",
+  "website": "https://knb.kemdiktisaintek.go.id/",
+  "attribute": "selection_process",
+  "value_uz": "KNB portalida onlayn ariza va hujjatlar; hamkor universitetlar va vazirlik tanlovi.",
+  "value": {
+   "value_text": "Online application via KNB portal; selection by universities and ministry.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iliauni.edu.ge/en/siaxleebi-8/stipendiebi-da-gacvliti-programebi-studentebistvis-49/indonesian-government-scholarship-program.page",
+    "quote": "Application process is online through the KNB Scholarship website",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "Darmasiswa Scholarship",
+  "name_uz": "Darmasiswa stipendiyasi (indonez tili va madaniyati)",
+  "provider": "Ministry of Primary and Secondary Education of Indonesia",
+  "website": "https://darmasiswa.kemendikdasmen.go.id/",
+  "attribute": "provider",
+  "value_uz": "Indoneziya Boshlang'ich va o'rta ta'lim vazirligi (Tashqi ishlar vazirligi bilan hamkorlikda).",
+  "value": {
+   "value_text": "Ministry of Primary and Secondary Education with MoFA",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://darmasiswa.kemendikdasmen.go.id/regulations/",
+    "quote": "The program is organized by the Ministry of Primary and Secondary Education (MoPSE) in cooperation with the Ministry of Foreign Affairs (MoFA) of the Republic of Indonesia.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "Darmasiswa Scholarship",
+  "name_uz": "Darmasiswa stipendiyasi (indonez tili va madaniyati)",
+  "provider": "Ministry of Primary and Secondary Education of Indonesia",
+  "website": "https://darmasiswa.kemendikdasmen.go.id/",
+  "attribute": "official_url",
+  "value_uz": "https://darmasiswa.kemendikdasmen.go.id/ (ariza: apply.darmasiswa.kemendikdasmen.go.id)",
+  "value": {
+   "value_text": "https://darmasiswa.kemendikdasmen.go.id/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://darmasiswa.kemendikdasmen.go.id/regulations/",
+    "quote": "Prospective awardees are required to register and submit all documents in Darmasiswa official website apply.darmasiswa.kemendikdasmen.go.id.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "Darmasiswa Scholarship",
+  "name_uz": "Darmasiswa stipendiyasi (indonez tili va madaniyati)",
+  "provider": "Ministry of Primary and Secondary Education of Indonesia",
+  "website": "https://darmasiswa.kemendikdasmen.go.id/",
+  "attribute": "coverage",
+  "value_uz": "Qisman: oylik yashash nafaqasi + kitob va joylashish nafaqasi; xalqaro aviabilet kiritilmaydi; mahalliy tibbiy sug'urta beriladi. Daraja bermaydi (1 yillik til/madaniyat dasturi).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://darmasiswa.kemendikdasmen.go.id/faq",
+    "quote": "No, international tickets to Indonesia/from the country are not covered by the scholarship.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "Darmasiswa Scholarship",
+  "name_uz": "Darmasiswa stipendiyasi (indonez tili va madaniyati)",
+  "provider": "Ministry of Primary and Secondary Education of Indonesia",
+  "website": "https://darmasiswa.kemendikdasmen.go.id/",
+  "attribute": "amount",
+  "value_uz": "Oyiga 4 700 000 IDR yashash nafaqasi + 2 000 000 IDR kitob (bir marta) + 4 700 000 IDR joylashish (bir marta); ~10 oy.",
+  "value": {
+   "value_text": "IDR 4,700,000/month + IDR 2,000,000 books + IDR 4,700,000 settlement.",
+   "number_min": 4700000,
+   "number_max": null,
+   "unit": "IDR/month",
+   "currency": "IDR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://darmasiswa.kemendikdasmen.go.id/regulations/",
+    "quote": "Awardees will receive an IDR 4,700,000/month living allowance, an IDR 2,000,000 (one-off) book allowance, and an IDR 4,700,000 (one-off) settlement allowance.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "Darmasiswa Scholarship",
+  "name_uz": "Darmasiswa stipendiyasi (indonez tili va madaniyati)",
+  "provider": "Ministry of Primary and Secondary Education of Indonesia",
+  "website": "https://darmasiswa.kemendikdasmen.go.id/",
+  "attribute": "eligible_levels",
+  "value_uz": "Darajasiz qisqa dastur (1 o'quv yili) – indonez tili, san'ati va madaniyati.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "short"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://darmasiswa.kemendikdasmen.go.id/",
+    "quote": "to study the Indonesian language (Bahasa Indonesia), arts, and culture at various universities across Indonesia",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "Darmasiswa Scholarship",
+  "name_uz": "Darmasiswa stipendiyasi (indonez tili va madaniyati)",
+  "provider": "Ministry of Primary and Secondary Education of Indonesia",
+  "website": "https://darmasiswa.kemendikdasmen.go.id/",
+  "attribute": "eligible_fields",
+  "value_uz": "Indonez tili, san'at va madaniyat.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://darmasiswa.kemendikdasmen.go.id/",
+    "quote": "to study the Indonesian language (Bahasa Indonesia), arts, and culture",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "Darmasiswa Scholarship",
+  "name_uz": "Darmasiswa stipendiyasi (indonez tili va madaniyati)",
+  "provider": "Ministry of Primary and Secondary Education of Indonesia",
+  "website": "https://darmasiswa.kemendikdasmen.go.id/",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – Indoneziya bilan diplomatik aloqasi bor mamlakatlar fuqarolari uchun; O'zbekiston 1992-yildan diplomatik aloqada, Toshkentda Indoneziya elchixonasi bor (intervyu shu elchixonada). Yosh 18–32 (2026/27 uchun), Darmasiswa/KNB bitiruvchisi bo'lmaslik.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://darmasiswa.kemendikdasmen.go.id/",
+    "quote": "DARMASISWA is a scholarship program offered to foreign students from countries that have diplomatic relations with Indonesia",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Indonesia%E2%80%93Uzbekistan_relations",
+    "quote": "Indonesia has an embassy in Tashkent , while Uzbekistan has an embassy in Jakarta .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "Darmasiswa Scholarship",
+  "name_uz": "Darmasiswa stipendiyasi (indonez tili va madaniyati)",
+  "provider": "Ministry of Primary and Secondary Education of Indonesia",
+  "website": "https://darmasiswa.kemendikdasmen.go.id/",
+  "attribute": "deadline",
+  "value_uz": "Onlayn ro'yxatdan o'tish har yili may–iyun (2026: 15-may – 15-iyun), keyin elchixonada intervyu (iyun), dars sentabrda.",
+  "value": {
+   "value_text": "Online registration ~15 May – 15 June (yearly).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-06-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://darmasiswa.kemendikdasmen.go.id/regulations/",
+    "quote": "Online Registration (15/05/2026 – 15/06/2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "Darmasiswa Scholarship",
+  "name_uz": "Darmasiswa stipendiyasi (indonez tili va madaniyati)",
+  "provider": "Ministry of Primary and Secondary Education of Indonesia",
+  "website": "https://darmasiswa.kemendikdasmen.go.id/",
+  "attribute": "min_ielts",
+  "value_uz": "Ingliz tilida muloqot qobiliyati (TOEFL/TOEIC/IELTS yoki universitet ma'lumotnomasi) – minimal ball belgilanmagan.",
+  "value": {
+   "value_text": "English certificate required, no minimum score.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://darmasiswa.kemendikdasmen.go.id/faq",
+    "quote": "No, there is no score limit.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "Darmasiswa Scholarship",
+  "name_uz": "Darmasiswa stipendiyasi (indonez tili va madaniyati)",
+  "provider": "Ministry of Primary and Secondary Education of Indonesia",
+  "website": "https://darmasiswa.kemendikdasmen.go.id/",
+  "attribute": "required_documents",
+  "value_uz": "CV (shablon), inglizcha tibbiy ma'lumotnoma, pasport (kamida 18 oy amal qiladigan), ta'lim/kasbiy tashkilotdan tavsiyanoma, transkript va diplom (ingliz tilida), ingliz tili sertifikati, rangli foto, 500 so'zlik esse, 2 daqiqalik video.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "CV",
+    "Medical certificate (EN)",
+    "Passport valid 18 months",
+    "Recommendation letter",
+    "Transcript and certificates (EN)",
+    "English certificate",
+    "Photo",
+    "Essay ≤500 words",
+    "Video ≤2 min"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://darmasiswa.kemendikdasmen.go.id/regulations/",
+    "quote": "Passport (valid at least for 18 months at the time of application).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "Darmasiswa Scholarship",
+  "name_uz": "Darmasiswa stipendiyasi (indonez tili va madaniyati)",
+  "provider": "Ministry of Primary and Secondary Education of Indonesia",
+  "website": "https://darmasiswa.kemendikdasmen.go.id/",
+  "attribute": "selection_process",
+  "value_uz": "Onlayn ro'yxat → Indoneziya elchixonasida intervyu va hujjatlar → universitet tanlovi → e'lon (iyul) → tasdiqlash → Jakartada orientatsiya → sentabrda darslar.",
+  "value": {
+   "value_text": "Online → embassy interview → university selection → announcement → orientation.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://darmasiswa.kemendikdasmen.go.id/regulations/",
+    "quote": "Interview & Administration at the Indonesian Embassies and Consulates (16/06/2026 – 23/06/2026) Selection by the University",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "ITB Tuition Fee Scholarship for Foreign Citizens",
+  "name_uz": "ITB chet elliklar uchun to'lov stipendiyasi",
+  "provider": "Bandung Institute of Technology",
+  "website": "https://sith.itb.ac.id/tuition-and-admission-fee/",
+  "university": "Bandung Institute of Technology",
+  "attribute": "provider",
+  "value_uz": "Bandung texnologiya instituti (ITB).",
+  "value": {
+   "value_text": "ITB",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sith.itb.ac.id/tuition-and-admission-fee/",
+    "quote": "Tuition Fee Scholarship Limited for Foreign Citizen",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "ITB Tuition Fee Scholarship for Foreign Citizens",
+  "name_uz": "ITB chet elliklar uchun to'lov stipendiyasi",
+  "provider": "Bandung Institute of Technology",
+  "website": "https://sith.itb.ac.id/tuition-and-admission-fee/",
+  "university": "Bandung Institute of Technology",
+  "attribute": "coverage",
+  "value_uz": "O'qish to'lovi stipendiyasi (cheklangan soni) – IUP dasturlari uchun.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sith.itb.ac.id/tuition-and-admission-fee/",
+    "quote": "Tuition Fee Scholarship Limited for Foreign Citizen",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "ITB Tuition Fee Scholarship for Foreign Citizens",
+  "name_uz": "ITB chet elliklar uchun to'lov stipendiyasi",
+  "provider": "Bandung Institute of Technology",
+  "website": "https://sith.itb.ac.id/tuition-and-admission-fee/",
+  "university": "Bandung Institute of Technology",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr (IUP).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sith.itb.ac.id/tuition-and-admission-fee/",
+    "quote": "The ITB International Undergraduate Program (IUP) offers students a unique opportunity to pursue their bachelor’s degree",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "ITB Tuition Fee Scholarship for Foreign Citizens",
+  "name_uz": "ITB chet elliklar uchun to'lov stipendiyasi",
+  "provider": "Bandung Institute of Technology",
+  "website": "https://sith.itb.ac.id/tuition-and-admission-fee/",
+  "university": "Bandung Institute of Technology",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – chet el fuqarolari uchun.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://sith.itb.ac.id/tuition-and-admission-fee/",
+    "quote": "Tuition Fee Scholarship Limited for Foreign Citizen",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "ITB Tuition Fee Scholarship for Foreign Citizens",
+  "name_uz": "ITB chet elliklar uchun to'lov stipendiyasi",
+  "provider": "Bandung Institute of Technology",
+  "website": "https://sith.itb.ac.id/tuition-and-admission-fee/",
+  "university": "Bandung Institute of Technology",
+  "attribute": "amount",
+  "value_uz": "O'qish to'lovi semestriga 30 000 000 IDR (~1 900 USD) gacha qoplanishi mumkin.",
+  "value": {
+   "value_text": "Up to IDR 30m/semester tuition.",
+   "number_min": 30000000,
+   "number_max": null,
+   "unit": "IDR/semester",
+   "currency": "IDR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sith.itb.ac.id/tuition-and-admission-fee/",
+    "quote": "Tuition Fee / semester Rp30,000,000 (USD 1900)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "BINUS International Merit Scholarship",
+  "name_uz": "BINUS International merit stipendiyasi",
+  "provider": "BINUS University",
+  "website": "https://international.binus.ac.id/",
+  "university": "BINUS University",
+  "attribute": "provider",
+  "value_uz": "BINUS University (BINUS International).",
+  "value": {
+   "value_text": "BINUS University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gabung.binus.ac.id/wp-content/uploads/2026/07/Merit-Sch-2027.pdf",
+    "quote": "Partial Scholarship worth up to Rp 137.2 Million is available.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "BINUS International Merit Scholarship",
+  "name_uz": "BINUS International merit stipendiyasi",
+  "provider": "BINUS University",
+  "website": "https://international.binus.ac.id/",
+  "university": "BINUS University",
+  "attribute": "coverage",
+  "value_uz": "Qisman (o'qish to'lovidan chegirma).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gabung.binus.ac.id/wp-content/uploads/2026/07/Merit-Sch-2027.pdf",
+    "quote": "Partial Scholarship worth up to Rp 137.2 Million is available.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "BINUS International Merit Scholarship",
+  "name_uz": "BINUS International merit stipendiyasi",
+  "provider": "BINUS University",
+  "website": "https://international.binus.ac.id/",
+  "university": "BINUS University",
+  "attribute": "amount",
+  "value_uz": "137 200 000 IDR gacha.",
+  "value": {
+   "value_text": "Up to IDR 137.2m",
+   "number_min": null,
+   "number_max": 137200000,
+   "unit": "IDR",
+   "currency": "IDR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gabung.binus.ac.id/wp-content/uploads/2026/07/Merit-Sch-2027.pdf",
+    "quote": "Partial Scholarship worth up to Rp 137.2 Million is available.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "BINUS International Merit Scholarship",
+  "name_uz": "BINUS International merit stipendiyasi",
+  "provider": "BINUS University",
+  "website": "https://international.binus.ac.id/",
+  "university": "BINUS University",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr (BINUS International).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gabung.binus.ac.id/wp-content/uploads/2026/07/Merit-Sch-2027.pdf",
+    "quote": "Pass the BINUS International Entrance Test",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "BINUS International Merit Scholarship",
+  "name_uz": "BINUS International merit stipendiyasi",
+  "provider": "BINUS University",
+  "website": "https://international.binus.ac.id/",
+  "university": "BINUS University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – BINUS International abituriyentlari uchun (shartlar amal qiladi).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://gabung.binus.ac.id/wp-content/uploads/2026/07/Merit-Sch-2027.pdf",
+    "quote": "Partial Scholarship worth up to Rp 137.2 Million is available. Terms & conditions applied.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ID",
+  "recurring": true,
+  "name": "BINUS International Merit Scholarship",
+  "name_uz": "BINUS International merit stipendiyasi",
+  "provider": "BINUS University",
+  "website": "https://international.binus.ac.id/",
+  "university": "BINUS University",
+  "attribute": "min_ielts",
+  "value_uz": "IELTS 6.5 (Writing 5.5) yoki TOEFL 550 / iBT 79.",
+  "value": {
+   "value_text": null,
+   "number_min": 6.5,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gabung.binus.ac.id/wp-content/uploads/2026/07/Merit-Sch-2027.pdf",
+    "quote": "Official IELTS score of 6.5 overall or better WITH 5.5 for the Writing Module or better",
+    "language": "en"
+   }
+  ]
+ }
+]

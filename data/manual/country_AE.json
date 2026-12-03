@@ -1,0 +1,551 @@
+[
+ {
+  "entity": "country",
+  "iso2": "AE",
+  "attribute": "safety",
+  "value_uz": "BAA jinoyatchilik darajasi past (zo'ravon jinoyat kam, mayda o'g'irlik uchraydi). Biroq 2026 yilda mintaqadagi keskinlik (raketa va dron hujumlari) sababli Kanada hukumati 'yuqori ehtiyotkorlik' darajasini bergan; terrorizm xavfi mavjud. Mahalliy qonunlar (moliyaviy jinoyatlar, ijtimoiy tarmoqdagi postlar) juda qattiq.",
+  "value": {
+   "value_text": "Low crime (violent crime rare, petty theft occurs), but Canada advises 'high degree of caution' (2026) due to regional security situation incl. missile/drone attacks; terrorism threat; strict laws.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://travel.gc.ca/destinations/united-arab-emirates",
+    "quote": "Exercise a high degree of caution in the United Arab Emirates due to the volatile security situation in the region.",
+    "language": "en"
+   },
+   {
+    "url": "https://travel.gc.ca/destinations/united-arab-emirates",
+    "quote": "The crime rate is low. Petty crime, such as pickpocketing, purse snatching and theft from cars may occur.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/safety-and-security",
+    "quote": "Terrorists are likely to try to carry out attacks in the United Arab Emirates (UAE).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AE",
+  "attribute": "student_work_hours",
+  "value_uz": "Talaba vizasi avtomatik ishlash huquqini bermaydi: ish beruvchi MOHRE orqali yarim stavka ish ruxsatnomasi oladi va universitetdan NOC (e'tirozsizlik xati) kerak. O'quv davrida amalda haftasiga 15–20 soat (universitet siyosatiga qarab), ta'tilda to'liq kun mumkin. Kampusdagi ishlar uchun alohida ruxsat odatda kerak emas.",
+  "value": {
+   "value_text": "No automatic work right; employer obtains MOHRE part-time work permit + university NOC. In practice up to 15-20 h/week in term (university policy), full-time in breaks.",
+   "number_min": 15,
+   "number_max": 20,
+   "unit": "h/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-uae/work-and-career",
+    "quote": "During semester: up to 15-20 hours/week (varies by university policy) During official breaks (winter, summer): full-time allowed (40-48 hours/week)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/blog/uae-working-guide/",
+    "quote": "There is no automatic work authorisation built into your student residence permit (إقامة). To work legally, you need an employer to sponsor a separate work permit on your behalf",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/blog/uae-working-guide/",
+    "quote": "Treat 20 hours per week as your practical ceiling.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AE",
+  "attribute": "part_time_wage",
+  "value_uz": "BAAda rasmiy umumiy eng kam ish haqi yo'q. Talabalar uchun savdo va xizmat ko'rsatish ishlari soatiga taxminan 15–25 AED; repetitorlik soatiga 50–100 AED; daromad solig'i yo'q.",
+  "value": {
+   "value_text": "No general statutory minimum wage; retail/hospitality student jobs pay about AED 15-25/hour, tutoring AED 50-100/hour; no income tax.",
+   "number_min": 15,
+   "number_max": 25,
+   "unit": "AED/hour",
+   "currency": "AED",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/blog/uae-working-guide/",
+    "quote": "Part-time retail and hospitality jobs pay AED 15–25 per hour .",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-uae/work-and-career",
+    "quote": "Retail / hospitality AED 15-25/hour",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AE",
+  "attribute": "post_study_work_visa",
+  "value_uz": "BAAda alohida 'o'qishdan keyingi ish vizasi' yo'q. Bitiruvchilar odatda ish beruvchi homiyligidagi ish vizasiga o'tadi. Muqobillar: Yashil viza (5 yil, o'z-o'zini homiylik; ishlaganda oyiga kamida 15 000 AED maosh) va a'lochi talabalar uchun Oltin viza (eng yaxshi universitet bitiruvchilariga 10 yil).",
+  "value": {
+   "value_text": "No dedicated post-study visa; graduates move to employer-sponsored work visa. Options: Green Visa (5 yrs, self-sponsored, salary ≥ AED 15,000/month if employed) and Golden Visa for outstanding students/graduates (10 yrs for top university students).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-uae/work-and-career",
+    "quote": "Green Visa (5 years, self-sponsored) Launched 2022, designed for skilled workers, freelancers, entrepreneurs, and graduates who want to stay without employer sponsorship.",
+    "language": "en"
+   },
+   {
+    "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa",
+    "quote": "Outstanding students 5 years for high school achievers 10 years for top university students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AE",
+  "attribute": "residence_path",
+  "value_uz": "BAAda fuqarolik yoki odatiy doimiy yashash (PR) yo'li deyarli yo'q; rezidentlik ish yoki homiylik bilan bog'liq va yangilanib turadi. Uzoq muddatli variant – Oltin viza (5–10 yil, investorlar, iste'dodlar, a'lochi talabalar/bitiruvchilar) va Yashil viza (5 yil).",
+  "value": {
+   "value_text": "No standard permanent residence/citizenship path; residence tied to employment/sponsor and renewable. Long-term options: Golden Visa (5-10 yrs: investors, talents, outstanding students/graduates) and Green Visa (5 yrs).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa",
+    "quote": "The Golden visa is a long-term residence visa which enables foreign talents to live, work or study in the UAE while enjoying exclusive benefits.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-uae/work-and-career",
+    "quote": "Golden Visa holders can sponsor family, work across any sector, and retain residence while living outside UAE for extended periods.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AE",
+  "attribute": "rent_monthly",
+  "value_uz": "Talaba ijarasi oyiga: umumiy kvartirada xona 1 200–2 500 AED (Sharja/Ajmanda arzonroq), universitet yotoqxonasi 2 000–4 000 AED (Dubay/Abu-Dabi), alohida xona Dubayda ~4 600 AED.",
+  "value": {
+   "value_text": "Shared room AED 1,200-2,500/month; university dorm AED 2,000-4,000 (Dubai/Abu Dhabi); single room in Dubai ~AED 4,600.",
+   "number_min": 1200,
+   "number_max": 4600,
+   "unit": "AED/month",
+   "currency": "AED",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.idp.com/blog/cost-of-studying-in-uae-fees-and-expenses",
+    "quote": "Shared apartment / shared room ~330–680 USD ~1,200–2,500 AED",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-uae/costs-and-funding",
+    "quote": "University dorm AED 2,000-4,000 AED 1,500-3,000 AED 1,000-2,500",
+    "language": "en"
+   },
+   {
+    "url": "https://www.birmingham.ac.uk/dubai/study/new-students/preparation/cost-of-living",
+    "quote": "Rent (single room) AED 4,600 (based on a full academic year contract)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AE",
+  "attribute": "food_monthly",
+  "value_uz": "Oziq-ovqat (o'zi pishirsa) oyiga taxminan 800–1 200 AED (Dubay/Abu-Dabi), Sharja va Al-Aynda 600–1 000 AED.",
+  "value": {
+   "value_text": "Groceries ~AED 800-1,200/month in Dubai/Abu Dhabi, AED 600-1,000 elsewhere.",
+   "number_min": 600,
+   "number_max": 1200,
+   "unit": "AED/month",
+   "currency": "AED",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.birmingham.ac.uk/dubai/study/new-students/preparation/cost-of-living",
+    "quote": "Grocery AED 1,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-uae/costs-and-funding",
+    "quote": "Groceries AED 800-1,200 AED 700-1,000 AED 600-900",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AE",
+  "attribute": "transport_monthly",
+  "value_uz": "Jamoat transporti oyiga taxminan 300–500 AED (Dubay); talaba Nol kartasi metro/avtobusda 50% chegirma beradi. Taksi bilan ~500 AED.",
+  "value": {
+   "value_text": "Public transport ~AED 300-500/month in Dubai (student Nol card 50% discount); Sharjah/Al Ain AED 200-400.",
+   "number_min": 200,
+   "number_max": 500,
+   "unit": "AED/month",
+   "currency": "AED",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-uae/costs-and-funding",
+    "quote": "Public transport AED 300-500 AED 250-400 AED 200-350",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-uae/living-in-uae",
+    "quote": "Student NOL card offers 50% discount",
+    "language": "en"
+   },
+   {
+    "url": "https://www.birmingham.ac.uk/dubai/study/new-students/preparation/cost-of-living",
+    "quote": "Travel (taxi) AED 500",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AE",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Oylik umumiy xarajat (o'qish to'lovisiz): taxminan 3 500–6 500 AED; Dubayda o'rtacha ~6 500–6 860 AED. BAA immigratsiya organi talaba uchun aniq 'mablag' isboti' summasini e'lon qilmaydi – viza universitet homiyligida beriladi.",
+  "value": {
+   "value_text": "Total monthly living cost excluding tuition ~AED 3,500-6,860; Dubai typical ~AED 6,500-6,860. No published official proof-of-funds amount (university sponsors visa).",
+   "number_min": 3500,
+   "number_max": 6860,
+   "unit": "AED/month",
+   "currency": "AED",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.idp.com/blog/cost-of-studying-in-uae-fees-and-expenses",
+    "quote": "On average, students should budget around AED 3,500 to AED 6,500 per month , excluding tuition fees.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.birmingham.ac.uk/dubai/study/new-students/preparation/cost-of-living",
+    "quote": "Estimated monthly spend (excluding visa) AED 6,860",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-uae/costs-and-funding",
+    "quote": "Most students in Dubai/Abu Dhabi land around AED 6,500/month = AED 78,000/year (USD 21,250).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AE",
+  "attribute": "tuition_range",
+  "value_uz": "Xalqaro talabalar uchun yillik o'qish narxi: federal universitetlar (UAEU, Zayed) ~45 000–80 000 AED; xususiy va xorijiy filial universitetlar 55 000–150 000 AED; magistratura o'rtacha ~110 000 AED. MBZUAI va NYUAD grant oluvchilar uchun bepul.",
+  "value": {
+   "value_text": "Annual tuition: federal universities ~AED 45,000-80,000; private/branch campuses AED 55,000-150,000; master avg ~AED 110,000. MBZUAI and NYUAD scholarship holders pay 0.",
+   "number_min": 35000,
+   "number_max": 150000,
+   "unit": "AED/year",
+   "currency": "AED",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.idp.com/blog/cost-of-studying-in-uae-fees-and-expenses",
+    "quote": "Undergraduate Degree 10,000 USD 10,074 to AED 85,000 Master’s Degree 29,893 USD 109,700 AED",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-uae/costs-and-funding",
+    "quote": "UAE University (federal) 50,000-80,000 13,600-21,800",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AE",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'zbekiston fuqarolari BAAga 30 kungacha vizasiz kiradi, lekin o'qish uchun talaba rezident vizasi kerak. Viza akkreditatsiyalangan universitet homiyligida beriladi (universitet o'zi rasmiylashtiradi): qabul xati/o'qish muddati haqida universitet sertifikati, pasport (kamida 6 oy amal qilishi), rasm, tibbiy ko'rik, Emirates ID, tibbiy sug'urta. Narxi universitetga qarab: masalan UOWDda 1 yillik viza 8 237 AED (sug'urta bilan), AUDda 2 000 AED + 3 000 AED qaytariladigan depozit.",
+  "value": {
+   "value_text": "Uzbek citizens: 30 days visa-free for tourism; study requires a student residence visa sponsored by the accredited university (certificate of study duration, passport 6+ months, medical test, Emirates ID, insurance). Costs vary: e.g. UOWD 1-year visa AED 8,237 incl. insurance; AUD AED 2,000 + AED 3,000 refundable deposit.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-studying-in-the-uae",
+    "quote": "Universities facilitate the process of getting a visa for the students.",
+    "language": "en"
+   },
+   {
+    "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-studying-in-the-uae",
+    "quote": "To apply for a student visa, you must submit a certificate issued by the university or institute specifying the duration of the study and meet other general provisions.",
+    "language": "en"
+   },
+   {
+    "url": "https://kun.uz/en/news/2026/05/12/uae-entry-requirements-for-citizens-of-uzbekistan",
+    "quote": "If your trip is longer than 30 days or related to work, study, or business, you must apply for a visa in advance through an airline, a travel agency, or an employer.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uowdubai.ac.ae/students/visas",
+    "quote": "1 year visa (Outside UAE): 8,237 AED",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AE",
+  "attribute": "language_requirements",
+  "value_uz": "Ko'pchilik universitetlar IELTS Academic 6.0–6.5 yoki TOEFL iBT 79–90 talab qiladi; NYU Abu Dhabi va MBZUAI – IELTS 7.0 / TOEFL 100; federal universitetlar EmSAT English 1100–1400 ni ham qabul qiladi.",
+  "value": {
+   "value_text": "Most universities: IELTS 6.0-6.5 or TOEFL iBT 79-90; NYUAD and MBZUAI IELTS 7.0/TOEFL 100; federal universities accept EmSAT English 1100-1400.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-uae/admissions-and-application",
+    "quote": "Most UAE universities require IELTS Academic 6.0-6.5 or TOEFL iBT 79-90 overall. NYU Abu Dhabi and MBZUAI require IELTS 7.0 / TOEFL 100.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AE",
+  "attribute": "hidden_costs",
+  "value_uz": "Qo'shimcha majburiy xarajatlar: talaba vizasi va Emirates ID (universitetga qarab 2 000–8 000+ AED), majburiy tibbiy sug'urta (~2 000 AED/yil), viza depoziti (2 500–3 000 AED, qaytariladi), tibbiy ko'rik, hujjatlarni legalizatsiya (attestatsiya), ariza to'lovi 0–500 AED.",
+  "value": {
+   "value_text": "Student visa + Emirates ID (AED 2,000-8,000+ depending on university), mandatory health insurance (~AED 2,000/yr), refundable visa deposit (AED 2,500-3,000), medical test, document attestation, application fee AED 0-500.",
+   "number_min": 2000,
+   "number_max": 9917,
+   "unit": "AED",
+   "currency": "AED",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uowdubai.ac.ae/students/visas",
+    "quote": "Medical Insurance Fees: 2,000 AED",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uowdubai.ac.ae/students/visas",
+    "quote": "Visa Maintenance Charge: 2,500 AED",
+    "language": "en"
+   },
+   {
+    "url": "https://www.aud.edu/media/2348/aud-visa-requirements.pdf",
+    "quote": "Visa charges: AED2,000 (US$548) + a refundable AED3,000 (US$822) passport security",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-uae/admissions-and-application",
+    "quote": "Application fee receipt — AED 0-500 depending on university",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AE",
+  "attribute": "healthcare_students",
+  "value_uz": "Talabalar uchun tibbiy sug'urta majburiy; odatda universitet orqali yiliga 1 500–4 000 AED. Tarmoq klinikalarida umumiy shifokor va shoshilinch yordam qoplanadi; stomatologiya cheklangan. Tez yordam: 998.",
+  "value": {
+   "value_text": "Health insurance mandatory, usually via university, AED 1,500-4,000/year; covers GP and emergency at network clinics; dental limited.",
+   "number_min": 1500,
+   "number_max": 4000,
+   "unit": "AED/year",
+   "currency": "AED",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-uae/living-in-uae",
+    "quote": "Student health insurance is mandatory and typically arranged by your university for AED 1,500-4,000/year.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uowdubai.ac.ae/students/visas",
+    "quote": "Health Insurance (12 months)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AE",
+  "attribute": "graduate_job_market",
+  "value_uz": "Bitiruvchilar uchun bozor faol: IT/AI, moliya (DIFC, ADGM), konsalting, energetika, sog'liqni saqlash. Boshlang'ich maosh oyiga 7 500–20 000 AED (soliqsiz). Ko'p sohalarda ingliz tili yetarli. Emiratizatsiya kvotalari bank/sug'urtada ayrim boshlang'ich lavozimlarni cheklaydi.",
+  "value": {
+   "value_text": "Active market: tech/AI, finance, consulting, energy, healthcare; starting salaries AED 7,500-20,000/month tax-free; English sufficient; Emiratisation quotas limit some entry roles.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-uae/work-and-career",
+    "quote": "Starting salary for graduates: AED 7,500-20,000/month depending on sector and university.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-uae/work-and-career",
+    "quote": "Emiratization quotas (mandatory UAE national hiring) have squeezed some entry-level roles in regulated sectors (banking, insurance)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AE",
+  "attribute": "top_universities_by_field",
+  "value_uz": "Yetakchilar: sun'iy intellekt – MBZUAI; muhandislik/texnologiya – Khalifa University; liberal san'at va fanlar – NYU Abu Dhabi; keng profil – UAE University; muhandislik/biznes – American University of Sharjah, University of Sharjah.",
+  "value": {
+   "value_text": "AI: MBZUAI; engineering/tech: Khalifa University; liberal arts & sciences: NYU Abu Dhabi; comprehensive: UAEU; engineering/business: AUS, University of Sharjah.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MBZUAI (AI)",
+    "Khalifa University (engineering)",
+    "NYU Abu Dhabi",
+    "UAE University",
+    "American University of Sharjah"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-uae/work-and-career",
+    "quote": "MBZUAI, Khalifa, and NYU Abu Dhabi feed directly into G42, Mubadala-backed tech, and Big Tech regional offices.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AE",
+  "attribute": "country_scholarships",
+  "value_uz": "BAAda chet elliklar uchun yagona davlat stipendiya dasturi yo'q; asosiy to'liq grantlar universitetlardan: MBZUAI (barcha qabul qilinganlarga to'liq grant + stipendiya), NYU Abu Dhabi (ehtiyojga asoslangan to'liq yordam), Khalifa University tadqiqot assistentligi (magistr/PhD). AUS, AUD va boshqalarda 10–50% chegirmalar.",
+  "value": {
+   "value_text": "No single federal scholarship for foreigners; main full awards are university-funded: MBZUAI (all admitted), NYUAD need-based, Khalifa University research assistantships; partial 10-50% waivers at AUS, AUD etc.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MBZUAI full scholarship",
+    "NYU Abu Dhabi need-based aid",
+    "Khalifa University research assistantships"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-uae/costs-and-funding",
+    "quote": "Full scholarships: NYU Abu Dhabi — need-based, covers tuition, housing, meals, 2 annual flights home, health insurance",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-uae/costs-and-funding",
+    "quote": "Partial scholarships (10-50% tuition waivers): American University of Sharjah — merit-based, GPA 3.5+",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "AE",
+  "attribute": "uzbek_community",
+  "value_uz": "BAAda, ayniqsa Dubayda, sezilarli o'zbek jamoasi bor (aniq son e'lon qilinmagan). Dubayda O'zbekiston Bosh konsulligi ishlaydi; 2025-yil dekabrida konsullikda vatandoshlar (mutaxassislar, talabalar, tadbirkorlar) bilan uchrashuv o'tkazilgan. Abu-Dabida elchixona bor.",
+  "value": {
+   "value_text": "Notable Uzbek community especially in Dubai (no official count); Consulate General of Uzbekistan in Dubai; Dec 2025 compatriots' roundtable incl. students.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://daryo.uz/en/2026/03/02/uzbekistans-mfa-issues-advisory-to-citizens-in-uae-amid-regional-tensions/",
+    "quote": "The advisory was disseminated through Uzbekistan’s diplomatic missions in the UAE, including the Consulate General of Uzbekistan in Dubai.",
+    "language": "en"
+   },
+   {
+    "url": "https://gov.uz/en/icc/news/view/110549",
+    "quote": "The event took place at the Consulate of the Republic of Uzbekistan and brought together skilled professionals, students, and major entrepreneurs working across various sectors.",
+    "language": "en"
+   }
+  ]
+ }
+]

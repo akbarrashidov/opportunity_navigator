@@ -1,0 +1,891 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "\"la Caixa\" INPhINIT Incoming Doctoral Fellowships",
+  "name_uz": "\"la Caixa\" INPhINIT Incoming doktorantura stipendiyalari",
+  "website": "https://lacaixafoundation.org/en/doctoral-inphinit-incoming",
+  "provider": "\"la Caixa\" Foundation",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "\"la Caixa\" jamg'armasi (Fundación \"la Caixa\"), Ispaniya.",
+  "value": {
+   "value_text": "\"la Caixa\" Foundation",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.crg.eu/es/node/23039",
+    "quote": "The selection process is ensured by the ”la Caixa” Foundation",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "\"la Caixa\" INPhINIT Incoming Doctoral Fellowships",
+  "name_uz": "\"la Caixa\" INPhINIT Incoming doktorantura stipendiyalari",
+  "website": "https://lacaixafoundation.org/en/doctoral-inphinit-incoming",
+  "provider": "\"la Caixa\" Foundation",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://lacaixafoundation.org/en/doctoral-inphinit-incoming",
+  "value": {
+   "value_text": "https://lacaixafoundation.org/en/doctoral-inphinit-incoming",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.crg.eu/es/node/23039",
+    "quote": "More Information and Application: Incoming ”laCaixa” Doctoral INPhINIT Fellowship programme",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "\"la Caixa\" INPhINIT Incoming Doctoral Fellowships",
+  "name_uz": "\"la Caixa\" INPhINIT Incoming doktorantura stipendiyalari",
+  "website": "https://lacaixafoundation.org/en/doctoral-inphinit-incoming",
+  "provider": "\"la Caixa\" Foundation",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: 4 yilgacha mehnat shartnomasi (ish haqi), tadqiqot xarajatlari va doktorantura to'lovlari.",
+  "value": {
+   "value_text": "Labour costs, research costs and tuition for up to 4 years",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.crg.eu/es/node/23039",
+    "quote": "Funding includes labor and research costs, tuition fees, and a unique on-site training program to enhance multidisciplinary skills.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "\"la Caixa\" INPhINIT Incoming Doctoral Fellowships",
+  "name_uz": "\"la Caixa\" INPhINIT Incoming doktorantura stipendiyalari",
+  "website": "https://lacaixafoundation.org/en/doctoral-inphinit-incoming",
+  "provider": "\"la Caixa\" Foundation",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Yiliga ~35 800 EUR mehnat xarajati (brutto), 4 yilgacha.",
+  "value": {
+   "value_text": "≈EUR 35,800 labour costs per year, up to 4 years",
+   "number_min": 35800,
+   "number_max": 35800,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://guides.scholarshipunion.com/la-caixa-inphinit/",
+    "quote": "€35,800 Labour costs per year 4 years Maximum duration",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "\"la Caixa\" INPhINIT Incoming Doctoral Fellowships",
+  "name_uz": "\"la Caixa\" INPhINIT Incoming doktorantura stipendiyalari",
+  "website": "https://lacaixafoundation.org/en/doctoral-inphinit-incoming",
+  "provider": "\"la Caixa\" Foundation",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Doktorantura (PhD) — STEM: texnologiya, muhandislik, fizika, matematika, sog'liqni saqlash va hayot fanlari; Severo Ochoa/María de Maeztu markazlarida.",
+  "value": {
+   "value_text": "PhD",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.crg.eu/es/node/23039",
+    "quote": "Fellowship Duration: Up to 4 years of fully funded research.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "\"la Caixa\" INPhINIT Incoming Doctoral Fellowships",
+  "name_uz": "\"la Caixa\" INPhINIT Incoming doktorantura stipendiyalari",
+  "website": "https://lacaixafoundation.org/en/doctoral-inphinit-incoming",
+  "provider": "\"la Caixa\" Foundation",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "STEM: muhandislik, IT, tabiiy fanlar, tibbiyot/hayot fanlari.",
+  "value": {
+   "value_text": "STEM",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.crg.eu/es/node/23039",
+    "quote": "Open to candidates in STEM disciplines, including technology, engineering, physics, mathematics, health, and life sciences.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "\"la Caixa\" INPhINIT Incoming Doctoral Fellowships",
+  "name_uz": "\"la Caixa\" INPhINIT Incoming doktorantura stipendiyalari",
+  "website": "https://lacaixafoundation.org/en/doctoral-inphinit-incoming",
+  "provider": "\"la Caixa\" Foundation",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — har qanday fuqarolik; shart: so'nggi 3 yilda Ispaniya/Portugaliyada 12 oydan ortiq yashamagan bo'lish, PhD boshlamagan, 4 yildan kam tadqiqot tajribasi.",
+  "value": {
+   "value_text": "Yes, any nationality",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.crg.eu/es/node/23039",
+    "quote": "”la Caixa” Foundation grants 30 fellowships for researchers of any nationality who wish to pursue a doctorate in a STEM discipline at research centres of excellence in Spain or Portugal",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "\"la Caixa\" INPhINIT Incoming Doctoral Fellowships",
+  "name_uz": "\"la Caixa\" INPhINIT Incoming doktorantura stipendiyalari",
+  "website": "https://lacaixafoundation.org/en/doctoral-inphinit-incoming",
+  "provider": "\"la Caixa\" Foundation",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2027 chaqiruvi (Incoming): 2027-yil 12-yanvar, 14:00 (Ispaniya vaqti); natijalar 2027-yil 13-may. Har yili yanvar oyida.",
+  "value": {
+   "value_text": "12 January 2027 (yearly, January)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-12",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.crg.eu/es/node/23039",
+    "quote": "candidates should apply before January 12, 2027 (2pm Pensisular Spain)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "\"la Caixa\" INPhINIT Incoming Doctoral Fellowships",
+  "name_uz": "\"la Caixa\" INPhINIT Incoming doktorantura stipendiyalari",
+  "website": "https://lacaixafoundation.org/en/doctoral-inphinit-incoming",
+  "provider": "\"la Caixa\" Foundation",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "Onlayn ariza, CV, ingliz tili sertifikati (chaqiruv qoidalari bo'yicha), PhD ga kirish huquqini beruvchi diplom (magistr), motivatsiya, tavsiyanomalar.",
+  "value": {
+   "value_text": "Online application, CV, English proof, qualifying degree, references",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "online application",
+    "CV",
+    "proof of English proficiency",
+    "degree qualifying for PhD",
+    "recommendation letters"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.crg.eu/es/node/23039",
+    "quote": "Candidates must submit proof of English language proficiency as outlined in the call’s participation rules.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "\"la Caixa\" INPhINIT Incoming Doctoral Fellowships",
+  "name_uz": "\"la Caixa\" INPhINIT Incoming doktorantura stipendiyalari",
+  "website": "https://lacaixafoundation.org/en/doctoral-inphinit-incoming",
+  "provider": "\"la Caixa\" Foundation",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "\"la Caixa\" jamg'armasi tanlovi (hujjatlar baholash + intervyu); 30 ta stipendiya; natijalar may oyida.",
+  "value": {
+   "value_text": "Foundation-run evaluation; 30 fellowships; results in May",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.crg.eu/es/node/23039",
+    "quote": "The final results will be published on the ”la Caixa” Foundation website on May 13, 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "MAEC-AECID Scholarships – Diplomatic School Programme",
+  "name_uz": "MAEC-AECID stipendiyasi — Diplomatiya maktabi dasturi",
+  "website": "https://www.uam.es/uam/oficinasolidaria/convocatorias-externas/maec-aecid-becas-26-27",
+  "provider": "Spanish Agency for International Development Cooperation (AECID), Ministry of Foreign Affairs",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Ispaniya Tashqi ishlar vazirligi (MAEC) va Xalqaro taraqqiyot hamkorligi agentligi (AECID).",
+  "value": {
+   "value_text": "MAEC / AECID",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uam.es/uam/oficinasolidaria/convocatorias-externas/maec-aecid-becas-26-27",
+    "quote": "Convocatoria de Becas MAEC-AECID 2026-2027",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "MAEC-AECID Scholarships – Diplomatic School Programme",
+  "name_uz": "MAEC-AECID stipendiyasi — Diplomatiya maktabi dasturi",
+  "website": "https://www.uam.es/uam/oficinasolidaria/convocatorias-externas/maec-aecid-becas-26-27",
+  "provider": "Spanish Agency for International Development Cooperation (AECID), Ministry of Foreign Affairs",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://www.uam.es/uam/oficinasolidaria/convocatorias-externas/maec-aecid-becas-26-27",
+  "value": {
+   "value_text": "https://www.uam.es/uam/oficinasolidaria/convocatorias-externas/maec-aecid-becas-26-27",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uam.es/uam/oficinasolidaria/convocatorias-externas/maec-aecid-becas-26-27",
+    "quote": "Convocatoria de Becas MAEC-AECID 2026-2027",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "MAEC-AECID Scholarships – Diplomatic School Programme",
+  "name_uz": "MAEC-AECID stipendiyasi — Diplomatiya maktabi dasturi",
+  "website": "https://www.uam.es/uam/oficinasolidaria/convocatorias-externas/maec-aecid-becas-26-27",
+  "provider": "Spanish Agency for International Development Cooperation (AECID), Ministry of Foreign Affairs",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq stipendiya: Ispaniya Diplomatiya maktabining 'Diplomatiya va xalqaro munosabatlar' magistraturasida o'qish (11 tagacha o'rin).",
+  "value": {
+   "value_text": "Scholarship for the Master in Diplomacy and International Relations (up to 11)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uam.es/uam/oficinasolidaria/convocatorias-externas/maec-aecid-becas-26-27",
+    "quote": "El programa Escuela Diplomática ofrecerá hasta 11 becas",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "MAEC-AECID Scholarships – Diplomatic School Programme",
+  "name_uz": "MAEC-AECID stipendiyasi — Diplomatiya maktabi dasturi",
+  "website": "https://www.uam.es/uam/oficinasolidaria/convocatorias-externas/maec-aecid-becas-26-27",
+  "provider": "Spanish Agency for International Development Cooperation (AECID), Ministry of Foreign Affairs",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura (Máster de Formación Permanente en Diplomacia y Relaciones Internacionales).",
+  "value": {
+   "value_text": "Master's (continuing education)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uam.es/uam/oficinasolidaria/convocatorias-externas/maec-aecid-becas-26-27",
+    "quote": "para cursar el Máster de Formación Permanente en Diplomacia y Relaciones Internacionales de la Escuela Diplomática de España",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "MAEC-AECID Scholarships – Diplomatic School Programme",
+  "name_uz": "MAEC-AECID stipendiyasi — Diplomatiya maktabi dasturi",
+  "website": "https://www.uam.es/uam/oficinasolidaria/convocatorias-externas/maec-aecid-becas-26-27",
+  "provider": "Spanish Agency for International Development Cooperation (AECID), Ministry of Foreign Affairs",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Diplomatiya va xalqaro munosabatlar (ijtimoiy fanlar).",
+  "value": {
+   "value_text": "Diplomacy / international relations",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uam.es/uam/oficinasolidaria/convocatorias-externas/maec-aecid-becas-26-27",
+    "quote": "Máster de Formación Permanente en Diplomacia y Relaciones Internacionales",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "MAEC-AECID Scholarships – Diplomatic School Programme",
+  "name_uz": "MAEC-AECID stipendiyasi — Diplomatiya maktabi dasturi",
+  "website": "https://www.uam.es/uam/oficinasolidaria/convocatorias-externas/maec-aecid-becas-26-27",
+  "provider": "Spanish Agency for International Development Cooperation (AECID), Ministry of Foreign Affairs",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Shartli ha — faqat Lotin Amerikasi, Afrika, Osiyo va Ukrainaning davlat xizmatchilari/davlat sektori mutaxassislari uchun (O'zbekiston Osiyoda); oddiy talabalar uchun emas. Mamlakatlar ro'yxatini BOE dagi chaqiruvdan tekshiring.",
+  "value": {
+   "value_text": "Conditional yes: public servants from Latin America, Africa, Asia and Ukraine",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.uam.es/uam/oficinasolidaria/convocatorias-externas/maec-aecid-becas-26-27",
+    "quote": "dirigidas a personas funcionarias y profesionales integradas en sistemas públicos de América Latina, África, Asia y Ucrania",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "MAEC-AECID Scholarships – Diplomatic School Programme",
+  "name_uz": "MAEC-AECID stipendiyasi — Diplomatiya maktabi dasturi",
+  "website": "https://www.uam.es/uam/oficinasolidaria/convocatorias-externas/maec-aecid-becas-26-27",
+  "provider": "Spanish Agency for International Development Cooperation (AECID), Ministry of Foreign Affairs",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2026/27 chaqiruvi: 2026-yil 21-maydan 3-iyungacha (yopilgan). Har yili may–iyun oylarida e'lon qilinadi; keyingisi ~2027-yil may–iyun.",
+  "value": {
+   "value_text": "Last: 21 May – 3 June 2026; yearly in May–June",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-06-03",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uam.es/uam/oficinasolidaria/convocatorias-externas/maec-aecid-becas-26-27",
+    "quote": "Convocatoria de Becas MAEC-AECID 2026-2027 21/05/2026",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "UC3M Master's Tuition Scholarships",
+  "name_uz": "UC3M magistratura o'qish to'lovi grantlari",
+  "website": "https://uc3m.es/ss/Satellite/UC3MInstitucional/en/Detalle/Ficha_C/1371260960992/1371258853556/Financial_aid_scholarships_for_tuition_offered_by_School_of_Graduate_Studies_2025_2026",
+  "provider": "Charles III University of Madrid",
+  "recurring": true,
+  "university": "Charles III University of Madrid",
+  "attribute": "provider",
+  "value_uz": "Madrid Karlos III universiteti (UC3M), Aspirantura maktabi.",
+  "value": {
+   "value_text": "UC3M School of Graduate Studies",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uc3m.es/ss/Satellite/UC3MInstitucional/en/Detalle/Ficha_C/1371260960992/1371258853556/Financial_aid_scholarships_for_tuition_offered_by_School_of_Graduate_Studies_2025_2026",
+    "quote": "The Carlos III University of Madrid, through the Vice-President for Studies",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "UC3M Master's Tuition Scholarships",
+  "name_uz": "UC3M magistratura o'qish to'lovi grantlari",
+  "website": "https://uc3m.es/ss/Satellite/UC3MInstitucional/en/Detalle/Ficha_C/1371260960992/1371258853556/Financial_aid_scholarships_for_tuition_offered_by_School_of_Graduate_Studies_2025_2026",
+  "provider": "Charles III University of Madrid",
+  "recurring": true,
+  "university": "Charles III University of Madrid",
+  "attribute": "official_url",
+  "value_uz": "https://uc3m.es/ss/Satellite/UC3MInstitucional/en/Detalle/Ficha_C/1371260960992/1371258853556/Financial_aid_scholarships_for_tuition_offered_by_School_of_Graduate_Studies_2025_2026",
+  "value": {
+   "value_text": "https://uc3m.es/ss/Satellite/UC3MInstitucional/en/Detalle/Ficha_C/1371260960992/1371258853556/Financial_aid_scholarships_for_tuition_offered_by_School_of_Graduate_Studies_2025_2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uc3m.es/ss/Satellite/UC3MInstitucional/en/Detalle/Ficha_C/1371260960992/1371258853556/Financial_aid_scholarships_for_tuition_offered_by_School_of_Graduate_Studies_2025_2026",
+    "quote": "Financial aid/scholarships for tuition offered by School of Graduate Studies 2026/2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "UC3M Master's Tuition Scholarships",
+  "name_uz": "UC3M magistratura o'qish to'lovi grantlari",
+  "website": "https://uc3m.es/ss/Satellite/UC3MInstitucional/en/Detalle/Ficha_C/1371260960992/1371258853556/Financial_aid_scholarships_for_tuition_offered_by_School_of_Graduate_Studies_2025_2026",
+  "provider": "Charles III University of Madrid",
+  "recurring": true,
+  "university": "Charles III University of Madrid",
+  "attribute": "coverage",
+  "value_uz": "O'qish to'lovi uchun qat'iy summa (dasturga qarab) — faqat tuition; 2026/27: AM01 — 182 tagacha, AM03 — 22 tagacha.",
+  "value": {
+   "value_text": "Fixed amount of tuition fees",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uc3m.es/ss/Satellite/UC3MInstitucional/en/Detalle/Ficha_C/1371260960992/1371258853556/Financial_aid_scholarships_for_tuition_offered_by_School_of_Graduate_Studies_2025_2026",
+    "quote": "announces this Program of grants which covers a fixed amount of tuition fees in the 2026/2027 academic year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "UC3M Master's Tuition Scholarships",
+  "name_uz": "UC3M magistratura o'qish to'lovi grantlari",
+  "website": "https://uc3m.es/ss/Satellite/UC3MInstitucional/en/Detalle/Ficha_C/1371260960992/1371258853556/Financial_aid_scholarships_for_tuition_offered_by_School_of_Graduate_Studies_2025_2026",
+  "provider": "Charles III University of Madrid",
+  "recurring": true,
+  "university": "Charles III University of Madrid",
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura (yangi talabalar).",
+  "value": {
+   "value_text": "Master's",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uc3m.es/ss/Satellite/UC3MInstitucional/en/Detalle/Ficha_C/1371260960992/1371258853556/Financial_aid_scholarships_for_tuition_offered_by_School_of_Graduate_Studies_2025_2026",
+    "quote": "Recipients Master’s students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "UC3M Master's Tuition Scholarships",
+  "name_uz": "UC3M magistratura o'qish to'lovi grantlari",
+  "website": "https://uc3m.es/ss/Satellite/UC3MInstitucional/en/Detalle/Ficha_C/1371260960992/1371258853556/Financial_aid_scholarships_for_tuition_offered_by_School_of_Graduate_Studies_2025_2026",
+  "provider": "Charles III University of Madrid",
+  "recurring": true,
+  "university": "Charles III University of Madrid",
+  "attribute": "eligible_fields",
+  "value_uz": "Chaqiruv ilovasidagi UC3M magistraturalari (iqtisod, biznes, huquq, muhandislik va b.).",
+  "value": {
+   "value_text": "Masters in the call annex",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uc3m.es/ss/Satellite/UC3MInstitucional/en/Detalle/Ficha_C/1371260960992/1371258853556/Financial_aid_scholarships_for_tuition_offered_by_School_of_Graduate_Studies_2025_2026",
+    "quote": "a maximum of 182 scholarships for the payment of the tuition fees of the Masters included in the Annex of the call",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "UC3M Master's Tuition Scholarships",
+  "name_uz": "UC3M magistratura o'qish to'lovi grantlari",
+  "website": "https://uc3m.es/ss/Satellite/UC3MInstitucional/en/Detalle/Ficha_C/1371260960992/1371258853556/Financial_aid_scholarships_for_tuition_offered_by_School_of_Graduate_Studies_2025_2026",
+  "provider": "Charles III University of Madrid",
+  "recurring": true,
+  "university": "Charles III University of Madrid",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — fuqarolik cheklovi yo'q; magistraturaga kirish talablariga javob beradigan yangi talabalar.",
+  "value": {
+   "value_text": "Yes, open to new master's students of any nationality",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://uc3m.es/ss/Satellite/UC3MInstitucional/en/Detalle/Ficha_C/1371260960992/1371258853556/Financial_aid_scholarships_for_tuition_offered_by_School_of_Graduate_Studies_2025_2026",
+    "quote": "Candidates for these grants must: Be new students and be in possession of the requirements and conditions of access to the official education",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "UC3M Master's Tuition Scholarships",
+  "name_uz": "UC3M magistratura o'qish to'lovi grantlari",
+  "website": "https://uc3m.es/ss/Satellite/UC3MInstitucional/en/Detalle/Ficha_C/1371260960992/1371258853556/Financial_aid_scholarships_for_tuition_offered_by_School_of_Graduate_Studies_2025_2026",
+  "provider": "Charles III University of Madrid",
+  "recurring": true,
+  "university": "Charles III University of Madrid",
+  "attribute": "deadline",
+  "value_uz": "2026/27: 2025-yil 1-dekabr – 2026-yil 31-may (3 bosqich: 31-yanvar, 31-mart, 31-may). 2027/28 uchun ham shunga o'xshash; keyingi bosqich ~2027-yil 31-yanvar.",
+  "value": {
+   "value_text": "Rounds until 31 Jan, 31 Mar, 31 May",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uc3m.es/ss/Satellite/UC3MInstitucional/en/Detalle/Ficha_C/1371260960992/1371258853556/Financial_aid_scholarships_for_tuition_offered_by_School_of_Graduate_Studies_2025_2026",
+    "quote": "Call for applications AM01-26/27 : the deadline for submitting applications will be from 1 December 2025 to 31 May 2026 (both inclusive).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "IE Foundation Scholarships",
+  "name_uz": "IE Foundation stipendiyalari",
+  "website": "https://www.ie.edu/university/admission/fees-scholarships/",
+  "provider": "IE Foundation",
+  "recurring": true,
+  "university": "IE University",
+  "attribute": "provider",
+  "value_uz": "IE Foundation (IE University jamg'armasi).",
+  "value": {
+   "value_text": "IE Foundation",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ie.edu/university/admission/fees-scholarships/",
+    "quote": "IE Foundation has empowered more than 7325 bachelor and master students from 142 nationalities through scholarship and awards programs",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "IE Foundation Scholarships",
+  "name_uz": "IE Foundation stipendiyalari",
+  "website": "https://www.ie.edu/university/admission/fees-scholarships/",
+  "provider": "IE Foundation",
+  "recurring": true,
+  "university": "IE University",
+  "attribute": "official_url",
+  "value_uz": "https://www.ie.edu/university/admission/fees-scholarships/",
+  "value": {
+   "value_text": "https://www.ie.edu/university/admission/fees-scholarships/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ie.edu/university/admission/fees-scholarships/",
+    "quote": "IE Foundation has empowered more than 7325 bachelor and master students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "IE Foundation Scholarships",
+  "name_uz": "IE Foundation stipendiyalari",
+  "website": "https://www.ie.edu/university/admission/fees-scholarships/",
+  "provider": "IE Foundation",
+  "recurring": true,
+  "university": "IE University",
+  "attribute": "coverage",
+  "value_uz": "Qisman: o'qish to'lovidan chegirma (yutuq va moliyaviy ehtiyojga qarab).",
+  "value": {
+   "value_text": "Partial tuition discounts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ie.edu/university/admission/fees-scholarships/",
+    "quote": "to eliminate economic barriers to education through diverse scholarship and awards programs",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "IE Foundation Scholarships",
+  "name_uz": "IE Foundation stipendiyalari",
+  "website": "https://www.ie.edu/university/admission/fees-scholarships/",
+  "provider": "IE Foundation",
+  "recurring": true,
+  "university": "IE University",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr va magistratura.",
+  "value": {
+   "value_text": "Bachelor's and master's",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ie.edu/university/admission/fees-scholarships/",
+    "quote": "IE Foundation has empowered more than 7325 bachelor and master students from 142 nationalities",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "IE Foundation Scholarships",
+  "name_uz": "IE Foundation stipendiyalari",
+  "website": "https://www.ie.edu/university/admission/fees-scholarships/",
+  "provider": "IE Foundation",
+  "recurring": true,
+  "university": "IE University",
+  "attribute": "eligible_fields",
+  "value_uz": "IE dasturlari: biznes, huquq, xalqaro munosabatlar, texnologiya, dizayn.",
+  "value": {
+   "value_text": "IE fields",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "law",
+    "social_sciences",
+    "it",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/IE_University",
+    "quote": "IE Law School serves as the school for the undergraduate and graduate programs in law",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "ES",
+  "name": "IE Foundation Scholarships",
+  "name_uz": "IE Foundation stipendiyalari",
+  "website": "https://www.ie.edu/university/admission/fees-scholarships/",
+  "provider": "IE Foundation",
+  "recurring": true,
+  "university": "IE University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — 142 millat talabalari olgan; fuqarolik cheklovi yo'q.",
+  "value": {
+   "value_text": "Yes, 142 nationalities",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.ie.edu/university/admission/fees-scholarships/",
+    "quote": "from 142 nationalities through scholarship and awards programs",
+    "language": "en"
+   }
+  ]
+ }
+]

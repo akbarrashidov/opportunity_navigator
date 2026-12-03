@@ -1,0 +1,3732 @@
+[
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Massachusetts Institute of Technology",
+  "name_uz": "Massachusets texnologiya instituti (MIT)",
+  "city": "Cambridge",
+  "website": "https://www.mit.edu/",
+  "attribute": "official_website",
+  "value_uz": "Qabul sahifasi: https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+  "value": {
+   "value_text": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+    "quote": "The first-year application is open in the MIT application portal .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Massachusetts Institute of Technology",
+  "name_uz": "Massachusets texnologiya instituti (MIT)",
+  "city": "Cambridge",
+  "website": "https://www.mit.edu/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavriat o'qish to'lovi 2026-2027 o'quv yili uchun yiliga 66 720 USD (barcha talabalar uchun bir xil).",
+  "value": {
+   "value_text": "Undergraduate tuition 2026-27: USD 66,720/year",
+   "number_min": 66720,
+   "number_max": 66720,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sfs.mit.edu/undergraduate-students/the-cost-of-attendance/annual-student-budget/",
+    "quote": "Cost of attendance for the 2026–2027 academic year Expense Cost Description Tuition $66,720",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Massachusetts Institute of Technology",
+  "name_uz": "Massachusets texnologiya instituti (MIT)",
+  "city": "Cambridge",
+  "website": "https://www.mit.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampusdagi yotoqxona: yiliga 14 090 USD (eng qimmat ikki kishilik xona; 9 oylik o'quv yilida oyiga ~1 565 USD); ovqatlanish alohida - yiliga 8 104 USD.",
+  "value": {
+   "value_text": "Housing USD 14,090/year (~1,565/month over 9 months); food USD 8,104/year",
+   "number_min": 1565,
+   "number_max": 1565,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sfs.mit.edu/undergraduate-students/the-cost-of-attendance/annual-student-budget/",
+    "quote": "Housing $14,090 All first-year students are required to live on campus.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Massachusetts Institute of Technology",
+  "name_uz": "Massachusets texnologiya instituti (MIT)",
+  "city": "Cambridge",
+  "website": "https://www.mit.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavriat: Early Action - 1-noyabr, Regular Action - 4-yanvar (2027-yil kuzgi qabul uchun keyingi muddat 2027-01-04). Moliyaviy yordam arizasi: EA uchun 30-noyabr, RA uchun 15-fevral.",
+  "value": {
+   "value_text": "EA Nov 1; RA Jan 4; financial aid Nov 30 (EA) / Feb 15 (RA)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-04",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+    "quote": "Early Action (EA) applications are due November 1 and admission decisions are released in mid-December. Regular Action (RA) applications are due January 4",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Massachusetts Institute of Technology",
+  "name_uz": "Massachusets texnologiya instituti (MIT)",
+  "city": "Cambridge",
+  "website": "https://www.mit.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "MIT onlayn arizasi va 75 USD to'lov (yoki imtiyoz), 2 ta o'qituvchi tavsiyanomasi, maktab hisoboti va baholar, SAT/ACT; ona tili ingliz bo'lmaganlarga ingliz tili sertifikati (TOEFL/IELTS va h.k.) qat'iy tavsiya etiladi.",
+  "value": {
+   "value_text": "MIT application + $75 fee, two teacher recommendations, school report & transcript, SAT/ACT, English test strongly recommended",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+    "quote": "Two teacher letters of recommendation Secondary School Report (SSR) with transcript",
+    "language": "en"
+   },
+   {
+    "url": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+    "quote": "English proficiency exams are strongly recommended for certain non-native English speakers.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Massachusetts Institute of Technology",
+  "name_uz": "Massachusets texnologiya instituti (MIT)",
+  "city": "Cambridge",
+  "website": "https://www.mit.edu/",
+  "attribute": "university_scholarships",
+  "value_uz": "MIT ehtiyojga asoslangan (need-based) MIT Scholarship beradi: qabul need-blind, demonstratsiya qilingan ehtiyojning 100% qoplanadi.",
+  "value": {
+   "value_text": "Need-based MIT Scholarship; need-blind and full-need",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MIT Scholarship (need-based grant, meets 100% of demonstrated need)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://mitadmissions.org/afford/basics/",
+    "quote": "We are proud to be one of the very few institutions in the United States that are need-blind and full-need",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Harvard University",
+  "name_uz": "Garvard universiteti",
+  "city": "Cambridge",
+  "website": "https://www.harvard.edu/",
+  "attribute": "official_website",
+  "value_uz": "Qabul sahifasi (xalqaro abituriyentlar): https://college.harvard.edu/admissions/apply/international-applicants",
+  "value": {
+   "value_text": "https://college.harvard.edu/admissions/apply/international-applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://college.harvard.edu/admissions/apply/international-applicants",
+    "quote": "We welcome applications from all over the world.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Harvard University",
+  "name_uz": "Garvard universiteti",
+  "city": "Cambridge",
+  "website": "https://www.harvard.edu/",
+  "attribute": "tuition",
+  "value_uz": "Harvard College 2026-2027: o'qish to'lovi 62 226 USD + to'lovlar 6 216 USD yiliga (umumiy hisoblangan xarajatlar 91 634 USD).",
+  "value": {
+   "value_text": "2026-27 tuition USD 62,226 + fees USD 6,216; billed total USD 91,634",
+   "number_min": 62226,
+   "number_max": 62226,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://college.harvard.edu/financial-aid/how-aid-works/cost-attendance",
+    "quote": "2026-2027 Cost of Attendance Tuition $62,226 Fees $6,216 Housing $14,250 Food $8,942",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Harvard University",
+  "name_uz": "Garvard universiteti",
+  "city": "Cambridge",
+  "website": "https://www.harvard.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona 2026-2027: yiliga 14 250 USD (9 oyda oyiga ~1 580 USD); ovqat yiliga 8 942 USD.",
+  "value": {
+   "value_text": "Housing USD 14,250/year (~1,580/month); food USD 8,942/year",
+   "number_min": 1580,
+   "number_max": 1580,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://college.harvard.edu/financial-aid/how-aid-works/cost-attendance",
+    "quote": "Tuition $62,226 Fees $6,216 Housing $14,250 Food $8,942",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Harvard University",
+  "name_uz": "Garvard universiteti",
+  "city": "Cambridge",
+  "website": "https://www.harvard.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Restrictive Early Action - 1-noyabr, Regular Decision - 1-yanvar (keyingi: 2027-01-01, 2027-yil kuzgi qabul).",
+  "value": {
+   "value_text": "REA Nov 1; RD Jan 1",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://college.harvard.edu/admissions/apply/application-requirements",
+    "quote": "(November 1 for Restrictive Early Action and January 1 for Regular Decision)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Harvard University",
+  "name_uz": "Garvard universiteti",
+  "city": "Cambridge",
+  "website": "https://www.harvard.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Common Application, SAT yoki ACT majburiy (istisno hollarda AP/IB/A-level), maktab hisoboti, o'qituvchi tavsiyanomalari; TOEFL/IELTS/Duolingo SAT o'rnini bosmaydi. Talablar xalqaro va mahalliy abituriyentlar uchun bir xil.",
+  "value": {
+   "value_text": "Common App, SAT/ACT required, school report, teacher recommendations; same for international applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://college.harvard.edu/admissions/apply/application-requirements",
+    "quote": "Harvard requires the SAT or ACT to meet its standardized testing requirement.",
+    "language": "en"
+   },
+   {
+    "url": "https://college.harvard.edu/admissions/apply/application-requirements",
+    "quote": "requirements are the same for domestic and international applicants.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Harvard University",
+  "name_uz": "Garvard universiteti",
+  "city": "Cambridge",
+  "website": "https://www.harvard.edu/",
+  "attribute": "university_scholarships",
+  "value_uz": "Xalqaro talabalar ham amerikaliklar bilan bir xil ehtiyojga asoslangan yordam oladi; yillik daromadi 100 000 USD dan past oilalar hech narsa to'lamaydi, 200 000 USD gacha bo'lsa o'qish to'lovi to'liq qoplanadi.",
+  "value": {
+   "value_text": "Need-based aid, same for international students; $0 parent contribution under $100k income",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Harvard need-based financial aid (same for international students)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://college.harvard.edu/financial-aid/how-aid-works/cost-attendance",
+    "quote": "International students are eligible for exactly the same aid as American students.",
+    "language": "en"
+   },
+   {
+    "url": "https://college.harvard.edu/financial-aid/how-aid-works/cost-attendance",
+    "quote": "For families with incomes up to $200,000, financial aid will cover at least the full cost of tuition.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Princeton University",
+  "name_uz": "Prinston universiteti",
+  "city": "Princeton",
+  "website": "https://www.princeton.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar sahifasi: https://admission.princeton.edu/apply/international-students",
+  "value": {
+   "value_text": "https://admission.princeton.edu/apply/international-students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.princeton.edu/apply/international-students",
+    "quote": "The full need of all admitted international students is met the same as it is for students from the United States.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Princeton University",
+  "name_uz": "Prinston universiteti",
+  "city": "Princeton",
+  "website": "https://www.princeton.edu/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavriat o'qish to'lovi yiliga 71 200 USD (umumiy hisoblangan xarajat 98 698 USD).",
+  "value": {
+   "value_text": "Tuition USD 71,200/year; estimated COA USD 98,698",
+   "number_min": 71200,
+   "number_max": 71200,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.princeton.edu/cost-aid/fees-payment-options",
+    "quote": "Tuition: $71,200 Housing: $13,600 Food: $9,520",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Princeton University",
+  "name_uz": "Prinston universiteti",
+  "city": "Princeton",
+  "website": "https://www.princeton.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona yiliga 13 600 USD (oyiga ~1 510 USD), ovqat yiliga 9 520 USD.",
+  "value": {
+   "value_text": "Housing USD 13,600/year (~1,510/month)",
+   "number_min": 1510,
+   "number_max": 1510,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.princeton.edu/cost-aid/fees-payment-options",
+    "quote": "Tuition: $71,200 Housing: $13,600 Food: $9,520",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Princeton University",
+  "name_uz": "Prinston universiteti",
+  "city": "Princeton",
+  "website": "https://www.princeton.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Single-Choice Early Action - 1-noyabr; Regular Decision - 1-yanvar (keyingi 2027-01-01). Moliyaviy yordam arizasi: 9-noyabr / 1-fevral.",
+  "value": {
+   "value_text": "SCEA Nov 1; RD Jan 1",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.princeton.edu/apply/application-dates-deadlines",
+    "quote": "Jan. 1 Application with Princeton-specific Questions Due Graded Written Paper Due",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.princeton.edu/apply/application-dates-deadlines",
+    "quote": "If you apply single-choice early action on Nov. 1, you may not apply to an early program at any other private college or university within the United States.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Princeton University",
+  "name_uz": "Prinston universiteti",
+  "city": "Princeton",
+  "website": "https://www.princeton.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Common Application + Princeton savollari, yozma ish (graded written paper), maktab hisoboti va tavsiyanomalar; ingliz tilida o'qimagan abituriyentlar TOEFL, IELTS Academic, DET yoki PTE topshiradi.",
+  "value": {
+   "value_text": "Common App + Princeton questions, graded paper, school report, recommendations; TOEFL/IELTS/DET/PTE if needed",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.princeton.edu/apply/international-students",
+    "quote": "you must take the Test of English as a Foreign Language (TOEFL) , the International English Language Testing System Academic (IELTS Academic) , the Duolingo English Test ( DET ) or the Pearson Test of English Academic (PTE Academic) .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Princeton University",
+  "name_uz": "Prinston universiteti",
+  "city": "Princeton",
+  "website": "https://www.princeton.edu/",
+  "attribute": "university_scholarships",
+  "value_uz": "Faqat ehtiyojga asoslangan grant (qarz emas); qabul need-blind, xalqaro talabalar uchun ham ehtiyoj to'liq qoplanadi. Akademik/sport merit stipendiyalari yo'q.",
+  "value": {
+   "value_text": "Need-based grants only; need-blind for internationals",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Princeton need-based grant aid (no loans)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.princeton.edu/apply/international-students",
+    "quote": "Princeton admission is need-blind — there is no disadvantage in the admission process for financial aid applicants.",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.princeton.edu/apply/international-students",
+    "quote": "Students who qualify for financial aid will receive a grant, rather than a loan that has to be repaid.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Yale University",
+  "name_uz": "Yel universiteti",
+  "city": "New Haven",
+  "website": "https://www.yale.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar: https://admissions.yale.edu/international",
+  "value": {
+   "value_text": "https://admissions.yale.edu/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.yale.edu/international",
+    "quote": "Students applying from secondary schools outside the U.S. complete the same applications and fulfill the same application requirements as all other applicants.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Yale University",
+  "name_uz": "Yel universiteti",
+  "city": "New Haven",
+  "website": "https://www.yale.edu/",
+  "attribute": "tuition",
+  "value_uz": "Yale College 2026-27: o'qish to'lovi yiliga 72 500 USD (+185 USD talaba faoliyati to'lovi).",
+  "value": {
+   "value_text": "2026-27 tuition USD 72,500/year",
+   "number_min": 72500,
+   "number_max": 72500,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://finaid.yale.edu/coa",
+    "quote": "2026-27 Estimated Cost of Attendance for Yale Undergraduate Students $72,500 Tuition $185 Student Activity Fee $12,080 Housing $9,520 Food",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Yale University",
+  "name_uz": "Yel universiteti",
+  "city": "New Haven",
+  "website": "https://www.yale.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona yiliga 12 080 USD (oyiga ~1 340 USD), ovqat yiliga 9 520 USD.",
+  "value": {
+   "value_text": "Housing USD 12,080/year (~1,340/month)",
+   "number_min": 1340,
+   "number_max": 1340,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://finaid.yale.edu/coa",
+    "quote": "$185 Student Activity Fee $12,080 Housing $9,520 Food",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Yale University",
+  "name_uz": "Yel universiteti",
+  "city": "New Haven",
+  "website": "https://www.yale.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Single-Choice Early Action - 1-noyabr, QuestBridge - 1-noyabr, Regular Decision - 2-yanvar (keyingi: 2027-01-02).",
+  "value": {
+   "value_text": "SCEA Nov 1; RD Jan 2",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-02",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.yale.edu/apply",
+    "quote": "Single-Choice Early Action (Deadline: November 1) QuestBridge National College Match (Deadline: November 1) Regular Decision (Deadline: January 2)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Yale University",
+  "name_uz": "Yel universiteti",
+  "city": "New Haven",
+  "website": "https://www.yale.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Common App, Coalition (SCOIR) yoki QuestBridge arizasi; tavsiyanomalar, maktab hisoboti va baholar, standart testlar; ona tili ingliz bo'lmaganlar TOEFL/IELTS/DET va h.k. topshiradi.",
+  "value": {
+   "value_text": "Common/Coalition/QuestBridge application, recommendations, school report & transcript, standardized tests, English test",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.yale.edu/apply",
+    "quote": "Yale requires recommendation letters, a school report with transcript, and standardized tests.",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.yale.edu/international",
+    "quote": "TOEFL IELTS Cambridge English Qualifications DET InitialView",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Yale University",
+  "name_uz": "Yel universiteti",
+  "city": "New Haven",
+  "website": "https://www.yale.edu/",
+  "attribute": "university_scholarships",
+  "value_uz": "Need-blind qabul va ehtiyojga asoslangan stipendiya (qarzsiz) - fuqaroligidan qat'i nazar 100% ehtiyoj qoplanadi; o'rtacha yillik stipendiya 75 220 USD.",
+  "value": {
+   "value_text": "Need-based scholarship regardless of citizenship; average USD 75,220",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Yale need-based scholarship (100% of need, no loans)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.yale.edu/affordability",
+    "quote": "our aid offers meet 100% of demonstrated need - regardless of a student’s citizenship or immigration status - without requiring loans.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Pennsylvania",
+  "name_uz": "Pensilvaniya universiteti",
+  "city": "Philadelphia",
+  "website": "https://www.upenn.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar: https://admissions.upenn.edu/how-to-apply/international-applicants",
+  "value": {
+   "value_text": "https://admissions.upenn.edu/how-to-apply/international-applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.upenn.edu/how-to-apply/international-applicants",
+    "quote": "We accept TOEFL , IELTS Academic , and the Duolingo English Test .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Pennsylvania",
+  "name_uz": "Pensilvaniya universiteti",
+  "city": "Philadelphia",
+  "website": "https://www.upenn.edu/",
+  "attribute": "tuition",
+  "value_uz": "2026-27 bakalavriat: o'qish to'lovi 65 670 USD + to'lovlar 8 308 USD yiliga (yotoqxona va ovqat bilan jami 94 582 USD).",
+  "value": {
+   "value_text": "2026-27 tuition USD 65,670 + fees USD 8,308",
+   "number_min": 65670,
+   "number_max": 65670,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.thedp.com/article/2026/03/penn-trustees-undergraduate-tuition-increase-2026",
+    "quote": "Tuition will increase from $63,204 to $65,670, fees from $8,032 to $8,308",
+    "language": "en"
+   },
+   {
+    "url": "https://www.inquirer.com/education/upenn-student-tuition-costs-20260305.html",
+    "quote": "The costs include tuition of $65,670, fees of $8,308, room charge of $13,644, and $6,960 for meals.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Pennsylvania",
+  "name_uz": "Pensilvaniya universiteti",
+  "city": "Philadelphia",
+  "website": "https://www.upenn.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona yiliga 13 644 USD (oyiga ~1 515 USD), ovqat rejasi 6 960 USD (2026-27).",
+  "value": {
+   "value_text": "Room USD 13,644/year (~1,515/month); meals USD 6,960",
+   "number_min": 1515,
+   "number_max": 1515,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.thedp.com/article/2026/03/penn-trustees-undergraduate-tuition-increase-2026",
+    "quote": "room and board from $13,132 to $13,644, and meal plan charges from $6,744 to $6,960.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.inquirer.com/education/upenn-student-tuition-costs-20260305.html",
+    "quote": "room charge of $13,644, and $6,960 for meals.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Pennsylvania",
+  "name_uz": "Pensilvaniya universiteti",
+  "city": "Philadelphia",
+  "website": "https://www.upenn.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Early Decision - 2026-yil 1-noyabr; Regular Decision - 2027-yil 5-yanvar (2027-yil kuzgi qabul).",
+  "value": {
+   "value_text": "ED Nov 1, 2026; RD Jan 5, 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-05",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.upenn.edu/how-to-apply/first-year-applicants",
+    "quote": "Early Decision Deadline: November 1, 2026 Regular Decision Deadline: January 5, 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Pennsylvania",
+  "name_uz": "Pensilvaniya universiteti",
+  "city": "Philadelphia",
+  "website": "https://www.upenn.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Common App; ingliz tili: TOEFL, IELTS Academic yoki Duolingo - raqobatbardosh abituriyentlarda IELTS 7+ va Duolingo 130+; xalqaro baholarni qayta hisoblash shart emas.",
+  "value": {
+   "value_text": "Common App; competitive IELTS 7+, Duolingo 130+",
+   "number_min": 7,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.upenn.edu/how-to-apply/international-applicants",
+    "quote": "cants tend to have an overall band score of 7 or above with demonstrated consistency across the four sections",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.upenn.edu/how-to-apply/international-applicants",
+    "quote": "Competitive applicants should have an overall score of 130 or above",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Arizona State University",
+  "name_uz": "Arizona shtat universiteti",
+  "city": "Tempe",
+  "website": "https://www.asu.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://admission.asu.edu/international",
+  "value": {
+   "value_text": "https://admission.asu.edu/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.asu.edu/international",
+    "quote": "ASU looks at each student holistically, reviewing GPA, English proficiency, test scores and overall experience.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Arizona State University",
+  "name_uz": "Arizona shtat universiteti",
+  "city": "Tempe",
+  "website": "https://www.asu.edu/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavr talabalari uchun bazaviy o'qish to'lovi (Tempe, Downtown Phoenix, Polytechnic, West Valley kampuslari): yiliga 39 062 USD (yo'nalishga qarab 41 252 USD gacha); magistratura (24 kredit) ~42 476 USD.",
+  "value": {
+   "value_text": "International undergraduate base tuition USD 39,062/year (up to 41,252 by program); graduate ~42,476",
+   "number_min": 39062,
+   "number_max": 41252,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://students.asu.edu/yourtuition",
+    "quote": "For international students enrolled in an on-campus undergraduate degree program at ASU’s Downtown Phoenix, Polytechnic, Tempe or West Valley campus, base tuition will be $39,062.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kaplanpathways.com/?p=7151",
+    "quote": "Estimated annual international undergraduate expenses (2026–27) Cost item International student costs at Arizona campuses Base tuition $39,062",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Arizona State University",
+  "name_uz": "Arizona shtat universiteti",
+  "city": "Tempe",
+  "website": "https://www.asu.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampusda yashash va ovqatlanish: yiliga 18 819 USD (bakalavr, 2026-27; oyiga ~2 090 USD, 9 oy).",
+  "value": {
+   "value_text": "On-campus housing and food USD 18,819/year (~2,090/month)",
+   "number_min": 2090,
+   "number_max": 2090,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kaplanpathways.com/?p=7151",
+    "quote": "Base tuition $39,062 Housing and food (on campus) $18,819 Standard university fees $1,757",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Arizona State University",
+  "name_uz": "Arizona shtat universiteti",
+  "city": "Tempe",
+  "website": "https://www.asu.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavriat: 2027 bahor semestri uchun 2026-yil 16-noyabr; 2027 kuzi uchun 2027-yil 30-iyun (Barrett Honors College - 15-mart). Magistratura kuzi: 1-iyun.",
+  "value": {
+   "value_text": "UG Spring 2027: Nov 16, 2026; UG Fall 2027: Jun 30, 2027; Barrett Mar 15",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-06-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kaplanpathways.com/?p=7151",
+    "quote": "Undergraduate degree August 19, 2027 June 30, 2027 July 20, 2027 Barrett, The Honors College August 19, 2027 March 15, 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kaplanpathways.com/?p=7151",
+    "quote": "Undergraduate degree January 11, 2027 November 16, 2026 December 11, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Arizona State University",
+  "name_uz": "Arizona shtat universiteti",
+  "city": "Tempe",
+  "website": "https://www.asu.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Yaxlit baholash: o'rtacha ball (GPA), ingliz tili sertifikati, test natijalari va umumiy tajriba ko'rib chiqiladi.",
+  "value": {
+   "value_text": "Holistic review: GPA, English proficiency, test scores, experience",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.asu.edu/international",
+    "quote": "ASU looks at each student holistically, reviewing GPA, English proficiency, test scores and overall experience.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Arizona State University",
+  "name_uz": "Arizona shtat universiteti",
+  "city": "Tempe",
+  "website": "https://www.asu.edu/",
+  "attribute": "university_scholarships",
+  "value_uz": "New American University (NAMU) Scholarship - yuqori akademik natijali xalqaro F-1 birinchi kurs va transfer talabalariga beriladigan merit stipendiya (qisman, o'qish to'lovidan chegirma).",
+  "value": {
+   "value_text": "New American University merit scholarship for international undergraduates",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "New American University (NAMU) Scholarship - merit, partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.asu.edu/aid/international",
+    "quote": "International first-year and transfer F-1 students may be considered for the New American University Scholarship, which helps with college expenses.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Purdue University",
+  "name_uz": "Pardyu universiteti",
+  "city": "West Lafayette",
+  "website": "https://www.purdue.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://admissions.purdue.edu/international/",
+  "value": {
+   "value_text": "https://admissions.purdue.edu/international/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.purdue.edu/international/",
+    "quote": "When you apply to Purdue, you apply for admission into a specific major.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Purdue University",
+  "name_uz": "Pardyu universiteti",
+  "city": "West Lafayette",
+  "website": "https://www.purdue.edu/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavr (2026-27, umumiy yo'nalishlar): yiliga 32 104 USD (semestriga 16 052 USD). Muhandislik, informatika va biznes uchun qo'shimcha differensial to'lov olinadi.",
+  "value": {
+   "value_text": "International undergraduate 2026-27: USD 32,104/year (base); engineering/CS higher",
+   "number_min": 32104,
+   "number_max": 32104,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.purdue.edu/treasurer/finance/bursar-office/tuition/fee-rates-2026-2027/undergraduate-tuition-and-fees-2026-2027",
+    "quote": "Nonresident Tuition $ 9,401.00 $ 18,802.00 International Student Tuition $ 1,655.00 $ 3,310.00 Sub-Total Tuition: $ 16,052.00 $ 32,104.00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Purdue University",
+  "name_uz": "Pardyu universiteti",
+  "city": "West Lafayette",
+  "website": "https://www.purdue.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Birinchi kurs (West Lafayette): kuzgi semestr uchun ariza 1-avgustdan 15-yanvargacha (keyingi: 2027-01-15); bahorgi semestr - 1-noyabrgacha. Common App orqali.",
+  "value": {
+   "value_text": "First-year fall: Aug 1 - Jan 15; spring: until Nov 1",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.purdue.edu/become-student/apply/",
+    "quote": "Fall term application is available from Aug. 1 to Jan. 15.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Purdue University",
+  "name_uz": "Pardyu universiteti",
+  "city": "West Lafayette",
+  "website": "https://www.purdue.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ariza aniq mutaxassislikka topshiriladi (Common App). Maktab kurslari talablari, ingliz tili sertifikati; ingliz tilida bo'lmagan hujjatlar uchun tasdiqlangan tarjima kerak.",
+  "value": {
+   "value_text": "Apply to a specific major via Common App; course requirements; English proficiency; certified translations",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.purdue.edu/international/",
+    "quote": "Review our first-year criteria , high school course requirements and English proficiency requirements before applying",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.purdue.edu/international/",
+    "quote": "Transcript documents that are not in English must be accompanied by certified English translations.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Michigan State University",
+  "name_uz": "Michigan shtat universiteti",
+  "city": "East Lansing",
+  "website": "https://msu.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://admissions.msu.edu/apply/international",
+  "value": {
+   "value_text": "https://admissions.msu.edu/apply/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.msu.edu/apply/international",
+    "quote": "Review admission criteria, dates and deadlines, TOEFL and SAT test information",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Michigan State University",
+  "name_uz": "Michigan shtat universiteti",
+  "city": "East Lansing",
+  "website": "https://msu.edu/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro birinchi kurs 2026-27: o'qish to'lovi 45 040 USD + to'lovlar va soliqlar 1 966 USD yiliga.",
+  "value": {
+   "value_text": "International first-year 2026-27: tuition USD 45,040 + fees 1,966",
+   "number_min": 45040,
+   "number_max": 45040,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.msu.edu/cost-aid",
+    "quote": "International Estimated 2026-27 undergraduate cost Tuition and fees Tuition: $45,040 Fees and taxes: $1,966",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Michigan State University",
+  "name_uz": "Michigan shtat universiteti",
+  "city": "East Lansing",
+  "website": "https://msu.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Ovqat va yotoqxona (ikki kishilik xona + ovqat rejasi) xalqaro talabalar uchun yiliga 14 146 USD (oyiga ~1 570 USD).",
+  "value": {
+   "value_text": "Food and housing USD 14,146/year (~1,570/month)",
+   "number_min": 1570,
+   "number_max": 1570,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.msu.edu/cost-aid",
+    "quote": "Tuition: $45,040 Fees and taxes: $1,966 Estimated living and other expenses Food and housing: $14,146",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Michigan State University",
+  "name_uz": "Michigan shtat universiteti",
+  "city": "East Lansing",
+  "website": "https://msu.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 kuzi: Early Action - 1-noyabr (stipendiya uchun tavsiya, qaror 15-yanvargacha), ustuvor muddat - 1-fevral, yakuniy muddat - 1-aprel.",
+  "value": {
+   "value_text": "EA Nov 1; priority Feb 1; final Apr 1",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.msu.edu/apply/international",
+    "quote": "Apply by the Feb. 1 priority deadline to receive an admissions decision by March 31. The final application deadline is April 1.",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.msu.edu/cost-aid/scholarships/international",
+    "quote": "Applying by the Nov. 1 early action deadline guarantees a decision by January 15.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Michigan State University",
+  "name_uz": "Michigan shtat universiteti",
+  "city": "East Lansing",
+  "website": "https://msu.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "AQSh fuqarosi bo'lmagan va viza talab qiladiganlar xalqaro abituriyent sifatida topshiradi; baholar, ingliz tili (TOEFL va h.k.); ACT/SAT ixtiyoriy.",
+  "value": {
+   "value_text": "International first-year: transcripts, English proficiency, ACT/SAT optional",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.msu.edu/apply/international",
+    "quote": "How to apply Dates and deadlines Admission criteria Transcript requirements English language proficiency ACT/SAT optional",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Michigan State University",
+  "name_uz": "Michigan shtat universiteti",
+  "city": "East Lansing",
+  "website": "https://msu.edu/",
+  "attribute": "university_scholarships",
+  "value_uz": "MSU Non-resident Scholarship (barcha xalqaro talabalar avtomatik ko'rib chiqiladi): yiliga 3 000-18 000 USD (President's 18 000, Provost's 15 000, Dean's 12 000, 1855 - 9 000, Beaumont Tower - 5 000, Global Community - 3 000). Honors College Excellence - yiliga 13 000 USD.",
+  "value": {
+   "value_text": "MSU Non-resident Scholarship USD 3,000-18,000/yr; Honors College Excellence USD 13,000/yr",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSU Non-resident Scholarship: $3,000-$18,000/year (automatic)",
+    "Honors College Excellence Scholarship: $13,000/year",
+    "Professorial Assistantship: ~$3,500/year stipend"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.msu.edu/cost-aid/scholarships/international",
+    "quote": "All international students admitted to MSU are automatically considered for this award.",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.msu.edu/cost-aid/scholarships/international",
+    "quote": "President's Award: $18,000 Provost's Award: $15,000 Dean's Award: $12,000 1855 Scholarship: $9,000 Beaumont Tower Scholarship: $5,000 Global Community Scholars Scholarship: $3,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Ohio State University",
+  "name_uz": "Ogayo shtat universiteti",
+  "city": "Columbus",
+  "website": "https://www.osu.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro birinchi kurs abituriyentlari: https://undergrad.osu.edu/apply/international-freshmen",
+  "value": {
+   "value_text": "https://undergrad.osu.edu/apply/international-freshmen",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://undergrad.osu.edu/apply/international-freshmen",
+    "quote": "Ohio State is a global community with nearly 6,000 international students from over 100 countries.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Ohio State University",
+  "name_uz": "Ogayo shtat universiteti",
+  "city": "Columbus",
+  "website": "https://www.osu.edu/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun o'qish to'lovi yiliga 47 374 USD (yillik 3 103 USD xalqaro talaba to'lovi bilan birga).",
+  "value": {
+   "value_text": "International tuition USD 47,374/year incl. USD 3,103 international fee",
+   "number_min": 47374,
+   "number_max": 47374,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://undergrad.osu.edu/cost-and-aid/basic-costs",
+    "quote": "International students Single-student expenses Tuition (includes instructional and general fees)* $47,374 Housing and food** $15,630",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Ohio State University",
+  "name_uz": "Ogayo shtat universiteti",
+  "city": "Columbus",
+  "website": "https://www.osu.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona va ovqat xalqaro talabalar uchun yiliga 15 630 USD (oyiga ~1 740 USD); tibbiy sug'urta 4 108 USD.",
+  "value": {
+   "value_text": "Housing and food USD 15,630/year (~1,740/month)",
+   "number_min": 1740,
+   "number_max": 1740,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://undergrad.osu.edu/cost-and-aid/basic-costs",
+    "quote": "Tuition (includes instructional and general fees)* $47,374 Housing and food** $15,630 Books, supplies and equipment $1,020 Health insurance $4,108",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Ohio State University",
+  "name_uz": "Ogayo shtat universiteti",
+  "city": "Columbus",
+  "website": "https://www.osu.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Early action - 1-noyabr (qaror 22-yanvarda; muhandislik, hamshiralik, Honors uchun tavsiya etiladi); Regular decision - 15-yanvar (qaror 5-martda). Keyingi: 2027-01-15.",
+  "value": {
+   "value_text": "EA Nov 1; RD Jan 15",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://undergrad.osu.edu/apply/international-freshmen/apply-step-by-step",
+    "quote": "We must receive your complete application by January 15 by midnight (EST) to consider your application on time.",
+    "language": "en"
+   },
+   {
+    "url": "https://undergrad.osu.edu/apply/international-freshmen/apply-step-by-step",
+    "quote": "By meeting the early action deadline, international applicants will get an admission decision on January 22.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Ohio State University",
+  "name_uz": "Ogayo shtat universiteti",
+  "city": "Columbus",
+  "website": "https://www.osu.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tili: TOEFL 79+ (yangi shkala 4.0+), IELTS 6.5+, Duolingo 120+, SAT EBRW 550+ yoki ACT English 21+. Baholar va to'liq ariza muddatgacha.",
+  "value": {
+   "value_text": "English: TOEFL 79+/4.0+, IELTS 6.5+, Duolingo 120+, SAT EBRW 550+",
+   "number_min": 6.5,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://undergrad.osu.edu/apply/international-freshmen/apply-step-by-step",
+    "quote": "TOEFL (before Jan. 21, 2026) 79+ TOEFL (on or after Jan. 21, 2026) 4.0+ IELTS / IELTS Indicator 6.5+ ACT English 21+ Duolingo 120+ SAT EBRW 550+",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Ohio State University",
+  "name_uz": "Ogayo shtat universiteti",
+  "city": "Columbus",
+  "website": "https://www.osu.edu/",
+  "attribute": "university_scholarships",
+  "value_uz": "Kolumbus kampusidagi universitet merit stipendiyalari xalqaro talabalar uchun mavjud emas.",
+  "value": {
+   "value_text": "University merit scholarships not available to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://undergrad.osu.edu/cost-and-aid/merit-based-scholarships",
+    "quote": "Incoming first-year students to the Columbus campus compete for university-funded merit-based scholarships. International students are not eligible.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Texas at Austin",
+  "name_uz": "Texas universiteti (Ostin)",
+  "city": "Austin",
+  "website": "https://www.utexas.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar: https://admissions.utexas.edu/apply/international-students/",
+  "value": {
+   "value_text": "https://admissions.utexas.edu/apply/international-students/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.utexas.edu/apply/international-students/",
+    "quote": "Pay the non-refundable application fee of $90 when you submit your application.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Texas at Austin",
+  "name_uz": "Texas universiteti (Ostin)",
+  "city": "Austin",
+  "website": "https://www.utexas.edu/",
+  "attribute": "tuition",
+  "value_uz": "Shtatdan tashqari (non-resident, xalqaro talabalar ham shu toifada) bakalavr o'qish to'lovi kuz+bahor uchun 42 554-51 106 USD (mutaxassislikka qarab).",
+  "value": {
+   "value_text": "Non-resident undergraduate tuition USD 42,554-51,106/year",
+   "number_min": 42554,
+   "number_max": 51106,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://onestop.utexas.edu/managing-costs/cost-tuition-rates/cost-of-attendance/",
+    "quote": "Non-Resident Tuition $10,858-$13,576 $10,858-$13,576 $42,554-$51,106",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Texas at Austin",
+  "name_uz": "Texas universiteti (Ostin)",
+  "city": "Austin",
+  "website": "https://www.utexas.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yashash va ovqat: o'quv yili uchun 15 420-15 580 USD (oyiga ~1 720 USD).",
+  "value": {
+   "value_text": "Housing and food USD 15,420-15,580/year (~1,720/month)",
+   "number_min": 1710,
+   "number_max": 1730,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://onestop.utexas.edu/managing-costs/cost-tuition-rates/cost-of-attendance/",
+    "quote": "Housing and Food $15,420-$15,580 $7,910 $15,420-$15,580",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Texas at Austin",
+  "name_uz": "Texas universiteti (Ostin)",
+  "city": "Austin",
+  "website": "https://www.utexas.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuzgi qabul: Early Action - 15-oktabr, Regular Decision - 1-dekabr (keyingi 2026-12-01); qo'shimcha materiallar 10-dekabrgacha. Bahorgi qabul - 1-sentabr.",
+  "value": {
+   "value_text": "EA Oct 15; RD Dec 1; spring Sep 1",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.utexas.edu/apply/international-students/",
+    "quote": "Early Action Deadline October 15 Early Action Deadline for Supplemental Materials October 22 Regular Decision Deadline December 1",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Texas at Austin",
+  "name_uz": "Texas universiteti (Ostin)",
+  "city": "Austin",
+  "website": "https://www.utexas.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Common App yoki ApplyTexas, 90 USD to'lov, insho va qisqa javoblar, kamida bitta rasmiy SAT/ACT natijasi, TOEFL/IELTS/DET (zarur bo'lsa).",
+  "value": {
+   "value_text": "Common App/ApplyTexas, $90 fee, essays, SAT/ACT required, TOEFL/IELTS/DET if applicable",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.utexas.edu/apply/international-students/",
+    "quote": "Send at least one official SAT or ACT score directly from the testing agency*.",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.utexas.edu/apply/international-students/",
+    "quote": "submit either an official Test of English as a Foreign Language (TOEFL), International English Language Testing System (IELTS) or Duolingo English Test (DET).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Washington",
+  "name_uz": "Vashington universiteti",
+  "city": "Seattle",
+  "website": "https://www.washington.edu/",
+  "attribute": "official_website",
+  "value_uz": "Birinchi kurs qabuli: https://admit.washington.edu/apply/first-year/",
+  "value": {
+   "value_text": "https://admit.washington.edu/apply/first-year/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admit.washington.edu/apply/first-year/",
+    "quote": "International students are required to submit an official TOEFL or IELTS score that meets the UW’s minimum English proficiency requirement .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Washington",
+  "name_uz": "Vashington universiteti",
+  "city": "Seattle",
+  "website": "https://www.washington.edu/",
+  "attribute": "tuition",
+  "value_uz": "Non-resident (xalqaro talabalar ham) o'qish to'lovi 2026-27: yiliga 45 789 USD; umumiy xarajat kampusda yashaganda 69 129 USD.",
+  "value": {
+   "value_text": "Non-resident tuition 2026-27 USD 45,789/year",
+   "number_min": 45789,
+   "number_max": 45789,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admit.washington.edu/costs/coa/",
+    "quote": "Non-resident tuition $45,789 $45,789 $45,789 Non-resident total costs $56,427 $69,129 $73,977",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Washington",
+  "name_uz": "Vashington universiteti",
+  "city": "Seattle",
+  "website": "https://www.washington.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yashash va ovqat (kampusda yoki tashqarida): 9 oy uchun 18 858 USD (oyiga ~2 095 USD).",
+  "value": {
+   "value_text": "Housing & food USD 18,858 per 9 months (~2,095/month)",
+   "number_min": 2095,
+   "number_max": 2095,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admit.washington.edu/costs/coa/",
+    "quote": "Housing & food $6,156 $18,858 $23,199",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Washington",
+  "name_uz": "Vashington universiteti",
+  "city": "Seattle",
+  "website": "https://www.washington.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuzgi (Autumn) qabul uchun birinchi kurs muddati 2026-yil 1-dekabrgacha uzaytirildi (odatda 15-noyabr); STARS - 8-dekabr. Erta qabul (EA/ED) yo'q.",
+  "value": {
+   "value_text": "Autumn first-year deadline extended to Dec 1 (normally Nov 15)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admit.washington.edu/apply/first-year/",
+    "quote": "You now have until December 1 to submit your application and until December 8 to submit your STARS record.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Washington",
+  "name_uz": "Vashington universiteti",
+  "city": "Seattle",
+  "website": "https://www.washington.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Yaxlit baholash; CADR fan talablari (ingliz tili 4, matematika 3, ijtimoiy fanlar 3, chet tili 2, tabiiy fanlar 3 ...); xalqaro abituriyentlar rasmiy TOEFL yoki IELTS topshiradi.",
+  "value": {
+   "value_text": "Holistic review; CADRs; TOEFL or IELTS for international applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admit.washington.edu/apply/first-year/",
+    "quote": "International students are required to submit an official TOEFL or IELTS score that meets the UW’s minimum English proficiency requirement .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Georgia Institute of Technology",
+  "name_uz": "Jorjiya texnologiya instituti",
+  "city": "Atlanta",
+  "website": "https://www.gatech.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro birinchi kurs: https://admission.gatech.edu/international/first-year",
+  "value": {
+   "value_text": "https://admission.gatech.edu/international/first-year",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.gatech.edu/international/first-year",
+    "quote": "International first-year applicants go through the same application process as all other students, regardless of residency.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Georgia Institute of Technology",
+  "name_uz": "Jorjiya texnologiya instituti",
+  "city": "Atlanta",
+  "website": "https://www.gatech.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "2026-27: Early Action 1 - 15-oktabr, Early Action 2 - 2-noyabr, Regular Decision - 6-yanvar (keyingi 2027-01-06); hujjatlar 22-yanvargacha.",
+  "value": {
+   "value_text": "EA1 Oct 15; EA2 Nov 2; RD Jan 6",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-06",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.gatech.edu/first-year/deadlines",
+    "quote": "Application Deadline October 15 November 2 January 6 Document Deadline October 30 November 16 January 22",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Georgia Institute of Technology",
+  "name_uz": "Jorjiya texnologiya instituti",
+  "city": "Atlanta",
+  "website": "https://www.gatech.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Xalqaro abituriyentlar boshqalar bilan bir xil jarayondan o'tadi; Jorjiya universitet tizimi (USG) tasdiqlagan usullar bilan ingliz tilini isbotlash shart; Duolingo va InitialView/Vericant suhbati qo'shimcha sifatida qabul qilinadi.",
+  "value": {
+   "value_text": "Same process; USG-approved English proficiency required; DET/interview optional",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.gatech.edu/international/first-year",
+    "quote": "The University System of Georgia requires that all international applicants demonstrate English proficiency using one of the USG approved methods .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Wisconsin–Madison",
+  "name_uz": "Viskonsin universiteti (Medison)",
+  "city": "Madison",
+  "website": "https://www.wisc.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://admissions.wisc.edu/international/",
+  "value": {
+   "value_text": "https://admissions.wisc.edu/international/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.wisc.edu/international/",
+    "quote": "First-year applicants educated in non-English speaking countries must submit an official TOEFL, IELTS, or Duolingo English Test (DET) score",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Wisconsin–Madison",
+  "name_uz": "Viskonsin universiteti (Medison)",
+  "city": "Madison",
+  "website": "https://www.wisc.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuzgi qabul: Early Action - 1-noyabr (materiallar 9-noyabr), Regular Decision - 15-yanvar (keyingi 2027-01-15).",
+  "value": {
+   "value_text": "EA Nov 1; RD Jan 15",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.wisc.edu/deadlines/",
+    "quote": "Fall Early Action Application Deadline: November 1 Materials Deadline: November 9",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.wisc.edu/deadlines/",
+    "quote": "Fall Regular Decision Application Deadline: January 15 Materials Deadline: January 22",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Wisconsin–Madison",
+  "name_uz": "Viskonsin universiteti (Medison)",
+  "city": "Madison",
+  "website": "https://www.wisc.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tilida o'qimaganlar TOEFL, IELTS (minimal 6.5) yoki Duolingo topshiradi; baholar varaqasi va ariza.",
+  "value": {
+   "value_text": "TOEFL/IELTS (min 6.5)/DET for non-English-medium applicants",
+   "number_min": 6.5,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.wisc.edu/international/",
+    "quote": "IELTS Minimum accepted score: 6.5+",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Wisconsin–Madison",
+  "name_uz": "Viskonsin universiteti (Medison)",
+  "city": "Madison",
+  "website": "https://www.wisc.edu/",
+  "attribute": "university_scholarships",
+  "value_uz": "Wisconsin Scholarship Hub (WiSH) orqali fakultet va kollejlarning akademik/merit stipendiyalari; ISS 'Funding & Scholarships' sahifasi.",
+  "value": {
+   "value_text": "WiSH departmental merit scholarships",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Wisconsin Scholarship Hub (WiSH) departmental scholarships"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.wisc.edu/international/",
+    "quote": "The Wisconsin Scholarship Hub (WiSH) features a list of academic and merit opportunities offered by schools and colleges within the university.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Boston University",
+  "name_uz": "Boston universiteti",
+  "city": "Boston",
+  "website": "https://www.bu.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar: https://www.bu.edu/admissions/apply/international/",
+  "value": {
+   "value_text": "https://www.bu.edu/admissions/apply/international/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bu.edu/admissions/apply/international/",
+    "quote": "BU defines an international student to be a non-US citizen or non-US Permanent Resident Green Card Holder.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Boston University",
+  "name_uz": "Boston universiteti",
+  "city": "Boston",
+  "website": "https://www.bu.edu/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavriat o'qish to'lovi 2026/27: yiliga 73 024 USD.",
+  "value": {
+   "value_text": "2026-27 undergraduate tuition USD 73,024/year",
+   "number_min": 73024,
+   "number_max": 73024,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bu.edu/admissions/tuition-aid/tuition/",
+    "quote": "standard 26/27 Tuition – $73,024.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Boston University",
+  "name_uz": "Boston universiteti",
+  "city": "Boston",
+  "website": "https://www.bu.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Early Decision - 2-noyabr; Early Decision 2 va Regular - 5-yanvar (keyingi 2027-01-05); merit stipendiyalar uchun - 1-dekabr.",
+  "value": {
+   "value_text": "ED Nov 2; ED2/RD Jan 5; merit scholarships Dec 1",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-05",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bu.edu/admissions/apply/deadlines/",
+    "quote": "First-Year Regular Admission Deadlines Application* January 5",
+    "language": "en"
+   },
+   {
+    "url": "https://www.bu.edu/admissions/apply/deadlines/",
+    "quote": "Application November 2 CSS Profile; FAFSA** November 2; November 2 Notification Date December 14",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Boston University",
+  "name_uz": "Boston universiteti",
+  "city": "Boston",
+  "website": "https://www.bu.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ona tili ingliz bo'lmaganlar TOEFL iBT, IELTS yoki Duolingo topshiradi: IELTS umumiy 7+ barcha dasturlar uchun talabni qondiradi; yangi TOEFL bo'yicha 5.0+ raqobatbardosh. Maktab baholari rasmiy yuboriladi.",
+  "value": {
+   "value_text": "TOEFL/IELTS/DET required; IELTS 7+ satisfies requirement",
+   "number_min": 7,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bu.edu/admissions/apply/international/",
+    "quote": "A total/overall score of 7 or higher will satisfy BU’s English Language proficiency requirement for all programs.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Boston University",
+  "name_uz": "Boston universiteti",
+  "city": "Boston",
+  "website": "https://www.bu.edu/",
+  "attribute": "university_scholarships",
+  "value_uz": "Birinchi kurs xalqaro talabalari merit stipendiyalariga ariza bera oladi (muddat 1-dekabr). BU Promise (ehtiyojga asoslangan) faqat AQSh fuqarolari/rezidentlari uchun.",
+  "value": {
+   "value_text": "Merit scholarships open to international first-years",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BU merit scholarships (international first-years eligible)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bu.edu/admissions/apply/international/",
+    "quote": "First-Year international students are eligible to apply for merit scholarships .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Northwestern University",
+  "name_uz": "Nortvestern universiteti",
+  "city": "Evanston",
+  "website": "https://www.northwestern.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar: https://admissions.northwestern.edu/apply/identities/international.html",
+  "value": {
+   "value_text": "https://admissions.northwestern.edu/apply/identities/international.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.northwestern.edu/apply/identities/international.html",
+    "quote": "Need-based financial aid is available to international students seeking undergraduate degrees at Northwestern.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Northwestern University",
+  "name_uz": "Nortvestern universiteti",
+  "city": "Evanston",
+  "website": "https://www.northwestern.edu/",
+  "attribute": "tuition",
+  "value_uz": "To'liq kunduzgi o'qish to'lovi yiliga 71 802 USD + to'lovlar 1 260 USD.",
+  "value": {
+   "value_text": "Tuition USD 71,802/year + fees 1,260",
+   "number_min": 71802,
+   "number_max": 71802,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://undergradaid.northwestern.edu/how-aid-works/cost-of-attendance/index.html",
+    "quote": "Full-time Tuition $71,802 Fees $1,260 Estimated On-Campus Housing and Meals $22,941",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Northwestern University",
+  "name_uz": "Nortvestern universiteti",
+  "city": "Evanston",
+  "website": "https://www.northwestern.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampusda yashash va ovqat: yiliga 22 941 USD (oyiga ~2 550 USD).",
+  "value": {
+   "value_text": "On-campus housing and meals USD 22,941/year (~2,550/month)",
+   "number_min": 2550,
+   "number_max": 2550,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://undergradaid.northwestern.edu/how-aid-works/cost-of-attendance/index.html",
+    "quote": "Fees $1,260 Estimated On-Campus Housing and Meals $22,941",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Northwestern University",
+  "name_uz": "Nortvestern universiteti",
+  "city": "Evanston",
+  "website": "https://www.northwestern.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Early Decision - 2026-yil 1-noyabr; Regular Decision - 2027-yil 4-yanvar (moliyaviy yordam: 1-dekabr / 1-fevral).",
+  "value": {
+   "value_text": "ED Nov 1, 2026; RD Jan 4, 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-04",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.northwestern.edu/apply/application-deadlines.html",
+    "quote": "Application Due Date October 1, 2026 November 1, 2026 January 4, 2027 March 1, 2027* April 1, 2027*",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Northwestern University",
+  "name_uz": "Nortvestern universiteti",
+  "city": "Evanston",
+  "website": "https://www.northwestern.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Common App yoki Coalition (SCOIR), 75 USD to'lov, maktab baholari, maslahatchi va o'qituvchi tavsiyanomalari; standart testlar ixtiyoriy.",
+  "value": {
+   "value_text": "Common/Coalition app, $75 fee, transcript, counselor + teacher recommendation, tests optional",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.northwestern.edu/apply/application-deadlines.html",
+    "quote": "Teacher recommendation, Standardized test scores (optional), Early Decision agreement and A nonrefundable application fee of $75 or application fee waiver.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Northwestern University",
+  "name_uz": "Nortvestern universiteti",
+  "city": "Evanston",
+  "website": "https://www.northwestern.edu/",
+  "attribute": "university_scholarships",
+  "value_uz": "Xalqaro talabalarga ehtiyojga asoslangan yordam beriladi - qabul qilinganlarning 100% ehtiyoji 4 yil davomida qoplanadi (xalqaro talabalar uchun need-aware).",
+  "value": {
+   "value_text": "Need-based aid for internationals, 100% of need met (need-aware)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Northwestern need-based grant aid (100% of demonstrated need)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.northwestern.edu/apply/identities/international.html",
+    "quote": "We guarantee to meet 100% of all admitted first-year students’ demonstrated financial need for all four years.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "California Institute of Technology",
+  "name_uz": "Kaliforniya texnologiya instituti (Caltech)",
+  "city": "Pasadena",
+  "website": "https://www.caltech.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar: https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants",
+  "value": {
+   "value_text": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants",
+    "quote": "we offer need-based financial aid that meets 100% of your demonstrated financial need.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "California Institute of Technology",
+  "name_uz": "Kaliforniya texnologiya instituti (Caltech)",
+  "city": "Pasadena",
+  "website": "https://www.caltech.edu/",
+  "attribute": "tuition",
+  "value_uz": "2026-27 bakalavriat o'qish to'lovi yiliga 68 574 USD (+ to'lovlar 2 655 USD).",
+  "value": {
+   "value_text": "2026-27 tuition USD 68,574/year",
+   "number_min": 68574,
+   "number_max": 68574,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.finaid.caltech.edu/costs",
+    "quote": "Category On-Campus Tuition $68,574 Fees 1,2 2,655 Housing 12,711 Food/Meals 9,285",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "California Institute of Technology",
+  "name_uz": "Kaliforniya texnologiya instituti (Caltech)",
+  "city": "Pasadena",
+  "website": "https://www.caltech.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona yiliga 12 711 USD (oyiga ~1 410 USD), ovqat 9 285 USD.",
+  "value": {
+   "value_text": "Housing USD 12,711/year (~1,410/month)",
+   "number_min": 1410,
+   "number_max": 1410,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.finaid.caltech.edu/costs",
+    "quote": "Tuition $68,574 Fees 1,2 2,655 Housing 12,711 Food/Meals 9,285",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "California Institute of Technology",
+  "name_uz": "Kaliforniya texnologiya instituti (Caltech)",
+  "city": "Pasadena",
+  "website": "https://www.caltech.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Restrictive Early Action - 2026-yil 1-noyabr; Regular Decision - 2027-yil 4-yanvar.",
+  "value": {
+   "value_text": "REA Nov 1, 2026; RD Jan 4, 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-04",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants",
+    "quote": "Restrictive Early Action deadline November 1, 2026 Restrictive Early Action decision notifications Mid-December, 2026 Regular Decision deadline January 4, 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.admissions.caltech.edu/apply/first-year-applicants/deadlines",
+    "quote": "January 4, 2027 for Regular Decision with a notification date of mid-March.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "California Institute of Technology",
+  "name_uz": "Kaliforniya texnologiya instituti (Caltech)",
+  "city": "Pasadena",
+  "website": "https://www.caltech.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "2 ta o'qituvchi tavsiyanomasi (biri STEM, biri gumanitar), maktab baholari; ingliz tili sertifikati qat'iy tavsiya etiladi: IELTS 7 (har bo'lim 7), TOEFL 100 (yangi shkala 5), Duolingo 130.",
+  "value": {
+   "value_text": "Two teacher recs (STEM + humanities); English test strongly recommended: IELTS 7, TOEFL 100/5, DET 130",
+   "number_min": 7,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants",
+    "quote": "Test Minimum Total Minimum in each area IELTS 7 7 TOEFL (taken before Jan. 21, 2026) 100 25",
+    "language": "en"
+   },
+   {
+    "url": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants",
+    "quote": "We require letters of recommendation from two secondary school teachers",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "California Institute of Technology",
+  "name_uz": "Kaliforniya texnologiya instituti (Caltech)",
+  "city": "Pasadena",
+  "website": "https://www.caltech.edu/",
+  "attribute": "university_scholarships",
+  "value_uz": "Xalqaro talabalarga ham ehtiyojga asoslangan yordam: demonstratsiya qilingan ehtiyojning 100% qoplanadi.",
+  "value": {
+   "value_text": "Need-based aid meeting 100% of need for internationals",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Caltech need-based financial aid (100% of need)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants",
+    "quote": "we offer need-based financial aid that meets 100% of your demonstrated financial need.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Southern California",
+  "name_uz": "Janubiy Kaliforniya universiteti (USC)",
+  "city": "Los Angeles",
+  "website": "https://www.usc.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar: https://admission.usc.edu/prospective-students/how-to-apply/international-students/",
+  "value": {
+   "value_text": "https://admission.usc.edu/prospective-students/how-to-apply/international-students/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.usc.edu/prospective-students/how-to-apply/international-students/",
+    "quote": "All international applicants who apply by the appropriate deadline are eligible for USC Merit Scholarships .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Southern California",
+  "name_uz": "Janubiy Kaliforniya universiteti (USC)",
+  "city": "Los Angeles",
+  "website": "https://www.usc.edu/",
+  "attribute": "tuition",
+  "value_uz": "2026-2027: o'qish to'lovi (ikki semestr, 12-18 kredit) 75 384 USD + to'lovlar 1 952 USD.",
+  "value": {
+   "value_text": "2026-27 tuition USD 75,384/year + fees 1,952",
+   "number_min": 75384,
+   "number_max": 75384,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.usc.edu/cost-and-financial-aid/financial-aid-and-scholarships/",
+    "quote": "Tuition (12-18 units for two semesters) $75,384 $75,384 $75,384 Fees $1,952 $1,952 $1,952",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Southern California",
+  "name_uz": "Janubiy Kaliforniya universiteti (USC)",
+  "city": "Los Angeles",
+  "website": "https://www.usc.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampusda yashash: yiliga 13 510 USD (oyiga ~1 500 USD), ovqat 8 442 USD.",
+  "value": {
+   "value_text": "On-campus housing USD 13,510/year (~1,500/month); food 8,442",
+   "number_min": 1500,
+   "number_max": 1500,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.usc.edu/cost-and-financial-aid/financial-aid-and-scholarships/",
+    "quote": "Housing * $13,510 $13,140 $8,776 Food * $8,442 $8,442 $3,762",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Southern California",
+  "name_uz": "Janubiy Kaliforniya universiteti (USC)",
+  "city": "Los Angeles",
+  "website": "https://www.usc.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Merit stipendiyalar va san'at yo'nalishlari uchun - 1-dekabr; Regular Decision (ko'pchilik dasturlar) - 2027-yil 10-yanvar.",
+  "value": {
+   "value_text": "Dec 1 (merit scholarships/performing arts); RD Jan 10, 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-10",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.usc.edu/prospective-students/how-to-apply/international-students/",
+    "quote": "Apply Regular Decision by December 1 to be considered for first-year admission to our performing arts majors and USC Merit Scholarships. Apply by January 10, 2027 , for Regular Decision admission to most programs.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Southern California",
+  "name_uz": "Janubiy Kaliforniya universiteti (USC)",
+  "city": "Los Angeles",
+  "website": "https://www.usc.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tili tavsiya etilgan minimal: TOEFL 100 (har bo'lim 20; yangi shkala 5), IELTS 7, Cambridge C1 185+. Moliyaviy kafolat hujjatlari talab qilinadi.",
+  "value": {
+   "value_text": "Recommended English minimums: TOEFL 100/5, IELTS 7, C1 Advanced 185",
+   "number_min": 7,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.usc.edu/prospective-students/how-to-apply/international-students/",
+    "quote": "IELTS (or IELTS Indicator) score of 7.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Southern California",
+  "name_uz": "Janubiy Kaliforniya universiteti (USC)",
+  "city": "Los Angeles",
+  "website": "https://www.usc.edu/",
+  "attribute": "university_scholarships",
+  "value_uz": "USC Merit Scholarships: bir necha ming dollardan to'liq o'qish to'lovigacha; o'tgan yili 1 000 dan ortiq talaba yiliga 10 000 USD+ oldi. Muddatda topshirgan barcha xalqaro abituriyentlar ko'rib chiqiladi (1-dekabr).",
+  "value": {
+   "value_text": "USC Merit Scholarships up to full tuition; internationals eligible",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "USC Merit Scholarships (from a few thousand USD up to full tuition)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.usc.edu/cost-and-financial-aid/scholarships/",
+    "quote": "ranging in value from a few thousand dollars up to full tuition, USC Merit Scholarships are awarded based on academic excellence, leadership, service and talent.",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.usc.edu/prospective-students/how-to-apply/international-students/",
+    "quote": "All international applicants who apply by the appropriate deadline are eligible for USC Merit Scholarships .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Clark University",
+  "name_uz": "Klark universiteti",
+  "city": "Worcester",
+  "website": "https://www.clarku.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar: https://www.clarku.edu/undergraduate-admissions/apply/international-students/",
+  "value": {
+   "value_text": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/",
+    "quote": "International students may choose to apply as a Regular Decision , Early Action or Early Decision candidate, following the same application deadlines as other applicants.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Clark University",
+  "name_uz": "Klark universiteti",
+  "city": "Worcester",
+  "website": "https://www.clarku.edu/",
+  "attribute": "tuition",
+  "value_uz": "2026-2027 bakalavriat: o'qish to'lovi 62 070 USD, jami to'lovlar bilan 63 210 USD yiliga. Umumiy xarajat ~85 000 USD; xalqaro talabalar stipendiyalardan keyin odatda ~40 000 USD to'laydi.",
+  "value": {
+   "value_text": "2026-27 tuition USD 62,070 (total fees 63,210); internationals typically pay ~40,000 after aid",
+   "number_min": 62070,
+   "number_max": 62070,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.clarku.edu/admission/tuition-and-fees/",
+    "quote": "Tuition Year $62,070 Student activity and program fee Year $460 Health and wellness fee Year $680 Total $63,210",
+    "language": "en"
+   },
+   {
+    "url": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/",
+    "quote": "Typically, international students pay around $40,000 per year after considering scholarships and aid.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Clark University",
+  "name_uz": "Klark universiteti",
+  "city": "Worcester",
+  "website": "https://www.clarku.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Early Decision I va Early Action - 1-noyabr; Early Decision II va Regular Decision - 15-yanvar (keyingi 2027-01-15).",
+  "value": {
+   "value_text": "ED I/EA Nov 1; ED II/RD Jan 15",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.clarku.edu/undergraduate-admissions/apply/process/",
+    "quote": "Early Decision I November 1 Early Action November 1 Early Decision II January 15 Regular Decision January 15",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Clark University",
+  "name_uz": "Klark universiteti",
+  "city": "Worcester",
+  "website": "https://www.clarku.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Common App yoki Scoir; test-optional. Ingliz tili tavsiya: TOEFL iBT 85 (yangi 4.5), IELTS 6.5 (har bo'lim 6+), Duolingo 120, PTE 61. Suhbat ixtiyoriy, lekin tavsiya etiladi.",
+  "value": {
+   "value_text": "Common App/Scoir; test-optional; IELTS 6.5, TOEFL 85, DET 120",
+   "number_min": 6.5,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/",
+    "quote": "IELTS: 6.5 overall, with no sub-score below 6",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Clark University",
+  "name_uz": "Klark universiteti",
+  "city": "Worcester",
+  "website": "https://www.clarku.edu/",
+  "attribute": "university_scholarships",
+  "value_uz": "Barcha qabul qilinganlar (fuqaroligidan qat'i nazar) merit stipendiyalarga avtomatik ko'rib chiqiladi; Presidential Scholarship - o'qish, yotoqxona va ovqatni qoplaydi (yiliga 3-5 talaba).",
+  "value": {
+   "value_text": "Automatic merit scholarships; Presidential Scholarship covers tuition, room, board",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Clark merit scholarships (automatic)",
+    "Presidential Scholarship - tuition, room and board (3-5/yr)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/",
+    "quote": "All undergraduate admitted students, regardless of citizenship, are automatically considered for merit scholarships, and no separate application is required.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/",
+    "quote": "Clark offers the highly competitive Presidential Scholarship , covering tuition, room, and board.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Rutgers University–New Brunswick",
+  "name_uz": "Ratgers universiteti (Nyu-Bransvik)",
+  "city": "New Brunswick",
+  "website": "https://www.rutgers.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar: https://admissions.rutgers.edu/apply/international-applicants",
+  "value": {
+   "value_text": "https://admissions.rutgers.edu/apply/international-applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.rutgers.edu/apply/international-applicants",
+    "quote": "Rutgers accepts the following standardized tests to determine the English proficiency of its international applicants.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Rutgers University–New Brunswick",
+  "name_uz": "Ratgers universiteti (Nyu-Bransvik)",
+  "city": "New Brunswick",
+  "website": "https://www.rutgers.edu/",
+  "attribute": "tuition",
+  "value_uz": "F-1/J-1 vizadagi talabalar shtatdan tashqari (out-of-state) to'lovni to'laydi: yiliga 36 831 USD o'qish to'lovi + to'lovlar (~3 300-4 000 USD) + SEVIS to'lovi 500 USD.",
+  "value": {
+   "value_text": "Out-of-state (F-1/J-1) tuition USD 36,831/year + fees",
+   "number_min": 36831,
+   "number_max": 36831,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.rutgers.edu/costs-and-aid/tuition-fees",
+    "quote": "Students on F-1 and J-1 visas pay the Rutgers out-of-state tuition rate",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.rutgers.edu/costs-and-aid/tuition-fees",
+    "quote": "Non-New Jersey Residents Commuter On-Campus Tuition $36,831 $36,831",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Rutgers University–New Brunswick",
+  "name_uz": "Ratgers universiteti (Nyu-Bransvik)",
+  "city": "New Brunswick",
+  "website": "https://www.rutgers.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampusda ovqat va yotoqxona: yiliga 21 943 USD (oyiga ~2 440 USD).",
+  "value": {
+   "value_text": "On-campus food and housing USD 21,943/year (~2,440/month)",
+   "number_min": 2440,
+   "number_max": 2440,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.rutgers.edu/costs-and-aid/tuition-fees",
+    "quote": "Food and Housing $6,060 $21,943",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Rutgers University–New Brunswick",
+  "name_uz": "Ratgers universiteti (Nyu-Bransvik)",
+  "city": "New Brunswick",
+  "website": "https://www.rutgers.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Birinchi kurs: Early Action - 2026-yil 1-noyabr (qaror 31-yanvar), Regular Decision - 2026-yil 1-dekabr (qaror 28-fevral).",
+  "value": {
+   "value_text": "EA Nov 1, 2026; RD Dec 1, 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.rutgers.edu/apply/dates-deadlines/new-brunswick",
+    "quote": "First-Year, Early Action^ November 1, 2026 January 31, 2027 May 1, 2027 First-Year, Regular Decision# December 1, 2026 February 28, 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Rutgers University–New Brunswick",
+  "name_uz": "Ratgers universiteti (Nyu-Bransvik)",
+  "city": "New Brunswick",
+  "website": "https://www.rutgers.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tili minimal (New Brunswick): TOEFL 79 (yangi shkala 4.5), IELTS 6.5, MET 56, SAT EBRW 550, ACT English 21.",
+  "value": {
+   "value_text": "English minimums NB: TOEFL 79/4.5, IELTS 6.5, SAT EBRW 550",
+   "number_min": 6.5,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.rutgers.edu/apply/international-applicants",
+    "quote": "International English Language Testing System (IELTS) 6.5 6.5 ^^ 6.0 Michigan English Test (MET) 56 56 56 SAT Evidence-Based Reading and Writing 550 550 550",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of California, Berkeley",
+  "name_uz": "Kaliforniya universiteti, Berkli",
+  "city": "Berkeley",
+  "website": "https://www.berkeley.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar talablari: https://admissions.berkeley.edu/apply-to-berkeley/international-students/requirements-for-international-students/",
+  "value": {
+   "value_text": "https://admissions.berkeley.edu/apply-to-berkeley/international-students/requirements-for-international-students/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.berkeley.edu/apply-to-berkeley/international-students/requirements-for-international-students/",
+    "quote": "International English Language testing System (IELTS) with a minimum score of 6.5",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of California, Berkeley",
+  "name_uz": "Kaliforniya universiteti, Berkli",
+  "city": "Berkeley",
+  "website": "https://www.berkeley.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "UC arizasi 1-oktabrdan 30-noyabrgacha topshiriladi (keyingi 2026-11-30); erta qabul yo'q.",
+  "value": {
+   "value_text": "UC application Oct 1 - Nov 30",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.berkeley.edu/apply-to-berkeley/dates-deadlines/",
+    "quote": "The application filing period is October 1 – November 30. All applications must be submitted by November 30. UC Berkeley does not offer applications for early admission or early decision.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of California, Berkeley",
+  "name_uz": "Kaliforniya universiteti, Berkli",
+  "city": "Berkeley",
+  "website": "https://www.berkeley.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "UC arizasi; ingliz tili talabini qondirish: TOEFL 90 (yangi 4.5), IELTS 6.5 yoki Duolingo 115 (yoki AP/IB ingliz tili).",
+  "value": {
+   "value_text": "UC application; English: TOEFL 90/4.5, IELTS 6.5, DET 115",
+   "number_min": 6.5,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.berkeley.edu/apply-to-berkeley/international-students/requirements-for-international-students/",
+    "quote": "Test of English as a Foreign Language (TOEFL) with a minimum score of 90/4.5 or better International English Language testing System (IELTS) with a minimum score of 6.5 DuoLingo English Test (DET) with a minimum score of 115",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Duke University",
+  "name_uz": "Dyuk universiteti",
+  "city": "Durham",
+  "website": "https://duke.edu/",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://admissions.duke.edu/apply/",
+  "value": {
+   "value_text": "https://admissions.duke.edu/apply/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.duke.edu/apply/",
+    "quote": "Early Decision applications are due November 2 . Regular Decision applications are due January 4 .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Duke University",
+  "name_uz": "Dyuk universiteti",
+  "city": "Durham",
+  "website": "https://duke.edu/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavriat o'qish to'lovi yiliga 73 740 USD (+ ~3 019 USD to'lovlar, 1-kurs).",
+  "value": {
+   "value_text": "Tuition USD 73,740/year",
+   "number_min": 73740,
+   "number_max": 73740,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://financialaid.duke.edu/how-aid-calculated/cost-attendance/",
+    "quote": "Billed Costs Tuition $73,740 Estimated Fees $3,019 Engineering Dues (Pratt Students Only) $60 Housing (Double Room) $11,560 Food $10,469",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Duke University",
+  "name_uz": "Dyuk universiteti",
+  "city": "Durham",
+  "website": "https://duke.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona (ikki kishilik xona) yiliga 11 560 USD (oyiga ~1 285 USD), ovqat 10 469 USD.",
+  "value": {
+   "value_text": "Double room USD 11,560/year (~1,285/month)",
+   "number_min": 1285,
+   "number_max": 1285,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://financialaid.duke.edu/how-aid-calculated/cost-attendance/",
+    "quote": "Housing (Double Room) $11,560 Food $10,469",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Duke University",
+  "name_uz": "Dyuk universiteti",
+  "city": "Durham",
+  "website": "https://duke.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Early Decision - 2-noyabr; Regular Decision - 4-yanvar (keyingi 2027-01-04); moliyaviy yordam arizasi RD uchun 1-fevral.",
+  "value": {
+   "value_text": "ED Nov 2; RD Jan 4",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-04",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.duke.edu/apply/",
+    "quote": "Early Decision applications are due November 2 . Regular Decision applications are due January 4 .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Duke University",
+  "name_uz": "Dyuk universiteti",
+  "city": "Durham",
+  "website": "https://duke.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Common App, maktab baholari, maslahatchi tavsiyasi, 2 ta o'qituvchi tavsiyanomasi, SAT/ACT ixtiyoriy. Ingliz tili: Duolingo 130, IELTS 7, PTE 70, TOEFL 100 (yangi 5.0).",
+  "value": {
+   "value_text": "Common App, transcript, counselor + 2 teacher recs, tests optional; IELTS 7, TOEFL 100, DET 130",
+   "number_min": 7,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.duke.edu/apply/",
+    "quote": "Duolingo (Minimum score expected is 130) IELTS (Minimum band score expected is 7) PTE Academic (Minimum score expected is 70)",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.duke.edu/apply/",
+    "quote": "Secondary School Report with Counselor Recommendation Two Teacher Recommendations",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Duke University",
+  "name_uz": "Dyuk universiteti",
+  "city": "Durham",
+  "website": "https://duke.edu/",
+  "attribute": "university_scholarships",
+  "value_uz": "Xalqaro abituriyentlarga ehtiyojga asoslangan 4 yillik yordam (moliyaviy yordam so'raganlar alohida qabul hovuzida ko'rib chiqiladi).",
+  "value": {
+   "value_text": "Need-based aid for internationals (need-aware, four-year awards)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Duke need-based financial aid for international students (four-year award)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.duke.edu/financial-support/",
+    "quote": "Duke University issues four-year aid awards for international applicants.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Cornell University",
+  "name_uz": "Kornell universiteti",
+  "city": "Ithaca",
+  "website": "https://www.cornell.edu/",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://admissions.cornell.edu/apply/first-year-applicants",
+  "value": {
+   "value_text": "https://admissions.cornell.edu/apply/first-year-applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.cornell.edu/apply/first-year-applicants",
+    "quote": "If you're interested in applying, see details about the timeline, process, and requirements.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Cornell University",
+  "name_uz": "Kornell universiteti",
+  "city": "Ithaca",
+  "website": "https://www.cornell.edu/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavriat o'qish to'lovi yiliga 73 946 USD (+ majburiy to'lovlar 1 024 USD).",
+  "value": {
+   "value_text": "Tuition USD 73,946/year + fees 1,024",
+   "number_min": 73946,
+   "number_max": 73946,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://finaid.cornell.edu/cost-attend",
+    "quote": "BILLED BY CORNELL* Tuition $73,946 Mandatory Fees** $1,024 Housing $13,744 Food $7,604",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Cornell University",
+  "name_uz": "Kornell universiteti",
+  "city": "Ithaca",
+  "website": "https://www.cornell.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona yiliga 13 744 USD (oyiga ~1 530 USD), ovqat 7 604 USD.",
+  "value": {
+   "value_text": "Housing USD 13,744/year (~1,530/month)",
+   "number_min": 1530,
+   "number_max": 1530,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://finaid.cornell.edu/cost-attend",
+    "quote": "Tuition $73,946 Mandatory Fees** $1,024 Housing $13,744 Food $7,604",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Dartmouth College",
+  "name_uz": "Dartmut kolleji",
+  "city": "Hanover",
+  "website": "https://home.dartmouth.edu/",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://admissions.dartmouth.edu/apply/apply-dartmouth",
+  "value": {
+   "value_text": "https://admissions.dartmouth.edu/apply/apply-dartmouth",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.dartmouth.edu/apply/apply-dartmouth",
+    "quote": "The Binding Early Decision deadline is November 1 and the Regular Decision deadline is January 2.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Dartmouth College",
+  "name_uz": "Dartmut kolleji",
+  "city": "Hanover",
+  "website": "https://home.dartmouth.edu/",
+  "attribute": "tuition",
+  "value_uz": "2026-2027: o'qish to'lovi yiliga 71 697 USD (+ to'lovlar 2 426 USD).",
+  "value": {
+   "value_text": "2026-27 tuition USD 71,697/year",
+   "number_min": 71697,
+   "number_max": 71697,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.dartmouth.edu/estimate-your-cost/cost-attendance",
+    "quote": "Tuition: $71,697 Fees*: $2,426 Housing: $13,032 Food*: $8,746",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Dartmouth College",
+  "name_uz": "Dartmut kolleji",
+  "city": "Hanover",
+  "website": "https://home.dartmouth.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona yiliga 13 032 USD (oyiga ~1 450 USD), ovqat 8 746 USD.",
+  "value": {
+   "value_text": "Housing USD 13,032/year (~1,450/month)",
+   "number_min": 1450,
+   "number_max": 1450,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.dartmouth.edu/estimate-your-cost/cost-attendance",
+    "quote": "Housing: $13,032 Food*: $8,746",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Dartmouth College",
+  "name_uz": "Dartmut kolleji",
+  "city": "Hanover",
+  "website": "https://home.dartmouth.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Majburiy Early Decision - 1-noyabr; Regular Decision - 2-yanvar (keyingi 2027-01-02).",
+  "value": {
+   "value_text": "ED Nov 1; RD Jan 2",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-02",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.dartmouth.edu/apply/apply-dartmouth",
+    "quote": "The Binding Early Decision deadline is November 1 and the Regular Decision deadline is January 2.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Dartmouth College",
+  "name_uz": "Dartmut kolleji",
+  "city": "Hanover",
+  "website": "https://home.dartmouth.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Common App + Dartmouth Writing Supplement, o'qituvchi tavsiyanomalari; ona tili ingliz bo'lmagan va kamida 2 yil ingliz tilida o'qimaganlar ingliz tili sertifikati topshiradi.",
+  "value": {
+   "value_text": "Common App + supplement; English test if not English-medium for 2+ years",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.dartmouth.edu/apply/apply-dartmouth",
+    "quote": "If your first language is not English and your curriculum has not been delivered in English for at least two years, we require you to submit an English proficiency exam score.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Dartmouth College",
+  "name_uz": "Dartmut kolleji",
+  "city": "Hanover",
+  "website": "https://home.dartmouth.edu/",
+  "attribute": "university_scholarships",
+  "value_uz": "2022-yildan barcha xalqaro abituriyentlar uchun need-blind qabul va ehtiyojga asoslangan to'liq yordam; 2030-yil bitiruvchilari uchun o'rtacha stipendiya 78 590 USD.",
+  "value": {
+   "value_text": "Universal need-blind incl. internationals; need-based scholarships",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Dartmouth need-based scholarship (need-blind for international applicants)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.dartmouth.edu/apply-dartmouth/universal-need-blind-policy",
+    "quote": "has expanded its longstanding need-blind admissions policy to include all international citizens.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Northeastern University",
+  "name_uz": "Nortiston universiteti",
+  "city": "Boston",
+  "website": "https://www.northeastern.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar: https://admissions.northeastern.edu/application-information/international-applicants/",
+  "value": {
+   "value_text": "https://admissions.northeastern.edu/application-information/international-applicants/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.northeastern.edu/application-information/international-applicants/",
+    "quote": "All non-U.S. Citizens must also pay a one-time International Student Fee ($350)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Northeastern University",
+  "name_uz": "Nortiston universiteti",
+  "city": "Boston",
+  "website": "https://www.northeastern.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tili (tavsiya diapazoni): IELTS 7.5-8.0, Duolingo 130-140, TOEFL 102-110 (yangi 5.0-5.5), PTE 79-86, C1/C2 195-202. Moliyaviy kafolat (DCF) talab qilinadi.",
+  "value": {
+   "value_text": "Recommended: IELTS 7.5-8.0, DET 130-140, TOEFL 102-110; DCF required",
+   "number_min": 7.5,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.northeastern.edu/application-information/international-applicants/",
+    "quote": "130 to 140 on the Duolingo English Test (DET) 7.5 to 8.0 on the IELTS Academic 79 to 86 on the PTE Academic",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Northeastern University",
+  "name_uz": "Nortiston universiteti",
+  "city": "Boston",
+  "website": "https://www.northeastern.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "InitialView/Vericant suhbati uchun muddatlar: ED I - 15-noyabr, EA - 1-dekabr, ED II - 15-yanvar, Regular Decision - 1-fevral (2027).",
+  "value": {
+   "value_text": "Interview deadlines: ED I Nov 15; EA Dec 1; ED II Jan 15; RD Feb 1",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.northeastern.edu/application-information/international-applicants/",
+    "quote": "Early Decision I: November 15 Early Action: December 1 Early Decision II: January 15 Regular Decision: February 1",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Brown University",
+  "name_uz": "Braun universiteti",
+  "city": "Providence",
+  "website": "https://www.brown.edu/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar: https://admission.brown.edu/international",
+  "value": {
+   "value_text": "https://admission.brown.edu/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.brown.edu/international",
+    "quote": "There is not a separate application for international applicants.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Brown University",
+  "name_uz": "Braun universiteti",
+  "city": "Providence",
+  "website": "https://www.brown.edu/",
+  "attribute": "tuition",
+  "value_uz": "2026-27: o'qish to'lovi yiliga 74 568 USD (+ to'lovlar 3 084 USD).",
+  "value": {
+   "value_text": "2026-27 tuition USD 74,568/year",
+   "number_min": 74568,
+   "number_max": 74568,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.brown.edu/about/administration/financial-aid/cost-attendance",
+    "quote": "Direct/Billed Charges Tuition $74,568 Fees (includes $100 Academic record fee for first time students) $3,084 Housing $10,710 Food $8,754",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Brown University",
+  "name_uz": "Braun universiteti",
+  "city": "Providence",
+  "website": "https://www.brown.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona yiliga 10 710 USD (oyiga ~1 190 USD), ovqat 8 754 USD.",
+  "value": {
+   "value_text": "Housing USD 10,710/year (~1,190/month)",
+   "number_min": 1190,
+   "number_max": 1190,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.brown.edu/about/administration/financial-aid/cost-attendance",
+    "quote": "Housing $10,710 Food $8,754 Subtotal - Direct Charges $97,116",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Brown University",
+  "name_uz": "Braun universiteti",
+  "city": "Providence",
+  "website": "https://www.brown.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Early Decision - 1-noyabr; Regular Decision - 5-yanvar (keyingi 2027-01-05).",
+  "value": {
+   "value_text": "ED Nov 1; RD Jan 5",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-05",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.brown.edu/apply/how-apply",
+    "quote": "Complete the Common Application by: November 1 for Early Decision January 5 for Regular Decision",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Brown University",
+  "name_uz": "Braun universiteti",
+  "city": "Providence",
+  "website": "https://www.brown.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Common Application + Brown Member bo'limi; maktab hujjatlari va tavsiyanomalar Common App orqali; xalqaro abituriyentlar uchun alohida ariza yo'q.",
+  "value": {
+   "value_text": "Common App + Brown section; transcripts and recommendations via Common App",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.brown.edu/international",
+    "quote": "To apply to Brown, complete the Common Application and Brown Member section online.",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.brown.edu/apply/how-apply",
+    "quote": "We recommend having all official documents, including transcripts and recommendations, sent through the Common Application.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of California, Los Angeles",
+  "name_uz": "Kaliforniya universiteti, Los-Anjeles (UCLA)",
+  "city": "Los Angeles",
+  "website": "https://www.ucla.edu/",
+  "attribute": "official_website",
+  "value_uz": "Birinchi kurs qabuli: https://admission.ucla.edu/apply/first-year",
+  "value": {
+   "value_text": "https://admission.ucla.edu/apply/first-year",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.ucla.edu/apply/first-year",
+    "quote": "Grades and GPA (4.0 average unweighted GPA for Fall 2025 admits) Rigor of your high school curriculum",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of California, Los Angeles",
+  "name_uz": "Kaliforniya universiteti, Los-Anjeles (UCLA)",
+  "city": "Los Angeles",
+  "website": "https://www.ucla.edu/",
+  "attribute": "tuition",
+  "value_uz": "Universitet to'lovlari 16 430 USD + nonresident (xalqaro) qo'shimcha to'lovi 39 270 USD = yiliga ~55 700 USD; yotoqxonada yashaganda umumiy xarajat 84 770 USD.",
+  "value": {
+   "value_text": "University fees USD 16,430 + nonresident supplemental tuition USD 39,270 (~55,700/year)",
+   "number_min": 55700,
+   "number_max": 55700,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.ucla.edu/tuition-aid/tuition-fees",
+    "quote": "Nonresident Supplemental Tuition $39,270 $39,270 $39,270 Total – Nonresidents $84,770 $87,056 $75,977",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.ucla.edu/tuition-aid/tuition-fees",
+    "quote": "University Fees $16,430 $16,430 $16,430 Housing $12,299 $14,541 $3,955",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of California, Los Angeles",
+  "name_uz": "Kaliforniya universiteti, Los-Anjeles (UCLA)",
+  "city": "Los Angeles",
+  "website": "https://www.ucla.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona (residence halls) 9 oy uchun 12 299 USD (oyiga ~1 365 USD), ovqat 7 568 USD.",
+  "value": {
+   "value_text": "Residence hall housing USD 12,299 per 9 months (~1,365/month)",
+   "number_min": 1365,
+   "number_max": 1365,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.ucla.edu/tuition-aid/tuition-fees",
+    "quote": "Housing $12,299 $14,541 $3,955 Food $7,568 $6,610 $4,834",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of California, Los Angeles",
+  "name_uz": "Kaliforniya universiteti, Los-Anjeles (UCLA)",
+  "city": "Los Angeles",
+  "website": "https://www.ucla.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "UC arizasi 1-oktabrdan topshiriladi; 2026 yilgi muddat 1-dekabrgacha (odatda 30-noyabr).",
+  "value": {
+   "value_text": "UC application Oct 1 - Dec 1, 2026 (normally Nov 30)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.ucla.edu/apply/first-year",
+    "quote": "Applications can be submitted October 1-December 1.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of California, Los Angeles",
+  "name_uz": "Kaliforniya universiteti, Los-Anjeles (UCLA)",
+  "city": "Los Angeles",
+  "website": "https://www.ucla.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "UC arizasi va shaxsiy insholar (PIQ); kompleks baholash: baholar va GPA (2025 kuzida qabul qilinganlarning o'rtachasi 4.0), o'quv dasturi murakkabligi, yetakchilik.",
+  "value": {
+   "value_text": "UC application + PIQs; comprehensive review; avg unweighted GPA 4.0",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.ucla.edu/apply/first-year",
+    "quote": "Grades and GPA (4.0 average unweighted GPA for Fall 2025 admits) Rigor of your high school curriculum Leadership and involvement outside of the classroom",
+    "language": "en"
+   }
+  ]
+ }
+]

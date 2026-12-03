@@ -1,0 +1,1066 @@
+[
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Graz",
+  "name_uz": "Graz universiteti",
+  "city": "Graz",
+  "website": "https://www.uni-graz.at/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar sahifasi: https://www.uni-graz.at/en/studies/admission-and-deadlines/internationals",
+  "value": {
+   "value_text": "https://www.uni-graz.at/en/studies/admission-and-deadlines/internationals",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-graz.at/en/studies/admission-and-deadlines/internationals",
+    "quote": "Non-EU/EEA nationals (third-country nationals) Bachelor's/Diploma programmes 16 November - 14 December 2026 Master's programmes 16 November - 14 December 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Graz",
+  "name_uz": "Graz universiteti",
+  "city": "Graz",
+  "website": "https://www.uni-graz.at/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida =696-o'rin; THE 2027 — 501–550.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 696,
+   "number_max": 696,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Graz",
+    "quote": "QS World [ 31 ] =696 (2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Graz",
+  "name_uz": "Graz universiteti",
+  "city": "Graz",
+  "website": "https://www.uni-graz.at/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: tabiiy fanlar, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, ta'lim.",
+  "value": {
+   "value_text": "natural_sciences, business, social_sciences, humanities, law, education",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/university-of-graz",
+    "quote": "Faculties and programmes Humanities | Business, Economics and Social Sciences | Catholic Theology | Environmental, Regional and Educational Sciences | Law | Natural Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Graz",
+  "name_uz": "Graz universiteti",
+  "city": "Graz",
+  "website": "https://www.uni-graz.at/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida, NAWI Graz — TU Graz bilan qo'shma): Advanced Materials Science, Biotechnology, Chemical and Pharmaceutical Engineering, Chemistry, Technical Chemistry, Data Science, Computational Social Systems; qo'shma xalqaro magistraturalar: Sustainable Development, Southeast European Studies, European Studies (Arqus), English and American Studies. Bakalavr: asosan nemis tilida.",
+  "value": {
+   "value_text": "English-taught master's (NAWI Graz + joint programmes)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Advanced Materials Science (EN)",
+    "MSc Biotechnology (EN)",
+    "MSc Chemical and Pharmaceutical Engineering (EN)",
+    "MSc Chemistry (EN)",
+    "MSc Technical Chemistry (EN)",
+    "MSc Data Science (EN)",
+    "MSc Computational Social Systems (EN)",
+    "MA Joint International Master's in Sustainable Development (EN)",
+    "MA Southeast European Studies (EN)",
+    "MA European Studies – Arqus Joint Master (EN)",
+    "MA English and American Studies (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-graz.at/en/studies/admission-and-deadlines/internationals",
+    "quote": "Are you interested in one of these scientific Master's programmes? Advanced Materials Science Biotechnology Chemical and Pharmaceutical Engineering Chemistry Technical Chemistry Data Science",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-graz.at/en/studies/admission-and-deadlines/internationals",
+    "quote": "Arqus Joint Master's Programme European Studies European Joint Master's Programme in English and American Studies International Graduate Study Programme in Cultural Sociology Joint International Master's Programme in Sustainable Development",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Graz",
+  "name_uz": "Graz universiteti",
+  "city": "Graz",
+  "website": "https://www.uni-graz.at/en/",
+  "attribute": "tuition",
+  "value_uz": "Uchinchi davlat (EI dan tashqari) talabalari uchun barcha darajalarda semestriga 726,72 EUR (yiliga 1 453,44 EUR) + talabalar ittifoqi (ÖH) badali semestriga ~26 EUR. Stipendiya yoki hamkorlik dasturlari ishtirokchilari ozod qilinishi mumkin.",
+  "value": {
+   "value_text": "EUR 726.72 per semester for non-EU students (all levels) + ÖH fee ≈ EUR 26/semester",
+   "number_min": 1453.44,
+   "number_max": 1453.44,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/tuition-fees",
+    "quote": "For all other students from third countries (who hold a Residence Permit–Student ), a fee of €726.72 per semester is generally required.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.oesterreich.gv.at/en/themen/bildung_und_ausbildung/hochschulen/universitaet/Seite.160104",
+    "quote": "officially enrolled students from third countries with leave to remain in Austria as students in accordance with Section 64 NAG must pay fees of 726.72",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Graz",
+  "name_uz": "Graz universiteti",
+  "city": "Graz",
+  "website": "https://www.uni-graz.at/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: tan olinadigan attestat + nemis tili; magistratura: tegishli bakalavr diplomi; ingliz tilidagi dasturlar uchun faqat ingliz tili sertifikati (nemis tili shart emas). Nemis/ingliz tilidan boshqa tildagi hujjatlar qasamyod qilgan tarjimon tarjimasi bilan. NAWI Graz ingliz tilidagi dasturlariga tanlov TU Graz orqali (15-oktabr – 15-dekabr).",
+  "value": {
+   "value_text": "Relevant bachelor's; English certificate (no German) for English-taught master's; sworn translations; NAWI Graz selection via TU Graz.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-graz.at/en/studies/admission-and-deadlines/internationals",
+    "quote": "Some Master's programmes are taught in English . If you are interested in one of these courses, you will need a language certificate for your English language skills (no German language skills required).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-graz.at/en/studies/admission-and-deadlines/internationals",
+    "quote": "The translation must be prepared by a sworn translator.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Graz",
+  "name_uz": "Graz universiteti",
+  "city": "Graz",
+  "website": "https://www.uni-graz.at/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "EI dan tashqari fuqarolar (2027 yozgi semestr): bakalavr va magistratura — 2026-yil 16-noyabrdan 14-dekabrgacha; semestr 2027-yil 1-martda boshlanadi. NAWI Graz ingliz tilidagi magistraturasi (2027/28): ro'yxatdan o'tish 2026-yil 15-oktabr – 15-dekabr. Psixologiya magistraturasi tanlovi: 2027-yil 1-mart – 4-may.",
+  "value": {
+   "value_text": "Non-EU SS 2027: 16 Nov – 14 Dec 2026; NAWI Graz English master's: 15 Oct – 15 Dec 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-14",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-graz.at/en/studies/admission-and-deadlines/internationals",
+    "quote": "Non-EU/EEA nationals (third-country nationals) Bachelor's/Diploma programmes 16 November - 14 December 2026 Master's programmes 16 November - 14 December 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-graz.at/en/studies/admission-and-deadlines/internationals",
+    "quote": "Registration for the admission procedure for the academic year 2027/28: October 15 to December 15, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Innsbruck",
+  "name_uz": "Insbruk universiteti",
+  "city": "Innsbruck",
+  "website": "https://www.uibk.ac.at/en/",
+  "attribute": "official_website",
+  "value_uz": "Magistratura qabuli: https://www.uibk.ac.at/studium/anmeldung-zulassung/masterstudium/index.html.en",
+  "value": {
+   "value_text": "https://www.uibk.ac.at/studium/anmeldung-zulassung/masterstudium/index.html.en",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uibk.ac.at/studium/anmeldung-zulassung/masterstudium/index.html.en",
+    "quote": "The online application for the winter semester is possible by 15 May and for the summer semester by 15 October.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Innsbruck",
+  "name_uz": "Insbruk universiteti",
+  "city": "Innsbruck",
+  "website": "https://www.uibk.ac.at/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida =350-o'rin; THE 2025 — 301–350.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 350,
+   "number_max": 350,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Innsbruck",
+    "quote": "QS World [ 11 ] =350 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Innsbruck",
+  "name_uz": "Insbruk universiteti",
+  "city": "Innsbruck",
+  "website": "https://www.uibk.ac.at/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: tabiiy fanlar, muhandislik, IT, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, ta'lim, san'at.",
+  "value": {
+   "value_text": "natural_sciences, engineering, it, business, social_sciences, humanities, law, education, arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "engineering",
+    "it",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/university-of-innsbruck",
+    "quote": "Architecture | Biology | Business | Catholic Theology | Chemistry |Computer Science | Earth and Atmospheric Sciences | Economics and Statistics | Education Sciences | Engineering Sciences | History |Language, Literature and Culture | Law",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Innsbruck",
+  "name_uz": "Insbruk universiteti",
+  "city": "Innsbruck",
+  "website": "https://www.uibk.ac.at/en/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilidagi 37 ta magistratura/PhD dasturi. Magistratura (EN): Computer Science, Software Engineering, Mathematics, Physics, Environmental Meteorology, Biomedical Life Sciences, Functional Materials Science, Pharmaceutical Sciences – Drug Development and Regulatory Affairs, Banking and Finance, Information Systems, International Management, Marketing and Branding, Strategic Management and Innovation, Peace and Conflict Studies.",
+  "value": {
+   "value_text": "37 English-taught master's/PhD programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Computer Science (EN)",
+    "MSc Software Engineering (EN)",
+    "MSc Mathematics (EN)",
+    "MSc Physics (EN)",
+    "MSc Environmental Meteorology (EN)",
+    "MSc Biomedical Life Sciences (EN)",
+    "MSc Functional Materials Science (EN)",
+    "MSc Pharmaceutical Sciences – Drug Development and Regulatory Affairs (EN)",
+    "MSc Banking and Finance (EN)",
+    "MSc Information Systems (EN)",
+    "MSc International Management (EN)",
+    "MSc Marketing and Branding (EN)",
+    "MSc Strategic Management and Innovation (EN)",
+    "MA Peace and Conflict Studies (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uibk.ac.at/media/filer_public/c5/cc/c5cc4d1d-ee9b-4164-b657-d4df24580385/lfu_master_weeks_2026_en.pdf",
+    "quote": "37 Master‘s and PhD/Doctoral Programmes in English",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uibk.ac.at/media/filer_public/c5/cc/c5cc4d1d-ee9b-4164-b657-d4df24580385/lfu_master_weeks_2026_en.pdf",
+    "quote": "Pharmaceutical Sciences - Drug Development and",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Innsbruck",
+  "name_uz": "Insbruk universiteti",
+  "city": "Innsbruck",
+  "website": "https://www.uibk.ac.at/en/",
+  "attribute": "tuition",
+  "value_uz": "Uchinchi davlat (EI dan tashqari) talabalari uchun barcha darajalarda semestriga 726,72 EUR (yiliga 1 453,44 EUR) + talabalar ittifoqi (ÖH) badali semestriga ~26 EUR. Stipendiya yoki hamkorlik dasturlari ishtirokchilari ozod qilinishi mumkin.",
+  "value": {
+   "value_text": "EUR 726.72 per semester for non-EU students (all levels) + ÖH fee ≈ EUR 26/semester",
+   "number_min": 1453.44,
+   "number_max": 1453.44,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/tuition-fees",
+    "quote": "For all other students from third countries (who hold a Residence Permit–Student ), a fee of €726.72 per semester is generally required.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.oesterreich.gv.at/en/themen/bildung_und_ausbildung/hochschulen/universitaet/Seite.160104",
+    "quote": "officially enrolled students from third countries with leave to remain in Austria as students in accordance with Section 64 NAG must pay fees of 726.72",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Innsbruck",
+  "name_uz": "Insbruk universiteti",
+  "city": "Innsbruck",
+  "website": "https://www.uibk.ac.at/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: tegishli bakalavr (180 ECTS) diplomi va batafsil transkript (nemis yoki ingliz tiliga qasamyodli tarjima, apostil yoki ikki tomonlama legalizatsiya), CV, pasport, til sertifikati: nemis tilidagi dasturlar uchun arizada kamida A2, ingliz tilidagi dasturlar uchun ingliz tili B2.",
+  "value": {
+   "value_text": "Bachelor's degree + transcript (legalised, translated), CV, passport; German A2 at application for German-taught, English B2 for English-taught.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uibk.ac.at/studium/anmeldung-zulassung/masterstudium/index.html.en",
+    "quote": "For an application for a Master's Programme taught in German , proof of skills of German at a level of at least A2 (according to CEFR) must be submitted already at the time of application",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uibk.ac.at/media/filer_public/c5/cc/c5cc4d1d-ee9b-4164-b657-d4df24580385/lfu_master_weeks_2026_en.pdf",
+    "quote": "with translation into German or English by a sworn translator",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Innsbruck",
+  "name_uz": "Insbruk universiteti",
+  "city": "Innsbruck",
+  "website": "https://www.uibk.ac.at/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "EI dan tashqari fuqarolar uchun magistratura: qishki semestr — 15-maygacha, yozgi semestr — 15-oktabrgacha (har yili). Keyingi muddat: 2027-yil 15-may (2027/28 qishki semestr).",
+  "value": {
+   "value_text": "Non-EEA master's: WS by 15 May, SS by 15 Oct",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-05-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uibk.ac.at/studium/anmeldung-zulassung/masterstudium/index.html.en",
+    "quote": "Non-EEA Citizens and Stateless Persons: If you want to start a Master's Programme you must apply online. Besides of personal data, also required documents are uploaded. The online application for the winter semester is possible by 15 May and for the summer semester by 15 October.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Johannes Kepler University Linz",
+  "name_uz": "Linz Iogann Kepler universiteti (JKU)",
+  "city": "Linz",
+  "website": "https://www.jku.at/en/",
+  "attribute": "official_website",
+  "value_uz": "Dasturlar va qabul: https://www.jku.at/en/degree-programs/",
+  "value": {
+   "value_text": "https://www.jku.at/en/degree-programs/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.jku.at/en/degree-programs/types-of-degree-programs/masters-degree-programs/",
+    "quote": "Or take a look at the table below for an overview of all degree programs at JKU",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Johannes Kepler University Linz",
+  "name_uz": "Linz Iogann Kepler universiteti (JKU)",
+  "city": "Linz",
+  "website": "https://www.jku.at/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 473-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 473,
+   "number_max": 473,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Johannes_Kepler_University_Linz",
+    "quote": "QS World [ 7 ] 473 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Johannes Kepler University Linz",
+  "name_uz": "Linz Iogann Kepler universiteti (JKU)",
+  "city": "Linz",
+  "website": "https://www.jku.at/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: huquq, biznes, ijtimoiy fanlar, muhandislik, tabiiy fanlar, IT, tibbiyot.",
+  "value": {
+   "value_text": "law, business, social_sciences, engineering, natural_sciences, it, medicine",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "law",
+    "business",
+    "social_sciences",
+    "engineering",
+    "natural_sciences",
+    "it",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/johannes-kepler-university-linz-jku",
+    "quote": "Faculty of Law | Faculty of Social Sciences, Economics and Business | Faculty of Engineering and Natural Sciences | Faculty of Human Medicine | approximately 100 academic degree programmes",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Johannes Kepler University Linz",
+  "name_uz": "Linz Iogann Kepler universiteti (JKU)",
+  "city": "Linz",
+  "website": "https://www.jku.at/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura: Artificial Intelligence (EN, B2), Computer Science (EN, B2), Economic and Business Analytics, Business Informatics, Biophysics, Chemistry and Chemical Technology, Computational Mathematics, Digital Business Management, Electronics and Information Technologies, Finance and Accounting, Comparative Social Policy and Welfare. Bakalavr: Artificial Intelligence (EN), Business & Economics va b.",
+  "value": {
+   "value_text": "Master's incl. English-taught AI and Computer Science",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Artificial Intelligence (EN)",
+    "DI/MSc Computer Science (EN)",
+    "BSc Artificial Intelligence (EN)",
+    "MSc Economic and Business Analytics",
+    "MSc Business Informatics",
+    "MSc Biophysics",
+    "MSc Chemistry and Chemical Technology",
+    "MSc Computational Mathematics",
+    "MSc Digital Business Management",
+    "MSc Electronics and Information Technologies",
+    "MSc Finance and Accounting",
+    "MA Comparative Social Policy and Welfare"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.jku.at/en/degree-programs/types-of-degree-programs/masters-degree-programs/ma-artificial-intelligence/",
+    "quote": "Degree Master of Science (MSc) Duration 4 semesters ECTS 120 credits Language English (Level B2)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.jku.at/en/degree-programs/types-of-degree-programs/masters-degree-programs/ma-computer-science/",
+    "quote": "Duration 4 Semesters ECTS 120 Credits Language English (Level B2)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.jku.at/en/degree-programs/types-of-degree-programs/masters-degree-programs/",
+    "quote": "Biophysics Master's Degree Business & Economics Bachelor's Degree Business Education Diploma Degree Business Informatics Bachelor's Degree Master's Degree",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Johannes Kepler University Linz",
+  "name_uz": "Linz Iogann Kepler universiteti (JKU)",
+  "city": "Linz",
+  "website": "https://www.jku.at/en/",
+  "attribute": "tuition",
+  "value_uz": "Uchinchi davlat (EI dan tashqari) talabalari uchun barcha darajalarda semestriga 726,72 EUR (yiliga 1 453,44 EUR) + talabalar ittifoqi (ÖH) badali semestriga ~26 EUR. Stipendiya yoki hamkorlik dasturlari ishtirokchilari ozod qilinishi mumkin.",
+  "value": {
+   "value_text": "EUR 726.72 per semester for non-EU students (all levels) + ÖH fee ≈ EUR 26/semester",
+   "number_min": 1453.44,
+   "number_max": 1453.44,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/tuition-fees",
+    "quote": "For all other students from third countries (who hold a Residence Permit–Student ), a fee of €726.72 per semester is generally required.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.oesterreich.gv.at/en/themen/bildung_und_ausbildung/hochschulen/universitaet/Seite.160104",
+    "quote": "officially enrolled students from third countries with leave to remain in Austria as students in accordance with Section 64 NAG must pay fees of 726.72",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Johannes Kepler University Linz",
+  "name_uz": "Linz Iogann Kepler universiteti (JKU)",
+  "city": "Linz",
+  "website": "https://www.jku.at/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: tegishli bakalavr diplomi; ingliz tilidagi dasturlar uchun ingliz tili B2 darajasi; nemis tilidagilar uchun nemis tili. Xorijiy hujjatlar legallashtirilgan va tarjima qilingan bo'lishi kerak.",
+  "value": {
+   "value_text": "Relevant bachelor's; English B2 for English-taught master's.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.jku.at/en/degree-programs/types-of-degree-programs/masters-degree-programs/ma-artificial-intelligence/",
+    "quote": "Proof of language proficiency in English (level B2)",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/application-and-admission",
+    "quote": "At universities the closing dates for application for the winter semester are September 5 , and for the summer semester February 5 .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Johannes Kepler University Linz",
+  "name_uz": "Linz Iogann Kepler universiteti (JKU)",
+  "city": "Linz",
+  "website": "https://www.jku.at/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Umumiy muddat (Avstriya davlat universitetlari): qishki semestr uchun 5-sentyabr, yozgi semestr uchun 5-fevral. EI dan tashqari abituriyentlarga hujjatlarni tekshirish va viza uchun ancha oldin (bir necha oy) topshirish tavsiya etiladi.",
+  "value": {
+   "value_text": "General: 5 Sep (WS), 5 Feb (SS); apply early",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-05",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/application-and-admission",
+    "quote": "At universities the closing dates for application for the winter semester are September 5 , and for the summer semester February 5 .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "WU Vienna University of Economics and Business",
+  "name_uz": "Vena iqtisodiyot va biznes universiteti (WU)",
+  "city": "Vienna",
+  "website": "https://www.wu.ac.at/en/",
+  "attribute": "official_website",
+  "value_uz": "Ingliz tilidagi magistratura: https://www.wu.ac.at/en/programs/masters-programs",
+  "value": {
+   "value_text": "https://www.wu.ac.at/en/programs/masters-programs",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.wu.ac.at/en/programs/masters-programs",
+    "quote": "The application period for the winter semester 2027/28 opens on September 1st, 2.00 pm!",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "WU Vienna University of Economics and Business",
+  "name_uz": "Vena iqtisodiyot va biznes universiteti (WU)",
+  "city": "Vienna",
+  "website": "https://www.wu.ac.at/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: biznes, ijtimoiy fanlar, huquq, IT.",
+  "value": {
+   "value_text": "business, social_sciences, law, it",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "social_sciences",
+    "law",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/wu-vienna-university-of-economics-and-business",
+    "quote": "Business Communication | Economics | Finance, Accounting and Statistics | Global Business and Trade | Information Systems and Operations | Management | Marketing | Private Law | Public Law and Tax Law",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "WU Vienna University of Economics and Business",
+  "name_uz": "Vena iqtisodiyot va biznes universiteti (WU)",
+  "city": "Vienna",
+  "website": "https://www.wu.ac.at/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (9 ta, ingliz tilida, 2 yil/120 ECTS): Business Communication, Digital Economy, Economics, International Management/CEMS, Marketing, Quantitative Finance, Socio-Ecological Economics and Policy, Strategy, Innovation and Management Control, Supply Chain Management. Bakalavr: Business, Economics and Social Sciences (nemis/ingliz).",
+  "value": {
+   "value_text": "9 English-taught master's",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Business Communication (EN)",
+    "MSc Digital Economy (EN)",
+    "MSc Economics (EN)",
+    "MSc International Management/CEMS (EN)",
+    "MSc Marketing (EN)",
+    "MSc Quantitative Finance (EN)",
+    "MSc Socio-Ecological Economics and Policy (EN)",
+    "MSc Strategy, Innovation and Management Control (EN)",
+    "MSc Supply Chain Management (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.wu.ac.at/en/programs/masters-programs",
+    "quote": "9 English-taught master's programs - 9 Opportunities",
+    "language": "en"
+   },
+   {
+    "url": "https://www.wu.ac.at/en/programs/masters-programs",
+    "quote": "Program duration 4 Semester ECTS credits 120 Language English Program type Full-time degree program Application Period September 1st, 2026 - March 8, 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "WU Vienna University of Economics and Business",
+  "name_uz": "Vena iqtisodiyot va biznes universiteti (WU)",
+  "city": "Vienna",
+  "website": "https://www.wu.ac.at/en/",
+  "attribute": "tuition",
+  "value_uz": "Uchinchi davlat (EI dan tashqari) talabalari uchun barcha darajalarda semestriga 726,72 EUR (yiliga 1 453,44 EUR) + talabalar ittifoqi (ÖH) badali semestriga ~26 EUR. Stipendiya yoki hamkorlik dasturlari ishtirokchilari ozod qilinishi mumkin.",
+  "value": {
+   "value_text": "EUR 726.72 per semester for non-EU students (all levels) + ÖH fee ≈ EUR 26/semester",
+   "number_min": 1453.44,
+   "number_max": 1453.44,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/tuition-fees",
+    "quote": "For all other students from third countries (who hold a Residence Permit–Student ), a fee of €726.72 per semester is generally required.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.oesterreich.gv.at/en/themen/bildung_und_ausbildung/hochschulen/universitaet/Seite.160104",
+    "quote": "officially enrolled students from third countries with leave to remain in Austria as students in accordance with Section 64 NAG must pay fees of 726.72",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "WU Vienna University of Economics and Business",
+  "name_uz": "Vena iqtisodiyot va biznes universiteti (WU)",
+  "city": "Vienna",
+  "website": "https://www.wu.ac.at/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: tegishli bakalavr diplomi (biznes/iqtisod sohasida ma'lum ECTS), ingliz tili sertifikati, motivatsion xat va CV; ba'zi dasturlarda GMAT/GRE va tanlov. Dasturlar 2 yil, to'liq kunduzgi.",
+  "value": {
+   "value_text": "Relevant bachelor's, English proof, motivation letter/CV, selection for some programmes.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.wu.ac.at/en/programs/masters-programs",
+    "quote": "Program duration 4 Semester ECTS credits 120 Language English Program type Full-time degree program",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "WU Vienna University of Economics and Business",
+  "name_uz": "Vena iqtisodiyot va biznes universiteti (WU)",
+  "city": "Vienna",
+  "website": "https://www.wu.ac.at/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Ingliz tilidagi magistraturalar (2027/28 qishki semestr): ariza 2026-yil 1-sentyabrdan 2027-yil 8-martgacha; International Management/CEMS — 2027-yil 8-yanvargacha. Har yili sentyabrda ochiladi.",
+  "value": {
+   "value_text": "WS 2027/28 master's: 1 Sep 2026 – 8 Mar 2027 (CEMS until 8 Jan 2027)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-08",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.wu.ac.at/en/programs/masters-programs",
+    "quote": "Application Period September 1st, 2026 - March 8, 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.wu.ac.at/en/programs/masters-programs",
+    "quote": "Application Period September 1st, 2026 - January 8, 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "BOKU University",
+  "name_uz": "BOKU — Tabiiy resurslar va hayot fanlari universiteti",
+  "city": "Vienna",
+  "website": "https://boku.ac.at/en/",
+  "attribute": "official_website",
+  "value_uz": "Magistratura dasturlari: https://boku.ac.at/en/master-programmes",
+  "value": {
+   "value_text": "https://boku.ac.at/en/master-programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://boku.ac.at/en/master-programmes",
+    "quote": "With 31 master's degree programmes, you have numerous options for specialization.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "BOKU University",
+  "name_uz": "BOKU — Tabiiy resurslar va hayot fanlari universiteti",
+  "city": "Vienna",
+  "website": "https://boku.ac.at/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: qishloq xo'jaligi, tabiiy fanlar, muhandislik, ijtimoiy fanlar, biznes.",
+  "value": {
+   "value_text": "agriculture, natural_sciences, engineering, social_sciences, business",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "agriculture",
+    "natural_sciences",
+    "engineering",
+    "social_sciences",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/boku-university-of-natural-resources-and-life-sciences",
+    "quote": "Water, Atmosphere and Environment | Bionanosciences | Chemistry | Integrative Biology and Biodiversity Research | Food Sciences and Technology | Landscape, Spatial and Infrastructural Sciences | Economics and Social Sciences |Sustainable Agricultural Systems | Civil Engineering and Natural Hazards",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "BOKU University",
+  "name_uz": "BOKU — Tabiiy resurslar va hayot fanlari universiteti",
+  "city": "Vienna",
+  "website": "https://boku.ac.at/en/",
+  "attribute": "programs",
+  "value_uz": "31 ta magistratura (nemis, ingliz va xalqaro); ingliz tilidagi magistraturalar: Biotechnology, Natural Resources Management and Ecological Engineering, Mountain Forestry, Safety in the Food Chain, Horticultural Sciences, Applied Limnology; bakalavr: 7 ta (nemis tilida).",
+  "value": {
+   "value_text": "7 bachelor's, 31 master's (German, English, international), 12 doctoral",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Biotechnology (EN)",
+    "MSc Natural Resources Management and Ecological Engineering (EN)",
+    "MSc Mountain Forestry (EN)",
+    "MSc Safety in the Food Chain (EN)",
+    "MSc Horticultural Sciences (EN)",
+    "MSc Applied Limnology (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://boku.ac.at/en/master-programmes",
+    "quote": "You can choose from a variety of German-, English- and international-language master's programmes",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/boku-university-of-natural-resources-and-life-sciences",
+    "quote": "BOKU offers seven bachelor's and 35 master's programmes as well as 12 doctoral programmes.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "BOKU University",
+  "name_uz": "BOKU — Tabiiy resurslar va hayot fanlari universiteti",
+  "city": "Vienna",
+  "website": "https://boku.ac.at/en/",
+  "attribute": "tuition",
+  "value_uz": "Uchinchi davlat (EI dan tashqari) talabalari uchun barcha darajalarda semestriga 726,72 EUR (yiliga 1 453,44 EUR) + talabalar ittifoqi (ÖH) badali semestriga ~26 EUR. Stipendiya yoki hamkorlik dasturlari ishtirokchilari ozod qilinishi mumkin.",
+  "value": {
+   "value_text": "EUR 726.72 per semester for non-EU students (all levels) + ÖH fee ≈ EUR 26/semester",
+   "number_min": 1453.44,
+   "number_max": 1453.44,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/tuition-fees",
+    "quote": "For all other students from third countries (who hold a Residence Permit–Student ), a fee of €726.72 per semester is generally required.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.oesterreich.gv.at/en/themen/bildung_und_ausbildung/hochschulen/universitaet/Seite.160104",
+    "quote": "officially enrolled students from third countries with leave to remain in Austria as students in accordance with Section 64 NAG must pay fees of 726.72",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "BOKU University",
+  "name_uz": "BOKU — Tabiiy resurslar va hayot fanlari universiteti",
+  "city": "Vienna",
+  "website": "https://boku.ac.at/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: tegishli bakalavr diplomi, legallashtirilgan va tarjima qilingan hujjatlar; ingliz tilidagi dasturlar uchun ingliz tili sertifikati, nemis tilidagilar uchun nemis tili.",
+  "value": {
+   "value_text": "Relevant bachelor's; legalised documents; English/German proof.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/application-and-admission",
+    "quote": "At universities the closing dates for application for the winter semester are September 5 , and for the summer semester February 5 .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "BOKU University",
+  "name_uz": "BOKU — Tabiiy resurslar va hayot fanlari universiteti",
+  "city": "Vienna",
+  "website": "https://boku.ac.at/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Umumiy muddat: qishki semestr uchun 5-sentyabr, yozgi semestr uchun 5-fevral (EI dan tashqari abituriyentlarga oldinroq topshirish tavsiya etiladi).",
+  "value": {
+   "value_text": "General: 5 Sep (WS), 5 Feb (SS)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-05",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/application-and-admission",
+    "quote": "At universities the closing dates for application for the winter semester are September 5 , and for the summer semester February 5 .",
+    "language": "en"
+   }
+  ]
+ }
+]

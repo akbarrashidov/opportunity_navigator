@@ -1,0 +1,1048 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "Swedish Institute Scholarship for Global Professionals",
+  "name_uz": "Shvetsiya instituti stipendiyasi — Global Professionals",
+  "provider": "Swedish Institute (SI)",
+  "website": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+  "attribute": "provider",
+  "value_uz": "Shvetsiya instituti (Svenska institutet, SI) — davlat agentligi.",
+  "value": {
+   "value_text": "Swedish Institute",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+    "quote": "The Swedish Institute awards academic scholarships for master’s studies in Sweden.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "Swedish Institute Scholarship for Global Professionals",
+  "name_uz": "Shvetsiya instituti stipendiyasi — Global Professionals",
+  "provider": "Swedish Institute (SI)",
+  "website": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+  "attribute": "official_url",
+  "value_uz": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+  "value": {
+   "value_text": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+    "quote": "The Swedish Institute awards academic scholarships for master’s studies in Sweden.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "Swedish Institute Scholarship for Global Professionals",
+  "name_uz": "Shvetsiya instituti stipendiyasi — Global Professionals",
+  "provider": "Swedish Institute (SI)",
+  "website": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovi to'liq + oylik 12 000 SEK + bir martalik yo'l granti 15 000 SEK. Sug'urta va ariza to'lovi qoplanmaydi.",
+  "value": {
+   "value_text": "Full: tuition + SEK 12,000/month + SEK 15,000 travel grant",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+    "quote": "Full tuition fee coverage. The fee is paid directly by SI to your Swedish university each semester. A monthly allowance of SEK 12,000 to cover your living expenses throughout the study period.",
+    "language": "en"
+   },
+   {
+    "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+    "quote": "A travel grant of SEK 15,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "Swedish Institute Scholarship for Global Professionals",
+  "name_uz": "Shvetsiya instituti stipendiyasi — Global Professionals",
+  "provider": "Swedish Institute (SI)",
+  "website": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+  "attribute": "amount",
+  "value_uz": "Oyiga 12 000 SEK yashash uchun + 15 000 SEK yo'l granti + o'qish to'lovi to'liq.",
+  "value": {
+   "value_text": "SEK 12,000/month + SEK 15,000 travel grant + full tuition",
+   "number_min": 12000,
+   "number_max": 12000,
+   "unit": "SEK/month",
+   "currency": "SEK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+    "quote": "A monthly allowance of SEK 12,000 to cover your living expenses throughout the study period.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "Swedish Institute Scholarship for Global Professionals",
+  "name_uz": "Shvetsiya instituti stipendiyasi — Global Professionals",
+  "provider": "Swedish Institute (SI)",
+  "website": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat magistratura (1 yoki 2 yillik, to'liq kunlik).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+    "quote": "The scholarship supports full-time, one- or two-year master’s studies at Swedish universities within the following study fields",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "Swedish Institute Scholarship for Global Professionals",
+  "name_uz": "Shvetsiya instituti stipendiyasi — Global Professionals",
+  "provider": "Swedish Institute (SI)",
+  "website": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+  "attribute": "eligible_fields",
+  "value_uz": "Davlat boshqaruvi (Governance), jamoat salomatligi, tadbirkorlik va innovatsiya, STEM (fan, texnologiya, muhandislik, matematika) — faqat SI ro'yxatidagi ingliz tilidagi magistratura dasturlari.",
+  "value": {
+   "value_text": "Governance, Public Health, Entrepreneurship and Innovation, STEM",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+    "quote": "The programmes that are eligible for the SI scholarship for Global Professionals are English-taught master’s programmes within Governance, Public Health, Entrepreneurship and Innovation and STEM.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "Swedish Institute Scholarship for Global Professionals",
+  "name_uz": "Shvetsiya instituti stipendiyasi — Global Professionals",
+  "provider": "Swedish Institute (SI)",
+  "website": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — O'zbekiston 34 ta mos davlat ro'yxatida. O'zbekiston fuqarolari uchun fevral 2027 gacha kamida 3 000 soat ish tajribasi (ko'pi bilan 3 ish beruvchidan) va rahbarlik tajribasi talab qilinadi.",
+  "value": {
+   "value_text": "Yes — Uzbekistan is on the list of 34 eligible countries; 3,000 hours work experience required.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+    "quote": "Uganda, Ukraine, Uzbekistan, Vietnam, Zambia You must be a citizen of one of the 34 eligible countries to be eligible to apply.",
+    "language": "en"
+   },
+   {
+    "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+    "quote": "Uganda, Uzbekistan, Vietnam, Zambia – must have at least 3,000 hours of work experience prior to February 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "Swedish Institute Scholarship for Global Professionals",
+  "name_uz": "Shvetsiya instituti stipendiyasi — Global Professionals",
+  "provider": "Swedish Institute (SI)",
+  "website": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+  "attribute": "min_ielts",
+  "value_uz": "Alohida talab yo'q — magistratura dasturining ingliz tili talabi (English 6 ≈ IELTS 6.5) bajarilib, dasturga qabul qilingan bo'lish kerak.",
+  "value": {
+   "value_text": "Via programme admission: English 6 ≈ IELTS 6.5",
+   "number_min": 6.5,
+   "number_max": 6.5,
+   "unit": "IELTS",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+    "quote": "For most master's level courses and programmes, the requirement is also the equivalent of the Swedish upper secondary course English 6/English Level 2*.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "Swedish Institute Scholarship for Global Professionals",
+  "name_uz": "Shvetsiya instituti stipendiyasi — Global Professionals",
+  "provider": "Swedish Institute (SI)",
+  "website": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+  "attribute": "deadline",
+  "value_uz": "2027/28 uchun: avval universityadmissions.se da magistraturaga 15-yanvar 2027 gacha ariza, so'ng SI stipendiyasiga 8–24-fevral 2027. Natijalar 22-aprelgacha. Har yili takrorlanadi (yanvar/fevral).",
+  "value": {
+   "value_text": "Programme application by 15 Jan 2027; SI scholarship application 8–24 Feb 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-24",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+    "quote": "Go to UniversityAdmissions.se and apply for your master’s programme(s) by 15 January 2027.",
+    "language": "en"
+   },
+   {
+    "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+    "quote": "2 Apply for a Global Professionals scholarship Date: 8 Feb 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "Swedish Institute Scholarship for Global Professionals",
+  "name_uz": "Shvetsiya instituti stipendiyasi — Global Professionals",
+  "provider": "Swedish Institute (SI)",
+  "website": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+  "attribute": "required_documents",
+  "value_uz": "SI shablonidagi CV (≤3 bet), SI shablonidagi ish va rahbarlik tajribasi tasdiqnomasi (imzo va muhr bilan), motivatsiya; universityadmissions.se ariza raqami (8 xonali).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "CV on SI template (max 3 pages)",
+    "Proof of work and leadership experience on SI template (signed, stamped)",
+    "University Admissions application number",
+    "Motivation/application form"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+    "quote": "You must use SI’s provided template for CV 2027/2028. The CV should not exceed three pages.",
+    "language": "en"
+   },
+   {
+    "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+    "quote": "Proof of work and leadership experience You must use SI’s provided template for proof of work and leadership experience 2027/2028.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "Swedish Institute Scholarship for Global Professionals",
+  "name_uz": "Shvetsiya instituti stipendiyasi — Global Professionals",
+  "provider": "Swedish Institute (SI)",
+  "website": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+  "attribute": "selection_process",
+  "value_uz": "1) magistraturaga ariza (16.10.2026–15.01.2027); 2) SI arizasi (8–24.02.2027); 3) SI skriningi va baholash (25.02–31.03); 4) 1-aprel — qabul natijalari (qabul qilingan bo'lish shart); 5) yakuniy baholash va e'lon (1–22-aprel 2027). Juda raqobatli.",
+  "value": {
+   "value_text": "Programme application → SI application → screening → admission results 1 Apr → final selection by 22 Apr 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+    "quote": "3 SI screening and evaluation Date: 25 Feb 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+    "quote": "You have been admitted or conditionally admitted to an eligible master’s programme on 1 April 2027,",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "KTH Scholarship",
+  "name_uz": "KTH stipendiyasi",
+  "provider": "KTH Royal Institute of Technology",
+  "website": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+  "attribute": "provider",
+  "value_uz": "KTH Qirollik texnologiya instituti.",
+  "value": {
+   "value_text": "KTH Royal Institute of Technology",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+    "quote": "The KTH Scholarship covers the full tuition fee of a one or two year master's programme.",
+    "language": "en"
+   }
+  ],
+  "university": "KTH Royal Institute of Technology"
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "KTH Scholarship",
+  "name_uz": "KTH stipendiyasi",
+  "provider": "KTH Royal Institute of Technology",
+  "website": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+  "attribute": "official_url",
+  "value_uz": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+  "value": {
+   "value_text": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+    "quote": "The KTH Scholarship covers the full tuition fee of a one or two year master's programme.",
+    "language": "en"
+   }
+  ],
+  "university": "KTH Royal Institute of Technology"
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "KTH Scholarship",
+  "name_uz": "KTH stipendiyasi",
+  "provider": "KTH Royal Institute of Technology",
+  "website": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+  "attribute": "coverage",
+  "value_uz": "Faqat o'qish to'lovi (1 va 2-yil, 1-yil natijalari qoniqarli bo'lsa); yashash xarajatlari kirmaydi.",
+  "value": {
+   "value_text": "Tuition only",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+    "quote": "The scholarship does not include living costs.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+    "quote": "The KTH Scholarship covers the tuition fee at KTH for the first and the second year, provided that the study results during the first year are satisfactory.",
+    "language": "en"
+   }
+  ],
+  "university": "KTH Royal Institute of Technology"
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "KTH Scholarship",
+  "name_uz": "KTH stipendiyasi",
+  "provider": "KTH Royal Institute of Technology",
+  "website": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+  "attribute": "amount",
+  "value_uz": "KTH o'qish to'lovi to'liq — ko'pchilik 2 yillik dasturlar uchun ~385 000 SEK.",
+  "value": {
+   "value_text": "Full tuition (≈SEK 385,000 for most 2-year programmes)",
+   "number_min": 385000,
+   "number_max": 385000,
+   "unit": "SEK total",
+   "currency": "SEK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kth.se/en/studies/master/admissions/application-and-tuition-fees-for-master-s-studies-1.65817",
+    "quote": "The full tuition fee for most two-year programmes with both years spent at KTH is SEK 385,000",
+    "language": "en"
+   }
+  ],
+  "university": "KTH Royal Institute of Technology"
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "KTH Scholarship",
+  "name_uz": "KTH stipendiyasi",
+  "provider": "KTH Royal Institute of Technology",
+  "website": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+    "quote": "The KTH Scholarship covers the full tuition fee of a one or two year master's programme.",
+    "language": "en"
+   }
+  ],
+  "university": "KTH Royal Institute of Technology"
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "KTH Scholarship",
+  "name_uz": "KTH stipendiyasi",
+  "provider": "KTH Royal Institute of Technology",
+  "website": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha KTH magistratura dasturlari (2 yili KTH da o'tadigan).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+    "quote": "KTH Scholarships are available for applicants to all master's programmes with two years spent at KTH",
+    "language": "en"
+   }
+  ],
+  "university": "KTH Royal Institute of Technology"
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "KTH Scholarship",
+  "name_uz": "KTH stipendiyasi",
+  "provider": "KTH Royal Institute of Technology",
+  "website": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — barcha to'lov to'lovchi (EI dan tashqari) abituriyentlar uchun ochiq.",
+  "value": {
+   "value_text": "Open to all fee-paying applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.kth.se/en/studies/master/admissions/application-and-tuition-fees-for-master-s-studies-1.65817",
+    "quote": "KTH's scholarships are open to all fee-paying applicants and cover the tuition fee for one or two years.",
+    "language": "en"
+   }
+  ],
+  "university": "KTH Royal Institute of Technology"
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "KTH Scholarship",
+  "name_uz": "KTH stipendiyasi",
+  "provider": "KTH Royal Institute of Technology",
+  "website": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+  "attribute": "deadline",
+  "value_uz": "Avval KTH dasturiga 1-ustuvorlik bilan 15-yanvar 2027 gacha ariza; stipendiya formasi ochilganda topshiriladi; hujjatlar 1-fevralgacha. Har yili takrorlanadi.",
+  "value": {
+   "value_text": "Programme application by 15 Jan 2027; documents by 1 Feb",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+    "quote": "These documents must be submitted by the document submission deadline, 1 February.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+    "quote": "16 October 2026 Application round opens 15 January 2027 Application deadline",
+    "language": "en"
+   }
+  ],
+  "university": "KTH Royal Institute of Technology"
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "KTH Scholarship",
+  "name_uz": "KTH stipendiyasi",
+  "provider": "KTH Royal Institute of Technology",
+  "website": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+  "attribute": "selection_process",
+  "value_uz": "Akademik a'lochilik asosida: GPA, bakalavr universiteti reytingi, tadqiqot/ish tajribasi, mukofotlar, barqaror rivojlanishga hissa motivatsiyasi. 2026-yilda 718 abituriyentdan 65 nafari (9%) tanlangan.",
+  "value": {
+   "value_text": "Merit-based: GPA, university ranking, experience, motivation; 9% success rate in 2026.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+    "quote": "In 2026, 9 % of the scholarship applicants admitted to a programme were nominated for the KTH Scholarship (65 out of 718).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+    "quote": "The applicant's grades (GPA or equivalent) The ranking of the university that awarded the applicant's bachelor's degree",
+    "language": "en"
+   }
+  ],
+  "university": "KTH Royal Institute of Technology"
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "Lund University Global Scholarship",
+  "name_uz": "Lund universiteti Global stipendiyasi",
+  "provider": "Lund University",
+  "website": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+  "attribute": "provider",
+  "value_uz": "Lund universiteti.",
+  "value": {
+   "value_text": "Lund University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+    "quote": "Each year, Lund University awards approximately SEK 26 million (€2.3 million/$2.7 million) in scholarship grants.",
+    "language": "en"
+   }
+  ],
+  "university": "Lund University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "Lund University Global Scholarship",
+  "name_uz": "Lund universiteti Global stipendiyasi",
+  "provider": "Lund University",
+  "website": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+  "attribute": "official_url",
+  "value_uz": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+  "value": {
+   "value_text": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+    "quote": "Each year, Lund University awards approximately SEK 26 million",
+    "language": "en"
+   }
+  ],
+  "university": "Lund University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "Lund University Global Scholarship",
+  "name_uz": "Lund universiteti Global stipendiyasi",
+  "provider": "Lund University",
+  "website": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+  "attribute": "coverage",
+  "value_uz": "Faqat o'qish to'lovi (qisman yoki to'liq; foiz fakultet byudjetiga bog'liq). Yashash xarajatlari kirmaydi.",
+  "value": {
+   "value_text": "Tuition only (partial or full)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+    "quote": "Grants may cover part or all of the tuition fees.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+    "quote": "Scholarships cover tuition fees only",
+    "language": "en"
+   }
+  ],
+  "university": "Lund University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "Lund University Global Scholarship",
+  "name_uz": "Lund universiteti Global stipendiyasi",
+  "provider": "Lund University",
+  "website": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura (istisno tariqasida Development Studies, Mathematics, Physics, Physical Geography bakalavr dasturlari).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+    "quote": "You are applying in a regular application round to Master's level studies leading to a degree at Lund University, or, exceptionally, for one of the Bachelor's prog",
+    "language": "en"
+   }
+  ],
+  "university": "Lund University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "Lund University Global Scholarship",
+  "name_uz": "Lund universiteti Global stipendiyasi",
+  "provider": "Lund University",
+  "website": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+    "quote": "who are applying for degree programmes at Lund University",
+    "language": "en"
+   }
+  ],
+  "university": "Lund University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "Lund University Global Scholarship",
+  "name_uz": "Lund universiteti Global stipendiyasi",
+  "provider": "Lund University",
+  "website": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — EI/EEA/Shveytsariyadan tashqari va to'lov to'lashi shart bo'lgan barcha fuqarolar uchun.",
+  "value": {
+   "value_text": "Open to non-EU/EEA fee-paying citizens",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+    "quote": "You must be a citizen of a country from outside the EU/EEA (and Switzerland",
+    "language": "en"
+   }
+  ],
+  "university": "Lund University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "Lund University Global Scholarship",
+  "name_uz": "Lund universiteti Global stipendiyasi",
+  "provider": "Lund University",
+  "website": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+  "attribute": "deadline",
+  "value_uz": "Ariza har yili fevral boshida ochiladi; oxirgi muddat 16-fevral 2026 edi (2027 uchun ham fevral o'rtasi kutiladi). Dastur universityadmissions.se da 1-tanlov bo'lishi kerak.",
+  "value": {
+   "value_text": "Most recent deadline 16 Feb 2026; opens early February yearly",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-02-16",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+    "quote": "The deadline to apply was 16 February 2026 .",
+    "language": "en"
+   }
+  ],
+  "university": "Lund University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "Lund University Global Scholarship",
+  "name_uz": "Lund universiteti Global stipendiyasi",
+  "provider": "Lund University",
+  "website": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+  "attribute": "selection_process",
+  "value_uz": "Faqat akademik natijalar asosida, juda raqobatli; Lund dasturi 1-tanlov bo'lishi va yashash xarajatlarini qoplay olish kerak.",
+  "value": {
+   "value_text": "Merit-based, highly selective.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+    "quote": "The scholarship is highly selective, competitive, and based entirely on merit.",
+    "language": "en"
+   }
+  ],
+  "university": "Lund University"
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "SSE Tuition Fee Waivers",
+  "name_uz": "SSE o'qish to'lovidan ozod qilish grantlari",
+  "provider": "Stockholm School of Economics",
+  "website": "https://www.hhs.se/education/information/scholarships/",
+  "attribute": "provider",
+  "value_uz": "Stokgolm iqtisodiyot maktabi (SSE).",
+  "value": {
+   "value_text": "Stockholm School of Economics",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hhs.se/education/information/scholarships/",
+    "quote": "For non-EU/EEA/Swiss/Ukrainian citizens, SSE offers several half tuition fee waivers and a limited number of full tuition fee waivers.",
+    "language": "en"
+   }
+  ],
+  "university": "Stockholm School of Economics"
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "SSE Tuition Fee Waivers",
+  "name_uz": "SSE o'qish to'lovidan ozod qilish grantlari",
+  "provider": "Stockholm School of Economics",
+  "website": "https://www.hhs.se/education/information/scholarships/",
+  "attribute": "official_url",
+  "value_uz": "https://www.hhs.se/education/information/scholarships/",
+  "value": {
+   "value_text": "https://www.hhs.se/education/information/scholarships/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hhs.se/education/information/scholarships/",
+    "quote": "BSc, MSc: Full and half tuition scholarships",
+    "language": "en"
+   }
+  ],
+  "university": "Stockholm School of Economics"
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "SSE Tuition Fee Waivers",
+  "name_uz": "SSE o'qish to'lovidan ozod qilish grantlari",
+  "provider": "Stockholm School of Economics",
+  "website": "https://www.hhs.se/education/information/scholarships/",
+  "attribute": "coverage",
+  "value_uz": "Faqat o'qish to'lovi — 50% yoki 100%.",
+  "value": {
+   "value_text": "Tuition (half or full)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hhs.se/education/information/scholarships/",
+    "quote": "For non-EU/EEA/Swiss/Ukrainian citizens, SSE offers several half tuition fee waivers and a limited number of full tuition fee waivers.",
+    "language": "en"
+   }
+  ],
+  "university": "Stockholm School of Economics"
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "SSE Tuition Fee Waivers",
+  "name_uz": "SSE o'qish to'lovidan ozod qilish grantlari",
+  "provider": "Stockholm School of Economics",
+  "website": "https://www.hhs.se/education/information/scholarships/",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr va magistratura.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hhs.se/education/information/scholarships/",
+    "quote": "BSc, MSc: Full and half tuition scholarships",
+    "language": "en"
+   }
+  ],
+  "university": "Stockholm School of Economics"
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "SSE Tuition Fee Waivers",
+  "name_uz": "SSE o'qish to'lovidan ozod qilish grantlari",
+  "provider": "Stockholm School of Economics",
+  "website": "https://www.hhs.se/education/information/scholarships/",
+  "attribute": "eligible_fields",
+  "value_uz": "Biznes va iqtisodiyot.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hhs.se/education/master/",
+    "quote": "We offer six two-year Master programs, all taught in English.",
+    "language": "en"
+   }
+  ],
+  "university": "Stockholm School of Economics"
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "SSE Tuition Fee Waivers",
+  "name_uz": "SSE o'qish to'lovidan ozod qilish grantlari",
+  "provider": "Stockholm School of Economics",
+  "website": "https://www.hhs.se/education/information/scholarships/",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — EI/EEA/Shveytsariya/Ukrainadan tashqari fuqarolar uchun.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.hhs.se/education/information/scholarships/",
+    "quote": "For non-EU/EEA/Swiss/Ukrainian citizens, SSE offers several half tuition fee waivers",
+    "language": "en"
+   }
+  ],
+  "university": "Stockholm School of Economics"
+ },
+ {
+  "entity": "grant",
+  "iso2": "SE",
+  "name": "SSE Tuition Fee Waivers",
+  "name_uz": "SSE o'qish to'lovidan ozod qilish grantlari",
+  "provider": "Stockholm School of Economics",
+  "website": "https://www.hhs.se/education/information/scholarships/",
+  "attribute": "selection_process",
+  "value_uz": "Barcha arizalarni tanlov qo'mitasi ko'rib chiqadi.",
+  "value": {
+   "value_text": "Assessed by a selection committee.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hhs.se/education/information/scholarships/",
+    "quote": "All scholarship applications are assessed by a selection committee",
+    "language": "en"
+   }
+  ],
+  "university": "Stockholm School of Economics"
+ }
+]

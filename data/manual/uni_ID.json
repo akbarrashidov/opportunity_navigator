@@ -1,0 +1,1106 @@
+[
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Universitas Indonesia",
+  "name_uz": "Indoneziya universiteti (UI)",
+  "city": "Depok",
+  "website": "https://www.ui.ac.id/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro bakalavr qabuli: https://international.ui.ac.id/undergraduate-program/ (ro'yxat admission.ui.ac.id orqali).",
+  "value": {
+   "value_text": "https://international.ui.ac.id/undergraduate-program/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.ui.ac.id/undergraduate-program/",
+    "quote": "Explore the undergraduate entry requirements and follow our step-by-step application procedure designed specifically for prospective international students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Universitas Indonesia",
+  "name_uz": "Indoneziya universiteti (UI)",
+  "city": "Depok",
+  "website": "https://www.ui.ac.id/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 189-o'rin – Indoneziyada eng yuqori.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 189,
+   "number_max": 189,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Indonesia",
+    "quote": "QS World [ 43 ] 189 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Universitas Indonesia",
+  "name_uz": "Indoneziya universiteti (UI)",
+  "city": "Depok",
+  "website": "https://www.ui.ac.id/",
+  "attribute": "fields_offered",
+  "value_uz": "Tibbiyot, tabiiy fanlar, muhandislik, it, huquq, biznes, gumanitar fanlar, ijtimoiy fanlar.",
+  "value": {
+   "value_text": "medicine, natural_sciences, engineering, it, law, business, humanities, social_sciences",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine",
+    "natural_sciences",
+    "engineering",
+    "it",
+    "law",
+    "business",
+    "humanities",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.ui.ac.id/undergraduate-program/",
+    "quote": "Faculty of Computer Science",
+    "language": "en"
+   },
+   {
+    "url": "https://international.ui.ac.id/undergraduate-program/",
+    "quote": "Faculty of Economics Business",
+    "language": "en"
+   },
+   {
+    "url": "https://international.ui.ac.id/undergraduate-program/",
+    "quote": "Faculty of Mathematics and Natural Sciences",
+    "language": "en"
+   },
+   {
+    "url": "https://international.ui.ac.id/undergraduate-program/",
+    "quote": "Faculty of Social and Political Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Universitas Indonesia",
+  "name_uz": "Indoneziya universiteti (UI)",
+  "city": "Depok",
+  "website": "https://www.ui.ac.id/",
+  "attribute": "programs",
+  "value_uz": "14 fakultet: Medicine, Dentistry, Public Health, Nursing, Pharmacy, Mathematics and Natural Sciences, Engineering, Computer Science, Law, Economics and Business, Humanities, Psychology, Social and Political Sciences, Administrative Sciences. Ingliz tilidagi xalqaro bakalavr (KKI/IUP) – masalan FEB (Economics/Management/Accounting), Nursing, Engineering.",
+  "value": {
+   "value_text": "UI programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "International Undergraduate Program – Economics/Management/Accounting (FEB, EN)",
+    "International Undergraduate Program – Nursing (EN)",
+    "Engineering (international class, EN)",
+    "Computer Science",
+    "Medicine",
+    "Law",
+    "Psychology",
+    "Social and Political Sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.ui.ac.id/undergraduate-program/",
+    "quote": "OUR FACULTIES AND STUDY PROGRAMS",
+    "language": "en"
+   },
+   {
+    "url": "https://international.ui.ac.id/undergraduate-program/",
+    "quote": "Faculty of Administrative Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Universitas Indonesia",
+  "name_uz": "Indoneziya universiteti (UI)",
+  "city": "Depok",
+  "website": "https://www.ui.ac.id/",
+  "attribute": "tuition",
+  "value_uz": "2026 qoidalari: FEB xalqaro dasturi semestriga 29 300 000 IDR (~1 800 USD) + birinchi semestrda 60 000 000 IDR qabul to'lovi; boshqa fakultetlarda farq qiladi (UI 2026/2027 xalqaro to'lov jadvali).",
+  "value": {
+   "value_text": "FEB IUP IDR 29.3m/semester + IDR 60m admission fee (2026).",
+   "number_min": 29300000,
+   "number_max": 29300000,
+   "unit": "IDR/semester",
+   "currency": "IDR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.ui.ac.id/?p=10478",
+    "quote": "For International Students Tuition Fee at UI (per semester) IDR 29,300,000/semester (excluding study abroad) Admission Fee*: IDR 60,000,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Universitas Indonesia",
+  "name_uz": "Indoneziya universiteti (UI)",
+  "city": "Depok",
+  "website": "https://www.ui.ac.id/",
+  "attribute": "admission_requirements",
+  "value_uz": "2022-yildan keyin o'rta maktabni bitirganlar; onlayn: pasport, foto, attestat va baholar, tibbiy ma'lumotnoma; ingliz tili: TOEFL ITP 500 / iBT 61 yoki IELTS 5.5 yoki Cambridge FCE/CAE 154 (fakultet talablari yuqoriroq bo'lishi mumkin).",
+  "value": {
+   "value_text": "High school graduates 2022+; TOEFL ITP 500 / iBT 61 / IELTS 5.5 / FCE-CAE 154.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.ui.ac.id/undergraduate-program/",
+    "quote": "High school or equivalent school graduates from the year 2022 onward",
+    "language": "en"
+   },
+   {
+    "url": "https://international.ui.ac.id/undergraduate-program/",
+    "quote": "TOEFL ITP 500 or TOEFL iBT 61; IELTS (http://ielts.org) with minimum score 5.5",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Bandung Institute of Technology",
+  "name_uz": "Bandung texnologiya instituti (ITB)",
+  "city": "Bandung",
+  "website": "https://www.itb.ac.id/",
+  "attribute": "official_website",
+  "value_uz": "ITB xalqaro bakalavr dasturi (IUP): https://admission.itb.ac.id/en/program/undergraduate-program/international-undergraduate-program",
+  "value": {
+   "value_text": "https://admission.itb.ac.id/en/program/undergraduate-program/international-undergraduate-program",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sith.itb.ac.id/tuition-and-admission-fee/",
+    "quote": "https://admission.itb.ac.id/en/program/undergraduate-program/international-undergraduate-program",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Bandung Institute of Technology",
+  "name_uz": "Bandung texnologiya instituti (ITB)",
+  "city": "Bandung",
+  "website": "https://www.itb.ac.id/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 255-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 255,
+   "number_max": 255,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bandung_Institute_of_Technology",
+    "quote": "QS World [ 22 ] 255 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Bandung Institute of Technology",
+  "name_uz": "Bandung texnologiya instituti (ITB)",
+  "city": "Bandung",
+  "website": "https://www.itb.ac.id/",
+  "attribute": "fields_offered",
+  "value_uz": "Tabiiy fanlar, muhandislik, it, biznes, san'at/dizayn, gumanitar fanlar, ijtimoiy fanlar, qishloq xo'jaligi, tibbiyot.",
+  "value": {
+   "value_text": "natural_sciences, engineering, it, business, arts, humanities, social_sciences, agriculture, medicine",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "engineering",
+    "it",
+    "business",
+    "arts",
+    "humanities",
+    "social_sciences",
+    "agriculture",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bandung_Institute_of_Technology",
+    "quote": "Natural Sciences Cluster 6.2 Pharmacy Cluster 6.3 Engineering Cluster 6.4 Social Sciences, Arts, and Humanities Cluster",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Bandung_Institute_of_Technology",
+    "quote": "the campus also opened a business school called the School of Business and Management (SBM)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Bandung Institute of Technology",
+  "name_uz": "Bandung texnologiya instituti (ITB)",
+  "city": "Bandung",
+  "website": "https://www.itb.ac.id/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilidagi xalqaro bakalavr dasturlari (IUP) – muhandislik, informatika, biznes (SBM), biologiya/biotexnologiya (SITH: Biology, Microbiology, Biological Engineering, Agricultural Engineering) va b.; magistratura va PhD ham mavjud. O'qitish tili – ingliz.",
+  "value": {
+   "value_text": "ITB IUP programmes (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "International Undergraduate Program – Engineering (EN)",
+    "International Undergraduate Program – Informatics (EN)",
+    "School of Business and Management IUP (EN)",
+    "Biology / Biological Engineering (SITH)",
+    "Agricultural Engineering (SITH)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sith.itb.ac.id/tuition-and-admission-fee/",
+    "quote": "using English as the primary medium of instruction",
+    "language": "en"
+   },
+   {
+    "url": "https://sith.itb.ac.id/tuition-and-admission-fee/",
+    "quote": "International Undergraduate Program (IUP) PISM (Fast-Track)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Bandung Institute of Technology",
+  "name_uz": "Bandung texnologiya instituti (ITB)",
+  "city": "Bandung",
+  "website": "https://www.itb.ac.id/",
+  "attribute": "tuition",
+  "value_uz": "IUP (2026 qabuli): ro'yxatdan o'tish 4 000 000 IDR (250 USD), o'qish semestriga 30 000 000 IDR (~1 900 USD), bir martalik institut rivojlanish badali 25 000 000 IDR (1 600 USD). Chet elliklar uchun cheklangan to'lov stipendiyasi bor.",
+  "value": {
+   "value_text": "IUP: IDR 30m/semester (~US$1,900) + IDR 25m one-off + IDR 4m registration.",
+   "number_min": 30000000,
+   "number_max": 30000000,
+   "unit": "IDR/semester",
+   "currency": "IDR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sith.itb.ac.id/tuition-and-admission-fee/",
+    "quote": "Registration Fee Rp4,000,000 (USD 250) Tuition Fee / semester Rp30,000,000 (USD 1900) Institution Development Donation (once) Rp25,000,000 (USD 1600)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Bandung Institute of Technology",
+  "name_uz": "Bandung texnologiya instituti (ITB)",
+  "city": "Bandung",
+  "website": "https://www.itb.ac.id/",
+  "attribute": "university_scholarships",
+  "value_uz": "Chet el fuqarolari uchun cheklangan to'lov stipendiyasi (Tuition Fee Scholarship).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "ITB Tuition Fee Scholarship for foreign citizens (limited)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sith.itb.ac.id/tuition-and-admission-fee/",
+    "quote": "Tuition Fee Scholarship Limited for Foreign Citizen",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Bandung Institute of Technology",
+  "name_uz": "Bandung texnologiya instituti (ITB)",
+  "city": "Bandung",
+  "website": "https://www.itb.ac.id/",
+  "attribute": "admission_requirements",
+  "value_uz": "Juda raqobatli qabul; IUP ingliz tilida – ingliz tili sertifikati va ITB tanlovi; ro'yxatdan o'tish to'lovi 4 mln IDR.",
+  "value": {
+   "value_text": "Competitive; English-taught IUP; registration fee IDR 4m.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bandung_Institute_of_Technology",
+    "quote": "Out of the 422,159 candidates who applied, only 2,000 were successfully admitted.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Universitas Gadjah Mada",
+  "name_uz": "Gadja Mada universiteti (UGM)",
+  "city": "Yogyakarta",
+  "website": "https://ugm.ac.id/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar: https://admissions.ugm.ac.id/v26/ (International Applicants).",
+  "value": {
+   "value_text": "https://admissions.ugm.ac.id/v26/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ugm.ac.id/v26/?p=136",
+    "quote": "Undergraduate (Bachelor’s): Degree Programs commence each August in the academic year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Universitas Gadjah Mada",
+  "name_uz": "Gadja Mada universiteti (UGM)",
+  "city": "Yogyakarta",
+  "website": "https://ugm.ac.id/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 206-o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 206,
+   "number_max": 206,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Gadjah_Mada_University",
+    "quote": "QS World [ 8 ] 206 (2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Universitas Gadjah Mada",
+  "name_uz": "Gadja Mada universiteti (UGM)",
+  "city": "Yogyakarta",
+  "website": "https://ugm.ac.id/",
+  "attribute": "fields_offered",
+  "value_uz": "Biznes, huquq, tibbiyot, tabiiy fanlar, it, ijtimoiy fanlar, qishloq xo'jaligi.",
+  "value": {
+   "value_text": "business, law, medicine, natural_sciences, it, social_sciences, agriculture",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "law",
+    "medicine",
+    "natural_sciences",
+    "it",
+    "social_sciences",
+    "agriculture"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ugm.ac.id/v26/?p=136",
+    "quote": "2 Economics and Business Economics IUP-WNA 28.000.000 100.000.000",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.ugm.ac.id/v26/?p=136",
+    "quote": "9 Law Law IUP-WNA 28.000.000 100.000.000",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.ugm.ac.id/v26/?p=136",
+    "quote": "25 Mathematics and Natural Science Computer Science IUP-WNA 25.000.000 50.000.000",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.ugm.ac.id/v26/?p=136",
+    "quote": "23 Forestry Forestry WNA 17.500.000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Universitas Gadjah Mada",
+  "name_uz": "Gadja Mada universiteti (UGM)",
+  "city": "Yogyakarta",
+  "website": "https://ugm.ac.id/",
+  "attribute": "programs",
+  "value_uz": "Chet elliklar uchun bakalavr (IUP-WNA, ingliz tilida): Economics, Management, Accounting, Law, International Relations, Communication Science, Public Policy, Medicine, Dentistry, Pharmacy, Veterinary Medicine, Computer Science, Chemistry, Biology, Environmental Geography; magistratura/PhD (masalan Biology, MSc Accounting).",
+  "value": {
+   "value_text": "UGM programmes for foreigners",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "IUP Economics (EN)",
+    "IUP Management (EN)",
+    "IUP Accounting (EN)",
+    "IUP Law (EN)",
+    "IUP International Relations (EN)",
+    "IUP Medicine (EN)",
+    "IUP Computer Science (EN)",
+    "IUP Pharmacy (EN)",
+    "Master's Biology (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ugm.ac.id/v26/?p=136",
+    "quote": "12 Social and Political Sciences International Relations IUP-WNA 26.500.000 20.000.000",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.ugm.ac.id/v26/?p=136",
+    "quote": "18 Medicine, Public Health, and Nursing Medicine IUP-WNA 65.000.000 50.000.000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Universitas Gadjah Mada",
+  "name_uz": "Gadja Mada universiteti (UGM)",
+  "city": "Yogyakarta",
+  "website": "https://ugm.ac.id/",
+  "attribute": "tuition",
+  "value_uz": "Chet elliklar uchun bakalavr (IUP-WNA) semestriga: Computer Science 25 mln, Economics/Management/Accounting/Law 28 mln, International Relations 26,5 mln, Medicine 65 mln IDR + bir martalik rivojlanish to'lovi 20–100 mln IDR. Magistratura Biology 40 mln, PhD 45 mln IDR/semestr. To'lov faqat IDR'da.",
+  "value": {
+   "value_text": "Bachelor (foreigners) IDR 15–67m/semester; e.g. Computer Science IDR 25m, Economics IDR 28m; one-off fee IDR 20–100m.",
+   "number_min": 15100000,
+   "number_max": 67000000,
+   "unit": "IDR/semester",
+   "currency": "IDR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ugm.ac.id/v26/?p=136",
+    "quote": "2 Economics and Business Economics IUP-WNA 28.000.000 100.000.000",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.ugm.ac.id/v26/?p=136",
+    "quote": "1 Biology Master’s (S2) Biology International / Foreign Student 40,000,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Universitas Gadjah Mada",
+  "name_uz": "Gadja Mada universiteti (UGM)",
+  "city": "Yogyakarta",
+  "website": "https://ugm.ac.id/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr dasturlari har yili avgustda boshlanadi; magistratura/PhD – avgust va fevral (hamma dasturlarda emas). Aniq 2027 muddatlari hali e'lon qilinmagan.",
+  "value": {
+   "value_text": "Bachelor intake August; graduate August/February.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ugm.ac.id/v26/?p=136",
+    "quote": "Graduate (Master’s and Doctoral): Degree Programs generally commence in August and February",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "IPB University",
+  "name_uz": "IPB universiteti (Bogor qishloq xo'jaligi universiteti)",
+  "city": "Bogor",
+  "website": "https://ipb.ac.id/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://ipb.ac.id/",
+  "value": {
+   "value_text": "https://ipb.ac.id/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bogor_Agricultural_University",
+    "quote": "IPB's five initial faculties at its establishment included the Faculty of Agriculture, Veterinary Medicine, Fisheries, Animal Science, and Forestry.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "IPB University",
+  "name_uz": "IPB universiteti (Bogor qishloq xo'jaligi universiteti)",
+  "city": "Bogor",
+  "website": "https://ipb.ac.id/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 399-o'rin; qishloq xo'jaligi bo'yicha yetakchi.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 399,
+   "number_max": 399,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bogor_Agricultural_University",
+    "quote": "QS World [ 15 ] 399 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "IPB University",
+  "name_uz": "IPB universiteti (Bogor qishloq xo'jaligi universiteti)",
+  "city": "Bogor",
+  "website": "https://ipb.ac.id/",
+  "attribute": "fields_offered",
+  "value_uz": "Qishloq xo'jaligi, tabiiy fanlar, tibbiyot, biznes.",
+  "value": {
+   "value_text": "agriculture, natural_sciences, medicine, business",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "agriculture",
+    "natural_sciences",
+    "medicine",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bogor_Agricultural_University",
+    "quote": "IPB's five initial faculties at its establishment included the Faculty of Agriculture, Veterinary Medicine, Fisheries, Animal Science, and Forestry.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "IPB University",
+  "name_uz": "IPB universiteti (Bogor qishloq xo'jaligi universiteti)",
+  "city": "Bogor",
+  "website": "https://ipb.ac.id/",
+  "attribute": "programs",
+  "value_uz": "Qishloq xo'jaligi, veterinariya, baliqchilik, chorvachilik, o'rmonchilik fakultetlari; agrobiznes va iqtisod; magistratura/PhD (KNB stipendiyasi hamkori).",
+  "value": {
+   "value_text": "IPB programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Agriculture / Agronomy",
+    "Veterinary Medicine",
+    "Fisheries and Marine Science",
+    "Animal Science",
+    "Forestry",
+    "Agribusiness"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bogor_Agricultural_University",
+    "quote": "IPB's five initial faculties at its establishment included the Faculty of Agriculture, Veterinary Medicine, Fisheries, Animal Science, and Forestry.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Universitas Airlangga",
+  "name_uz": "Airlangga universiteti (UNAIR)",
+  "city": "Surabaya",
+  "website": "https://unair.ac.id/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro bakalavr dasturlari (IUP): https://unair.ac.id/en/international-class/",
+  "value": {
+   "value_text": "https://unair.ac.id/en/international-class/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Airlangga_University",
+    "quote": "Now Universitas Airlangga hosts 16 faculties with more than 35,000 students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Universitas Airlangga",
+  "name_uz": "Airlangga universiteti (UNAIR)",
+  "city": "Surabaya",
+  "website": "https://unair.ac.id/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida =287-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 287,
+   "number_max": 287,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Airlangga_University",
+    "quote": "QS World [ 13 ] =287 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Universitas Airlangga",
+  "name_uz": "Airlangga universiteti (UNAIR)",
+  "city": "Surabaya",
+  "website": "https://unair.ac.id/",
+  "attribute": "fields_offered",
+  "value_uz": "Tibbiyot, tabiiy fanlar, biznes, huquq, ijtimoiy fanlar.",
+  "value": {
+   "value_text": "medicine, natural_sciences, business, law, social_sciences",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine",
+    "natural_sciences",
+    "business",
+    "law",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Airlangga_University",
+    "quote": "Universitas Airlangga has university hospitals for the faculties of Medicine, Veterinary Medicine, Nursing, and Dentistry",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Universitas Airlangga",
+  "name_uz": "Airlangga universiteti (UNAIR)",
+  "city": "Surabaya",
+  "website": "https://unair.ac.id/",
+  "attribute": "programs",
+  "value_uz": "16 fakultet; kuchli tibbiyot yo'nalishi (Medicine, Dentistry, Nursing, Veterinary Medicine – universitet shifoxonalari bilan); ingliz tilidagi xalqaro bakalavr dasturlari (IUP) 7 fakultetda.",
+  "value": {
+   "value_text": "UNAIR programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Medicine",
+    "Dentistry",
+    "Nursing",
+    "Veterinary Medicine",
+    "International Undergraduate Programmes (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Airlangga_University",
+    "quote": "Universitas Airlangga has university hospitals for the faculties of Medicine, Veterinary Medicine, Nursing, and Dentistry",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Sepuluh Nopember Institute of Technology",
+  "name_uz": "Sepuluh Nopember texnologiya instituti (ITS)",
+  "city": "Surabaya",
+  "website": "https://www.its.ac.id/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.its.ac.id/",
+  "value": {
+   "value_text": "https://www.its.ac.id/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sepuluh_Nopember_Institute_of_Technology",
+    "quote": "QS World [ 27 ] =509 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Sepuluh Nopember Institute of Technology",
+  "name_uz": "Sepuluh Nopember texnologiya instituti (ITS)",
+  "city": "Surabaya",
+  "website": "https://www.its.ac.id/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida =509-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 509,
+   "number_max": 509,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sepuluh_Nopember_Institute_of_Technology",
+    "quote": "QS World [ 27 ] =509 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "BINUS University",
+  "name_uz": "BINUS universiteti (Bina Nusantara)",
+  "city": "Jakarta",
+  "website": "https://binus.ac.id/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar: https://international.binus.ac.id/ va BINUS International Office https://io.binus.ac.id/",
+  "value": {
+   "value_text": "https://international.binus.ac.id/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://io.binus.ac.id/visaforstudy",
+    "quote": "BINUS University will handle the visa application after you obtain the study permit.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "BINUS University",
+  "name_uz": "BINUS universiteti (Bina Nusantara)",
+  "city": "Jakarta",
+  "website": "https://binus.ac.id/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 851–900 oralig'ida.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 851,
+   "number_max": 851,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bina_Nusantara_University",
+    "quote": "QS World [ 5 ] 851-900 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "BINUS University",
+  "name_uz": "BINUS universiteti (Bina Nusantara)",
+  "city": "Jakarta",
+  "website": "https://binus.ac.id/",
+  "attribute": "fields_offered",
+  "value_uz": "It, muhandislik, biznes, san'at/dizayn, gumanitar fanlar, ijtimoiy fanlar.",
+  "value": {
+   "value_text": "it, engineering, business, arts, humanities, social_sciences",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "it",
+    "engineering",
+    "business",
+    "arts",
+    "humanities",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bina_Nusantara_University",
+    "quote": "Faculty of Economics and Communication Faculty of Engineering Faculty of Humanities School of Informatics Engineering School of Design School of Information Systems School of Business and Management",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "BINUS University",
+  "name_uz": "BINUS universiteti (Bina Nusantara)",
+  "city": "Jakarta",
+  "website": "https://binus.ac.id/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (BINUS International – ingliz tilida, xorijiy hamkorlar bilan double degree): Computer Science / Informatics, Information Systems, Business Management, Accounting, Communication, Graphic Design & New Media, Engineering; RMIT, Boston University va b. bilan qo'shma dasturlar.",
+  "value": {
+   "value_text": "BINUS programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BINUS International – Computer Science (EN)",
+    "Information Systems (EN)",
+    "Business Management (EN)",
+    "Accounting (EN)",
+    "Graphic Design & New Media (EN)",
+    "Double degree programmes with partner universities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bina_Nusantara_University",
+    "quote": "School of Informatics Engineering School of Design School of Information Systems School of Business and Management",
+    "language": "en"
+   },
+   {
+    "url": "https://gabung.binus.ac.id/wp-content/uploads/2026/07/Merit-Sch-2027.pdf",
+    "quote": "The Graphic Design & New Media Dual Award fee is not included.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "BINUS University",
+  "name_uz": "BINUS universiteti (Bina Nusantara)",
+  "city": "Jakarta",
+  "website": "https://binus.ac.id/",
+  "attribute": "admission_requirements",
+  "value_uz": "BINUS International kirish testi; ingliz tili: TOEFL 550 yoki IELTS 6.5 (Writing 5.5) yoki iBT 79 (Writing 18) yoki English Plus kursi.",
+  "value": {
+   "value_text": "BINUS International Entrance Test; TOEFL 550 / IELTS 6.5 (W5.5) / iBT 79.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gabung.binus.ac.id/wp-content/uploads/2026/07/Merit-Sch-2027.pdf",
+    "quote": "Pass the BINUS International Entrance Test • TOEFL score of 550 or better OR • Official IELTS score of 6.5 overall or better WITH 5.5 for the Writing Module or better",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "BINUS University",
+  "name_uz": "BINUS universiteti (Bina Nusantara)",
+  "city": "Jakarta",
+  "website": "https://binus.ac.id/",
+  "attribute": "university_scholarships",
+  "value_uz": "BINUS International merit stipendiyasi 137,2 mln IDR gacha (qisman).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BINUS International Merit Scholarship (up to IDR 137.2m)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gabung.binus.ac.id/wp-content/uploads/2026/07/Merit-Sch-2027.pdf",
+    "quote": "Partial Scholarship worth up to Rp 137.2 Million is available.",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,543 @@
+[
+ {
+  "iso2": "KZ",
+  "name": "Kazakhstan Government Scholarship for Foreign Citizens",
+  "name_uz": "Qozog'iston hukumatining xorijiy fuqarolar uchun stipendiyasi",
+  "provider": "Ministry of Science and Higher Education of Kazakhstan / JSC Center for International Programs Bolashak",
+  "website": "https://studyin.kz/",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Qozog'iston Fan va oliy ta'lim vazirligi; ma'muriyatchi — 'Bolashak' Xalqaro dasturlar markazi AJ (Bolashak dasturidan alohida, 2019-yildan).",
+  "value": {
+   "value_text": "Ministry of Science and Higher Education; administered by JSC Center for International Programs Bolashak",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://te.kku.ac.th/en/?p=53227",
+    "quote": "Administered by JSC Center for International Programs “Bolashak”",
+    "language": "en"
+   },
+   {
+    "url": "https://oq.gov.kz/en/news/1380",
+    "quote": "It is important to note that this program is not part of the Bolashak program. It has been implemented separately since 2019",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Kazakhstan Government Scholarship for Foreign Citizens",
+  "name_uz": "Qozog'iston hukumatining xorijiy fuqarolar uchun stipendiyasi",
+  "provider": "Ministry of Science and Higher Education of Kazakhstan / JSC Center for International Programs Bolashak",
+  "website": "https://studyin.kz/",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Ariza: https://studyin.kz/ (30-martdan ochiladi).",
+  "value": {
+   "value_text": "https://studyin.kz/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://te.kku.ac.th/en/?p=53227",
+    "quote": "Apply online at https://studyin.kz/ (Website opens from 30 March 2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Kazakhstan Government Scholarship for Foreign Citizens",
+  "name_uz": "Qozog'iston hukumatining xorijiy fuqarolar uchun stipendiyasi",
+  "provider": "Ministry of Science and Higher Education of Kazakhstan / JSC Center for International Programs Bolashak",
+  "website": "https://studyin.kz/",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq o'qish to'lovi + o'zlashtirishga qarab oylik nafaqa. Yo'l, yashash joyi, viza va tibbiy sug'urta qoplanmaydi.",
+  "value": {
+   "value_text": "Full tuition + monthly allowance; no travel, accommodation, visa or insurance",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oq.gov.kz/en/b-ship",
+    "quote": "Scholarship COVERS: – full cost of tuition fees; – monthly allowance, depending on the academic progress. Scholarship DOES NOT COVER: – travel cost; – accommodation expences; – visa, medical insurance expences.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Kazakhstan Government Scholarship for Foreign Citizens",
+  "name_uz": "Qozog'iston hukumatining xorijiy fuqarolar uchun stipendiyasi",
+  "provider": "Ministry of Science and Higher Education of Kazakhstan / JSC Center for International Programs Bolashak",
+  "website": "https://studyin.kz/",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "O'qish puli to'liq qoplanadi + oylik nafaqa (miqdori o'zlashtirishga bog'liq, davlat stipendiyasi darajasida). 2026/27 uchun 550 o'rin.",
+  "value": {
+   "value_text": "Full tuition + monthly allowance depending on academic progress; 550 awards (2026/27).",
+   "number_min": 550,
+   "number_max": 550,
+   "unit": "awards",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://qazinform.com/news/kazakhstan-awards-over-500-scholarships-to-international-students-04ad2b",
+    "quote": "A total of 550 international students have been awarded scholarships to study in Kazakhstan for the 2026–2027 academic year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Kazakhstan Government Scholarship for Foreign Citizens",
+  "name_uz": "Qozog'iston hukumatining xorijiy fuqarolar uchun stipendiyasi",
+  "provider": "Ministry of Science and Higher Education of Kazakhstan / JSC Center for International Programs Bolashak",
+  "website": "https://studyin.kz/",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr, magistratura, doktorantura (PhD). 2026/27: 490 bakalavr, 50 magistr, 10 PhD.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://te.kku.ac.th/en/?p=53227",
+    "quote": "Master’s, and Doctoral (PhD) Who can apply Foreign citizens Ethnic Kazakhs who are not citizens of the Republic of Kazakhstan",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Kazakhstan Government Scholarship for Foreign Citizens",
+  "name_uz": "Qozog'iston hukumatining xorijiy fuqarolar uchun stipendiyasi",
+  "provider": "Ministry of Science and Higher Education of Kazakhstan / JSC Center for International Programs Bolashak",
+  "website": "https://studyin.kz/",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar (ishtirokchi universitetlarning dasturlari).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oq.gov.kz/en/b-ship",
+    "quote": "CHOOSE Kazakhstan university and educational program",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Kazakhstan Government Scholarship for Foreign Citizens",
+  "name_uz": "Qozog'iston hukumatining xorijiy fuqarolar uchun stipendiyasi",
+  "provider": "Ministry of Science and Higher Education of Kazakhstan / JSC Center for International Programs Bolashak",
+  "website": "https://studyin.kz/",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — barcha xorijiy fuqarolar (va fuqaroligi bo'lmagan etnik qozoqlar) uchun; O'zbekiston eng ko'p ariza beruvchi 5 davlat qatorida.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://oq.gov.kz/en/b-ship",
+    "quote": "Foreign citizen, including a person of Kazakh nationality who is not citizen of the Republic of Kazakhstan",
+    "language": "en"
+   },
+   {
+    "url": "https://qazinform.com/news/kazakhstan-awards-over-500-scholarships-to-international-students-04ad2b",
+    "quote": "The largest numbers of applications came from citizens of Palestine, Indonesia, Russia, Uzbekistan, and Afghanistan.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Kazakhstan Government Scholarship for Foreign Citizens",
+  "name_uz": "Qozog'iston hukumatining xorijiy fuqarolar uchun stipendiyasi",
+  "provider": "Ministry of Science and Higher Education of Kazakhstan / JSC Center for International Programs Bolashak",
+  "website": "https://studyin.kz/",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "min_gpa",
+  "value_uz": "Bakalavr: o'rta ta'lim hujjati kamida 'yaxshi' baho bilan; magistratura/PhD: GPA kamida 2.33/4 (5 ballik tizimda ~3.5).",
+  "value": {
+   "value_text": "Master/PhD GPA ≥2.33/4; bachelor 'good' secondary grades",
+   "number_min": 3.5,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oq.gov.kz/en/b-ship",
+    "quote": "having diploma of bachelor or specialist with at least 2.33 (out of 4) GPA or its equivalent in educational institutions.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Kazakhstan Government Scholarship for Foreign Citizens",
+  "name_uz": "Qozog'iston hukumatining xorijiy fuqarolar uchun stipendiyasi",
+  "provider": "Ministry of Science and Higher Education of Kazakhstan / JSC Center for International Programs Bolashak",
+  "website": "https://studyin.kz/",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2026 qabul: 30-mart – 31-may 2026 (Astana vaqti 23:59). Har yili bahorda takrorlanadi; keyingi muddat taxminan 2027-yil may oxiri.",
+  "value": {
+   "value_text": "Annual; 2026 window 30 Mar – 31 May 2026.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-05-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://te.kku.ac.th/en/?p=53227",
+    "quote": "Application period 30 March – 31 May 2026 (Deadline: 31 May 2026 at 23:59, Astana time)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Kazakhstan Government Scholarship for Foreign Citizens",
+  "name_uz": "Qozog'iston hukumatining xorijiy fuqarolar uchun stipendiyasi",
+  "provider": "Ministry of Science and Higher Education of Kazakhstan / JSC Center for International Programs Bolashak",
+  "website": "https://studyin.kz/",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "Shaxsni tasdiqlovchi hujjat nusxasi, oldingi ta'lim hujjati va transkript, motivatsion esse (qozoq/rus/ingliz), tavsiyanoma, tibbiy ma'lumotnoma va OIV/OITS yo'qligi haqida ma'lumotnoma, universitet taklifnomasi (bo'lsa); PhD uchun tadqiqot taklifi va xalqaro til sertifikati.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "ID copy",
+    "Previous diploma + transcript",
+    "Motivation essay",
+    "Recommendation letter",
+    "Medical certificate + HIV certificate",
+    "University invitation (optional)",
+    "PhD: research proposal, language certificate"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oq.gov.kz/en/b-ship",
+    "quote": "copy of identification document; – copy of document on previous level of education (with transcript); – motivational essay in Kazakh or Russian or English languages;",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Kazakhstan Government Scholarship for Foreign Citizens",
+  "name_uz": "Qozog'iston hukumatining xorijiy fuqarolar uchun stipendiyasi",
+  "provider": "Ministry of Science and Higher Education of Kazakhstan / JSC Center for International Programs Bolashak",
+  "website": "https://studyin.kz/",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Hujjatlar ko'rib chiqiladi, onlayn moslashuvchanlik testi va onlayn suhbat; g'oliblar ro'yxati Bolonya jarayoni markazi saytida e'lon qilinadi (2026-yilda 71 davlatdan 16 098 ariza).",
+  "value": {
+   "value_text": "Document review, online adaptability test, online interview; list published.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oq.gov.kz/en/b-ship",
+    "quote": "The selection of applicants is carried out on the basis of the submitted documents and the results of online testing for the identification of adaptative potential, online interview.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Nazarbayev University Abai Kunanbayev Scholarship",
+  "name_uz": "Nazarboyev universiteti Abay Qo'nonboyev stipendiyasi",
+  "provider": "Nazarbayev University",
+  "website": "https://nu.edu.kz/?p=16326",
+  "university": "Nazarbayev University",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Nazarboyev universiteti.",
+  "value": {
+   "value_text": "Nazarbayev University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nu.edu.kz/?p=16326",
+    "quote": "There are merit-based Abay Kunanbayev scholarships available for top international candidates",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Nazarbayev University Abai Kunanbayev Scholarship",
+  "name_uz": "Nazarboyev universiteti Abay Qo'nonboyev stipendiyasi",
+  "provider": "Nazarbayev University",
+  "website": "https://nu.edu.kz/?p=16326",
+  "university": "Nazarbayev University",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://nu.edu.kz/?p=16326",
+  "value": {
+   "value_text": "https://nu.edu.kz/?p=16326",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nu.edu.kz/?p=16326",
+    "quote": "Scholarships and bursaries for international students Abai Scholarship",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Nazarbayev University Abai Kunanbayev Scholarship",
+  "name_uz": "Nazarboyev universiteti Abay Qo'nonboyev stipendiyasi",
+  "provider": "Nazarbayev University",
+  "website": "https://nu.edu.kz/?p=16326",
+  "university": "Nazarbayev University",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish puli, tibbiy sug'urta va oylik stipendiya.",
+  "value": {
+   "value_text": "Tuition + medical insurance + monthly stipend",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nu.edu.kz/?p=16326",
+    "quote": "This scholarship covers the tuition fee, medical insurance, and a monthly stipend.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Nazarbayev University Abai Kunanbayev Scholarship",
+  "name_uz": "Nazarboyev universiteti Abay Qo'nonboyev stipendiyasi",
+  "provider": "Nazarbayev University",
+  "website": "https://nu.edu.kz/?p=16326",
+  "university": "Nazarbayev University",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr, magistratura (har bir maktab qabul komissiyasi tavsiyasi bilan); PhD uchun alohida 200 ta stipendiya.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nu.edu.kz/?p=16326",
+    "quote": "To celebrate NU’s 15th anniversary, NU offers 200 PhD scholarships",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Nazarbayev University Abai Kunanbayev Scholarship",
+  "name_uz": "Nazarboyev universiteti Abay Qo'nonboyev stipendiyasi",
+  "provider": "Nazarbayev University",
+  "website": "https://nu.edu.kz/?p=16326",
+  "university": "Nazarbayev University",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "NU ning barcha yo'nalishlari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nu.edu.kz/?p=16326",
+    "quote": "as recommended by the admissions committee of each school.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Nazarbayev University Abai Kunanbayev Scholarship",
+  "name_uz": "Nazarboyev universiteti Abay Qo'nonboyev stipendiyasi",
+  "provider": "Nazarbayev University",
+  "website": "https://nu.edu.kz/?p=16326",
+  "university": "Nazarbayev University",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — eng yaxshi xalqaro nomzodlar uchun, fuqarolik cheklovi ko'rsatilmagan.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://nu.edu.kz/?p=16326",
+    "quote": "There are merit-based Abay Kunanbayev scholarships available for top international candidates",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "name": "Nazarbayev University Abai Kunanbayev Scholarship",
+  "name_uz": "Nazarboyev universiteti Abay Qo'nonboyev stipendiyasi",
+  "provider": "Nazarbayev University",
+  "website": "https://nu.edu.kz/?p=16326",
+  "university": "Nazarbayev University",
+  "entity": "grant",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Alohida ariza talab qilinmaydi: NU ga qabul arizasi asosida har bir maktab qabul komissiyasi eng kuchli xalqaro nomzodlarni tavsiya qiladi.",
+  "value": {
+   "value_text": "Recommended by each school's admissions committee from the admissions pool.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nu.edu.kz/?p=16326",
+    "quote": "as recommended by the admissions committee of each school.",
+    "language": "en"
+   }
+  ]
+ }
+]

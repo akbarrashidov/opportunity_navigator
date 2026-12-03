@@ -1,0 +1,1795 @@
+[
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Aix-Marseille University",
+  "name_uz": "Eks-Marsel universiteti",
+  "city": "Marseille",
+  "website": "https://www.univ-amu.fr/en",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Economics and Management (IPEM); Magistratura (ingliz tilida): Management of Information Technology (IMMIT), Econometrics and Data Science (EDS), Economics (DADEE), Finance: Financial Modelling, MSc International Business, MSc International Finance, Artificial Intelligence for Public Health (AI4PH), Computational and Mathematical Biology (CMB), Fundamental Physics, Nanosciences and Nanotechnologies, Mechanical Engineering: Fluids and Solids, International Immunology, Erasmus Mundus Europhotonics; LL.M. European Business Law.",
+  "value": {
+   "value_text": "English-taught bachelor and master programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor Economics and Management IPEM (EN)",
+    "Master International Management of Information Technology IMMIT (EN)",
+    "Master 2 Econometrics and Data Science (EN)",
+    "Master 2 Economics DADEE (EN)",
+    "Master 2 Finance: Financial Modelling (EN)",
+    "MSc 2 Management - International Business (EN)",
+    "MSc 2 International Finance (EN)",
+    "Master Artificial Intelligence for Public Health AI4PH (EN)",
+    "Master Computational and Mathematical Biology (EN)",
+    "Master Fundamental Physics and Applications (EN)",
+    "Master Nanosciences and Nanotechnologies (EN)",
+    "Master 2 Mechanical Engineering: Fluids and Solids (EN)",
+    "Master 2 International Immunology (EN)",
+    "Erasmus Mundus Master Europhotonics (EN)",
+    "LL.M. European Business Law (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.univ-amu.fr/en/courses-taught-english",
+    "quote": "Economics and Management Bachelor in Economics and management (IPEM) International Master in management of information technology IMMIT",
+    "language": "en"
+   },
+   {
+    "url": "https://www.univ-amu.fr/en/courses-taught-english",
+    "quote": "Science and Technology Master Computational and Mathematical Biology (CMB) Master of Fundamental Physics and Applications, Course: Physics",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Claude Bernard University Lyon 1",
+  "name_uz": "Lion 1 Klod Bernar universiteti",
+  "city": "Lyon",
+  "website": "https://www.univ-lyon1.fr/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): International Master in Life Sciences (LiSci, M1+M2), M1 Advanced Mathematics (ENS de Lyon bilan), M2 Maths in Action: from concept to innovation, Machine Learning and Data Mining (MLDM, hamkorlikda).",
+  "value": {
+   "value_text": "English-taught master programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Master International Master in Life Sciences LiSci (EN)",
+    "M1 Advanced Mathematics (EN)",
+    "M2 Maths in Action: from concept to innovation (EN)",
+    "Master Machine Learning and Data Mining MLDM (EN, co-certified)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://master-life-sciences.univ-lyon1.fr/",
+    "quote": "Launched in 2022, the International Master in Life Sciences (Master “ Sciences du Vivant “) at Lyon 1 University is an innovative, research-driven program",
+    "language": "en"
+   },
+   {
+    "url": "https://milyon.universite-lyon.fr/master-programs-125680.kjsp",
+    "quote": "M1 Advanced Mathematics ENS de Lyon / Université Claude Bernard Lyon 1 > Program in English",
+    "language": "en"
+   },
+   {
+    "url": "https://milyon.universite-lyon.fr/master-programs-125680.kjsp",
+    "quote": "Maths in Action: from concept to innovation Université Claude Bernard Lyon 1 / École Centrale de Lyon / ENS de Lyon > Program in English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Côte d'Azur University",
+  "name_uz": "Kot-d'Azur universiteti",
+  "city": "Nice",
+  "website": "https://univ-cotedazur.eu/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (IdEx MSc, to‘liq ingliz tilida, yiliga 4 000 EUR): Data Sciences and Artificial Intelligence, Quantitative Biology and Medicine, Management of the Flavor and Fragrance Industry, MARRES (dengiz resurslari), ROCC: from Sensors to the Cloud, Digital Transformation and IoT Consulting, Smart EdTech, High Performance Computing, Modelling of Neuronal and Cognitive Systems, BOOST Plant Bioprotection, Engineers for Smart Cities, TV Content & Innovation.",
+  "value": {
+   "value_text": "IdEx international MSc programmes fully taught in English",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Data Sciences and Artificial Intelligence (EN)",
+    "MSc Quantitative Biology and Medicine (EN)",
+    "MSc Management of the Flavor and Fragrance Industry (EN)",
+    "MSc MARRES - Conservation and Valorization of Marine Resources (EN)",
+    "MSc ROCC: from Sensors to the Cloud (EN)",
+    "MSc Digital Transformation and IoT Consulting (EN)",
+    "MSc Smart EdTech (EN)",
+    "MSc Modelling of Neuronal and Cognitive Systems (EN)",
+    "MSc BOOST - Plant Bioprotection and BioStimulation (EN)",
+    "MSc Engineers for Smart Cities (EN)",
+    "MSc TV Content & Innovation (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.campusfrance.org/system/files/medias/documents/2026-03/pole_cote_dazur_en.pdf",
+    "quote": "Quantitative Biology and Medicine           \nManagement of the Flavor and Fragrance \nIndustry Data Sciences",
+    "language": "en"
+   },
+   {
+    "url": "https://univ-cotedazur.eu/msc",
+    "quote": "These IdEx programs of excellence are fully taught in English and involve the participation of leading academics and practitioners .",
+    "language": "en"
+   },
+   {
+    "url": "https://univ-cotedazur.eu/msc",
+    "quote": "IDEX Webinar: All About the MSc Engineers for Smart Cities",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Côte d'Azur University",
+  "name_uz": "Kot-d'Azur universiteti",
+  "city": "Nice",
+  "website": "https://univ-cotedazur.eu/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, IT, tabiiy fanlar, biznes, ta’lim, qishloq xo‘jaligi (o‘simliklarni himoya qilish), tibbiyot (miqdoriy biologiya va tibbiyot).",
+  "value": {
+   "value_text": "Fields of English-taught IdEx MSc programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business",
+    "education",
+    "agriculture",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.campusfrance.org/system/files/medias/documents/2026-03/pole_cote_dazur_en.pdf",
+    "quote": "Smart EdTech, Co-Creativity and Digital Tools for \nEducational Innovation",
+    "language": "en"
+   },
+   {
+    "url": "https://www.campusfrance.org/system/files/medias/documents/2026-03/pole_cote_dazur_en.pdf",
+    "quote": "BOOST-Plant Bioprotection and BioStimulation",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Grenoble Alpes University",
+  "name_uz": "Grenobl Alp universiteti",
+  "city": "Grenoble",
+  "website": "https://www.univ-grenoble-alpes.fr/english/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida, UGA IM2AG va Grenoble INP-Ensimag bilan birga): MSc Informatics (MoSIG), MSc Artificial Intelligence, M1 Applied Mathematics, M2 Industrial and Applied Mathematics (MSIAM), Master Cybersecurity (CySec), Master Operations Research, Combinatorics and Optimization (ORCO).",
+  "value": {
+   "value_text": "English-taught master programmes (informatics/mathematics)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Informatics MoSIG (EN)",
+    "MSc Artificial Intelligence (EN)",
+    "M1 Applied Mathematics (EN)",
+    "M2 MSc Industrial and Applied Mathematics MSIAM (EN)",
+    "Master Cybersecurity CySec (EN)",
+    "Master Operations Research, Combinatorics and Optimization ORCO (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://relint.imag.fr/MainEn/Programs",
+    "quote": "MoSIG is a highly competitive, two-year European Standard (LMD) graduate program, taught in English",
+    "language": "en"
+   },
+   {
+    "url": "https://relint.imag.fr/MainEn/Programs",
+    "quote": "Masters of Science Master of Science in Informatics (MoSIG) Master of Science in Artificial Intelligence (AI) Master of Applied Mathematics (M1 AM) Master of Science in Industrial and Applied Mathematics (M2 MSIAM)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Institut Polytechnique de Paris",
+  "name_uz": "Parij politexnika instituti (IP Paris)",
+  "city": "Palaiseau",
+  "website": "https://www.ip-paris.fr/en",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (École Polytechnique, ingliz tilida): Bachelor of Science – Mathematics & Computer Science, Mathematics & Economics, Mathematics & Physics (double major). Magistratura (MSc&T, ingliz tilida, 2 yil): Visual and Creative AI (ViCAI), Trustworthy and Responsible AI, Large Language Models, Graphs and Applications, AI for Markets and Quantitative Investment, Internet of Things: Innovation and Management, Environmental Engineering and Sustainability Management (EESM), Energy Environment (STEEM), Data and Economics for Public Policy, Economics, Data Analytics and Corporate Finance, Data Science and AI for Business (X-HEC).",
+  "value": {
+   "value_text": "English-taught Bachelor and MSc&T programmes (École Polytechnique, IP Paris member)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Mathematics & Computer Science (EN)",
+    "BSc Mathematics & Economics (EN)",
+    "BSc Mathematics & Physics (EN)",
+    "MSc&T Visual and Creative Artificial Intelligence (EN)",
+    "MSc&T Trustworthy and Responsible AI (EN)",
+    "MSc&T Large Language Models, Graphs and Applications (EN)",
+    "MSc&T AI for Markets and Quantitative Investment (EN)",
+    "MSc&T Internet of Things: Innovation and Management (EN)",
+    "MSc&T Environmental Engineering and Sustainability Management (EN)",
+    "MSc&T Energy Environment: Science Technology and Management STEEM (EN)",
+    "MSc&T Data and Economics for Public Policy (EN)",
+    "MSc&T Economics, Data Analytics and Corporate Finance (EN)",
+    "MSc&T Data Science and AI for Business (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://programmes.polytechnique.edu/en/master/msct-programs",
+    "quote": "Energy Environment: Science Technology and Management (STEEM) A program designed for aspiring leaders of the energy transition for leading manufacturers, innovative start-ups and public organizations. Read the details Two Years English September 15,500€ Per Year",
+    "language": "en"
+   },
+   {
+    "url": "https://programmes.polytechnique.edu/en/master/msct-programs",
+    "quote": "Double major in Mathematics & Computer Science Double major in Mathematics & Economics Double major in Mathematics & Physics",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Paris Cité University",
+  "name_uz": "Parij Site universiteti",
+  "city": "Paris",
+  "website": "https://u-paris.fr/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): Frontiers in Chemistry, Bioinformatics, Biomedical Engineering (BME-Paris), Cognitive Science, Computer Sciences – Distributed AI, Fundamental Physics (ICFP), Nanotechnologies and Quantum Devices, Neurosciences, Mathematics and Data Science, Earth and Planet Sciences (SECO), Comparative Law: Common Law, English Studies, Economics and Psychological Sciences, Computational Linguistics, Public Health, Brain Disorders (M2).",
+  "value": {
+   "value_text": "English-taught master programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Master Frontiers in Chemistry (EN)",
+    "Master Bioinformatics (EN)",
+    "Master Biomedical Engineering BME-Paris (EN)",
+    "Master Cognitive Science (EN)",
+    "Master Computer Sciences - Distributed Artificial Intelligence (EN)",
+    "Master Fundamental Physics ICFP (EN)",
+    "Master Fundamental Physics: Nanotechnologies and Quantum Devices (EN)",
+    "Master Neurosciences (EN)",
+    "Master Mathematics and Data Science (EN)",
+    "Master Earth and Planet Sciences - Satellites and Remote Sensing SECO (EN)",
+    "Master Comparative Law: Common Law (EN)",
+    "Master English Studies: Literature (EN)",
+    "Master Economics and Psychological Sciences (EN)",
+    "Master Linguistics: Computational Linguistics (EN)",
+    "Master Public Health - Comparative Effectiveness Research (EN)",
+    "Master 2 Brain Disorders (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://u-paris.fr/en/programs-taught-in-english/",
+    "quote": "Université Paris Cité offers degrees that are taught in English.",
+    "language": "en"
+   },
+   {
+    "url": "https://u-paris.fr/en/programs-taught-in-english/",
+    "quote": "MASTER IN NEUROSCIENCES MASTER IN MATHEMATICS AND DATA SCIENCE",
+    "language": "en"
+   },
+   {
+    "url": "https://u-paris.fr/en/programs-taught-in-english/",
+    "quote": "Humanities and social sciences MASTER IN COMPARATIVE LAW: COMMON LAW",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Paris-Saclay University",
+  "name_uz": "Parij-Sakle universiteti",
+  "city": "Gif-sur-Yvette",
+  "website": "https://www.universite-paris-saclay.fr/en",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida, M1/M2): Artificial Intelligence, Data, Knowledge and Hybrid AI (DKAI), Distributed, Parallel and Quantum Computing, Human Computer Interaction, Chemistry – International Track, Economics, Energy – International Track, Nuclear Engineering, Electrical Engineering (International track), Mechanics (International track), International Business and Sustainability (MIBS), Biomass Engineering for Bioeconomy, General Physics, Smart Aerospace and Autonomous Systems, Optimization, Technology of Semiconductor Devices.",
+  "value": {
+   "value_text": "English-taught master programmes (M1/M2)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "M1/M2 Artificial Intelligence (EN)",
+    "M1/M2 Data, Knowledge and Hybrid Artificial Intelligence DKAI (EN)",
+    "M1 Distributed, Parallel, and Quantum Computing (EN)",
+    "M1/M2 Human Computer Interaction (EN)",
+    "M1/M2 Chemistry - International Track (EN)",
+    "M1/M2 Economics (EN)",
+    "M1 Energy - International track (EN)",
+    "M1/M2 Nuclear Engineering (EN)",
+    "M1 International track in Electrical Engineering (EN)",
+    "M1 Mechanics - International track (EN)",
+    "M1/M2 International Business and Sustainability MIBS (EN)",
+    "M1/M2 Biomass Engineering for Bioeconomy (EN)",
+    "M1 General Physics (EN)",
+    "M2 Smart Aerospace and Autonomous Systems (EN)",
+    "M2 Optimization (EN)",
+    "M2 Technology of Semiconductor Devices (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universite-paris-saclay.fr/en/education/masters-programmes-taught-english",
+    "quote": "Master's Degree : Year 1 M1 Artificial intelligence M1 Biomass Engineering for Bioeconomy",
+    "language": "en"
+   },
+   {
+    "url": "https://www.universite-paris-saclay.fr/en/education/masters-programmes-taught-english",
+    "quote": "M1 Economics M1 Energy - International track M1 FIPDes (Food Innovation and Product Design) M1 General Physics",
+    "language": "en"
+   },
+   {
+    "url": "https://www.universite-paris-saclay.fr/en/education/masters-programmes-taught-english",
+    "quote": "M2 Smart Aerospace and Autonomous Systems",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "PSL University",
+  "name_uz": "PSL universiteti (Paris Sciences et Lettres)",
+  "city": "Paris",
+  "website": "https://psl.eu/en",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): International Bachelor of Science in AI. Magistratura (to‘liq ingliz tilida, M1+M2): Energy, BioMedical Engineering, Nuclear Energy, Cognitive Science, Earth and Planetary Science, Quantum Engineering, Materials Science and Engineering, Space Science and Technology, Chemistry, Physics (ICFP), Computer Science, Artificial Intelligence and Society, Analysis and Policy in Economics, Applied Economics, Quantitative Economics, Finance.",
+  "value": {
+   "value_text": "Programmes taught entirely in English",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "International Bachelor of Science in AI (EN)",
+    "Master Energy (EN)",
+    "Master BioMedical Engineering (EN)",
+    "Master Nuclear Energy (EN)",
+    "Master Cognitive Science (EN)",
+    "Master Earth and Planetary Science, Environment (EN)",
+    "Master Quantum Engineering (EN)",
+    "Master Materials Science and Engineering (EN)",
+    "Master Space Science and Technology (EN)",
+    "Master Chemistry (EN)",
+    "Master Physics ICFP track (EN)",
+    "Master Computer Science (EN)",
+    "Master Artificial Intelligence and Society (EN)",
+    "Master Analysis and Policy in Economics (EN)",
+    "Master Quantitative Economics (EN)",
+    "Master Finance (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://psl.eu/en/programs-and-tracks-taught-english",
+    "quote": "Listed below are PSL Master's programs taught entirely in English during the full length of the program (M1+M2).",
+    "language": "en"
+   },
+   {
+    "url": "https://psl.eu/en/programs-and-tracks-taught-english",
+    "quote": "Science and Engineering Energy English B2 BioMedical Engineering (ST4Health) English C1 Nuclear Energy Cognitive Science",
+    "language": "en"
+   },
+   {
+    "url": "https://psl.eu/en/programs-and-tracks-taught-english",
+    "quote": "Undergraduate program fully taught in English International Bachelor of Science in AI",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Sciences Po",
+  "name_uz": "Sciences Po (Parij siyosiy tadqiqotlar instituti)",
+  "city": "Paris",
+  "website": "https://www.sciencespo.fr/en/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Bachelor – Africa, Asia-Pacific, Mediterranean-Middle East, North America minorlari. Magistratura (ingliz tilida): International Security, International Governance and Diplomacy, International Economic Policy, International Development, Human Rights and Humanitarian Action, Environmental Policy, European Affairs, Public Policy, Finance and Strategy, International Business and Sustainability, Economic Law, Urban Governance, Economics, Political Science, Ecological Transition. PhD: Economics (ingliz tilida).",
+  "value": {
+   "value_text": "English-taught bachelor and master programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor - Asia-Pacific Minor (EN)",
+    "Bachelor - North America Minor (EN)",
+    "Master International Security (EN)",
+    "Master International Governance and Diplomacy (EN)",
+    "Master International Economic Policy (EN)",
+    "Master International Development (EN)",
+    "Master Human Rights and Humanitarian Action (EN)",
+    "Master Environmental Policy (EN)",
+    "Master European Affairs (EN)",
+    "Master Public Policy (EN)",
+    "Master Finance and Strategy (EN)",
+    "Master International Business and Sustainability (EN)",
+    "Master Economic Law (EN)",
+    "Master Urban Governance, Policy and Planning (EN)",
+    "Master Economics (EN)",
+    "Master Political Science (EN)",
+    "Master Ecological Transition, Risks and Governance (EN)",
+    "PhD Economics (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sciencespo.fr/en/programmes-english",
+    "quote": "Paris School of International Affairs (PSIA) Master in International Security Master in International Governance and Diplomacy Master in International Economic Policy",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sciencespo.fr/en/programmes-english",
+    "quote": "School of Public Affairs Master in European Affairs Master in Public Policy",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sciencespo.fr/en/programmes-english",
+    "quote": "Sciences Po’s three-year Bachelor’s programme offers regional minors taught entirely in English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Sciences Po",
+  "name_uz": "Sciences Po (Parij siyosiy tadqiqotlar instituti)",
+  "city": "Paris",
+  "website": "https://www.sciencespo.fr/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2024 reytingida 319-o‘rin; QS fanlar bo‘yicha reytingida Politics yo‘nalishida dunyoda 2–3-o‘rin.",
+  "value": {
+   "value_text": "QS 2024",
+   "number_min": 319,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sciences_Po",
+    "quote": "In 2024, its global ranking in the QS World University Rankings decreased to the 319th rank.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Sorbonne University",
+  "name_uz": "Sorbonna universiteti",
+  "city": "Paris",
+  "website": "https://www.sorbonne-universite.fr/en",
+  "attribute": "programs",
+  "value_uz": "Magistratura (to‘liq ingliz tilida; ingliz tilidagi bakalavr dasturlari yo‘q): Paris Physics Master, Computational Mechanics (CompMech), From Fundamental Molecular Biosciences to Biotherapies, EIT Digital Cloud and Network Infrastructure, Computer Science – Digital International Program (DIGIT), Computer Science – Bioinformatics and Modeling (BIMM), Computer Science – Quantum Information, WaveWiCom (M2, simsiz aloqa), High Performance Computing (EUMaster4HPC).",
+  "value": {
+   "value_text": "Master programmes taught entirely in English (no English bachelor)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Master Paris Physics Master (EN)",
+    "Master Computational Mechanics CompMech (EN)",
+    "Master From Fundamental Molecular Biosciences to Biotherapies (EN)",
+    "Master EIT Digital Cloud and Network Infrastructure (EN)",
+    "Master Computer Science: Digital International Program DIGIT (EN)",
+    "Master Computer Science: Bioinformatics and Modeling BIMM (EN)",
+    "Master Computer Science: Quantum Information (EN)",
+    "M2 Waves and Devices for Advanced Wireless Communication Systems WaveWiCom (EN)",
+    "Master High Performance Computing EUMaster4HPC (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sorbonne-universite.fr/en/programs-english",
+    "quote": "Sorbonne University is proud to offer a range of world class master's programs taught entirely in English. Currently, no undergraduate degrees are offered in English.",
+    "language": "en"
+   },
+   {
+    "url": "https://sorbonne-universite.fr/en/programs-english",
+    "quote": "WaveWiCom is a one-year master's programme (M2) taught in English to train high-skilled electrical engineers",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "University of Bordeaux",
+  "name_uz": "Bordo universiteti",
+  "city": "Bordeaux",
+  "website": "https://www.u-bordeaux.fr/en",
+  "attribute": "programs",
+  "value_uz": "Magistratura (100% ingliz tilida): Business Administration, International Business Management, European Business Administration, Economic Affairs, Analytical Chemistry for Drugs and Natural Products, Pharmacovigilance and Pharmacoepidemiology (EU2P), Wine Tourism Innovation (WINTOUR), Advanced Materials Innovative Recycling (AMIR), Algebra, Geometry and Number Theory (ALGANT), AI for Image Processing and Computer Vision (IPCVai), Biology Agrosciences, Enterprise Engineering, Neuroscience (Neurasmus, NeuroBIM), Physical Chemistry and Chemical Physics, Polymer Sciences, TFMASA (aeronavtika).",
+  "value": {
+   "value_text": "International master programmes taught 100% in English",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Master Business Administration (EN)",
+    "Master International Business Management (EN)",
+    "Master Economic Affairs (EN)",
+    "Master Pharmacovigilance and Pharmacoepidemiology EU2P (EN)",
+    "Master Wine Tourism Innovation WINTOUR (EN)",
+    "Master Advanced Materials Innovative Recycling AMIR (EN)",
+    "Master Algebra, Geometry and Number Theory ALGANT (EN)",
+    "Master Artificial Intelligence for Image Processing and Computer Vision IPCVai (EN)",
+    "Master Biology Agrosciences (EN)",
+    "Master Enterprise Engineering (EN)",
+    "Master Neuroscience - Neurasmus (EN)",
+    "Master Physical Chemistry and Chemical Physics PCCP (EN)",
+    "Master Polymer Sciences (EN)",
+    "Master Transfers-Fluids-Materials in Aeronautics TFMASA (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.u-bordeaux.fr/en/international/come-to-bordeaux/international-students/international-study-programmes/masters-english",
+    "quote": "With its selection of international Master programmes, the University of Bordeaux offers you a unique opportunity for high-level education 100% in English",
+    "language": "en"
+   },
+   {
+    "url": "https://www.u-bordeaux.fr/en/international/come-to-bordeaux/international-students/international-study-programmes/masters-english",
+    "quote": "International Business Management This international Master programme provides both theory and practical knowledge for management within the international environment.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.u-bordeaux.fr/en/international/come-to-bordeaux/international-students/international-study-programmes/masters-english",
+    "quote": "Algebra, Geometry and Number Theory - ALGANT This international Master programme provides a study and research track in pure mathematics",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "University of Bordeaux",
+  "name_uz": "Bordo universiteti",
+  "city": "Bordeaux",
+  "website": "https://www.u-bordeaux.fr/en",
+  "attribute": "fields_offered",
+  "value_uz": "Biznes, ijtimoiy fanlar (iqtisodiyot), tabiiy fanlar, tibbiyot/farmatsevtika, muhandislik, IT (sun’iy intellekt), qishloq xo‘jaligi (agrofanlar, vinochilik).",
+  "value": {
+   "value_text": "Fields of English-taught master programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "social_sciences",
+    "natural_sciences",
+    "medicine",
+    "engineering",
+    "it",
+    "agriculture"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.u-bordeaux.fr/en/international/come-to-bordeaux/international-students/international-study-programmes/masters-english",
+    "quote": "International Business Management This international Master programme provides both theory and practical knowledge for management within the international environment.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.u-bordeaux.fr/en/international/come-to-bordeaux/international-students/international-study-programmes/masters-english",
+    "quote": "Algebra, Geometry and Number Theory - ALGANT This international Master programme provides a study and research track in pure mathematics",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "University of Montpellier",
+  "name_uz": "Monpelye universiteti",
+  "city": "Montpellier",
+  "website": "https://www.umontpellier.fr/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (IDIL, 100% ingliz tilida): Applied Ecological and Evolutionary Sciences, Chemistry for Healthcare, Protection and Nutrition, Comparative Politics and Public Policy, Earth and Water under Global Change (AWARE), Eco-epidemiology of Emerging Diseases, Digital and Movement Sciences for Health (DigiMove), Management and Sustainable Transition (MaST), Modeling Biological and Environmental Systems (MoBiEn), Photonic and Electronic Sensors for Environment and Health, Plant and Microbiological Sciences for the Agro-Environment, Sciences for Human Health (SH2); CHARM-EU Global Challenges for Sustainable Development.",
+  "value": {
+   "value_text": "IDIL graduate programme masters taught 100% in English",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Master Applied Ecological and Evolutionary Sciences (EN)",
+    "Master Chemistry for Healthcare, Protection and Nutrition (EN)",
+    "Master Comparative Politics and Public Policy (EN)",
+    "Master Earth and Water under Global Change AWARE (EN)",
+    "Master Eco-epidemiology of Emerging Diseases (EN)",
+    "Master Digital and Movement Sciences for Health DigiMove (EN)",
+    "Master Management and Sustainable Transition MaST (EN)",
+    "Master Modeling Biological and Environmental Systems MoBiEn (EN)",
+    "Master Photonic and Electronic Sensors for the Environment and Health (EN)",
+    "Master Plant and Microbiological Sciences for the Agro-Environment (EN)",
+    "Master Sciences for Human Health SH2 (EN)",
+    "Master Global Challenges for Sustainable Development CHARM-EU (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.umontpellier.fr/en/international/les-enseignements-en-anglais-a-luniversite-de-montpellier",
+    "quote": "IDIL currently brings together 13 Masters courses 100% taught-in-English in a wide range of disciplines, from bio-health to political science, chemistry, agronomy, electronics, water and earth sciences, engineering, management and microbiology.",
+    "language": "en"
+   },
+   {
+    "url": "https://idil.edu.umontpellier.fr/en/courses/",
+    "quote": "The “Management and Sustainable Transition” (MaST) master’s program aims to train management students through research",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "University of Montpellier",
+  "name_uz": "Monpelye universiteti",
+  "city": "Montpellier",
+  "website": "https://www.umontpellier.fr/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Tabiiy fanlar (biologiya, kimyo, ekologiya, yer fanlari), tibbiyot (bio-sog‘liq), ijtimoiy fanlar (siyosatshunoslik), qishloq xo‘jaligi (agronomiya), muhandislik (elektronika), biznes (menejment), IT (ma’lumotlar fani).",
+  "value": {
+   "value_text": "Fields of 100% English-taught IDIL masters",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "medicine",
+    "social_sciences",
+    "agriculture",
+    "engineering",
+    "business",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.umontpellier.fr/en/international/les-enseignements-en-anglais-a-luniversite-de-montpellier",
+    "quote": "IDIL currently brings together 13 Masters courses 100% taught-in-English in a wide range of disciplines, from bio-health to political science, chemistry, agronomy, electronics, water and earth sciences, engineering, management and microbiology.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "University of Strasbourg",
+  "name_uz": "Strasburg universiteti",
+  "city": "Strasbourg",
+  "website": "https://en.unistra.fr/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): Earth and Planetary Sciences, Biotechnology (Biopharmaceuticals, Data Science), Physics (Astrophysics and Data Science, Quantum technologies), Materials Science (Polymer Science), Chemistry (Chemical Informatics, Drug Design), Life Sciences (Bioinformatics, Immunology, Microbiology, Neuroscience), Computer Science (Data Science and AI, Image and 3D, Software Engineering), International Biomedicine, International Relations, Human Rights Law, Finance, Data Science for Economics and Business, European Management Studies, Supply Chain Management, International Management and Trade.",
+  "value": {
+   "value_text": "Master tracks taught in English",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Master Earth and Planetary Sciences, Environment (EN)",
+    "Master Biotechnology - Biotechnology and Data Science (EN)",
+    "Master Physics - Astrophysics and Data Science (EN)",
+    "Master Physics - Quantum Technologies (EN)",
+    "International Master Polymer Science (EN)",
+    "Master Chemistry - Chemical Informatics (EN)",
+    "Master Chemistry - Chemistry, Biology, and Drug Design (EN)",
+    "Master Life Sciences - Immunology and Inflammation (EN)",
+    "Master Computer Science - Knowledge, Data Science and AI CODIA (EN)",
+    "Master Computer Science - Software Science and Engineering (EN)",
+    "International Master Biomedicine (EN)",
+    "Master International Relations - Defense, Intelligence and International Security (EN)",
+    "Master Human Rights Law in a Changing World (EN)",
+    "Master Finance - Corporate Strategy and Finance in Europe (EN)",
+    "Master Economic Analysis - Data Science for Economics and Business (EN)",
+    "Master Management - Supply Chain Management (EN)",
+    "Master Business Administration - European Management Studies (EN)",
+    "Master International Management and Trade - International Project Management (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international-welcome.unistra.fr/apply-to-the-university-of-strasbourg/courses-of-the-university-of-strasbourg/courses-taught-in-english/masters-degrees-taught-in-english/",
+    "quote": "Master's in Computer Science Knowledge, Data Science, and Artificial Intelligence (CODIA) Image and 3D (I3D)",
+    "language": "en"
+   },
+   {
+    "url": "https://international-welcome.unistra.fr/apply-to-the-university-of-strasbourg/courses-of-the-university-of-strasbourg/courses-taught-in-english/masters-degrees-taught-in-english/",
+    "quote": "Master's in Economic Analysis and Policy Data Science for Economics and Business",
+    "language": "en"
+   },
+   {
+    "url": "https://international-welcome.unistra.fr/apply-to-the-university-of-strasbourg/courses-of-the-university-of-strasbourg/courses-taught-in-english/masters-degrees-taught-in-english/",
+    "quote": "Master's in Physics Astrophysics and Data Science Cell Physics",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "Dublin City University",
+  "name_uz": "Dublin shahar universiteti (DCU)",
+  "city": "Dublin",
+  "website": "https://www.dcu.ie/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida; sentyabr va yanvar qabuli): MSc Management (Strategy), MSc Business Analytics and Artificial Intelligence, MSc Finance, MEng Electronic and Computer Engineering, MSc Electronic and Computer Technology, MEng Mechanical and Manufacturing Engineering, MSc Computing (Data Analytics), MSc Computing (Artificial Intelligence).",
+  "value": {
+   "value_text": "English-taught master programmes (incl. January intake)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Management (Strategy) (EN)",
+    "MSc Business Analytics and Artificial Intelligence (EN)",
+    "MSc Finance (EN)",
+    "MEng Electronic and Computer Engineering (EN)",
+    "MSc Electronic and Computer Technology (EN)",
+    "MEng Mechanical and Manufacturing Engineering (EN)",
+    "MSc Computing (Data Analytics) (EN)",
+    "MSc Computing (Artificial Intelligence) (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.dcu.ie/global/januaryintake",
+    "quote": "offers three Master's programmes commencing in January: MSc in Management (Strategy) , MSc in Business Analytics and Artificial Intelligence and MSc in Finance.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.dcu.ie/global/januaryintake",
+    "quote": "DCU's Faculty of Engineering and Computing offers five Master's programmes commencing in January: MEng in Electronic and Computer Engineering, MSc in Electronic and Computer Technology, MEng in Mechanical and Manufacturing Engineering, MSc in Computing (Data Analytics) and MSc in Computing (Artificial Intelligence).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "Maynooth University",
+  "name_uz": "Meynut universiteti",
+  "city": "Maynooth",
+  "website": "https://www.maynoothuniversity.ie/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida, 2025/26, xalqaro to‘lov odatda 16 000–18 000 EUR): MSc Business, MSc Finance, MSc Business Analytics, MSc Digital Marketing, MSc International Business, MSc Supply Chain Management, MBA, MSc Computer Science (Software Engineering), MSc Computer Science (Applied), MSc Robotics and Embedded AI, MSc Economics, MSc Immunology and Global Health, MA Anthropology, MSocSc Social Science (Rights and Social Policy), Master of Education.",
+  "value": {
+   "value_text": "English-taught postgraduate programmes 2025/26",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Business (EN)",
+    "MSc Finance (EN)",
+    "MSc Business Analytics (EN)",
+    "MSc Digital Marketing (EN)",
+    "MSc International Business (EN)",
+    "MSc Supply Chain Management (EN)",
+    "MBA (EN)",
+    "MSc Computer Science (Software Engineering) (EN)",
+    "MSc Computer Science (Applied) (EN)",
+    "MSc Robotics and Embedded AI (EN)",
+    "MSc Economics (EN)",
+    "MSc Immunology & Global Health (EN)",
+    "MA Anthropology (EN)",
+    "MSocSc Social Science (Rights and Social Policy) (EN)",
+    "Master of Education (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.maynoothuniversity.ie/sites/default/files/assets/document/2025.26%20Postgraduate%20EU%20&%20International%20Fees%20List%20(24.02.25)%20V.4%20CHR.pdf",
+    "quote": "MSc IMMUNOLOGY & GLOBAL HEALTH full-time MHD50 7,500 150 7,650 17,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.maynoothuniversity.ie/sites/default/files/assets/document/2025.26%20Postgraduate%20EU%20&%20International%20Fees%20List%20(24.02.25)%20V.4%20CHR.pdf",
+    "quote": "MSc BUSINESS ANALYTICS full-time MH48D 9,500 150 9,650 18,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.maynoothuniversity.ie/sites/default/files/assets/document/2025.26%20Postgraduate%20EU%20&%20International%20Fees%20List%20(24.02.25)%20V.4%20CHR.pdf",
+    "quote": "MSC ROBOTICS AND EMBEDDED AI full-time MHJ20 7,400 150 7,550 18,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "Maynooth University",
+  "name_uz": "Meynut universiteti",
+  "city": "Maynooth",
+  "website": "https://www.maynoothuniversity.ie/",
+  "attribute": "fields_offered",
+  "value_uz": "Biznes, IT (kompyuter fanlari), muhandislik (robototexnika), ijtimoiy fanlar (iqtisodiyot, antropologiya, ijtimoiy siyosat), gumanitar fanlar, ta’lim, tabiiy fanlar (biologiya/immunologiya).",
+  "value": {
+   "value_text": "Fields with postgraduate programmes open to non-EU students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "it",
+    "engineering",
+    "social_sciences",
+    "humanities",
+    "education",
+    "natural_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.maynoothuniversity.ie/sites/default/files/assets/document/2025.26%20Postgraduate%20EU%20&%20International%20Fees%20List%20(24.02.25)%20V.4%20CHR.pdf",
+    "quote": "MSc BUSINESS ANALYTICS full-time MH48D 9,500 150 9,650 18,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.maynoothuniversity.ie/sites/default/files/assets/document/2025.26%20Postgraduate%20EU%20&%20International%20Fees%20List%20(24.02.25)%20V.4%20CHR.pdf",
+    "quote": "MSc ECONOMICS full-time MHH52 7,400 150 7,550 16,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.maynoothuniversity.ie/sites/default/files/assets/document/2025.26%20Postgraduate%20EU%20&%20International%20Fees%20List%20(24.02.25)%20V.4%20CHR.pdf",
+    "quote": "MASTER OF EDUCATION full-time MH52G 7,900 150 8,050 16,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "Trinity College Dublin",
+  "name_uz": "Dublin Triniti kolleji (TCD)",
+  "city": "Dublin",
+  "website": "https://www.tcd.ie/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida, asosan 1 yil): M.Sc. Computer Science (Data Science, Intelligent Systems, Future Networked Systems, AR/VR), M.Sc. Business Analytics and AI for Management, M.Sc. Finance, M.Sc. Financial Risk Management, M.Sc. Management, M.Sc. International Management, M.Sc. Economics, M.Sc. Biomedical Engineering, M.Sc. Mechanical Engineering, M.Sc. Energy Science, M.Sc. Neuroscience, M.Sc. International Politics, LL.M. International and Comparative Law, LL.M. International and European Business Law.",
+  "value": {
+   "value_text": "English-taught postgraduate programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Computer Science - Data Science (EN)",
+    "MSc Computer Science - Intelligent Systems (EN)",
+    "MSc Computer Science - Future Networked Systems (EN)",
+    "MSc Business Analytics and AI for Management (EN)",
+    "MSc Finance (EN)",
+    "MSc Financial Risk Management (EN)",
+    "MSc Management (EN)",
+    "MSc International Management (EN)",
+    "MSc Economics (EN)",
+    "MSc Biomedical Engineering (EN)",
+    "MSc Mechanical Engineering (EN)",
+    "MSc Energy Science (EN)",
+    "MSc Neuroscience (EN)",
+    "MSc International Politics (EN)",
+    "LLM International and Comparative Law (EN)",
+    "LLM International and European Business Law (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tcd.ie/courses/postgraduate/az/",
+    "quote": "Business Analytics and AI for Management (M.Sc.) 1 year full time or 2 years part time.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tcd.ie/courses/postgraduate/az/",
+    "quote": "International and Comparative Law (LL.M.) 1 year full-time",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tcd.ie/courses/postgraduate/az/",
+    "quote": "Biomedical Engineering (M.Sc. / P.Grad.Dip.) 1 year full-time 20 Places",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "University College Cork",
+  "name_uz": "Kork universitet kolleji (UCC)",
+  "city": "Cork",
+  "website": "https://www.ucc.ie/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida, 1 yil, 2026/27): MSc Business Analytics, MSc Business Economics, MSc Finance (Investment and Asset Management), MSc Finance (Banking and Risk Management), MSc International Sustainable Business, MSc Food Business and Innovation, MSc Information Systems for Business Performance, MSc Management & Marketing, MSc Human Resource Management, MSc Government and Politics, MSc International Public Policy and Diplomacy, LLM Law (Business Law), LLM Law (International Human Rights Law), MA International Relations, MSc Pharmaceutical Regulatory Sciences.",
+  "value": {
+   "value_text": "English-taught taught-master programmes 2026/27",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Business Analytics (EN)",
+    "MSc Business Economics (EN)",
+    "MSc Finance (Investment and Asset Management) (EN)",
+    "MSc Finance (Banking and Risk Management) (EN)",
+    "MSc International Sustainable Business (EN)",
+    "MSc Food Business and Innovation (EN)",
+    "MSc Information Systems for Business Performance (EN)",
+    "MSc Human Resource Management (EN)",
+    "MSc Government and Politics (EN)",
+    "MSc International Public Policy and Diplomacy (EN)",
+    "LLM Law (Business Law) (EN)",
+    "LLM Law (International Human Rights Law and Public Policy) (EN)",
+    "MA International Relations (EN)",
+    "MSc Pharmaceutical Regulatory Sciences (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucc.ie/en/financeoffice/fees/schedules/postgraduateeuandinternationalfees202627/",
+    "quote": "1 Yr FT COBL Business Analytics - MSc €10,800 N/A €22,300",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucc.ie/en/financeoffice/fees/schedules/postgraduateeuandinternationalfees202627/",
+    "quote": "Government and Politics - MSc €9,400 €5,400 €18,500",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucc.ie/en/financeoffice/fees/schedules/postgraduateeuandinternationalfees202627/",
+    "quote": "COBL Law (Business Law) - LLM €9,200 €5,600 €19,700",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "University College Dublin",
+  "name_uz": "Dublin universitet kolleji (UCD)",
+  "city": "Dublin",
+  "website": "https://www.ucd.ie/global/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida, UCD Science, 2027 qabul): MSc Biotechnology, MSc Biotechnology & Business, MSc Biotherapeutics, MSc Biomolecular Data Analytics & AI, MSc Regulatory Affairs & Toxicology, MSc Advanced Synthetic Chemistry, MSc Applied Environmental Science, MSc Global Change: Ecosystem Science & Policy, MSc Actuarial Science, MSc Data Science, MSc Data & Computational Science, MSc Financial Mathematics, MSc Statistical Data Science, MSc Artificial Intelligence for Weather & Climate Change.",
+  "value": {
+   "value_text": "English-taught masters (College of Science, entry 2027)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Biotechnology (EN)",
+    "MSc Biotechnology & Business (EN)",
+    "MSc Biotherapeutics (EN)",
+    "MSc Biomolecular Data Analytics & AI (EN)",
+    "MSc Regulatory Affairs & Toxicology (EN)",
+    "MSc Advanced Synthetic Chemistry (EN)",
+    "MSc Applied Environmental Science (EN)",
+    "MSc Global Change: Ecosystem Science & Policy (EN)",
+    "MSc Actuarial Science (EN)",
+    "MSc Data Science (EN)",
+    "MSc Data & Computational Science (EN)",
+    "MSc Financial Mathematics (EN)",
+    "MSc Statistical Data Science (EN)",
+    "MSc Artificial Intelligence for Weather & Climate Change (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucd.ie/science/t4media/ucdscience_grad_courses.pdf",
+    "quote": "TAUGHT MASTERS COURSES 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucd.ie/science/t4media/ucdscience_grad_courses.pdf",
+    "quote": "Biotechnology 5\nBiotechnology & Business 6\nBiotherapeutics 7",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucd.ie/science/t4media/ucdscience_grad_courses.pdf",
+    "quote": "Data Science 22\nData & Computational Science 23\nFinancial Mathematics 24",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "University of Galway",
+  "name_uz": "Golvey universiteti",
+  "city": "Galway",
+  "website": "https://www.universityofgalway.ie/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): MSc Business Analytics, MSc Corporate Finance, MEconSc International Finance, MSc International Management, MSc Digital Marketing, MSc Human Resource Management, MSc Information Systems Management, MSc Cybersecurity Risk Management, MSc International Accounting and Analytics, MSc Management and Sustainability, MSc Global Environmental Economics, MSc Health Economics, MSc Clinical Neuroscience, LLM International Business Law, LLM International Criminal Law, LLM Law and Digital Innovation, MA Public Policy.",
+  "value": {
+   "value_text": "English-taught postgraduate programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Business Analytics (EN)",
+    "MSc Corporate Finance (EN)",
+    "MEconSc International Finance (EN)",
+    "MSc International Management (EN)",
+    "MSc Digital Marketing (EN)",
+    "MSc Human Resource Management (EN)",
+    "MSc Information Systems Management (EN)",
+    "MSc Cybersecurity Risk Management (EN)",
+    "MSc International Accounting and Analytics (EN)",
+    "MSc Management and Sustainability (EN)",
+    "MSc Global Environmental Economics (EN)",
+    "MSc Clinical Neuroscience (EN)",
+    "LLM International Business Law (EN)",
+    "LLM International Criminal Law (EN)",
+    "LLM Law and Digital Innovation (EN)",
+    "MA Public Policy (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universityofgalway.ie/student-fees/how-much/postgraduate-fees/",
+    "quote": "Business Analytics (MSc) €11,840 p.a. 2026/27 €21,640 p.a.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.universityofgalway.ie/student-fees/how-much/postgraduate-fees/",
+    "quote": "International Business Law (LLM) €9,083 p.a. 2027/28 €21,150 p.a. 2027/28",
+    "language": "en"
+   },
+   {
+    "url": "https://www.universityofgalway.ie/student-fees/how-much/postgraduate-fees/",
+    "quote": "Clinical Neuroscience (MSc) €9,300 p.a. 2027/28 €21,150 p.a.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "University of Limerick",
+  "name_uz": "Limerik universiteti",
+  "city": "Limerick",
+  "website": "https://www.ul.ie/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida, 2026/27, EIdan tashqari to‘lov): MSc Business Analytics (20 400 EUR), MSc Finance, MSc Accounting, MSc International Management & Global Business, MSc Economics and Policy Analysis, MSc Project Management (18 400 EUR), MEng Computer Engineering, MEng Computer Vision and AI, MEng Information & Network Security, MSc Advanced Engineering Materials (20 400–20 800 EUR), MSc Public Health, MSc Psychological Science, LLM International Commercial Law, MA International Studies, MA Peace & Development Studies (18 600 EUR).",
+  "value": {
+   "value_text": "English-taught postgraduate programmes 2026/27",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Business Analytics (EN)",
+    "MSc Finance (EN)",
+    "MSc Accounting (EN)",
+    "MSc International Management & Global Business (EN)",
+    "MSc Economics and Policy Analysis (EN)",
+    "MSc Project Management (EN)",
+    "MEng Computer Engineering (EN)",
+    "MEng Computer Vision and Artificial Intelligence (EN)",
+    "MEng Information & Network Security (EN)",
+    "MSc Advanced Engineering Materials (EN)",
+    "MSc Public Health (EN)",
+    "MSc Psychological Science (EN)",
+    "LLM International Commercial Law (EN)",
+    "MA International Studies (EN)",
+    "MA Peace & Development Studies (EN)",
+    "Professional Master of Education (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ul.ie/fees/course-fees/postgraduate-fees/postgraduate-taught-fees-2026-2027",
+    "quote": "Master of Science in Business Analytics €12200 €20400",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ul.ie/fees/course-fees/postgraduate-fees/postgraduate-taught-fees-2026-2027",
+    "quote": "Master of Engineering in Computer Vision and Artificial Intelligence €8200 €20400",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ul.ie/fees/course-fees/postgraduate-fees/postgraduate-taught-fees-2026-2027",
+    "quote": "Master of Laws in International Commercial Law €7996 €18600",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "University of Limerick",
+  "name_uz": "Limerik universiteti",
+  "city": "Limerick",
+  "website": "https://www.ul.ie/",
+  "attribute": "fields_offered",
+  "value_uz": "Biznes, muhandislik, IT (kompyuter ko‘rish va AI, tarmoq xavfsizligi), tibbiyot/sog‘liqni saqlash (jamoat salomatligi, fizioterapiya), ijtimoiy fanlar (psixologiya, siyosat), gumanitar fanlar, huquq, ta’lim, san’at (musiqa).",
+  "value": {
+   "value_text": "Fields with taught postgraduate programmes open to non-EU students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "engineering",
+    "it",
+    "medicine",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ul.ie/fees/course-fees/postgraduate-fees/postgraduate-taught-fees-2026-2027",
+    "quote": "Master of Science in Business Analytics €12200 €20400",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ul.ie/fees/course-fees/postgraduate-fees/postgraduate-taught-fees-2026-2027",
+    "quote": "Master of Laws in International Commercial Law €7996 €18600",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ul.ie/fees/course-fees/postgraduate-fees/postgraduate-taught-fees-2026-2027",
+    "quote": "Master of Science in Public Health €8100 €16000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ul.ie/fees/course-fees/postgraduate-fees/postgraduate-taught-fees-2026-2027",
+    "quote": "Professional Master of Education €5800 €10500",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Eindhoven University of Technology",
+  "name_uz": "Eyndxoven texnologiya universiteti (TU/e)",
+  "city": "Eindhoven",
+  "website": "https://www.tue.nl/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (MSc, ingliz tilida, 2 yil): Applied Physics, Architecture, Building and Planning, Artificial Intelligence and Engineering Systems, Automotive Technology, Biomedical Engineering, Chemical Engineering, Computer Science and Engineering, Construction Management and Engineering, Data Science and Artificial Intelligence, Data Science in Business and Entrepreneurship, Electrical Engineering, Embedded Systems.",
+  "value": {
+   "value_text": "Master programmes (English-taught)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Applied Physics (EN)",
+    "MSc Architecture, Building and Planning (EN)",
+    "MSc Artificial Intelligence and Engineering Systems (EN)",
+    "MSc Automotive Technology (EN)",
+    "MSc Biomedical Engineering (EN)",
+    "MSc Chemical Engineering (EN)",
+    "MSc Computer Science and Engineering (EN)",
+    "MSc Construction Management and Engineering (EN)",
+    "MSc Data Science and Artificial Intelligence (EN)",
+    "MSc Data Science in Business and Entrepreneurship (EN)",
+    "MSc Electrical Engineering (EN)",
+    "MSc Embedded Systems (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tue.nl/en/education/graduate-school/master-programs",
+    "quote": "Master Artificial Intelligence and Engineering Systems Includes 6 tracks with a focus on AI in robotics, mobility, healthcare, smart cities, scientific research and manufacturing.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tue.nl/en/education/graduate-school/master-programs",
+    "quote": "Master Applied Physics Includes 7 specializations, offering focus areas such as Biophysics, Photonics, and Quantum Science & Technology.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Leiden University",
+  "name_uz": "Leyden universiteti",
+  "city": "Leiden",
+  "website": "https://www.universiteitleiden.nl/en",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida, 2027/28): MSc Computer Science, MSc Statistics and Data Science, MSc Quantum Information Science & Technology, MSc Astronomy, MSc Physics, MSc Mathematics, MSc Chemistry, MSc Bio-Pharmaceutical Sciences, MSc Biology, MSc Industrial Ecology, MSc Crisis and Security Management, Advanced MSc International Relations and Diplomacy, MSc Public Administration, Advanced LL.M. European and International Business Law, Advanced LL.M. Law and Digital Technologies, MSc Political Science, MSc Psychology.",
+  "value": {
+   "value_text": "English-taught master programmes (brochure 2027-2028)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Computer Science (EN)",
+    "MSc Statistics and Data Science (EN)",
+    "MSc Quantum Information Science & Technology (EN)",
+    "MSc Astronomy (EN)",
+    "MSc Physics (EN)",
+    "MSc Mathematics (EN)",
+    "MSc Chemistry (EN)",
+    "MSc Bio-Pharmaceutical Sciences (EN)",
+    "MSc Industrial Ecology (EN)",
+    "MSc Crisis and Security Management (EN)",
+    "Advanced MSc International Relations and Diplomacy (EN)",
+    "MSc Public Administration (EN)",
+    "Advanced LLM European and International Business Law (EN)",
+    "Advanced LLM Law and Digital Technologies (EN)",
+    "MSc Political Science (EN)",
+    "MSc Psychology (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://brochures.leidenuniv.nl/ul-master-brochure-2027-2028/overview-of-master-s-programmes/",
+    "quote": "These institutes offer thirteen English taught master’s programmes. Astronomy (8 specialisations) Biology (7 specialisations) Bio-Pharmaceutical Sciences (5 specialisations) Chemistry (5 specialisations) Computer Science (9 specialisations)",
+    "language": "en"
+   },
+   {
+    "url": "https://brochures.leidenuniv.nl/ul-master-brochure-2027-2028/overview-of-master-s-programmes/",
+    "quote": "Crisis and Security Management (6 specialisations) International Relations and Diplomacy (advanced MSc)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Tilburg University",
+  "name_uz": "Tilburg universiteti",
+  "city": "Tilburg",
+  "website": "https://www.tilburguniversity.edu/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (50 dan ortiq dastur to‘liq ingliz tilida, asosan 1 yil): MSc Finance, MSc Data Science and Society, LLM Law and Technology, LLM Environmental Law and Justice, MSc Supply Chain Management, MSc Economic Psychology, MSc Work and Organizational Psychology, MSc Positive Psychology and Well-being, MSc Clinical Neuropsychology, Research Master Psychology: Individual Differences and Assessment, MA Christianity and Society.",
+  "value": {
+   "value_text": "English-taught master programmes (more than 50 in English)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Finance (EN)",
+    "MSc Data Science and Society (EN)",
+    "LLM Law and Technology (EN)",
+    "LLM Environmental Law and Justice (EN)",
+    "MSc Supply Chain Management (EN)",
+    "MSc Economic Psychology (EN)",
+    "MSc Work and Organizational Psychology (EN)",
+    "MSc Positive Psychology and Well-being (EN)",
+    "MSc Clinical Neuropsychology (EN)",
+    "Research Master Psychology: Individual Differences and Assessment (EN)",
+    "MA Christianity and Society (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tilburguniversity.edu/education/masters-programs",
+    "quote": "Tilburg University offers more than 50 graduate programs fully in English, preparing you for a career that matters.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tilburguniversity.edu/education/masters-programs",
+    "quote": "Supply Chain Management 1 year English Starts end of August and end of January",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tilburguniversity.edu/education/masters-programs?page=1",
+    "quote": "Data Science and Society 1 year English Starts end of August and end of January",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tilburguniversity.edu/education/masters-programs?page=1",
+    "quote": "Finance 1 year English Starts end of August",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Utrecht University",
+  "name_uz": "Utrext universiteti",
+  "city": "Utrecht",
+  "website": "https://www.uu.nl/en",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida, Huquq maktabi): European Criminal Justice in a Global Context, European Law, European Governance, Global Criminology, Law and Economics, Law and Sustainability in Europe, Law and Technology in Europe, Legal Research, Public International Law. Fan fakultetida matematika, kompyuter fanlari va fizika bo‘yicha magistratura dasturlari ham bor.",
+  "value": {
+   "value_text": "English-taught master programmes (School of Law)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "LLM European Criminal Justice in a Global Context (EN)",
+    "LLM European Law (EN)",
+    "MSc European Governance (EN)",
+    "MSc Global Criminology (EN)",
+    "LLM Law and Economics (EN)",
+    "LLM Law and Sustainability in Europe (EN)",
+    "LLM Law and Technology in Europe (EN)",
+    "LLM Legal Research (EN)",
+    "LLM Public International Law (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uu.nl/en/organisation/utrecht-university-school-of-law/education",
+    "quote": "The Utrecht University School of Law offers the following master's programmes in English:",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uu.nl/en/organisation/utrecht-university-school-of-law/education",
+    "quote": "European Governance Global Criminology Law and Economics Law and Sustainability in Europe Law and Technology in Europe Legal Research Public International Law",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Vrije Universiteit Amsterdam",
+  "name_uz": "Amsterdam Erkin universiteti (VU)",
+  "city": "Amsterdam",
+  "website": "https://vu.nl/en",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): MSc Computer Security (2 yil), MSc Business Analytics (2 yil), MSc Econometrics and Operations Research (1 yil), LLM International Crimes, Conflict and Criminology (1 yil). VU jami 200 dan ortiq magistratura dasturini taklif qiladi.",
+  "value": {
+   "value_text": "English-taught master programmes (examples)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Computer Security (EN)",
+    "MSc Business Analytics (EN)",
+    "MSc Econometrics and Operations Research (EN)",
+    "Master International Crimes, Conflict and Criminology (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://vu.nl/en/education/master/computer-security",
+    "quote": "Master English 2 years Full time As cyber attacks and data breaches make headlines almost every week, computer security is more important than ever.",
+    "language": "en"
+   },
+   {
+    "url": "https://vu.nl/en/education/master/business-analytics",
+    "quote": "Business Analytics Toekomst Overview Curriculum Future Admissions Apply now Master English 2 years Full time",
+    "language": "en"
+   },
+   {
+    "url": "https://vu.nl/en/education/master/econometrics-and-operations-research",
+    "quote": "Econometrics and Operations Research Toekomst Overview Curriculum Future Admissions Apply now Master English 1 year Full time",
+    "language": "en"
+   },
+   {
+    "url": "https://vu.nl/en/education/master/international-crimes-conflict-and-criminology",
+    "quote": "International Crimes, Conflict and Criminology Toekomst Overview Curriculum Future Admissions Apply now Master English 1 year Full time",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Sepuluh Nopember Institute of Technology",
+  "name_uz": "Sepuluh Nopember texnologiya instituti (ITS)",
+  "city": "Surabaya",
+  "website": "https://www.its.ac.id/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (International Undergraduate Program, ingliz tilida): Statistics, Mechanical Engineering, Chemical Engineering, Industrial Engineering, Materials and Metallurgical Engineering, Civil Engineering, Architecture, Environmental Engineering, Urban and Regional Planning, Geomatics Engineering, Geophysical Engineering, Naval Architecture, Electrical Engineering, Informatics, Information System, Business Management.",
+  "value": {
+   "value_text": "International Undergraduate Program (IUP) study programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Statistics IUP (EN)",
+    "BEng Mechanical Engineering IUP (EN)",
+    "BEng Chemical Engineering IUP (EN)",
+    "BEng Industrial Engineering IUP (EN)",
+    "BEng Materials and Metallurgical Engineering IUP (EN)",
+    "BEng Civil Engineering IUP (EN)",
+    "BArch Architecture IUP (EN)",
+    "BEng Environmental Engineering IUP (EN)",
+    "BSc Urban and Regional Planning IUP (EN)",
+    "BEng Geomatics Engineering IUP (EN)",
+    "BEng Geophysical Engineering IUP (EN)",
+    "BEng Naval Architecture IUP (EN)",
+    "BEng Electrical Engineering IUP (EN)",
+    "BSc Informatics IUP (EN)",
+    "BSc Information System IUP (EN)",
+    "BBA Business Management IUP (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.its.ac.id/international/experiencing-its/prospective-student/admission/iup/",
+    "quote": "IUP Study Programs Statistics Mechanical Engineering Chemical Engineering Industrial Engineering Materials and Metallurgical Engineering Civil Engineering Architecture Environmental Engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://www.its.ac.id/international/experiencing-its/prospective-student/admission/iup/",
+    "quote": "Naval Architecture Electrical Engineering Informatics Information System Business Management",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ID",
+  "name": "Sepuluh Nopember Institute of Technology",
+  "name_uz": "Sepuluh Nopember texnologiya instituti (ITS)",
+  "city": "Surabaya",
+  "website": "https://www.its.ac.id/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, IT (informatika, axborot tizimlari), tabiiy fanlar (statistika), biznes (biznes menejment), san’at (arxitektura).",
+  "value": {
+   "value_text": "Fields of English-taught IUP programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.its.ac.id/international/experiencing-its/prospective-student/admission/iup/",
+    "quote": "IUP Study Programs Statistics Mechanical Engineering Chemical Engineering Industrial Engineering Materials and Metallurgical Engineering Civil Engineering Architecture Environmental Engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://www.its.ac.id/international/experiencing-its/prospective-student/admission/iup/",
+    "quote": "Naval Architecture Electrical Engineering Informatics Information System Business Management",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Alexandru Ioan Cuza University",
+  "name_uz": "Aleksandru Ioan Kuza universiteti",
+  "city": "Iași",
+  "website": "https://www.uaic.ro/en/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Computer Science, Business Administration, Tourism Geography, English Language and Literature, American Studies, Applied Modern Languages, Physics. Magistratura (ingliz tilida): Advanced Studies in Chemistry, Software Engineering, Computational Linguistics, Distributed Systems, Information Security, Finance and Risk Management, Software Development and Business Information Systems, Strategic HRM in Europe, European Studies and the Eastern Neighbourhood of the EU, Applied Mathematics, Biophysics and Medical Physics, Physics for Advanced Technologies.",
+  "value": {
+   "value_text": "Bachelor and master programmes taught in English",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Computer Science (EN)",
+    "BA Business Administration (EN)",
+    "BA Tourism Geography (EN)",
+    "BA English Language and Literature (EN)",
+    "BSc Physics (EN)",
+    "MSc Advanced Studies in Chemistry (EN)",
+    "MSc Software Engineering (EN)",
+    "MSc Computational Linguistics (EN)",
+    "MSc Distributed Systems (EN)",
+    "MSc Information Security (EN)",
+    "MSc Finance and Risk Management (EN)",
+    "MSc Software Development and Business Information Systems (EN)",
+    "MA European Studies and the Eastern Neighbourhood of the EU (EN)",
+    "MSc Applied Mathematics (EN)",
+    "MSc Biophysics and Medical Physics (EN)",
+    "MSc Physics for Advanced Technologies (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uaic.ro/en/studies/degrees-on-offer-in-english-and-french/",
+    "quote": "In English Faculty of Computer Science: Computer Science Faculty of Economics and Business Administration: Business Administration",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uaic.ro/en/studies/degrees-on-offer-in-english-and-french/",
+    "quote": "Faculty of Computer Science : Software Engineering; Computational Linguistics;",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uaic.ro/en/studies/degrees-on-offer-in-english-and-french/",
+    "quote": "Faculty of Economics and Business Administration: Finance and Risk Management Software Development and Business Information Systems",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Alexandru Ioan Cuza University",
+  "name_uz": "Aleksandru Ioan Kuza universiteti",
+  "city": "Iași",
+  "website": "https://www.uaic.ro/en/",
+  "attribute": "fields_offered",
+  "value_uz": "IT (kompyuter fanlari), biznes, tabiiy fanlar (fizika, kimyo, matematika, geografiya), gumanitar fanlar (ingliz filologiyasi, tarjima), huquq (Yevropa tadqiqotlari), ijtimoiy fanlar, tibbiyot (fizioterapiya).",
+  "value": {
+   "value_text": "Fields of English-taught programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "it",
+    "business",
+    "natural_sciences",
+    "humanities",
+    "law",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uaic.ro/en/studies/degrees-on-offer-in-english-and-french/",
+    "quote": "In English Faculty of Computer Science: Computer Science Faculty of Economics and Business Administration: Business Administration",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uaic.ro/en/studies/degrees-on-offer-in-english-and-french/",
+    "quote": "Faculty of Law: European Studies and the Eastern Neighbourhood of the EU",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uaic.ro/en/studies/degrees-on-offer-in-english-and-french/",
+    "quote": "Faculty of Physics: Biophysics and Medical Physics; Physics for advanced technologies",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FI",
+  "name": "LUT University",
+  "name_uz": "LUT universiteti (Lappeenranta-Lahti texnologiya universiteti)",
+  "city": "Lappeenranta",
+  "website": "https://www.lut.fi/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida (2026-yil iyunda e’lon qilingan) 390-o‘rin (1 504 universitet orasida); THE reytingida top-350.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 390,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lut.fi/en/about-us/introducing-university/quality-and-evaluation/international-comparisons-and-university",
+    "quote": "In the most recent QS rankings published in June 2026, LUT's position was 390th among a total of 1,504 universities listed.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "EG",
+  "name": "German University in Cairo",
+  "name_uz": "Qohiradagi Nemis universiteti (GUC)",
+  "city": "New Cairo",
+  "website": "https://guc.edu.eg/",
+  "attribute": "world_ranking",
+  "value_uz": "THE World University Rankings 2025 reytingida 1501+ guruhida; THE Engineering 2024 bo‘yicha 1001+.",
+  "value": {
+   "value_text": "THE 2025",
+   "number_min": 1501,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/world-university-rankings/german-university-cairo",
+    "quote": "World University Rankings 2025 1501+",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Carol Davila University of Medicine and Pharmacy",
+  "name_uz": "Karol Davila nomidagi tibbiyot va farmatsevtika universiteti",
+  "city": "Bucharest",
+  "website": "https://umfcd.ro/en/",
+  "attribute": "world_ranking",
+  "value_uz": "THE World University Rankings 2027 reytingida 801–1000 guruhida.",
+  "value": {
+   "value_text": "THE 2027",
+   "number_min": 801,
+   "number_max": 1000,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/world-university-rankings/carol-davila-university-medicine-and-pharmacy",
+    "quote": "World University Rankings 2027 801 - 1000 th",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RO",
+  "name": "Iuliu Hațieganu University of Medicine and Pharmacy",
+  "name_uz": "Iuliu Xatsiyeganu nomidagi tibbiyot va farmatsevtika universiteti",
+  "city": "Cluj-Napoca",
+  "website": "https://umfcluj.ro/en/",
+  "attribute": "world_ranking",
+  "value_uz": "THE World University Rankings 2027 reytingida 1001–1200 guruhida.",
+  "value": {
+   "value_text": "THE 2027",
+   "number_min": 1001,
+   "number_max": 1200,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/world-university-rankings/iuliu-hatieganu-university-medicine-and-pharmacy",
+    "quote": "World University Rankings 2027 1001 - 1200 th",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SA",
+  "name": "Islamic University of Madinah",
+  "name_uz": "Madina Islom universiteti",
+  "city": "Medina",
+  "website": "https://iu.edu.sa/",
+  "attribute": "world_ranking",
+  "value_uz": "THE World University Rankings 2027 reytingida 701–800 guruhida.",
+  "value": {
+   "value_text": "THE 2027",
+   "number_min": 701,
+   "number_max": 800,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/world-university-rankings/islamic-university-madinah",
+    "quote": "World University Rankings 2027 701 - 800 th",
+    "language": "en"
+   }
+  ]
+ }
+]

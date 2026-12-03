@@ -1,0 +1,567 @@
+[
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Toronto",
+  "name_uz": "Toronto universiteti",
+  "city": "Toronto",
+  "website": "https://www.utoronto.ca/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.utoronto.ca/; xalqaro qabul sahifasi: https://future.utoronto.ca/",
+  "value": {
+   "value_text": "https://future.utoronto.ca/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Toronto",
+    "quote": "Website utoronto .ca",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Toronto",
+  "name_uz": "Toronto universiteti",
+  "city": "Toronto",
+  "website": "https://www.utoronto.ca/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 29-o'rin.",
+  "value": {
+   "value_text": "QS World University Rankings (latest)",
+   "number_min": 29,
+   "number_max": 29,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Toronto",
+    "quote": "ARWU World [ 146 ] 26 QS World [ 147 ] 29",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Toronto",
+  "name_uz": "Toronto universiteti",
+  "city": "Toronto",
+  "website": "https://www.utoronto.ca/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, IT/kompyuter fanlari, tabiiy fanlar, biznes, ijtimoiy fanlar, gumanitar fanlar, san'at, pedagogika, tibbiyot, huquq.",
+  "value": {
+   "value_text": "Fields: engineering, it, natural_sciences, business, social_sciences, humanities, arts, education, medicine, law",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business",
+    "social_sciences",
+    "humanities",
+    "arts",
+    "education",
+    "medicine",
+    "law"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://future.utoronto.ca/media/1081",
+    "quote": "Applied Science & Engineering$76,074.83$53,947.37",
+    "language": "en"
+   },
+   {
+    "url": "https://future.utoronto.ca/media/1081",
+    "quote": "Faculty of Arts & Science: Computer Science, Rotman",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Toronto",
+  "name_uz": "Toronto universiteti",
+  "city": "Toronto",
+  "website": "https://www.utoronto.ca/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Muhandislik (BASc, Applied Science & Engineering), Kompyuter fanlari (BSc Computer Science), Rotman Commerce (BCom), Arts & Science (gumanitar, ijtimoiy va tabiiy fanlar), Arxitektura va dizayn, Information (axborot), Kinesiologiya, Musiqa; Mississauga va Scarborough kampuslarida Management, International Business, Paramedicine.",
+  "value": {
+   "value_text": "Undergraduate (EN): BASc Engineering, BSc Computer Science, BCom Rotman Commerce, Arts & Science (HBA/HBSc), Architecture, Information, Kinesiology, Music, Management & International Business (UTSC)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BASc Engineering (EN)",
+    "BSc Computer Science (EN)",
+    "BCom Rotman Commerce (EN)",
+    "HBA/HBSc Arts & Science (EN)",
+    "BA Architectural Studies (EN)",
+    "Bachelor of Information (EN)",
+    "BKin Kinesiology (EN)",
+    "MusBac Music (EN)",
+    "BBA Management & International Business, UTSC (EN)",
+    "Paramedicine, UTSC (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://future.utoronto.ca/media/1081",
+    "quote": "Faculty of Arts & Science: Computer Science, Rotman",
+    "language": "en"
+   },
+   {
+    "url": "https://future.utoronto.ca/media/1081",
+    "quote": "U of T Scarborough: Management, Management & International",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Toronto",
+  "name_uz": "Toronto universiteti",
+  "city": "Toronto",
+  "website": "https://www.utoronto.ca/",
+  "attribute": "tuition",
+  "value_uz": "2027-28 o'quv yili xalqaro bakalavrlar uchun (o'qish + qo'shimcha to'lovlar): Arts, Science, Commerce va Management ~69 130–69 901 CAD, Muhandislik 76 075 CAD, Arxitektura 69 105 CAD, Information 72 023 CAD, Kinesiologiya 54 460 CAD, Musiqa 54 053 CAD yiliga.",
+  "value": {
+   "value_text": "International undergraduate tuition+incidental fees (bulletin 2027-28): CAD 54,053 (Music) to 76,075 (Engineering) per year; Arts & Science ~CAD 69,130-69,901.",
+   "number_min": 54053,
+   "number_max": 76075,
+   "unit": "CAD/year",
+   "currency": "CAD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://future.utoronto.ca/media/1081",
+    "quote": "Applied Science & Engineering$76,074.83$53,947.37",
+    "language": "en"
+   },
+   {
+    "url": "https://future.utoronto.ca/media/1081",
+    "quote": "Music$54,053.31$38,333.03",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gofarglobal.com/news/tuition-fees-canadian-universities-international-2026",
+    "quote": "University of Toronto (St. George) Arts and Science, first-year program fee $66,110 a year (total with incidental fees and UHIP: $69,158)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Toronto",
+  "name_uz": "Toronto universiteti",
+  "city": "Toronto",
+  "website": "https://www.utoronto.ca/",
+  "attribute": "dorm_cost",
+  "value_uz": "Birinchi kurs talabalariga yotoqxona kafolatlangan (31-martgacha ariza). St. George kampusidagi CampusOne: o'quv yili uchun 29 413–39 120 CAD (ovqat rejasi bilan, 12 oylik shartnoma), ya'ni oyiga ~2 450–3 260 CAD.",
+  "value": {
+   "value_text": "Residence guaranteed for first-years; e.g. CampusOne CAD 29,413-39,120 per 12-month lease incl. meal plan (~CAD 2,450-3,260/month).",
+   "number_min": 2450,
+   "number_max": 3260,
+   "unit": "CAD/month",
+   "currency": "CAD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://future.utoronto.ca/media/1081",
+    "quote": "Residence is guaranteed for all new full-time students entering their first year of a postsecondary program for the first time",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Toronto",
+  "name_uz": "Toronto universiteti",
+  "city": "Toronto",
+  "website": "https://www.utoronto.ca/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ariza OUAC yoki U of T International Application orqali. Akademik natijalar raqobat asosida baholanadi; ba'zi dasturlar (muhandislik, arxitektura, Computer Science, Rotman Commerce, kinesiologiya, musiqa) qo'shimcha anketa/ijro talab qiladi. Ingliz tili: IELTS Academic 6.5 (har bo'lim ≥6.0). Hujjatlar 1-fevralgacha (muhandislik — 15-yanvar).",
+  "value": {
+   "value_text": "Apply via OUAC or U of T International Application; competitive academics; supplemental applications for Engineering, Architecture, CS, Rotman Commerce, Kinesiology, Music; IELTS 6.5 (no band <6.0).",
+   "number_min": 6.5,
+   "number_max": null,
+   "unit": "IELTS",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://future.utoronto.ca/media/1081",
+    "quote": "Supplemental applications are required for the following program",
+    "language": "en"
+   },
+   {
+    "url": "https://future.utoronto.ca/apply/english-language-requirements/",
+    "quote": "The minimum requirement is an overall band of 6.5, with no band below 6.0.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Toronto",
+  "name_uz": "Toronto universiteti",
+  "city": "Toronto",
+  "website": "https://www.utoronto.ca/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil sentyabr qabuli: erta ko'rib chiqish uchun 2026-yil 7-noyabrgacha, yakuniy muddat 2027-yil 15-yanvar. Hujjatlar: ko'p dasturlar 1-fevral, muhandislik 15-yanvar. Yotoqxona arizasi 31-martgacha.",
+  "value": {
+   "value_text": "Fall 2027: early consideration 7 Nov 2026; final deadline 15 Jan 2027; documents 1 Feb (Engineering 15 Jan).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://future.utoronto.ca/media/1081",
+    "quote": "The final application deadline is January 15, 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Toronto",
+  "name_uz": "Toronto universiteti",
+  "city": "Toronto",
+  "website": "https://www.utoronto.ca/",
+  "attribute": "university_scholarships",
+  "value_uz": "Lester B. Pearson International Scholarship (4 yil o'qish to'lovi va yashash xarajatlari), International Scholar Award (Arts & Science, Engineering, UTM, UTSC — avtomatik ko'rib chiqiladi), muhandislik fakulteti stipendiyalari.",
+  "value": {
+   "value_text": "Lester B. Pearson International Scholarships (full, 4 years); International Scholar Award (automatic); Engineering scholarships.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Lester B. Pearson International Scholarship",
+    "International Scholar Award",
+    "U of T Engineering Scholarships"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://future.utoronto.ca/media/1081",
+    "quote": "Covering tuition fees and living expenses for",
+    "language": "en"
+   },
+   {
+    "url": "https://future.utoronto.ca/media/1081",
+    "quote": "are automatically considered",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of British Columbia",
+  "name_uz": "Britaniya Kolumbiyasi universiteti (UBC)",
+  "city": "Vancouver",
+  "website": "https://www.ubc.ca/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.ubc.ca/; xalqaro qabul sahifasi: https://you.ubc.ca/",
+  "value": {
+   "value_text": "https://you.ubc.ca/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_British_Columbia",
+    "quote": "Website ubc.ca",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of British Columbia",
+  "name_uz": "Britaniya Kolumbiyasi universiteti (UBC)",
+  "city": "Vancouver",
+  "website": "https://www.ubc.ca/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 45-o'rin.",
+  "value": {
+   "value_text": "QS World University Rankings (latest)",
+   "number_min": 45,
+   "number_max": 45,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_British_Columbia",
+    "quote": "ARWU World [ 88 ] 54 QS World [ 89 ] 45",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of British Columbia",
+  "name_uz": "Britaniya Kolumbiyasi universiteti (UBC)",
+  "city": "Vancouver",
+  "website": "https://www.ubc.ca/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, IT/kompyuter fanlari, tabiiy fanlar, tibbiyot, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, pedagogika, san'at, qishloq xo'jaligi.",
+  "value": {
+   "value_text": "Fields: engineering, it, natural_sciences, medicine, business, social_sciences, humanities, law, education, arts, agriculture",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education",
+    "arts",
+    "agriculture"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://you.ubc.ca/programs/",
+    "quote": "Select a degree Bachelor of Applied Science (Engineering) Bachelor of Arts Bachelor of Commerce Bachelor of Computer Science",
+    "language": "en"
+   },
+   {
+    "url": "https://you.ubc.ca/programs/",
+    "quote": "Doctor of Medicine Doctor of Pharmacy Juris Doctor",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of British Columbia",
+  "name_uz": "Britaniya Kolumbiyasi universiteti (UBC)",
+  "city": "Vancouver",
+  "website": "https://www.ubc.ca/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): BASc Engineering, BA Arts, BCom (Sauder), Bachelor of Computer Science, BSc Science, Bachelor of International Economics, BSc Food, Nutrition and Health, BSc Natural Resources, Bachelor of Fine Arts, BMus, BSc Nursing, Bachelor of Pharmaceutical Sciences, Bachelor of Kinesiology; Professional: MD, JD, Doctor of Pharmacy, Master of Management.",
+  "value": {
+   "value_text": "Undergraduate (EN): BASc Engineering, BA, BCom, BCS, BSc, BIE, BSc Food Nutrition & Health, BSc Natural Resources, BFA, BMus, BSN, BPharmSc, BKin; MD, JD, PharmD, MM",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BASc Engineering (EN)",
+    "BA Arts (EN)",
+    "BCom Sauder (EN)",
+    "Bachelor of Computer Science (EN)",
+    "BSc Science (EN)",
+    "Bachelor of International Economics (EN)",
+    "BSc Food, Nutrition and Health (EN)",
+    "BSc Natural Resources (EN)",
+    "BFA Fine Arts (EN)",
+    "BSc Nursing (EN)",
+    "Bachelor of Pharmaceutical Sciences (EN)",
+    "Juris Doctor (EN)",
+    "Master of Management (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://you.ubc.ca/programs/",
+    "quote": "Bachelor of Applied Science (Engineering) Bachelor of Arts Bachelor of Commerce Bachelor of Computer Science",
+    "language": "en"
+   },
+   {
+    "url": "https://you.ubc.ca/programs/",
+    "quote": "Bachelor of International Economics",
+    "language": "en"
+   },
+   {
+    "url": "https://you.ubc.ca/programs/",
+    "quote": "Juris Doctor Master of Architecture Master of Journalism Master of Management",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of British Columbia",
+  "name_uz": "Britaniya Kolumbiyasi universiteti (UBC)",
+  "city": "Vancouver",
+  "website": "https://www.ubc.ca/",
+  "attribute": "tuition",
+  "value_uz": "2026/27 xalqaro bakalavrlar uchun yillik o'qish to'lovi (Vancouver): Arts 51 530 CAD (30 kredit), Science/Computer Science 53 082 CAD, Muhandislik 66 200 CAD (37 kredit), Commerce (Sauder) 66 678 CAD. 2026/27 da boshlaganlar uchun keyingi 4 yilda yillik o'sish 3% dan oshmaydi.",
+  "value": {
+   "value_text": "2026/27 international undergraduate tuition (Vancouver): Arts CAD 51,530; Science/CS CAD 53,082; Engineering CAD 66,200; Commerce CAD 66,678 per year.",
+   "number_min": 51530,
+   "number_max": 66678,
+   "unit": "CAD/year",
+   "currency": "CAD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gofarglobal.com/news/tuition-fees-canadian-universities-international-2026",
+    "quote": "University of British Columbia (Vancouver) Arts $51,530 a year (30 credits)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gofarglobal.com/news/tuition-fees-canadian-universities-international-2026",
+    "quote": "University of British Columbia (Vancouver) Commerce (Sauder) $66,678 a year (30 credits)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of British Columbia",
+  "name_uz": "Britaniya Kolumbiyasi universiteti (UBC)",
+  "city": "Vancouver",
+  "website": "https://www.ubc.ca/",
+  "attribute": "admission_requirements",
+  "value_uz": "Onlayn ariza (Winter Session 2027). Akademik natijalar va shaxsiy profil (Personal profile) asosida; ingliz tili: IELTS Academic 6.5 (har bo'lim ≥6.0), yoki TOEFL/CAEL/PTE ekvivalenti. Stipendiyalar uchun ariza muddatidan oldin topshirish shart.",
+  "value": {
+   "value_text": "Online application; academic grades + personal profile; English: IELTS Academic 6.5 (no part <6.0).",
+   "number_min": 6.5,
+   "number_max": null,
+   "unit": "IELTS",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://you.ubc.ca/applying-ubc/requirements/english-language-competency/",
+    "quote": "International English Language Testing System (Academic) 6.5, with no part less than 6.0",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of British Columbia",
+  "name_uz": "Britaniya Kolumbiyasi universiteti (UBC)",
+  "city": "Vancouver",
+  "website": "https://www.ubc.ca/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil sentyabr (Winter Session) uchun: ariza 2026-yil oktyabrda ochiladi; stipendiyalar (International Scholars) uchun 2026-yil 2-dekabrgacha (uzaytirilgan); umumiy muddat 2027-yil 15-yanvar.",
+  "value": {
+   "value_text": "Winter Session 2027: scholarships/International Scholars deadline 2 Dec 2026 (extended); application deadline 15 Jan 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://you.ubc.ca/applying-ubc/dates-deadlines/",
+    "quote": "January 15, 2027 (11:59PM PCT) Applications due Deadline to apply for Winter Session (September 2027 to April 2028).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of British Columbia",
+  "name_uz": "Britaniya Kolumbiyasi universiteti (UBC)",
+  "city": "Vancouver",
+  "website": "https://www.ubc.ca/",
+  "attribute": "university_scholarships",
+  "value_uz": "International Major Entrance Scholarship (IMES, ko'p yillik, avtomatik), Outstanding International Student Award (bir martalik, avtomatik), International Scholars Program (Karen McKellin International Leader of Tomorrow va b. — ehtiyoj va iqtidorga asoslangan, maktab nominatsiyasi bilan).",
+  "value": {
+   "value_text": "International Major Entrance Scholarship (renewable, automatic), Outstanding International Student Award (one-time), International Scholars Program (need+merit, nominated).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "International Major Entrance Scholarship",
+    "Outstanding International Student Award",
+    "International Scholars Program"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/",
+    "quote": "you will automatically be considered for our entrance awards, including the International Major Entrance Scholarship and the Outstanding International Student Award.",
+    "language": "en"
+   }
+  ]
+ }
+]

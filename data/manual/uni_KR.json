@@ -1,0 +1,4746 @@
+[
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Seoul National University",
+  "name_uz": "Seul milliy universiteti",
+  "city": "Seoul",
+  "website": "https://en.snu.ac.kr",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://en.snu.ac.kr/admission (bahorgi va kuzgi qabul uchun yo'riqnomalar shu yerda).",
+  "value": {
+   "value_text": "https://en.snu.ac.kr/admission",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.snu.ac.kr/admission/undergraduate/application",
+    "quote": "The academic year at SNU begins in the spring, yet the university offers international admissions for both the spring and fall semesters.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Seoul National University",
+  "name_uz": "Seul milliy universiteti",
+  "city": "Seoul",
+  "website": "https://en.snu.ac.kr",
+  "attribute": "tuition",
+  "value_uz": "2026 o'quv yili, bir semestr uchun: bakalavriat 2 442 000 KRW (gumanitar, biznes) – 2 998 000 KRW (muhandislik), tibbiyot 5 038 000 KRW gacha; magistratura/doktorantura 3 278 000 KRW (gumanitar/ijtimoiy) – 3 997 000 KRW (muhandislik), tibbiyot 6 131 000 KRW gacha. Yiliga taxminan 4,9–12 mln KRW.",
+  "value": {
+   "value_text": "Per semester (2026): undergrad KRW 2,442,000–5,038,000; graduate KRW 3,278,000–6,131,000",
+   "number_min": 4884000,
+   "number_max": 12262000,
+   "unit": "KRW/year",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/Admissions_for_Undergraduate_Spring_2027.pdf",
+    "quote": "Tuition Table (2026 Academic Year)",
+    "language": "en"
+   },
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/Admissions_for_Undergraduate_Spring_2027.pdf",
+    "quote": "College of Business Administration 2,442,000",
+    "language": "en"
+   },
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/Admissions_for_Undergraduate_Spring_2027.pdf",
+    "quote": "College of Engineering 2,998,000",
+    "language": "en"
+   },
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf",
+    "quote": "Tuition for the First Semester",
+    "language": "en"
+   },
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf",
+    "quote": "College of Engineering 3,997,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Seoul National University",
+  "name_uz": "Seul milliy universiteti",
+  "city": "Seoul",
+  "website": "https://en.snu.ac.kr",
+  "attribute": "admission_requirements",
+  "value_uz": "International Admission I: abituriyent va ota-onasi Koreya fuqarosi bo'lmasligi, o'rta maktabni tugatgan bo'lishi kerak. Til: TOPIK 3+ yoki TOEFL iBT 80 / IELTS Academic 6.0 / TEPS 269. Tanlov: GPA, o'qish rejasi, shaxsiy bayonot, tavsiyanomalar; ba'zi fakultetlarda suhbat. Ariza to'lovi: bakalavriat 70 000 KRW, magistratura 90 000 KRW.",
+  "value": {
+   "value_text": "Non-Korean applicant & parents; TOPIK 3 or TOEFL iBT 80 / IELTS 6.0; GPA, study plan, recommendations",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en-cdn.snu.ac.kr/admission/overview/faq/admission",
+    "quote": "International AdmissionsⅠ: Both the applicant and his/her parents are not citizens of Korea; the applicant is a high school graduate or has attained an equivalent level of education.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/Admissions_for_Undergraduate_Spring_2027.pdf",
+    "quote": "[English] TOEFL iBT 80 (a score of 4.0 for tests taken on or after January 21, 2026) OR IELTS Academic Band Score 6.0 OR TEPS 269",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Seoul National University",
+  "name_uz": "Seul milliy universiteti",
+  "city": "Seoul",
+  "website": "https://en.snu.ac.kr",
+  "attribute": "application_deadlines",
+  "value_uz": "Bahor 2027 qabuli (bakalavriat va magistratura): onlayn ariza 2026-yil 6–9-iyul (9-iyul 17:00 KST). Kuzgi semestr uchun qabul odatda yil boshida (yanvar–mart) e'lon qilinadi. Har yili ikki marta: bahor (iyul) va kuz.",
+  "value": {
+   "value_text": "Spring 2027: online application July 6–9, 2026 17:00 KST (undergrad & grad); fall intake announced separately",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-09",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/Admissions_for_Undergraduate_Spring_2027.pdf",
+    "quote": "Online Application✼ Monday, July 6, 2026, 10:00 - Thursday, July 9, 2026, 17:00",
+    "language": "en"
+   },
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf",
+    "quote": "Monday, July 6, 2026, 10:00 – Thursday, July 9, 2026, 17:00",
+    "language": "en"
+   },
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/spring-2027-admissions-for-international-students-open-at-korean-universities/12788168",
+    "quote": "SNU, which opens admissions earlier than most universities, accepted online applications from July 6 to 9.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Seoul National University",
+  "name_uz": "Seul milliy universiteti",
+  "city": "Seoul",
+  "website": "https://en.snu.ac.kr",
+  "attribute": "university_scholarships",
+  "value_uz": "Graduate Scholarship for Foreign Students (GSFS): 4 semestrgacha to'liq o'qish to'lovi + oylik stipendiya; SNU President Fellowship (SPF, rivojlanayotgan davlatlar universitet o'qituvchilari uchun PhD): 6 semestr to'liq o'qish, oyiga 1,5–2 mln KRW, aviachipta, sug'urta.",
+  "value": {
+   "value_text": "GSFS (full tuition up to 4 semesters + stipend); SNU President Fellowship (PhD, full tuition 6 semesters, KRW 1.5–2M/month)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Graduate Scholarship for Foreign Students (GSFS)",
+    "SNU President Fellowship (SPF)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf",
+    "quote": "Scholarship details: Full tuition fee for up to four semesters, and a monthly stipend of at least KRW 500,000",
+    "language": "en"
+   },
+   {
+    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf",
+    "quote": "Full tuition fee for up to six semesters, monthly stipends ranging from KRW 1,500,000 to 2,000,000 for 3 to 4 years",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "KAIST",
+  "name_uz": "Koreya ilg'or fan va texnologiyalar instituti (KAIST)",
+  "city": "Daejeon",
+  "website": "https://www.kaist.ac.kr/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro bakalavriat qabuli: https://admission.kaist.ac.kr/intl-undergraduate",
+  "value": {
+   "value_text": "https://admission.kaist.ac.kr/intl-undergraduate",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kaistscholarship.com/wp-content/uploads/2026/08/KAIST-Undergraduate-Admissions-Guide-for-2027.pdf",
+    "quote": "WEBSITE https://admission.kaist.ac.kr/intl-undergraduate",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "KAIST",
+  "name_uz": "Koreya ilg'or fan va texnologiyalar instituti (KAIST)",
+  "city": "Daejeon",
+  "website": "https://www.kaist.ac.kr/en/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavriat: semestriga 3 433 000 KRW (yiliga 6 866 000 KRW). Qabul qilingan barcha xalqaro talabalar KAIST stipendiyasi bilan o'qish to'lovidan to'liq ozod qilinadi.",
+  "value": {
+   "value_text": "Undergraduate KRW 3,433,000 per semester (6,866,000/yr); waived by KAIST Scholarship",
+   "number_min": 6866000,
+   "number_max": 6866000,
+   "unit": "KRW/year",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/coa",
+    "quote": "Tuition Fees 3,433,000 3,433,000 6,866,000",
+    "language": "en"
+   },
+   {
+    "url": "https://kaistscholarship.com/wp-content/uploads/2026/08/KAIST-Undergraduate-Admissions-Guide-for-2027.pdf",
+    "quote": "All international students receive full financial support, including tuition and living expenses.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "KAIST",
+  "name_uz": "Koreya ilg'or fan va texnologiyalar instituti (KAIST)",
+  "city": "Daejeon",
+  "website": "https://www.kaist.ac.kr/en/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona (Hee Mang Hall, 2 kishilik): oyiga 166 000 KRW; ovqat kuniga ~15 000 KRW (oshxona).",
+  "value": {
+   "value_text": "KRW 166,000/month (Hee Mang Hall, double)",
+   "number_min": 166000,
+   "number_max": 166000,
+   "unit": "KRW/month",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/coa",
+    "quote": "KRW 166,000/M * 4 Months per semester (based on Hee Mang Hall (2 ppl share))",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "KAIST",
+  "name_uz": "Koreya ilg'or fan va texnologiyalar instituti (KAIST)",
+  "city": "Daejeon",
+  "website": "https://www.kaist.ac.kr/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Koreya fuqarosi bo'lmagan xalqaro abituriyentlar; kuz 2027 uchun o'rta maktabni 2027-yil 31-avgustgacha tugatgan bo'lishi kerak. Ingliz tili sertifikati majburiy (tavsiya: TOEFL iBT 83, IELTS 6.5, TOEIC 720, TEPS 326). Tavsiyanoma ixtiyoriy (2 tagacha), kerak bo'lsa suhbat. O'qish ingliz tilida.",
+  "value": {
+   "value_text": "High school graduate; English test required (recommended TOEFL iBT 83 / IELTS 6.5); optional recommendations; interview if needed",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kaistscholarship.com/wp-content/uploads/2026/08/KAIST-Undergraduate-Admissions-Guide-for-2027.pdf",
+    "quote": "Applicants who have graduated or will graduate from high school by August 31, 2027.",
+    "language": "en"
+   },
+   {
+    "url": "https://kaistscholarship.com/wp-content/uploads/2026/08/KAIST-Undergraduate-Admissions-Guide-for-2027.pdf",
+    "quote": "TOEFL iBT 83 (Taken before Jan 21, 2026) / 4.5 (Taken on or after Jan 21, 2026) IELTS 6.5",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "KAIST",
+  "name_uz": "Koreya ilg'or fan va texnologiyalar instituti (KAIST)",
+  "city": "Daejeon",
+  "website": "https://www.kaist.ac.kr/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 qabuli: Early – 2026-yil 22-sentyabr – 22-oktyabr (bahor yoki kuz 2027); Regular – 2026-yil 10-noyabr – 2027-yil 14-yanvar 18:00 KST (kuz 2027). Natijalar: Early 7-yanvar, Regular 25-mart 2027.",
+  "value": {
+   "value_text": "Early: Sep 22–Oct 22, 2026; Regular: Nov 10, 2026 – Jan 14, 2027 18:00 KST",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-14",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kaistscholarship.com/wp-content/uploads/2026/08/KAIST-Undergraduate-Admissions-Guide-for-2027.pdf",
+    "quote": "Nov. 10 2026 Jan. 14 2027 (6:00 PM, KST)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "KAIST",
+  "name_uz": "Koreya ilg'or fan va texnologiyalar instituti (KAIST)",
+  "city": "Daejeon",
+  "website": "https://www.kaist.ac.kr/en/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida o'qitiladigan STEM bakalavriat: fizika, matematika, kimyo, biologiya, miya fanlari, mexanika va aerokosmik muhandislik, elektrotexnika, kompyuter fanlari, qurilish, sanoat dizayni, kimyo-biomolekulyar muhandislik va boshqalar. Birinchi kursda mutaxassislik tanlanmaydi.",
+  "value": {
+   "value_text": "English-taught STEM: natural sciences, life sciences, engineering, computing, design",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Physics",
+    "Mathematical Sciences",
+    "Chemistry",
+    "Biological Sciences",
+    "Mechanical/Aerospace Engineering",
+    "Electrical Engineering",
+    "Computer Science",
+    "Industrial Design",
+    "Chemical & Biomolecular Engineering"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kaistscholarship.com/wp-content/uploads/2026/08/KAIST-Undergraduate-Admissions-Guide-for-2027.pdf",
+    "quote": "Most courses are conducted entirely in English, and students join a diverse international community.",
+    "language": "en"
+   },
+   {
+    "url": "https://kaistscholarship.com/wp-content/uploads/2026/08/KAIST-Undergraduate-Admissions-Guide-for-2027.pdf",
+    "quote": "School of Electrical Engineering Electrical Engineering School of Computing Computer Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "KAIST",
+  "name_uz": "Koreya ilg'or fan va texnologiyalar instituti (KAIST)",
+  "city": "Daejeon",
+  "website": "https://www.kaist.ac.kr/en/",
+  "attribute": "university_scholarships",
+  "value_uz": "KAIST Scholarship: 8 semestr to'liq o'qish to'lovi, oyiga 350 000 KRW stipendiya, tibbiy sug'urta; qabul bilan avtomatik beriladi.",
+  "value": {
+   "value_text": "KAIST Scholarship: full tuition 8 semesters + KRW 350,000/month + health insurance",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "KAIST Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+    "quote": "Full tuition fee: tuition exemption for 8 semesters Living expenses: 350,000 KRW per month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "POSTECH",
+  "name_uz": "Pohang fan va texnologiyalar universiteti (POSTECH)",
+  "city": "Pohang",
+  "website": "https://www.postech.ac.kr/eng/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro bakalavriat qabuli: https://adm-iu.postech.ac.kr (Eligibility & Schedule, Admissions Guidelines).",
+  "value": {
+   "value_text": "https://adm-iu.postech.ac.kr",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://adm-iu.postech.ac.kr/user/comm/menu/3317587a17a23d4dacdb9ffc4762bf4a/content/index.do",
+    "quote": "The Fall 2027 application guidelines will be published on the official website in late January or early February 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "POSTECH",
+  "name_uz": "Pohang fan va texnologiyalar universiteti (POSTECH)",
+  "city": "Pohang",
+  "website": "https://www.postech.ac.kr/eng/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavriat: semestriga 2 790 000 KRW (yiliga 5 580 000 KRW; 2026-yil 1-semestr 2 924 000 KRW). Barcha xalqaro talabalar o'qish to'lovidan to'liq ozod qilinadi (8 semestrgacha, GPA ≥3.0/4.3).",
+  "value": {
+   "value_text": "Undergraduate KRW 2,790,000/semester (5,580,000/yr), fully waived for admitted international students",
+   "number_min": 5580000,
+   "number_max": 5580000,
+   "unit": "KRW/year",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://adm-iu.postech.ac.kr/user/comm/menu/4a69b7aee6a156d3c2ddb7413544ab2c/content/index.do",
+    "quote": "Tuition Fees 2,790,000 2,790,000 5,580,000",
+    "language": "en"
+   },
+   {
+    "url": "https://postech.ac.kr/eng/admission-aid/scholarship_information.do",
+    "quote": "All admitted international students at POSTECH receive full scholarships upon enrollment.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "POSTECH",
+  "name_uz": "Pohang fan va texnologiyalar universiteti (POSTECH)",
+  "city": "Pohang",
+  "website": "https://www.postech.ac.kr/eng/",
+  "attribute": "dorm_cost",
+  "value_uz": "Residential College (2 kishilik): oyiga 175 000 KRW (semestriga 700 000 KRW). Birinchi kurs talabalari RC'da yashashi majburiy.",
+  "value": {
+   "value_text": "KRW 175,000/month (RC, double)",
+   "number_min": 175000,
+   "number_max": 175000,
+   "unit": "KRW/month",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://adm-iu.postech.ac.kr/user/comm/menu/4a69b7aee6a156d3c2ddb7413544ab2c/content/index.do",
+    "quote": "KRW 175,000 per month × 4 Months per semester (based on RC, double occupancy)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "POSTECH",
+  "name_uz": "Pohang fan va texnologiyalar universiteti (POSTECH)",
+  "city": "Pohang",
+  "website": "https://www.postech.ac.kr/eng/",
+  "attribute": "admission_requirements",
+  "value_uz": "Davlat tomonidan tan olingan o'rta maktab (litsey) diplomi; oldingi universitet ta'limi yoki yosh to'siq emas. Xalqaro abituriyentlar uchun suhbat yo'q. GKS faqat elchixona yo'nalishi orqali.",
+  "value": {
+   "value_text": "Recognised high school graduation; no interview for international admissions",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://adm-iu.postech.ac.kr/user/comm/menu/3317587a17a23d4dacdb9ffc4762bf4a/content/index.do",
+    "quote": "In general, applicants must have completed a high school curriculum at a government-authorized institution and obtained a recognized high school graduation qualification.",
+    "language": "en"
+   },
+   {
+    "url": "https://adm-iu.postech.ac.kr/user/comm/menu/3317587a17a23d4dacdb9ffc4762bf4a/content/index.do",
+    "quote": "Interviews are NOT required for International Admissions.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "POSTECH",
+  "name_uz": "Pohang fan va texnologiyalar universiteti (POSTECH)",
+  "city": "Pohang",
+  "website": "https://www.postech.ac.kr/eng/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bahor 2027: ariza 2026-yil 25-avgust – 2-sentyabr (natija 17-dekabr). Kuz 2027: ariza 2027-yil mart oxiri – aprel boshi, yo'riqnoma yanvar oxiri/fevral boshida chiqadi; o'qish 1-sentyabr 2027.",
+  "value": {
+   "value_text": "Spring 2027: Aug 25–Sep 2, 2026; Fall 2027: late March – early April 2027 (approx.)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-05",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://adm-iu.postech.ac.kr/user/comm/menu/3317587a17a23d4dacdb9ffc4762bf4a/content/index.do",
+    "quote": "Application Period Late March 2027 – Early April 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://adm-iu.postech.ac.kr/user/comm/menu/3317587a17a23d4dacdb9ffc4762bf4a/content/index.do",
+    "quote": "Application Period 25 August 2026 – 2 September 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "POSTECH",
+  "name_uz": "Pohang fan va texnologiyalar universiteti (POSTECH)",
+  "city": "Pohang",
+  "website": "https://www.postech.ac.kr/eng/",
+  "attribute": "university_scholarships",
+  "value_uz": "To'liq o'qish to'lovi grant (8 semestrgacha), oyiga 500 000 KRW yashash puli, Pathfinder Voucher 11 000 000 KRW (o'quv vaucheri), koreys tili stipendiyasi.",
+  "value": {
+   "value_text": "Full tuition waiver (8 semesters), KRW 500,000/month living allowance, Pathfinder Voucher KRW 11M",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Tuition Scholarship (full waiver)",
+    "Living allowance KRW 500,000/month",
+    "Pathfinder Voucher KRW 11,000,000"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://adm-iu.postech.ac.kr/user/comm/menu/4a69b7aee6a156d3c2ddb7413544ab2c/content/index.do",
+    "quote": "Living Allowance 3,000,000 3,000,000 6,000,000 KRW 500,000 per month × 12 months",
+    "language": "en"
+   },
+   {
+    "url": "https://adm-iu.postech.ac.kr/user/comm/menu/e2afb97fa1b8f43c574be0dabef78f87/content/index.do",
+    "quote": "Pathfinder Voucher KRW 11,000,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Yonsei University",
+  "name_uz": "Yonsei universiteti",
+  "city": "Seoul",
+  "website": "https://www.yonsei.ac.kr/en_sc/",
+  "attribute": "official_website",
+  "value_uz": "Qabul: Yonsei Office of Admissions sayti (https://admission.yonsei.ac.kr), onlayn ariza apply.jinhakapply.com orqali.",
+  "value": {
+   "value_text": "https://admission.yonsei.ac.kr",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www2.yonsei.ac.kr/entrance/2026/intl/2026_9_docu/Fall 2026 Application Guide for International Students(Eng).pdf",
+    "quote": "Apply on the Yonsei University Office of Admissions Website The application can be submitted ONLINE ONLY.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Yonsei University",
+  "name_uz": "Yonsei universiteti",
+  "city": "Seoul",
+  "website": "https://www.yonsei.ac.kr/en_sc/",
+  "attribute": "tuition",
+  "value_uz": "2026 xalqaro bakalavriat, semestriga: gumanitar/ijtimoiy 4 556 000–4 770 000 KRW, biznes 4 590 000–4 804 000, muhandislik/IT 6 004 000–6 218 000, Underwood International College (ingliz tilida) 8 202 000–8 416 000, tibbiyot 7 796 000–8 010 000 KRW. Yiliga taxminan 9,1–18 mln KRW.",
+  "value": {
+   "value_text": "Per semester 2026: KRW 4.56M (humanities) – 8.4M (UIC/medicine)",
+   "number_min": 9112000,
+   "number_max": 16832000,
+   "unit": "KRW/year",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.yonsei.ac.kr/sites/en_sc/down/2026_fee1.pdf",
+    "quote": "2026 Undergraduate Tuition Fee for International Students",
+    "language": "en"
+   },
+   {
+    "url": "https://www.yonsei.ac.kr/sites/en_sc/down/2026_fee1.pdf",
+    "quote": "College of Engineering 1 6,218,000 2 - 8 6,004,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.yonsei.ac.kr/sites/en_sc/down/2026_fee1.pdf",
+    "quote": "Underwood International College 1 8,416,000 2 - 8 8,202,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Yonsei University",
+  "name_uz": "Yonsei universiteti",
+  "city": "Seoul",
+  "website": "https://www.yonsei.ac.kr/en_sc/",
+  "attribute": "admission_requirements",
+  "value_uz": "Abituriyent va ikkala ota-onasi Koreya fuqarosi bo'lmasligi, o'rta maktab diplomi; koreys yoki ingliz tili sertifikati (TOPIK, TOEFL, IELTS va h.k.). Mutaxassislikka o'tish uchun TOPIK 3, bitirish uchun TOPIK 4 kerak (UIC bundan mustasno – barcha fanlar ingliz tilida).",
+  "value": {
+   "value_text": "Non-Korean applicant & parents; high school diploma; Korean or English proficiency; TOPIK 3 before major",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www2.yonsei.ac.kr/entrance/2026/intl/2026_9_docu/Fall 2026 Application Guide for International Students(Eng).pdf",
+    "quote": "Applicants and both of their parents must hold a non-Korean nationality.",
+    "language": "en"
+   },
+   {
+    "url": "https://www2.yonsei.ac.kr/entrance/2026/intl/2026_9_docu/Fall 2026 Application Guide for International Students(Eng).pdf",
+    "quote": "Before entering the major: TOPIK level 3 or higher",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Yonsei University",
+  "name_uz": "Yonsei universiteti",
+  "city": "Seoul",
+  "website": "https://www.yonsei.ac.kr/en_sc/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bahor 2027: 2026-yil 1–17-sentyabr (natija 4-dekabr); UIC: 26-avgust – 17-sentyabr. Kuz qabuli odatda mart oyida (kuz 2026: 10–26-mart 2026). Kuz 2027 – taxminan 2027-yil mart.",
+  "value": {
+   "value_text": "Spring 2027: Sep 1–17, 2026; Fall intake: March (Fall 2026: Mar 10–26, 2026)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-09-17",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/spring-2027-admissions-for-international-students-open-at-korean-universities/12788168",
+    "quote": "Yonsei University will accept applications from Sept. 1 to 17, with successful applicants announced on Dec. 4.",
+    "language": "en"
+   },
+   {
+    "url": "https://www2.yonsei.ac.kr/entrance/2026/intl/2026_9_docu/Fall 2026 Application Guide for International Students(Eng).pdf",
+    "quote": "Online Application 2026. 3. 10.(Tue) 10:00 ~ 3. 26.(Thu) 17:00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Yonsei University",
+  "name_uz": "Yonsei universiteti",
+  "city": "Seoul",
+  "website": "https://www.yonsei.ac.kr/en_sc/",
+  "attribute": "programs",
+  "value_uz": "Underwood International College (UIC) – barcha mutaxassisliklar ingliz tilida; boshqa fakultetlar asosan koreys tilida (xalqaro birinchi kurslar Global Leaders College'da 1 yil koreys tili o'qiydi).",
+  "value": {
+   "value_text": "Underwood International College: all majors in English",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Underwood International College (English-taught)",
+    "Global Leaders College",
+    "Engineering",
+    "Business",
+    "Social Sciences",
+    "Medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/korean-universities-open-spring-2027-admissions-for-international-students/12863631",
+    "quote": "Yonsei University’s Underwood International College, where all majors are taught in English, is also accepting applications through Sept. 17.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Korea University",
+  "name_uz": "Koreya universiteti",
+  "city": "Seoul",
+  "website": "https://www.korea.edu",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro bakalavriat qabuli: https://oia.korea.ac.kr (Admission Guide); onlayn ariza Uwayapply.com orqali.",
+  "value": {
+   "value_text": "https://oia.korea.ac.kr/oia2026/Admission-Guide.do",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oia.korea.ac.kr/oia2026/Admission-Guide.do",
+    "quote": "The Office of International Affairs website: oia.korea.ac.kr",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Korea University",
+  "name_uz": "Koreya universiteti",
+  "city": "Seoul",
+  "website": "https://www.korea.edu",
+  "attribute": "tuition",
+  "value_uz": "2026 o'quv yili, semestriga (taxminan): gumanitar/ijtimoiy 5 800 000 KRW, tabiiy fanlar 6 700 000, muhandislik 7 700 000, san'at 7 800 000 KRW. Yiliga ~11,6–15,6 mln KRW.",
+  "value": {
+   "value_text": "Per semester 2026: approx. KRW 5.8M (humanities) – 7.8M (art)",
+   "number_min": 11600000,
+   "number_max": 15600000,
+   "unit": "KRW/year",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oia.korea.ac.kr/oia2026/Tuition.do",
+    "quote": "as of 2026 academic year / per semester Category KRW USD Note Criteria Humanities & Social Sciences Approx. 5,800,000",
+    "language": "en"
+   },
+   {
+    "url": "https://oia.korea.ac.kr/oia2026/Tuition.do",
+    "quote": "Engineering Approx. 7,700,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Korea University",
+  "name_uz": "Koreya universiteti",
+  "city": "Seoul",
+  "website": "https://www.korea.edu",
+  "attribute": "admission_requirements",
+  "value_uz": "Abituriyent va ota-onasi Koreya fuqarosi bo'lmasligi; 12 yillik maktab ta'limini (O'zbekistonda 11 yil + litsey/kollej) 2027-yil fevraligacha tugatishi. Til: TOPIK yoki TOEFL iBT / IELTS Academic (2 yil ichidagi natija). GED, uy ta'limi tan olinmaydi.",
+  "value": {
+   "value_text": "Non-Korean applicant & parents; 12 years of schooling; TOPIK or TOEFL iBT/IELTS Academic",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oia.korea.ac.kr/_attach/file/2026/08/lpZzpFXiuEfpfIZPBrYB.pdf",
+    "quote": "Both the applicant and the applicant’s parent(s) must be non-Korean citizens.",
+    "language": "en"
+   },
+   {
+    "url": "https://oia.korea.ac.kr/_attach/file/2026/08/lpZzpFXiuEfpfIZPBrYB.pdf",
+    "quote": "Grades 1 to 12 in the Korean education system, either in Korea or overseas, and plan to graduate before February 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Korea University",
+  "name_uz": "Koreya universiteti",
+  "city": "Seoul",
+  "website": "https://www.korea.edu",
+  "attribute": "application_deadlines",
+  "value_uz": "Bahor 2027: onlayn ariza 2026-yil 3–31-avgust (17:00), hujjatlar 7-sentyabrgacha. Kuz 2027: 2027-yil mart (sanalar e'lon qilinadi).",
+  "value": {
+   "value_text": "Spring 2027: Aug 3–31, 2026; Fall 2027: March 2027 (TBA)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-08-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oia.korea.ac.kr/oia2026/Admission-Guide.do",
+    "quote": "Online Application Submission August 3 (10:00) - August 31, 2026 (17:00) March, 2027 (TBA)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/spring-2027-admissions-for-international-students-open-at-korean-universities/12788168",
+    "quote": "Online applications and PDF document uploads must be submitted by 5 p.m. on Aug. 31",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Korea University",
+  "name_uz": "Koreya universiteti",
+  "city": "Seoul",
+  "website": "https://www.korea.edu",
+  "attribute": "university_scholarships",
+  "value_uz": "Qabul bilan avtomatik: Anam Global Scholarship (8 semestr to'liq o'qish to'lovi), Global Leader A (4 semestr 100%), Global Leader B (4 semestr 50%), KU Global Friends (rivojlanayotgan davlatlar uchun 4 semestr 100%), Bright Futures (semestriga 1 mln KRW), KU STEM.",
+  "value": {
+   "value_text": "Anam Global (full tuition 8 sem.), Global Leader A/B (100%/50% 4 sem.), Global Friends, Bright Futures, STEM",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Anam Global Scholarship",
+    "Global Leader Scholarship A",
+    "Global Leader Scholarship B",
+    "KU Global Friends Scholarship",
+    "Bright Futures Scholarship",
+    "KU STEM Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oia.korea.ac.kr/oia2026/KU-Scholarships.do",
+    "quote": "Anam Global Scholarship How to apply All freshman applicants are automatically eligible",
+    "language": "en"
+   },
+   {
+    "url": "https://oia.korea.ac.kr/oia2026/KU-Scholarships.do",
+    "quote": "Applicants from Africa, South America, or other developing countries are automatically eligible",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Sungkyunkwan University",
+  "name_uz": "Sungkyunkvan universiteti (SKKU)",
+  "city": "Seoul",
+  "website": "https://www.skku.edu/eng/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://admission-global.skku.edu/eng/index.html",
+  "value": {
+   "value_text": "https://admission-global.skku.edu/eng/index.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission-global.skku.edu/eng/undergraduate_view.html?idx=59069",
+    "quote": "2027 Freshman Admission Online Application Notice (2nd Round)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Sungkyunkwan University",
+  "name_uz": "Sungkyunkvan universiteti (SKKU)",
+  "city": "Seoul",
+  "website": "https://www.skku.edu/eng/",
+  "attribute": "tuition",
+  "value_uz": "2026 bahor 1-semestr (198 000 KRW kirish to'lovi bilan): gumanitar/ijtimoiy/biznes 5 380 000 KRW, tabiiy fanlar 6 212 000, muhandislik/IT 6 990 000, Global Business Administration 8 264 000 KRW. Yiliga ~10,6–16,3 mln KRW.",
+  "value": {
+   "value_text": "1st semester 2026 (incl. entrance fee): KRW 5.38M–8.26M",
+   "number_min": 10600000,
+   "number_max": 16300000,
+   "unit": "KRW/year",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission-global.skku.edu/common/download.php?fpath=board/202611041634513HFFN9.pdf&fname=%5BEN%5D+Undergraduate+Freshmen+Admission+Guide_2027+Spring.pdf",
+    "quote": "Natural Sciences / Sport Science 6,212,000",
+    "language": "en"
+   },
+   {
+    "url": "https://admission-global.skku.edu/common/download.php?fpath=board/202611041634513HFFN9.pdf&fname=%5BEN%5D+Undergraduate+Freshmen+Admission+Guide_2027+Spring.pdf",
+    "quote": "Global Business Administration 8,264,000",
+    "language": "en"
+   },
+   {
+    "url": "https://admission-global.skku.edu/common/download.php?fpath=board/202611041634513HFFN9.pdf&fname=%5BEN%5D+Undergraduate+Freshmen+Admission+Guide_2027+Spring.pdf",
+    "quote": "Tuition : As of the first semester of 2026 freshmen(Including entrance fee 198,000KRW)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Sungkyunkwan University",
+  "name_uz": "Sungkyunkvan universiteti (SKKU)",
+  "city": "Seoul",
+  "website": "https://www.skku.edu/eng/",
+  "attribute": "admission_requirements",
+  "value_uz": "Abituriyent va ikkala ota-onasi Koreya fuqarosi bo'lmasligi. Koreys yo'nalishi: 2-kursgacha TOPIK 4; ingliz yo'nalishi (English Track): IELTS 6.5 yoki TOEFL iBT 80 (yangi shkala 4.5), TOPIK talab qilinmaydi. Ariza to'lovi 150 000 KRW.",
+  "value": {
+   "value_text": "Non-Korean applicant & parents; Korean track TOPIK 4; English track IELTS 6.5 / TOEFL iBT 80",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission-global.skku.edu/common/download.php?fpath=board/202611041634513HFFN9.pdf&fname=%5BEN%5D+Undergraduate+Freshmen+Admission+Guide_2027+Spring.pdf",
+    "quote": "(As of application date) Non-Korean students whose parents are both non-Koreans",
+    "language": "en"
+   },
+   {
+    "url": "https://admission-global.skku.edu/common/download.php?fpath=board/202611041634513HFFN9.pdf&fname=%5BEN%5D+Undergraduate+Freshmen+Admission+Guide_2027+Spring.pdf",
+    "quote": "IELTS 6.5 or TOEFL iBT 4.5(80 for tests taken before Jan 21, 2026) or above when selecting the major",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Sungkyunkwan University",
+  "name_uz": "Sungkyunkvan universiteti (SKKU)",
+  "city": "Seoul",
+  "website": "https://www.skku.edu/eng/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bahor 2027: 1-tur 2026-yil 12–21-avgust; 2-tur 2026-yil 4–13-noyabr (17:00 KST), hujjatlar 27-noyabrgacha. Kuz qabuli bahorda e'lon qilinadi.",
+  "value": {
+   "value_text": "Spring 2027: Round 1 Aug 12–21, 2026; Round 2 Nov 4–13, 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission-global.skku.edu/eng/undergraduate_view.html?idx=59069",
+    "quote": "Application Period: Nov. 4 (Wed), 2026, 10:00 – Nov. 13 (Fri), 2026, 17:00 (KST)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Sungkyunkwan University",
+  "name_uz": "Sungkyunkvan universiteti (SKKU)",
+  "city": "Seoul",
+  "website": "https://www.skku.edu/eng/",
+  "attribute": "university_scholarships",
+  "value_uz": "Qabul stipendiyasi: natijaga ko'ra o'qish to'lovining 10–100%; TOPIK 6 – 100%, TOPIK 5 – 50% chegirma (1-semestr); SKKU Global Leader Scholarship Type A (ro'yxatdagi davlatlar uchun).",
+  "value": {
+   "value_text": "Admission scholarship 10–100% tuition; TOPIK 6 100% / TOPIK 5 50%; Global Leader Scholarship A",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Admission scholarship (10–100%)",
+    "Korean proficiency scholarship",
+    "SKKU Global Leader Scholarship Type A"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission-global.skku.edu/common/download.php?fpath=board/202611041634513HFFN9.pdf&fname=%5BEN%5D+Undergraduate+Freshmen+Admission+Guide_2027+Spring.pdf",
+    "quote": "Scholarship ranging from 100% to 10% of tuition waiver will be granted to applicants with outstanding admission results",
+    "language": "en"
+   },
+   {
+    "url": "https://admission-global.skku.edu/common/download.php?fpath=board/202611041634513HFFN9.pdf&fname=%5BEN%5D+Undergraduate+Freshmen+Admission+Guide_2027+Spring.pdf",
+    "quote": "TOPIK Level 6 or Completion of Level 6 at Sungkyun Language Institute : 100% tuition waiver",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "UNIST",
+  "name_uz": "Ulsan milliy fan va texnologiyalar instituti (UNIST)",
+  "city": "Ulsan",
+  "website": "https://www.unist.ac.kr",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro bakalavriat qabuli: https://admu-intl.unist.ac.kr (ariza Study in Korea tizimi orqali, “UNIST” tanlanadi).",
+  "value": {
+   "value_text": "https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do?mode=download&articleNo=306812&attachNo=591437",
+    "quote": "Announcement May 7, 2027 (Fri) Expected https://admu-intl.unist.ac.kr/",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "UNIST",
+  "name_uz": "Ulsan milliy fan va texnologiyalar instituti (UNIST)",
+  "city": "Ulsan",
+  "website": "https://www.unist.ac.kr",
+  "attribute": "tuition",
+  "value_uz": "Semestriga: muhandislik 3 316 500 KRW, biznes 2 795 500 KRW (yiliga ~5,6–6,6 mln KRW). Barcha birinchi kurs xalqaro talabalar to'liq ozod qilinadi; keyin GPA ≥2.7 bo'lsa to'liq, ≥2.0 bo'lsa yarim.",
+  "value": {
+   "value_text": "Per semester: engineering KRW 3,316,500; business KRW 2,795,500; fully waived (GPA conditions)",
+   "number_min": 5591000,
+   "number_max": 6633000,
+   "unit": "KRW/year",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+    "quote": "Amount of Tuition Fees Engineering Field: 3,316,500KRW Business Field: 2,795,500KRW",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "UNIST",
+  "name_uz": "Ulsan milliy fan va texnologiyalar instituti (UNIST)",
+  "city": "Ulsan",
+  "website": "https://www.unist.ac.kr",
+  "attribute": "admission_requirements",
+  "value_uz": "Chet el fuqarosi, ota-onasidan hech biri Koreya fuqarosi bo'lmasligi; 2027 kuz semestrigacha o'rta maktabni tugatish; ingliz tili sertifikati (TOEFL, IELTS, TEPS, TOEIC), shaxsiy bayonot va o'qish rejasi; kerak bo'lsa onlayn suhbat. GED/uy ta'limi qabul qilinmaydi.",
+  "value": {
+   "value_text": "Foreign citizen, neither parent Korean; high school by Fall 2027; English test; statement & study plan; interview",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do?mode=download&articleNo=306812&attachNo=591437",
+    "quote": "For applicants with Foreign Citizenship: Neither of the applicant’s parents is a Korean citizen.",
+    "language": "en"
+   },
+   {
+    "url": "https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do?mode=download&articleNo=306812&attachNo=591437",
+    "quote": "TOEFL(Code:8807), IELTS, TEPS, TOEIC",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "UNIST",
+  "name_uz": "Ulsan milliy fan va texnologiyalar instituti (UNIST)",
+  "city": "Ulsan",
+  "website": "https://www.unist.ac.kr",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuz 2027: onlayn ariza 2026-yil 2-dekabr – 2027-yil 22-yanvar 16:00 (KST); suhbat 29-mart – 9-aprel; natija ~7-may 2027. UNIST faqat kuzgi qabul o'tkazadi.",
+  "value": {
+   "value_text": "Fall 2027: Dec 2, 2026 – Jan 22, 2027 16:00 KST",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-22",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do?mode=download&articleNo=306812&attachNo=591437",
+    "quote": "Online application Dec. 2, 2026 (Wed) 9:00 - Jan. 22, 2027 (Fri) 16:00 (KST)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "UNIST",
+  "name_uz": "Ulsan milliy fan va texnologiyalar instituti (UNIST)",
+  "city": "Ulsan",
+  "website": "https://www.unist.ac.kr",
+  "attribute": "university_scholarships",
+  "value_uz": "To'liq o'qish to'lovi granti; Global Uni-Star Gold – oyiga 630 000 KRW + ovqat, Silver – 330 000 KRW, Global Dream – 130 000 KRW; tibbiy sug'urta (oyiga 75 000 KRW) qaytariladi; kuniga 2 mahal ovqat.",
+  "value": {
+   "value_text": "Full tuition waiver; Global Uni-Star Gold KRW 630,000/month, Silver 330,000, Global Dream 130,000; meals; health insurance",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Tuition waiver",
+    "Global Uni-Star Scholarship Gold/Silver",
+    "Global Dream Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+    "quote": "Global Uni-Star Scholarship [Gold] 630,000KRW a month with meals",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Gwangju Institute of Science and Technology",
+  "name_uz": "Kvanju fan va texnologiyalar instituti (GIST)",
+  "city": "Gwangju",
+  "website": "https://www.gist.ac.kr/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro bakalavriat qabuli: https://www.gist.ac.kr/iuadm/",
+  "value": {
+   "value_text": "https://www.gist.ac.kr/iuadm/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gist.ac.kr/iuadm/html/sub02/0202.html",
+    "quote": "Online Application 2025.11.24. ~ 2026.1.23. GIST Application System",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Gwangju Institute of Science and Technology",
+  "name_uz": "Kvanju fan va texnologiyalar instituti (GIST)",
+  "city": "Gwangju",
+  "website": "https://www.gist.ac.kr/en/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavriat talabalari uchun o'qish to'lovi hech qanday shartsiz to'liq bekor qilinadi (8 semestr). Amalda 0 KRW.",
+  "value": {
+   "value_text": "Tuition fully waived for all international undergraduates (8 semesters)",
+   "number_min": 0,
+   "number_max": 0,
+   "unit": "KRW/year",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gist.ac.kr/iuadm/html/sub03/0301.html",
+    "quote": "Tuition fee Fully waived Granted to all international students without any conditions",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Gwangju Institute of Science and Technology",
+  "name_uz": "Kvanju fan va texnologiyalar instituti (GIST)",
+  "city": "Gwangju",
+  "website": "https://www.gist.ac.kr/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Chet el fuqarosi; ota-onasidan hech biri Koreya fuqarosi emas; ro'yxatdan o'tishgacha apostil qilingan o'rta maktab diplomi. Hujjat saralashidan o'tganlar uchun suhbat majburiy.",
+  "value": {
+   "value_text": "Foreign citizen, neither parent Korean; apostilled high school diploma; mandatory interview",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gist.ac.kr/iuadm/html/sub02/0201.html",
+    "quote": "Applicants must have foreign citizenship and satisfy one of the following requirements. Neither of the applicant‘s parents is a Korean citizen",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gist.ac.kr/iuadm/html/sub02/0202.html",
+    "quote": "All applicants who pass the document evaluation are obligated to take an interview",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Gwangju Institute of Science and Technology",
+  "name_uz": "Kvanju fan va texnologiyalar instituti (GIST)",
+  "city": "Gwangju",
+  "website": "https://www.gist.ac.kr/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuz qabuli: onlayn ariza noyabr oxiri – yanvar oxiri (kuz 2026: 2025-yil 24-noyabr – 2026-yil 23-yanvar); suhbat fevral–aprel, natija may o'rtasi. Bahor 2027 turi: 2026-yil 7-sentyabr – 7-oktyabr.",
+  "value": {
+   "value_text": "Fall cycle Nov–Jan (Fall 2026: Nov 24, 2025 – Jan 23, 2026); Spring 2027: Sep 7 – Oct 7, 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-10-07",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gist.ac.kr/iuadm/html/sub02/0202.html",
+    "quote": "Online Application 2025.11.24. ~ 2026.1.23.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/korean-universities-open-spring-2027-admissions-for-international-students/12863631",
+    "quote": "GIST Sept. 7-Oct. 7 Dec. 4",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Gwangju Institute of Science and Technology",
+  "name_uz": "Kvanju fan va texnologiyalar instituti (GIST)",
+  "city": "Gwangju",
+  "website": "https://www.gist.ac.kr/en/",
+  "attribute": "university_scholarships",
+  "value_uz": "To'liq o'qish to'lovi grant, oyiga 130 000 KRW talaba nafaqasi + 270 000 KRW ovqat puli + 130 000 KRW xalqaro nafaqa (GPA ≥3.0/4.5), 200 000 KRW joylashish puli, bir tomonlama aviachipta; 8 semestr.",
+  "value": {
+   "value_text": "Full tuition; KRW 130,000 + 270,000 meal + 130,000 intl allowance per month; settlement KRW 200,000; one-way flight",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Tuition waiver",
+    "Student allowance",
+    "Meal allowance",
+    "International allowance",
+    "Settlement subsidy",
+    "Flight reimbursement"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gist.ac.kr/iuadm/html/sub03/0301.html",
+    "quote": "Student allowance ₩130,000/month",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gist.ac.kr/iuadm/html/sub03/0301.html",
+    "quote": "Meal allowance ₩270,000/month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Kyung Hee University",
+  "name_uz": "Kyung Hee universiteti",
+  "city": "Seoul",
+  "website": "https://www.khu.ac.kr/eng/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul (bakalavriat va magistratura): http://iadmission.khu.ac.kr",
+  "value": {
+   "value_text": "http://iadmission.khu.ac.kr",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iadmission.khu.ac.kr/upload/contents/202608/202608140232420750.pdf",
+    "quote": "admission@khu.ac.kr +82-2-961-2230 http://iadmission.khu.ac.kr",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Kyung Hee University",
+  "name_uz": "Kyung Hee universiteti",
+  "city": "Seoul",
+  "website": "https://www.khu.ac.kr/eng/",
+  "attribute": "tuition",
+  "value_uz": "2027-1 semestr yangi talabalar uchun (Seul kampusi, semestriga): gumanitar/ijtimoiy/biznes 4 977 400 KRW, tabiiy fanlar 5 785 400 KRW, ingliz yo'nalishi (Global Hospitality) va erkin mutaxassislik 6 718 400 KRW. Yiliga ~10–13,4 mln KRW.",
+  "value": {
+   "value_text": "Per semester (Seoul campus): KRW 4,977,400–6,718,400",
+   "number_min": 9954800,
+   "number_max": 13436800,
+   "unit": "KRW/year",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iadmission.khu.ac.kr/upload/contents/202608/202608140232420750.pdf",
+    "quote": "4,977,400정경대학",
+    "language": "ko"
+   },
+   {
+    "url": "https://iadmission.khu.ac.kr/upload/contents/202608/202608140232420750.pdf",
+    "quote": "글로벌Hospitality·관광학과(영어트랙) 6,718,400",
+    "language": "ko"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Kyung Hee University",
+  "name_uz": "Kyung Hee universiteti",
+  "city": "Seoul",
+  "website": "https://www.khu.ac.kr/eng/",
+  "attribute": "admission_requirements",
+  "value_uz": "Abituriyent va ota-onasi chet el fuqarosi; maktabda top-10% yoki matematika o'rtacha ≥90 ball (ba'zi yo'nalishlar); koreys yo'nalishi: TOPIK 3+ (yoki KHU til kursi o'rta-2); ingliz yo'nalishi: TOEFL iBT 80 (yangi shkala 4.0) / IELTS 6.0 / TEPS 327. Ariza to'lovi 180 000 KRW.",
+  "value": {
+   "value_text": "Foreign applicant & parents; Korean track TOPIK 3+; English track TOEFL iBT 80 / IELTS 6.0",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iadmission.khu.ac.kr/upload/contents/202608/202608140232420750.pdf",
+    "quote": "한국어능력시험(TOPIK).3급.이상.성적.소지자",
+    "language": "ko"
+   },
+   {
+    "url": "https://iadmission.khu.ac.kr/upload/contents/202608/202608140232420750.pdf",
+    "quote": "공인영어.성적(TOEFL.iBT.80(응시일이.2026.1.21..이후인.경우.4.0),.IELTS.6.0,.NEW.TEPS.327이상)",
+    "language": "ko"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Kyung Hee University",
+  "name_uz": "Kyung Hee universiteti",
+  "city": "Seoul",
+  "website": "https://www.khu.ac.kr/eng/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bahor 2027 (mart): 1-tur 2026-yil 17–28-avgust; 2-tur 2026-yil 26-oktyabr – 6-noyabr (17:00). Kuz qabuli bahor oylarida e'lon qilinadi.",
+  "value": {
+   "value_text": "Spring 2027: Round 1 Aug 17–28, 2026; Round 2 Oct 26 – Nov 6, 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-06",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000030",
+    "quote": "입학지원서 접수 (인터넷접수) 2026년 10월 26일(월) ~ 11월 6일(금) 17:00",
+    "language": "ko"
+   },
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/korean-universities-open-spring-2027-admissions-for-international-students/12863631",
+    "quote": "Kyung Hee University Oct. 26-Nov. 6 Dec. 24",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Kyung Hee University",
+  "name_uz": "Kyung Hee universiteti",
+  "city": "Seoul",
+  "website": "https://www.khu.ac.kr/eng/",
+  "attribute": "university_scholarships",
+  "value_uz": "Samsung Dream Scholarship (OECD DAC ro'yxatidagi rivojlanayotgan davlatlar, jumladan O'zbekiston): 100% o'qish to'lovi + 3 900 000 KRW o'quv nafaqasi; TOPIK rag'batlantirish stipendiyalari (50 000–4 000 000 KRW).",
+  "value": {
+   "value_text": "Samsung Dream Scholarship (DAC countries: 100% tuition + KRW 3.9M); TOPIK incentive scholarships",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Samsung Dream Scholarship",
+    "TOPIK incentive scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iadmission.khu.ac.kr/upload/contents/202608/202608140232420750.pdf",
+    "quote": "삼성꿈장학 DAC.List.of.ODA.Recipients에.있는 개발도상국.출신자 수업료.100%, 학업보조비.3,900,000원",
+    "language": "ko"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Ewha Womans University",
+  "name_uz": "Ewha ayollar universiteti",
+  "city": "Seoul",
+  "website": "https://www.ewha.ac.kr/ewhaen/index.do",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://isa.ewha.ac.kr (Admissions > Announcements). Faqat ayollar qabul qilinadi.",
+  "value": {
+   "value_text": "https://isa.ewha.ac.kr",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+    "quote": "100% Online: International Student Affairs Team website (isa.ewha.ac.kr) > Admissions > Announcements",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Ewha Womans University",
+  "name_uz": "Ewha ayollar universiteti",
+  "city": "Seoul",
+  "website": "https://www.ewha.ac.kr/ewhaen/index.do",
+  "attribute": "tuition",
+  "value_uz": "Semestriga (kuz 2026 narxlari): bakalavriat gumanitar/ijtimoiy/biznes 4 640 000–5 560 000 KRW, tabiiy fanlar/muhandislik/AI 5 530 000–6 210 000, san'at 6 270 000–6 430 000; magistratura 6 350 000–9 610 000 KRW (tibbiyot 10,56 mln gacha).",
+  "value": {
+   "value_text": "Per semester: undergrad KRW 4.64M–6.43M; graduate KRW 6.35M–9.68M",
+   "number_min": 9280000,
+   "number_max": 19360000,
+   "unit": "KRW/year",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+    "quote": "App. 4,640,000 – 5,560,000 KRW",
+    "language": "en"
+   },
+   {
+    "url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+    "quote": "App. 5,530,000 – 6,210,000 KRW",
+    "language": "en"
+   },
+   {
+    "url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+    "quote": "The above information is based on Fall 2026 tuition rates and is subject to change.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Ewha Womans University",
+  "name_uz": "Ewha ayollar universiteti",
+  "city": "Seoul",
+  "website": "https://www.ewha.ac.kr/ewhaen/index.do",
+  "attribute": "dorm_cost",
+  "value_uz": "Hanwoori House (bahor 2027, 123 kecha): 2 kishilik 1 226 280–1 272 000 KRW, 4 kishilik 890 760–1 043 640 KRW (oyiga ~220 000–310 000 KRW); I-House/E-House 2 kishilik ~1 976 490 KRW.",
+  "value": {
+   "value_text": "Hanwoori House double KRW 1,226,280 per semester (123 nights) ≈ KRW 300,000/month",
+   "number_min": 220000,
+   "number_max": 480000,
+   "unit": "KRW/month",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+    "quote": "Spring 2027: 123 nights (rates in KRW) Building Room Type Rates 101 Double 1,226,280",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Ewha Womans University",
+  "name_uz": "Ewha ayollar universiteti",
+  "city": "Seoul",
+  "website": "https://www.ewha.ac.kr/ewhaen/index.do",
+  "attribute": "admission_requirements",
+  "value_uz": "Abituriyent va ikkala ota-onasi Koreya fuqarosi bo'lmasligi (faqat ayollar). Bakalavriat: TOEFL iBT 80 (yangi shkala 4.0) / IELTS 6.0 / TEPS 326 yoki TOPIK; o'qishga kirgandan keyin TOPIK 4 talab qilinadi (Scranton/International Studies bundan mustasno).",
+  "value": {
+   "value_text": "Non-Korean applicant & both parents; TOEFL iBT 80 / IELTS 6.0 or TOPIK",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+    "quote": "If an applicant or either parent is found to have Korean nationality, the application will be disqualified",
+    "language": "en"
+   },
+   {
+    "url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+    "quote": "TOEFL iBT 80(for tests taken on or after January 21, 2026, a score of 4.0 or higher), IELTS 6.0, New TEPS 326 or above",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Ewha Womans University",
+  "name_uz": "Ewha ayollar universiteti",
+  "city": "Seoul",
+  "website": "https://www.ewha.ac.kr/ewhaen/index.do",
+  "attribute": "application_deadlines",
+  "value_uz": "Bahor 2027: onlayn ariza 2026-yil 2-sentyabr 13:00 – 8-oktyabr 17:00 (KST), natija 18-dekabr. Kuzgi qabul odatda mart–aprel oylarida.",
+  "value": {
+   "value_text": "Spring 2027: Sep 2 – Oct 8, 2026 17:00 KST",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-10-08",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+    "quote": "Online Application Wednesday, September 2, 2026 13:00 – Thursday, October 8, 2026 17:00",
+    "language": "en"
+   },
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/korean-universities-open-spring-2027-admissions-for-international-students/12863631",
+    "quote": "Ewha Womans University Sept. 2-Oct. 8 Dec. 18",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Ewha Womans University",
+  "name_uz": "Ewha ayollar universiteti",
+  "city": "Seoul",
+  "website": "https://www.ewha.ac.kr/ewhaen/index.do",
+  "attribute": "university_scholarships",
+  "value_uz": "EGPP (Ewha Global Partnership Program, rivojlanayotgan davlatlar ayollari uchun): to'liq o'qish to'lovi, yotoqxona, stipendiya (bakalavriat 8 semestr, magistratura 4, PhD 6); ISS F4/F2 (to'liq o'qish to'lovi 4/2 yil); TOPIK 4/5/6 stipendiyalari.",
+  "value": {
+   "value_text": "EGPP (full tuition + housing + stipend), ISS F4/F2, TOPIK scholarships",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "EGPP",
+    "ISS F4",
+    "ISS F2",
+    "ISS TOPIK 4/5/6"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+    "quote": "Applicants from developing countries whose potential for growth as female leaders is recognized",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Chung-Ang University",
+  "name_uz": "Chung-Ang universiteti",
+  "city": "Seoul",
+  "website": "https://www.cau.ac.kr",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro bakalavriat qabuli: https://oias.cau.ac.kr/cauoie/under/recruitment-guidelines.do",
+  "value": {
+   "value_text": "https://oias.cau.ac.kr/cauoie/under/recruitment-guidelines.do",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oias.cau.ac.kr/_attach/gradcau/file/2026/11/OsthBfyFGwEOdmJSeadKkuVWhu.pdf",
+    "quote": "2027학년도 전반기(3월 입학) 2차 학부 순수외국인전형 모집요강",
+    "language": "ko"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Chung-Ang University",
+  "name_uz": "Chung-Ang universiteti",
+  "city": "Seoul",
+  "website": "https://www.cau.ac.kr",
+  "attribute": "tuition",
+  "value_uz": "2026 o'quv yili, semestriga (yangi talaba): gumanitar/ijtimoiy/biznes 5 320 000 KRW, tabiiy fanlar 6 166 000, muhandislik/IT 6 993 000, san'at 7 039 000–7 259 000 KRW. Keyingi semestrlar ~196 000 KRW arzonroq.",
+  "value": {
+   "value_text": "Per semester (2026, freshman): KRW 5,320,000–7,259,000",
+   "number_min": 10248000,
+   "number_max": 14322000,
+   "unit": "KRW/year",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oias.cau.ac.kr/_attach/gradcau/file/2026/11/OsthBfyFGwEOdmJSeadKkuVWhu.pdf",
+    "quote": "인문대학, 사회과학대학, 경영경제대학 5,320,000원 5,124,000원",
+    "language": "ko"
+   },
+   {
+    "url": "https://oias.cau.ac.kr/_attach/gradcau/file/2026/11/OsthBfyFGwEOdmJSeadKkuVWhu.pdf",
+    "quote": "공과대학, 창의ICT공과대학, 소프트웨어대학, 예술공학대학, 가상융합대학 6,993,000원 6,797,000원",
+    "language": "ko"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Chung-Ang University",
+  "name_uz": "Chung-Ang universiteti",
+  "city": "Seoul",
+  "website": "https://www.cau.ac.kr",
+  "attribute": "admission_requirements",
+  "value_uz": "Abituriyent va ota-onasi chet el fuqarosi; rasmiy o'rta maktab diplomi (GED, onlayn ta'lim qabul qilinmaydi). Koreys tili sertifikati bo'lmasa ham topshirish mumkin (shartli qabul); Game Convergence uchun TOEFL iBT 60 / IELTS 5.5.",
+  "value": {
+   "value_text": "Foreign applicant & parents; regular high school diploma; Korean proficiency optional (conditional admission)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oias.cau.ac.kr/_attach/gradcau/file/2026/11/OsthBfyFGwEOdmJSeadKkuVWhu.pdf",
+    "quote": "지원일 기준 부모와 지원자 본인 모두 외국인인 외국인",
+    "language": "ko"
+   },
+   {
+    "url": "https://oias.cau.ac.kr/_attach/gradcau/file/2026/11/OsthBfyFGwEOdmJSeadKkuVWhu.pdf",
+    "quote": "2. 한국어능력기준 미소지자: 지원 가능(예비합격제도 운영)",
+    "language": "ko"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Chung-Ang University",
+  "name_uz": "Chung-Ang universiteti",
+  "city": "Seoul",
+  "website": "https://www.cau.ac.kr",
+  "attribute": "application_deadlines",
+  "value_uz": "Bahor 2027: 1-tur 2026-yil 31-avgust – 18-sentyabr; 2-tur 2026-yil 16–27-noyabr 18:00, natija 18-dekabr.",
+  "value": {
+   "value_text": "Spring 2027: Round 1 Aug 31 – Sep 18, 2026; Round 2 Nov 16–27, 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-27",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oias.cau.ac.kr/_attach/gradcau/file/2026/11/OsthBfyFGwEOdmJSeadKkuVWhu.pdf",
+    "quote": "원서 접수 2026.11.16.(월) 10:00 ~ 11.27.(금) 18:00",
+    "language": "ko"
+   },
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/korean-universities-open-spring-2027-admissions-for-international-students/12863631",
+    "quote": "Chung-Ang University Aug. 31-Sept. 18 Dec. 18",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Chung-Ang University",
+  "name_uz": "Chung-Ang universiteti",
+  "city": "Seoul",
+  "website": "https://www.cau.ac.kr",
+  "attribute": "university_scholarships",
+  "value_uz": "Kirish stipendiyasi: TOPIK 6 – o'qish to'lovining 100%, TOPIK 5 – 50%; o'qish davomida GPA 4.3+ – 100%, 4.0+ – 50%, 3.7+ – 30%, 3.2+ – 20% chegirma.",
+  "value": {
+   "value_text": "TOPIK 6: 100%, TOPIK 5: 50% tuition; merit 20–100%",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Admission scholarship (TOPIK)",
+    "Merit scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oias.cau.ac.kr/_attach/gradcau/file/2026/11/OsthBfyFGwEOdmJSeadKkuVWhu.pdf",
+    "quote": "한국어능력시험(TOPIK) 성적 6급 제출자 수업료 100% 감면",
+    "language": "ko"
+   },
+   {
+    "url": "https://oias.cau.ac.kr/_attach/gradcau/file/2026/11/OsthBfyFGwEOdmJSeadKkuVWhu.pdf",
+    "quote": "직전학기 성적 4.3 이상인 자 수업료 전액 면제",
+    "language": "ko"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Inha University",
+  "name_uz": "Inha universiteti",
+  "city": "Incheon",
+  "website": "https://apply.inha.ac.kr/apply/index.do",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul (bakalavriat va magistratura): https://apply.inha.ac.kr/apply/index.do (Global Talent Recruitment Team).",
+  "value": {
+   "value_text": "https://apply.inha.ac.kr/apply/index.do",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.inha.ac.kr/apply/18431/subview.do",
+    "quote": "Tel : +82-32-860-8609 (International Undergraduate and Graduate Admissions)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Inha University",
+  "name_uz": "Inha universiteti",
+  "city": "Incheon",
+  "website": "https://apply.inha.ac.kr/apply/index.do",
+  "attribute": "tuition",
+  "value_uz": "Bakalavriat, semestr uchun (2026): gumanitar va ijtimoiy fanlar 4 253 000 KRW, tabiiy fanlar 5 076 000 KRW, muhandislik 5 462 000 KRW (yiliga ~8,5–10,9 mln KRW). Magistratura/PhD: semestriga 5 921 000–7 667 000 KRW + bir martalik qabul to'lovi 1 041 000 KRW.",
+  "value": {
+   "value_text": "UG per semester 2026: KRW 4,253,000–5,462,000; graduate KRW 5,921,000–7,667,000",
+   "number_min": 4253000,
+   "number_max": 5462000,
+   "unit": "KRW/semester",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.inha.ac.kr/apply/18431/subview.do",
+    "quote": "Tuition per Semester(year2026)(USD=1 & KRW=1470 CURRENCY) ₩5,462,000 3715 USD ₩5,076,000 3453 USD ₩4,665,000 3173 USD ₩4,253,000 2893 USD",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.inha.ac.kr/apply/18404/subview.do",
+    "quote": "Tuition Fee (KRW) 2) 7,667,000 7,115,000 5,921,000 9,697,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Inha University",
+  "name_uz": "Inha universiteti",
+  "city": "Incheon",
+  "website": "https://apply.inha.ac.kr/apply/index.do",
+  "attribute": "admission_requirements",
+  "value_uz": "Ota-onasi Koreya fuqarosi bo'lmagan chet elliklar; o'rta maktab bitiruvchisi. Koreys yo'nalishi: TOPIK 3+ (yoki til markazi 4-daraja). Ingliz yo'nalishi (IBT — xalqaro biznes va savdo, ISE — integratsiyalashgan tizimlar muhandisligi, 100% ingliz tilida): IELTS 5.5 yoki TOEFL iBT 71. Global Liberal Studies — TOPIK 2 bilan ham mumkin.",
+  "value": {
+   "value_text": "Korean track TOPIK 3+; English track (IBT, ISE) IELTS 5.5 / TOEFL iBT 71; high school",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.inha.ac.kr/bbs/apply/148681/185116/download.do",
+    "quote": "International students whose parents are both non-Korean",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.inha.ac.kr/bbs/apply/148681/185116/download.do",
+    "quote": "TOPIK or TOPIK IBT Level 3 or higher, Level 4 or higher from a Korean language",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.inha.ac.kr/bbs/apply/148681/185116/download.do",
+    "quote": "IELTS 5.5 or above, or TOEFL iBT 71 or TOEFL iBT 4",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Inha University",
+  "name_uz": "Inha universiteti",
+  "city": "Incheon",
+  "website": "https://apply.inha.ac.kr/apply/index.do",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 bahor (mart) bakalavriat: onlayn ariza 2026-yil 30-sentyabr – 5-noyabr 17:00, hujjatlar 12-noyabrgacha, natija 22-dekabr. Magistratura: bahor — oktyabr o'rtasi – noyabr o'rtasi, kuz — aprel o'rtasi – may o'rtasi. Keyingi: 2027 kuz qabuli (aprel–may 2027).",
+  "value": {
+   "value_text": "Spring 2027 UG: Sep 30 – Nov 5, 2026; Grad: mid-Oct–mid-Nov / mid-Apr–mid-May",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-05",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.inha.ac.kr/bbs/apply/148681/185116/download.do",
+    "quote": "2026. 09. 30 (Wed) 10:00 ~ 2026. 11. 05 (Thurs) 17:00",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.inha.ac.kr/apply/18406/subview.do",
+    "quote": "Spring Semester March Intake Application Period Mid-October – Mid-November Fall Semester September Intake Application Period Mid-April – Mid-May",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Inha University",
+  "name_uz": "Inha universiteti",
+  "city": "Incheon",
+  "website": "https://apply.inha.ac.kr/apply/index.do",
+  "attribute": "university_scholarships",
+  "value_uz": "Bakalavriat (1-semestr): TOPIK 4 — 30%, TOPIK 5 — 50%, TOPIK 6 — 100%; IELTS 6.5 — 50%, IELTS 7 — 1 yil 100%, IELTS 8 — 4 yil 100% + oyiga 300 000 KRW; GPA 4.3+ — 100%. Magistratura: Jeongseok International (TOPIK/IELTS bo'yicha 30–100%), Global Vision — to'liq (rahbar tavsiyasi bilan).",
+  "value": {
+   "value_text": "UG TOPIK 30–100%; IELTS 6.5–9 up to 4-year full + KRW 300k/month; Grad Jeongseok 30–100%, Global Vision full",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "TOPIK 4/5/6: 30%/50%/100% (1st semester)",
+    "IELTS 8 / TOEFL 106: 4-year full tuition + KRW 300,000/month",
+    "IELTS 7 / TOEFL 96: 1 year full tuition",
+    "Jeongseok International Scholarship (graduate): up to 100% of admission and tuition fees",
+    "Global Vision Scholarship (graduate): full tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.inha.ac.kr/apply/18430/subview.do",
+    "quote": "TOPIK LEVEL 4 : 1 semester 30% tuition fee",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.inha.ac.kr/apply/18430/subview.do",
+    "quote": "TOEFL IBT 106 or IELTS 8 or higher 4-year full tuition fee (5 years for Architecture majors) Monthly supplement of KRW 300,000",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.inha.ac.kr/apply/18403/subview.do",
+    "quote": "Global Vision Scholarship Full-tuition scholarship awarded upon recommendation by a prospective advisor",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Inha University",
+  "name_uz": "Inha universiteti",
+  "city": "Incheon",
+  "website": "https://apply.inha.ac.kr/apply/index.do",
+  "attribute": "programs",
+  "value_uz": "Muhandislik (Inha — kuchli muhandislik maktabi), tabiiy fanlar, biznes, AI konvergensiya, logistika; ingliz tilidagi dasturlar: IBT (International Business & Trade) va ISE (Integrated System Engineering) — 100% ingliz tilida; Division of Global Liberal Studies.",
+  "value": {
+   "value_text": "Engineering, Natural Sciences, Business, AI Convergence; English-taught IBT and ISE; Global Liberal Studies",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "IBT – International Business & Trade (100% English)",
+    "ISE – Integrated System Engineering (100% English)",
+    "Engineering",
+    "Natural Sciences",
+    "AI Convergence",
+    "Division of Global Liberal Studies"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.inha.ac.kr/bbs/apply/148681/185116/download.do",
+    "quote": "IBT(International Business & Trade)  English Track English Lectures 100%",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.inha.ac.kr/bbs/apply/148681/185116/download.do",
+    "quote": "ISE(Integrated System Engineering)  English Track English Lectures 100%",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Hankuk University of Foreign Studies",
+  "name_uz": "Hankuk xorijiy tillar universiteti (HUFS)",
+  "city": "Seoul",
+  "website": "https://international.hufs.ac.kr",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar uchun qabul sayti: https://international.hufs.ac.kr (bakalavriat va magistratura qabul qo'llanmalari, onlayn ariza).",
+  "value": {
+   "value_text": "https://international.hufs.ac.kr",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.hufs.ac.kr/sites/international/contents/files/2027spring/HUFS_2027-1_Admission_guide(ENG).pdf",
+    "quote": "http://international.hufs.ac.kr > Admission Guide > Apply",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Hankuk University of Foreign Studies",
+  "name_uz": "Hankuk xorijiy tillar universiteti (HUFS)",
+  "city": "Seoul",
+  "website": "https://international.hufs.ac.kr",
+  "attribute": "tuition",
+  "value_uz": "Bakalavriat, semestr uchun (2026 kuzgi narxlar): gumanitar fanlar va biznes 4 298 000–4 496 000 KRW, tabiiy fanlar 4 931 000–5 129 000 KRW, muhandislik va AI 5 394 000–5 592 000 KRW (yiliga taxminan 8,6–11,2 mln KRW).",
+  "value": {
+   "value_text": "Undergraduate per semester (Fall 2026): KRW 4.30–5.59M depending on college",
+   "number_min": 4298000,
+   "number_max": 5592000,
+   "unit": "KRW/semester",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.hufs.ac.kr/sites/international/contents/files/2027spring/HUFS_2027-1_Admission_guide(ENG).pdf",
+    "quote": "KRW 4,496,000 KRW 4,298,000",
+    "language": "en"
+   },
+   {
+    "url": "https://international.hufs.ac.kr/sites/international/contents/files/2027spring/HUFS_2027-1_Admission_guide(ENG).pdf",
+    "quote": "KRW 5,592,000 KRW 5,394,000",
+    "language": "en"
+   },
+   {
+    "url": "https://international.hufs.ac.kr/sites/international/contents/files/2027spring/HUFS_2027-1_Admission_guide(ENG).pdf",
+    "quote": "The amount noted above is for 2026 Fall semester and subject to change.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Hankuk University of Foreign Studies",
+  "name_uz": "Hankuk xorijiy tillar universiteti (HUFS)",
+  "city": "Seoul",
+  "website": "https://international.hufs.ac.kr",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona: Seul kampusi (Global Hall) 6 oy uchun 2 502 000 KRW (~417 000 KRW/oy); Global kampus (Yongin) 4 oy uchun 1 337 000 KRW (~334 000 KRW/oy).",
+  "value": {
+   "value_text": "Seoul Global Hall KRW 2,502,000 / 6 months; Global Campus KRW 1,337,000 / 4 months",
+   "number_min": 334000,
+   "number_max": 417000,
+   "unit": "KRW/month",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.hufs.ac.kr/sites/international/contents/files/2027spring/HUFS_2027-1_Admission_guide(ENG).pdf",
+    "quote": "Residence Period 6 months 4 months Dormitory Fee 2,502,000 KRW 1,337,000 KRW",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Hankuk University of Foreign Studies",
+  "name_uz": "Hankuk xorijiy tillar universiteti (HUFS)",
+  "city": "Seoul",
+  "website": "https://international.hufs.ac.kr",
+  "attribute": "admission_requirements",
+  "value_uz": "Talaba va ota-onasi Koreya fuqaroligiga ega bo'lmasligi, o'rta maktabni tugatgan bo'lishi kerak. Til sertifikati majburiy emas (ixtiyoriy): koreys yo'nalishi — TOPIK 3+; ingliz yo'nalishi (International Studies) — IELTS 5.5+ yoki TOEFL iBT. Ariza to'lovi 158 000 KRW.",
+  "value": {
+   "value_text": "Non-Korean applicant and parents; secondary school completed; optional TOPIK 3+ or IELTS 5.5+ for English track",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.hufs.ac.kr/sites/international/contents/files/2027spring/HUFS_2027-1_Admission_guide(ENG).pdf",
+    "quote": "Completed (or will be completed prior to Admission) primary and secondary school either in or outside Korea",
+    "language": "en"
+   },
+   {
+    "url": "https://international.hufs.ac.kr/sites/international/contents/files/2027spring/HUFS_2027-1_Admission_guide(ENG).pdf",
+    "quote": "International undergraduate admission students can apply without proof of language proficiency.",
+    "language": "en"
+   },
+   {
+    "url": "https://international.hufs.ac.kr/sites/international/contents/files/2027spring/HUFS_2027-1_Admission_guide(ENG).pdf",
+    "quote": "IELTS 5.5 or above",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Hankuk University of Foreign Studies",
+  "name_uz": "Hankuk xorijiy tillar universiteti (HUFS)",
+  "city": "Seoul",
+  "website": "https://international.hufs.ac.kr",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 bahor (mart) qabuli: Early Decision 2026-yil 1–11-sentyabr; Regular Decision 2026-yil 19-oktyabr – 20-noyabr 17:00 (KST). Natijalar: 30-oktyabr va 2027-yil 4-yanvar. Kuzgi (sentyabr) qabul odatda bahorda e'lon qilinadi.",
+  "value": {
+   "value_text": "Spring 2027: Early Sep 1–11, 2026; Regular Oct 19 – Nov 20, 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-20",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.hufs.ac.kr/sites/international/contents/files/2027spring/HUFS_2027-1_Admission_guide(ENG).pdf",
+    "quote": "Tue, September 1, 2026 – Fri, September 11, 2026 Mon, October 19, 2026 – Fri, November 20, 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/korean-universities-open-spring-2027-admissions-for-international-students/12863631",
+    "quote": "HUFS will also open an additional application period from Oct. 19 through Nov. 20.",
+    "language": "en"
+   },
+   {
+    "url": "https://international.hufs.ac.kr",
+    "quote": "2026.11.20.(금) 17:00(KST) 마감",
+    "language": "ko"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Hankuk University of Foreign Studies",
+  "name_uz": "Hankuk xorijiy tillar universiteti (HUFS)",
+  "city": "Seoul",
+  "website": "https://international.hufs.ac.kr",
+  "attribute": "university_scholarships",
+  "value_uz": "Yangi talabalar uchun: Prezident stipendiyasi (1 semestr to'liq kontrakt, top-5%), Prorektor (1 semestr 50%, top-10%), Global kampus — 4 yil 30% chegirma, Songdo kampusi — 50% chegirma + semestriga 1,2 mln KRW; TOPIK 6 — to'liq, TOPIK 5 — 50%, TOPIK 4 — 30% chegirma.",
+  "value": {
+   "value_text": "President (full tuition 1 sem), Vice President (half), Global Campus 30% for 4 years, Songdo 50% + KRW 1.2M/semester, TOPIK-based A/B/C",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "President Scholarship – full tuition 1 semester (top 5%)",
+    "Vice President – half tuition 1 semester (top 10%)",
+    "HUFS Global Campus – 30% tuition 4 years",
+    "Songdo Campus – 50% tuition + KRW 1.2M/semester",
+    "TOPIK scholarships A/B/C – 100/50/30%"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.hufs.ac.kr/sites/international/contents/files/2027spring/HUFS_2027-1_Admission_guide(ENG).pdf",
+    "quote": "President Full tuition 1 semester - Top 5% Admission score Up to 10 students",
+    "language": "en"
+   },
+   {
+    "url": "https://international.hufs.ac.kr/sites/international/contents/files/2027spring/HUFS_2027-1_Admission_guide(ENG).pdf",
+    "quote": "receive a 50% tuition scholarship and a living allowance of KRW 1.2 million per semester until they",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Hankuk University of Foreign Studies",
+  "name_uz": "Hankuk xorijiy tillar universiteti (HUFS)",
+  "city": "Seoul",
+  "website": "https://international.hufs.ac.kr",
+  "attribute": "programs",
+  "value_uz": "45 ta chet tilida ta'lim; ingliz tilidagi yo'nalish: International Studies (100% ingliz tilida, Seul). Boshqa: gumanitar, biznes va iqtisod, tabiiy fanlar, muhandislik, AI; 2027 yildan Songdo kampusida xorijliklar uchun Open Majors bo'limi.",
+  "value": {
+   "value_text": "Languages (45), International Studies (English track), business, natural sciences, engineering, AI; Open Majors (Songdo)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "International Studies (English-taught)",
+    "Foreign languages & humanities",
+    "Business and Economics",
+    "Natural Sciences",
+    "Engineering & AI Convergence",
+    "Division of Open Majors for International Students (Songdo)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.hufs.ac.kr/sites/international/contents/files/2027spring/HUFS_2027-1_Admission_guide(ENG).pdf",
+    "quote": "International Studies (Seoul Campus)",
+    "language": "en"
+   },
+   {
+    "url": "https://international.hufs.ac.kr/sites/international/contents/files/2027spring/HUFS_2027-1_Admission_guide(ENG).pdf",
+    "quote": "courses in 45 languages.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Ajou University",
+  "name_uz": "Ajou universiteti",
+  "city": "Suwon",
+  "website": "https://www.ajou.ac.kr/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sayti: https://www.ajou.ac.kr/iadmissions_en/index.do (bakalavriat, magistratura, GKS, til kursi).",
+  "value": {
+   "value_text": "https://www.ajou.ac.kr/iadmissions_en/index.do",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ajou.ac.kr/iadmissions_en/undergraduate/qualification.do",
+    "quote": "Admission Guide/Online Application",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Ajou University",
+  "name_uz": "Ajou universiteti",
+  "city": "Suwon",
+  "website": "https://www.ajou.ac.kr/en/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavriat, semestr uchun: gumanitar/ijtimoiy fanlar va biznes ~3 748 000 KRW, tabiiy fanlar ~4 349 000 KRW, muhandislik va IT ~4 916 000 KRW; International Business (ingliz yo'nalishi) ~4 270 000 KRW (yiliga ~7,5–9,8 mln KRW).",
+  "value": {
+   "value_text": "Undergraduate per semester: USD 3,748–4,916 (1 USD = 1,000 KRW) ≈ KRW 3.75–4.92M",
+   "number_min": 3748000,
+   "number_max": 4916000,
+   "unit": "KRW/semester",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ajou.ac.kr/iadmissions_en/undergraduate/tuition.do",
+    "quote": "Tuition $3,748 ~ $4,916 Tuition per semester Engineering, Information Technology, Computing & Informatics: $4,916 Natural Sciences: $4,349 Business Administration: $3,748",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ajou.ac.kr/iadmissions_en/undergraduate/tuition.do",
+    "quote": "1USD = 1,000KRW",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Ajou University",
+  "name_uz": "Ajou universiteti",
+  "city": "Suwon",
+  "website": "https://www.ajou.ac.kr/en/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampus yotoqxonasi: semestriga ~516 000–1 569 000 KRW (xona turiga qarab; oyiga ~130 000–390 000 KRW). Ovqat ~300 000 KRW/oy.",
+  "value": {
+   "value_text": "On-campus dorm KRW 516,000–1,569,000 per semester",
+   "number_min": 129000,
+   "number_max": 392000,
+   "unit": "KRW/month",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ajou.ac.kr/iadmissions_en/undergraduate/tuition.do",
+    "quote": "Accommodation $516 ~ $1,569 On-campus dormitory fee per semester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Ajou University",
+  "name_uz": "Ajou universiteti",
+  "city": "Suwon",
+  "website": "https://www.ajou.ac.kr/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Talaba va ota-onasi Koreya fuqarosi emas; o'rta maktab diplomi; TOPIK 3+ (yoki akkreditatsiyalangan universitet til markazining 3-darajasi, yoki Ajou koreys tili imtihoni).",
+  "value": {
+   "value_text": "Non-Korean applicant & parents; high school diploma; TOPIK 3 or equivalent / Ajou Korean test",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ajou.ac.kr/iadmissions_en/undergraduate/qualification.do",
+    "quote": "Prospective student and both parents must be non-Korean citizens",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ajou.ac.kr/iadmissions_en/undergraduate/qualification.do",
+    "quote": "Has or is expecting to acquire Level 3 or higher in TOPIK",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Ajou University",
+  "name_uz": "Ajou universiteti",
+  "city": "Suwon",
+  "website": "https://www.ajou.ac.kr/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 bahor semestri: onlayn ariza va hujjatlar 2026-yil 28-sentyabr – 20-noyabr 17:00; natija 2026-yil 31-dekabr. Kuzgi qabul odatda bahorda (mart–may) o'tkaziladi.",
+  "value": {
+   "value_text": "Spring 2027: Sep 28 – Nov 20, 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-20",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ajou.ac.kr/iadmissions_en/undergraduate/qualification.do",
+    "quote": "Online Application September 28, 2026 (Mon), 09:00~ November 20, 2026 (Fri), 17:00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Ajou University",
+  "name_uz": "Ajou universiteti",
+  "city": "Suwon",
+  "website": "https://www.ajou.ac.kr/en/",
+  "attribute": "university_scholarships",
+  "value_uz": "Ajou Global Scholarship (1-semestr): TOPIK 6/IELTS 8.0 — 100%, TOPIK 5/IELTS 7.0 — 70%, TOPIK 4/IELTS 6.5 — 50%, TOPIK 3/IELTS 5.5 — 30%; Ajou Frontier S/A/J/O/U — 100% chegirma (1 semestrdan 4 yilgacha, ichki tanlov, ODA davlatlari uchun U).",
+  "value": {
+   "value_text": "Ajou Global 1–4 (100/70/50/30% for 1 semester by TOPIK/IELTS), Ajou Frontier 100% waiver (1 sem–4 yrs)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Ajou Global Scholarship 1–4: 100/70/50/30% tuition (1st semester) by TOPIK/IELTS",
+    "Ajou Frontier Scholarship S/A/J/O/U: 100% tuition waiver 1 semester–4 years",
+    "Ajou Challenger Scholarship: 20–30%"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ajou.ac.kr/iadmissions_en/undergraduate/scholarship.do",
+    "quote": "Ajou Global Scholarship 1 100% of tuition waiver (1 semester) TOPIK Level 6 IELTS 8.0 TOEFL iBT 100",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ajou.ac.kr/iadmissions_en/undergraduate/scholarship.do",
+    "quote": "Ajou Frontier Scholarship S 100% of tuition waiver (4 years)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Ajou University",
+  "name_uz": "Ajou universiteti",
+  "city": "Suwon",
+  "website": "https://www.ajou.ac.kr/en/",
+  "attribute": "programs",
+  "value_uz": "Muhandislik, IT va kompyuter fanlari, tabiiy fanlar, biznes, International Business (ingliz tilidagi yo'nalish), gumanitar va ijtimoiy fanlar, Global IT.",
+  "value": {
+   "value_text": "Engineering, IT/Computing, Natural Sciences, Business, International Business (English track), Humanities & Social Sciences",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Engineering",
+    "Information Technology / Computing & Informatics",
+    "Natural Sciences",
+    "Business Administration",
+    "International Business (English Track)",
+    "Humanities & Social Sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ajou.ac.kr/iadmissions_en/undergraduate/tuition.do",
+    "quote": "International Business(English Track): $4,270",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Pusan National University",
+  "name_uz": "Pusan milliy universiteti",
+  "city": "Busan",
+  "website": "https://www.pusan.ac.kr/eng/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar bo'limi: https://international.pusan.ac.kr (bakalavriat dasturlari, stipendiyalar); qabul e'lonlari: http://go.pusan.ac.kr.",
+  "value": {
+   "value_text": "https://international.pusan.ac.kr/international/15256/subview.do",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.pusan.ac.kr/international/15256/subview.do",
+    "quote": "Contact E-mail iadmission@pusan.ac.kr Tel +82-51-510-3856",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Pusan National University",
+  "name_uz": "Pusan milliy universiteti",
+  "city": "Busan",
+  "website": "https://www.pusan.ac.kr/eng/",
+  "attribute": "tuition",
+  "value_uz": "Davlat universiteti — arzon: semestr uchun (2025 bahor) iqtisod va biznes 2 069 000 KRW, Global Open Major 2 500 000 KRW, dizayn/biomateriallar 2 705 000 KRW, muhandislik 2 932 000 KRW (yiliga ~4,1–5,9 mln KRW).",
+  "value": {
+   "value_text": "Per semester (Spring 2025): KRW 2,069,000 (business) – 2,932,000 (engineering)",
+   "number_min": 2069000,
+   "number_max": 2932000,
+   "unit": "KRW/semester",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ihis.pusan.ac.kr/bbs/international/2089/1497376/download.do",
+    "quote": "Engineering All 412,000 2,520,000 2,932,000",
+    "language": "en"
+   },
+   {
+    "url": "https://ihis.pusan.ac.kr/bbs/international/2089/1497376/download.do",
+    "quote": "Business Administration All 378,000 1,691,000 2,069,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Pusan National University",
+  "name_uz": "Pusan milliy universiteti",
+  "city": "Busan",
+  "website": "https://www.pusan.ac.kr/eng/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampus yotoqxonasi (2026 bahor, semestr uchun ovqat bilan): 2 kishilik xona 1 642 500–2 192 220 KRW, 1 kishilik 1 711 140–2 401 980 KRW (oyiga ~410 000–600 000 KRW, ovqat kiradi).",
+  "value": {
+   "value_text": "Dorm incl. meals per semester KRW 1.41M–2.40M (Spring 2026)",
+   "number_min": 350000,
+   "number_max": 600000,
+   "unit": "KRW/month",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ihis.pusan.ac.kr/bbs/international/2089/1497376/download.do",
+    "quote": "3 meals a day ㏙Mon㚕Sun㏚ 2,192,220",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Pusan National University",
+  "name_uz": "Pusan milliy universiteti",
+  "city": "Busan",
+  "website": "https://www.pusan.ac.kr/eng/",
+  "attribute": "admission_requirements",
+  "value_uz": "Talaba va ota-onasi chet el fuqarosi; o'rta maktab bitiruvchisi; TOPIK 3+ (yoki PNU til markazining 3-darajasi). Global Studies (ingliz) uchun TOEFL iBT 80 / IELTS 5.5. Bank hisobi: kamida 16 mln KRW. Ariza to'lovi 144 000 KRW. Baholash: hujjatlar + suhbat (chet eldan — onlayn).",
+  "value": {
+   "value_text": "Foreign applicant & parents; high school; TOPIK 3+; IELTS 5.5 for English track; bank balance KRW 16M",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.pusan.ac.kr/international/15256/subview.do",
+    "quote": "Both the applicant and the parents must be foreign nationals",
+    "language": "en"
+   },
+   {
+    "url": "https://ihis.pusan.ac.kr/bbs/international/2089/1497376/download.do",
+    "quote": "TOPIK Level 3 or higher ㏙English proficiency is NOT accepted㏚",
+    "language": "en"
+   },
+   {
+    "url": "https://ihis.pusan.ac.kr/bbs/international/2089/1497376/download.do",
+    "quote": "Bank Deposit of KRW 16,000,000 or more",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Pusan National University",
+  "name_uz": "Pusan milliy universiteti",
+  "city": "Busan",
+  "website": "https://www.pusan.ac.kr/eng/",
+  "attribute": "application_deadlines",
+  "value_uz": "Ikki qabul: bahor (mart) semestri — qo'llanma avgust oxirida, onlayn ariza oktyabr boshida; kuz (sentyabr) semestri — qo'llanma fevral oxirida, onlayn ariza aprel boshida. Keyingi: 2027 kuz qabuli, ariza taxminan 2027-yil aprel boshi (2026 kuz: 13–19-aprel).",
+  "value": {
+   "value_text": "Spring intake: apply early October; Fall intake: apply early April (2026 Fall: Apr 13–19)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-19",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.pusan.ac.kr/international/15256/subview.do",
+    "quote": "Spring Semester End of August Early October End of October November Early December End of December Early January January Fall Semester End of February Early April",
+    "language": "en"
+   },
+   {
+    "url": "https://ihis.pusan.ac.kr/bbs/international/2089/1497376/download.do",
+    "quote": "April. 19. ㏙Sun㏚ 24:00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Pusan National University",
+  "name_uz": "Pusan milliy universiteti",
+  "city": "Busan",
+  "website": "https://www.pusan.ac.kr/eng/",
+  "attribute": "university_scholarships",
+  "value_uz": "Yangi talabalar: TOPIK 6 — to'liq kontrakt (1-semestr), TOPIK 5/4 — qisman; Excellent International Students Scholarship (EISS): Platinum (butun o'qish davri to'liq), Gold (4 semestr), Silver (2 semestr) + 2 000 000 KRW yashash puli; TOPIK yaxshilash uchun ~400 000 KRW.",
+  "value": {
+   "value_text": "New-student TOPIK scholarships; EISS Platinum/Gold/Silver full waivers + KRW 2M; TOPIK improvement KRW 400k",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "TOPIK 6 – full tuition 1st semester",
+    "EISS Platinum – full tuition for entire program",
+    "EISS Gold – 4 semesters",
+    "EISS Silver – 2 semesters",
+    "EISS living expense KRW 2,000,000 (one-time)",
+    "TOPIK Scholarship ~KRW 400,000"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.pusan.ac.kr/international/15218/subview.do",
+    "quote": "New/Transfer Admission for International Students TOPIK Lv.6 Full tuition The first semester",
+    "language": "en"
+   },
+   {
+    "url": "https://ihis.pusan.ac.kr/bbs/international/2089/1497376/download.do",
+    "quote": "Platinum  Full tuition waiver for the entire duration of the program",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Pusan National University",
+  "name_uz": "Pusan milliy universiteti",
+  "city": "Busan",
+  "website": "https://www.pusan.ac.kr/eng/",
+  "attribute": "programs",
+  "value_uz": "Muhandislik (mexanika, energetika va b.), axborot va biomeditsina muhandisligi, iqtisod va xalqaro savdo, biznes, tabiiy resurslar, Global Open Major; ingliz tilidagi Department of Global Studies.",
+  "value": {
+   "value_text": "Engineering, Information & Biomedical Eng., Economics & Trade, Business, Global Open Major, Global Studies (English)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Engineering",
+    "Information and Biomedical Engineering",
+    "Economics and International Trade",
+    "Business Administration",
+    "Global Open Major Division",
+    "Department of Global Studies (English)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ihis.pusan.ac.kr/bbs/international/2089/1497376/download.do",
+    "quote": "Global Open Major Division 386,000 2,114,000 2,500,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Kyungpook National University",
+  "name_uz": "Kyungpuk milliy universiteti",
+  "city": "Daegu",
+  "website": "https://en.knu.ac.kr",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://international.knu.ac.kr (Degree Program – International Special Admissions); ariza UwayApply orqali.",
+  "value": {
+   "value_text": "https://international.knu.ac.kr",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/cms-academic/sites/default/files/institution_downloads/2026-05/%5BUndergraduate%5D%202026%20Fall%20Semester%20Admissions%20Guide.pdf",
+    "quote": "Online Application Site: KNU OIA website (http://international.knu.ac.kr) - Degree Program -  International",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Kyungpook National University",
+  "name_uz": "Kyungpuk milliy universiteti",
+  "city": "Daegu",
+  "website": "https://en.knu.ac.kr",
+  "attribute": "tuition",
+  "value_uz": "Davlat universiteti, semestr uchun (2026): gumanitar 1 981 000 KRW, ijtimoiy fanlar 2 019 000 KRW, tabiiy fanlar 2 379 000 KRW, muhandislik/IT 2 531 000 KRW, san'at 2 610 000–2 670 000 KRW (yiliga ~4–5,3 mln KRW).",
+  "value": {
+   "value_text": "Per semester 2026: KRW 1,954,000–2,670,000",
+   "number_min": 1954000,
+   "number_max": 2670000,
+   "unit": "KRW/semester",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/cms-academic/sites/default/files/institution_downloads/2026-05/%5BUndergraduate%5D%202026%20Fall%20Semester%20Admissions%20Guide.pdf",
+    "quote": "Humanities / Teachers College ￦1,981,000 $1,524",
+    "language": "en"
+   },
+   {
+    "url": "https://www.timeshighereducation.com/cms-academic/sites/default/files/institution_downloads/2026-05/%5BUndergraduate%5D%202026%20Fall%20Semester%20Admissions%20Guide.pdf",
+    "quote": "Engineering / IT Engineering ￦2,531,000 $1,947",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Kyungpook National University",
+  "name_uz": "Kyungpuk milliy universiteti",
+  "city": "Daegu",
+  "website": "https://en.knu.ac.kr",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona (2026 bahor, semestr uchun): 2 kishilik xona 652 300–723 400 KRW (~165 000–180 000 KRW/oy) + ovqat (3 mahal) 1 100 800 KRW/semestr. Birinchi semestrda yotoqxona xona to'lovi chegirilishi mumkin.",
+  "value": {
+   "value_text": "Room KRW 652,300–723,400/semester; board KRW 1,100,800/semester",
+   "number_min": 163000,
+   "number_max": 181000,
+   "unit": "KRW/month",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/cms-academic/sites/default/files/institution_downloads/2026-05/%5BUndergraduate%5D%202026%20Fall%20Semester%20Admissions%20Guide.pdf",
+    "quote": "Room 2 People per Room \\652,300 \\723,400 \\693,100",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Kyungpook National University",
+  "name_uz": "Kyungpuk milliy universiteti",
+  "city": "Daegu",
+  "website": "https://en.knu.ac.kr",
+  "attribute": "admission_requirements",
+  "value_uz": "Talaba va ota-onasi chet el fuqarosi; 12 yillik ta'lim (o'rta maktab); TOPIK 3+ (ayrim yo'nalishlar uchun TOPIK 4); bank hisobi kamida 16 000 000 KRW; ariza to'lovi 80 000 KRW.",
+  "value": {
+   "value_text": "High school (12 yrs), TOPIK 3+ (some majors 4), bank balance KRW 16M, fee KRW 80,000",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/cms-academic/sites/default/files/institution_downloads/2026-05/%5BUndergraduate%5D%202026%20Fall%20Semester%20Admissions%20Guide.pdf",
+    "quote": "Level 3 TOPIK (TOPIK IBT) Certificate or higher",
+    "language": "en"
+   },
+   {
+    "url": "https://www.timeshighereducation.com/cms-academic/sites/default/files/institution_downloads/2026-05/%5BUndergraduate%5D%202026%20Fall%20Semester%20Admissions%20Guide.pdf",
+    "quote": "16,000,000 Korean won in the applicant’s name.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.timeshighereducation.com/cms-academic/sites/default/files/institution_downloads/2026-05/%5BUndergraduate%5D%202026%20Fall%20Semester%20Admissions%20Guide.pdf",
+    "quote": "Application Fee: ￦80,000 (Korean won currency)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Kyungpook National University",
+  "name_uz": "Kyungpuk milliy universiteti",
+  "city": "Daegu",
+  "website": "https://en.knu.ac.kr",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 bahor qabuli: onlayn ariza 2026-yil 12–30-oktyabr, natija 2027-yil 4-yanvar. Kuz qabuli: aprel–may (2026 kuz: 13-aprel – 1-may). Keyingi kuz (2027) arizasi taxminan 2027-yil aprel–may.",
+  "value": {
+   "value_text": "Spring 2027: Oct 12–30, 2026; Fall: mid-April – early May",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-10-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/korean-universities-open-spring-2027-admissions-for-international-students/12863631",
+    "quote": "Applications for international undergraduate admission will open Oct. 12 and close Oct. 30.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.timeshighereducation.com/cms-academic/sites/default/files/institution_downloads/2026-05/%5BUndergraduate%5D%202026%20Fall%20Semester%20Admissions%20Guide.pdf",
+    "quote": "Online Application Period: April 13, 2026 (Mon) 9:00am ∼ May 1, 2026 (Fri) 6:00pm",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Kyungpook National University",
+  "name_uz": "Kyungpuk milliy universiteti",
+  "city": "Daegu",
+  "website": "https://en.knu.ac.kr",
+  "attribute": "university_scholarships",
+  "value_uz": "Yangi talabalar uchun 1-semestr: TOPIK 3 — 16–20%, TOPIK 4 — 40–42%, TOPIK 5 — 80–84%, TOPIK 6 — 100%; yotoqxona xona to'lovidan ozod (1-semestr); o'qiyotganlar: top-7% — 80–84%, top 8–37% — 16–20%.",
+  "value": {
+   "value_text": "TOPIK-based 16–100% first-semester; dorm room free first semester; GPA top 7% 80–84%",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "TOPIK 3: 16–20%",
+    "TOPIK 4: 40–42%",
+    "TOPIK 5: 80–84%",
+    "TOPIK 6: 100% (first semester)",
+    "Academic excellence: top 7% 80–84%, top 8–37% 16–20%",
+    "TOPIK improvement: KRW 500,000"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/cms-academic/sites/default/files/institution_downloads/2026-05/%5BUndergraduate%5D%202026%20Fall%20Semester%20Admissions%20Guide.pdf",
+    "quote": "TOPIK (TOPIK IBT) Level 6 Certificate: Scholarship for 100% of the Tuition Fee for the first semester.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.timeshighereducation.com/cms-academic/sites/default/files/institution_downloads/2026-05/%5BUndergraduate%5D%202026%20Fall%20Semester%20Admissions%20Guide.pdf",
+    "quote": "The top 7% in GPA of all international students for each college can receive a 80~84% scholarship",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Kyungpook National University",
+  "name_uz": "Kyungpuk milliy universiteti",
+  "city": "Daegu",
+  "website": "https://en.knu.ac.kr",
+  "attribute": "programs",
+  "value_uz": "Gumanitar, ijtimoiy fanlar, tabiiy fanlar, muhandislik va IT, qishloq xo'jaligi, ekologiya, san'at; 2027 dan xalqaro talabalar uchun liberal studies bo'limi (1-yil akademik koreys tili).",
+  "value": {
+   "value_text": "Humanities, Social Sciences, Natural Sciences, Engineering/IT, Agriculture, Arts; new Liberal Studies division for intl students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Humanities",
+    "Social Sciences",
+    "Natural Sciences",
+    "Engineering / IT Engineering",
+    "Agriculture & Life Sciences",
+    "Music & Arts",
+    "Liberal Studies Division for International Students (2027)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/korean-universities-open-spring-2027-admissions-for-international-students/12863631",
+    "quote": "Kyungpook National University is also opening a new liberal studies division for international students for the spring semester of 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Chonnam National University",
+  "name_uz": "Chonnam milliy universiteti",
+  "city": "Gwangju",
+  "website": "https://eng.jnu.ac.kr/eng/index.do",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul (bakalavriat): https://international.jnu.ac.kr/Admission/Undergraduate — qabul qo'llanmasi (ingliz/koreys/xitoy), onlayn ariza.",
+  "value": {
+   "value_text": "https://international.jnu.ac.kr/Admission/Undergraduate",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.jnu.ac.kr/Admission/Undergraduate",
+    "quote": "Please make sure to check all the details in the guideline such as admission schedule, eligibility and required documents before you apply.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Chonnam National University",
+  "name_uz": "Chonnam milliy universiteti",
+  "city": "Gwangju",
+  "website": "https://eng.jnu.ac.kr/eng/index.do",
+  "attribute": "tuition",
+  "value_uz": "Davlat universiteti, semestr uchun (2027 bahor qo'llanmasi): gumanitar/ijtimoiy fanlar 1 869 000 KRW, biznes 1 837 000 KRW, tabiiy fanlar 2 200 000 KRW, muhandislik (Gwangju) 2 370 000 KRW, san'at 2 436 000 KRW (yiliga ~3,7–4,9 mln KRW).",
+  "value": {
+   "value_text": "Per semester: KRW 1,837,000–2,436,000",
+   "number_min": 1837000,
+   "number_max": 2436000,
+   "unit": "KRW/semester",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.jnu.ac.kr/Data/tmpfiles/download/2027/260911-ad-en.pdf",
+    "quote": "Business Administration All 370,000 1,467,000 1,837,000",
+    "language": "en"
+   },
+   {
+    "url": "https://international.jnu.ac.kr/Data/tmpfiles/download/2027/260911-ad-en.pdf",
+    "quote": "Arts All 407,000 2,029,000 2,436,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Chonnam National University",
+  "name_uz": "Chonnam milliy universiteti",
+  "city": "Gwangju",
+  "website": "https://eng.jnu.ac.kr/eng/index.do",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona (Gwangju): 2 kishilik xona 4 oyga 580 000–686 000 KRW (~145 000–170 000 KRW/oy), 1 kishilik studiya 4 oyga 1 392 000 KRW (~350 000 KRW/oy).",
+  "value": {
+   "value_text": "Dorm per 4 months: KRW 580,000 (double) – 1,392,000 (single studio)",
+   "number_min": 145000,
+   "number_max": 348000,
+   "unit": "KRW/month",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.jnu.ac.kr/Data/tmpfiles/download/2027/260911-ad-en.pdf",
+    "quote": "Studio Type Single Room KRW 1,392,000 KRW 2,223,000",
+    "language": "en"
+   },
+   {
+    "url": "https://international.jnu.ac.kr/Data/tmpfiles/download/2027/260911-ad-en.pdf",
+    "quote": "Double Room KRW 580,000 KRW 932,800",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Chonnam National University",
+  "name_uz": "Chonnam milliy universiteti",
+  "city": "Gwangju",
+  "website": "https://eng.jnu.ac.kr/eng/index.do",
+  "attribute": "admission_requirements",
+  "value_uz": "Talaba va ota-onasi chet el fuqarosi; o'rta maktab; til: TOPIK 3 (yoki CNU til markazi 3-daraja) YOKI ingliz tili — IELTS 5.5 / TOEFL iBT 80 (eski shkala) / TOEIC 700; bank hisobi kamida 16 000 000 KRW; ariza to'lovi 70 000 KRW.",
+  "value": {
+   "value_text": "TOPIK 3 or IELTS 5.5/TOEFL iBT 80; bank KRW 16M; fee KRW 70,000",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.jnu.ac.kr/Data/tmpfiles/download/2027/260911-ad-en.pdf",
+    "quote": "TOPIK (Test of Proficiency in Korean) Level 3 or CNU Language Center Korean Language Course Level 3",
+    "language": "en"
+   },
+   {
+    "url": "https://international.jnu.ac.kr/Data/tmpfiles/download/2027/260911-ad-en.pdf",
+    "quote": "TOEFL iBT* 4.0, IELTS 5.5, New TEPS 290, CEFR B2, or TOEIC 700 or higher",
+    "language": "en"
+   },
+   {
+    "url": "https://international.jnu.ac.kr/Data/tmpfiles/download/2027/260911-ad-en.pdf",
+    "quote": "A. Application Fee: 70,000 KRW",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Chonnam National University",
+  "name_uz": "Chonnam milliy universiteti",
+  "city": "Gwangju",
+  "website": "https://eng.jnu.ac.kr/eng/index.do",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 bahor qabuli: 1-bosqich onlayn ariza 2026-yil 1–14-oktyabr; 2-bosqich 15–23-oktyabr (hujjatlar 13-noyabrgacha), natija 21-dekabr. Kuzgi (sentyabr) qabul odatda aprel–may oylarida.",
+  "value": {
+   "value_text": "Spring 2027: Round 1 Oct 1–14, Round 2 Oct 15–23, 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-10-23",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.jnu.ac.kr/Admission/Undergraduate",
+    "quote": "2026. October 1.(Thu) ~ October 14.(Wed) 2026. October 15.(Thu) ~ October 23.(Fri)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Chonnam National University",
+  "name_uz": "Chonnam milliy universiteti",
+  "city": "Gwangju",
+  "website": "https://eng.jnu.ac.kr/eng/index.do",
+  "attribute": "university_scholarships",
+  "value_uz": "Yangi talabalar (1-semestr): TOPIK 5+ — to'liq kontrakt; TOPIK 4 — \"Tuition 2\" (asosiy qism) dan ozod; CNU-BRIDGE — Tuition 2 ning 50%; akademik stipendiyalar — qisman. Magistratura: Global Scholarship va SRS — 1-semestr to'liq.",
+  "value": {
+   "value_text": "TOPIK I (full 1st sem), TOPIK II (Tuition 2 waiver), CNU-BRIDGE (half), Academic; Graduate Global/SRS full 1st semester",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "TOPIK Scholarship I – full tuition 1st semester (TOPIK 5+)",
+    "TOPIK Scholarship II – Tuition 2 waiver (TOPIK 4)",
+    "CNU-BRIDGE – half of Tuition 2",
+    "Graduate Global Scholarship – full tuition 1st semester",
+    "Strategic Researchers Scholarship – full tuition 1st semester"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.jnu.ac.kr/Data/tmpfiles/download/2027/260911-ad-en.pdf",
+    "quote": "TOPIK ScholarshipⅠ Applicants who obtained level 5 or higher in TOPIK Full tuition for the first semester",
+    "language": "en"
+   },
+   {
+    "url": "https://international.jnu.ac.kr/Academic/Scholarships",
+    "quote": "Global Scholarship Benefits: Full tuition waiver for the first semester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Chonnam National University",
+  "name_uz": "Chonnam milliy universiteti",
+  "city": "Gwangju",
+  "website": "https://eng.jnu.ac.kr/eng/index.do",
+  "attribute": "programs",
+  "value_uz": "Hamshiralik, biznes, muhandislik (Gwangju va Yeosu), qishloq xo'jaligi, ijtimoiy va tabiiy fanlar, san'at, gumanitar fanlar, AI konvergensiya (Big Data), baliqchilik va okeanologiya; ingliz tilidagi kurslar ro'yxati mavjud.",
+  "value": {
+   "value_text": "Nursing, Business, Engineering, Agriculture, Social/Natural Sciences, Arts, Humanities, AI Convergence, Fisheries & Ocean Sciences",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Engineering",
+    "AI Convergence / Big Data",
+    "Business Administration",
+    "Agriculture and Life Sciences",
+    "Natural Sciences",
+    "Social Sciences",
+    "Humanities",
+    "Fisheries & Ocean Sciences",
+    "Nursing"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.jnu.ac.kr/Data/tmpfiles/download/2027/260911-ad-en.pdf",
+    "quote": "Big Data Convergence 380,000 1,820,000 2,200,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Chungnam National University",
+  "name_uz": "Chungnam milliy universiteti",
+  "city": "Daejeon",
+  "website": "https://plus.cnu.ac.kr/html/en/",
+  "attribute": "official_website",
+  "value_uz": "Bakalavriat qabuli (inglizcha): https://plus.cnu.ac.kr/html/en/sub03/sub03_0303.html; aniq sanalar va qo'llanma: http://ipsi.cnu.ac.kr.",
+  "value": {
+   "value_text": "https://plus.cnu.ac.kr/html/en/sub03/sub03_0303.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://plus.cnu.ac.kr/html/en/sub03/sub03_0303.html",
+    "quote": "For the exact date of admission schedule, please refer to website. ( http://ipsi.cnu.ac.kr )",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Chungnam National University",
+  "name_uz": "Chungnam milliy universiteti",
+  "city": "Daejeon",
+  "website": "https://plus.cnu.ac.kr/html/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "TOPIK 3+ yoki ingliz tili: IELTS 5.5 / TOEFL iBT 71 / TOEIC 700 (yoki CNU til markazi testi 3-daraja / kursi 4-daraja). Hujjatlar: maqsad inshosi, maktab diplomi va baholari, pasport, homiy bank hisobi kamida 16 000 000 KRW. Saralash: hujjatlar + suhbat. Ariza to'lovi 60 000 KRW.",
+  "value": {
+   "value_text": "TOPIK 3 or IELTS 5.5 / TOEFL iBT 71; bank KRW 16M; document review + interview; fee KRW 60,000",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://plus.cnu.ac.kr/html/en/sub03/sub03_0303.html",
+    "quote": "Minimum accepted scores are : TOEIC 700, TOEFL (iBT 71), TEPS 600, New TEPS 327, IELTS 5.5",
+    "language": "en"
+   },
+   {
+    "url": "https://plus.cnu.ac.kr/html/en/sub03/sub03_0303.html",
+    "quote": "Sponsor's Bank Certificate with a balance of more than KRW 16,000,000",
+    "language": "en"
+   },
+   {
+    "url": "https://plus.cnu.ac.kr/html/en/sub03/sub03_0303.html",
+    "quote": "Application Fee (Non-refundable) KRW 60,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Chungnam National University",
+  "name_uz": "Chungnam milliy universiteti",
+  "city": "Daejeon",
+  "website": "https://plus.cnu.ac.kr/html/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Ikki qabul: kuzgi semestr — ariza muddati may oxiri (suhbat iyun o'rtasi, natija iyul boshi); bahorgi semestr — noyabr oxiri (suhbat dekabr o'rtasi, natija yanvar boshi). Keyingi: 2027 bahor — taxminan 2026-yil noyabr oxiri; 2027 kuz — 2027-yil may oxiri.",
+  "value": {
+   "value_text": "Fall: late May; Spring: late November",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-05-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://plus.cnu.ac.kr/html/en/sub03/sub03_0303.html",
+    "quote": "Order Fall Semester Spring Semester Application Deadline Late May Late November",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Jeonbuk National University",
+  "name_uz": "Jeonbuk milliy universiteti",
+  "city": "Jeonju",
+  "website": "https://www.jbnu.ac.kr/en/index.do",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://ioffice.jbnu.ac.kr (e'lonlar), ariza: www.uwayapply.com; inglizcha qabul sahifasi: https://www.jbnu.ac.kr/en/admission/undergradute/application.do",
+  "value": {
+   "value_text": "https://www.jbnu.ac.kr/en/admission/undergradute/application.do",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.jbnu.ac.kr/en/admission/undergradute/application.do",
+    "quote": "Visit JBNU IOA website ( https://ioffice.jbnu.ac.kr ) and check the notice board.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Jeonbuk National University",
+  "name_uz": "Jeonbuk milliy universiteti",
+  "city": "Jeonju",
+  "website": "https://www.jbnu.ac.kr/en/index.do",
+  "attribute": "tuition",
+  "value_uz": "Davlat universiteti, semestr uchun: biznes, ijtimoiy va gumanitar fanlar 2 016 000 KRW (~1 420 USD), tabiiy fanlar 2 529 000 KRW, muhandislik 2 704 000 KRW, san'at 2 779 000 KRW (yiliga ~4–5,6 mln KRW).",
+  "value": {
+   "value_text": "Per semester: KRW 2,016,000–2,779,000",
+   "number_min": 2016000,
+   "number_max": 2779000,
+   "unit": "KRW/semester",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.jbnu.ac.kr/en/admission/undergradute/tuition.do",
+    "quote": "College of Business Administration, College of Social Sciences, College of Humanities 2,016,000 won (approx. $1,420) College of Engineering 2,704,000 won (approx. $1,900)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.jbnu.ac.kr/en/admission/undergradute/tuition.do",
+    "quote": "College of Arts 2,779,000 won (approx. $1,960)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Jeonbuk National University",
+  "name_uz": "Jeonbuk milliy universiteti",
+  "city": "Jeonju",
+  "website": "https://www.jbnu.ac.kr/en/index.do",
+  "attribute": "admission_requirements",
+  "value_uz": "Onlayn ariza (UwayApply) + hujjatlarni pochta orqali yuborish, so'ng suhbat. Ariza to'lovi to'langandan keyin ko'rib chiqiladi. Til sertifikati (TOPIK yoki IELTS) stipendiya uchun hisobga olinadi; batafsil talablar qabul qo'llanmasida.",
+  "value": {
+   "value_text": "Online application (UwayApply) + documents by post + interview",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.jbnu.ac.kr/en/admission/undergradute/application.do",
+    "quote": "Documents should be submitted via post after completing the online application.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.jbnu.ac.kr/en/admission/undergradute/application.do",
+    "quote": "Interview schedule will be announced in advance on the website.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Jeonbuk National University",
+  "name_uz": "Jeonbuk milliy universiteti",
+  "city": "Jeonju",
+  "website": "https://www.jbnu.ac.kr/en/index.do",
+  "attribute": "application_deadlines",
+  "value_uz": "Bahorgi (mart) qabul: qo'llanma sentyabrda, ariza sentyabr (1-bosqich) va noyabr (2-bosqich). Kuzgi (sentyabr) qabul: qo'llanma martda, ariza mart (1-bosqich) va may (2-bosqich). Keyingi: 2027 kuz qabuli — 2027-yil mart/may.",
+  "value": {
+   "value_text": "Spring: apply Sep & Nov; Fall: apply Mar & May",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-05-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.jbnu.ac.kr/en/admission/overview/schedule.do",
+    "quote": "Admission 1st Semester (Spring) September September, November October, December November, December January-February March 2nd Semester (Fall) March March, May",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Jeonbuk National University",
+  "name_uz": "Jeonbuk milliy universiteti",
+  "city": "Jeonju",
+  "website": "https://www.jbnu.ac.kr/en/index.do",
+  "attribute": "university_scholarships",
+  "value_uz": "Yangi talabalar: TOPIK 6 yoki IELTS 8+ — 100%, TOPIK 5 yoki IELTS 7.5 — ~40%, boshqa til sertifikatlari — ~15%; LINK (JBNU til markazi bitiruvchilari) — 15–40%; o'qiyotganlar: GPA 2.75+ — 15–100%. Magistratura: 50% akademik, BK21 — oyiga 1 000 000 KRW (magistr) / 1 600 000 KRW (doktorant).",
+  "value": {
+   "value_text": "Freshman academic 100%/40%/15% by TOPIK/IELTS; LINK 15–40%; enrolled 15–100%; graduate 50% + BK21 stipends",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "TOPIK 6 / IELTS 8: 100% tuition",
+    "TOPIK 5 / IELTS 7.5: ~40%",
+    "Other language scores: ~15%",
+    "LINK Scholarship 15–40%",
+    "Graduate Academic 50%",
+    "BK21: KRW 1.0M/month (master), 1.6M (PhD)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.jbnu.ac.kr/en/academics/resources/scholarships.do",
+    "quote": "Recipient of TOPIK Level 6 or IELTS 8 higher Tuituion 100% waiver",
+    "language": "en"
+   },
+   {
+    "url": "https://www.jbnu.ac.kr/en/academics/resources/scholarships.do",
+    "quote": "Master: 1,000,000 KRW/month Doctor: 1,600,000 KRW/month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Sejong University",
+  "name_uz": "Sejong universiteti",
+  "city": "Seoul",
+  "website": "https://en.sejong.ac.kr",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul (ingliz va koreys yo'nalishlari): https://en.sejong.ac.kr/eng/academics/Undergraduate_School.do; onlayn ariza: https://sos.sejong.ac.kr",
+  "value": {
+   "value_text": "https://en.sejong.ac.kr/eng/academics/Undergraduate_School.do",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sejong.ac.kr/_res/sejong/eng/etc/2027_Spring_Semester_Undergraduate_Admission_Guide_for_International_Students_20261023(eng).pdf",
+    "quote": "Submit your cancellation request directly through [Sejong University One Stop Service Center website (https://sos.sejong.ac.kr/)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Sejong University",
+  "name_uz": "Sejong universiteti",
+  "city": "Seoul",
+  "website": "https://en.sejong.ac.kr",
+  "attribute": "tuition",
+  "value_uz": "Bakalavriat, semestr uchun (2026): gumanitar/ijtimoiy fanlar, biznes, iqtisod, mehmonxona-turizm 4 669 000 KRW; tabiiy fanlar 5 521 000 KRW; IT, muhandislik, hayot fanlari 6 340 000 KRW; san'at 6 392 000 KRW (yiliga ~9,3–12,8 mln KRW). Ariza to'lovi 150 000 KRW.",
+  "value": {
+   "value_text": "Per semester (2026): KRW 4,669,000–6,392,000",
+   "number_min": 4669000,
+   "number_max": 6392000,
+   "unit": "KRW/semester",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sejong.ac.kr/_res/sejong/eng/etc/2027_Spring_Semester_Undergraduate_Admission_Guide_for_International_Students_20261023(eng).pdf",
+    "quote": "Humanities and Social Sciences/ Business, Economics, Hospitality and Tourism 4,669,000",
+    "language": "en"
+   },
+   {
+    "url": "https://en.sejong.ac.kr/_res/sejong/eng/etc/2027_Spring_Semester_Undergraduate_Admission_Guide_for_International_Students_20261023(eng).pdf",
+    "quote": "Information Technology / Advanced Convergence / Engineering / Life Sciences College 6,340,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Sejong University",
+  "name_uz": "Sejong universiteti",
+  "city": "Seoul",
+  "website": "https://en.sejong.ac.kr",
+  "attribute": "dorm_cost",
+  "value_uz": "Xalqaro talabalar yotoqxonasi (~255 o'rin): 6 oy uchun taxminan 1,6 mln KRW (~267 000 KRW/oy); kampus tashqarisidagi Gwanggaeto — oyiga 195 000–238 000 KRW.",
+  "value": {
+   "value_text": "~KRW 1.6M per 6 months",
+   "number_min": 195000,
+   "number_max": 267000,
+   "unit": "KRW/month",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sejong.ac.kr/_res/sejong/eng/etc/2027_Spring_Semester_Undergraduate_Admission_Guide_for_International_Students_20261023(eng).pdf",
+    "quote": "The dormitory fee for six months is about 1.6 million won.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.sejong.ac.kr/eng/academics/Dormitory.do",
+    "quote": "Room rates: KRW238,000(3 bed)/195,000(4 bed) per month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Sejong University",
+  "name_uz": "Sejong universiteti",
+  "city": "Seoul",
+  "website": "https://en.sejong.ac.kr",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz yo'nalishi: IELTS 5.5 / TOEFL iBT 59 (yangi shkala 3.5) / New TEPS 202. Koreys yo'nalishi: TOPIK 3 (biznes, media — 4; san'at — 2). Bank hisobi (VOD) kamida 20 mln KRW yoki 16 000 USD. Saralash: hujjatlar (+ kerak bo'lsa suhbat).",
+  "value": {
+   "value_text": "English track IELTS 5.5 / TOEFL 59; Korean track TOPIK 3 (2–4 by major); VOD KRW 20M",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sejong.ac.kr/_res/sejong/eng/etc/2027_Spring_Semester_Undergraduate_Admission_Guide_for_International_Students_20261023(eng).pdf",
+    "quote": "All Majors 5.5 3.5 (old scoring system: 59 points) 202",
+    "language": "en"
+   },
+   {
+    "url": "https://en.sejong.ac.kr/_res/sejong/eng/etc/2027_Spring_Semester_Undergraduate_Admission_Guide_for_International_Students_20261023(eng).pdf",
+    "quote": "Applicant’s Verification of Deposit(VOD): 20 Million KRW / 16,000 USD / RMB 110,000 or more",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Sejong University",
+  "name_uz": "Sejong universiteti",
+  "city": "Seoul",
+  "website": "https://en.sejong.ac.kr",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 bahor qabuli: 1-bosqich 2026-yil 7–21-sentyabr, 2-bosqich 22-oktyabr – 13-noyabr 17:00; natijalar 9-noyabr va 23-dekabr. Kuzgi qabul odatda may–iyul oylarida.",
+  "value": {
+   "value_text": "Spring 2027: Round 1 Sep 7–21; Round 2 Oct 22 – Nov 13, 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sejong.ac.kr/eng/academics/Undergraduate_School.do",
+    "quote": "Sep 07, 2026 ~ Sep 21, 2026 (5:00PM)",
+    "language": "en"
+   },
+   {
+    "url": "https://en.sejong.ac.kr/eng/academics/Undergraduate_School.do",
+    "quote": "Oct 22, 2026 ~ Nov 13, 2026 (5:00PM)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Sejong University",
+  "name_uz": "Sejong universiteti",
+  "city": "Seoul",
+  "website": "https://en.sejong.ac.kr",
+  "attribute": "university_scholarships",
+  "value_uz": "Sejong International Scholarship A (1-semestr): ingliz yo'nalishi — IELTS 8.0 = 80%, 6.5 = 50%, 5.5 = 30%; koreys yo'nalishi — TOPIK 6 = 100%, 5 = 70%, 4 = 50%, 3 = 30%. Scholarship B — Sejong til markazi bitiruvchilariga 100% yoki 0,5–1 mln KRW. O'qiyotganlar: GPA 3.0+ — 20–50%.",
+  "value": {
+   "value_text": "Scholarship A: 30–80% (English track by IELTS) / 30–100% (TOPIK); Scholarship B; academic 20–50%",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Sejong International Scholarship A – English track: IELTS 8.0 80%, 6.5 50%, 5.5 30% (1st semester)",
+    "Scholarship A – Korean track: TOPIK 6 100%, 5 70%, 4 50%, 3 30%",
+    "Scholarship B – Sejong Language Center graduates",
+    "Outstanding Academic – 20–50% (GPA 3.0+)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sejong.ac.kr/_res/sejong/eng/etc/2027_Spring_Semester_Undergraduate_Admission_Guide_for_International_Students_20261023(eng).pdf",
+    "quote": "80% 6.0(114) 8.0 468 50% 4.5(86) 6.5 291 30% 3.5(59) 5.5 202",
+    "language": "en"
+   },
+   {
+    "url": "https://en.sejong.ac.kr/_res/sejong/eng/etc/2027_Spring_Semester_Undergraduate_Admission_Guide_for_International_Students_20261023(eng).pdf",
+    "quote": "100% Level 6 70% Level 5 50% Level 4 30% Level 3",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Sejong University",
+  "name_uz": "Sejong universiteti",
+  "city": "Seoul",
+  "website": "https://en.sejong.ac.kr",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilidagi yo'nalishlar (English Track): Global Public Administration, Global Media and Communication, Global Economics, Global Business, Global Hospitality and Tourism Management, Global Computer Engineering, Global Professional Music, Division of Global Leadership. Koreys yo'nalishida: AI va dasturiy ta'minot, kompyuter fanlari, animatsiya, K-Pop va b.",
+  "value": {
+   "value_text": "English Track programs + Korean track (AI & Software, Computer Science, Animation, K-Pop, Hospitality)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Global Public Administration (EN)",
+    "Global Media and Communication (EN)",
+    "Global Economics (EN)",
+    "Global Business (EN)",
+    "Global Hospitality and Tourism Management (EN)",
+    "Global Computer Engineering (EN)",
+    "Division of Global Leadership (EN)",
+    "AI and Software (KR)",
+    "Comics & Animation Technology (KR)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sejong.ac.kr/eng/academics/Undergraduate_School.do",
+    "quote": "English Track",
+    "language": "en"
+   },
+   {
+    "url": "https://en.sejong.ac.kr/_res/sejong/eng/etc/2027_Spring_Semester_Undergraduate_Admission_Guide_for_International_Students_20261023(eng).pdf",
+    "quote": "Department of AI and Software, Department of Smart Mobility, Department of K-Pop",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Kookmin University",
+  "name_uz": "Kookmin universiteti",
+  "city": "Seoul",
+  "website": "https://english.kookmin.ac.kr",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro bakalavriat qabuli: https://english.kookmin.ac.kr/admissions/undergraduate; qo'llanma va sanalar: http://iat.kookmin.ac.kr; ariza uwayapply.com orqali.",
+  "value": {
+   "value_text": "https://english.kookmin.ac.kr/admissions/undergraduate",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.kookmin.ac.kr/admissions/undergraduate",
+    "quote": "Please refer to the guideline or website(http://iat.kookmin.ac.kr)for more detailed information.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Kookmin University",
+  "name_uz": "Kookmin universiteti",
+  "city": "Seoul",
+  "website": "https://english.kookmin.ac.kr",
+  "attribute": "admission_requirements",
+  "value_uz": "Talaba va ota-onasi chet el fuqarosi; o'rta maktab (bitiruvchi yoki bitiruvchi bo'lajak); koreys tili: TOPIK sertifikati yoki til markazi sertifikati (KMU International Business School — ingliz tili sertifikati). Saralash: hujjatlar 100% (dizayn/san'at — suhbat/ijro testi).",
+  "value": {
+   "value_text": "Foreign applicant & parents; high school; TOPIK or Korean language center certificate (English cert. for KIBS); document evaluation",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.kookmin.ac.kr/admissions/undergraduate",
+    "quote": "Applicant and his/her parents must have foreign citizenship.",
+    "language": "en"
+   },
+   {
+    "url": "https://english.kookmin.ac.kr/admissions/undergraduate",
+    "quote": "Applicants who acquired the certificate of TOPIK",
+    "language": "en"
+   },
+   {
+    "url": "https://english.kookmin.ac.kr/admissions/undergraduate",
+    "quote": "Certificate of English proficiency(KIBS applicants only)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Kookmin University",
+  "name_uz": "Kookmin universiteti",
+  "city": "Seoul",
+  "website": "https://english.kookmin.ac.kr",
+  "attribute": "application_deadlines",
+  "value_uz": "Bahorgi semestr: ariza jarayoni sentyabr oxiri – dekabr oxiri; kuzgi semestr: mart oxiri – iyul boshi. Aniq sanalar iat.kookmin.ac.kr da e'lon qilinadi. Keyingi: 2027 kuz — 2027-yil mart oxiri – iyul boshi.",
+  "value": {
+   "value_text": "Spring: late Sep – late Dec; Fall: late Mar – early Jul",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-07-05",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.kookmin.ac.kr/admissions/undergraduate",
+    "quote": "Application Schedule Spring Semester Late September ~ Late December Fall Semester Lat March ~ Early July",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Kookmin University",
+  "name_uz": "Kookmin universiteti",
+  "city": "Seoul",
+  "website": "https://english.kookmin.ac.kr",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona (4 oy uchun): kampusdagi 4 kishilik — 705 600 KRW (~176 000 KRW/oy); Gireum — 685 100–987 700 KRW (~171 000–247 000 KRW/oy). Seulda yashash xarajati oyiga o'rtacha ~580 000 KRW.",
+  "value": {
+   "value_text": "KRW 685,100–987,700 per 4 months",
+   "number_min": 171000,
+   "number_max": 247000,
+   "unit": "KRW/month",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.kookmin.ac.kr/study/living?tab=2",
+    "quote": "Cost KRW 705,600 for 4 Months (Approximately USD 660)",
+    "language": "en"
+   },
+   {
+    "url": "https://english.kookmin.ac.kr/study/living?tab=2",
+    "quote": "Cost KRW 685,100~987,700 for 4 Months (Approximately USD 640~930)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Kookmin University",
+  "name_uz": "Kookmin universiteti",
+  "city": "Seoul",
+  "website": "https://english.kookmin.ac.kr",
+  "attribute": "university_scholarships",
+  "value_uz": "Yangi talabalar (1-semestr): TOPIK 3 dan boshlab 30–100% kontrakt chegirmasi; KMU til markazi bitiruvchilari 30–100%; o'qiyotganlar: SungKok 100%, a'lochilar 70%, 50%, 30%; TOPIK 4–6 uchun 500 000–2 000 000 KRW.",
+  "value": {
+   "value_text": "Admission scholarship 30–100% (TOPIK 3+); KLC scholarship; SungKok 100%; TOPIK award KRW 0.5–2M",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Admission Scholarship – 30–100% of tuition (TOPIK 3+, 1st semester)",
+    "KMU Korean Language Center Scholarship – 30–100%",
+    "SungKok – 100% (GPA)",
+    "Top of the Class 70%, Grade 1 50%, Grade 2 30%",
+    "TOPIK 4–6 – KRW 500,000–2,000,000"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.kookmin.ac.kr/admissions/undergraduate",
+    "quote": "Admission Scholarship Based on TOPIK Level (from Lv.3) 100%~30% of Tuition fee",
+    "language": "en"
+   },
+   {
+    "url": "https://english.kookmin.ac.kr/admissions/undergraduate",
+    "quote": "TOPIK Level 4~6 ￦ 500,000~2,000,000 According to TOPIK Level",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Kookmin University",
+  "name_uz": "Kookmin universiteti",
+  "city": "Seoul",
+  "website": "https://english.kookmin.ac.kr",
+  "attribute": "programs",
+  "value_uz": "Kolledjlar: Global College of Humanities and Area Studies, ijtimoiy fanlar, huquq, iqtisod va savdo, biznes, kompyuter fanlari, muhandislik, avtomobil va mobillik, dizayn, arxitektura, san'at; ingliz tilidagi KMU International Business School (KIBS).",
+  "value": {
+   "value_text": "Automotive & Mobility, Design, Computer Science, Engineering, Business, KIBS (English), Architecture, Arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "College of Automobile and Mobility",
+    "College of Design",
+    "College of Computer Science",
+    "College of Engineering",
+    "College of Business Administration",
+    "KMU International Business School (English)",
+    "College of Architecture"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.kookmin.ac.kr",
+    "quote": "College of Automobile and Mobility",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Woosong University",
+  "name_uz": "Vusong universiteti",
+  "city": "Daejeon",
+  "website": "https://english.wsu.ac.kr",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul (ingliz tilidagi dasturlar): https://english.wsu.ac.kr/page/index.jsp?code=eng0301 (talablar, muddatlar, onlayn ariza).",
+  "value": {
+   "value_text": "https://english.wsu.ac.kr/page/index.jsp?code=eng0301",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.wsu.ac.kr/page/index.jsp?code=eng0301",
+    "quote": "Choose from our 100% English taught programs and be ready for what your future career brings.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Woosong University",
+  "name_uz": "Vusong universiteti",
+  "city": "Daejeon",
+  "website": "https://english.wsu.ac.kr",
+  "attribute": "tuition",
+  "value_uz": "Bakalavriat (2026, yillik, ingliz tilida): AI Management, Smart Hospitality, Early Childhood 6 792 USD; AI and Big Data, Media 7 794 USD; Culinary Arts 8 442 USD; Artificial Intelligence va Data Science 10 494 USD; Business Administration (SolBridge, AACSB) 12 592 USD. Qo'shimcha: bir martalik to'lov 650 USD, yotoqxona+ovqat ~2 352 USD/yil.",
+  "value": {
+   "value_text": "Bachelor annual tuition 2026: USD 6,792–12,592",
+   "number_min": 6792,
+   "number_max": 12592,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.wsu.ac.kr/page/index.jsp?code=eng0302",
+    "quote": "ANNUAL TUITION FEE FOR 2026 ACADEMIC YEAR",
+    "language": "en"
+   },
+   {
+    "url": "https://english.wsu.ac.kr/page/index.jsp?code=eng0302",
+    "quote": "Smart Hospitality Management (formerly known as Global Hospitality) $6,792",
+    "language": "en"
+   },
+   {
+    "url": "https://english.wsu.ac.kr/page/index.jsp?code=eng0302",
+    "quote": "Artificial Intelligence (AI) $10,494 Data Science $10,494",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Woosong University",
+  "name_uz": "Vusong universiteti",
+  "city": "Daejeon",
+  "website": "https://english.wsu.ac.kr",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona va ovqat (kuniga 1 mahal): yiliga ~2 352 USD (~196 USD/oy); yozgi/qishki semestr uchun 340 USD.",
+  "value": {
+   "value_text": "Room & board USD 2,352 per year",
+   "number_min": 196,
+   "number_max": null,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.wsu.ac.kr/page/index.jsp?code=eng0302",
+    "quote": "Room & Board (1 meal per day: additional meals $4) $2,352",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Woosong University",
+  "name_uz": "Vusong universiteti",
+  "city": "Daejeon",
+  "website": "https://english.wsu.ac.kr",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tili sertifikati (IELTS yoki TOEFL), pasport, ota-ona pasporti, tug'ilganlik guvohnomasi, maktab baholari va diplom, kamida 16 000 000 KRW (~11 000 USD) bank ma'lumotnomasi; ariza to'lovi 50 USD.",
+  "value": {
+   "value_text": "English proficiency (IELTS/TOEFL), transcripts, diploma, bank letter KRW 16M, fee USD 50",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.wsu.ac.kr/page/index.jsp?code=eng0301",
+    "quote": "Proof of English Proficiency (for example IELTS or TOEFL)",
+    "language": "en"
+   },
+   {
+    "url": "https://english.wsu.ac.kr/page/index.jsp?code=eng0301",
+    "quote": "Proof of finances – a bank letter under your name that confirms KRW 16,000,000 (approximately USD 11,000) in your bank account",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Woosong University",
+  "name_uz": "Vusong universiteti",
+  "city": "Daejeon",
+  "website": "https://english.wsu.ac.kr",
+  "attribute": "application_deadlines",
+  "value_uz": "Chet eldan ariza: bahorgi qabul (mart) — 16-yanvar, kuzgi qabul (sentyabr) — 10-iyul. Koreya ichidan: 30-yanvar / 1-avgust. Keyingi: 2027 bahor — 2027-yil 16-yanvar. Arizalar kelib tushishi bilan ko'rib chiqiladi.",
+  "value": {
+   "value_text": "Outside Korea: Spring Jan 16, Fall Jul 10",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-16",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.wsu.ac.kr/page/index.jsp?code=eng0301",
+    "quote": "Applications Outside Korea Spring Intake: January 16 Fall Intake: July 10",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Woosong University",
+  "name_uz": "Vusong universiteti",
+  "city": "Daejeon",
+  "website": "https://english.wsu.ac.kr",
+  "attribute": "university_scholarships",
+  "value_uz": "Qabul stipendiyasi (1-semestr, faqat kontraktga): bakalavriat 30–70%, magistratura 30%; keyingi semestrlarda GPA bo'yicha Merit Scholarship 30–100%; transfer talabalar 30%.",
+  "value": {
+   "value_text": "Admission scholarship 30–70% (UG), 30% (grad); merit 30–100%",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Admission Scholarship – 30–70% of tuition (undergraduate, 1st semester)",
+    "Graduate admission scholarship – 30%",
+    "Merit Scholarship – 30–100% (GPA-based)",
+    "Transfer scholarship – 30%"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.wsu.ac.kr/page/index.jsp?code=eng0303",
+    "quote": "Undergraduate admission scholarships typically range from 30% 70% of the cost of tuition",
+    "language": "en"
+   },
+   {
+    "url": "https://english.wsu.ac.kr/page/index.jsp?code=eng0303",
+    "quote": "Merit Scholarships are available after your first semester and range from 30% to 100%.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Woosong University",
+  "name_uz": "Vusong universiteti",
+  "city": "Daejeon",
+  "website": "https://english.wsu.ac.kr",
+  "attribute": "programs",
+  "value_uz": "100% ingliz tilidagi bakalavriat: AI and Big Data, Artificial Intelligence, Data Science, Business Administration (SolBridge, AACSB), Smart Hospitality, Global Culinary Arts, Media and AI Communication Arts, Global Railroad, K-Beauty Design; magistratura: MBA, MS in AI.",
+  "value": {
+   "value_text": "English-taught: AI, Data Science, Business (SolBridge), Hospitality, Culinary, Railroad, Media",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "AI and Big Data (EN)",
+    "Artificial Intelligence (EN)",
+    "Data Science (EN)",
+    "Business Administration – SolBridge, AACSB (EN)",
+    "Smart Hospitality Management (EN)",
+    "Global Culinary Arts (EN)",
+    "Global Railroad (EN)",
+    "MBA / MS in Artificial Intelligence (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.wsu.ac.kr/page/index.jsp?code=eng0302",
+    "quote": "Business Administration (AACSB accredited) $12,592",
+    "language": "en"
+   },
+   {
+    "url": "https://english.wsu.ac.kr/page/index.jsp?code=eng0302",
+    "quote": "Global Railroad $7,794",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Seoul National University of Science and Technology",
+  "name_uz": "Seul milliy fan va texnologiya universiteti (SeoulTech)",
+  "city": "Seoul",
+  "website": "https://en.seoultech.ac.kr",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro bakalavriat qabuli: https://global.seoultech.ac.kr/apply/undergraduate (qo'llanma, shakllar, onlayn ariza).",
+  "value": {
+   "value_text": "https://global.seoultech.ac.kr/apply/undergraduate",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://global.seoultech.ac.kr/apply/undergraduate",
+    "quote": "Online Application Payment of Application Fee Submission of Original Documents (by post or in person) Documents Review",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Seoul National University of Science and Technology",
+  "name_uz": "Seul milliy fan va texnologiya universiteti (SeoulTech)",
+  "city": "Seoul",
+  "website": "https://en.seoultech.ac.kr",
+  "attribute": "tuition",
+  "value_uz": "Davlat universiteti, semestr uchun: gumanitar/ijtimoiy fanlar va biznes 2 599 230 KRW; muhandislik, energetika, IT 3 047 230 KRW; arxitektura 3 097 280 KRW; ingliz tilidagi ITM 5 377 230 KRW, International College 3 599 230 KRW (dastur to'lovi bilan).",
+  "value": {
+   "value_text": "Per semester: KRW 2,599,230–5,377,230",
+   "number_min": 2599230,
+   "number_max": 5377230,
+   "unit": "KRW/semester",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.seoultech.ac.kr/adm/under/fee",
+    "quote": "College of Humanities & Social Sciences 2,599,230 College of Engineering, Energy & Biotechnology, Information & Communication Engineering 3,047,230",
+    "language": "en"
+   },
+   {
+    "url": "https://en.seoultech.ac.kr/adm/under/fee",
+    "quote": "ITM(IT Management) 5,377,230",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Seoul National University of Science and Technology",
+  "name_uz": "Seul milliy fan va texnologiya universiteti (SeoulTech)",
+  "city": "Seoul",
+  "website": "https://en.seoultech.ac.kr",
+  "attribute": "admission_requirements",
+  "value_uz": "TOPIK 3+ (yoki SeoulTech/IEQAS til dasturi 4-daraja). Ingliz yo'nalishi (MSDE, ITM, Business Administration, Global IT Convergence): TOEFL iBT 71 yoki IELTS 5.5. Bank hisobi kamida 20 000 000 KRW. Saralash: hujjatlar + suhbat (onlayn).",
+  "value": {
+   "value_text": "TOPIK 3+ or (English track) IELTS 5.5 / TOEFL iBT 71; bank KRW 20M; documents + interview",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://global.seoultech.ac.kr/apply/undergraduate",
+    "quote": "Applicants who have obtained TOPIK Level 3 or higher",
+    "language": "en"
+   },
+   {
+    "url": "https://global.seoultech.ac.kr/apply/undergraduate",
+    "quote": "English score: TOEFL iBT 71, IELTS 5.5, or above",
+    "language": "en"
+   },
+   {
+    "url": "https://global.seoultech.ac.kr/apply/undergraduate",
+    "quote": "Bank deposit more than KRW 20,000,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Seoul National University of Science and Technology",
+  "name_uz": "Seul milliy fan va texnologiya universiteti (SeoulTech)",
+  "city": "Seoul",
+  "website": "https://en.seoultech.ac.kr",
+  "attribute": "application_deadlines",
+  "value_uz": "Bahorgi semestr: 1-bosqich sentyabr, 2-bosqich noyabr; kuzgi semestr: 1-bosqich mart, 2-bosqich iyun. Keyingi: 2027 kuz qabuli — 2027-yil mart (1-bosqich).",
+  "value": {
+   "value_text": "Spring: Sep (R1), Nov (R2); Fall: Mar (R1), Jun (R2)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://global.seoultech.ac.kr/apply/undergraduate",
+    "quote": "Spring Semester : (1st Round) September (2nd Round) Novemb er Fall Semester : (1st Round) March (2nd Round) June",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Seoul National University of Science and Technology",
+  "name_uz": "Seul milliy fan va texnologiya universiteti (SeoulTech)",
+  "city": "Seoul",
+  "website": "https://en.seoultech.ac.kr",
+  "attribute": "university_scholarships",
+  "value_uz": "1-semestr: TOPIK 4 / IELTS 6.0 — 50–70%, TOPIK 5 / IELTS 6.5 — 70–100%, TOPIK 6 / IELTS 7.0 — 100% (+ yotoqxona A darajada). Keyin: GPA 3.0+ — 50%, 3.5+ — 100%, 3.8+ — 100% + yotoqxona.",
+  "value": {
+   "value_text": "1st semester 50–100% by TOPIK/IELTS; enrolled GPA 3.0 50%, 3.5 100%, 3.8 100%+boarding",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "TOPIK 4 / IELTS 6.0: 50–70% (1st semester)",
+    "TOPIK 5 / IELTS 6.5: 70–100%",
+    "TOPIK 6 / IELTS 7.0: full tuition (+ boarding for Level A)",
+    "GPA 3.0+: 50%",
+    "GPA 3.5+: full tuition",
+    "GPA 3.8+: full tuition + boarding"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.seoultech.ac.kr/adm/scholar/under",
+    "quote": "Level A Full Tuition fee +Full Boarding fees",
+    "language": "en"
+   },
+   {
+    "url": "https://en.seoultech.ac.kr/adm/scholar/under",
+    "quote": "GPA 3.8 or above Full Tuition fee + Full Boarding fees",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Seoul National University of Science and Technology",
+  "name_uz": "Seul milliy fan va texnologiya universiteti (SeoulTech)",
+  "city": "Seoul",
+  "website": "https://en.seoultech.ac.kr",
+  "attribute": "programs",
+  "value_uz": "Muhandislik (mexanika, arxitektura), axborot-kommunikatsiya muhandisligi, energetika va biotexnologiya, biznes va texnologiya; ingliz tilidagi yo'nalishlar: MSDE (UK Northumbria bilan), ITM, Global Technology Management, Global IT Convergence.",
+  "value": {
+   "value_text": "Engineering, ICT, Energy & Biotech, Business & Technology; English tracks MSDE, ITM, GTM, Global IT Convergence",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "College of Engineering",
+    "Information & Communication Engineering",
+    "Energy & Biotechnology",
+    "MSDE – Manufacturing Systems and Design Engineering (EN)",
+    "ITM – IT Management (EN)",
+    "GTM – Global Technology Management",
+    "Global IT Convergence (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://global.seoultech.ac.kr/apply/undergraduate",
+    "quote": "Dept. of MSDE, Dept. of ITM(IT Management), Dept. of Business Administration, Dept. of Global IT Convergence",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "KDI School of Public Policy and Management",
+  "name_uz": "KDI davlat siyosati va boshqaruv maktabi",
+  "city": "Sejong",
+  "website": "https://www.kdischool.ac.kr",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://www.kdischool.ac.kr/admissions/ (qabul taqvimi, stipendiyalar, ariza qo'llanmasi).",
+  "value": {
+   "value_text": "https://www.kdischool.ac.kr/admissions/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kdischool.ac.kr/menu.es?mid=a40900000000",
+    "quote": "Please note that all applicants applying to KDI school must submit an online application as well as the required documents listed in the guideline.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "KDI School of Public Policy and Management",
+  "name_uz": "KDI davlat siyosati va boshqaruv maktabi",
+  "city": "Sejong",
+  "website": "https://www.kdischool.ac.kr",
+  "attribute": "tuition",
+  "value_uz": "Magistratura (MPP va boshqalar, ingliz tilida): butun dastur uchun 28 000 000 KRW (kunduzgi: 4 semestr × 7 000 000 KRW); 2 yildan oshsa — har kredit uchun 300 000 KRW. Xalqaro talabalarning ko'pchiligi 100% stipendiya oladi.",
+  "value": {
+   "value_text": "Master's total KRW 28,000,000 (4 × 7,000,000 per semester full-time)",
+   "number_min": 14000000,
+   "number_max": 14000000,
+   "unit": "KRW/year",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kdischool.ac.kr/menu.es?mid=a10208010400",
+    "quote": "Full-time and part-time students will pay the same amount of 28,000,000 won to complete a Master's degree program.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kdischool.ac.kr/menu.es?mid=a10208010400",
+    "quote": "Full-time 7,000,000 7,000,000 7,000,000 7,000,000 0 0 28,000,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "KDI School of Public Policy and Management",
+  "name_uz": "KDI davlat siyosati va boshqaruv maktabi",
+  "city": "Sejong",
+  "website": "https://www.kdischool.ac.kr",
+  "attribute": "admission_requirements",
+  "value_uz": "Onlayn ariza va qo'llanmada ko'rsatilgan hujjatlar (bakalavr diplomi, transkript, ingliz tili sertifikati, ish joyidan ma'lumotnoma, PhD uchun tadqiqot taklifi). Ta'lim to'liq ingliz tilida.",
+  "value": {
+   "value_text": "Online application + required documents (employment verification; research proposal for PhD)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kdischool.ac.kr/menu.es?mid=a40900000000",
+    "quote": "Please note that all applicants applying to KDI school must submit an online application as well as the required documents listed in the guideline.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kdischool.ac.kr/menu.es?mid=a40900000000",
+    "quote": "Employment Verification Research Proposal(Ph.D. only)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "KDI School of Public Policy and Management",
+  "name_uz": "KDI davlat siyosati va boshqaruv maktabi",
+  "city": "Sejong",
+  "website": "https://www.kdischool.ac.kr",
+  "attribute": "application_deadlines",
+  "value_uz": "Xalqaro qabul (kuzgi semestr): oxirgi onlayn ariza davri 2026-yil 5-avgust 09:00 – 14-avgust 18:00 (KST). Qabul taqvimi saytda e'lon qilinadi; odatda yiliga bir necha bosqich.",
+  "value": {
+   "value_text": "International online application Aug 5–14, 2026 (KST)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-08-14",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kdischool.ac.kr/menu.es?mid=a40900000000",
+    "quote": "For International Admissions: August 5 (Wed) 09:00 - August 14 (Fri) 18:00, 2026(KST)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "KDI School of Public Policy and Management",
+  "name_uz": "KDI davlat siyosati va boshqaruv maktabi",
+  "city": "Sejong",
+  "website": "https://www.kdischool.ac.kr",
+  "attribute": "university_scholarships",
+  "value_uz": "Qabul qilingan barcha xalqaro talabalar avtomatik ko'rib chiqiladi; ko'pchiligi 100% stipendiya oladi. Hamkorlar: KOICA, NIIED (GKS), IBK, Hyundai Motors CMK, FSS, KFB, WIPO, Colombo Plan, POSCO TJ Park Foundation.",
+  "value": {
+   "value_text": "Most international students receive 100% scholarship; partners KOICA, NIIED, IBK, Hyundai CMK, WIPO, POSCO TJ Park",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "KDI School Scholarship – up to 100% (majority of intl students)",
+    "KOICA Scholarship",
+    "NIIED / GKS",
+    "Hyundai Motors CMK Foundation",
+    "POSCO TJ Park Foundation",
+    "WIPO, Colombo Plan"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kdischool.ac.kr/menu.es?mid=a40800000000",
+    "quote": "The majority of international students receive 100% scholarship benefits",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kdischool.ac.kr/menu.es?mid=a40800000000",
+    "quote": "Korea International Cooperation Agency(KOICA) National Institute of International Education(NIIED) Industrial Bank of Korea(IBK)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "KDI School of Public Policy and Management",
+  "name_uz": "KDI davlat siyosati va boshqaruv maktabi",
+  "city": "Sejong",
+  "website": "https://www.kdischool.ac.kr",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilidagi magistratura: MPP (davlat siyosati), MDP (taraqqiyot siyosati), MIPD, MPM (davlat boshqaruvi), MDS (ma'lumotlar fanlari), MPPM; PhD dasturlari.",
+  "value": {
+   "value_text": "Master's: MPP, MDP, MIPD, MPM, MDS, MPPM; Ph.D.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MPP – Master of Public Policy",
+    "MDP – Master of Development Policy",
+    "MIPD",
+    "MPM – Master of Public Management",
+    "MDS – Master of Data Science",
+    "MPPM",
+    "Ph.D."
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kdischool.ac.kr/menu.es?mid=a10208010400",
+    "quote": "Master's Ph.D. MPP MDP MIPD MPM MDS MPPM",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Konkuk University",
+  "name_uz": "Konkuk universiteti",
+  "city": "Seoul",
+  "website": "https://www.konkuk.ac.kr",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar markazi (qabul): https://www.konkuk.ac.kr/ciss/18303/subview.do; onlayn ariza: applynow.kr/konkuk_isa.",
+  "value": {
+   "value_text": "https://www.konkuk.ac.kr/ciss/18303/subview.do",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.konkuk.ac.kr/ciss/18303/subview.do",
+    "quote": "2027 Spring Undergraduate Admission",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Konkuk University",
+  "name_uz": "Konkuk universiteti",
+  "city": "Seoul",
+  "website": "https://www.konkuk.ac.kr",
+  "attribute": "tuition",
+  "value_uz": "Bakalavriat, semestr uchun (2026): gumanitar/ijtimoiy fanlar, biznes, International College (Culture & Media, International Commerce) 4 768 000 KRW; tabiiy fanlar 5 720 000 KRW; muhandislik, arxitektura, Computer Software, AI Design 6 675 000 KRW (yiliga ~9,5–13,4 mln KRW); 1-semestrda +187 000 KRW ro'yxatga olish to'lovi.",
+  "value": {
+   "value_text": "Per semester 2026: KRW 4,768,000–7,153,000",
+   "number_min": 4768000,
+   "number_max": 7153000,
+   "unit": "KRW/semester",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.konkuk.ac.kr/sites/ciss/건국대_2027전기모집요강_영문.pdf",
+    "quote": "4,768,000 187,000 4,955,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.konkuk.ac.kr/sites/ciss/건국대_2027전기모집요강_영문.pdf",
+    "quote": "6,675,000 187,000 6,862,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.konkuk.ac.kr/sites/ciss/건국대_2027전기모집요강_영문.pdf",
+    "quote": "Tuition for the first semester includes a registration fee of KRW 187,000.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Konkuk University",
+  "name_uz": "Konkuk universiteti",
+  "city": "Seoul",
+  "website": "https://www.konkuk.ac.kr",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampus yotoqxonasi (2 kishilik xona): semestr (mart–iyun) uchun 1 914 000 KRW + 200 000 KRW depozit (~480 000 KRW/oy); 6 oylik — 2 847 000 KRW (~475 000 KRW/oy); ovqat alohida.",
+  "value": {
+   "value_text": "2-person room KRW 1,914,000 per semester (4 months)",
+   "number_min": 475000,
+   "number_max": 480000,
+   "unit": "KRW/month",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.konkuk.ac.kr/sites/ciss/건국대_2027전기모집요강_영문.pdf",
+    "quote": "KRW 1,914,000 Rent (B) KRW 2,847,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Konkuk University",
+  "name_uz": "Konkuk universiteti",
+  "city": "Seoul",
+  "website": "https://www.konkuk.ac.kr",
+  "attribute": "admission_requirements",
+  "value_uz": "Koreys yo'nalishi: TOPIK 4+ (yoki Konkuk/IEQAS til dasturi 4-daraja, King Sejong 4B). Ingliz yo'nalishi (International Commerce & Business, Computer Software): IELTS 5.5 / TOEFL iBT 71 / CEFR B2. Bank hisobi kamida 20 000 000 KRW.",
+  "value": {
+   "value_text": "Korean track TOPIK 4+; English track IELTS 5.5 / TOEFL 71; bank KRW 20M",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.konkuk.ac.kr/sites/ciss/건국대_2027전기모집요강_영문.pdf",
+    "quote": "① TOPIK Lv. 4 or higher",
+    "language": "en"
+   },
+   {
+    "url": "https://www.konkuk.ac.kr/sites/ciss/건국대_2027전기모집요강_영문.pdf",
+    "quote": "② IELTS score of 5.5 or higher",
+    "language": "en"
+   },
+   {
+    "url": "https://www.konkuk.ac.kr/sites/ciss/건국대_2027전기모집요강_영문.pdf",
+    "quote": "Other Countries Overseas bank KRW 20,000,000 or higher",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Konkuk University",
+  "name_uz": "Konkuk universiteti",
+  "city": "Seoul",
+  "website": "https://www.konkuk.ac.kr",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 bahor qabuli: onlayn ariza 2026-yil 19-oktyabr – 13-noyabr 23:59, hujjatlar 20-noyabrgacha, natija 23-dekabr. Kuzgi qabul arizasi odatda aprel–may oylarida.",
+  "value": {
+   "value_text": "Spring 2027: Oct 19 – Nov 13, 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.konkuk.ac.kr/ciss/18303/subview.do",
+    "quote": "2026. 10. 19.(Mon) 09:30 ~ 11. 13.(Fri) 23:59",
+    "language": "en"
+   },
+   {
+    "url": "https://www.konkuk.ac.kr/sites/ciss/건국대_2027전기모집요강_영문.pdf",
+    "quote": "Application Oct. 19, 2026 (Mon)—Nov. 13, 2026 (Fri)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Konkuk University",
+  "name_uz": "Konkuk universiteti",
+  "city": "Seoul",
+  "website": "https://www.konkuk.ac.kr",
+  "attribute": "university_scholarships",
+  "value_uz": "1-semestr: koreys yo'nalishi — TOPIK 3/4/5/6 = 30/50/70/100%; ingliz yo'nalishi — IELTS 5.5 = 30%, 7.0 = 50%, 7.5 = 70%, 8.5 = 100%; STEM va International College a'lochilariga 1 000 000 KRW. Keyin: GPA 3.0+ — A 100%, B 60%, C 30%, D 10%; TOPIK 4+ olganlarga 300 000 KRW.",
+  "value": {
+   "value_text": "TOPIK 30–100%; IELTS 5.5–8.5 30–100% (1st semester); enrolled 10–100%",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "TOPIK 3/4/5/6: 30/50/70/100% (1st semester)",
+    "IELTS 5.5/7.0/7.5/8.5: 30/50/70/100%",
+    "STEM / International College top applicants: KRW 1,000,000",
+    "Enrolled: Grade A 100%, B 60%, C 30%, D 10%"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.konkuk.ac.kr/sites/ciss/건국대_2027전기모집요강_영문.pdf",
+    "quote": "5.5~ 30% of tuition 7.0 ~ 50% of tuition 7.5 ~ 70% of tuition 8.5~ 100% of tuition",
+    "language": "en"
+   },
+   {
+    "url": "https://www.konkuk.ac.kr/sites/ciss/건국대_2027전기모집요강_영문.pdf",
+    "quote": "- Grade A : 100% of tuition - Grade B : 60% of tuition",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Konkuk University",
+  "name_uz": "Konkuk universiteti",
+  "city": "Seoul",
+  "website": "https://www.konkuk.ac.kr",
+  "attribute": "programs",
+  "value_uz": "Gumanitar va ijtimoiy fanlar, biznes, ko'chmas mulk, tabiiy fanlar, muhandislik, arxitektura, konvergent hayot fanlari, san'at va dizayn; International College (ingliz yo'nalishi): International Commerce & Business, Computer Software, AI Design, Culture & Media.",
+  "value": {
+   "value_text": "Business, Real Estate, Engineering, Architecture, Life Sciences; International College (English): Commerce & Business, Computer Software, AI Design",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "International Commerce & Business (English track)",
+    "Computer Software (English track)",
+    "AI Design",
+    "Culture & Media",
+    "College of Engineering",
+    "College of Architecture",
+    "College of Real Estate",
+    "Convergent Life Sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.konkuk.ac.kr/sites/ciss/건국대_2027전기모집요강_영문.pdf",
+    "quote": "International College (Computer Software, AI Design)",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1229 @@
+[
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Perugia",
+  "name_uz": "Perujiya universiteti",
+  "city": "Perugia",
+  "website": "https://www.unipg.it/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar sahifasi: https://www.unipg.it/en/international-students/becoming-a-unipg-student",
+  "value": {
+   "value_text": "https://www.unipg.it/en/international-students/becoming-a-unipg-student",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipg.it/en/international-students/becoming-a-unipg-student",
+    "quote": "Non-EU international students residing abroad who intend to enroll in a Bachelor’s Degree, Master’s Degree, or Single-cycle Master’s Degree program must follow the procedure below",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Perugia",
+  "name_uz": "Perujiya universiteti",
+  "city": "Perugia",
+  "website": "https://www.unipg.it/en/",
+  "attribute": "world_ranking",
+  "value_uz": "THE 2027 reytingida 701–800-o'rinlar oralig'ida (QS reytingida alohida o'rin ko'rsatilmagan)",
+  "value": {
+   "value_text": "THE 2027",
+   "number_min": 701,
+   "number_max": 800,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/world-university-rankings/university-perugia",
+    "quote": "Ranked Italy 701–800 th in World University Rankings 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Perugia",
+  "name_uz": "Perujiya universiteti",
+  "city": "Perugia",
+  "website": "https://www.unipg.it/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, biznes, tabiiy fanlar, tibbiyot, qishloq xo'jaligi, IT/informatika, ijtimoiy fanlar, gumanitar fanlar, huquq, ta'lim.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "business",
+    "natural_sciences",
+    "medicine",
+    "agriculture",
+    "it",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipg.it/en/ects/courses-entirely-taught-in-english?view=held_in",
+    "quote": "Engineering management [ M0622 ] Second cycle degree course - PERUGIA Engineering management [ L082 ] First cycle degree course - PERUGIA Scienze biotecnologiche mediche, veterinarie e forensi [ M1033 ] Second cycle degree course - PERUGIA Quantitative finance and data science for economics [ M0208 ] Second cycle degree course - PERUGIA Agricultural and environmental biotechnology",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Perugia",
+  "name_uz": "Perujiya universiteti",
+  "city": "Perugia",
+  "website": "https://www.unipg.it/en/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Engineering Management. Magistratura (ingliz tilida): Engineering Management, Quantitative Finance and Data Science for Economics, Agricultural and Environmental Biotechnology, Geology for Energy Resources, Biotexnologik tibbiy, veterinariya va sud-tibbiyot fanlari. Boshqa dasturlar (tibbiyot, informatika va h.k.) italyan tilida.",
+  "value": {
+   "value_text": "BSc Engineering Management (EN); MSc Engineering Management (EN); MSc Quantitative Finance and Data Science for Economics (EN); MSc Agricultural and Environmental Biotechnology (EN); MSc Geology for Energy Resources (EN); MSc Biotechnological, Medical, Veterinary and Forensic Sciences (EN); Single-cycle Medicine and Surgery (IT); BSc Informatics (IT)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Engineering Management (EN)",
+    "MSc Engineering Management (EN)",
+    "MSc Quantitative Finance and Data Science for Economics (EN)",
+    "MSc Agricultural and Environmental Biotechnology (EN)",
+    "MSc Geology for Energy Resources (EN)",
+    "MSc Biotechnological, Medical, Veterinary and Forensic Sciences (EN)",
+    "Single-cycle Medicine and Surgery (IT)",
+    "BSc Informatics (IT)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipg.it/en/ects/courses-entirely-taught-in-english?view=held_in",
+    "quote": "Quantitative finance and data science for economics [ M0208 ] Second cycle degree course - PERUGIA Agricultural and environmental biotechnology [ M1234 ] Second cycle degree course - PERUGIA Geology for energy resources [ M0415 ] Second cycle degree course - PERUGIA",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Perugia",
+  "name_uz": "Perujiya universiteti",
+  "city": "Perugia",
+  "website": "https://www.unipg.it/en/",
+  "attribute": "tuition",
+  "value_uz": "O'qish haqi daromad va o'zlashtirishga qarab yiliga taxminan 150–2 200 EUR (2026/27). Chet elda yashovchi talabalar uchun BMTTD guruhlariga asoslangan qat'iy to'lov (Flat tax) qo'llanadi. Stipendiya va yotoqxona – ADiSU Umbria orqali (e'lon odatda iyulda).",
+  "value": {
+   "value_text": "Yearly tuition usually EUR 150–2,200 depending on income and merit (2026/27); flat-fee bands for students with income abroad",
+   "number_min": 150,
+   "number_max": 2200,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipg.it/en/international-students/becoming-a-unipg-student/tuition-fees-and-scholarships",
+    "quote": "Students may expect to pay a yearly tuition usually between 150 and 2200 Euros, depending on the family annual income and merit.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Perugia",
+  "name_uz": "Perujiya universiteti",
+  "city": "Perugia",
+  "website": "https://www.unipg.it/en/",
+  "attribute": "university_scholarships",
+  "value_uz": "Regional ADiSU Umbria stipendiyasi va yotoqxonasi (ehtiyojga asoslangan, ariza odatda iyulda).",
+  "value": {
+   "value_text": "A.Di.S.U. Umbria regional scholarships and accommodation (call usually published in July)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "ADiSU Umbria regional scholarship (need-based, can cover accommodation)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipg.it/en/international-students/becoming-a-unipg-student/tuition-fees-and-scholarships",
+    "quote": "Accommodation availability and scholarship at University of Perugia are managed by the Regional Agency A.Di.S.U.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Perugia",
+  "name_uz": "Perujiya universiteti",
+  "city": "Perugia",
+  "website": "https://www.unipg.it/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Viza talab qiladigan chet elliklar: avval PICA portalida dastlabki baholash (pasport, ta'lim hujjatlari, til sertifikati bo'lsa, CV), so'ng Universitaly orqali ro'yxatdan o'tish. Italyan tilidagi dasturlar uchun italyan tili testi (sertifikat bo'lmasa); Engineering Management uchun B2 ingliz tili sertifikati va CEnT-S/TOLC-I/SAT majburiy.",
+  "value": {
+   "value_text": "PICA pre-evaluation, then Universitaly pre-enrolment; Italian test unless certified; Engineering Management requires B2 English + CEnT-S/TOLC-I/SAT",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipg.it/en/international-students/becoming-a-unipg-student",
+    "quote": "Before submitting the application on Universitaly, students are required to submit a pre-evaluation application through the PICA portal",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unipg.it/en/international-students/becoming-a-unipg-student",
+    "quote": "for both the bachelor's and the master's program in ENGINEERING MANAGEMENT providing a suitable B2-LEVEL ENGLISH CERTIFICATION is mandatory.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Perugia",
+  "name_uz": "Perujiya universiteti",
+  "city": "Perugia",
+  "website": "https://www.unipg.it/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "2026/27 uchun: umumiy PICA dastlabki baholash 2026-yil 29-maydan 7-iyungacha; Engineering Management – 21-avgustgacha; tibbiyot va cheklangan dasturlar – 6-avgustgacha. Har yili shunga o'xshash (may–iyun); 2027/28 sanalari hali e'lon qilinmagan.",
+  "value": {
+   "value_text": "A.Y. 2026/27: PICA pre-evaluation 29 May–7 June 2026; Engineering Management until 21 Aug 2026; recurs yearly",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-06-07",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipg.it/en/international-students/becoming-a-unipg-student",
+    "quote": "starting from May, 29th, 2026 and no later than June, 7th, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Roma Tre University",
+  "name_uz": "Roma Tre universiteti",
+  "city": "Rome",
+  "website": "https://www.uniroma3.it/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar sahifasi: https://portalestudente.uniroma3.it/en/?p=2593",
+  "value": {
+   "value_text": "https://portalestudente.uniroma3.it/en/?p=2593",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://portalestudente.uniroma3.it/en/?p=2593",
+    "quote": "Non-EU citizens residing abroad must submit the “ pre-enrolment ” application",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Roma Tre University",
+  "name_uz": "Roma Tre universiteti",
+  "city": "Rome",
+  "website": "https://www.uniroma3.it/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 901–950-o'rinlar oralig'ida",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 901,
+   "number_max": 950,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Roma_Tre_University",
+    "quote": "QS World [ 28 ] 901-950 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Roma Tre University",
+  "name_uz": "Roma Tre universiteti",
+  "city": "Rome",
+  "website": "https://www.uniroma3.it/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, san'at, IT/informatika, tabiiy fanlar, ta'lim.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "arts",
+    "it",
+    "natural_sciences",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uniroma3.it/int/education/study-programmes/study-programmes-delivered-in-english-and-double-and-joint-degrees/",
+    "quote": "Master of Science - Restoration",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uniroma3.it/int/education/study-programmes/study-programmes-delivered-in-english-and-double-and-joint-degrees/",
+    "quote": "International Studies courses list",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Roma Tre University",
+  "name_uz": "Roma Tre universiteti",
+  "city": "Rome",
+  "website": "https://www.uniroma3.it/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): Restoration (arxitektura), Sustainable Coastal and Ocean Engineering, Bioingegneria – Biomedical Engineering, International Studies; ingliz tilidagi yo'nalishlar: Management for Innovation and Sustainability (Economics and Management), Finance and Business. Bakalavr dasturlari asosan italyan tilida.",
+  "value": {
+   "value_text": "MSc Restoration (EN); MSc Sustainable Coastal and Ocean Engineering (EN); MSc Biomedical Engineering (EN); MA International Studies (EN); MSc Economics and Management – Management for Innovation and Sustainability (EN); MSc Finance and Business (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Restoration (EN)",
+    "MSc Sustainable Coastal and Ocean Engineering (EN)",
+    "MSc Biomedical Engineering (EN)",
+    "MA International Studies (EN)",
+    "MSc Economics and Management – Management for Innovation and Sustainability (EN)",
+    "MSc Finance and Business (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uniroma3.it/int/education/study-programmes/study-programmes-delivered-in-english-and-double-and-joint-degrees/",
+    "quote": "Sustainable coastal and ocean engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uniroma3.it/int/education/study-programmes/study-programmes-delivered-in-english-and-double-and-joint-degrees/",
+    "quote": "Bioingegneria – Biomedical Engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uniroma3.it/int/education/study-programmes/study-programmes-delivered-in-english-and-double-and-joint-degrees/",
+    "quote": "Curriculum: Management for innovation and sustainability – Economics and management (LM-77)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Roma Tre University",
+  "name_uz": "Roma Tre universiteti",
+  "city": "Rome",
+  "website": "https://www.uniroma3.it/en/",
+  "attribute": "tuition",
+  "value_uz": "O'qish haqi ISEE (oilaviy daromad) ga qarab progressiv; 4 qismgacha to'lanadi. Birinchi qism barcha talabalar uchun 156 EUR (gerb yig'imi 16 EUR + mintaqaviy soliq 140 EUR), qolgan qismlar ISEE ga bog'liq.",
+  "value": {
+   "value_text": "Progressive fees by ISEE; first instalment EUR 156 fixed (stamp duty 16 + regional tax 140), rest variable",
+   "number_min": 156,
+   "number_max": null,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uniroma3.it/int/education/enrolment/fees/",
+    "quote": "stamp duty (€ 16,00) and regional tax (€.140,00) for a total amount of €.156,00 fixed amount for all students; variable amount depending on ISEE declaration.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Roma Tre University",
+  "name_uz": "Roma Tre universiteti",
+  "city": "Rome",
+  "website": "https://www.uniroma3.it/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Viza talab qiladigan chet elliklar Universitaly portali orqali tanlangan dasturga oldindan ro'yxatdan o'tadi (pre-iscrizione); so'ng italyan tili talabi va qabul shartlari bo'yicha qo'llanmaga amal qiladi. Universitaly qabuli vizani kafolatlamaydi.",
+  "value": {
+   "value_text": "Universitaly pre-enrolment for visa applicants, then follow Roma Tre How to apply guide (language, admission requirements)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://portalestudente.uniroma3.it/en/?p=2593",
+    "quote": "Following the acceptance of the pre-enrolment on Universitaly, the candidate with a foreign qualification must follow the instructions provided in the Guide How to apply",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Roma Tre University",
+  "name_uz": "Roma Tre universiteti",
+  "city": "Rome",
+  "website": "https://www.uniroma3.it/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "2026/27 o'quv yili uchun Universitaly orqali oldindan ro'yxatdan o'tish muddati – 2026-yil 15-sentabr. Har yili (yozgacha/sentabrgacha) takrorlanadi; 2027/28 sanasi e'lon qilinmagan.",
+  "value": {
+   "value_text": "Universitaly pre-enrolment for A.Y. 2026/27 by 15 Sept 2026 (recurs yearly)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-09-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://portalestudente.uniroma3.it/en/?p=2593",
+    "quote": "via the portal UNIVERSITALY by 15 September 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Modena and Reggio Emilia",
+  "name_uz": "Modena va Rejjo-Emiliya universiteti",
+  "city": "Modena",
+  "website": "https://www.unimore.it/en",
+  "attribute": "official_website",
+  "value_uz": "Dasturlar katalogi: https://www.unimore.it/en/education/degree-programmes",
+  "value": {
+   "value_text": "https://www.unimore.it/en/education/degree-programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unimore.it/sites/default/files/2025-12/BANDO%20extra_ue%20Artificial%20Intelligence%20Engineering%20%28classe%20LM-32%29%202026-2027_eng-GB.pdf",
+    "quote": "This Call for Applications is addressed to non-EU applicants with a foreign study qualification who are residing abroad and are applying for a Visa at the Italian Embassy/Consulate.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Modena and Reggio Emilia",
+  "name_uz": "Modena va Rejjo-Emiliya universiteti",
+  "city": "Modena",
+  "website": "https://www.unimore.it/en",
+  "attribute": "world_ranking",
+  "value_uz": "THE 2027 reytingida 551–600-o'rinlar oralig'ida",
+  "value": {
+   "value_text": "THE 2027",
+   "number_min": 551,
+   "number_max": 600,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/world-university-rankings/university-modena-and-reggio-emilia",
+    "quote": "Ranked Italy 551–600 th in World University Rankings 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Modena and Reggio Emilia",
+  "name_uz": "Modena va Rejjo-Emiliya universiteti",
+  "city": "Modena",
+  "website": "https://www.unimore.it/en",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, IT/informatika, tibbiyot, tabiiy fanlar, biznes, huquq, ijtimoiy fanlar, gumanitar fanlar, ta'lim, qishloq xo'jaligi.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "medicine",
+    "natural_sciences",
+    "business",
+    "law",
+    "social_sciences",
+    "humanities",
+    "education",
+    "agriculture"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unimore.it/en/education/degree-programmes?name=&field_dipartimento_value=All&field_course_type_target_id_verf=course_type-LM&field_course_area_target_id_verf=All&field_lingua_offerta_value=All&field_access_type_target_id_verf=All",
+    "quote": "Advanced Automotive Engineering Class: LM-33 Mechanical engineering Degree programme type: Master Degree Course Training offer area: Natural Sciences Language: English",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unimore.it/en/education/degree-programmes?name=&field_dipartimento_value=All&field_course_type_target_id_verf=course_type-LM&field_course_area_target_id_verf=All&field_lingua_offerta_value=All&field_access_type_target_id_verf=All",
+    "quote": "Economics And Law For The Organizations",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Modena and Reggio Emilia",
+  "name_uz": "Modena va Rejjo-Emiliya universiteti",
+  "city": "Modena",
+  "website": "https://www.unimore.it/en",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): Advanced Automotive Engineering (MUNER, Motor Vehicle University of Emilia-Romagna), Artificial Intelligence Engineering, Digital Automation Engineering, Electronics Engineering, Bioengineering for Innovative Medicine, International Management. Bakalavr dasturlari asosan italyan tilida.",
+  "value": {
+   "value_text": "MSc Advanced Automotive Engineering (EN); MSc Artificial Intelligence Engineering (EN); MSc Digital Automation Engineering (EN); MSc Electronics Engineering (EN); MSc Bioengineering for Innovative Medicine (EN); MSc International Management (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Advanced Automotive Engineering (EN)",
+    "MSc Artificial Intelligence Engineering (EN)",
+    "MSc Digital Automation Engineering (EN)",
+    "MSc Electronics Engineering (EN)",
+    "MSc Bioengineering for Innovative Medicine (EN)",
+    "MSc International Management (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unimore.it/en/education/degree-programmes?name=&field_dipartimento_value=All&field_course_type_target_id_verf=course_type-LM&field_course_area_target_id_verf=All&field_lingua_offerta_value=All&field_access_type_target_id_verf=All",
+    "quote": "Artificial Intelligence Engineering Class: LM-32 Computer systems engineering Degree programme type: Master Degree Course Training offer area: Natural Sciences Language: English",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unimore.it/en/education/degree-programmes?name=&field_dipartimento_value=All&field_course_type_target_id_verf=course_type-LM&field_course_area_target_id_verf=All&field_lingua_offerta_value=All&field_access_type_target_id_verf=All",
+    "quote": "Electronics Engineering Class: LM-29 Electronic engineering Degree programme type: Master Degree Course Training offer area: Natural Sciences Language: English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Modena and Reggio Emilia",
+  "name_uz": "Modena va Rejjo-Emiliya universiteti",
+  "city": "Modena",
+  "website": "https://www.unimore.it/en",
+  "attribute": "tuition",
+  "value_uz": "Faqat chet elda daromadi bo'lgan Yevropa Ittifoqidan tashqari talabalar uchun imtiyozli qat'iy to'lov tizimi (FLAT TAX EXTRA UE) – mamlakat YaIM (PPP) asosida belgilanadi. Ariza ko'rib chiqish to'lovi 20 EUR. ER.GO orqali to'lovdan ozod qilinish, stipendiya va yotoqxona uchun ariza – avgust oxirigacha.",
+  "value": {
+   "value_text": "Flat-rate subsidised contribution for non-EU students with income abroad (FLAT TAX EXTRA UE, based on GDP PPP of country); EUR 20 application fee",
+   "number_min": 20,
+   "number_max": null,
+   "unit": "EUR",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unimore.it/sites/default/files/2025-12/BANDO%20extra_ue%20Artificial%20Intelligence%20Engineering%20%28classe%20LM-32%29%202026-2027_eng-GB.pdf",
+    "quote": "can benefit from a fixed subsidized rate contribution system (FLAT TAX EXTRA UE)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unimore.it/sites/default/files/2025-12/BANDO%20extra_ue%20Artificial%20Intelligence%20Engineering%20%28classe%20LM-32%29%202026-2027_eng-GB.pdf",
+    "quote": "all candidates must pay a non-refundable processing fee of €20.00.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Modena and Reggio Emilia",
+  "name_uz": "Modena va Rejjo-Emiliya universiteti",
+  "city": "Modena",
+  "website": "https://www.unimore.it/en",
+  "attribute": "university_scholarships",
+  "value_uz": "ER.GO (Emilia-Romagna) mintaqaviy imtiyozlari: o'qish haqidan ozod qilish, stipendiya, yotoqxona va ovqatlanish; chet elda yashovchilar 2026-yil avgust oxirigacha www.er-go.it da ariza topshiradi.",
+  "value": {
+   "value_text": "ER.GO regional benefits: fee exemption, scholarship, accommodation; apply online by end of August",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "ER.GO regional scholarship and fee exemption (need-based)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unimore.it/sites/default/files/2025-12/BANDO%20extra_ue%20Artificial%20Intelligence%20Engineering%20%28classe%20LM-32%29%202026-2027_eng-GB.pdf",
+    "quote": "international students residing abroad must submit an online application by the end of August 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Modena and Reggio Emilia",
+  "name_uz": "Modena va Rejjo-Emiliya universiteti",
+  "city": "Modena",
+  "website": "https://www.unimore.it/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura (masalan, AI Engineering): tegishli bakalavr diplomi, ingliz tili kamida B2 (sertifikat yoki universitet ma'lumotnomasi; UNIMORE masofaviy B2 testi ham bor), onlayn baholash arizasi va 20 EUR to'lov; keyin Universitaly orqali viza uchun oldindan ro'yxatdan o'tish.",
+  "value": {
+   "value_text": "Master (e.g. AI Engineering): relevant bachelor, English B2, online evaluation application + EUR 20 fee, then Universitaly",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unimore.it/sites/default/files/2025-12/BANDO%20extra_ue%20Artificial%20Intelligence%20Engineering%20%28classe%20LM-32%29%202026-2027_eng-GB.pdf",
+    "quote": "Applicants must also be in possession of a certification of proficiency in English of at least level B2 of the Common European Framework of Reference",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Modena and Reggio Emilia",
+  "name_uz": "Modena va Rejjo-Emiliya universiteti",
+  "city": "Modena",
+  "website": "https://www.unimore.it/en",
+  "attribute": "application_deadlines",
+  "value_uz": "2026/27 qabuli (AI Engineering, viza talab qiluvchilar): onlayn baholash arizasi 2026-yil 31-martgacha; ro'yxatdan o'tish 8-iyuldan 22-dekabrgacha. Muddatlar har dastur chaqiruvida beriladi, har yili qishda–bahorda.",
+  "value": {
+   "value_text": "A.Y. 2026/27 (AI Engineering, visa applicants): evaluation application by 31/03/2026; enrolment 08/07–22/12/2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-03-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unimore.it/sites/default/files/2025-12/BANDO%20extra_ue%20Artificial%20Intelligence%20Engineering%20%28classe%20LM-32%29%202026-2027_eng-GB.pdf",
+    "quote": "Online application for evaluation of the background knowledge by 31/03/2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Palermo",
+  "name_uz": "Palermo universiteti",
+  "city": "Palermo",
+  "website": "https://www.unipa.it/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar sahifasi: https://www.unipa.it/target/international-students/en/",
+  "value": {
+   "value_text": "https://www.unipa.it/target/international-students/en/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipa.it/mobilita/en/new-students/new-students---enrolment/",
+    "quote": "University of Palermo welcomes applications from international students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Palermo",
+  "name_uz": "Palermo universiteti",
+  "city": "Palermo",
+  "website": "https://www.unipa.it/",
+  "attribute": "world_ranking",
+  "value_uz": "THE 2027 reytingida 551–600-o'rinlar oralig'ida",
+  "value": {
+   "value_text": "THE 2027",
+   "number_min": 551,
+   "number_max": 600,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/world-university-rankings/university-palermo",
+    "quote": "Ranked Palermo, Italy 551–600 th in World University Rankings 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Palermo",
+  "name_uz": "Palermo universiteti",
+  "city": "Palermo",
+  "website": "https://www.unipa.it/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: biznes, muhandislik, IT/informatika, tabiiy fanlar, tibbiyot, ijtimoiy fanlar.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipa.it/mobilita/en/new-students/international-master-degrees/",
+    "quote": "Bachelor’s Degree in Economics and Finance L-33R Curriculum: Economics and Global Markets",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unipa.it/mobilita/en/new-students/international-master-degrees/",
+    "quote": "COMPUTER SCIENCE AND ARTIFICIAL INTELLIGENCE - LM-18",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unipa.it/mobilita/en/new-students/international-master-degrees/",
+    "quote": "BioSciences & Global Change LM-6R",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Palermo",
+  "name_uz": "Palermo universiteti",
+  "city": "Palermo",
+  "website": "https://www.unipa.it/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Economics and Finance, Economics and International Cooperation for Sustainable Development, Industrial and Information Engineering, Nursing. Magistratura (ingliz tilida): Computer Science and Artificial Intelligence, Chemical Engineering, Automation and Systems Engineering, Business Economic Sciences, Electronics Engineering, BioSciences & Global Change, Cooperation, Development, Migrations.",
+  "value": {
+   "value_text": "BSc Economics and Finance (EN); BSc Economics and International Cooperation for Sustainable Development (EN); BSc Industrial and Information Engineering (EN); BSc Nursing (EN); MSc Computer Science and Artificial Intelligence (EN); MSc Chemical Engineering (EN); MSc Automation and Systems Engineering (EN); MSc Business Economic Sciences (EN); MSc Electronics Engineering (EN); MSc BioSciences & Global Change (EN); MA Cooperation, Development, Migrations (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Economics and Finance (EN)",
+    "BSc Economics and International Cooperation for Sustainable Development (EN)",
+    "BSc Industrial and Information Engineering (EN)",
+    "BSc Nursing (EN)",
+    "MSc Computer Science and Artificial Intelligence (EN)",
+    "MSc Chemical Engineering (EN)",
+    "MSc Automation and Systems Engineering (EN)",
+    "MSc Business Economic Sciences (EN)",
+    "MSc Electronics Engineering (EN)",
+    "MSc BioSciences & Global Change (EN)",
+    "MA Cooperation, Development, Migrations (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipa.it/mobilita/en/new-students/international-master-degrees/",
+    "quote": "Bachelor’s Degree in Economics and International Cooperation for Sustainable Development L-37R",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unipa.it/mobilita/en/new-students/international-master-degrees/",
+    "quote": "Industrial and Information Engineering Bachelor's Degree (BSc)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unipa.it/mobilita/en/new-students/international-master-degrees/",
+    "quote": "AUTOMATION AND SYSTEMS ENGINEERING - LM-25",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unipa.it/mobilita/en/new-students/international-master-degrees/",
+    "quote": "ELECTRONICS ENGINEERING - LM-29",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Palermo",
+  "name_uz": "Palermo universiteti",
+  "city": "Palermo",
+  "website": "https://www.unipa.it/",
+  "attribute": "tuition",
+  "value_uz": "Mamlakatga qarab qat'iy yillik to'lov: B2A ro'yxati – 211 EUR, B2B ro'yxati – 267 EUR, boshqa mamlakatlar – 378 EUR (156 EUR mintaqaviy soliq bilan). Muqobil – ISEE parificato (oila daromadiga qarab).",
+  "value": {
+   "value_text": "Fixed fee by country list: EUR 211 (B2A), EUR 267 (B2B), EUR 378 (others), incl. EUR 156 regional tax; or ISEE-based",
+   "number_min": 211,
+   "number_max": 378,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipa.it/mobilita/en/new-students/tuition-fees/",
+    "quote": "List B2A : €211 fixed fee (including regional tax of €156 for the right to study) List B2B : €267 fixed fee (including regional tax of €156 for the right to study) Other students not listed: €378 fixed fee",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Palermo",
+  "name_uz": "Palermo universiteti",
+  "city": "Palermo",
+  "website": "https://www.unipa.it/",
+  "attribute": "university_scholarships",
+  "value_uz": "ERSU Sicilia stipendiyasi (daromad va o'zlashtirish asosida): o'qish haqidan ozod qilish, 1-oktyabrdan iyul oxirigacha yotoqxona, bepul ovqatlanish va pul yordami; ariza odatda iyul o'rtasida e'lon qilinadi.",
+  "value": {
+   "value_text": "ERSU scholarship: fee waiver, accommodation Oct–Jul, free meals, possible cash; call mid-July",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "ERSU regional scholarship (fee waiver + accommodation + meals)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipa.it/mobilita/en/new-students/scholarship-for-international-students/",
+    "quote": "The scholarship offers facilities such as a university tuition fee waiver, accommodation from 1st October to end of July, meals free of charge at the university canteens, plus some possible additional assistance in cash. The call for application is usually announced mid-July on Ersu website.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Palermo",
+  "name_uz": "Palermo universiteti",
+  "city": "Palermo",
+  "website": "https://www.unipa.it/",
+  "attribute": "admission_requirements",
+  "value_uz": "Hujjatlar PDF shaklida: pasport, foto, maktab/oliy ta'lim diplomi; ingliz tilidagi dasturlar uchun rasmiy B2 ingliz tili sertifikati; italyan tilidagi dasturlar uchun B2 italyan tili sertifikati yoki universitet testi. Unipa portali va Universitaly orqali ariza; magistraturada shaxsiy suhbat.",
+  "value": {
+   "value_text": "Documents in PDF; English-taught: official English certificate B2+; Italian-taught: Italian B2 or test; apply via Unipa portal + Universitaly",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipa.it/mobilita/en/new-students/new-students---enrolment/enrolment-procedures-for-extra-eu-foreign-students/",
+    "quote": "If you applied for a Bachelor's degree programme taught in english an official English Certification (B2 level or higher)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Palermo",
+  "name_uz": "Palermo universiteti",
+  "city": "Palermo",
+  "website": "https://www.unipa.it/",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura (2026/27): 1-bosqich 2026-yil 15-yanvar – 15-mart, 2-bosqich 15-aprel – 20-iyul; bakalavr (ingliz tilida): 15-aprel – 20-iyul 2026; Universitaly arizasi 30-noyabrgacha. Har yili shu tartibda (2027/28 uchun 1-bosqich taxminan 2027-yil yanvar–mart).",
+  "value": {
+   "value_text": "Master 2026/27: 1st call 15 Jan–15 Mar 2026, 2nd call 15 Apr–20 Jul 2026; Bachelor EN: 15 Apr–20 Jul 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-20",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipa.it/mobilita/en/new-students/new-students---enrolment/enrolment-procedures-for-extra-eu-foreign-students/",
+    "quote": "Master Degree programmes From Until Description 1st call 15 January, 2026 15 March, 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unipa.it/mobilita/en/new-students/new-students---enrolment/enrolment-procedures-for-extra-eu-foreign-students/",
+    "quote": "1nd call 15 April, 2026 20 July 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Catania",
+  "name_uz": "Kataniya universiteti",
+  "city": "Catania",
+  "website": "https://www.unict.it/en",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar sahifasi: https://www.unict.it/en/education/international-students",
+  "value": {
+   "value_text": "https://www.unict.it/en/education/international-students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unict.it/sites/default/files/international_students_guide_2026-2027.pdf",
+    "quote": "The University of Catania offers 10 Masters’ Degree courses taught in English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Catania",
+  "name_uz": "Kataniya universiteti",
+  "city": "Catania",
+  "website": "https://www.unict.it/en",
+  "attribute": "world_ranking",
+  "value_uz": "THE 2027 reytingida 551–600-o'rinlar oralig'ida",
+  "value": {
+   "value_text": "THE 2027",
+   "number_min": 551,
+   "number_max": 600,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/world-university-rankings/university-catania",
+    "quote": "Ranked Italy 551–600 th in World University Rankings 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Catania",
+  "name_uz": "Kataniya universiteti",
+  "city": "Catania",
+  "website": "https://www.unict.it/en",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: tabiiy fanlar, muhandislik, ijtimoiy fanlar, qishloq xo'jaligi, biznes, IT/informatika, tibbiyot, huquq, gumanitar fanlar.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "engineering",
+    "social_sciences",
+    "agriculture",
+    "business",
+    "it",
+    "medicine",
+    "law",
+    "humanities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unict.it/sites/default/files/international_students_guide_2026-2027.pdf",
+    "quote": "LM 17 Physics - LM 22 Chemical Engineering for Industrial Sustainability - LM 25 Automation Engineering and Control of Complex Systems",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Catania",
+  "name_uz": "Kataniya universiteti",
+  "city": "Catania",
+  "website": "https://www.unict.it/en",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida, 10 ta): Fizika, Chemical Engineering for Industrial Sustainability, Automation Engineering and Control of Complex Systems, Construction Management and Safety, Communications Engineering, Electrical Engineering, Electronic Engineering, Global Politics and Euro-Mediterranean Relations, Agriculture Science and Technology, Data Science for Management. Bakalavr dasturlari italyan tilida (Medicine and Surgery – ingliz tilida ham).",
+  "value": {
+   "value_text": "MSc Physics (EN); MSc Chemical Engineering for Industrial Sustainability (EN); MSc Automation Engineering and Control of Complex Systems (EN); MSc Construction Management and Safety (EN); MSc Communications Engineering (EN); MSc Electrical Engineering (EN); MSc Electronic Engineering (EN); MA Global Politics and Euro-Mediterranean Relations (EN); MSc Agriculture Science and Technology (EN); MSc Data Science for Management (EN); Single-cycle Medicine and Surgery (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Physics (EN)",
+    "MSc Chemical Engineering for Industrial Sustainability (EN)",
+    "MSc Automation Engineering and Control of Complex Systems (EN)",
+    "MSc Construction Management and Safety (EN)",
+    "MSc Communications Engineering (EN)",
+    "MSc Electrical Engineering (EN)",
+    "MSc Electronic Engineering (EN)",
+    "MA Global Politics and Euro-Mediterranean Relations (EN)",
+    "MSc Agriculture Science and Technology (EN)",
+    "MSc Data Science for Management (EN)",
+    "Single-cycle Medicine and Surgery (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unict.it/sites/default/files/international_students_guide_2026-2027.pdf",
+    "quote": "LM 26 R Construction Management and Safety - LM 27 Communications Engineering - LM 28 Electrical Engineering - LM 29 Electronic Engineering - LM 62 Global Politics and Euro-Mediterranean Relations - LM 69 R Agriculture Science and Technology - LM-DATA Data Science for Management",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Catania",
+  "name_uz": "Kataniya universiteti",
+  "city": "Catania",
+  "website": "https://www.unict.it/en",
+  "attribute": "tuition",
+  "value_uz": "O'qish haqi oilaviy daromadga (ISEE parificato) bog'liq; ro'yxatdan o'tishda 140 EUR mintaqaviy to'lov. ERSU stipendiyasi olganlar o'qish haqidan ozod qilinadi va 140 EUR qaytariladi.",
+  "value": {
+   "value_text": "Fees depend on equalized ISEE; EUR 140 enrolment (regional) fee, reimbursed with fee exemption for ERSU scholarship holders",
+   "number_min": 140,
+   "number_max": null,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unict.it/sites/default/files/international_students_guide_2026-2027.pdf",
+    "quote": "the reimbursement of € 140.00 fees paid for enrolment + exemption of university fees",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Catania",
+  "name_uz": "Kataniya universiteti",
+  "city": "Catania",
+  "website": "https://www.unict.it/en",
+  "attribute": "university_scholarships",
+  "value_uz": "ERSU Catania stipendiyasi: pul to'lovi, o'qish haqidan ozod qilish, 140 EUR qaytarish, yotoqxona va ovqatlanish (kredit talablariga rioya qilinsa).",
+  "value": {
+   "value_text": "ERSU scholarship: cash + fee exemption + EUR 140 refund, accommodation/meals (subject to credit requirements)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "ERSU regional scholarship (fee exemption + stipend + housing)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unict.it/sites/default/files/international_students_guide_2026-2027.pdf",
+    "quote": "you will receive the second part of the scholarship + the reimbursement of € 140.00 fees paid for enrolment + exemption of university fees",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Catania",
+  "name_uz": "Kataniya universiteti",
+  "city": "Catania",
+  "website": "https://www.unict.it/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tilidagi magistratura: fevralda e'lon qilinadigan tanlov (Call for admission) bo'yicha ariza, qabul xatidan so'ng Universitaly orqali oldindan ro'yxatdan o'tish, D-turdagi viza, Dichiarazione di valore yoki ENIC/NARIC solishtirma sertifikati. Bakalavr dasturlari italyan tilida – B2 italyan tili talab qilinadi.",
+  "value": {
+   "value_text": "EN Master: annual call (Feb), then Universitaly pre-enrolment, type D visa, DOV or statement of comparability; bachelor programmes in Italian (B2)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unict.it/sites/default/files/international_students_guide_2026-2027.pdf",
+    "quote": "The call for non-EU students living abroad to enrol in English taught Masters’ Degree courses is published each year in February on our website",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unict.it/sites/default/files/international_students_guide_2026-2027.pdf",
+    "quote": "all our Bachelor courses (apart from Medicine and Surgery) are in Italian and a B2 knowledge of the language is required in order to enrol.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Catania",
+  "name_uz": "Kataniya universiteti",
+  "city": "Catania",
+  "website": "https://www.unict.it/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Ingliz tilidagi magistraturalar (chet elda yashovchi non-EU): 2026/27 tanlovi 2026-yil 4-fevralda e'lon qilingan, muddat – 2026-yil 17-mart. Har yili fevralda e'lon qilinadi (2027/28 uchun taxminan 2027-yil mart).",
+  "value": {
+   "value_text": "EN Masters non-EU call 2026/27: published 4 Feb 2026, deadline 17 Mar 2026; published yearly in February",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-03-17",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unict.it/it/corsi-numero-programmato/2026-2027/public-selection-admission-non-eu-students-living-abroad-english",
+    "quote": "Data di pubblicazione: Mercoledì, 4 Febbraio 2026 Data di scadenza: Martedì, 17 Marzo 2026",
+    "language": "it"
+   }
+  ]
+ }
+]

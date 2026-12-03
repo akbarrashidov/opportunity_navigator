@@ -1,0 +1,1588 @@
+[
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Alberta",
+  "name_uz": "Alberta universiteti",
+  "city": "Edmonton",
+  "website": "https://www.ualberta.ca/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.ualberta.ca/; xalqaro qabul sahifasi: https://www.ualberta.ca/en/admissions/international/index.html",
+  "value": {
+   "value_text": "https://www.ualberta.ca/en/admissions/international/index.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Alberta",
+    "quote": "Website ualberta.ca",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Alberta",
+  "name_uz": "Alberta universiteti",
+  "city": "Edmonton",
+  "website": "https://www.ualberta.ca/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 96-o'rin.",
+  "value": {
+   "value_text": "QS World University Rankings (latest)",
+   "number_min": 96,
+   "number_max": 96,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Alberta",
+    "quote": "QS World [ 118 ] 96",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Alberta",
+  "name_uz": "Alberta universiteti",
+  "city": "Edmonton",
+  "website": "https://www.ualberta.ca/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, IT/kompyuter fanlari, tabiiy fanlar, tibbiyot, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, pedagogika, san'at, qishloq xo'jaligi.",
+  "value": {
+   "value_text": "Fields: engineering, it, natural_sciences, medicine, business, social_sciences, humanities, law, education, arts, agriculture",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education",
+    "arts",
+    "agriculture"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Alberta",
+    "quote": "The university has 18 faculties : Faculty of Agricultural, Life and Environmental Sciences focuses on natural , biological, and human resources .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Alberta",
+  "name_uz": "Alberta universiteti",
+  "city": "Edmonton",
+  "website": "https://www.ualberta.ca/",
+  "attribute": "programs",
+  "value_uz": "Asosiy bakalavr/professional dasturlar (fakultetlar bo'yicha): BSc Engineering (EN); BSc Computing Science (EN); BSc Science (EN); BCom Business (EN); BA Arts (EN); BSc Agriculture (EN); BEd Education (EN); BSc Nursing (EN); JD Law (EN); MD Medicine (EN).",
+  "value": {
+   "value_text": "Main programmes by faculty: BSc Engineering (EN); BSc Computing Science (EN); BSc Science (EN); BCom Business (EN); BA Arts (EN); BSc Agriculture (EN); BEd Education (EN); BSc Nursing (EN); JD Law (EN); MD Medicine (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Engineering (EN)",
+    "BSc Computing Science (EN)",
+    "BSc Science (EN)",
+    "BCom Business (EN)",
+    "BA Arts (EN)",
+    "BSc Agriculture (EN)",
+    "BEd Education (EN)",
+    "BSc Nursing (EN)",
+    "JD Law (EN)",
+    "MD Medicine (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Alberta",
+    "quote": "The university has 18 faculties : Faculty of Agricultural, Life and Environmental Sciences focuses on natural , biological, and human resources .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Alberta",
+  "name_uz": "Alberta universiteti",
+  "city": "Edmonton",
+  "website": "https://www.ualberta.ca/",
+  "attribute": "university_scholarships",
+  "value_uz": "Avtomatik kirish stipendiyalari (qabul bahosiga ko'ra) va ariza asosidagi stipendiyalar: President's International Distinction Scholarship (120 000 CAD, 4 yilda), University of Alberta International Leader Scholarship (15 000 CAD gacha). Ariza muddati 2027-yil 10-yanvar.",
+  "value": {
+   "value_text": "President's International Distinction Scholarship CAD 120,000 over 4 years; International Leader Scholarship up to CAD 15,000; apply by 10 Jan 2027.",
+   "number_min": 15000,
+   "number_max": 120000,
+   "unit": "CAD",
+   "currency": "CAD",
+   "date": null,
+   "items": [
+    "President's International Distinction Scholarship",
+    "University of Alberta International Leader Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ualberta.ca/en/admissions/how-to-apply/international-students-in-canada.html",
+    "quote": "PRESIDENT’S INTERNATIONAL DISTINCTION SCHOLARSHIP ($120,000*): Our most prestigious and competitive scholarship for international students.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ualberta.ca/en/admissions/how-to-apply/international-students-in-canada.html",
+    "quote": "The deadline to apply is January 10, 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Alberta",
+  "name_uz": "Alberta universiteti",
+  "city": "Edmonton",
+  "website": "https://www.ualberta.ca/",
+  "attribute": "admission_requirements",
+  "value_uz": "Qabul uzluksiz (rolling): 11–12-sinf baholari ko'rib chiqiladi, ariza 1-oktabrdan. Ingliz tili (ELP) hujjatlari 1-avgustgacha. Xalqaro talabalar uchun o'qish narxi qabul taklifida belgilanadi va dastur davomida o'zgarmaydi (tuition guarantee).",
+  "value": {
+   "value_text": "Rolling admission; ELP documents due 1 Aug; tuition guarantee for internationals.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ualberta.ca/en/admissions/how-to-apply/international-students-in-canada.html",
+    "quote": "The deadline to submit these documents is August 1.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ualberta.ca/en/admissions/how-to-apply/international-students-in-canada.html",
+    "quote": "With our tuition guarantee, your tuition amount will remain the same each year for the typical length of your program.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "McMaster University",
+  "name_uz": "McMaster universiteti",
+  "city": "Hamilton",
+  "website": "https://www.mcmaster.ca/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.mcmaster.ca/; xalqaro qabul sahifasi: https://future.mcmaster.ca/",
+  "value": {
+   "value_text": "https://future.mcmaster.ca/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/McMaster_University",
+    "quote": "Website mcmaster .ca",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "McMaster University",
+  "name_uz": "McMaster universiteti",
+  "city": "Hamilton",
+  "website": "https://www.mcmaster.ca/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 173-o'rin.",
+  "value": {
+   "value_text": "QS World University Rankings (latest)",
+   "number_min": 173,
+   "number_max": 173,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/McMaster_University",
+    "quote": "QS World [ 113 ] =173",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "McMaster University",
+  "name_uz": "McMaster universiteti",
+  "city": "Hamilton",
+  "website": "https://www.mcmaster.ca/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, IT/kompyuter fanlari, tabiiy fanlar, tibbiyot, biznes, ijtimoiy fanlar, gumanitar fanlar.",
+  "value": {
+   "value_text": "Fields: engineering, it, natural_sciences, medicine, business, social_sciences, humanities",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/McMaster_University",
+    "quote": "It operates six academic faculties : the DeGroote School of Business and the faculties of Engineering , Health Sciences , Humanities, Social Science , and Science .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "McMaster University",
+  "name_uz": "McMaster universiteti",
+  "city": "Hamilton",
+  "website": "https://www.mcmaster.ca/",
+  "attribute": "programs",
+  "value_uz": "Asosiy bakalavr/professional dasturlar (fakultetlar bo'yicha): BEng Engineering (EN); BTech Bachelor of Technology (EN); BCom DeGroote Business (EN); BHSc Health Sciences (EN); BSc Computer Science (EN); BSc Science (EN); BA Social Sciences (EN); BA Humanities (EN); MD Medicine (EN).",
+  "value": {
+   "value_text": "Main programmes by faculty: BEng Engineering (EN); BTech Bachelor of Technology (EN); BCom DeGroote Business (EN); BHSc Health Sciences (EN); BSc Computer Science (EN); BSc Science (EN); BA Social Sciences (EN); BA Humanities (EN); MD Medicine (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BEng Engineering (EN)",
+    "BTech Bachelor of Technology (EN)",
+    "BCom DeGroote Business (EN)",
+    "BHSc Health Sciences (EN)",
+    "BSc Computer Science (EN)",
+    "BSc Science (EN)",
+    "BA Social Sciences (EN)",
+    "BA Humanities (EN)",
+    "MD Medicine (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/McMaster_University",
+    "quote": "It operates six academic faculties : the DeGroote School of Business and the faculties of Engineering , Health Sciences , Humanities, Social Science , and Science .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Calgary",
+  "name_uz": "Kalgari universiteti",
+  "city": "Calgary",
+  "website": "https://www.ucalgary.ca/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.ucalgary.ca/; xalqaro qabul sahifasi: https://www.ucalgary.ca/future-students/international",
+  "value": {
+   "value_text": "https://www.ucalgary.ca/future-students/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Calgary",
+    "quote": "Website ucalgary.ca/",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Calgary",
+  "name_uz": "Kalgari universiteti",
+  "city": "Calgary",
+  "website": "https://www.ucalgary.ca/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 211-o'rin.",
+  "value": {
+   "value_text": "QS World University Rankings (latest)",
+   "number_min": 211,
+   "number_max": 211,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Calgary",
+    "quote": "QS World [ 59 ] 211",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Calgary",
+  "name_uz": "Kalgari universiteti",
+  "city": "Calgary",
+  "website": "https://www.ucalgary.ca/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, IT/kompyuter fanlari, tabiiy fanlar, tibbiyot, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq.",
+  "value": {
+   "value_text": "Fields: engineering, it, natural_sciences, medicine, business, social_sciences, humanities, law",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Calgary",
+    "quote": "the Cumming School of Medicine , the Faculty of Arts ,  the School of Public Policy, the Faculty of Law , and the Haskayne School of Business",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Calgary",
+  "name_uz": "Kalgari universiteti",
+  "city": "Calgary",
+  "website": "https://www.ucalgary.ca/",
+  "attribute": "programs",
+  "value_uz": "Asosiy bakalavr/professional dasturlar (fakultetlar bo'yicha): BSc Engineering, Schulich (EN); BSc Geoscience (EN); BSc Computer Science (EN); BComm Haskayne Business (EN); BA Arts (EN); JD Law (EN); MD Medicine (EN); Master of Public Policy (EN).",
+  "value": {
+   "value_text": "Main programmes by faculty: BSc Engineering, Schulich (EN); BSc Geoscience (EN); BSc Computer Science (EN); BComm Haskayne Business (EN); BA Arts (EN); JD Law (EN); MD Medicine (EN); Master of Public Policy (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Engineering, Schulich (EN)",
+    "BSc Geoscience (EN)",
+    "BSc Computer Science (EN)",
+    "BComm Haskayne Business (EN)",
+    "BA Arts (EN)",
+    "JD Law (EN)",
+    "MD Medicine (EN)",
+    "Master of Public Policy (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Calgary",
+    "quote": "the Cumming School of Medicine , the Faculty of Arts ,  the School of Public Policy, the Faculty of Law , and the Haskayne School of Business",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Ottawa",
+  "name_uz": "Ottava universiteti",
+  "city": "Ottawa",
+  "website": "https://www.uottawa.ca/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.uottawa.ca/; xalqaro qabul sahifasi: https://www.uottawa.ca/study/international",
+  "value": {
+   "value_text": "https://www.uottawa.ca/study/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Ottawa",
+    "quote": "Website www .uottawa .ca",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Ottawa",
+  "name_uz": "Ottava universiteti",
+  "city": "Ottawa",
+  "website": "https://www.uottawa.ca/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 219-o'rin.",
+  "value": {
+   "value_text": "QS World University Rankings (latest)",
+   "number_min": 219,
+   "number_max": 219,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Ottawa",
+    "quote": "QS World [ 117 ] =219",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Ottawa",
+  "name_uz": "Ottava universiteti",
+  "city": "Ottawa",
+  "website": "https://www.uottawa.ca/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, IT/kompyuter fanlari, tabiiy fanlar, tibbiyot, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, pedagogika, san'at.",
+  "value": {
+   "value_text": "Fields: engineering, it, natural_sciences, medicine, business, social_sciences, humanities, law, education, arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Ottawa",
+    "quote": "The university offers a wide variety of academic programs, administered by ten faculties: Arts, Education, Engineering, Health Sciences, Law , Medicine , Science, Social Sciences , and the Telfer School of Management .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "University of Ottawa",
+  "name_uz": "Ottava universiteti",
+  "city": "Ottawa",
+  "website": "https://www.uottawa.ca/",
+  "attribute": "programs",
+  "value_uz": "Asosiy bakalavr/professional dasturlar (fakultetlar bo'yicha): BASc Engineering (EN/FR); BSc Computer Science (EN/FR); BCom Telfer Management (EN/FR); BSc Science (EN/FR); BSocSc Social Sciences (EN/FR); BA Arts (EN/FR); BHSc Health Sciences (EN/FR); JD/LLL Law (EN/FR); BEd Education (EN/FR).",
+  "value": {
+   "value_text": "Main programmes by faculty: BASc Engineering (EN/FR); BSc Computer Science (EN/FR); BCom Telfer Management (EN/FR); BSc Science (EN/FR); BSocSc Social Sciences (EN/FR); BA Arts (EN/FR); BHSc Health Sciences (EN/FR); JD/LLL Law (EN/FR); BEd Education (EN/FR)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BASc Engineering (EN/FR)",
+    "BSc Computer Science (EN/FR)",
+    "BCom Telfer Management (EN/FR)",
+    "BSc Science (EN/FR)",
+    "BSocSc Social Sciences (EN/FR)",
+    "BA Arts (EN/FR)",
+    "BHSc Health Sciences (EN/FR)",
+    "JD/LLL Law (EN/FR)",
+    "BEd Education (EN/FR)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Ottawa",
+    "quote": "The university offers a wide variety of academic programs, administered by ten faculties: Arts, Education, Engineering, Health Sciences, Law , Medicine , Science, Social Sciences , and the Telfer School of Management .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Western University",
+  "name_uz": "Western universiteti",
+  "city": "London, Ontario",
+  "website": "https://www.uwo.ca/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.uwo.ca/; xalqaro qabul sahifasi: https://welcome.uwo.ca/",
+  "value": {
+   "value_text": "https://welcome.uwo.ca/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Western_Ontario",
+    "quote": "Website uwo .ca",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Western University",
+  "name_uz": "Western universiteti",
+  "city": "London, Ontario",
+  "website": "https://www.uwo.ca/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 120-o'rin.",
+  "value": {
+   "value_text": "QS World University Rankings (latest)",
+   "number_min": 120,
+   "number_max": 120,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Western_Ontario",
+    "quote": "QS World [ 89 ] =120",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Western University",
+  "name_uz": "Western universiteti",
+  "city": "London, Ontario",
+  "website": "https://www.uwo.ca/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, tabiiy fanlar, tibbiyot, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, pedagogika, san'at.",
+  "value": {
+   "value_text": "Fields: engineering, natural_sciences, medicine, business, social_sciences, humanities, law, education, arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Western_Ontario",
+    "quote": "the School of Business Administration (now the Ivey Business School ) in 1949, [ 21 ] the Faculty of Engineering Science (now the Faculty of Engineering) in 1957, the Faculty of Law in 1959, Althouse College (now the Faculty of Education) in 1965, [ 22 ] and the Faculty of Music in 1968.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Western University",
+  "name_uz": "Western universiteti",
+  "city": "London, Ontario",
+  "website": "https://www.uwo.ca/",
+  "attribute": "programs",
+  "value_uz": "Asosiy bakalavr/professional dasturlar (fakultetlar bo'yicha): BESc Engineering (EN); HBA Ivey Business (EN); BSc Science (EN); BA Social Science (EN); BA Arts & Humanities (EN); BMus Music (EN); JD Law (EN); MD Medicine (EN).",
+  "value": {
+   "value_text": "Main programmes by faculty: BESc Engineering (EN); HBA Ivey Business (EN); BSc Science (EN); BA Social Science (EN); BA Arts & Humanities (EN); BMus Music (EN); JD Law (EN); MD Medicine (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BESc Engineering (EN)",
+    "HBA Ivey Business (EN)",
+    "BSc Science (EN)",
+    "BA Social Science (EN)",
+    "BA Arts & Humanities (EN)",
+    "BMus Music (EN)",
+    "JD Law (EN)",
+    "MD Medicine (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Western_Ontario",
+    "quote": "the School of Business Administration (now the Ivey Business School ) in 1949, [ 21 ] the Faculty of Engineering Science (now the Faculty of Engineering) in 1957, the Faculty of Law in 1959, Althouse College (now the Faculty of Education) in 1965, [ 22 ] and the Faculty of Music in 1968.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Queen's University",
+  "name_uz": "Kvins universiteti",
+  "city": "Kingston",
+  "website": "https://www.queensu.ca/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.queensu.ca/; xalqaro qabul sahifasi: https://www.queensu.ca/admission/",
+  "value": {
+   "value_text": "https://www.queensu.ca/admission/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Queen%27s_University_at_Kingston",
+    "quote": "Website queensu.ca",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Queen's University",
+  "name_uz": "Kvins universiteti",
+  "city": "Kingston",
+  "website": "https://www.queensu.ca/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 179-o'rin.",
+  "value": {
+   "value_text": "QS World University Rankings (latest)",
+   "number_min": 179,
+   "number_max": 179,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Queen%27s_University_at_Kingston",
+    "quote": "QS World [ 110 ] =179",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Queen's University",
+  "name_uz": "Kvins universiteti",
+  "city": "Kingston",
+  "website": "https://www.queensu.ca/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, tabiiy fanlar, tibbiyot, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, pedagogika, san'at.",
+  "value": {
+   "value_text": "Fields: engineering, natural_sciences, medicine, business, social_sciences, humanities, law, education, arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Queen%27s_University_at_Kingston",
+    "quote": "Queen's University at Kingston Faculties Arts and Science Education Smith Engineering Health Sciences Law Smith School of Business",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Queen's University",
+  "name_uz": "Kvins universiteti",
+  "city": "Kingston",
+  "website": "https://www.queensu.ca/",
+  "attribute": "programs",
+  "value_uz": "Asosiy bakalavr/professional dasturlar (fakultetlar bo'yicha): BASc Smith Engineering (EN); BCom Smith School of Business (EN); BSc Arts and Science (EN); BA Arts and Science (EN); BSc Kinesiology (EN); BEd Education (EN); JD Law (EN); MD Medicine (EN).",
+  "value": {
+   "value_text": "Main programmes by faculty: BASc Smith Engineering (EN); BCom Smith School of Business (EN); BSc Arts and Science (EN); BA Arts and Science (EN); BSc Kinesiology (EN); BEd Education (EN); JD Law (EN); MD Medicine (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BASc Smith Engineering (EN)",
+    "BCom Smith School of Business (EN)",
+    "BSc Arts and Science (EN)",
+    "BA Arts and Science (EN)",
+    "BSc Kinesiology (EN)",
+    "BEd Education (EN)",
+    "JD Law (EN)",
+    "MD Medicine (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Queen%27s_University_at_Kingston",
+    "quote": "Queen's University at Kingston Faculties Arts and Science Education Smith Engineering Health Sciences Law Smith School of Business",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Dalhousie University",
+  "name_uz": "Dalxauzi universiteti",
+  "city": "Halifax",
+  "website": "https://www.dal.ca/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.dal.ca/; xalqaro qabul sahifasi: https://www.dal.ca/admissions/international-students.html",
+  "value": {
+   "value_text": "https://www.dal.ca/admissions/international-students.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Dalhousie_University",
+    "quote": "Website www .dal .ca",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Dalhousie University",
+  "name_uz": "Dalxauzi universiteti",
+  "city": "Halifax",
+  "website": "https://www.dal.ca/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 275-o'rin.",
+  "value": {
+   "value_text": "QS World University Rankings (latest)",
+   "number_min": 275,
+   "number_max": 275,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Dalhousie_University",
+    "quote": "QS World [ 75 ] 275",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Dalhousie University",
+  "name_uz": "Dalxauzi universiteti",
+  "city": "Halifax",
+  "website": "https://www.dal.ca/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, IT/kompyuter fanlari, tabiiy fanlar, tibbiyot, huquq, san'at, biznes, ijtimoiy fanlar, gumanitar fanlar.",
+  "value": {
+   "value_text": "Fields: engineering, it, natural_sciences, medicine, law, arts, business, social_sciences, humanities",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "law",
+    "arts",
+    "business",
+    "social_sciences",
+    "humanities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Dalhousie_University",
+    "quote": "This merger saw reorganization of faculties and departments to create the Faculty of Engineering , Faculty of Computer Science and the Faculty of Architecture and Planning.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Dalhousie University",
+  "name_uz": "Dalxauzi universiteti",
+  "city": "Halifax",
+  "website": "https://www.dal.ca/",
+  "attribute": "programs",
+  "value_uz": "Asosiy bakalavr/professional dasturlar (fakultetlar bo'yicha): BEng Engineering (EN); BCS Computer Science (EN); BEDS Architecture (EN); BSc Science (EN); BCom Commerce (EN); BA Arts (EN); JD Law (EN); MD Medicine (EN).",
+  "value": {
+   "value_text": "Main programmes by faculty: BEng Engineering (EN); BCS Computer Science (EN); BEDS Architecture (EN); BSc Science (EN); BCom Commerce (EN); BA Arts (EN); JD Law (EN); MD Medicine (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BEng Engineering (EN)",
+    "BCS Computer Science (EN)",
+    "BEDS Architecture (EN)",
+    "BSc Science (EN)",
+    "BCom Commerce (EN)",
+    "BA Arts (EN)",
+    "JD Law (EN)",
+    "MD Medicine (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Dalhousie_University",
+    "quote": "This merger saw reorganization of faculties and departments to create the Faculty of Engineering , Faculty of Computer Science and the Faculty of Architecture and Planning.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Simon Fraser University",
+  "name_uz": "Saymon Freyzer universiteti",
+  "city": "Burnaby",
+  "website": "https://www.sfu.ca/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.sfu.ca/; xalqaro qabul sahifasi: https://www.sfu.ca/students/admission/",
+  "value": {
+   "value_text": "https://www.sfu.ca/students/admission/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Simon_Fraser_University",
+    "quote": "Website www .sfu .ca",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Simon Fraser University",
+  "name_uz": "Saymon Freyzer universiteti",
+  "city": "Burnaby",
+  "website": "https://www.sfu.ca/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 308-o'rin.",
+  "value": {
+   "value_text": "QS World University Rankings (latest)",
+   "number_min": 308,
+   "number_max": 308,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Simon_Fraser_University",
+    "quote": "QS World [ 64 ] =308",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Simon Fraser University",
+  "name_uz": "Saymon Freyzer universiteti",
+  "city": "Burnaby",
+  "website": "https://www.sfu.ca/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, IT/kompyuter fanlari, tabiiy fanlar, biznes, ijtimoiy fanlar, gumanitar fanlar, pedagogika, san'at, tibbiyot.",
+  "value": {
+   "value_text": "Fields: engineering, it, natural_sciences, business, social_sciences, humanities, education, arts, medicine",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business",
+    "social_sciences",
+    "humanities",
+    "education",
+    "arts",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Simon_Fraser_University",
+    "quote": "There are ten faculties at Simon Fraser University: Faculty of Applied Science Faculty of Arts and Social Sciences Beedie School of Business Faculty of Communication, Art and Technology Faculty of Education Faculty of Environment Faculty of Graduate Studies Faculty of Health Sciences Faculty of Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Simon Fraser University",
+  "name_uz": "Saymon Freyzer universiteti",
+  "city": "Burnaby",
+  "website": "https://www.sfu.ca/",
+  "attribute": "programs",
+  "value_uz": "Asosiy bakalavr/professional dasturlar (fakultetlar bo'yicha): BASc Engineering Science (EN); BSc Computing Science (EN); BBA Beedie Business (EN); BA Arts and Social Sciences (EN); BA Communication, Art and Technology (EN); BSc Environment (EN); BSc Health Sciences (EN); BSc Science (EN).",
+  "value": {
+   "value_text": "Main programmes by faculty: BASc Engineering Science (EN); BSc Computing Science (EN); BBA Beedie Business (EN); BA Arts and Social Sciences (EN); BA Communication, Art and Technology (EN); BSc Environment (EN); BSc Health Sciences (EN); BSc Science (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BASc Engineering Science (EN)",
+    "BSc Computing Science (EN)",
+    "BBA Beedie Business (EN)",
+    "BA Arts and Social Sciences (EN)",
+    "BA Communication, Art and Technology (EN)",
+    "BSc Environment (EN)",
+    "BSc Health Sciences (EN)",
+    "BSc Science (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Simon_Fraser_University",
+    "quote": "There are ten faculties at Simon Fraser University: Faculty of Applied Science Faculty of Arts and Social Sciences Beedie School of Business Faculty of Communication, Art and Technology Faculty of Education Faculty of Environment Faculty of Graduate Studies Faculty of Health Sciences Faculty of Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "York University",
+  "name_uz": "York universiteti",
+  "city": "Toronto",
+  "website": "https://www.yorku.ca/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.yorku.ca/; xalqaro qabul sahifasi: https://futurestudents.yorku.ca/international",
+  "value": {
+   "value_text": "https://futurestudents.yorku.ca/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/York_University",
+    "quote": "Website www .yorku .ca",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "York University",
+  "name_uz": "York universiteti",
+  "city": "Toronto",
+  "website": "https://www.yorku.ca/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 322-o'rin.",
+  "value": {
+   "value_text": "QS World University Rankings (latest)",
+   "number_min": 322,
+   "number_max": 322,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/York_University",
+    "quote": "QS World [ 49 ] 322",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "York University",
+  "name_uz": "York universiteti",
+  "city": "Toronto",
+  "website": "https://www.yorku.ca/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, IT/kompyuter fanlari, tabiiy fanlar, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, pedagogika, san'at.",
+  "value": {
+   "value_text": "Fields: engineering, it, natural_sciences, business, social_sciences, humanities, law, education, arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/York_University",
+    "quote": "York University currently has 11 faculties: the School of Arts, Media, Performance & Design, the Faculty of Education, the Faculty of Environmental & Urban Change, Glendon College, the Faculty of Graduate Studies, the Faculty of Health, the Lassonde School of Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "York University",
+  "name_uz": "York universiteti",
+  "city": "Toronto",
+  "website": "https://www.yorku.ca/",
+  "attribute": "programs",
+  "value_uz": "Asosiy bakalavr/professional dasturlar (fakultetlar bo'yicha): BEng Lassonde Engineering (EN); BSc Computer Science (EN); BBA Schulich Business (EN); BA Liberal Arts & Professional Studies (EN); BFA Arts, Media, Performance & Design (EN); BSc Health (EN); BEd Education (EN); JD Osgoode Law (EN).",
+  "value": {
+   "value_text": "Main programmes by faculty: BEng Lassonde Engineering (EN); BSc Computer Science (EN); BBA Schulich Business (EN); BA Liberal Arts & Professional Studies (EN); BFA Arts, Media, Performance & Design (EN); BSc Health (EN); BEd Education (EN); JD Osgoode Law (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BEng Lassonde Engineering (EN)",
+    "BSc Computer Science (EN)",
+    "BBA Schulich Business (EN)",
+    "BA Liberal Arts & Professional Studies (EN)",
+    "BFA Arts, Media, Performance & Design (EN)",
+    "BSc Health (EN)",
+    "BEd Education (EN)",
+    "JD Osgoode Law (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/York_University",
+    "quote": "York University currently has 11 faculties: the School of Arts, Media, Performance & Design, the Faculty of Education, the Faculty of Environmental & Urban Change, Glendon College, the Faculty of Graduate Studies, the Faculty of Health, the Lassonde School of Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Concordia University",
+  "name_uz": "Konkordiya universiteti",
+  "city": "Montreal",
+  "website": "https://www.concordia.ca/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.concordia.ca/; xalqaro qabul sahifasi: https://www.concordia.ca/admissions/undergraduate/international.html",
+  "value": {
+   "value_text": "https://www.concordia.ca/admissions/undergraduate/international.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Concordia_University",
+    "quote": "Website concordia.ca",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Concordia University",
+  "name_uz": "Konkordiya universiteti",
+  "city": "Montreal",
+  "website": "https://www.concordia.ca/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 465-o'rin.",
+  "value": {
+   "value_text": "QS World University Rankings (latest)",
+   "number_min": 465,
+   "number_max": 465,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Concordia_University",
+    "quote": "QS World [ 97 ] =465",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Concordia University",
+  "name_uz": "Konkordiya universiteti",
+  "city": "Montreal",
+  "website": "https://www.concordia.ca/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, IT/kompyuter fanlari, tabiiy fanlar, biznes, ijtimoiy fanlar, gumanitar fanlar, san'at.",
+  "value": {
+   "value_text": "Fields: engineering, it, natural_sciences, business, social_sciences, humanities, arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business",
+    "social_sciences",
+    "humanities",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Concordia_University",
+    "quote": "4.1 Faculty of Arts and Science 4.2 Gina Cody School of Engineering and Computer Science 4.3 Faculty of Fine Arts 4.4 John Molson School of Business",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Concordia University",
+  "name_uz": "Konkordiya universiteti",
+  "city": "Montreal",
+  "website": "https://www.concordia.ca/",
+  "attribute": "programs",
+  "value_uz": "Asosiy bakalavr/professional dasturlar (fakultetlar bo'yicha): BEng Gina Cody Engineering (EN); BCompSc Computer Science (EN); BComm John Molson Business (EN); BFA Fine Arts (EN); BA Arts (EN); BSc Science (EN).",
+  "value": {
+   "value_text": "Main programmes by faculty: BEng Gina Cody Engineering (EN); BCompSc Computer Science (EN); BComm John Molson Business (EN); BFA Fine Arts (EN); BA Arts (EN); BSc Science (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BEng Gina Cody Engineering (EN)",
+    "BCompSc Computer Science (EN)",
+    "BComm John Molson Business (EN)",
+    "BFA Fine Arts (EN)",
+    "BA Arts (EN)",
+    "BSc Science (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Concordia_University",
+    "quote": "4.1 Faculty of Arts and Science 4.2 Gina Cody School of Engineering and Computer Science 4.3 Faculty of Fine Arts 4.4 John Molson School of Business",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Carleton University",
+  "name_uz": "Karlton universiteti",
+  "city": "Ottawa",
+  "website": "https://carleton.ca/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://carleton.ca/; xalqaro qabul sahifasi: https://admissions.carleton.ca/international/",
+  "value": {
+   "value_text": "https://admissions.carleton.ca/international/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Carleton_University",
+    "quote": "Website carleton.ca",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Carleton University",
+  "name_uz": "Karlton universiteti",
+  "city": "Ottawa",
+  "website": "https://carleton.ca/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 781–790-o'rin.",
+  "value": {
+   "value_text": "QS World University Rankings (latest)",
+   "number_min": 781,
+   "number_max": 790,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Carleton_University",
+    "quote": "QS World [ 85 ] 781-790",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Carleton University",
+  "name_uz": "Karlton universiteti",
+  "city": "Ottawa",
+  "website": "https://carleton.ca/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, IT/kompyuter fanlari, tabiiy fanlar, biznes, ijtimoiy fanlar, gumanitar fanlar.",
+  "value": {
+   "value_text": "Fields: engineering, it, natural_sciences, business, social_sciences, humanities",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business",
+    "social_sciences",
+    "humanities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Carleton_University",
+    "quote": "Faculties of Carleton University Faculties [ 51 ] Established Faculty of Arts & Social Science 1997 [ 52 ] Faculty of Engineering & Design 1963 [ 53 ] Faculty of Public and Global Affairs 1997 Faculty of Science 1963 Sprott School of Business 2006",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Carleton University",
+  "name_uz": "Karlton universiteti",
+  "city": "Ottawa",
+  "website": "https://carleton.ca/",
+  "attribute": "programs",
+  "value_uz": "Asosiy bakalavr/professional dasturlar (fakultetlar bo'yicha): BEng Engineering & Design (EN); BCS Computer Science (EN); BCom Sprott Business (EN); BA Public and Global Affairs (EN); BJ Journalism (EN); BSc Science (EN); BA Arts & Social Science (EN).",
+  "value": {
+   "value_text": "Main programmes by faculty: BEng Engineering & Design (EN); BCS Computer Science (EN); BCom Sprott Business (EN); BA Public and Global Affairs (EN); BJ Journalism (EN); BSc Science (EN); BA Arts & Social Science (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BEng Engineering & Design (EN)",
+    "BCS Computer Science (EN)",
+    "BCom Sprott Business (EN)",
+    "BA Public and Global Affairs (EN)",
+    "BJ Journalism (EN)",
+    "BSc Science (EN)",
+    "BA Arts & Social Science (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Carleton_University",
+    "quote": "Faculties of Carleton University Faculties [ 51 ] Established Faculty of Arts & Social Science 1997 [ 52 ] Faculty of Engineering & Design 1963 [ 53 ] Faculty of Public and Global Affairs 1997 Faculty of Science 1963 Sprott School of Business 2006",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Toronto Metropolitan University",
+  "name_uz": "Toronto Metropolitan universiteti",
+  "city": "Toronto",
+  "website": "https://www.torontomu.ca/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.torontomu.ca/; xalqaro qabul sahifasi: https://www.torontomu.ca/international/admissions/",
+  "value": {
+   "value_text": "https://www.torontomu.ca/international/admissions/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Toronto_Metropolitan_University",
+    "quote": "Website torontomu.ca",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Toronto Metropolitan University",
+  "name_uz": "Toronto Metropolitan universiteti",
+  "city": "Toronto",
+  "website": "https://www.torontomu.ca/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 711–720-o'rin.",
+  "value": {
+   "value_text": "QS World University Rankings (latest)",
+   "number_min": 711,
+   "number_max": 720,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Toronto_Metropolitan_University",
+    "quote": "QS World [ 111 ] 711-720",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Toronto Metropolitan University",
+  "name_uz": "Toronto Metropolitan universiteti",
+  "city": "Toronto",
+  "website": "https://www.torontomu.ca/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, IT/kompyuter fanlari, tabiiy fanlar, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, san'at, tibbiyot.",
+  "value": {
+   "value_text": "Fields: engineering, it, natural_sciences, business, social_sciences, humanities, law, arts, medicine",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "arts",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Toronto_Metropolitan_University",
+    "quote": "the Faculty of Arts, the Faculty of Community Services, the Faculty of Engineering and Architectural Science, the Faculty of Science, The Creative School , the Lincoln Alexander School of Law , the Ted Rogers School of Management , the School of Medicine",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CA",
+  "name": "Toronto Metropolitan University",
+  "name_uz": "Toronto Metropolitan universiteti",
+  "city": "Toronto",
+  "website": "https://www.torontomu.ca/",
+  "attribute": "programs",
+  "value_uz": "Asosiy bakalavr/professional dasturlar (fakultetlar bo'yicha): BEng Engineering (EN); BArchSc Architectural Science (EN); BSc Computer Science (EN); BCom Ted Rogers Management (EN); BA Creative School - Media (EN); BA Arts (EN); JD Law (EN).",
+  "value": {
+   "value_text": "Main programmes by faculty: BEng Engineering (EN); BArchSc Architectural Science (EN); BSc Computer Science (EN); BCom Ted Rogers Management (EN); BA Creative School - Media (EN); BA Arts (EN); JD Law (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BEng Engineering (EN)",
+    "BArchSc Architectural Science (EN)",
+    "BSc Computer Science (EN)",
+    "BCom Ted Rogers Management (EN)",
+    "BA Creative School - Media (EN)",
+    "BA Arts (EN)",
+    "JD Law (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Toronto_Metropolitan_University",
+    "quote": "the Faculty of Arts, the Faculty of Community Services, the Faculty of Engineering and Architectural Science, the Faculty of Science, The Creative School , the Lincoln Alexander School of Law , the Ted Rogers School of Management , the School of Medicine",
+    "language": "en"
+   }
+  ]
+ }
+]

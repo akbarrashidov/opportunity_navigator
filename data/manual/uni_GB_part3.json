@@ -1,0 +1,2361 @@
+[
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Bristol",
+  "name_uz": "Bristol universiteti",
+  "city": "Bristol",
+  "website": "https://www.bristol.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.bristol.ac.uk/ . Bakalavriatga UCAS orqali (kod BRISL B78), magistraturaga universitetning onlayn arizasi orqali (bristol.ac.uk/pg-apply) topshiriladi.",
+  "value": {
+   "value_text": "https://www.bristol.ac.uk/study/undergraduate/apply/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bristol.ac.uk/international/media/International-Guide-accessible-2026.pdf",
+    "quote": "Most applicants should apply through the Universities and Colleges Admissions Service (UCAS). Our UCAS institution code is BRISL B78.",
+    "language": "en"
+   },
+   {
+    "url": "https://bristol.ac.uk/international/countries/uzbekistan.html",
+    "quote": "You should apply online for all our postgraduate programmes.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Bristol",
+  "name_uz": "Bristol universiteti",
+  "city": "Bristol",
+  "website": "https://www.bristol.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun 2026/27 o'quv yili (2027/28 narxlari hali e'lon qilinmagan): bakalavriat gumanitar yo'nalishlar yiliga £25 500–£31 300, tabiiy/texnik yo'nalishlar £31 300–£33 400; tibbiyot (MB ChB) £45 800, stomatologiya £49 700, veterinariya £41 900. Magistratura narxi dasturga qarab farq qiladi. Xalqaro tayyorlov dasturi (IFP) £26 900–£28 000.",
+  "value": {
+   "value_text": "Overseas fees 2026/27 (2027/28 not yet published): UG arts £25,500-31,300, science £31,300-33,400 per year; Medicine £45,800; Dentistry £49,700; Vet £41,900. PGT varies by programme. IFP £26,900-28,000.",
+   "number_min": 25500,
+   "number_max": 49700,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bristol.ac.uk/international/media/International-Guide-accessible-2026.pdf",
+    "quote": "Undergraduate course fees Course Annual tuition fee 2026/27 Deposit Arts-based subjects £25,500 – £31,300 None Science-based subjects £31,300 – £33,400 None BDS Dentistry £49,700 None MB ChB Medicine £45,800",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Bristol",
+  "name_uz": "Bristol universiteti",
+  "city": "Bristol",
+  "website": "https://www.bristol.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavriat: O'zbekiston maktab attestati bilan to'g'ridan-to'g'ri qabul qilinmaydi — Bristol International Foundation Programme (IFP) yoki mos tayyorlov dasturini tugatish, yoki IB Diploma / A-Level talab qilinadi; ingliz tili darajasi kurs sahifasidagi 'profile' bo'yicha. Magistratura: O'zbekiston bakalavr diplomi (Ministry nazoratidagi OTM) bilan, 2:1 talab qilinadigan dasturlar uchun yakuniy baho kamida 80% yoki GPA 4.2/5.",
+  "value": {
+   "value_text": "UG: Uzbek school certificate not accepted directly; IFP/foundation, or IB/A-levels. PGT: Uzbek Diplomi with 80% or GPA 4.2/5 for 2:1 programmes. English per course profile.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://bristol.ac.uk/international/countries/uzbekistan.html",
+    "quote": "Students who have successfully completed either the University of Bristol International Foundation Programme or an appropriate foundation/bridging programme",
+    "language": "en"
+   },
+   {
+    "url": "https://bristol.ac.uk/international/countries/uzbekistan.html",
+    "quote": "A final grade of at least 80% or GPA 4.2/5 or above will be required for programmes with an upper second-class honours degree entry requirement.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Bristol",
+  "name_uz": "Bristol universiteti",
+  "city": "Bristol",
+  "website": "https://www.bristol.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil sentabr qabuli: bakalavriat uchun UCAS 'equal consideration' muddati — 2027-yil 13-yanvar, soat 18:00 (UK vaqti); tibbiyot, stomatologiya, veterinariya — 2026-yil 15-oktabr (o'tgan). Magistratura muddatlari har bir dastur sahifasida ko'rsatiladi; stipendiyalarning alohida muddatlari bor.",
+  "value": {
+   "value_text": "UG 2027 entry: UCAS 13 January 2027 18:00 UK (medicine/dentistry/vet 15 Oct 2026). PG deadlines per programme.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+    "quote": "should arrive at UCAS by 18:00 (UK time) on 13 January 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.bristol.ac.uk/international/media/International-Guide-accessible-2026.pdf",
+    "quote": "Check the deadline for your degree application on our online course pages. Bear in mind that some scholarships will have their own application deadlines.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Bristol",
+  "name_uz": "Bristol universiteti",
+  "city": "Bristol",
+  "website": "https://www.bristol.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "Think Big stipendiyalari — xalqaro talabalar uchun bakalavriat (klinik kurslardan tashqari) va magistratura; o'qish to'lovining bir qismini qoplaydi. 2026-yilda xalqaro talabalar uchun jami £5 mln stipendiya ajratilgan.",
+  "value": {
+   "value_text": "Think Big scholarships for international UG (non-clinical) and PGT students; £5m in 2026.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Think Big Scholarships (UG & PGT, tuition fee reduction)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bristol.ac.uk/international/media/International-Guide-accessible-2026.pdf",
+    "quote": "Scholarships are available for eligible postgraduate master’s programmes and undergraduate courses (excluding clinical courses).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.bristol.ac.uk/international/media/International-Guide-accessible-2026.pdf",
+    "quote": "£5m in scholarships for international students in 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Bristol",
+  "name_uz": "Bristol universiteti",
+  "city": "Bristol",
+  "website": "https://www.bristol.ac.uk/",
+  "attribute": "dorm_cost",
+  "value_uz": "Universitet yotoqxonasi (iyun 2025 ma'lumoti): bakalavr uchun ovqatsiz £4 761–£11 352 (38–42 hafta), ovqatli £7 283–£13 034 (38 hafta), magistrlar uchun £5 327–£19 063 (51 hafta). Oyiga taxminan £540–£1 600 (hafta × 4.33 bo'yicha hisoblangan).",
+  "value": {
+   "value_text": "Halls: UG self-catered £4,761-11,352 (38-42 wks), catered £7,283-13,034 (38 wks); PG £5,327-19,063 (51 wks). ~£540-1,600/month.",
+   "number_min": 540,
+   "number_max": 1600,
+   "unit": "GBP/month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bristol.ac.uk/international/media/International-Guide-accessible-2026.pdf",
+    "quote": "Undergraduate catered £7,283 – £13,034 38 weeks Undergraduate self-catered £4,761– £11,352 38 – 42 weeks Postgraduate self-catered £5,327 – £19,063 51 weeks",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Bristol",
+  "name_uz": "Bristol universiteti",
+  "city": "Bristol",
+  "website": "https://www.bristol.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida ~600 ta bakalavr va magistr dasturi: buxgalteriya va moliya, iqtisodiyot, aerokosmik muhandislik, informatika, tibbiyot, stomatologiya, veterinariya, antropologiya va boshqalar; xalqaro talabalar uchun tayyorlov dasturi (IFP).",
+  "value": {
+   "value_text": "~600 UG/PG degrees taught in English incl. Accounting & Finance, Economics, Aerospace Engineering, Computer Science, Medicine, Dentistry, Vet Science; IFP.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Accounting and Finance",
+    "Economics",
+    "Aerospace Engineering",
+    "Computer Science",
+    "Medicine (MB ChB)",
+    "Dentistry",
+    "Veterinary Science",
+    "Anthropology",
+    "International Foundation Programme"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bristol.ac.uk/international/media/International-Guide-accessible-2026.pdf",
+    "quote": "We offer around 600 undergraduate and postgraduate degrees in a wide range of subjects.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.bristol.ac.uk/international/media/International-Guide-accessible-2026.pdf",
+    "quote": "BEng Aerospace Engineering H405 3 years A*AA 38",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Bath",
+  "name_uz": "Bat universiteti",
+  "city": "Bath",
+  "website": "https://www.bath.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.bath.ac.uk/ . Bakalavriatga UCAS orqali; 2027-yil qabul uchun muhim sanalar sahifasi: bath.ac.uk/corporate-information/important-dates-for-undergraduate-applicants-starting-in-2027/.",
+  "value": {
+   "value_text": "https://www.bath.ac.uk/corporate-information/important-dates-for-undergraduate-applicants-starting-in-2027/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bath.ac.uk/corporate-information/important-dates-for-undergraduate-applicants-starting-in-2027/",
+    "quote": "Key dates and deadlines for applying to study an undergraduate course starting in 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Bath",
+  "name_uz": "Bat universiteti",
+  "city": "Bath",
+  "website": "https://www.bath.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro (overseas) talabalar uchun 2027/28 o'quv yili, bakalavriat yiliga: gumanitar va ijtimoiy fanlar (Band 1) £26 150; iqtisodiyot va menejment (Band 2) £29 500; tabiiy fanlar, muhandislik, sog'liqni saqlash, psixologiya (Band 3) £32 950. Har yili 8% gacha oshishi mumkin. Magistratura (School of Management, 2027/28): MSc dasturlari £30 100–£35 650, MBA £39 700.",
+  "value": {
+   "value_text": "Overseas 2027/28: UG £26,150 (Band 1), £29,500 (Band 2), £32,950 (Band 3); PGT Management MSc £30,100-35,650, MBA £39,700.",
+   "number_min": 26150,
+   "number_max": 39700,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bath.ac.uk/corporate-information/tuition-fees-for-undergraduate-students-starting-in-2027/",
+    "quote": "Band 1: Primarily 'library' based courses (Humanities & Social Sciences) £26,150",
+    "language": "en"
+   },
+   {
+    "url": "https://www.bath.ac.uk/corporate-information/tuition-fees-for-undergraduate-students-starting-in-2027/",
+    "quote": "Band 3: All Science, Engineering, Health, and Psychology courses £32,950",
+    "language": "en"
+   },
+   {
+    "url": "https://www.bath.ac.uk/corporate-information/school-of-management-taught-postgraduate-tuition-fees-2027-28/",
+    "quote": "MSc Accounting and Finance £20,450 £35,650",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Bath",
+  "name_uz": "Bat universiteti",
+  "city": "Bath",
+  "website": "https://www.bath.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavriat: o'z mamlakatida o'rta ta'limni tugatib, to'g'ridan-to'g'ri qabul qilinmaydigan xalqaro abituriyentlar (jumladan, O'zbekiston attestati egalari) uchun xalqaro tayyorlov (foundation) yo'li tavsiya etiladi; hamkor tashkilotlarda o'qilgan mos kurslar ham inobatga olinadi. A-Level/IB bilan to'g'ridan-to'g'ri ariza berish mumkin. MPharm tayyorlov yili xalqaro talabalar uchun mavjud emas.",
+  "value": {
+   "value_text": "International school leavers not eligible for direct entry should take a foundation pathway; partners' foundation courses considered.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bath.ac.uk/campaigns/international-foundation-pathways-to-bath/",
+    "quote": "If you have completed your secondary education in your own country and are unable to be considered for our undergraduate courses, you may want to consider a foundation pathway.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Bath",
+  "name_uz": "Bat universiteti",
+  "city": "Bath",
+  "website": "https://www.bath.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil sentabr qabuli (bakalavriat): UCAS ariza topshirish 2026-yil 1-sentabrdan; tibbiyot va shu kabi kurslar — 2026-yil 15-oktabr; asosiy 'equal consideration' muddati — 2027-yil 13-yanvar, soat 18:00 (GMT); kech arizalar 2027-yil 30-iyungacha; Clearing 2027-yil 2-iyuldan.",
+  "value": {
+   "value_text": "UG 2027: UCAS 13 Jan 2027 18:00; 15 Oct 2026 for medicine etc; late until 30 June 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+    "quote": "should arrive at UCAS by 18:00 (UK time) on 13 January 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.bath.ac.uk/corporate-information/important-dates-for-undergraduate-applicants-starting-in-2027/",
+    "quote": "You can submit your application by 18:00 (GMT) on 13 January 2027 to be guaranteed equal consideration.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Bath",
+  "name_uz": "Bat universiteti",
+  "city": "Bath",
+  "website": "https://www.bath.ac.uk/",
+  "attribute": "dorm_cost",
+  "value_uz": "Universitet yotoqxonalari 2026/27: haftasiga £98 (umumiy xona) dan £315 (studio) gacha, asosan 38 haftalik shartnoma. Oyiga taxminan £425–£1 365 (hafta × 4.33).",
+  "value": {
+   "value_text": "Halls 2026/27: £98-£315/week (38-week contracts) = ~£425-1,365/month.",
+   "number_min": 425,
+   "number_max": 1365,
+   "unit": "GBP/month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bath.ac.uk/corporate-information/undergraduate-accommodation-prices/",
+    "quote": "Standard shared £98 £3,724 38 weeks",
+    "language": "en"
+   },
+   {
+    "url": "https://www.bath.ac.uk/corporate-information/undergraduate-accommodation-prices/",
+    "quote": "Campus Studio £315",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Bath",
+  "name_uz": "Bat universiteti",
+  "city": "Bath",
+  "website": "https://www.bath.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "Bath International Excellence Scholarship (2027 yil sentabr qabuli): 300 tagacha grant, yiliga £8 000 o'qish to'lovidan chegirma (3 yilda £24 000 gacha); taklif olgandan so'ng ariza; 1-bosqich 2027-yil 14-fevral, 2-bosqich 31-mart.",
+  "value": {
+   "value_text": "Bath International Excellence Scholarship: up to 300 awards, £8,000/yr fee discount (max £24,000), 2027 entrants; rounds close 14 Feb and 31 Mar 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bath International Excellence Scholarship (£8,000/year tuition discount, up to 300 awards)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bath.ac.uk/guides/bath-international-excellence-scholarship/",
+    "quote": "offer up to 300 Bath International Excellence Scholarships, which are worth £8,000 per academic year (up to £24,000 over three years)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.bath.ac.uk/guides/bath-international-excellence-scholarship/",
+    "quote": "Round 1 is due to close on 14 February 2027 Round 2 is due to close on 31 March 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Bath",
+  "name_uz": "Bat universiteti",
+  "city": "Bath",
+  "website": "https://www.bath.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilidagi asosiy yo'nalishlar: menejment, iqtisodiyot, buxgalteriya va moliya, muhandislik va dizayn, tabiiy fanlar, psixologiya, sport va jismoniy tarbiya fanlari, arxitektura, farmatsiya; magistraturada MBA va menejment MSc dasturlari (Business Analytics, Finance, Marketing va h.k.).",
+  "value": {
+   "value_text": "Management, Economics, Accounting & Finance, Engineering & Design, Science, Psychology, Sport & Exercise Science, Architecture, Pharmacy; MBA and Management MSc.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Management / Business",
+    "Economics",
+    "Accounting and Finance",
+    "Engineering & Design",
+    "Natural Sciences",
+    "Psychology",
+    "Sport and Exercise Science",
+    "Architecture",
+    "Pharmacy",
+    "MBA / MSc Management"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.bath.ac.uk/corporate-information/tuition-fees-for-undergraduate-students-starting-in-2027/",
+    "quote": "BSc Economics £29,500 BSc Economics and Mathematics £29,500",
+    "language": "en"
+   },
+   {
+    "url": "https://www.bath.ac.uk/corporate-information/school-of-management-taught-postgraduate-tuition-fees-2027-28/",
+    "quote": "MSc Business Analytics £19,250 £32,300",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Exeter",
+  "name_uz": "Exeter universiteti",
+  "city": "Exeter",
+  "website": "https://www.exeter.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.exeter.ac.uk/ . O'zbekistonlik abituriyentlar uchun alohida sahifa: exeter.ac.uk/international-students/uzbekistan/ (Exeterda Markaziy Osiyodan 40 dan ortiq talaba o'qiydi).",
+  "value": {
+   "value_text": "https://www.exeter.ac.uk/international-students/uzbekistan/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.exeter.ac.uk/international-students/uzbekistan/",
+    "quote": "There are currently more than 40 students from Central Asia studying at the University of Exeter.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Exeter",
+  "name_uz": "Exeter universiteti",
+  "city": "Exeter",
+  "website": "https://www.exeter.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun 2027-yil kuzidan boshlanadigan bakalavriat, yiliga: gumanitar, ijtimoiy fanlar, huquq, biznes, iqtisodiyot £25 700; biologiya, biotibbiyot, psixologiya £32 150; informatika, muhandislik, matematika, fizika, geografiya va boshqa aniq fanlar £31 500; tibbiyot (BMBS) £49 300. Narx har yili oshishi mumkin. Magistratura narxi dasturga qarab.",
+  "value": {
+   "value_text": "International UG autumn 2027: £25,700 (AHSS/business), £31,500 (STEM), £32,150 (biosciences/psychology), Medicine £49,300.",
+   "number_min": 25700,
+   "number_max": 49300,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.exeter.ac.uk/study/undergraduate/fees/",
+    "quote": "fees for international students starting their course in autumn 2027 are: Subject area Fee per year BMBS Medicine £49,300 Arts, Humanities and Social Sciences (including Law) £25,700",
+    "language": "en"
+   },
+   {
+    "url": "https://www.exeter.ac.uk/study/undergraduate/fees/",
+    "quote": "Biosciences, Biomedical Sciences, Psychology £32,150",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Exeter",
+  "name_uz": "Exeter universiteti",
+  "city": "Exeter",
+  "website": "https://www.exeter.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavriat: O'zbekiston o'rta ma'lumot to'g'risidagi shahodatnomasi bilan avval tayyorlov (foundation) kursi talab qilinadi (masalan, Exeter International Study Centre); O'zbekistondagi akkreditatsiyalangan OTMda tegishli yo'nalishda 1-kursni tugatganlar International Year One ga qabul qilinishi mumkin. Magistratura: O'zbekiston bakalavr diplomi bilan to'g'ridan-to'g'ri, ko'pchilik dasturlar uchun GPA kamida 86%; aks holda Graduate Diploma orqali.",
+  "value": {
+   "value_text": "UG: Uzbek school certificate requires foundation; 1st year of Uzbek degree -> International Year One. PGT: Bakalavr with GPA 86%+ for most Masters.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.exeter.ac.uk/international-students/uzbekistan/",
+    "quote": "Students holding the high school qualification O'rta Ma'lumot To'g'risida Shahodatnoma (Certificate of Completed Secondary Education) will be required to undertake a foundation course",
+    "language": "en"
+   },
+   {
+    "url": "https://www.exeter.ac.uk/international-students/uzbekistan/",
+    "quote": "For most Masters courses, we would require a minimum GPA of 86% or above",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Exeter",
+  "name_uz": "Exeter universiteti",
+  "city": "Exeter",
+  "website": "https://www.exeter.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil qabuli (bakalavriat): tibbiyot (BMBS) — UCAS 2026-yil 15-oktabr (o'tgan); boshqa kurslar — UCAS 'equal consideration' muddati 2027-yil 13-yanvar, 18:00 (UK vaqti); UCAS standart davri 2027-yil 30-iyunda yopiladi. Magistratura arizalari dasturlar bo'yicha yil davomida qabul qilinadi.",
+  "value": {
+   "value_text": "UG 2027: UCAS 13 Jan 2027 18:00 (medicine 15 Oct 2026); cycle closes 30 June 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+    "quote": "should arrive at UCAS by 18:00 (UK time) on 13 January 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.exeter.ac.uk/undergraduate-degrees/apply/key-dates/",
+    "quote": "13 January 2027 at 18:00 (UK time) UCAS equal consideration deadline",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Exeter",
+  "name_uz": "Exeter universiteti",
+  "city": "Exeter",
+  "website": "https://www.exeter.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "Exeter Excellence Scholarships (2027/28, jami £8 mln): bakalavriat uchun yiliga £15 000 (har yil takrorlanadi), magistratura uchun £15 000 (birinchi yil) — o'qish to'lovidan chegirma, tanlov asosida.",
+  "value": {
+   "value_text": "Exeter Excellence Scholarships Sept 2027: UG £15,000/yr recurring; PGT £15,000.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Exeter Excellence Scholarship (UG £15,000/year; PGT £15,000)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.exeter.ac.uk/international-students/uzbekistan/",
+    "quote": "Undergraduate (Bachelors): £15,000 (recurring for each eligible year of study) Postgraduate taught (Masters): £15,000 (for the first year of study)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Exeter",
+  "name_uz": "Exeter universiteti",
+  "city": "Exeter",
+  "website": "https://www.exeter.ac.uk/",
+  "attribute": "dorm_cost",
+  "value_uz": "Universitet yotoqxonalari 2026/27 (bakalavr): ovqatsiz xonalar haftasiga taxminan £146–£257 (40–42 hafta), ovqatli en-suite £341.74/hafta (32 hafta). Oyiga taxminan £630–£1 480 (hafta × 4.33).",
+  "value": {
+   "value_text": "UG halls 2026/27: ~£146-£257/week self-catered, £341.74 catered; ~£630-1,480/month.",
+   "number_min": 630,
+   "number_max": 1480,
+   "unit": "GBP/month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.exeter.ac.uk/v8media/specificsites/accommodation/docs/2026FICS002_UG_Accommodation_Rates_2026-27.pdf",
+    "quote": "Rowancroft Court UG 42* Standard 6 36 £6,117.84 £146.16",
+    "language": "en"
+   },
+   {
+    "url": "https://www.exeter.ac.uk/v8media/specificsites/accommodation/docs/2026FICS002_UG_Accommodation_Rates_2026-27.pdf",
+    "quote": "Holland Hall UG 32 Single en-suite N/A 406 £10,789.22 £341.74",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Exeter",
+  "name_uz": "Exeter universiteti",
+  "city": "Exeter",
+  "website": "https://www.exeter.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: gumanitar va ijtimoiy fanlar, huquq, biznes, buxgalteriya, moliya, iqtisodiyot, marketing; biologiya, biotibbiyot, psixologiya; informatika, muhandislik, geologiya, kon ishi (Camborne School of Mines), matematika, fizika, tabiiy fanlar, sport; tibbiyot (BMBS).",
+  "value": {
+   "value_text": "AHSS & Law, Business/Economics, Biosciences, Psychology, Computer Science, Engineering, Mining, Maths, Physics, Natural Sciences, Medicine.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Humanities & Social Sciences, Law",
+    "Business, Accounting, Finance, Economics",
+    "Biosciences, Psychology",
+    "Computer Science",
+    "Engineering, Mining, Geology",
+    "Mathematics, Physics, Natural Sciences",
+    "Medicine (BMBS)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.exeter.ac.uk/study/undergraduate/fees/",
+    "quote": "Accounting, Finance, Business & Management, Economics and Marketing £25,700",
+    "language": "en"
+   },
+   {
+    "url": "https://www.exeter.ac.uk/study/undergraduate/fees/",
+    "quote": "Computer Science, Earth and Environmental Sciences, Ecology and Conservation, Engineering, Geology, Geography, Mathematics and Statistics",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Southampton",
+  "name_uz": "Sautgempton universiteti",
+  "city": "Southampton",
+  "website": "https://www.southampton.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.southampton.ac.uk/ ; xalqaro talabalar sahifasi: southampton.ac.uk/international. Bakalavriatga UCAS orqali, magistraturaga universitet sayti orqali; magistratura uchun CAS olishdan oldin £2 000 depozit to'lanadi.",
+  "value": {
+   "value_text": "https://www.southampton.ac.uk/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.southampton.ac.uk/courses/fees/international.page",
+    "quote": "Before we can issue your Confirmation of Acceptance for Studies (CAS), postgraduate applicants must pay a £2,000 deposit.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Southampton",
+  "name_uz": "Sautgempton universiteti",
+  "city": "Southampton",
+  "website": "https://www.southampton.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun 2027-yil qabuli: magistratura (MSc/MA, 1-yil) yiliga taxminan £23 000–£38 100 (masalan, Accounting and Finance MSc £38 100). Bakalavriat narxi kurs sahifasida ko'rsatiladi (2027/28 jadvali ochiq sahifada topilmadi); 2026-yil 1-avgustdan boshlaganlar uchun to'lov har yili oshadi.",
+  "value": {
+   "value_text": "2027 entry PGT international: ~£23,000-£38,100/year. UG fees per course page (not found); fees increase annually.",
+   "number_min": 23000,
+   "number_max": 38100,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.southampton.ac.uk/courses/fees/postgraduate.page",
+    "quote": "You can find 2027 entry tuition fees for all our postgraduate taught courses in the table below.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.southampton.ac.uk/courses/fees/postgraduate.page",
+    "quote": "Clinical Exercise Physiology MSc Full-time £14,500 £23,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.southampton.ac.uk/courses/fees/postgraduate.page",
+    "quote": "Accounting and Finance MSc Full-time £20,000 £38,100",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Southampton",
+  "name_uz": "Sautgempton universiteti",
+  "city": "Southampton",
+  "website": "https://www.southampton.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavriat: A-level yoki unga teng xalqaro malaka (masalan, Computer Science BSc uchun matematika bo'yicha A bahosi); O'zbekiston attestati bilan odatda tayyorlov (foundation year) yoki OnCampus dasturi orqali. Ingliz tili: masalan, IELTS umumiy 6.5, har bir qismdan kamida 6.0 (Computer Science). Magistraturaga tayyorlanish uchun pre-master's dasturi mavjud.",
+  "value": {
+   "value_text": "UG: A-levels or equivalent; foundation year for those without direct-entry qualifications; IELTS 6.5 (6.0 each) e.g. Computer Science.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.southampton.ac.uk/courses/computer-science-degree-bsc",
+    "quote": "A foundation year will give you the skills and knowledge to progress to this course if you don't have the right qualifications for direct entry.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.southampton.ac.uk/courses/computer-science-degree-bsc",
+    "quote": "IELTS score requirements overall score 6.5 reading 6.0 writing 6.0 speaking 6.0 listening 6.0",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Southampton",
+  "name_uz": "Sautgempton universiteti",
+  "city": "Southampton",
+  "website": "https://www.southampton.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil sentabr qabuli (bakalavriat): UCAS 'equal consideration' muddati — 2027-yil 13-yanvar, 18:00 (UK vaqti); tibbiyot — 2026-yil 15-oktabr. Magistratura: arizalar dasturlar bo'yicha qabul qilinadi, CAS uchun £2 000 depozit (qat'iy muddat yo'q, ammo erta to'lash tavsiya etiladi).",
+  "value": {
+   "value_text": "UG 2027: UCAS 13 Jan 2027 (medicine 15 Oct 2026). PGT rolling; £2,000 deposit, no fixed deadline.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+    "quote": "should arrive at UCAS by 18:00 (UK time) on 13 January 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.southampton.ac.uk/courses/fees/international.page",
+    "quote": "We understand that you may need flexibility when paying your deposit, so there is no fixed deadline.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Southampton",
+  "name_uz": "Sautgempton universiteti",
+  "city": "Southampton",
+  "website": "https://www.southampton.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "2027-yil sentabr qabuli uchun xalqaro stipendiyalar: bakalavriatda yiliga £3 000 (4 yilgacha, jami £12 000 gacha) o'qish to'lovidan chegirma; magistraturada avtomatik stipendiyalar £12 000 gacha, tanlov asosidagi grantlar £25 000 gacha.",
+  "value": {
+   "value_text": "Sept 2027: UG £3,000/yr up to £12,000; PG automatic up to £12,000, competitive up to £25,000.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "International UG scholarship (£3,000/year, up to £12,000)",
+    "PG automatic scholarship (up to £12,000)",
+    "PG competitive award (up to £25,000)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.southampton.ac.uk/international",
+    "quote": "For undergraduate study, you could receive £3,000 towards your tuition fees each year for up to 4 years, worth up to £12,000 in total.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.southampton.ac.uk/international",
+    "quote": "Postgraduate students can receive automatic scholarships worth up to £12,000, with competitive awards of up to £25,000 available for outstanding applicants.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Southampton",
+  "name_uz": "Sautgempton universiteti",
+  "city": "Southampton",
+  "website": "https://www.southampton.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilidagi magistratura dasturlari: moliya va buxgalteriya (Finance, Risk Management, FinTech and AI), global sog'liqni saqlash, simsiz va kvant aloqa, barqaror energetika texnologiyalari, poyga avtomobili aerodinamikasi, ma'lumotlar fani; bakalavriatda informatika (Computer Science), muhandislik, okean va yer fanlari va boshqalar.",
+  "value": {
+   "value_text": "PGT: Finance/Accounting, FinTech & AI, Global Health, Wireless & Quantum Communications, Sustainable Energy, Race Car Aerodynamics; UG: Computer Science, Engineering, etc.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Accounting and Finance / Finance MSc",
+    "Financial Technology and AI MSc",
+    "Global Health MSc",
+    "Wireless & Quantum Communications MSc",
+    "Sustainable Energy Technologies MSc",
+    "Race Car Aerodynamics Technology MSc",
+    "Computer Science BSc",
+    "Engineering"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.southampton.ac.uk/courses/fees/postgraduate.page",
+    "quote": "Wireless & Quantum Communications MSc Full-time £14,000 £36,800",
+    "language": "en"
+   },
+   {
+    "url": "https://www.southampton.ac.uk/courses/fees/postgraduate.page",
+    "quote": "Race Car Aerodynamics Technology MSc Full-time £16,000 £36,800",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Nottingham",
+  "name_uz": "Nottingem universiteti",
+  "city": "Nottingham",
+  "website": "https://www.nottingham.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.nottingham.ac.uk/ ; O'zbekistonlik abituriyentlar uchun sahifa: nottingham.ac.uk/studywithus/international-applicants/country-info/countryinformation/uzbekistan.aspx.",
+  "value": {
+   "value_text": "https://www.nottingham.ac.uk/studywithus/international-applicants/country-info/countryinformation/uzbekistan.aspx",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nottingham.ac.uk/studywithus/international-applicants/country-info/countryinformation/uzbekistan.aspx",
+    "quote": "Information for students from Uzbekistan Unlock your potential at a world-leading university with a truly international student community.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Nottingham",
+  "name_uz": "Nottingem universiteti",
+  "city": "Nottingham",
+  "website": "https://www.nottingham.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun 2027/28 o'quv yili: bakalavriat yiliga £26 200 (gumanitar/ijtimoiy fanlar), £27 600 (buxgalteriya), £30 800, £33 500 (muhandislik, informatika, kimyo va boshqa aniq fanlar); veterinariya £43 100, tibbiyot (BMBS) £48 900. Magistratura (MSc/MA/LLM) taxminan £26 900–£37 600 (masalan, Accounting and Finance MSc £37 600).",
+  "value": {
+   "value_text": "International 2027/28: UG £26,200-£33,500 (Vet £43,100, Medicine £48,900); PGT ~£26,900-£37,600.",
+   "number_min": 26200,
+   "number_max": 48900,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nottingham.ac.uk/fees/tuitionfees/202728/undergraduate.aspx",
+    "quote": "N410 BSCH Accountancy BSc Hons ( see fees note ) £10,050 £27,600 H402 BENGH Aerospace Engineering BEng Hons £10,050 £33,500",
+    "language": "en"
+   },
+   {
+    "url": "https://www.nottingham.ac.uk/fees/tuitionfees/202728/undergraduate.aspx",
+    "quote": "A100 BMBS Medicine BMBS £10,050 £48,900",
+    "language": "en"
+   },
+   {
+    "url": "https://www.nottingham.ac.uk/fees/tuitionfees/202728/postgraduate-taught.aspx",
+    "quote": "NN3A MSC Accounting and Finance £17,400 £37,600",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Nottingham",
+  "name_uz": "Nottingem universiteti",
+  "city": "Nottingham",
+  "website": "https://www.nottingham.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavriat: O'zbekiston shahodatnomasi bilan odatda tayyorlov (foundation) kursi talab qilinadi (University of Nottingham International College, Kaplan bilan hamkorlikda); tan olingan OTMda 1–2 yil o'qiganlar 1-kursga qabul qilinishi mumkin (ijtimoiy fanlar uchun o'rtacha baho 4 'yaxshi', aniq fanlar va muhandislik uchun 3). Magistratura: Diplomi yoki Magistr Diplomi; taxminiy talab — 2:1 uchun GPA 4.0/5 (71%), 2:2 uchun 3.5/5 (61%), 1st uchun 4.5/5 (81%).",
+  "value": {
+   "value_text": "UG: foundation typically required; 1-2 years at recognised Uzbek HEI may allow year-one entry (avg 4 social sci, 3 science/eng). PGT: GPA 4.5/4.0/3.5 out of 5 for 1st/2:1/2:2.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nottingham.ac.uk/studywithus/international-applicants/country-info/countryinformation/uzbekistan.aspx",
+    "quote": "Applicants from Uzbekistan are typically required to successfully complete a foundation programme . However, if you have completed one or two years of study at a recognised institution, you may be eligible for year one entry.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.nottingham.ac.uk/studywithus/international-applicants/country-info/countryinformation/uzbekistan.aspx",
+    "quote": "GPA out of 5 4.5 4.0 3.5",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Nottingham",
+  "name_uz": "Nottingem universiteti",
+  "city": "Nottingham",
+  "website": "https://www.nottingham.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil sentabr qabuli (bakalavriat): UCAS 'equal consideration' muddati — 2027-yil 13-yanvar, 18:00 (UK vaqti); tibbiyot/veterinariya — 2026-yil 15-oktabr. Magistratura arizalari dasturlar bo'yicha (odatda yozgacha) qabul qilinadi.",
+  "value": {
+   "value_text": "UG 2027: UCAS 13 Jan 2027 (medicine/vet 15 Oct 2026). PGT rolling.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+    "quote": "should arrive at UCAS by 18:00 (UK time) on 13 January 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Nottingham",
+  "name_uz": "Nottingem universiteti",
+  "city": "Nottingham",
+  "website": "https://www.nottingham.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "International Undergraduate Excellence Scholarship (avvalgi CIS Undergraduate Excellence Award o'rniga): xalqaro, o'z hisobidan o'qiydigan, 1-kursga kiruvchi, AAA yoki xalqaro ekvivalent natijali talabalar uchun o'qish to'lovidan chegirma (tibbiyot, veterinariya, farmatsiya va foundation yili bundan mustasno; Kaplan orqali kelganlar uchun alohida stipendiyalar). Magistratura uchun: CIS Postgraduate Excellence Award, International Postgraduate Masters Scholarship, Chevening.",
+  "value": {
+   "value_text": "International Undergraduate Excellence Scholarship (AAA or equivalent, self-funded, replaces CIS UG award); CIS Postgraduate Excellence Award; Chevening.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "International Undergraduate Excellence Scholarship",
+    "CIS Postgraduate Excellence Award",
+    "International Postgraduate Masters Scholarship",
+    "Chevening Scholarships (external)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nottingham.ac.uk/studywithus/international-applicants/scholarships-funding-finance/international-undergraduate-excellence-scholarship.aspx",
+    "quote": "have achieved AAA grades or international equivalent , assessed at the point of successful admission",
+    "language": "en"
+   },
+   {
+    "url": "https://www.nottingham.ac.uk/studywithus/international-applicants/country-info/countryinformation/uzbekistan.aspx",
+    "quote": "Commonwealth of Independent States Undergraduate Excellence Award Commonwealth of Independent States Postgraduate Excellence Award Chevening Scholarships",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Nottingham",
+  "name_uz": "Nottingem universiteti",
+  "city": "Nottingham",
+  "website": "https://www.nottingham.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida besh fakultet bo'yicha keng tanlov: buxgalteriya, aerokosmik, kimyoviy va qurilish muhandisligi, kimyo, informatika va sun'iy intellekt, tibbiyot, veterinariya; magistraturada Accounting and Finance, Additive Manufacturing, Economics and Data Science, International Business, LLM International Law, Drug Discovery va boshqalar.",
+  "value": {
+   "value_text": "UG: Accountancy, Aerospace/Chemical/Civil Eng, Chemistry, Computer Science & AI, Medicine, Vet; PGT: Accounting & Finance, Economics & Data Science, International Business, LLM, Drug Discovery.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Accountancy",
+    "Aerospace Engineering",
+    "Chemical Engineering",
+    "Civil Engineering",
+    "Chemistry",
+    "Computer Science and AI",
+    "Medicine",
+    "Veterinary Medicine",
+    "MSc International Business",
+    "MSc Economics and Data Science",
+    "LLM International Law"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nottingham.ac.uk/fees/tuitionfees/202728/undergraduate.aspx",
+    "quote": "G400 BSCH Computer Science BSc Hons £10,050 £33,500",
+    "language": "en"
+   },
+   {
+    "url": "https://www.nottingham.ac.uk/fees/tuitionfees/202728/postgraduate-taught.aspx",
+    "quote": "N102 MSC International Business £17,400 £34,800",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Loughborough University",
+  "name_uz": "Loboro universiteti",
+  "city": "Loughborough",
+  "website": "https://www.lboro.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.lboro.ac.uk/ ; xalqaro talabalar uchun 2027/28 to'lovlari: lboro.ac.uk/study/undergraduate/fees-funding/fees/international-fees-2027-28/.",
+  "value": {
+   "value_text": "https://www.lboro.ac.uk/study/undergraduate/fees-funding/fees/international-fees-2027-28/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lboro.ac.uk/study/undergraduate/fees-funding/fees/international-fees-2027-28/",
+    "quote": "International students tuition fees for undergraduate degree courses, academic year 2027-28",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Loughborough University",
+  "name_uz": "Loboro universiteti",
+  "city": "Loughborough",
+  "website": "https://www.lboro.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun 2027/28 o'quv yili, bakalavriat yiliga: gumanitar va ijtimoiy fanlar £25 500; biznes, iqtisodiyot, moliya £25 950; Computing and Management £28 000; muhandislik, informatika, kimyo, dizayn £31 500; Sport Management £33 000; Sport and Exercise Science £35 000. Magistratura (taught) narxi kurs sahifasida; tadqiqot (MPhil/PhD) £23 100–£29 500.",
+  "value": {
+   "value_text": "International UG 2027/28: £25,500-£35,000 (most engineering/CS £31,500). PGR £23,100-£29,500.",
+   "number_min": 25500,
+   "number_max": 35000,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lboro.ac.uk/study/undergraduate/fees-funding/fees/international-fees-2027-28/",
+    "quote": "Accounting and Finance BSc £25,950 Aeronautical Engineering BEng £31,500",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lboro.ac.uk/study/undergraduate/fees-funding/fees/international-fees-2027-28/",
+    "quote": "Sport and Exercise Science BSc £35,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lboro.ac.uk/study/undergraduate/fees-funding/fees/international-fees-2027-28/",
+    "quote": "Criminology BSc £25,500",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Loughborough University",
+  "name_uz": "Loboro universiteti",
+  "city": "Loughborough",
+  "website": "https://www.lboro.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavriat: odatda A-level (AAA–BBB) yoki ekvivalent talab qilinadi; o'rta maktabni tugatgan xalqaro talabalar (jumladan, O'zbekiston attestati bilan) uchun bir yillik Undergraduate Foundation Programme (ONCAMPUS orqali) mavjud — muvaffaqiyatli tugatilsa, mos bakalavriatga kafolatlangan o'tish. Ingliz tili talablari kursga qarab.",
+  "value": {
+   "value_text": "UG: A-levels AAA-BBB or equivalent; one-year Undergraduate Foundation Programme (ONCAMPUS) for international school leavers with guaranteed progression.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lboro.ac.uk/international/country/kazakhstan/",
+    "quote": "The one-year Undergraduate Foundation Programme (UFP) is designed to prepare international students who have completed their secondary education, for entry to undergraduate study at Loughborough University.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lboro.ac.uk/international/country/kazakhstan/",
+    "quote": "Loughborough University offers a Foundation Year through ONCAMPUS",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Loughborough University",
+  "name_uz": "Loboro universiteti",
+  "city": "Loughborough",
+  "website": "https://www.lboro.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil sentabr qabuli (bakalavriat): UCAS 'equal consideration' muddati — 2027-yil 13-yanvar, 18:00 (UK vaqti). Magistratura arizalari dasturlar bo'yicha qabul qilinadi.",
+  "value": {
+   "value_text": "UG 2027: UCAS 13 Jan 2027 18:00 UK.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+    "quote": "should arrive at UCAS by 18:00 (UK time) on 13 January 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Loughborough University",
+  "name_uz": "Loboro universiteti",
+  "city": "Loughborough",
+  "website": "https://www.lboro.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "International Excellence Scholarship (2027-yil sentabr qabuli, faqat xalqaro talabalar): har o'quv yili uchun £3 000 o'qish to'lovidan chegirma, standart bakalavriat davomida jami £9 000 gacha (amaliyot/chet elda o'qish yilida qo'llanilmaydi).",
+  "value": {
+   "value_text": "International Excellence Scholarships: £3,000/yr, up to £9,000 (Sept 2027 entry).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "International Excellence Scholarship (£3,000/year, up to £9,000)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lboro.ac.uk/study/undergraduate/fees-funding/scholarships/excellence-scholarships/",
+    "quote": "These prestigious awards provide £3,000 towards tuition fees for each year of study, worth up to £9,000 over a standard undergraduate degree.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Loughborough University",
+  "name_uz": "Loboro universiteti",
+  "city": "Loughborough",
+  "website": "https://www.lboro.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: aeronavtika, avtomobil, kimyoviy, qurilish, elektronika va energetika muhandisligi; informatika (AI, kiberxavfsizlik); arxitektura, dizayn; biznes, iqtisodiyot, moliya; sport fanlari va sport menejmenti (Loughborough sport bo'yicha mashhur); ingliz adabiyoti, kriminologiya.",
+  "value": {
+   "value_text": "Aeronautical/Automotive/Chemical/Civil/Electronic Eng, Computer Science (AI, Cyber), Architecture, Design, Business, Economics, Sport Science & Management.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Aeronautical Engineering",
+    "Automotive Engineering",
+    "Chemical Engineering",
+    "Civil Engineering",
+    "Computer Science & AI / Cyber Security",
+    "Architecture",
+    "Design",
+    "Business & Economics",
+    "Sport and Exercise Science",
+    "Sport Management"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lboro.ac.uk/study/undergraduate/fees-funding/fees/international-fees-2027-28/",
+    "quote": "Computer Science and Artificial Intelligence BSc £31,500",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lboro.ac.uk/study/undergraduate/fees-funding/fees/international-fees-2027-28/",
+    "quote": "Sport Management BSc £33,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of York",
+  "name_uz": "York universiteti",
+  "city": "York",
+  "website": "https://www.york.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.york.ac.uk/ ; O'zbekistonlik abituriyentlar uchun sahifa: york.ac.uk/study/international/your-country/uzbekistan/.",
+  "value": {
+   "value_text": "https://www.york.ac.uk/study/international/your-country/uzbekistan/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.york.ac.uk/study/international/your-country/uzbekistan/",
+    "quote": "Information for students from Uzbekistan Chat with a student Sign up for updates",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of York",
+  "name_uz": "York universiteti",
+  "city": "York",
+  "website": "https://www.york.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun 2027/28 o'quv yili (kurs sahifalari bo'yicha misollar): bakalavriat — BA English £27 800, BSc Computer Science £33 500 yiliga; magistratura — MSc Advanced Computer Science £33 900. Narx kursga qarab farq qiladi; keyingi yillarda CPI inflyatsiyasi bo'yicha (maksimal 10%) oshadi.",
+  "value": {
+   "value_text": "International 2027/28 examples: BA English £27,800; BSc Computer Science £33,500; MSc Advanced Computer Science £33,900.",
+   "number_min": 27800,
+   "number_max": 33900,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.york.ac.uk/study/undergraduate/courses/bsc-computer-science/",
+    "quote": "The fees and funding information here is for students starting in the 2027/28 academic year.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.york.ac.uk/study/undergraduate/courses/bsc-computer-science/",
+    "quote": "UK (home) International and EU £10,050 £33,500",
+    "language": "en"
+   },
+   {
+    "url": "https://www.york.ac.uk/study/undergraduate/courses/ba-english/",
+    "quote": "UK (home) International and EU £10,050 £27,800",
+    "language": "en"
+   },
+   {
+    "url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-advanced-computer-science/",
+    "quote": "Full-time (1 year) £14,390 £33,900",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of York",
+  "name_uz": "York universiteti",
+  "city": "York",
+  "website": "https://www.york.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavriat: O'zbekiston o'rta ma'lumot shahodatnomasi bilan to'g'ridan-to'g'ri ariza berib bo'lmaydi — avval A-level, IB yoki tan olingan foundation kursi (York International Pathway College) talab qilinadi; International Year One ham mavjud. Magistratura: odatda kamida UK 2:2 ekvivalenti; 5 yillik Diplomi uchun GPA 4.0 yoki 80% = UK 2:1, GPA 3.0 yoki 70% = 2:2. Ingliz tili (IELTS/TOEFL) talablari fakultetga qarab.",
+  "value": {
+   "value_text": "UG: Uzbek certificate requires A-levels/IB/foundation first. PGT: 2:2 min; Diplomi GPA 4.0/80% = 2:1, 3.0/70% = 2:2.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.york.ac.uk/study/international/your-country/uzbekistan/",
+    "quote": "If you are studying the Certificate of Completed Secondary Education (O'rta Ma'lumot To'g'risida Shahodatnoma) you will need to take an additional course before being able to apply for an undergraduate course at York.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.york.ac.uk/study/international/your-country/uzbekistan/",
+    "quote": "a score of GPA 4.0 or 80% is considered comparable to a UK 2:1 a score of GPA 3.0 or 70% is considered comparable to a UK 2:2.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of York",
+  "name_uz": "York universiteti",
+  "city": "York",
+  "website": "https://www.york.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil sentabr qabuli (bakalavriat): UCAS 'equal consideration' muddati — 2027-yil 13-yanvar, 18:00 (UK vaqti). Magistratura arizalari dasturlar bo'yicha qabul qilinadi (stipendiyalar uchun alohida muddatlar).",
+  "value": {
+   "value_text": "UG 2027: UCAS 13 Jan 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+    "quote": "should arrive at UCAS by 18:00 (UK time) on 13 January 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of York",
+  "name_uz": "York universiteti",
+  "city": "York",
+  "website": "https://www.york.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "2027/28 uchun: International Undergraduate Achievement Scholarship — £10 000 gacha (faqat 1-yil); York International Undergraduate Scholarship — har yili £5 000 (ma'lum mamlakatlar uchun); magistraturada International Masters Achievement Scholarship va boshqalar.",
+  "value": {
+   "value_text": "2027/28: International UG Achievement Scholarship up to £10,000 (1st year); York International UG Scholarship £5,000/yr (selected countries); International Masters Achievement Scholarship.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "International Undergraduate Achievement Scholarship (up to £10,000, 1st year)",
+    "York International Undergraduate Scholarship (£5,000/year, selected countries)",
+    "International Masters Achievement Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.york.ac.uk/study/undergraduate/fees-funding/international/scholarships/",
+    "quote": "Funding up to £10,000 (for 1st year of study only) Academic year 2027/28 Open to International (including EU) students",
+    "language": "en"
+   },
+   {
+    "url": "https://www.york.ac.uk/study/international/your-country/uzbekistan/",
+    "quote": "International Masters Achievement Scholarship",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of York",
+  "name_uz": "York universiteti",
+  "city": "York",
+  "website": "https://www.york.ac.uk/",
+  "attribute": "dorm_cost",
+  "value_uz": "Universitet kollej yotoqxonalari 2026/27: haftasiga £149 (umumiy hammom, ovqatsiz) dan £269 (en-suite, ovqatli) gacha, 38–44 haftalik shartnoma. Oyiga taxminan £645–£1 165 (hafta × 4.33).",
+  "value": {
+   "value_text": "College rooms 2026/27: £149-£269/week; ~£645-1,165/month.",
+   "number_min": 645,
+   "number_max": 1165,
+   "unit": "GBP/month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.york.ac.uk/study/accommodation/rooms-prices/",
+    "quote": "Halifax College (St Lawrence) Campus West 40 weeks £149 £5,960",
+    "language": "en"
+   },
+   {
+    "url": "https://www.york.ac.uk/study/accommodation/rooms-prices/",
+    "quote": "Vanbrugh College Campus West 38 weeks £269 £10,222",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Lancaster University",
+  "name_uz": "Lankaster universiteti",
+  "city": "Lancaster",
+  "website": "https://www.lancaster.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.lancaster.ac.uk/ ; xalqaro talabalar sahifasi: lancaster.ac.uk/study/international-students/ (tayyorlov va pre-master's dasturlari INTO bilan hamkorlikdagi International Study Centre orqali).",
+  "value": {
+   "value_text": "https://www.lancaster.ac.uk/study/international-students/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lancaster.ac.uk/study/international-students/international-foundation-programmes/",
+    "quote": "Welcome to the Lancaster University International Study Centre, your tailored pathway to a degree from Lancaster University.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Lancaster University",
+  "name_uz": "Lankaster universiteti",
+  "city": "Lancaster",
+  "website": "https://www.lancaster.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun: bakalavriat 2027/28 — masalan, Computer Science BSc yiliga £31 700; magistratura — Accounting and Finance MSc va Data Science MSc yiliga £30 900 (sayt bo'yicha joriy narx). Boshqa kurslar narxi kurs sahifasida.",
+  "value": {
+   "value_text": "International: UG 2027/28 Computer Science BSc £31,700; PGT Accounting & Finance MSc / Data Science MSc £30,900.",
+   "number_min": 30900,
+   "number_max": 31700,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lancaster.ac.uk/study/undergraduate/courses/computer-science-bsc-hons-g400/",
+    "quote": "Our Undergraduate Tuition Fees for 2027/28 are: Home International £10,050 £31,700",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/data-science-msc/",
+    "quote": "Home £14,600 £7,300 International £30,900 £15,450",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/accounting-and-finance-msc/",
+    "quote": "Home £16,800 n/a International £30,900 n/a",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Lancaster University",
+  "name_uz": "Lankaster universiteti",
+  "city": "Lancaster",
+  "website": "https://www.lancaster.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavriat: odatda A-level (masalan, Computer Science uchun AAB) yoki IB 35 ball; O'zbekiston attestati bilan to'g'ridan-to'g'ri kirish talablariga javob bermaganlar uchun International Study Centre'dagi xalqaro tayyorlov (foundation) dasturi — muvaffaqiyatli tugatilsa, 1-kursga kafolatlangan joy. Ingliz tili: masalan, IELTS 6.0, har bir qismdan kamida 5.5 (Computer Science).",
+  "value": {
+   "value_text": "UG: A-levels AAB / IB 35 (Computer Science); international foundation at ISC with guaranteed progression; IELTS 6.0 (5.5 each).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lancaster.ac.uk/study/undergraduate/courses/computer-science-bsc-hons-g400/",
+    "quote": "we require an IELTS score of 6.0 overall with at least 5.5 in each component for this programme.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lancaster.ac.uk/study/undergraduate/courses/computer-science-bsc-hons-g400/",
+    "quote": "International Baccalaureate 35 points overall with 16 points from the best 3 HL subjects.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lancaster.ac.uk/study/international-students/international-foundation-programmes/",
+    "quote": "International foundation programmes lead to Year 1 of an undergraduate degree.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Lancaster University",
+  "name_uz": "Lankaster universiteti",
+  "city": "Lancaster",
+  "website": "https://www.lancaster.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil oktabr qabuli (bakalavriat): UCAS 'equal consideration' muddati — 2027-yil 13-yanvar, 18:00 (UK vaqti). Magistratura arizalari dasturlar bo'yicha qabul qilinadi.",
+  "value": {
+   "value_text": "UG 2027: UCAS 13 Jan 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+    "quote": "should arrive at UCAS by 18:00 (UK time) on 13 January 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Lancaster University",
+  "name_uz": "Lankaster universiteti",
+  "city": "Lancaster",
+  "website": "https://www.lancaster.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "Undergraduate International Excellence Scholarship (2027-yil qabuli): kirish baholariga qarab har o'quv yili uchun £3 000 o'qish to'lovidan chegirma; ariza talab qilinmaydi — avtomatik ko'rib chiqiladi. Magistratura uchun Masters Excellence Scholarship; Chevening va Commonwealth stipendiyalari ham qabul qilinadi.",
+  "value": {
+   "value_text": "UG International Excellence Scholarship: £3,000/yr tuition reduction, 2027 entry, automatic.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Undergraduate International Excellence Scholarship (£3,000/year)",
+    "Masters Excellence Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/undergraduate-international-excellence-scholarship/",
+    "quote": "Year of entry 2027 Based on Entry grades Amount £3,000, as a tuition fee reduction, per year of study How to apply You will be automatically considered for this funding when you apply",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Surrey",
+  "name_uz": "Surrey universiteti",
+  "city": "Guildford",
+  "website": "https://www.surrey.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.surrey.ac.uk/ ; 2027-yil qabuli uchun bakalavriat to'lovlari: surrey.ac.uk/fees-and-funding/tuition-fees/undergraduate-2027-entry. Kampus — Guildford (Stag Hill).",
+  "value": {
+   "value_text": "https://www.surrey.ac.uk/fees-and-funding/tuition-fees/undergraduate-2027-entry",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.surrey.ac.uk/undergraduate/computer-science",
+    "quote": "Start date September 2027 Full time 3 years UK fees £10,050 Overseas fees £28,100 Subject area Computer science UCAS code G400 Campus Stag Hill",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Surrey",
+  "name_uz": "Surrey universiteti",
+  "city": "Guildford",
+  "website": "https://www.surrey.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro (overseas) talabalar uchun 2027-yil sentabr qabuli: bakalavriat yiliga asosan £23 800 (gumanitar, ijtimoiy fanlar, menejment) dan £28 100 (muhandislik, informatika, tabiiy fanlar) gacha; veterinariya (BVMSci) £44 900; foundation yili £19 500–£22 700. Magistratura (MSc, sentabr 2027) £19 300–£29 100 (masalan, Accounting and Finance £25 800, Artificial Intelligence £29 100). Keyingi yillarda har yili 4% oshadi.",
+  "value": {
+   "value_text": "Overseas Sept 2027: UG £23,800-£28,100 (Vet £44,900; foundation year £19,500-22,700); PGT £19,300-£29,100; +4%/yr.",
+   "number_min": 23800,
+   "number_max": 44900,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.surrey.ac.uk/fees-and-funding/tuition-fees/undergraduate-2027-entry",
+    "quote": "Literature and Creative Writing BA (Hons) Course length 3 years UK £10,050 Overseas £23,800",
+    "language": "en"
+   },
+   {
+    "url": "https://www.surrey.ac.uk/fees-and-funding/tuition-fees/undergraduate-2027-entry",
+    "quote": "Veterinary Medicine and Science BVMSci (Hons) Course length 5 years UK £10,050 Overseas £44,900",
+    "language": "en"
+   },
+   {
+    "url": "https://www.surrey.ac.uk/fees-and-funding/tuition-fees/postgraduate-taught-course-fees-2027-entry",
+    "quote": "Artificial Intelligence MSc Full-time - September 2027 UK £13,400 Overseas £29,100",
+    "language": "en"
+   },
+   {
+    "url": "https://www.surrey.ac.uk/fees-and-funding/tuition-fees/postgraduate-taught-course-fees-2027-entry",
+    "quote": "Annual fees will increase by 4% for each subsequent year of study",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Surrey",
+  "name_uz": "Surrey universiteti",
+  "city": "Guildford",
+  "website": "https://www.surrey.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavriat: A-level (masalan, Computer Science uchun ABB) yoki IB (33 ball) va mamlakatga xos malakalar; to'g'ridan-to'g'ri talablarga javob bermagan xalqaro talabalar uchun Surrey International Study Centre'da International Foundation Year — muvaffaqiyatli tugatilsa, darajaga o'tish. Ingliz tili: masalan, IELTS Academic 6.0, har bir qismdan 5.5.",
+  "value": {
+   "value_text": "UG: A-levels ABB / IB 33 (Computer Science); International Foundation Year at Surrey ISC; IELTS 6.0 (5.5 each).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.surrey.ac.uk/undergraduate/computer-science",
+    "quote": "If you are an international student and you don’t meet the entry requirements for this degree, we offer the International Foundation Year at the Surrey International Study Centre.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.surrey.ac.uk/undergraduate/computer-science",
+    "quote": "IELTS Academic: 6.0 overall with 5.5 in each element.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Surrey",
+  "name_uz": "Surrey universiteti",
+  "city": "Guildford",
+  "website": "https://www.surrey.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil sentabr qabuli (bakalavriat): UCAS 'equal consideration' muddati — 2027-yil 13-yanvar, 18:00 (UK vaqti). Magistratura: sentabr 2027 va fevral 2027 qabullari bor; arizalar dasturlar bo'yicha qabul qilinadi.",
+  "value": {
+   "value_text": "UG 2027: UCAS 13 Jan 2027; PGT intakes Feb and Sept 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+    "quote": "should arrive at UCAS by 18:00 (UK time) on 13 January 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.surrey.ac.uk/fees-and-funding/tuition-fees/postgraduate-taught-course-fees-2027-entry",
+    "quote": "Full-time - February 2027 UK £15,800 Overseas £25,900",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Surrey",
+  "name_uz": "Surrey universiteti",
+  "city": "Guildford",
+  "website": "https://www.surrey.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "International Excellence Award (bakalavriat): o'z hisobidan o'qiydigan xalqaro talabalar uchun £5 000 o'qish to'lovidan chegirma (millatidan qat'i nazar, akademik natijalar asosida, ariza orqali). Shuningdek, Vice-Chancellor's Future Leaders Award va fakultet stipendiyalari.",
+  "value": {
+   "value_text": "International Excellence Award (UG): £5,000 fee waiver, self-funded international students, application-based.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "International Excellence Award (£5,000 fee waiver)",
+    "Vice-Chancellor's Future Leaders Award",
+    "Subject undergraduate scholarships"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.surrey.ac.uk/fees-and-funding/scholarships-and-bursaries/international-excellence-award-undergraduate",
+    "quote": "The scholarship is awarded as a £5,000 fee waiver. It is open to self-funded international fee-paying students regardless of nationality or domicile.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Surrey",
+  "name_uz": "Surrey universiteti",
+  "city": "Guildford",
+  "website": "https://www.surrey.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: informatika, sun'iy intellekt, elektr va elektronika, kimyoviy va neft muhandisligi, kimyo, oziq-ovqat fanlari, veterinariya, menejment, mehmonxona va tadbirlar menejmenti (International Event Management), adabiyot; magistraturada Accounting and Finance, Artificial Intelligence va boshqalar.",
+  "value": {
+   "value_text": "Computer Science, AI, Electrical & Electronic Eng, Chemical & Petroleum Eng, Chemistry, Food Science, Vet Medicine, Event/Hospitality Management, Literature; MSc AI, Accounting & Finance.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Computer Science",
+    "Artificial Intelligence MSc",
+    "Electrical and Electronic Engineering",
+    "Chemical and Petroleum Engineering",
+    "Veterinary Medicine and Science",
+    "International Event Management",
+    "Accounting and Finance MSc"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.surrey.ac.uk/fees-and-funding/tuition-fees/undergraduate-2027-entry",
+    "quote": "International Event Management BSc (Hons) Course length 3 years UK £10,050 Overseas £23,800",
+    "language": "en"
+   },
+   {
+    "url": "https://www.surrey.ac.uk/fees-and-funding/tuition-fees/postgraduate-taught-course-fees-2027-entry",
+    "quote": "Accounting and Finance MSc Full-time - September 2027 UK £15,600 Overseas £25,800",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Sussex",
+  "name_uz": "Sasseks universiteti",
+  "city": "Brighton",
+  "website": "https://www.sussex.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.sussex.ac.uk/ ; O'zbekistonlik abituriyentlar uchun sahifa: sussex.ac.uk/study/international-students/information-by-country/uzbekistan.",
+  "value": {
+   "value_text": "https://www.sussex.ac.uk/study/international-students/information-by-country/uzbekistan",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sussex.ac.uk/study/international-students/information-by-country/uzbekistan",
+    "quote": "Uzbekistan Find out how to apply to Sussex. Discover more about life as a student at our University and the support available to you.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Sussex",
+  "name_uz": "Sasseks universiteti",
+  "city": "Brighton",
+  "website": "https://www.sussex.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun 2027-yil sentabr qabuli (kurs sahifalari bo'yicha): bakalavriat — BA English, BSc Economics yiliga £24 200; BSc Computer Science £28 100; magistratura — International Business and Development MSc £25 700 (kunduzgi). To'lov har yili oshishi mumkin.",
+  "value": {
+   "value_text": "International Sept 2027: UG £24,200 (English, Economics) - £28,100 (Computer Science); MSc Intl Business & Development £25,700.",
+   "number_min": 24200,
+   "number_max": 28100,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sussex.ac.uk/study/undergraduate/courses/computer-science-bsc",
+    "quote": "International students £28,100 per year",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sussex.ac.uk/study/undergraduate/courses/english-ba",
+    "quote": "International students £24,200 per year",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sussex.ac.uk/study/masters/courses/international-business-and-development-msc",
+    "quote": "International students £25,700 per year for full-time students",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sussex.ac.uk/study/undergraduate/courses/computer-science-bsc",
+    "quote": "This course starts in September 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Sussex",
+  "name_uz": "Sasseks universiteti",
+  "city": "Brighton",
+  "website": "https://www.sussex.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavriat: O'zbekiston umumiy o'rta ta'lim attestati (11-sinf) bilan avval xalqaro foundation yili (International Study Centre) talab qilinadi; tan olingan OTMda 2 yil yaxshi baholar bilan o'qiganlar 2-kursga o'tishi mumkin (huquq, psixologiya, ijtimoiy ish bundan mustasno). Magistratura: mutaxassis diplomi, o'rtacha baho taxminan 70%. Ingliz tili: IELTS 6.0, har bir qismdan 5.5 (PhD uchun 6.5/6.0).",
+  "value": {
+   "value_text": "UG: Uzbek attestat -> international foundation year; Bakalavr 2 years -> Year 2 entry. PGT: specialist diploma avg 70%. IELTS 6.0 (5.5).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sussex.ac.uk/study/international-students/information-by-country/uzbekistan",
+    "quote": "In addition to this qualification, applicants require a foundation year for entry into Year 1.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sussex.ac.uk/study/international-students/information-by-country/uzbekistan",
+    "quote": "A specialist diploma is required, with an average mark of 70% depending on your chosen Masters course.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sussex.ac.uk/study/international-students/information-by-country/uzbekistan",
+    "quote": "Typical offers for undergraduate and foundation year courses include a standard overall IELTS score of 6.0, with a minimum of 5.5 in each of the four components.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Sussex",
+  "name_uz": "Sasseks universiteti",
+  "city": "Brighton",
+  "website": "https://www.sussex.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil sentabr qabuli (bakalavriat): UCAS 'equal consideration' muddati — 2027-yil 13-yanvar, 18:00 (UK vaqti). Magistratura arizalari dasturlar bo'yicha qabul qilinadi.",
+  "value": {
+   "value_text": "UG 2027: UCAS 13 Jan 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+    "quote": "should arrive at UCAS by 18:00 (UK time) on 13 January 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Sussex",
+  "name_uz": "Sasseks universiteti",
+  "city": "Brighton",
+  "website": "https://www.sussex.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "Xalqaro bakalavrlar uchun: Chancellor's International Scholarship — birinchi yil £5 000; Global Flourishing Scholarship — birinchi yil to'lovidan £5 000 chegirma; Sussex IFY Progression Scholarship — har yili £3 000 (foundation yilidan o'tganlar uchun).",
+  "value": {
+   "value_text": "Chancellor's International Scholarship £5,000 (1st year); Global Flourishing Scholarship £5,000; Sussex IFY Progression Scholarship £3,000/yr.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Chancellor's International Scholarship (£5,000, 1st year)",
+    "Global Flourishing Scholarship (£5,000)",
+    "Sussex IFY Progression Scholarship (£3,000/year)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sussex.ac.uk/study/undergraduate/courses/computer-science-bsc",
+    "quote": "Chancellor's International Scholarship £5,000 in the first year of full-time study",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sussex.ac.uk/study/undergraduate/courses/computer-science-bsc",
+    "quote": "Global Flourishing Scholarship £5,000 discount on the first year of tuition fees Find out more Sussex IFY Progression Scholarship £3,000 for each year of study at Sussex",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Queen's University Belfast",
+  "name_uz": "Belfast Qirolicha universiteti",
+  "city": "Belfast",
+  "website": "https://www.qub.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.qub.ac.uk/ ; O'zbekistonlik abituriyentlar uchun sahifa: qub.ac.uk/Study/international-students/your-country/uzbekistan/ (O'zbekiston bo'yicha xalqaro xodim bilan bog'lanish imkoni bor).",
+  "value": {
+   "value_text": "https://www.qub.ac.uk/Study/international-students/your-country/uzbekistan/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.qub.ac.uk/Study/international-students/your-country/uzbekistan/",
+    "quote": "Queen's University Belfast welcomes students from Uzbekistan and from all over the world.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Queen's University Belfast",
+  "name_uz": "Belfast Qirolicha universiteti",
+  "city": "Belfast",
+  "website": "https://www.qub.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun 2027/28 (birinchi marta o'qishga kiruvchilar), yiliga: Fee Rate 1 (auditoriya kurslari) £24 600; Fee Rate 2 (laboratoriya) £28 500; Fee Rate 3 (tibbiyot oldi) £39 990 (+ klinik amaliyot to'lovi). Biznes maktabi magistraturasi (MSc Accounting and Finance, Finance, Business Analytics va boshq.) £27 800, MBA £25 000.",
+  "value": {
+   "value_text": "International 2027/28: Rate 1 £24,600; Rate 2 £28,500; Rate 3 £39,990; QBS MSc £27,800; MBA £25,000.",
+   "number_min": 24600,
+   "number_max": 39990,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.qub.ac.uk/Study/international-students/tuition-fees/",
+    "quote": "Fee Rate 1 (classroom based courses) 24,600 32,930 Fee Rate 2 (laboratory) 28,500 38,146 Fee Rate 3 (pre-clinical) 39,990",
+    "language": "en"
+   },
+   {
+    "url": "https://www.qub.ac.uk/Study/international-students/tuition-fees/",
+    "quote": "MSc Accounting and Finance 27,800 37,195",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Queen's University Belfast",
+  "name_uz": "Belfast Qirolicha universiteti",
+  "city": "Belfast",
+  "website": "https://www.qub.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavriat: O'zbekiston o'rta ma'lumot shahodatnomasi 'yaxshi' baholar bilan VA tan olingan foundation dasturini muvaffaqiyatli tugatish; yoki 3 ta A-level; yoki IB 30–36 ball. Magistratura: odatda UK 2:1 yoki 2:2; 2:1 ekvivalenti — 4 yillik mutaxassis diplomi, bakalavr yoki magistr diplomi 80% va undan yuqori. Ingliz tili sertifikati talab qilinadi.",
+  "value": {
+   "value_text": "UG: Uzbek certificate 'Good' + recognised foundation; or 3 A-levels; or IB 30-36. PGT: 2:1 = Uzbek 4-year degree 80%+.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.qub.ac.uk/Study/international-students/your-country/uzbekistan/",
+    "quote": "Successful completion of the Certificate of Completed Secondary Education (O'rta Ma 'Lumot To'g'risida Shahodatnoma) with 'Good', plus successful completion of a recognised Foundation Programme.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.qub.ac.uk/Study/international-students/your-country/uzbekistan/",
+    "quote": "UK Upper Second-Class Honours (2:1) A 4-year Specialist Diploma, Bachelor degree or Magistr Diplomi with 80% or above.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Queen's University Belfast",
+  "name_uz": "Belfast Qirolicha universiteti",
+  "city": "Belfast",
+  "website": "https://www.qub.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil sentabr qabuli (bakalavriat): UCAS 'equal consideration' muddati — 2027-yil 13-yanvar, 18:00 (UK vaqti); tibbiyot/stomatologiya — 2026-yil 15-oktabr. Magistratura arizalari dasturlar bo'yicha qabul qilinadi.",
+  "value": {
+   "value_text": "UG 2027: UCAS 13 Jan 2027 (medicine 15 Oct 2026).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+    "quote": "should arrive at UCAS by 18:00 (UK time) on 13 January 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Queen's University Belfast",
+  "name_uz": "Belfast Qirolicha universiteti",
+  "city": "Belfast",
+  "website": "https://www.qub.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "Xalqaro talabalar uchun avtomatik stipendiyalar (ariza shart emas): bakalavriat — International Office £3 500 (Fee rate 1) yoki £4 000 (Fee rate 2), birinchi yil to'lovidan chegiriladi; erta to'lov uchun £1 500; Vice-Chancellor's stipendiyasi — 4 yilgacha 50% (ariza, 4 ta o'rin). Magistratura — International Office £2 000–£5 000, Queen's Business School £5 000 (MBA bundan mustasno).",
+  "value": {
+   "value_text": "UG: International Office £3,500/£4,000 automatic; Early Confirmation £1,500; VC's 50% up to 4 yrs. PG: £2,000-£5,000; QBS £5,000.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "International Office Scholarship UG (£3,500-£4,000)",
+    "Early Confirmation (£1,500)",
+    "Vice-Chancellor's Scholarship (50%, up to 4 years)",
+    "International Office PG (£2,000-£5,000)",
+    "Queen's Business School (£5,000)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.qub.ac.uk/Study/international-students/your-country/uzbekistan/",
+    "quote": "International Office(Fee rate 1) * £3,500 No - Automatically deducted from first year International Office (Fee rate 2) £4,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.qub.ac.uk/Study/international-students/your-country/uzbekistan/",
+    "quote": "International Office *** £2,000-£5,000 (depending on course) No - Automatically deducted from first year Queen's Business School £5,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Queen's University Belfast",
+  "name_uz": "Belfast Qirolicha universiteti",
+  "city": "Belfast",
+  "website": "https://www.qub.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: auditoriya va laboratoriya yo'nalishlaridagi bakalavriat (muhandislik, informatika, tibbiyot, huquq va h.k.); Queen's Business School magistraturalari — Accounting and Finance, Business Analytics, Finance, International Business, Management, Marketing, Actuarial Science, Financial Analytics, MBA; MSc International Public Policy.",
+  "value": {
+   "value_text": "QBS MSc: Accounting & Finance, Business Analytics, Finance, International Business, Management, Marketing, Actuarial Science, MBA; MSc International Public Policy.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Accounting and Finance",
+    "MSc Business Analytics",
+    "MSc Finance",
+    "MSc International Business",
+    "MSc Management",
+    "MSc Actuarial Science",
+    "MBA",
+    "MSc International Public Policy"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.qub.ac.uk/Study/international-students/tuition-fees/",
+    "quote": "MSc International Business 27,800 37,195 MSc Management 27,800 37,195 MSc Marketing 27,800 37,195",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Reading",
+  "name_uz": "Reding universiteti",
+  "city": "Reading",
+  "website": "https://www.reading.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.reading.ac.uk/ ; O'zbekistonlik abituriyentlar uchun sahifa: reading.ac.uk/ready-to-study/international-and-eu/country-specific-information/country-specific-uzbekistan. Henley Business School shu universitet tarkibida.",
+  "value": {
+   "value_text": "https://www.reading.ac.uk/ready-to-study/international-and-eu/country-specific-information/country-specific-uzbekistan",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.reading.ac.uk/ready-to-study/international-and-eu/country-specific-information/country-specific-uzbekistan",
+    "quote": "View our entry requirements for students from Uzbekistan",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Reading",
+  "name_uz": "Reding universiteti",
+  "city": "Reading",
+  "website": "https://www.reading.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun 2027/28 standart bakalavriat to'lovi: laboratoriyasiz kurslar yiliga £26 850, laboratoriya/ustaxona kurslari £31 800; integratsiyalashgan xalqaro foundation yili (1-yil) £23 850. (2026/27: £25 850 / £30 650 / £23 000.) Magistratura narxi kurs sahifasida.",
+  "value": {
+   "value_text": "International UG 2027/28: £26,850 non-lab, £31,800 lab; integrated foundation year £23,850.",
+   "number_min": 23850,
+   "number_max": 31800,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.reading.ac.uk/ready-to-study/study/Fees-and-funding/fees-and-funding-ug/international-undergraduate-student-fees",
+    "quote": "For 2027/28 , standard fees for international students are: £26,850 a year for non-laboratory courses £31,800 a year for subjects with significant laboratory study or workshop content £23,850 for the first year of an integrated international foundation year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Reading",
+  "name_uz": "Reding universiteti",
+  "city": "Reading",
+  "website": "https://www.reading.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "O'zbekistonlik abituriyentlar uchun: International Foundation Programme — o'rta maxsus ta'lim diplomi 3.8/5.0 bilan; bakalavriat — avval International Foundation Programme yoki boshqa qabul qilinadigan malaka (A-level, IB) talab qilinadi; magistratura — Diplomi (mutaxassis yoki bakalavr) yoki Magistr, umumiy baho 'qoniqarli'–'yaxshi' yoki 65%–75%.",
+  "value": {
+   "value_text": "Uzbekistan: IFP with specialised secondary diploma 3.8/5; UG requires IFP or other accepted qualification; PGT Diplomi/Magistr 65-75%.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.reading.ac.uk/ready-to-study/international-and-eu/country-specific-information/country-specific-uzbekistan",
+    "quote": "International Foundation Programme Diploma of Specialised Secondary Education Certificate with a 3.8/5.0. Undergraduate Degree International Foundation Programme required",
+    "language": "en"
+   },
+   {
+    "url": "https://www.reading.ac.uk/ready-to-study/international-and-eu/country-specific-information/country-specific-uzbekistan",
+    "quote": "Diplomi (Specialist or Bakalavr) or Magistr (Masters) with an overall score between Satisfactory and Good or 65% to 75%.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Reading",
+  "name_uz": "Reding universiteti",
+  "city": "Reading",
+  "website": "https://www.reading.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil sentabr qabuli (bakalavriat): UCAS 'equal consideration' muddati — 2027-yil 13-yanvar, 18:00 (UK vaqti). Undergraduate Excellence Scholarship bosqichlari: 2026-yil 31-dekabr, 2027-yil 31-mart, 30-iyun, 20-avgust. Magistratura arizalari dasturlar bo'yicha.",
+  "value": {
+   "value_text": "UG 2027: UCAS 13 Jan 2027; UG scholarship rounds 31 Dec 2026, 31 Mar, 30 Jun, 20 Aug 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+    "quote": "should arrive at UCAS by 18:00 (UK time) on 13 January 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.reading.ac.uk/ready-to-study/international-and-eu/international-scholarships",
+    "quote": "Application deadline: Round 1 - 31 December 2026 Round 2 - 31 March 2027 Round 3 - 30 June 2027 Round 4 - 20 August 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Reading",
+  "name_uz": "Reding universiteti",
+  "city": "Reading",
+  "website": "https://www.reading.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "Undergraduate Excellence Scholarship — xalqaro talabalar uchun har yili £5 000 o'qish to'lovidan chegirma (4 bosqichli ariza); Master's Excellence Scholarship 2027/28 — akademik natijalarga qarab £4 000–£10 000 chegirma (avtomatik ko'rib chiqiladi); International Foundation Excellence Scholarship — £5 000.",
+  "value": {
+   "value_text": "UG Excellence Scholarship £5,000/yr; Master's Excellence Scholarship 2027/28 £4,000-£10,000 automatic; IFP Excellence £5,000.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Undergraduate Excellence Scholarship (£5,000/year)",
+    "Master's Excellence Scholarship (£4,000-£10,000)",
+    "International Foundation Excellence Scholarship (£5,000)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.reading.ac.uk/ready-to-study/international-and-eu/international-scholarships",
+    "quote": "£5,000 tuition fee reduction per year, for international fee-payers.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.reading.ac.uk/ready-to-study/international-and-eu/international-scholarships",
+    "quote": "Application deadline: No deadline – eligible students are automatically considered £4,000–£10,000 tuition fee reduction for international fee-paying students, based on academic achievement.",
+    "language": "en"
+   }
+  ]
+ }
+]

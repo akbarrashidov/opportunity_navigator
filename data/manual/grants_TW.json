@@ -1,0 +1,809 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "Taiwan Scholarship (Ministry of Education)",
+  "name_uz": "Tayvan stipendiyasi (Ta'lim vazirligi, MOE)",
+  "provider": "Ministry of Education, Taiwan",
+  "website": "https://taiwanscholarship.moe.gov.tw/",
+  "attribute": "provider",
+  "value_uz": "Tayvan Ta'lim vazirligi (MOE); arizalar xorijdagi Tayvan vakolatxonalari orqali.",
+  "value": {
+   "value_text": "Ministry of Education, Taiwan (via representative offices)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://edu.law.moe.gov.tw/EngLawContent.aspx?id=20492&lan=E",
+    "quote": "Operation Directions Governing the Ministry of Education Taiwan Scholarships",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "Taiwan Scholarship (Ministry of Education)",
+  "name_uz": "Tayvan stipendiyasi (Ta'lim vazirligi, MOE)",
+  "provider": "Ministry of Education, Taiwan",
+  "website": "https://taiwanscholarship.moe.gov.tw/",
+  "attribute": "official_url",
+  "value_uz": "https://taiwanscholarship.moe.gov.tw/ (qoidalar: edu.law.moe.gov.tw)",
+  "value": {
+   "value_text": "https://taiwanscholarship.moe.gov.tw/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://edu.law.moe.gov.tw/EngLawContent.aspx?id=20492&lan=E",
+    "quote": "Operation Directions Governing the Ministry of Education Taiwan Scholarships",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "Taiwan Scholarship (Ministry of Education)",
+  "name_uz": "Tayvan stipendiyasi (Ta'lim vazirligi, MOE)",
+  "provider": "Ministry of Education, Taiwan",
+  "website": "https://taiwanscholarship.moe.gov.tw/",
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovi semestriga 40 000 NTD gacha + oylik stipendiya.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://edu.law.moe.gov.tw/EngLawContent.aspx?id=20492&lan=E",
+    "quote": "The MOE will pay up to NTD 40,000 each semester for each scholarship recipient approved tuition and miscellaneous expenses",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "Taiwan Scholarship (Ministry of Education)",
+  "name_uz": "Tayvan stipendiyasi (Ta'lim vazirligi, MOE)",
+  "provider": "Ministry of Education, Taiwan",
+  "website": "https://taiwanscholarship.moe.gov.tw/",
+  "attribute": "amount",
+  "value_uz": "Oylik stipendiya: bakalavr 15 000 NTD, magistr/PhD 20 000 NTD; o'qish to'lovi semestriga 40 000 NTD gacha (ortig'ini talaba to'laydi). Muddat: bakalavr 4, magistr 2, PhD 4 yil (jami 5 yildan oshmaydi).",
+  "value": {
+   "value_text": "NT$15,000/month (bachelor), NT$20,000/month (master/PhD) + tuition up to NT$40,000/semester.",
+   "number_min": 15000,
+   "number_max": 20000,
+   "unit": "TWD/month",
+   "currency": "TWD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://edu.law.moe.gov.tw/EngLawContent.aspx?id=20492&lan=E",
+    "quote": "The MOE provides each scholarship recipient undertaking a bachelor’s degree a monthly stipend of NTD 15,000; it provides each scholarship recipient undertaking a master's degree or doctorate studies a monthly stipend of NTD 20,000.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "Taiwan Scholarship (Ministry of Education)",
+  "name_uz": "Tayvan stipendiyasi (Ta'lim vazirligi, MOE)",
+  "provider": "Ministry of Education, Taiwan",
+  "website": "https://taiwanscholarship.moe.gov.tw/",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr, magistr, PhD.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://edu.law.moe.gov.tw/EngLawContent.aspx?id=20492&lan=E",
+    "quote": "four years for bachelor's degree programs, two years for master's degree programs, and four years for doctorate programs",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "Taiwan Scholarship (Ministry of Education)",
+  "name_uz": "Tayvan stipendiyasi (Ta'lim vazirligi, MOE)",
+  "provider": "Ministry of Education, Taiwan",
+  "website": "https://taiwanscholarship.moe.gov.tw/",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://edu.law.moe.gov.tw/EngLawContent.aspx?id=20492&lan=E",
+    "quote": "Each applicant shall be a foreign national who has a graduation certificate or diploma from a secondary school or post-secondary educational institution",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "Taiwan Scholarship (Ministry of Education)",
+  "name_uz": "Tayvan stipendiyasi (Ta'lim vazirligi, MOE)",
+  "provider": "Ministry of Education, Taiwan",
+  "website": "https://taiwanscholarship.moe.gov.tw/",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Qisman/ehtimoliy: har qanday chet el fuqarosi ariza bera oladi, lekin ariza fuqarolik mamlakatini qamrab olgan Tayvan vakolatxonasi orqali topshiriladi. O'zbekistonda Tayvan vakolatxonasi yo'q – o'zbek abituriyent qaysi vakolatxona (masalan, Moskvadagi Taipei-Moscow komissiyasi) qabul qilishini oldindan aniqlashi kerak; kvota vakolatxonaga bog'liq.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://edu.law.moe.gov.tw/EngLawContent.aspx?id=20492&lan=E",
+    "quote": "Each applicant shall be a foreign national who has a graduation certificate or diploma from a secondary school or post-secondary educational institution, an excellent academic record, and be of good moral character.",
+    "language": "en"
+   },
+   {
+    "url": "https://edu.law.moe.gov.tw/EngLawContent.aspx?id=20492&lan=E",
+    "quote": "entative office in their country of nationality or that is also responsible for handling applications from citizens of the applicant’s country.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "Taiwan Scholarship (Ministry of Education)",
+  "name_uz": "Tayvan stipendiyasi (Ta'lim vazirligi, MOE)",
+  "provider": "Ministry of Education, Taiwan",
+  "website": "https://taiwanscholarship.moe.gov.tw/",
+  "attribute": "deadline",
+  "value_uz": "Har yili: vakolatxonalar qoidalarni 31-yanvargacha e'lon qiladi; ariza odatda fevral–mart/aprel (2026-yilda ko'p vakolatxonalarda mart oxiri – aprel). Bundan tashqari universitetga alohida (uning muddatida) ariza topshiriladi.",
+  "value": {
+   "value_text": "Yearly; guidelines by 31 Jan, applications ~Feb–Apr via representative office.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://edu.law.moe.gov.tw/EngLawContent.aspx?id=20492&lan=E",
+    "quote": "publicly available in both Chinese and the local language(s) by January 31 each year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "Taiwan Scholarship (Ministry of Education)",
+  "name_uz": "Tayvan stipendiyasi (Ta'lim vazirligi, MOE)",
+  "provider": "Ministry of Education, Taiwan",
+  "website": "https://taiwanscholarship.moe.gov.tw/",
+  "attribute": "required_documents",
+  "value_uz": "Vakolatxona ariza shakli, pasport nusxasi, oxirgi diplom va transkript, Tayvan universitetiga ariza isboti, til sertifikati (xitoy dasturlari uchun TOCFL; ingliz dasturlari uchun ingliz tili), tavsiyanomalar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Application form",
+    "Passport copy",
+    "Diploma and transcripts",
+    "Proof of application to Taiwanese university",
+    "Language certificates (TOCFL/English)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://edu.law.moe.gov.tw/EngLawContent.aspx?id=20492&lan=E",
+    "quote": "A Taiwan Scholarship application form (each representative office designs the application form it uses). 2. A photocopy of the applicant’s passport or other documentary evidence of their nationality.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "Taiwan Scholarship (Ministry of Education)",
+  "name_uz": "Tayvan stipendiyasi (Ta'lim vazirligi, MOE)",
+  "provider": "Ministry of Education, Taiwan",
+  "website": "https://taiwanscholarship.moe.gov.tw/",
+  "attribute": "selection_process",
+  "value_uz": "Vakolatxona mahalliy hamkorlar bilan tanlov o'tkazadi (Tayvan va o'z mamlakati rivojiga hissa qo'shish salohiyati baholanadi); stipendiya qabulni kafolatlamaydi – universitetga alohida qabul kerak.",
+  "value": {
+   "value_text": "Selection by representative office; separate university admission needed.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://edu.law.moe.gov.tw/EngLawContent.aspx?id=20492&lan=E",
+    "quote": "Each local representative office shall take into account whether each scholarship recipient would be able to contribute to Taiwan’s national development",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "TaiwanICDF International Higher Education Scholarship",
+  "name_uz": "TaiwanICDF xalqaro oliy ta'lim stipendiyasi",
+  "provider": "International Cooperation and Development Fund (TaiwanICDF)",
+  "website": "https://www.icdf.org.tw/",
+  "attribute": "provider",
+  "value_uz": "TaiwanICDF (Xalqaro hamkorlik va rivojlanish fondi).",
+  "value": {
+   "value_text": "TaiwanICDF",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://imba.nccu.edu.tw/uploads/asset/data/6571970d311fc8233049043d/ICDF_2024_Application_Guidebook.pdf",
+    "quote": "Be a citizen of a country on the List of Countries Eligible for TaiwanICDF Scholarship",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "TaiwanICDF International Higher Education Scholarship",
+  "name_uz": "TaiwanICDF xalqaro oliy ta'lim stipendiyasi",
+  "provider": "International Cooperation and Development Fund (TaiwanICDF)",
+  "website": "https://www.icdf.org.tw/",
+  "attribute": "coverage",
+  "value_uz": "To'liq: aviabilet, yotoqxona, o'qish va kredit to'lovlari, sug'urta, darsliklar, oylik nafaqa.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://imba.nccu.edu.tw/uploads/asset/data/6571970d311fc8233049043d/ICDF_2024_Application_Guidebook.pdf",
+    "quote": "The total scholarship, including airfare (round-trip), housing, tuition, credit fees, insurance, textbook costs and a monthly allowance will be provided by the TaiwanICDF",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "TaiwanICDF International Higher Education Scholarship",
+  "name_uz": "TaiwanICDF xalqaro oliy ta'lim stipendiyasi",
+  "provider": "International Cooperation and Development Fund (TaiwanICDF)",
+  "website": "https://www.icdf.org.tw/",
+  "attribute": "amount",
+  "value_uz": "Oylik nafaqa: magistr 18 000 NTD, PhD 20 000 NTD (2024 qo'llanmasi).",
+  "value": {
+   "value_text": "NT$18,000/month (master), NT$20,000 (PhD).",
+   "number_min": 18000,
+   "number_max": 20000,
+   "unit": "TWD/month",
+   "currency": "TWD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://imba.nccu.edu.tw/uploads/asset/data/6571970d311fc8233049043d/ICDF_2024_Application_Guidebook.pdf",
+    "quote": "Each student shall receive NT$18,000 per month during the period of the program",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "TaiwanICDF International Higher Education Scholarship",
+  "name_uz": "TaiwanICDF xalqaro oliy ta'lim stipendiyasi",
+  "provider": "International Cooperation and Development Fund (TaiwanICDF)",
+  "website": "https://www.icdf.org.tw/",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr, magistr, PhD (hamkor universitetlardagi maxsus ingliz tilidagi dasturlar).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://imba.nccu.edu.tw/uploads/asset/data/6571970d311fc8233049043d/ICDF_2024_Application_Guidebook.pdf",
+    "quote": "Programs offered for application in 2024 Ph.D. & Doctorate Programs",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "TaiwanICDF International Higher Education Scholarship",
+  "name_uz": "TaiwanICDF xalqaro oliy ta'lim stipendiyasi",
+  "provider": "International Cooperation and Development Fund (TaiwanICDF)",
+  "website": "https://www.icdf.org.tw/",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Yo'q – faqat 'TaiwanICDF stipendiyasiga loyiq mamlakatlar ro'yxati'dagi fuqarolar; 2024 ro'yxatida O'zbekiston yo'q (G'arbiy Osiyodan faqat Iordaniya, Mo'g'uliston, Rossiya, Turkiya). Har yili ro'yxatni tekshirish kerak.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": false
+  },
+  "sources": [
+   {
+    "url": "https://imba.nccu.edu.tw/uploads/asset/data/6571970d311fc8233049043d/ICDF_2024_Application_Guidebook.pdf",
+    "quote": "Be a citizen of a country on the List of Countries Eligible for TaiwanICDF Scholarship",
+    "language": "en"
+   },
+   {
+    "url": "https://imba.nccu.edu.tw/uploads/asset/data/6571970d311fc8233049043d/ICDF_2024_Application_Guidebook.pdf",
+    "quote": "West Asia Africa Caribbean Fiji India Indonesia Laos Malaysia",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "TaiwanICDF International Higher Education Scholarship",
+  "name_uz": "TaiwanICDF xalqaro oliy ta'lim stipendiyasi",
+  "provider": "International Cooperation and Development Fund (TaiwanICDF)",
+  "website": "https://www.icdf.org.tw/",
+  "attribute": "deadline",
+  "value_uz": "Har yili 1-dekabr – 15-mart onlayn (2024: 2023-yil 1-dekabr – 2024-yil 15-mart; 2027 tsikli taxminan 2026-yil 1-dekabr – 2027-yil 15-mart).",
+  "value": {
+   "value_text": "Dec 1 – Mar 15 yearly.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2024-03-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://imba.nccu.edu.tw/uploads/asset/data/6571970d311fc8233049043d/ICDF_2024_Application_Guidebook.pdf",
+    "quote": "For the 2024 Scholarship program, the application period runs from December 1, 2023 to March 15, 2024.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "TaiwanICDF International Higher Education Scholarship",
+  "name_uz": "TaiwanICDF xalqaro oliy ta'lim stipendiyasi",
+  "provider": "International Cooperation and Development Fund (TaiwanICDF)",
+  "website": "https://www.icdf.org.tw/",
+  "attribute": "min_ielts",
+  "value_uz": "TOEFL yoki boshqa tan olingan ingliz tili sertifikati (yoki to'liq ingliz tilida o'qiganlik hujjati).",
+  "value": {
+   "value_text": "TOEFL or recognised English test.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://imba.nccu.edu.tw/uploads/asset/data/6571970d311fc8233049043d/ICDF_2024_Application_Guidebook.pdf",
+    "quote": "This means a TOEFL test score or that of another recognized English proficiency exam",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "NCKU Distinguished International Student Scholarship",
+  "name_uz": "NCKU a'lochi xalqaro talabalar stipendiyasi",
+  "provider": "National Cheng Kung University",
+  "website": "https://oia.ncku.edu.tw/",
+  "university": "National Cheng Kung University",
+  "attribute": "provider",
+  "value_uz": "Chen Kung milliy universiteti (NCKU).",
+  "value": {
+   "value_text": "National Cheng Kung University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://pt.ncku.edu.tw/var/file/178/1178/img/325820935.pdf",
+    "quote": "NCKU Distinguished International Student Scholarship awardees could also be granted with Department scholarship.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "NCKU Distinguished International Student Scholarship",
+  "name_uz": "NCKU a'lochi xalqaro talabalar stipendiyasi",
+  "provider": "National Cheng Kung University",
+  "website": "https://oia.ncku.edu.tw/",
+  "university": "National Cheng Kung University",
+  "attribute": "coverage",
+  "value_uz": "Qisman/to'liq – universitet ichki stipendiyasi (to'lovdan ozod qilish va/yoki nafaqa), kafedra stipendiyasi bilan birga olinishi mumkin; davlat stipendiyalari bilan birga olinmaydi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://pt.ncku.edu.tw/var/file/178/1178/img/325820935.pdf",
+    "quote": "Those who receive scholarships or grants for international students offered by Taiwanese Governmental/agencies are not eligible to receive NCKU scholarships.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "NCKU Distinguished International Student Scholarship",
+  "name_uz": "NCKU a'lochi xalqaro talabalar stipendiyasi",
+  "provider": "National Cheng Kung University",
+  "website": "https://oia.ncku.edu.tw/",
+  "university": "National Cheng Kung University",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr, magistr, PhD (xalqaro daraja talabalari).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://pt.ncku.edu.tw/var/file/178/1178/img/325820935.pdf",
+    "quote": "There are three types of scholarships : 1. NCKU scholarships, 2. Industries Collaboration Scholarships, 3. Government Scholarships.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "NCKU Distinguished International Student Scholarship",
+  "name_uz": "NCKU a'lochi xalqaro talabalar stipendiyasi",
+  "provider": "National Cheng Kung University",
+  "website": "https://oia.ncku.edu.tw/",
+  "university": "National Cheng Kung University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – NCKU'ga qabul qilinadigan barcha xalqaro (chet el fuqarosi) talabalar uchun; nomzodlar video-intervyudan o'tadi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://pt.ncku.edu.tw/var/file/178/1178/img/325820935.pdf",
+    "quote": "Taiwan Scholarship awardee does not guarantee admission. • NCKU Distinguished International Student Scholarship awardees could also be granted with Department scholarship.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "NCKU Distinguished International Student Scholarship",
+  "name_uz": "NCKU a'lochi xalqaro talabalar stipendiyasi",
+  "provider": "National Cheng Kung University",
+  "website": "https://oia.ncku.edu.tw/",
+  "university": "National Cheng Kung University",
+  "attribute": "deadline",
+  "value_uz": "Qabul arizasi bilan: kuzgi qabul muddati 15-mart (2026 tsikli); natijalar iyun boshida stipendiya bilan birga.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-03-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://pt.ncku.edu.tw/var/file/178/1178/img/325820935.pdf",
+    "quote": "Application Deadline 2026年3月15日 March 15, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "NTUST International Student Scholarship",
+  "name_uz": "Taiwan Tech xalqaro talabalar stipendiyasi",
+  "provider": "National Taiwan University of Science and Technology",
+  "website": "https://admissions.ntust.edu.tw/",
+  "university": "National Taiwan University of Science and Technology",
+  "attribute": "provider",
+  "value_uz": "Tayvan milliy fan va texnologiya universiteti (Taiwan Tech).",
+  "value": {
+   "value_text": "NTUST",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2629/784348636.pdf",
+    "quote": "Preliminary Admission Results and the NTUST Scholarship Results Announcement",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "NTUST International Student Scholarship",
+  "name_uz": "Taiwan Tech xalqaro talabalar stipendiyasi",
+  "provider": "National Taiwan University of Science and Technology",
+  "website": "https://admissions.ntust.edu.tw/",
+  "university": "National Taiwan University of Science and Technology",
+  "attribute": "coverage",
+  "value_uz": "Uch daraja: to'liq stipendiya, qisman stipendiya, o'qish to'lovidan ozod qilish.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full",
+    "partial",
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2629/784348636.pdf",
+    "quote": "For those who have been awarded a full scholarship, the final result has already been confirmed. For those who have been awarded a partial scholarship, a tuition fees waiver scholarship",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "NTUST International Student Scholarship",
+  "name_uz": "Taiwan Tech xalqaro talabalar stipendiyasi",
+  "provider": "National Taiwan University of Science and Technology",
+  "website": "https://admissions.ntust.edu.tw/",
+  "university": "National Taiwan University of Science and Technology",
+  "attribute": "eligible_levels",
+  "value_uz": "Magistr va PhD (bakalavr uchun alohida qabul).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2629/784348636.pdf",
+    "quote": "Approved by the 2026-2027 Academic Year Master’s and Doctoral Program Recruitment Committee",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "NTUST International Student Scholarship",
+  "name_uz": "Taiwan Tech xalqaro talabalar stipendiyasi",
+  "provider": "National Taiwan University of Science and Technology",
+  "website": "https://admissions.ntust.edu.tw/",
+  "university": "National Taiwan University of Science and Technology",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – NTUST'ga ariza beruvchi xalqaro abituriyentlar avtomatik ko'rib chiqiladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2629/784348636.pdf",
+    "quote": "Preliminary Admission Results and the NTUST Scholarship Results Announcement",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TW",
+  "recurring": true,
+  "name": "NTUST International Student Scholarship",
+  "name_uz": "Taiwan Tech xalqaro talabalar stipendiyasi",
+  "provider": "National Taiwan University of Science and Technology",
+  "website": "https://admissions.ntust.edu.tw/",
+  "university": "National Taiwan University of Science and Technology",
+  "attribute": "deadline",
+  "value_uz": "2027 bahor qabuli: 2026-yil 11-sentabr (yopilgan); kuzgi qabul uchun yangi muddat universitet saytida.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-09-11",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2629/784348636.pdf",
+    "quote": "Jul. 01, 2026 to Sep.11, 2026 (end at 12:00 noon)",
+    "language": "en"
+   }
+  ]
+ }
+]

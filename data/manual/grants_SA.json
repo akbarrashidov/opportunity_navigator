@@ -1,0 +1,2188 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "Saudi Government Scholarship for International Students (Study in Saudi)",
+  "name_uz": "Saudiya hukumati xalqaro talabalar granti (Study in Saudi)",
+  "provider": "Ministry of Education of Saudi Arabia",
+  "website": "https://studyinsaudi.moe.gov.sa/",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Saudiya Arabistoni Ta'lim vazirligi; grant davlat universitetlari (KSU, KAU, KFUPM, Madina Islom universiteti va b.) orqali beriladi (Vazirlar Kengashining 94-son qarori).",
+  "value": {
+   "value_text": "Saudi Ministry of Education via public universities (Council of Ministers Resolution No. 94).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+    "quote": "their sponsorship as per Council of Ministers Resolution No. (94) dated 29/03/1431 AH.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "Saudi Government Scholarship for International Students (Study in Saudi)",
+  "name_uz": "Saudiya hukumati xalqaro talabalar granti (Study in Saudi)",
+  "provider": "Ministry of Education of Saudi Arabia",
+  "website": "https://studyinsaudi.moe.gov.sa/",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://studyinsaudi.moe.gov.sa/ (Study in Saudi platformasi)",
+  "value": {
+   "value_text": "https://studyinsaudi.moe.gov.sa/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.siasat.com/madinah-university-open-for-overseas-students-3459189/",
+    "quote": "through Saudi Arabia’s “Study in Saudi” platform",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "Saudi Government Scholarship for International Students (Study in Saudi)",
+  "name_uz": "Saudiya hukumati xalqaro talabalar granti (Study in Saudi)",
+  "provider": "Ministry of Education of Saudi Arabia",
+  "website": "https://studyinsaudi.moe.gov.sa/",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: bepul o'qish, oylik stipendiya, yotoqxona (bepul yoki imtiyozli), har yili vatanga aviachipta, tibbiy xizmat.",
+  "value": {
+   "value_text": "Full: tuition waiver, stipend, housing, annual airfare, healthcare.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/costs-and-funding",
+    "quote": "At many public universities , the scholarship is built into international admission — free tuition, a stipend, housing, and airfare.",
+    "language": "en"
+   },
+   {
+    "url": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+    "quote": "Monthly stipend. Arrival allowance for scholarship students. Healthcare services for the student.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "Saudi Government Scholarship for International Students (Study in Saudi)",
+  "name_uz": "Saudiya hukumati xalqaro talabalar granti (Study in Saudi)",
+  "provider": "Ministry of Education of Saudi Arabia",
+  "website": "https://studyinsaudi.moe.gov.sa/",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oylik stipendiya universitetga qarab; masalan KSU: fanlar 1 000 SAR, gumanitar 850 SAR, magistratura 900 SAR.",
+  "value": {
+   "value_text": "Monthly stipend e.g. KSU SAR 850-1,000.",
+   "number_min": 850,
+   "number_max": 1000,
+   "unit": "SAR/month",
+   "currency": "SAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://dar.ksu.edu.sa/en/stipend",
+    "quote": "The stipend amount is (SR 1000) for scientific studies students,(SR 850) for social studies and humanities students, and (SR900) for graduate studies students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "Saudi Government Scholarship for International Students (Study in Saudi)",
+  "name_uz": "Saudiya hukumati xalqaro talabalar granti (Study in Saudi)",
+  "provider": "Ministry of Education of Saudi Arabia",
+  "website": "https://studyinsaudi.moe.gov.sa/",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr, magistratura, PhD.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.siasat.com/madinah-university-open-for-overseas-students-3459189/",
+    "quote": "overseas applicants can apply for undergraduate, postgraduate and research programmes",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "Saudi Government Scholarship for International Students (Study in Saudi)",
+  "name_uz": "Saudiya hukumati xalqaro talabalar granti (Study in Saudi)",
+  "provider": "Ministry of Education of Saudi Arabia",
+  "website": "https://studyinsaudi.moe.gov.sa/",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar (lekin bakalavr asosan arab tilida; ingliz tilida – STEM/ba'zi universitetlar).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/costs-and-funding",
+    "quote": "Public universities commonly admit international students on a scholarship that waives tuition and adds a stipend, housing, and airfare",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "Saudi Government Scholarship for International Students (Study in Saudi)",
+  "name_uz": "Saudiya hukumati xalqaro talabalar granti (Study in Saudi)",
+  "provider": "Ministry of Education of Saudi Arabia",
+  "website": "https://studyinsaudi.moe.gov.sa/",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – Saudiyadan tashqarida yashovchi barcha chet elliklar uchun; lekin o'rinlar millat bo'yicha kvotalangan va ba'zi universitetlar o'z davlatidan ruxsat talab qiladi. O'zbekistonliklar odatda islomshunoslik/arab tili yo'nalishlarida qabul qilinadi.",
+  "value": {
+   "value_text": "Yes: non-Saudis residing outside KSA; seats limited by nationality; home-country approval may be required.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+    "quote": "These are seats allocated to non-Saudi students (male or female) residing outside the Kingdom to study at higher education institutions in the Kingdom of Saudi Arabia.",
+    "language": "en"
+   },
+   {
+    "url": "https://faculty.ksu.edu.sa/sites/default/files/KSU%20Scholarship%20Flyer%20EN.pdf",
+    "quote": "Acceptance is determined by a competitive process and the number of seats available based on nationality.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "Saudi Government Scholarship for International Students (Study in Saudi)",
+  "name_uz": "Saudiya hukumati xalqaro talabalar granti (Study in Saudi)",
+  "provider": "Ministry of Education of Saudi Arabia",
+  "website": "https://studyinsaudi.moe.gov.sa/",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Ariza oynalari universitetga qarab; Study in Saudi orqali odatda bahorda (masalan, Madina Islom universiteti 2026: 21-maygacha). Har yili.",
+  "value": {
+   "value_text": "Spring each year, e.g. 21 May 2026.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-05-21",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.siasat.com/madinah-university-open-for-overseas-students-3459189/",
+    "quote": "Applications open until May 21 through Saudi Arabia’s Study in Saudi platform.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "Saudi Government Scholarship for International Students (Study in Saudi)",
+  "name_uz": "Saudiya hukumati xalqaro talabalar granti (Study in Saudi)",
+  "provider": "Ministry of Education of Saudi Arabia",
+  "website": "https://studyinsaudi.moe.gov.sa/",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Universitetning xalqaro qabul bo'limi yoki Study in Saudi orqali ariza → raqobatli, meritga asoslangan tanlov (millat bo'yicha o'rinlar) → Ta'lim vazirligi tasdig'i → universitet homiyligida viza.",
+  "value": {
+   "value_text": "Apply via university/Study in Saudi; competitive merit selection; MoE approval; visa.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/costs-and-funding",
+    "quote": "You apply through the university's international admissions or a designated scholarship portal, and selection is competitive and merit-based .",
+    "language": "en"
+   },
+   {
+    "url": "https://faculty.ksu.edu.sa/sites/default/files/KSU%20Scholarship%20Flyer%20EN.pdf",
+    "quote": "After receiving final approval form the Ministry of Education and completing the visa-issuing process",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Saud University International Scholarship",
+  "name_uz": "Qirol Saud universiteti xalqaro granti",
+  "provider": "King Saud University",
+  "website": "https://si.ksu.edu.sa/",
+  "recurring": true,
+  "university": "King Saud University",
+  "attribute": "provider",
+  "value_uz": "Qirol Saud universiteti (Riyod).",
+  "value": {
+   "value_text": "King Saud University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://faculty.ksu.edu.sa/sites/default/files/KSU%20Scholarship%20Flyer%20EN.pdf",
+    "quote": "Admission to Bachelor’s Programs for International",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Saud University International Scholarship",
+  "name_uz": "Qirol Saud universiteti xalqaro granti",
+  "provider": "King Saud University",
+  "website": "https://si.ksu.edu.sa/",
+  "recurring": true,
+  "university": "King Saud University",
+  "attribute": "official_url",
+  "value_uz": "https://si.ksu.edu.sa/",
+  "value": {
+   "value_text": "https://si.ksu.edu.sa/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://faculty.ksu.edu.sa/sites/default/files/KSU%20Scholarship%20Flyer%20EN.pdf",
+    "quote": "Apply online through the scholarship admission portal si.ksu.edu.sa.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Saud University International Scholarship",
+  "name_uz": "Qirol Saud universiteti xalqaro granti",
+  "provider": "King Saud University",
+  "website": "https://si.ksu.edu.sa/",
+  "recurring": true,
+  "university": "King Saud University",
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovidan ozod, yotoqxona, chegirmali ovqat, kelishda va har yil oxirida aviachipta, oylik stipendiya, 2 oylik kelish nafaqasi, talaba va oila uchun tibbiy xizmat, 3 oylik bitiruv nafaqasi.",
+  "value": {
+   "value_text": "Full: tuition exemption, housing, discounted meals, flights, stipend, arrival allowance, healthcare.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://faculty.ksu.edu.sa/sites/default/files/KSU%20Scholarship%20Flyer%20EN.pdf",
+    "quote": "Exemption from tuition fees.",
+    "language": "en"
+   },
+   {
+    "url": "https://faculty.ksu.edu.sa/sites/default/files/KSU%20Scholarship%20Flyer%20EN.pdf",
+    "quote": "A monthly stipend to support students throughout their university studies.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Saud University International Scholarship",
+  "name_uz": "Qirol Saud universiteti xalqaro granti",
+  "provider": "King Saud University",
+  "website": "https://si.ksu.edu.sa/",
+  "recurring": true,
+  "university": "King Saud University",
+  "attribute": "amount",
+  "value_uz": "Oylik stipendiya: fanlar 1 000 SAR, gumanitar/ijtimoiy 850 SAR, magistratura 900 SAR.",
+  "value": {
+   "value_text": "SAR 850-1,000/month.",
+   "number_min": 850,
+   "number_max": 1000,
+   "unit": "SAR/month",
+   "currency": "SAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://dar.ksu.edu.sa/en/stipend",
+    "quote": "The stipend amount is (SR 1000) for scientific studies students,(SR 850) for social studies and humanities students, and (SR900) for graduate studies students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Saud University International Scholarship",
+  "name_uz": "Qirol Saud universiteti xalqaro granti",
+  "provider": "King Saud University",
+  "website": "https://si.ksu.edu.sa/",
+  "recurring": true,
+  "university": "King Saud University",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr (asosiy), magistratura.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://faculty.ksu.edu.sa/sites/default/files/KSU%20Scholarship%20Flyer%20EN.pdf",
+    "quote": "Admission to Bachelor’s Programs for International",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Saud University International Scholarship",
+  "name_uz": "Qirol Saud universiteti xalqaro granti",
+  "provider": "King Saud University",
+  "website": "https://si.ksu.edu.sa/",
+  "recurring": true,
+  "university": "King Saud University",
+  "attribute": "eligible_fields",
+  "value_uz": "Ta'lim, gumanitar/ijtimoiy fanlar, huquq, tillar, sport, turizm, san'at, biznes, muhandislik, kompyuter fanlari, arxitektura, qishloq xo'jaligi, shariat.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "education",
+    "humanities",
+    "social_sciences",
+    "law",
+    "arts",
+    "business",
+    "engineering",
+    "it",
+    "agriculture"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://faculty.ksu.edu.sa/sites/default/files/KSU%20Scholarship%20Flyer%20EN.pdf",
+    "quote": "Engineering Computer &Information Sciences Architecture & Planning  Food and Agricultural Sciences Shariah Program",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Saud University International Scholarship",
+  "name_uz": "Qirol Saud universiteti xalqaro granti",
+  "provider": "King Saud University",
+  "website": "https://si.ksu.edu.sa/",
+  "recurring": true,
+  "university": "King Saud University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – xalqaro talabalar uchun ochiq, lekin o'rinlar millat bo'yicha cheklangan; o'z davlatining ruxsati talab qilinishi mumkin; arab tilini bilmaganlar avval arab tili diplomida o'qiydi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://faculty.ksu.edu.sa/sites/default/files/KSU%20Scholarship%20Flyer%20EN.pdf",
+    "quote": "Acceptance is determined by a competitive process and the number of seats available based on nationality.",
+    "language": "en"
+   },
+   {
+    "url": "https://faculty.ksu.edu.sa/sites/default/files/KSU%20Scholarship%20Flyer%20EN.pdf",
+    "quote": "The applicants must obtain approval from their home country's government to study in the Kingdom of",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Saud University International Scholarship",
+  "name_uz": "Qirol Saud universiteti xalqaro granti",
+  "provider": "King Saud University",
+  "website": "https://si.ksu.edu.sa/",
+  "recurring": true,
+  "university": "King Saud University",
+  "attribute": "required_documents",
+  "value_uz": "Attestat (legalizatsiya qilingan), xulq-atvor guvohnomasi, tibbiy ko'rik, pasport, (kerak bo'lsa) o'z davlatidan ruxsat; asl hujjatlar viza olingach topshiriladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Attested school certificate",
+    "Police good-conduct certificate",
+    "Medical examination",
+    "Passport",
+    "Home-government approval (if required)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://faculty.ksu.edu.sa/sites/default/files/KSU%20Scholarship%20Flyer%20EN.pdf",
+    "quote": "Certificates and documents must be authenticated by the competent authorities determined by the university.",
+    "language": "en"
+   },
+   {
+    "url": "https://faculty.ksu.edu.sa/sites/default/files/KSU%20Scholarship%20Flyer%20EN.pdf",
+    "quote": "The applicant must provide a certificate of good conduct from the security authorities in his country.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Saud University International Scholarship",
+  "name_uz": "Qirol Saud universiteti xalqaro granti",
+  "provider": "King Saud University",
+  "website": "https://si.ksu.edu.sa/",
+  "recurring": true,
+  "university": "King Saud University",
+  "attribute": "selection_process",
+  "value_uz": "si.ksu.edu.sa da onlayn ariza → raqobatli tanlov (millat bo'yicha o'rinlar) → Ta'lim vazirligi yakuniy tasdig'i → viza → asl hujjatlarni topshirish. Yosh 17–25, maktabdan keyin ≤5 yil.",
+  "value": {
+   "value_text": "Online application, competitive selection, MoE approval, visa.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://faculty.ksu.edu.sa/sites/default/files/KSU%20Scholarship%20Flyer%20EN.pdf",
+    "quote": "After receiving final approval form the Ministry of Education and completing the visa-issuing process, students must submit the required original documents to the University to finalize their admission and begin their studies.",
+    "language": "en"
+   },
+   {
+    "url": "https://faculty.ksu.edu.sa/sites/default/files/KSU%20Scholarship%20Flyer%20EN.pdf",
+    "quote": "The applicant must be between the ages of 17 and 25 .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Saud University DGS PhD Initiative",
+  "name_uz": "Qirol Saud universiteti PhD tashabbusi (DGS)",
+  "provider": "King Saud University – Deanship of Graduate Studies",
+  "website": "https://dgsinitiative.ksu.edu.sa/",
+  "recurring": true,
+  "university": "King Saud University",
+  "attribute": "provider",
+  "value_uz": "Qirol Saud universiteti Aspirantura dekanati.",
+  "value": {
+   "value_text": "KSU Deanship of Graduate Studies",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://dgsinitiative.ksu.edu.sa/",
+    "quote": "To apply, the initiative has a set of general requirements, set by the Deanship of Graduate Studies, the initiative owner",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Saud University DGS PhD Initiative",
+  "name_uz": "Qirol Saud universiteti PhD tashabbusi (DGS)",
+  "provider": "King Saud University – Deanship of Graduate Studies",
+  "website": "https://dgsinitiative.ksu.edu.sa/",
+  "recurring": true,
+  "university": "King Saud University",
+  "attribute": "official_url",
+  "value_uz": "https://dgsinitiative.ksu.edu.sa/",
+  "value": {
+   "value_text": "https://dgsinitiative.ksu.edu.sa/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://dgsinitiative.ksu.edu.sa/",
+    "quote": "The initiative gives opportunities for exceptionally talented students to purse their PhD",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Saud University DGS PhD Initiative",
+  "name_uz": "Qirol Saud universiteti PhD tashabbusi (DGS)",
+  "provider": "King Saud University – Deanship of Graduate Studies",
+  "website": "https://dgsinitiative.ksu.edu.sa/",
+  "recurring": true,
+  "university": "King Saud University",
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovi, oylik yashash nafaqasi (yiliga 54 000 SAR), kampusda yashash, universitet shifoxonalarida tibbiy xizmat, ko'chib o'tish yordami (3 yil).",
+  "value": {
+   "value_text": "Full: tuition, SAR 54,000/yr allowance, housing, health, relocation.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://dgsinitiative.ksu.edu.sa/",
+    "quote": "Full tuition support Monthly living allowance [a total of 54,000 ($ 14,400) annually] On-campus Housing",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Saud University DGS PhD Initiative",
+  "name_uz": "Qirol Saud universiteti PhD tashabbusi (DGS)",
+  "provider": "King Saud University – Deanship of Graduate Studies",
+  "website": "https://dgsinitiative.ksu.edu.sa/",
+  "recurring": true,
+  "university": "King Saud University",
+  "attribute": "amount",
+  "value_uz": "Yiliga 54 000 SAR (oyiga 4 500 SAR).",
+  "value": {
+   "value_text": "SAR 54,000/yr (SAR 4,500/month).",
+   "number_min": 4500,
+   "number_max": 4500,
+   "unit": "SAR/month",
+   "currency": "SAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://dgsinitiative.ksu.edu.sa/",
+    "quote": "Monthly living allowance [a total of 54,000 ($ 14,400) annually]",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Saud University DGS PhD Initiative",
+  "name_uz": "Qirol Saud universiteti PhD tashabbusi (DGS)",
+  "provider": "King Saud University – Deanship of Graduate Studies",
+  "website": "https://dgsinitiative.ksu.edu.sa/",
+  "recurring": true,
+  "university": "King Saud University",
+  "attribute": "eligible_levels",
+  "value_uz": "PhD.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://dgsinitiative.ksu.edu.sa/",
+    "quote": "Master's degree from an accredited institution",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Saud University DGS PhD Initiative",
+  "name_uz": "Qirol Saud universiteti PhD tashabbusi (DGS)",
+  "provider": "King Saud University – Deanship of Graduate Studies",
+  "website": "https://dgsinitiative.ksu.edu.sa/",
+  "recurring": true,
+  "university": "King Saud University",
+  "attribute": "eligible_fields",
+  "value_uz": "Kompyuter fanlari, muhandislik, fundamental va amaliy fanlar, sog'liqni saqlash va tibbiyot.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "it",
+    "engineering",
+    "natural_sciences",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://dgsinitiative.ksu.edu.sa/",
+    "quote": "Computer Sciences Engineering Basic and Applied Sciences Health and Medical Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Saud University DGS PhD Initiative",
+  "name_uz": "Qirol Saud universiteti PhD tashabbusi (DGS)",
+  "provider": "King Saud University – Deanship of Graduate Studies",
+  "website": "https://dgsinitiative.ksu.edu.sa/",
+  "recurring": true,
+  "university": "King Saud University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – xorijdagi abituriyentlar ham qatnashadi (Study in Saudi orqali hujjat topshiriladi).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://dgsinitiative.ksu.edu.sa/",
+    "quote": "nominated applicants for the next phase (residents of KSA and from abroad) will be communicated with",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Saud University DGS PhD Initiative",
+  "name_uz": "Qirol Saud universiteti PhD tashabbusi (DGS)",
+  "provider": "King Saud University – Deanship of Graduate Studies",
+  "website": "https://dgsinitiative.ksu.edu.sa/",
+  "recurring": true,
+  "university": "King Saud University",
+  "attribute": "min_ielts",
+  "value_uz": "IELTS 6 (yoki TOEFL iBT 61, STEP 85).",
+  "value": {
+   "value_text": null,
+   "number_min": 6,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://dgsinitiative.ksu.edu.sa/",
+    "quote": "minimum TOEFL score of 61 on the IBT (Internet",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Saud University DGS PhD Initiative",
+  "name_uz": "Qirol Saud universiteti PhD tashabbusi (DGS)",
+  "provider": "King Saud University – Deanship of Graduate Studies",
+  "website": "https://dgsinitiative.ksu.edu.sa/",
+  "recurring": true,
+  "university": "King Saud University",
+  "attribute": "deadline",
+  "value_uz": "Oxirgi bosqich: 2025-yil 24-mart – 15-may; keyingi bosqich e'lon qilinadi (sanalarni tekshiring).",
+  "value": {
+   "value_text": "Last phase 24 Mar–15 May 2025; next TBA.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2025-05-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://dgsinitiative.ksu.edu.sa/",
+    "quote": "starting from Monday March 24th,",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KAUST Fellowship",
+  "name_uz": "KAUST stipendiyasi (Fellowship)",
+  "provider": "King Abdullah University of Science and Technology",
+  "website": "https://admissions.kaust.edu.sa/fees-funding",
+  "recurring": true,
+  "university": "King Abdullah University of Science and Technology",
+  "attribute": "provider",
+  "value_uz": "Qirol Abdulla fan va texnologiya universiteti (KAUST).",
+  "value": {
+   "value_text": "KAUST",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.kaust.edu.sa/fees-funding",
+    "quote": "The KAUST Fellowship is designed to ensure that you can focus entirely on your studies and research",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KAUST Fellowship",
+  "name_uz": "KAUST stipendiyasi (Fellowship)",
+  "provider": "King Abdullah University of Science and Technology",
+  "website": "https://admissions.kaust.edu.sa/fees-funding",
+  "recurring": true,
+  "university": "King Abdullah University of Science and Technology",
+  "attribute": "official_url",
+  "value_uz": "https://admissions.kaust.edu.sa/fees-funding",
+  "value": {
+   "value_text": "https://admissions.kaust.edu.sa/fees-funding",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.kaust.edu.sa/fees-funding",
+    "quote": "The KAUST Fellowship is designed to ensure that you can focus entirely on your studies and research",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KAUST Fellowship",
+  "name_uz": "KAUST stipendiyasi (Fellowship)",
+  "provider": "King Abdullah University of Science and Technology",
+  "website": "https://admissions.kaust.edu.sa/fees-funding",
+  "recurring": true,
+  "university": "King Abdullah University of Science and Technology",
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish va laboratoriya to'lovi (35 000 USD/yil gacha), oylik stipendiya, bepul uy, oila bilan tibbiy sug'urta, viza va ko'chish xarajatlari. Qabul qilinganlarning 90%+ oladi.",
+  "value": {
+   "value_text": "Full: tuition, stipend, housing, insurance, relocation.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.kaust.edu.sa/fees-funding",
+    "quote": "Full tuition and bench fee coverage (worth up to USD $35,000 per year)",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.kaust.edu.sa/",
+    "quote": "Over 90% of admitted students receive full tuition support, a monthly stipend, housing, medical coverage, and relocation assistance.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KAUST Fellowship",
+  "name_uz": "KAUST stipendiyasi (Fellowship)",
+  "provider": "King Abdullah University of Science and Technology",
+  "website": "https://admissions.kaust.edu.sa/fees-funding",
+  "recurring": true,
+  "university": "King Abdullah University of Science and Technology",
+  "attribute": "amount",
+  "value_uz": "Stipendiya: MS – 20 000 USD/yil, PhD – 25 000–30 000 USD/yil; umumiy qiymati 70–80 ming USD/yil.",
+  "value": {
+   "value_text": "Stipend USD 20,000/yr (MS), 25,000-30,000 (PhD).",
+   "number_min": 20000,
+   "number_max": 30000,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.kaust.edu.sa/fees-funding",
+    "quote": "A monthly stipend (worth USD $20,000 per year for M.S. students, and USD $25,000 to $30,000 for Ph.D. students depending on qualifications and academic progress)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KAUST Fellowship",
+  "name_uz": "KAUST stipendiyasi (Fellowship)",
+  "provider": "King Abdullah University of Science and Technology",
+  "website": "https://admissions.kaust.edu.sa/fees-funding",
+  "recurring": true,
+  "university": "King Abdullah University of Science and Technology",
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura (MS), MS/PhD, PhD.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines",
+    "quote": "Fall 2027 admission is open to MS, MS/PhD, and PhD applicants.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KAUST Fellowship",
+  "name_uz": "KAUST stipendiyasi (Fellowship)",
+  "provider": "King Abdullah University of Science and Technology",
+  "website": "https://admissions.kaust.edu.sa/fees-funding",
+  "recurring": true,
+  "university": "King Abdullah University of Science and Technology",
+  "attribute": "eligible_fields",
+  "value_uz": "Muhandislik, kompyuter fanlari, tabiiy fanlar, biologiya va bioinjeneriya, o'simlikshunoslik.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "agriculture"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/programs-and-universities",
+    "quote": "KAUST is a graduate-only (Master's and PhD), fully-funded, English-taught, co-educational research university focused on science, engineering, and technology.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KAUST Fellowship",
+  "name_uz": "KAUST stipendiyasi (Fellowship)",
+  "provider": "King Abdullah University of Science and Technology",
+  "website": "https://admissions.kaust.edu.sa/fees-funding",
+  "recurring": true,
+  "university": "King Abdullah University of Science and Technology",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – 100 dan ortiq millat vakillari o'qiydi; fuqarolik cheklovi yo'q.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://admissions.kaust.edu.sa/",
+    "quote": "Live and study alongside students and researchers from 100+ nationali",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KAUST Fellowship",
+  "name_uz": "KAUST stipendiyasi (Fellowship)",
+  "provider": "King Abdullah University of Science and Technology",
+  "website": "https://admissions.kaust.edu.sa/fees-funding",
+  "recurring": true,
+  "university": "King Abdullah University of Science and Technology",
+  "attribute": "min_gpa",
+  "value_uz": "Minimal GPA 3.0/4.0 (5 ballik shkalada ~3.75); qabul qilinganlarning 90% – 3.3 dan yuqori.",
+  "value": {
+   "value_text": "Min GPA 3.0/4.0",
+   "number_min": 3.75,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.kaust.edu.sa/how-to-apply/entry-requirements",
+    "quote": "The minimum permitted GPA is 3.0 on a 4-point scale (or equivalent).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KAUST Fellowship",
+  "name_uz": "KAUST stipendiyasi (Fellowship)",
+  "provider": "King Abdullah University of Science and Technology",
+  "website": "https://admissions.kaust.edu.sa/fees-funding",
+  "recurring": true,
+  "university": "King Abdullah University of Science and Technology",
+  "attribute": "min_ielts",
+  "value_uz": "IELTS Academic 7.0 (har bo'lim ≥6.5).",
+  "value": {
+   "value_text": null,
+   "number_min": 7.0,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.kaust.edu.sa/how-to-apply/entry-requirements",
+    "quote": "Academic International English Language Testing System (Academic IELTS) 7 overall, with at least 6.5 in all individual sections",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KAUST Fellowship",
+  "name_uz": "KAUST stipendiyasi (Fellowship)",
+  "provider": "King Abdullah University of Science and Technology",
+  "website": "https://admissions.kaust.edu.sa/fees-funding",
+  "recurring": true,
+  "university": "King Abdullah University of Science and Technology",
+  "attribute": "deadline",
+  "value_uz": "Kuz 2027: 2-raund muddati 2027-yil 3-yanvar (natija 25-fevral). Har yili bir necha raund (sentyabr, yanvar).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-03",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines",
+    "quote": "Round 2 application deadline 3 January 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KAUST Fellowship",
+  "name_uz": "KAUST stipendiyasi (Fellowship)",
+  "provider": "King Abdullah University of Science and Technology",
+  "website": "https://admissions.kaust.edu.sa/fees-funding",
+  "recurring": true,
+  "university": "King Abdullah University of Science and Technology",
+  "attribute": "selection_process",
+  "value_uz": "Alohida grant arizasi yo'q – qabul qilinsangiz moliyalash avtomatik. Onlayn ariza, transkript, tavsiyanomalar (muddatdan 7 kun ichida), ingliz tili sertifikati; ba'zilar intervyuga chaqiriladi.",
+  "value": {
+   "value_text": "No separate application; funding with admission.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-saudi-arabia/costs-and-funding",
+    "quote": "KAUST funds all admitted graduate students automatically — there is no separate scholarship application.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Abdulaziz University External Scholarship (Graduate)",
+  "name_uz": "Qirol Abdulaziz universiteti tashqi granti (magistratura/PhD)",
+  "provider": "King Abdulaziz University",
+  "website": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+  "recurring": true,
+  "university": "King Abdulaziz University",
+  "attribute": "provider",
+  "value_uz": "Qirol Abdulaziz universiteti (Jidda), Tashqi stipendiyalar bo'limi.",
+  "value": {
+   "value_text": "King Abdulaziz University – External Scholarships Unit",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+    "quote": "Director of External Scholarships Unit",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Abdulaziz University External Scholarship (Graduate)",
+  "name_uz": "Qirol Abdulaziz universiteti tashqi granti (magistratura/PhD)",
+  "provider": "King Abdulaziz University",
+  "website": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+  "recurring": true,
+  "university": "King Abdulaziz University",
+  "attribute": "official_url",
+  "value_uz": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+  "value": {
+   "value_text": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+    "quote": "Fully funded educational scholarships offered to students residing outside the Kingdom of Saudi Arabia who do not hold a residency permit at the time of application.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Abdulaziz University External Scholarship (Graduate)",
+  "name_uz": "Qirol Abdulaziz universiteti tashqi granti (magistratura/PhD)",
+  "provider": "King Abdulaziz University",
+  "website": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+  "recurring": true,
+  "university": "King Abdulaziz University",
+  "attribute": "coverage",
+  "value_uz": "To'liq: oylik stipendiya, kelish nafaqasi, tibbiy xizmat, yotoqxona (bo'sh o'rin bo'lsa), chegirmali ovqat, dissertatsiya nafaqasi, har yili aviachipta; o'qish bepul.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+    "quote": "Fully funded educational scholarships offered to students residing outside the Kingdom of Saudi Arabia",
+    "language": "en"
+   },
+   {
+    "url": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+    "quote": "Annual round-trip airfare to the student’s home country.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Abdulaziz University External Scholarship (Graduate)",
+  "name_uz": "Qirol Abdulaziz universiteti tashqi granti (magistratura/PhD)",
+  "provider": "King Abdulaziz University",
+  "website": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+  "recurring": true,
+  "university": "King Abdulaziz University",
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura va PhD.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+    "quote": "The applicant must not exceed 35 years for PhD programs and 30 years for Master’s programs.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Abdulaziz University External Scholarship (Graduate)",
+  "name_uz": "Qirol Abdulaziz universiteti tashqi granti (magistratura/PhD)",
+  "provider": "King Abdulaziz University",
+  "website": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+  "recurring": true,
+  "university": "King Abdulaziz University",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha KAU magistratura/PhD dasturlari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+    "quote": "View Master’s Programs View PhD Programs",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Abdulaziz University External Scholarship (Graduate)",
+  "name_uz": "Qirol Abdulaziz universiteti tashqi granti (magistratura/PhD)",
+  "provider": "King Abdulaziz University",
+  "website": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+  "recurring": true,
+  "university": "King Abdulaziz University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – Saudiyadan tashqarida yashovchi, rezidentlik ruxsatnomasiga ega bo'lmagan chet elliklar uchun.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+    "quote": "Fully funded educational scholarships offered to students residing outside the Kingdom of Saudi Arabia who do not hold a residency permit at the time of application.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Abdulaziz University External Scholarship (Graduate)",
+  "name_uz": "Qirol Abdulaziz universiteti tashqi granti (magistratura/PhD)",
+  "provider": "King Abdulaziz University",
+  "website": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+  "recurring": true,
+  "university": "King Abdulaziz University",
+  "attribute": "min_ielts",
+  "value_uz": "IELTS 5 (yoki TOEFL iBT 61).",
+  "value": {
+   "value_text": null,
+   "number_min": 5,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+    "quote": "TOEFL (IBT) 61 TOEFL (CBT) 173 TOEFL (PBT) 500 IELTS 5",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "King Abdulaziz University External Scholarship (Graduate)",
+  "name_uz": "Qirol Abdulaziz universiteti tashqi granti (magistratura/PhD)",
+  "provider": "King Abdulaziz University",
+  "website": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+  "recurring": true,
+  "university": "King Abdulaziz University",
+  "attribute": "required_documents",
+  "value_uz": "Tan olingan diplom ('juda yaxshi' baho), 2 ta akademik tavsiyanoma, ingliz tili sertifikati, tibbiy yaroqlilik va xulq-atvor hujjatlari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Degree certificate (Very Good)",
+    "2 academic recommendations",
+    "English test (IELTS 5 / TOEFL iBT 61)",
+    "Medical fitness",
+    "Good conduct"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+    "quote": "Submission of two academic recommendations from previous instructors.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KFUPM Undergraduate International Scholarship",
+  "name_uz": "KFUPM xalqaro bakalavr granti",
+  "provider": "King Fahd University of Petroleum and Minerals",
+  "website": "https://kfupm.edu.sa/study/international-students/fees-and-scholarships",
+  "recurring": true,
+  "university": "King Fahd University of Petroleum and Minerals",
+  "attribute": "provider",
+  "value_uz": "Qirol Fahd neft va minerallar universiteti (KFUPM), Dahran.",
+  "value": {
+   "value_text": "KFUPM",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kfupm.edu.sa/study/international-students/fees-and-scholarships",
+    "quote": "As an international student living outside Saudi Arabia, your tuition fees are waived.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KFUPM Undergraduate International Scholarship",
+  "name_uz": "KFUPM xalqaro bakalavr granti",
+  "provider": "King Fahd University of Petroleum and Minerals",
+  "website": "https://kfupm.edu.sa/study/international-students/fees-and-scholarships",
+  "recurring": true,
+  "university": "King Fahd University of Petroleum and Minerals",
+  "attribute": "official_url",
+  "value_uz": "https://kfupm.edu.sa/study/international-students/fees-and-scholarships",
+  "value": {
+   "value_text": "https://kfupm.edu.sa/study/international-students/fees-and-scholarships",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kfupm.edu.sa/study/international-students/fees-and-scholarships",
+    "quote": "You will receive a full scholarship to attend KFUPM.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KFUPM Undergraduate International Scholarship",
+  "name_uz": "KFUPM xalqaro bakalavr granti",
+  "provider": "King Fahd University of Petroleum and Minerals",
+  "website": "https://kfupm.edu.sa/study/international-students/fees-and-scholarships",
+  "recurring": true,
+  "university": "King Fahd University of Petroleum and Minerals",
+  "attribute": "coverage",
+  "value_uz": "To'liq: bepul o'qish, kampusda yotoqxona, bepul darsliklar, oylik stipendiya, tibbiy xizmat.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kfupm.edu.sa/study/international-students/fees-and-scholarships",
+    "quote": "As an international student living outside Saudi Arabia, your tuition fees are waived. You will receive a full scholarship to attend KFUPM.",
+    "language": "en"
+   },
+   {
+    "url": "https://kfupm.edu.sa/study/international-students/fees-and-scholarships",
+    "quote": "Monthly Stipend : Focus on your studies with financial support for your academic journey.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KFUPM Undergraduate International Scholarship",
+  "name_uz": "KFUPM xalqaro bakalavr granti",
+  "provider": "King Fahd University of Petroleum and Minerals",
+  "website": "https://kfupm.edu.sa/study/international-students/fees-and-scholarships",
+  "recurring": true,
+  "university": "King Fahd University of Petroleum and Minerals",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kfupm.edu.sa/study/international-students/apply-as-an-international-student",
+    "quote": "Graduate from an international high school (current or previous year)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KFUPM Undergraduate International Scholarship",
+  "name_uz": "KFUPM xalqaro bakalavr granti",
+  "provider": "King Fahd University of Petroleum and Minerals",
+  "website": "https://kfupm.edu.sa/study/international-students/fees-and-scholarships",
+  "recurring": true,
+  "university": "King Fahd University of Petroleum and Minerals",
+  "attribute": "eligible_fields",
+  "value_uz": "Muhandislik, kompyuter fanlari, tabiiy fanlar, biznes (ingliz tilida); abituriyent tabiiy fanlar yo'nalishida bo'lishi kerak.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kfupm.edu.sa/study/international-students/apply-as-an-international-student",
+    "quote": "Your studies should have a natural sciences focus/track SAT score: 1350 or above",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KFUPM Undergraduate International Scholarship",
+  "name_uz": "KFUPM xalqaro bakalavr granti",
+  "provider": "King Fahd University of Petroleum and Minerals",
+  "website": "https://kfupm.edu.sa/study/international-students/fees-and-scholarships",
+  "recurring": true,
+  "university": "King Fahd University of Petroleum and Minerals",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – Saudiyadan tashqarida yashovchi xalqaro talabalar uchun (87+ millat).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://kfupm.edu.sa/study/international-students/fees-and-scholarships",
+    "quote": "As an international student living outside Saudi Arabia, your tuition fees are waived.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KFUPM Undergraduate International Scholarship",
+  "name_uz": "KFUPM xalqaro bakalavr granti",
+  "provider": "King Fahd University of Petroleum and Minerals",
+  "website": "https://kfupm.edu.sa/study/international-students/fees-and-scholarships",
+  "recurring": true,
+  "university": "King Fahd University of Petroleum and Minerals",
+  "attribute": "selection_process",
+  "value_uz": "SAT ≥1350 natijasini College Board orqali yuborish → KFUPM matematika testi → onlayn ariza → qabuldan keyin universitet vizani rasmiylashtiradi.",
+  "value": {
+   "value_text": "SAT ≥1350 → KFUPM math assessment → application → visa.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kfupm.edu.sa/study/international-students/apply-as-an-international-student",
+    "quote": "Once we verify your SAT score, we'll invite you to take our KFUPM math assessment",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KFUPM Graduate Scholarship",
+  "name_uz": "KFUPM magistratura va PhD granti",
+  "provider": "King Fahd University of Petroleum and Minerals",
+  "website": "https://cgis.kfupm.edu.sa/admission/kfupm-scholarship",
+  "recurring": true,
+  "university": "King Fahd University of Petroleum and Minerals",
+  "attribute": "provider",
+  "value_uz": "KFUPM Aspirantura va fanlararo tadqiqotlar kolleji.",
+  "value": {
+   "value_text": "KFUPM College of Graduate & Interdisciplinary Studies",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cgis.kfupm.edu.sa/admission/kfupm-scholarship",
+    "quote": "Distinguished graduate applicants who demonstrate exceptional qualifications and performance with a high GPA can be admitted as Full-time MS or Ph.D. students with a full scholarship.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KFUPM Graduate Scholarship",
+  "name_uz": "KFUPM magistratura va PhD granti",
+  "provider": "King Fahd University of Petroleum and Minerals",
+  "website": "https://cgis.kfupm.edu.sa/admission/kfupm-scholarship",
+  "recurring": true,
+  "university": "King Fahd University of Petroleum and Minerals",
+  "attribute": "official_url",
+  "value_uz": "https://cgis.kfupm.edu.sa/admission/kfupm-scholarship",
+  "value": {
+   "value_text": "https://cgis.kfupm.edu.sa/admission/kfupm-scholarship",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cgis.kfupm.edu.sa/admission/kfupm-scholarship",
+    "quote": "We offer scholarships for all PhD programs and PhD - Direct Entry Programs.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KFUPM Graduate Scholarship",
+  "name_uz": "KFUPM magistratura va PhD granti",
+  "provider": "King Fahd University of Petroleum and Minerals",
+  "website": "https://cgis.kfupm.edu.sa/admission/kfupm-scholarship",
+  "recurring": true,
+  "university": "King Fahd University of Petroleum and Minerals",
+  "attribute": "coverage",
+  "value_uz": "To'liq: bepul o'qish, kategoriya bo'yicha stipendiya, jihozlangan yotoqxona, xalqaro talabalarga aviachipta, tibbiy/stomatologik xizmat, chegirmali ovqat; barcha PhD va ayrim MS dasturlari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cgis.kfupm.edu.sa/admission/kfupm-scholarship",
+    "quote": "Stipend according to category. Free-furnished air-conditioned on-campus housing, with utilities and maintenance. Air tickets are only for International students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KFUPM Graduate Scholarship",
+  "name_uz": "KFUPM magistratura va PhD granti",
+  "provider": "King Fahd University of Petroleum and Minerals",
+  "website": "https://cgis.kfupm.edu.sa/admission/kfupm-scholarship",
+  "recurring": true,
+  "university": "King Fahd University of Petroleum and Minerals",
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura (ayrim) va PhD.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cgis.kfupm.edu.sa/admission/kfupm-scholarship",
+    "quote": "can be admitted as Full-time MS or Ph.D. students with a full scholarship.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KFUPM Graduate Scholarship",
+  "name_uz": "KFUPM magistratura va PhD granti",
+  "provider": "King Fahd University of Petroleum and Minerals",
+  "website": "https://cgis.kfupm.edu.sa/admission/kfupm-scholarship",
+  "recurring": true,
+  "university": "King Fahd University of Petroleum and Minerals",
+  "attribute": "eligible_fields",
+  "value_uz": "Muhandislik, fanlar, kompyuter, biznes (KFUPM dasturlari).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "natural_sciences",
+    "it",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kfupm.edu.sa/study/international-students/apply-as-an-international-student",
+    "quote": "degree in business, engineering, or science fields from a recognized (accredited) institution/university.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KFUPM Graduate Scholarship",
+  "name_uz": "KFUPM magistratura va PhD granti",
+  "provider": "King Fahd University of Petroleum and Minerals",
+  "website": "https://cgis.kfupm.edu.sa/admission/kfupm-scholarship",
+  "recurring": true,
+  "university": "King Fahd University of Petroleum and Minerals",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – xalqaro talabalar uchun (aviachipta xalqaro talabalarga beriladi).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://cgis.kfupm.edu.sa/admission/kfupm-scholarship",
+    "quote": "Air tickets are only for International students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KFUPM Graduate Scholarship",
+  "name_uz": "KFUPM magistratura va PhD granti",
+  "provider": "King Fahd University of Petroleum and Minerals",
+  "website": "https://cgis.kfupm.edu.sa/admission/kfupm-scholarship",
+  "recurring": true,
+  "university": "King Fahd University of Petroleum and Minerals",
+  "attribute": "min_gpa",
+  "value_uz": "MS uchun bakalavr GPA kamida 3.00/4.00 (5 ballik ~3.75).",
+  "value": {
+   "value_text": "3.00/4.00",
+   "number_min": 3.75,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kfupm.edu.sa/study/international-students/apply-as-an-international-student",
+    "quote": "A minimum GPA of 3.00 on a scale of 4.00 or equivalent in the B.S. degree.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "KFUPM Graduate Scholarship",
+  "name_uz": "KFUPM magistratura va PhD granti",
+  "provider": "King Fahd University of Petroleum and Minerals",
+  "website": "https://cgis.kfupm.edu.sa/admission/kfupm-scholarship",
+  "recurring": true,
+  "university": "King Fahd University of Petroleum and Minerals",
+  "attribute": "min_ielts",
+  "value_uz": "MS – IELTS 6.0 (TOEFL iBT 70); PhD – IELTS 6.5 (TOEFL iBT 80).",
+  "value": {
+   "value_text": null,
+   "number_min": 6.0,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kfupm.edu.sa/study/international-students/apply-as-an-international-student",
+    "quote": "TOEFL A minimum score of 520 (PBT), 190 (CBT) or 70 (IBT) IELTS A minimum score of 6.0",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "Islamic University of Madinah Full Scholarship",
+  "name_uz": "Madina Islom universiteti to'liq granti",
+  "provider": "Islamic University of Madinah",
+  "website": "https://iu.edu.sa/",
+  "recurring": true,
+  "university": "Islamic University of Madinah",
+  "attribute": "provider",
+  "value_uz": "Madina Islom universiteti.",
+  "value": {
+   "value_text": "Islamic University of Madinah",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iu.edu.sa/media/%D8%B9%D9%85%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D9%82%D8%A8%D9%88%D9%84%20%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84/Undergraduate%20Admission%20Guide%20-%201448.pdf",
+    "quote": "Undergraduate Admission Guide",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "Islamic University of Madinah Full Scholarship",
+  "name_uz": "Madina Islom universiteti to'liq granti",
+  "provider": "Islamic University of Madinah",
+  "website": "https://iu.edu.sa/",
+  "recurring": true,
+  "university": "Islamic University of Madinah",
+  "attribute": "official_url",
+  "value_uz": "https://iu.edu.sa/ (ariza – Study in Saudi platformasi)",
+  "value": {
+   "value_text": "https://iu.edu.sa/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.siasat.com/madinah-university-open-for-overseas-students-3459189/",
+    "quote": "The Islamic University of Madinah has opened applications for students from abroad through Saudi Arabia’s “Study in Saudi” platform",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "Islamic University of Madinah Full Scholarship",
+  "name_uz": "Madina Islom universiteti to'liq granti",
+  "provider": "Islamic University of Madinah",
+  "website": "https://iu.edu.sa/",
+  "recurring": true,
+  "university": "Islamic University of Madinah",
+  "attribute": "coverage",
+  "value_uz": "To'liq: bepul o'qish, oylik stipendiya, 2 oylik kelish va 3 oylik bitiruv nafaqasi, har yil oxirida chegirmali aviachipta, yotoqxona, chegirmali ovqat, Masjid an-Nabaviyga bepul transport.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iu.edu.sa/media/%D8%B9%D9%85%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D9%82%D8%A8%D9%88%D9%84%20%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84/Undergraduate%20Admission%20Guide%20-%201448.pdf",
+    "quote": "Arabia to pursue full-time undergraduate studies at no cost.",
+    "language": "en"
+   },
+   {
+    "url": "https://iu.edu.sa/media/%D8%B9%D9%85%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D9%82%D8%A8%D9%88%D9%84%20%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84/Undergraduate%20Admission%20Guide%20-%201448.pdf",
+    "quote": "Two-month arrival allowance.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "Islamic University of Madinah Full Scholarship",
+  "name_uz": "Madina Islom universiteti to'liq granti",
+  "provider": "Islamic University of Madinah",
+  "website": "https://iu.edu.sa/",
+  "recurring": true,
+  "university": "Islamic University of Madinah",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr (shuningdek magistratura va tadqiqot dasturlari Study in Saudi orqali).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.siasat.com/madinah-university-open-for-overseas-students-3459189/",
+    "quote": "overseas applicants can apply for undergraduate, postgraduate and research programmes",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "Islamic University of Madinah Full Scholarship",
+  "name_uz": "Madina Islom universiteti to'liq granti",
+  "provider": "Islamic University of Madinah",
+  "website": "https://iu.edu.sa/",
+  "recurring": true,
+  "university": "Islamic University of Madinah",
+  "attribute": "eligible_fields",
+  "value_uz": "Islomshunoslik, arab tili, huquq, iqtisod, muhandislik, kompyuter fanlari, tabiiy fanlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "law",
+    "business",
+    "engineering",
+    "it",
+    "natural_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iu.edu.sa/media/%D8%B9%D9%85%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D9%82%D8%A8%D9%88%D9%84%20%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84/Undergraduate%20Admission%20Guide%20-%201448.pdf",
+    "quote": "Instruction in theoretical colleges is conducted in Arabic, while instruction in scientific",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "Islamic University of Madinah Full Scholarship",
+  "name_uz": "Madina Islom universiteti to'liq granti",
+  "provider": "Islamic University of Madinah",
+  "website": "https://iu.edu.sa/",
+  "recurring": true,
+  "university": "Islamic University of Madinah",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – Saudiyadan tashqarida yashovchi chet elliklar uchun (170+ mamlakat talabalari o'qigan); O'zbekiston fuqarolari odatda shu grant bilan islomshunoslik/arab tilida o'qiydi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://iu.edu.sa/media/%D8%B9%D9%85%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D9%82%D8%A8%D9%88%D9%84%20%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84/Undergraduate%20Admission%20Guide%20-%201448.pdf",
+    "quote": "Applicants for full scholarships: must not be residing in the Kingdom of Saudi Arabia.",
+    "language": "en"
+   },
+   {
+    "url": "https://iu.edu.sa/media/%D8%B9%D9%85%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D9%82%D8%A8%D9%88%D9%84%20%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84/Undergraduate%20Admission%20Guide%20-%201448.pdf",
+    "quote": "students from over 170 countries.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "Islamic University of Madinah Full Scholarship",
+  "name_uz": "Madina Islom universiteti to'liq granti",
+  "provider": "Islamic University of Madinah",
+  "website": "https://iu.edu.sa/",
+  "recurring": true,
+  "university": "Islamic University of Madinah",
+  "attribute": "deadline",
+  "value_uz": "Study in Saudi orqali har yili bahorda; 2026 yilda 21-maygacha. 2027 sanalari e'lon qilinmagan.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-05-21",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.siasat.com/madinah-university-open-for-overseas-students-3459189/",
+    "quote": "Applications open until May 21 through Saudi Arabia’s Study in Saudi platform.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "Islamic University of Madinah Full Scholarship",
+  "name_uz": "Madina Islom universiteti to'liq granti",
+  "provider": "Islamic University of Madinah",
+  "website": "https://iu.edu.sa/",
+  "recurring": true,
+  "university": "Islamic University of Madinah",
+  "attribute": "required_documents",
+  "value_uz": "O'rta maktab attestati (≤5 yil), tavsiyanoma, tibbiy yaroqlilik, xulq-atvor, ilmiy fakultetlar uchun IELTS/TOEFL; yosh 17–25.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "High school certificate",
+    "Recommendation letter",
+    "Medical fitness",
+    "Good conduct",
+    "IELTS/TOEFL (scientific colleges)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iu.edu.sa/media/%D8%B9%D9%85%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D9%82%D8%A8%D9%88%D9%84%20%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84/Undergraduate%20Admission%20Guide%20-%201448.pdf",
+    "quote": "Age: Applicants should be between 17 and 25 years of age.",
+    "language": "en"
+   },
+   {
+    "url": "https://iu.edu.sa/media/%D8%B9%D9%85%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D9%82%D8%A8%D9%88%D9%84%20%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84/Undergraduate%20Admission%20Guide%20-%201448.pdf",
+    "quote": "Medical Fitness: Applicants must be medically fit and free from disabilities.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "SA",
+  "name": "Islamic University of Madinah Full Scholarship",
+  "name_uz": "Madina Islom universiteti to'liq granti",
+  "provider": "Islamic University of Madinah",
+  "website": "https://iu.edu.sa/",
+  "recurring": true,
+  "university": "Islamic University of Madinah",
+  "attribute": "selection_process",
+  "value_uz": "Onlayn ariza (agentlarsiz) → hujjatlar ko'rib chiqiladi → universitet imtihonlari → qabul qilinganlar uchun arab tili darajasini aniqlash testi (arab tili instituti tayyorlov bosqichi).",
+  "value": {
+   "value_text": "Online application, entrance exams, Arabic placement test.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iu.edu.sa/media/%D8%B9%D9%85%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D9%82%D8%A8%D9%88%D9%84%20%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84/Undergraduate%20Admission%20Guide%20-%201448.pdf",
+    "quote": "Applicants must successfully pass any entrance examinations",
+    "language": "en"
+   },
+   {
+    "url": "https://iu.edu.sa/media/%D8%B9%D9%85%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D9%82%D8%A8%D9%88%D9%84%20%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84/Undergraduate%20Admission%20Guide%20-%201448.pdf",
+    "quote": "The University has no offices or agents anywhere in the world authorized to receive",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1610 @@
+[
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Barcelona",
+  "name_uz": "Barselona universiteti",
+  "city": "Barcelona",
+  "website": "https://www.ub.edu/web/portal/en/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.ub.edu/web/portal/en/ (narxlar: https://www.ub.edu/acad/es/matricula/precios.html)",
+  "value": {
+   "value_text": "https://www.ub.edu/web/portal/en/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ub.edu/acad/es/matricula/precios.html",
+    "quote": "Estudio de equivalencia de  título de estudios extranjeros de fuera de la Unión Europea para el acceso a los estudios de máster 218,15€",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Barcelona",
+  "name_uz": "Barselona universiteti",
+  "city": "Barcelona",
+  "website": "https://www.ub.edu/web/portal/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 160-o'rin (Ispaniyada yetakchilardan).",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 160,
+   "number_max": 160,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Barcelona",
+    "quote": "QS World [ 15 ] 160 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Barcelona",
+  "name_uz": "Barselona universiteti",
+  "city": "Barcelona",
+  "website": "https://www.ub.edu/web/portal/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: tabiiy fanlar, tibbiyot, biznes, ta'lim, san'at, gumanitar fanlar, huquq, ijtimoiy fanlar, IT.",
+  "value": {
+   "value_text": "natural_sciences, medicine, business, education, arts, humanities, law, social_sciences, it",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "medicine",
+    "business",
+    "education",
+    "arts",
+    "humanities",
+    "law",
+    "social_sciences",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Barcelona",
+    "quote": "Faculties Faculty of Biology Faculty of Chemistry Faculty of Dentistry Faculty of Earth Sciences Faculty of Economics and Business Faculty of Education Faculty of Fine Arts Faculty of Geography and History",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Barcelona",
+  "name_uz": "Barselona universiteti",
+  "city": "Barcelona",
+  "website": "https://www.ub.edu/web/portal/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: EI dan tashqari diplom uchun ekvivalentlik tekshiruvi (218,15 EUR), tegishli bakalavr, dastur tili (ispan/katalan yoki ingliz) sertifikati. Bakalavr: attestatni tan oldirish (homologación/UNEDasiss) va ispan/katalan tili.",
+  "value": {
+   "value_text": "Master: equivalence study of non-EU degree (EUR 218.15); bachelor: recognition of school certificate + Spanish/Catalan",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ub.edu/acad/es/matricula/precios.html",
+    "quote": "Estudio de equivalencia de  título de estudios extranjeros de fuera de la Unión Europea para el acceso a los estudios de máster 218,15€",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Autonomous University of Barcelona",
+  "name_uz": "Barselona avtonom universiteti (UAB)",
+  "city": "Barcelona",
+  "website": "https://www.uab.cat/web/universitat-autonoma-de-barcelona-1345467954774.html",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.uab.cat/ (xalqaro talabalar: International Support Service)",
+  "value": {
+   "value_text": "https://www.uab.cat/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uab.cat/doc/ISS_Medios_Economicos",
+    "quote": "IPREM 2025 600 €",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Autonomous University of Barcelona",
+  "name_uz": "Barselona avtonom universiteti (UAB)",
+  "city": "Barcelona",
+  "website": "https://www.uab.cat/web/universitat-autonoma-de-barcelona-1345467954774.html",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2024 reytingida 149-o'rin.",
+  "value": {
+   "value_text": "QS 2024",
+   "number_min": 149,
+   "number_max": 149,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Autonomous_University_of_Barcelona",
+    "quote": "QS World [ 5 ] 149 (2024)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Autonomous University of Barcelona",
+  "name_uz": "Barselona avtonom universiteti (UAB)",
+  "city": "Barcelona",
+  "website": "https://www.uab.cat/web/universitat-autonoma-de-barcelona-1345467954774.html",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: tabiiy fanlar, tibbiyot, ijtimoiy fanlar, gumanitar fanlar, biznes, huquq, muhandislik, IT, ta'lim.",
+  "value": {
+   "value_text": "natural_sciences, medicine, social_sciences, humanities, business, law, engineering, it, education",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "medicine",
+    "social_sciences",
+    "humanities",
+    "business",
+    "law",
+    "engineering",
+    "it",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Autonomous_University_of_Barcelona",
+    "quote": "the university consists of 57 departments in the experimental, life, social and human sciences, spread among 13 faculties/schools.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Complutense University of Madrid",
+  "name_uz": "Madrid Komplutense universiteti",
+  "city": "Madrid",
+  "website": "https://www.ucm.es/english",
+  "attribute": "official_website",
+  "value_uz": "Bakalavr narxlari va qabul: https://www.ucm.es/informacion/precios-de-grado",
+  "value": {
+   "value_text": "https://www.ucm.es/informacion/precios-de-grado",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucm.es/informacion/precios-de-grado",
+    "quote": "las universidades públicas de dicha Comunidad cobrarán los precios de cuarta matrícula a los estudiantes extranjeros de grado mayores de 18 años que no tengan la condición de residentes, excluidos los nacionales de Estados miembros de la Unión Europea",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Complutense University of Madrid",
+  "name_uz": "Madrid Komplutense universiteti",
+  "city": "Madrid",
+  "website": "https://www.ucm.es/english",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida =187-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 187,
+   "number_max": 187,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Complutense_University_of_Madrid",
+    "quote": "QS World [ 26 ] =187 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Complutense University of Madrid",
+  "name_uz": "Madrid Komplutense universiteti",
+  "city": "Madrid",
+  "website": "https://www.ucm.es/english",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: tibbiyot, tabiiy fanlar, IT, muhandislik, gumanitar fanlar, ijtimoiy fanlar, huquq, biznes, ta'lim, san'at.",
+  "value": {
+   "value_text": "medicine, natural_sciences, it, engineering, humanities, social_sciences, law, business, education, arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine",
+    "natural_sciences",
+    "it",
+    "engineering",
+    "humanities",
+    "social_sciences",
+    "law",
+    "business",
+    "education",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucm.es/informacion/precios-de-grado",
+    "quote": "Nivel 1: Biología, Bioquímica, Biotecnología, Ciencia y Tecnología de los Alimentos, Enfermería, Farmacia, Fisioterapia, Geología, Química, Medicina",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Complutense University of Madrid",
+  "name_uz": "Madrid Komplutense universiteti",
+  "city": "Madrid",
+  "website": "https://www.ucm.es/english",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ispan tilida): Medicina, Farmacia, Biología, Biotecnología, Odontología, Veterinaria, Ingeniería Informática, Ingeniería de Datos e Inteligencia Artificial, Ciencia de los Datos Aplicada, Física, Comunicación Audiovisual va b.",
+  "value": {
+   "value_text": "Bachelor's (Spanish-taught) incl. Medicine, Pharmacy, Biology, Computer Engineering, Data/AI Engineering, Physics",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Grado en Medicina (ES)",
+    "Grado en Farmacia (ES)",
+    "Grado en Biología (ES)",
+    "Grado en Biotecnología (ES)",
+    "Grado en Odontología (ES)",
+    "Grado en Veterinaria (ES)",
+    "Grado en Ingeniería Informática (ES)",
+    "Grado en Ingeniería de Datos e Inteligencia Artificial (ES)",
+    "Grado en Ciencia de los Datos Aplicada (ES)",
+    "Grado en Física (ES)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucm.es/informacion/precios-de-grado",
+    "quote": "Nivel 2: Ciencia de los Datos Aplicada, Comunicación Audiovisual, Conservación y Restauración del Patrimonio Cultural, Criminología, Desarrollo de Videojuegos, Estadística Aplicada, Física, Ingeniería de Computadores, Ingeniería de Datos e Inteligencia Artificial",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Complutense University of Madrid",
+  "name_uz": "Madrid Komplutense universiteti",
+  "city": "Madrid",
+  "website": "https://www.ucm.es/english",
+  "attribute": "tuition",
+  "value_uz": "Madrid davlat universitetlari: Ispaniya rezidenti bo'lmagan EI dan tashqari bakalavr talabalari '4-matrikula' narxini to'laydi — kredit uchun ~136 EUR gacha (yiliga 60 kredit ≈ 6 800–8 200 EUR, sohaga qarab). Magistratura narxlari dasturga qarab.",
+  "value": {
+   "value_text": "Madrid public bachelor: non-resident non-EU students pay 4th-enrolment price (up to ~EUR 136/credit ≈ EUR 6,800–8,200/yr)",
+   "number_min": 6800,
+   "number_max": 8200,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucm.es/informacion/precios-de-grado",
+    "quote": "las universidades públicas de dicha Comunidad cobrarán los precios de cuarta matrícula a los estudiantes extranjeros de grado mayores de 18 años que no tengan la condición de residentes, excluidos los nacionales de Estados miembros de la Unión Europea",
+    "language": "es"
+   },
+   {
+    "url": "https://www.ucm.es/informacion/precios-de-grado",
+    "quote": "Nivel 1: Biología, Bioquímica, Biotecnología, Ciencia y Tecnología de los Alimentos, Enfermería, Farmacia, Fisioterapia, Geología, Química, Medicina, Nutrición Humana y Dietética, Odontología, Óptica y Optometría, Podología, Veterinaria. 20,68 48,03 98,75 136,44",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Autonomous University of Madrid",
+  "name_uz": "Madrid avtonom universiteti (UAM)",
+  "city": "Madrid",
+  "website": "https://www.uam.es/uam/en/inicio",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.uam.es/uam/en/inicio",
+  "value": {
+   "value_text": "https://www.uam.es/uam/en/inicio",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Autonomous_University_of_Madrid",
+    "quote": "QS World [ 11 ] 206 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Autonomous University of Madrid",
+  "name_uz": "Madrid avtonom universiteti (UAM)",
+  "city": "Madrid",
+  "website": "https://www.uam.es/uam/en/inicio",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 206-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 206,
+   "number_max": 206,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Autonomous_University_of_Madrid",
+    "quote": "QS World [ 11 ] 206 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Autonomous University of Madrid",
+  "name_uz": "Madrid avtonom universiteti (UAM)",
+  "city": "Madrid",
+  "website": "https://www.uam.es/uam/en/inicio",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: gumanitar fanlar, huquq, biznes, tabiiy fanlar, tibbiyot, ta'lim.",
+  "value": {
+   "value_text": "humanities, law, business, natural_sciences, medicine, education",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "law",
+    "business",
+    "natural_sciences",
+    "medicine",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Autonomous_University_of_Madrid",
+    "quote": "Initially, the campus held the faculties of philosophy and liberal arts , law , economics , business management , and science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Autonomous University of Madrid",
+  "name_uz": "Madrid avtonom universiteti (UAM)",
+  "city": "Madrid",
+  "website": "https://www.uam.es/uam/en/inicio",
+  "attribute": "tuition",
+  "value_uz": "Madrid davlat universitetlari: Ispaniya rezidenti bo'lmagan EI dan tashqari bakalavr talabalari '4-matrikula' narxini to'laydi — kredit uchun ~136 EUR gacha (yiliga 60 kredit ≈ 6 800–8 200 EUR, sohaga qarab). Magistratura narxlari dasturga qarab.",
+  "value": {
+   "value_text": "Madrid public bachelor: non-resident non-EU students pay 4th-enrolment price (up to ~EUR 136/credit ≈ EUR 6,800–8,200/yr)",
+   "number_min": 6800,
+   "number_max": 8200,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucm.es/informacion/precios-de-grado",
+    "quote": "las universidades públicas de dicha Comunidad cobrarán los precios de cuarta matrícula a los estudiantes extranjeros de grado mayores de 18 años que no tengan la condición de residentes, excluidos los nacionales de Estados miembros de la Unión Europea",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Pompeu Fabra University",
+  "name_uz": "Pompeu Fabra universiteti (UPF)",
+  "city": "Barcelona",
+  "website": "https://www.upf.edu/en/",
+  "attribute": "official_website",
+  "value_uz": "Bakalavr narxlari: https://www.upf.edu/web/graus/preus; magistratura: https://www.upf.edu/en/web/masters/preus",
+  "value": {
+   "value_text": "https://www.upf.edu/en/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.upf.edu/web/graus/preus",
+    "quote": "International Business Economics (en anglès) 1.202,32 € 6.800,32 €",
+    "language": "ca"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Pompeu Fabra University",
+  "name_uz": "Pompeu Fabra universiteti (UPF)",
+  "city": "Barcelona",
+  "website": "https://www.upf.edu/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida =265-o'rin; THE bo'yicha eng yaxshi yosh universitetlardan.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 265,
+   "number_max": 265,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pompeu_Fabra_University",
+    "quote": "QS World [ 6 ] =265 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Pompeu Fabra University",
+  "name_uz": "Pompeu Fabra universiteti (UPF)",
+  "city": "Barcelona",
+  "website": "https://www.upf.edu/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: tibbiyot, tabiiy fanlar, biznes, ijtimoiy fanlar, huquq, gumanitar fanlar, muhandislik, IT.",
+  "value": {
+   "value_text": "medicine, natural_sciences, business, social_sciences, law, humanities, engineering, it",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine",
+    "natural_sciences",
+    "business",
+    "social_sciences",
+    "law",
+    "humanities",
+    "engineering",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pompeu_Fabra_University",
+    "quote": "Faculty of Health and Life Sciences Faculty of Economics and Business Faculty of Political and Social Sciences Faculty of Communication Faculty of Law Faculty of Humanities Faculty of Translation and Language Sciences Engineering School",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Pompeu Fabra University",
+  "name_uz": "Pompeu Fabra universiteti (UPF)",
+  "city": "Barcelona",
+  "website": "https://www.upf.edu/en/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr: International Business Economics (ingliz tilida), Global Studies, Economia, Dret, Medicina, Enginyeria en Informàtica, Enginyeria Matemàtica en Ciència de Dades, Filosofia, Política i Economia; Magistratura: Bioinformatics for Health Sciences, Public Health, Digital Culture and Emerging Media, Translation Studies va b. (ko'pi ingliz tilida).",
+  "value": {
+   "value_text": "Bachelor's incl. IBE (EN), Global Studies; master's incl. Bioinformatics, Public Health",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc International Business Economics (EN)",
+    "BA Global Studies (EN/ES/CA)",
+    "BSc Economics",
+    "BSc Computer Engineering",
+    "BSc Mathematical Engineering in Data Science",
+    "BA Philosophy, Politics and Economics",
+    "MSc Bioinformatics for Health Sciences (EN)",
+    "MSc Public Health (EN)",
+    "MA Digital Culture and Emerging Media (EN)",
+    "MA Translation Studies"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.upf.edu/web/graus/preus",
+    "quote": "International Business Economics (en anglès) 1.202,32 € 6.800,32 €",
+    "language": "ca"
+   },
+   {
+    "url": "https://www.upf.edu/en/web/masters/preus",
+    "quote": "Bioinformatics for Health Sciences 19,37 € 1,302",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Pompeu Fabra University",
+  "name_uz": "Pompeu Fabra universiteti (UPF)",
+  "city": "Barcelona",
+  "website": "https://www.upf.edu/en/",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari/norezident talabalar: bakalavr — yiliga ~6 800–7 022 EUR (birinchi kurs, 60 kredit); magistratura — kredit uchun 93,5 EUR (60 kredit = 5 749,8 EUR). EI fuqarolari uchun ~1 202 EUR.",
+  "value": {
+   "value_text": "Non-EU: bachelor ≈ EUR 6,800/yr; master EUR 93.5/credit (EUR 5,749.8 for 60 ECTS)",
+   "number_min": 5749.8,
+   "number_max": 7022.3,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.upf.edu/web/graus/preus",
+    "quote": "Administració i Direcció d'Empreses 1.202,32 € 6.800,32 €",
+    "language": "ca"
+   },
+   {
+    "url": "https://www.upf.edu/en/web/masters/preus",
+    "quote": "Bioinformatics for Health Sciences 19,37 € 1,302 ( corresponding to the 60 credits of 1 academic year) 93,5 € 5,749.8 €",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Charles III University of Madrid",
+  "name_uz": "Madrid Karlos III universiteti (UC3M)",
+  "city": "Getafe",
+  "website": "https://www.uc3m.es/home",
+  "attribute": "official_website",
+  "value_uz": "EI dan tashqari talabalar uchun narxlar: https://uc3m.es/bachelor-degree/admission/application/enrollment/prices/non-eu",
+  "value": {
+   "value_text": "https://uc3m.es/bachelor-degree/admission/application/enrollment/prices/non-eu",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uc3m.es/bachelor-degree/admission/application/enrollment/prices/non-eu",
+    "quote": "Enrollment fees for International Students 2026/27",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Charles III University of Madrid",
+  "name_uz": "Madrid Karlos III universiteti (UC3M)",
+  "city": "Getafe",
+  "website": "https://www.uc3m.es/home",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 301-o'rin; iqtisodiyot bo'yicha dunyo TOP-75.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 301,
+   "number_max": 301,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Charles_III_University_of_Madrid",
+    "quote": "QS World [ 9 ] 301 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Charles III University of Madrid",
+  "name_uz": "Madrid Karlos III universiteti (UC3M)",
+  "city": "Getafe",
+  "website": "https://www.uc3m.es/home",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: ijtimoiy fanlar, huquq, biznes, gumanitar fanlar, muhandislik, IT.",
+  "value": {
+   "value_text": "social_sciences, law, business, humanities, engineering, it",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "social_sciences",
+    "law",
+    "business",
+    "humanities",
+    "engineering",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Charles_III_University_of_Madrid",
+    "quote": "the School of Humanities, Communication and Documentation. Leganés Campus: School of Engineering.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Charles III University of Madrid",
+  "name_uz": "Madrid Karlos III universiteti (UC3M)",
+  "city": "Getafe",
+  "website": "https://www.uc3m.es/home",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ko'plari ingliz tilida yoki ikki tilli): Business Administration, Economics, International Studies, Philosophy, Politics and Economics, Data Business Analytics, Finance and Accounting, Artificial Intelligence, Data Science Engineering, Aerospace Engineering, Biomedical Engineering, Neuroscience, Computer Science and Business Administration (dual); magistratura: Economics, Finance va b.",
+  "value": {
+   "value_text": "Bachelor's incl. Business, Economics, International Studies, PPE, AI, Data Science Engineering, Aerospace, Biomedical Engineering",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor in Business Administration",
+    "Bachelor in Economics",
+    "Bachelor in International Studies",
+    "Bachelor in Philosophy, Politics and Economics",
+    "Bachelor in Data Business Analytics",
+    "Bachelor in Finance and Accounting",
+    "Bachelor in Artificial Intelligence",
+    "Bachelor in Data Science Engineering",
+    "Bachelor in Aerospace Engineering",
+    "Bachelor in Biomedical Engineering",
+    "Bachelor in Neuroscience"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uc3m.es/bachelor-degree/admission/application/enrollment/prices/non-eu",
+    "quote": "Type of Studies 3: Bachelor in Business Administration Bachelor in Political Science Bachelor in Law Bachelor in Economics Bachelor in Management and Technology Bachelor in Data Business Analytics",
+    "language": "en"
+   },
+   {
+    "url": "https://uc3m.es/bachelor-degree/admission/application/enrollment/prices/non-eu",
+    "quote": "Type 2: Bachelor in Artificial Intelligence Bachelor in Film, Television and Media Studies Bachelor in Data Science Engineering Bachelor in Aerospace Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Charles III University of Madrid",
+  "name_uz": "Madrid Karlos III universiteti (UC3M)",
+  "city": "Getafe",
+  "website": "https://www.uc3m.es/home",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari xalqaro talabalar (2026/27, 60 kredit, birinchi matrikula): ijtimoiy fanlar — 6 822,60 EUR; muhandislik — 7 714,20 EUR; Biomedical Engineering/Neuroscience — 8 186,40 EUR (+ ma'muriy to'lovlar).",
+  "value": {
+   "value_text": "Non-EU bachelor 2026/27: EUR 6,822.60–8,186.40 per year",
+   "number_min": 6822.6,
+   "number_max": 8186.4,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uc3m.es/bachelor-degree/admission/application/enrollment/prices/non-eu",
+    "quote": "UC3M Open BA Program in Social Science and Humanities 113,71€ 6.822,60 € (*)",
+    "language": "en"
+   },
+   {
+    "url": "https://uc3m.es/bachelor-degree/admission/application/enrollment/prices/non-eu",
+    "quote": "Type 1: Bachelor in Biomedical Engineering Bachelor in Neuroscience 136,44 € 8.186,40 € (*)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucm.es/informacion/precios-de-grado",
+    "quote": "las universidades públicas de dicha Comunidad cobrarán los precios de cuarta matrícula a los estudiantes extranjeros de grado mayores de 18 años que no tengan la condición de residentes, excluidos los nacionales de Estados miembros de la Unión Europea",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Charles III University of Madrid",
+  "name_uz": "Madrid Karlos III universiteti (UC3M)",
+  "city": "Getafe",
+  "website": "https://www.uc3m.es/home",
+  "attribute": "university_scholarships",
+  "value_uz": "Magistratura talabalari uchun o'qish to'lovi grantlari (2026/27: AM01 — 182 tagacha, AM03 — 22 tagacha); bakalavr uchun ham grantlar mavjud.",
+  "value": {
+   "value_text": "Master's tuition grants (up to 182 + 22 in 2026/27)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "School of Graduate Studies tuition grants (AM01, AM03, AM05)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uc3m.es/ss/Satellite/UC3MInstitucional/en/Detalle/Ficha_C/1371260960992/1371258853556/Financial_aid_scholarships_for_tuition_offered_by_School_of_Graduate_Studies_2025_2026",
+    "quote": "Reference AM01-26/27 : a maximum of 182 scholarships for the payment of the tuition fees of the Masters included in the Annex of the call",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Charles III University of Madrid",
+  "name_uz": "Madrid Karlos III universiteti (UC3M)",
+  "city": "Getafe",
+  "website": "https://www.uc3m.es/home",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura arizalari bosqichma-bosqich: 31-yanvargacha (1-qaror fevral oxiri), 1-fevral – 31-mart (2-qaror aprel oxiri), 1-aprel – 31-may (yakuniy qaror iyun). 2027/28 uchun ham shunga o'xshash.",
+  "value": {
+   "value_text": "Master's rounds: until 31 Jan, 1 Feb–31 Mar, 1 Apr–31 May",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uc3m.es/ss/Satellite/UC3MInstitucional/en/Detalle/Ficha_C/1371260960992/1371258853556/Financial_aid_scholarships_for_tuition_offered_by_School_of_Graduate_Studies_2025_2026",
+    "quote": "first partial decision: from 23 February 2026 (applications submitted until 31 January 2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Polytechnic University of Catalonia",
+  "name_uz": "Kataloniya politexnika universiteti (UPC)",
+  "city": "Barcelona",
+  "website": "https://www.upc.edu/en",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.upc.edu/en",
+  "value": {
+   "value_text": "https://www.upc.edu/en",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Polytechnic_University_of_Catalonia",
+    "quote": "QS World [ 2 ] =392 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Polytechnic University of Catalonia",
+  "name_uz": "Kataloniya politexnika universiteti (UPC)",
+  "city": "Barcelona",
+  "website": "https://www.upc.edu/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida =392-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 392,
+   "number_max": 392,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Polytechnic_University_of_Catalonia",
+    "quote": "QS World [ 2 ] =392 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Polytechnic University of Catalonia",
+  "name_uz": "Kataloniya politexnika universiteti (UPC)",
+  "city": "Barcelona",
+  "website": "https://www.upc.edu/en",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, san'at, IT, tabiiy fanlar.",
+  "value": {
+   "value_text": "engineering, arts, it, natural_sciences",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "arts",
+    "it",
+    "natural_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Polytechnic_University_of_Catalonia",
+    "quote": "Those schools include Industrial Engineers of Barcelona ( ETSEIB ) and Terrassa ( ETSEIAT ), the Higher Technical School of Architecture of Barcelona (ETSAB) and some research institutes.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Technical University of Madrid",
+  "name_uz": "Madrid politexnika universiteti (UPM)",
+  "city": "Madrid",
+  "website": "https://www.upm.es/internacional",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.upm.es/internacional",
+  "value": {
+   "value_text": "https://www.upm.es/internacional",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Technical_University_of_Madrid",
+    "quote": "QS World [ 2 ] =349 (2024)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Technical University of Madrid",
+  "name_uz": "Madrid politexnika universiteti (UPM)",
+  "city": "Madrid",
+  "website": "https://www.upm.es/internacional",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2024 reytingida =349-o'rin.",
+  "value": {
+   "value_text": "QS 2024",
+   "number_min": 349,
+   "number_max": 349,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Technical_University_of_Madrid",
+    "quote": "QS World [ 2 ] =349 (2024)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Technical University of Madrid",
+  "name_uz": "Madrid politexnika universiteti (UPM)",
+  "city": "Madrid",
+  "website": "https://www.upm.es/internacional",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, IT, qishloq xo'jaligi, tabiiy fanlar.",
+  "value": {
+   "value_text": "engineering, it, agriculture, natural_sciences",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "agriculture",
+    "natural_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Technical_University_of_Madrid",
+    "quote": "School of Industrial Engineering 1.7 School of Agricultural, Food and Biosystems Engineering 1.8 School of Telecommunication Engineering (Electrical and Computer Engineering) 1.9 School of Aeronautical Engineering 1.10 School of Computer Sciences Engineering and Mathematics",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Technical University of Madrid",
+  "name_uz": "Madrid politexnika universiteti (UPM)",
+  "city": "Madrid",
+  "website": "https://www.upm.es/internacional",
+  "attribute": "tuition",
+  "value_uz": "Madrid davlat universitetlari: Ispaniya rezidenti bo'lmagan EI dan tashqari bakalavr talabalari '4-matrikula' narxini to'laydi — kredit uchun ~136 EUR gacha (yiliga 60 kredit ≈ 6 800–8 200 EUR, sohaga qarab). Magistratura narxlari dasturga qarab.",
+  "value": {
+   "value_text": "Madrid public bachelor: non-resident non-EU students pay 4th-enrolment price (up to ~EUR 136/credit ≈ EUR 6,800–8,200/yr)",
+   "number_min": 6800,
+   "number_max": 8200,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucm.es/informacion/precios-de-grado",
+    "quote": "las universidades públicas de dicha Comunidad cobrarán los precios de cuarta matrícula a los estudiantes extranjeros de grado mayores de 18 años que no tengan la condición de residentes, excluidos los nacionales de Estados miembros de la Unión Europea",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Valencia",
+  "name_uz": "Valensiya universiteti",
+  "city": "Valencia",
+  "website": "https://www.uv.es/uvweb/universitat/en/university-valencia-1285845048380.html",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.uv.es/",
+  "value": {
+   "value_text": "https://www.uv.es/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Valencia",
+    "quote": "QS World [ 8 ] =430 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Valencia",
+  "name_uz": "Valensiya universiteti",
+  "city": "Valencia",
+  "website": "https://www.uv.es/uvweb/universitat/en/university-valencia-1285845048380.html",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida =430-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 430,
+   "number_max": 430,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Valencia",
+    "quote": "QS World [ 8 ] =430 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Valencia",
+  "name_uz": "Valensiya universiteti",
+  "city": "Valencia",
+  "website": "https://www.uv.es/uvweb/universitat/en/university-valencia-1285845048380.html",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: tabiiy fanlar, tibbiyot, muhandislik, gumanitar fanlar, ta'lim, ijtimoiy fanlar.",
+  "value": {
+   "value_text": "natural_sciences, medicine, engineering, humanities, education, social_sciences",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "medicine",
+    "engineering",
+    "humanities",
+    "education",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Valencia",
+    "quote": "Burjassot Campus houses the colleges of Biology, Pharmacy, Physics, Chemistry, Mathematics and the School of Engineering.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Polytechnic University of Valencia",
+  "name_uz": "Valensiya politexnika universiteti (UPV)",
+  "city": "Valencia",
+  "website": "https://www.upv.es/index-en.html",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.upv.es/index-en.html",
+  "value": {
+   "value_text": "https://www.upv.es/index-en.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Polytechnic_University_of_Valencia",
+    "quote": "QS World [ 4 ] 422 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Polytechnic University of Valencia",
+  "name_uz": "Valensiya politexnika universiteti (UPV)",
+  "city": "Valencia",
+  "website": "https://www.upv.es/index-en.html",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 422-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 422,
+   "number_max": 422,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Polytechnic_University_of_Valencia",
+    "quote": "QS World [ 4 ] 422 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Polytechnic University of Valencia",
+  "name_uz": "Valensiya politexnika universiteti (UPV)",
+  "city": "Valencia",
+  "website": "https://www.upv.es/index-en.html",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, san'at, qishloq xo'jaligi, biznes, IT.",
+  "value": {
+   "value_text": "engineering, arts, agriculture, business, it",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "arts",
+    "agriculture",
+    "business",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Polytechnic_University_of_Valencia",
+    "quote": "School of Civil Engineering (1972), School of Architecture (1972), School of Industrial Engineering (1972), School of Agricultural Engineering and the Environment (1972)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Granada",
+  "name_uz": "Granada universiteti",
+  "city": "Granada",
+  "website": "https://www.ugr.es/en/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.ugr.es/en/",
+  "value": {
+   "value_text": "https://www.ugr.es/en/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Granada",
+    "quote": "QS World [ 12 ] =401 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Granada",
+  "name_uz": "Granada universiteti",
+  "city": "Granada",
+  "website": "https://www.ugr.es/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida =401-o'rin; Erasmus talabalari orasida eng mashhur universitetlardan.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 401,
+   "number_max": 401,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Granada",
+    "quote": "QS World [ 12 ] =401 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Granada",
+  "name_uz": "Granada universiteti",
+  "city": "Granada",
+  "website": "https://www.ugr.es/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, san'at, IT, tabiiy fanlar, biznes, ta'lim, ijtimoiy fanlar, tibbiyot, huquq.",
+  "value": {
+   "value_text": "engineering, arts, it, natural_sciences, business, education, social_sciences, medicine, law",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "arts",
+    "it",
+    "natural_sciences",
+    "business",
+    "education",
+    "social_sciences",
+    "medicine",
+    "law"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Granada",
+    "quote": "School of Civil Engineering School of Information Technology and Telecommunications Faculty of Fine Arts Faculty of Sciences Faculty of Sport Sciences Faculty of Economics and Business Faculty of Education Faculty of Political Science and Sociology Faculty of Health Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Salamanca",
+  "name_uz": "Salamanka universiteti",
+  "city": "Salamanca",
+  "website": "https://www.usal.es/en",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.usal.es/en",
+  "value": {
+   "value_text": "https://www.usal.es/en",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Salamanca",
+    "quote": "QS World [ 5 ] =526 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Salamanca",
+  "name_uz": "Salamanka universiteti",
+  "city": "Salamanca",
+  "website": "https://www.usal.es/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida =526-o'rin; Ispaniyaning eng qadimgi universiteti (1218).",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 526,
+   "number_max": 526,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Salamanca",
+    "quote": "QS World [ 5 ] =526 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Navarra",
+  "name_uz": "Navarra universiteti",
+  "city": "Pamplona",
+  "website": "https://www.unav.edu/en/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.unav.edu/en/",
+  "value": {
+   "value_text": "https://www.unav.edu/en/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Navarra",
+    "quote": "the university confers 35 official degrees , 13 dual degrees and more than 38 master's programs in 14 faculties",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Navarra",
+  "name_uz": "Navarra universiteti",
+  "city": "Pamplona",
+  "website": "https://www.unav.edu/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: tibbiyot, tabiiy fanlar, biznes, huquq, gumanitar fanlar, ijtimoiy fanlar, muhandislik, san'at, ta'lim.",
+  "value": {
+   "value_text": "medicine, natural_sciences, business, law, humanities, social_sciences, engineering, arts, education",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine",
+    "natural_sciences",
+    "business",
+    "law",
+    "humanities",
+    "social_sciences",
+    "engineering",
+    "arts",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Navarra",
+    "quote": "the university confers 35 official degrees , 13 dual degrees and more than 38 master's programs in 14 faculties, 2 university schools, 17 institutes, its graduate business school, IESE",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "IE University",
+  "name_uz": "IE universiteti",
+  "city": "Madrid",
+  "website": "https://www.ie.edu/university/",
+  "attribute": "official_website",
+  "value_uz": "To'lovlar va stipendiyalar: https://www.ie.edu/university/admission/fees-scholarships/",
+  "value": {
+   "value_text": "https://www.ie.edu/university/admission/fees-scholarships/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ie.edu/university/admission/fees-scholarships/",
+    "quote": "For all other Bachelor Programs, the *tuition fee is 13,250€ per semester.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "IE University",
+  "name_uz": "IE universiteti",
+  "city": "Madrid",
+  "website": "https://www.ie.edu/university/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 438-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 438,
+   "number_max": 438,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/IE_University",
+    "quote": "QS World [ 24 ] 438 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "IE University",
+  "name_uz": "IE universiteti",
+  "city": "Madrid",
+  "website": "https://www.ie.edu/university/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: biznes, huquq, ijtimoiy fanlar, IT, san'at, gumanitar fanlar.",
+  "value": {
+   "value_text": "business, law, social_sciences, it, arts, humanities",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "law",
+    "social_sciences",
+    "it",
+    "arts",
+    "humanities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/IE_University",
+    "quote": "IE Law School serves as the school for the undergraduate and graduate programs in law, as well as the center for the PPLE (Politics, Philosophy, Law,",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "IE University",
+  "name_uz": "IE universiteti",
+  "city": "Madrid",
+  "website": "https://www.ie.edu/university/",
+  "attribute": "tuition",
+  "value_uz": "Xususiy universitet (barcha dasturlar ingliz tilida): Bachelor in Business Administration — semestriga 14 500 EUR (yiliga 29 000 EUR), boshqa bakalavr dasturlari — semestriga 13 250 EUR (yiliga 26 500 EUR); 2026/27 dan har yili 2,9% oshadi. IE Foundation stipendiyalari mavjud.",
+  "value": {
+   "value_text": "Private: BBA EUR 14,500/semester; other bachelor's EUR 13,250/semester",
+   "number_min": 26500,
+   "number_max": 29000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ie.edu/university/admission/fees-scholarships/",
+    "quote": "For all other Bachelor Programs, the *tuition fee is 13,250€ per semester.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ie.edu/university/admission/fees-scholarships/",
+    "quote": "dministration, the *tuition fee is 14,500 € per semester.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "IE University",
+  "name_uz": "IE universiteti",
+  "city": "Madrid",
+  "website": "https://www.ie.edu/university/",
+  "attribute": "university_scholarships",
+  "value_uz": "IE Foundation stipendiya va mukofotlari — 142 millatdan 7 325 dan ortiq bakalavr/magistr talabasi qo'llab-quvvatlangan (moliyaviy ehtiyoj va yutuqlar bo'yicha qisman chegirmalar).",
+  "value": {
+   "value_text": "IE Foundation scholarships and awards (merit/need-based partial)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "IE Foundation scholarships and awards"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ie.edu/university/admission/fees-scholarships/",
+    "quote": "IE Foundation has empowered more than 7325 bachelor and master students from 142 nationalities through scholarship and awards programs",
+    "language": "en"
+   }
+  ]
+ }
+]

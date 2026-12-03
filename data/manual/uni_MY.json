@@ -1,0 +1,1438 @@
+[
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Universiti Teknologi Malaysia",
+  "name_uz": "Malayziya texnologiya universiteti (UTM)",
+  "city": "Johor Bahru",
+  "website": "https://www.utm.my/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar uchun qabul sahifasi: https://admission.utm.my/undergraduate-international/ (bakalavr), magistratura/PhD uchun https://admission.utm.my/international-postgraduate-study/.",
+  "value": {
+   "value_text": "https://admission.utm.my/undergraduate-international/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.utm.my/undergraduate-international/",
+    "quote": "Undergraduate Admission Learn more about the programme we offer, and find out how to make an application to join us. International students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Universiti Teknologi Malaysia",
+  "name_uz": "Malayziya texnologiya universiteti (UTM)",
+  "city": "Johor Bahru",
+  "website": "https://www.utm.my/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavr talabalari uchun to'liq dastur narxi (4 yil): muhandislik 75 000 RM (~18 750 RM/yil), IT 71 000 RM, fanlar/menejment 63 000 RM, ta'lim 55 000 RM. Yotoqxona narxga kirmaydi.",
+  "value": {
+   "value_text": "International undergraduate full-programme tuition: Engineering RM75,000, Computing/IT RM71,000, Science RM63,000, Education RM55,000 (8 semesters), i.e. about RM13,750–18,750 per year.",
+   "number_min": 13750,
+   "number_max": 18750,
+   "unit": "MYR/year",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.utm.my/programme-fees-ug-international/",
+    "quote": "Engineering RM14,758 (USD 3,500) RM60,242 (USD 14,500) RM75,000 (USD 18,000) Computing/ IT RM14,258 (USD 3,400) RM56,742 (USD 13,600) RM71,000 (USD 17,000)",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.utm.my/programme-fees-ug-international/",
+    "quote": "Education RM12,258 (USD 2,900) RM42,742 (USD 10,300) RM55,000(USD 13,200)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Universiti Teknologi Malaysia",
+  "name_uz": "Malayziya texnologiya universiteti (UTM)",
+  "city": "Johor Bahru",
+  "website": "https://www.utm.my/",
+  "attribute": "dorm_cost",
+  "value_uz": "UTM yotoqxonasi (Johor Bahru kampusi) oyiga 300–600 RM; oilaviy uylar 480–1 100 RM/oy. Kampusda yashash umumiy xarajati oyiga 1 000–1 500 RM.",
+  "value": {
+   "value_text": "On-campus hostel MYR300–600 per month; family housing MYR480–1,100 per month.",
+   "number_min": 300,
+   "number_max": 600,
+   "unit": "MYR/month",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.utm.my/accommodation/",
+    "quote": "The rental rates for UTM hostels vary from MYR300.00 to MYR600.00 per month while the housing rental rates vary from MYR480.00 to MYR1,100.00 per month.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Universiti Teknologi Malaysia",
+  "name_uz": "Malayziya texnologiya universiteti (UTM)",
+  "city": "Johor Bahru",
+  "website": "https://www.utm.my/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: o'rta maktab (senior high school) attestati yoki unga teng, ingliz tili talabi (IELTS 5.5+, TOEFL iBT 46+, PTE 51+), kerak bo'lsa fakultet suhbati. Magistratura/PhD: IELTS 6.0 yoki TOEFL iBT 60. Ingliz tili yetmasa UTM IEP yoki ELS kursi orqali kirish mumkin.",
+  "value": {
+   "value_text": "UG: senior high school certificate or equivalent, English (IELTS 5.5 / TOEFL iBT 46 / PTE 51), faculty interview if applicable. PG: IELTS 6.0 / TOEFL iBT 60.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.utm.my/undergraduate-international/",
+    "quote": "A Senior High School Certificate or equivalent pre – university qualifications; and Pass the English Proficiency requirements; and Pass the Faculty interview",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.utm.my/english-language-requirements-3/",
+    "quote": "International English Language Testing System (IELTS) Band 5.5 and above Band 6.5 and above Test of English as a Foreign Language (TOEFL) iBT / TOEFL IBT Home Edition Score of 46 and above",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Universiti Teknologi Malaysia",
+  "name_uz": "Malayziya texnologiya universiteti (UTM)",
+  "city": "Johor Bahru",
+  "website": "https://www.utm.my/",
+  "attribute": "application_deadlines",
+  "value_uz": "Xalqaro bakalavr qabuli: 2027-yil fevral oqimi uchun ariza 2026-yil 1-noyabr – 31-dekabr. Asosiy oqim sentyabr/oktyabrda (ariza odatda bahor-yozda). Magistratura/PhD uchun yil davomida bir necha oqim.",
+  "value": {
+   "value_text": "UG February 2027 intake: applications 1 November – 31 December 2026.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.utm.my/undergraduate-international/",
+    "quote": "February 2027 Intake Date of Application : 1 November 2026 – 31 December 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Asia Pacific University of Technology & Innovation",
+  "name_uz": "Osiyo-Tinch okeani texnologiya va innovatsiyalar universiteti (APU)",
+  "city": "Kuala Lumpur",
+  "website": "https://www.apu.edu.my/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar uchun ariza tartibi: https://www.apu.edu.my/international-students-application-procedures (onlayn ariza, taklif xati 2–3 ish kunida).",
+  "value": {
+   "value_text": "https://www.apu.edu.my/international-students-application-procedures",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.apu.edu.my/international-students-application-procedures",
+    "quote": "You can make an Online Application , it’s easy, quick and we will guide you throughout your application",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Asia Pacific University of Technology & Innovation",
+  "name_uz": "Osiyo-Tinch okeani texnologiya va innovatsiyalar universiteti (APU)",
+  "city": "Kuala Lumpur",
+  "website": "https://www.apu.edu.my/",
+  "attribute": "tuition",
+  "value_uz": "APU bakalavr (masalan, Computer Science – AI, 3 yil) xalqaro talabalar uchun: 1-yil 34 900 RM (~9 185 USD), 2-yil 36 100 RM, 3-yil 37 500 RM; jami 108 500 RM. Bundan tashqari bir martalik 3 600 RM viza/ro'yxat to'lovi.",
+  "value": {
+   "value_text": "BSc Computer Science (AI), international: RM34,900 (Y1), RM36,100 (Y2), RM37,500 (Y3); total RM108,500.",
+   "number_min": 34900,
+   "number_max": 37500,
+   "unit": "MYR/year",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apu.edu.my/node/289",
+    "quote": "RM34,900 (USD9,185) Year 1",
+    "language": "en"
+   },
+   {
+    "url": "https://apu.edu.my/node/289",
+    "quote": "RM37,500 (USD9,870) Year 3",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Asia Pacific University of Technology & Innovation",
+  "name_uz": "Osiyo-Tinch okeani texnologiya va innovatsiyalar universiteti (APU)",
+  "city": "Kuala Lumpur",
+  "website": "https://www.apu.edu.my/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: A-Level/12-sinf (HSC) ga teng attestat (O'zbekistonning 11 yillik attestati odatda Foundation dasturi orqali), matematika fanidan ijobiy baho; ingliz tili: IELTS 5.0, TOEFL iBT 40 yoki PTE 47. Hujjatlar: tasdiqlangan diplom nusxalari (inglizcha tarjima bilan), IELTS/TOEFL, pasport (24 oy amal qiladigan).",
+  "value": {
+   "value_text": "Overseas qualification equivalent to 12th Grade/A Level/HSC; English: IELTS 5.0 / TOEFL iBT 40 / PTE 47; certified academic documents and passport valid 24 months.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apu.edu.my/node/289",
+    "quote": "*Overseas qualification that are equivalent to 12th Grade/A Level/HSC are accepted.",
+    "language": "en"
+   },
+   {
+    "url": "https://apu.edu.my/node/289",
+    "quote": "English Requirements International Students IELTS : 5.0 TOEFL IBT : 40 Pearson (PTE) : 47",
+    "language": "en"
+   },
+   {
+    "url": "https://www.apu.edu.my/international-students-application-procedures",
+    "quote": "Passport must be valid for at least 24 months from the Intake Date.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Asia Pacific University of Technology & Innovation",
+  "name_uz": "Osiyo-Tinch okeani texnologiya va innovatsiyalar universiteti (APU)",
+  "city": "Kuala Lumpur",
+  "website": "https://www.apu.edu.my/",
+  "attribute": "application_deadlines",
+  "value_uz": "APU yil davomida bir necha oqim qabul qiladi (bakalavr 1-bosqich: 2027-yil 25-mart va 6-iyul; Foundation: 25-fevral, 29-aprel, 1-iyul 2027). Arizani oqimdan 6–8 hafta oldin topshirish tavsiya etiladi (viza 3–4 hafta).",
+  "value": {
+   "value_text": "Rolling intakes; degree Level 1 starts 25 Mar 2027 and 06 Jul 2027; apply 6–8 weeks before intake.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-25",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.apu.edu.my/intake-calendar",
+    "quote": "Bachelor of Science (Honours) in Architecture 25 Mar 2027 06 Jul 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.apu.edu.my/international-students-application-procedures",
+    "quote": "It is strongly recommended that you do the application 6-8 weeks in advance of the Scheduled Intake. Visa process normally takes 3-4 weeks.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Sunway University",
+  "name_uz": "Sanvey universiteti (Sunway University)",
+  "city": "Petaling Jaya",
+  "website": "https://sunwayuniversity.edu.my/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar sahifasi: https://sunwayuniversity.edu.my/international (qabul, viza, kelishdan oldingi yo'riqnoma).",
+  "value": {
+   "value_text": "https://sunwayuniversity.edu.my/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sunwayuniversity.edu.my/international",
+    "quote": "Our International Office (IO) offers comprehensive support that covers Admissions, Student Welfare, Visa Assistance",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Sunway University",
+  "name_uz": "Sanvey universiteti (Sunway University)",
+  "city": "Petaling Jaya",
+  "website": "https://sunwayuniversity.edu.my/",
+  "attribute": "tuition",
+  "value_uz": "Sunway University bakalavr (masalan, BSc Computer Science, 3 yil) xalqaro talabalar uchun 2026-yil taxminiy yillik to'lovi 9 779 USD (ringgitda to'lanadi, ~40 000 RM/yil).",
+  "value": {
+   "value_text": "BSc Computer Science estimated annual course fee (2026): USD 9,779 for international students (paid in RM).",
+   "number_min": 9779,
+   "number_max": 9779,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sunwayuniversity.edu.my/school-of-engineering-technology/courses/bsc-hons-computer-science",
+    "quote": "Estimated Annual Course Fee (Year 2026) RM39,800 for Malaysian students USD9,779 for international students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Sunway University",
+  "name_uz": "Sanvey universiteti (Sunway University)",
+  "city": "Petaling Jaya",
+  "website": "https://sunwayuniversity.edu.my/",
+  "attribute": "dorm_cost",
+  "value_uz": "Sunway House yotoqxonalari (ikki kishilik xona, jihozlangan): Lagoon View 550 RM/oy, Sun-U Apartment 640 RM/oy; atrofdagi xususiy turar joy 800–850 RM/oy.",
+  "value": {
+   "value_text": "Sunway House twin-sharing RM550–640 per student per month; private nearby RM800–850.",
+   "number_min": 550,
+   "number_max": 640,
+   "unit": "MYR/month",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sunwayuniversity.edu.my/sustainability/what-we-do/sdg11/affordable-housing-students",
+    "quote": "Sunway House offers twin-sharing accommodation at RM640 per student per month at Sun-U Apartment and RM550 at Lagoon View",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Sunway University",
+  "name_uz": "Sanvey universiteti (Sunway University)",
+  "city": "Petaling Jaya",
+  "website": "https://sunwayuniversity.edu.my/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: Sunway Foundation/A-Level yoki tegishli xalqaro attestat (O'zbekiston uchun Sunway odatda Foundation/pre-university orqali qabul qiladi); ingliz tili IELTS 6.0 yoki teng (Sunway IEP 4-daraja 65%).",
+  "value": {
+   "value_text": "Degree entry via recognised pre-university qualification; English IELTS 6.0 or equivalent.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sunwayuniversity.edu.my/school-of-engineering-technology/courses/bsc-hons-computer-science",
+    "quote": "English Language Requirements IELTS or equivalent 6.0 MUET Band 4",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Sunway University",
+  "name_uz": "Sanvey universiteti (Sunway University)",
+  "city": "Petaling Jaya",
+  "website": "https://sunwayuniversity.edu.my/",
+  "attribute": "application_deadlines",
+  "value_uz": "Sunway University bakalavr dasturlariga yiliga uch oqim: fevral, may, sentyabr. Ariza oqimdan 2–3 oy oldin (viza uchun) topshiriladi; keyingi oqim 2027-yil fevral.",
+  "value": {
+   "value_text": "Three intakes per year: February, May, September.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sunwayuniversity.edu.my/school-of-engineering-technology/courses/bsc-hons-computer-science",
+    "quote": "Intakes February, May, September Duration 3 Years (full-time)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Universiti Malaya",
+  "name_uz": "Malaya universiteti (UM)",
+  "city": "Kuala Lumpur",
+  "website": "https://www.um.edu.my/",
+  "attribute": "official_website",
+  "value_uz": "Qabul sahifasi: https://study.um.edu.my/how-to-apply (xalqaro talabalar uchun ariza to'lovi 500 RM).",
+  "value": {
+   "value_text": "https://study.um.edu.my/how-to-apply",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.um.edu.my/how-to-apply",
+    "quote": "Full-Time: Conventional Mode: MYR 500.00 per one (1) application - Foundation, Bachelor's Degree, Master's Degree & Doctoral Degree Only",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Universiti Malaya",
+  "name_uz": "Malaya universiteti (UM)",
+  "city": "Kuala Lumpur",
+  "website": "https://www.um.edu.my/",
+  "attribute": "tuition",
+  "value_uz": "UM xalqaro bakalavr to'lovi (2025/2026, butun dastur uchun): muhandislik 132 100 RM (4 yil, ~33 000 RM/yil), informatika 89 200 RM (~22 300 RM/yil), biznes/iqtisod 77 100–99 100 RM, ijtimoiy fanlar 60 900–75 900 RM, tibbiyot (MBBS) 673 200 RM. Yotoqxona kirmaydi.",
+  "value": {
+   "value_text": "International UG tuition 2025/2026 (whole programme): Engineering RM132,100; Computer Science RM89,200; Business RM77,100–99,100; Arts & Social Sciences RM60,900–75,900; MBBS RM673,200. ≈ RM15,000–33,000 per year for most programmes.",
+   "number_min": 15000,
+   "number_max": 33000,
+   "unit": "MYR/year",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+    "quote": "Bachelor of Civil Engineering Bachelor of Biomedical Engineering Bachelor of Electrical Engineering Bachelor of Mechanical Engineering Bachelor of Chemical Engineering 132,100.00",
+    "language": "en"
+   },
+   {
+    "url": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure%2C%20UG%2C%20International%20-%20Updated%2022%20Oct%202025.pdf",
+    "quote": "Bachelor of Computer Science (Artificial Intelligence) 89,200.00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Universiti Malaya",
+  "name_uz": "Malaya universiteti (UM)",
+  "city": "Kuala Lumpur",
+  "website": "https://www.um.edu.my/",
+  "attribute": "dorm_cost",
+  "value_uz": "UM kampus ichidagi yotoqxona (residential college): semestriga taxminan 2 800 RM (~620 RM/oy); kampus tashqarisidagi xususiy turar joy 1 500–3 300 RM/oy. Kampusda joy kafolatlanmaydi.",
+  "value": {
+   "value_text": "On-campus residential college about MYR2,800 per semester (~MYR620/month); off-campus MYR1,500–3,300/month.",
+   "number_min": 600,
+   "number_max": 650,
+   "unit": "MYR/month",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gem.um.edu.my/inbound-long-term-home",
+    "quote": "On-campus Residential College: ± MYR 2,800 (appox. USD 670) per semester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Universiti Malaya",
+  "name_uz": "Malaya universiteti (UM)",
+  "city": "Kuala Lumpur",
+  "website": "https://www.um.edu.my/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavrga to'g'ridan-to'g'ri qabul uchun A-Level, IB, Foundation, HSC yoki 12-sinf (Grade 12) ga teng ma'lumot kerak (O'zbekistonning 11 yillik attestati odatda Foundation orqali). Ingliz tili: IELTS/TOEFL/PTE/MUET (2 yil amal qiladi); IELTS Indicator va TOEFL Home Edition qabul qilinmaydi.",
+  "value": {
+   "value_text": "Direct bachelor entry requires A-Level/IB/Foundation/HSC/Grade 12 or equivalent; recognised English test (IELTS/TOEFL/PTE, valid 2 years).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.um.edu.my/faqs-amp-info",
+    "quote": "Senior High School Certificate (SHSC), High School Certificate (HSC), Grade 12 or equivalent qualifications . It is required for direct admission into Bachelor's degree programs at Universiti Malaya",
+    "language": "en"
+   },
+   {
+    "url": "https://study.um.edu.my/faqs-amp-info",
+    "quote": "IELTS Indicator, TOEFL (Home Edition, and TOEFL ITP are not accepted for admission purposes.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Universiti Malaya",
+  "name_uz": "Malaya universiteti (UM)",
+  "city": "Kuala Lumpur",
+  "website": "https://www.um.edu.my/",
+  "attribute": "application_deadlines",
+  "value_uz": "Xalqaro bakalavr (oktyabr oqimi) arizalari: 2026-yil 9-fevral – 30-avgust (MBBS 9-iyungacha). Har yili shunga o'xshash; keyingi tur 2027-yil fevralda ochiladi. Foundation (xalqaro): 3–23-avgust 2026.",
+  "value": {
+   "value_text": "International UG (October intake 2026/27): 09 Feb – 30 Aug 2026; MBBS until 9 June 2026.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-08-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.um.edu.my/how-to-apply",
+    "quote": "UNDERGRADUATE - FOR INTERNATIONAL 09 Feb 2026 30 Aug 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Taylor's University",
+  "name_uz": "Teylor universiteti (Taylor's University)",
+  "city": "Subang Jaya",
+  "website": "https://university.taylors.edu.my/",
+  "attribute": "official_website",
+  "value_uz": "Qabul va ariza: https://university.taylors.edu.my/en/study/how-to-apply.html (xalqaro bakalavr va magistratura uchun alohida onlayn ariza).",
+  "value": {
+   "value_text": "https://university.taylors.edu.my/en/study/how-to-apply.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://university.taylors.edu.my/en/study/scholarships-and-financial-aid/fees-schedules.html",
+    "quote": "International Application for Undergraduate for Postgraduate",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Taylor's University",
+  "name_uz": "Teylor universiteti (Taylor's University)",
+  "city": "Subang Jaya",
+  "website": "https://university.taylors.edu.my/",
+  "attribute": "tuition",
+  "value_uz": "Taylor's: bakalavr (Computer Science, 3 yil) xalqaro talabalar uchun jami 41 080 USD (~13 700 USD/yil); magistratura (Master in Applied Computing) 16 106 USD. Chet elliklar uchun 6% xizmat solig'i qo'shiladi.",
+  "value": {
+   "value_text": "BCompSc (3 years) USD 41,080 total for internationals (~USD 13,700/year); Master in Applied Computing USD 16,106.",
+   "number_min": 13700,
+   "number_max": 16106,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://university.taylors.edu.my/en/study/explore-all-programmes/computer-science/undergraduate/bachelor-of-computer-science.html",
+    "quote": "Fees MYR 125,414 (Local) USD 41,080 (International)",
+    "language": "en"
+   },
+   {
+    "url": "https://university.taylors.edu.my/en/study/explore-all-programmes/computer-science/master-coursework/master-in-applied-computing.html",
+    "quote": "USD 16,106 (International Full Time - Feb, Apr & Sep Intake)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Taylor's University",
+  "name_uz": "Teylor universiteti (Taylor's University)",
+  "city": "Subang Jaya",
+  "website": "https://university.taylors.edu.my/",
+  "attribute": "dorm_cost",
+  "value_uz": "Taylor's kampus yotoqxonasi: ikki kishilik xona oyiga 1 700–1 900 RM, bir kishilik en-suite 2 200–3 400 RM/oy (depozit va 6 oylik oldindan to'lov bilan).",
+  "value": {
+   "value_text": "On-campus residence RM1,700–3,400 per month depending on room type.",
+   "number_min": 1700,
+   "number_max": 3400,
+   "unit": "MYR/month",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://university.taylors.edu.my/en/student-life/support-and-services/accommodation.html",
+    "quote": "Monthly rental is RM 3,400, with an initial payment of RM 24,047, including deposit, stamp duty, and six months’ advance rental.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Taylor's University",
+  "name_uz": "Teylor universiteti (Taylor's University)",
+  "city": "Subang Jaya",
+  "website": "https://university.taylors.edu.my/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavrga kirish: A-Level (kamida DD), AUSMAT (ATAR 55), Foundation/pre-university yoki diplom; matematika bo'yicha talab (Additional Mathematics yoki ekvivalent). O'zbekiston abituriyentlari odatda Taylor's Foundation orqali kiradi.",
+  "value": {
+   "value_text": "Entry via A Level (min DD), AUSMAT (ATAR 55), Foundation/Diploma; mathematics prerequisite.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://university.taylors.edu.my/en/study/explore-all-programmes/computer-science/undergraduate/bachelor-of-computer-science.html",
+    "quote": "AUSMAT (SACEi) Min. ATAR 55 A Level Pass with min. DD",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Taylor's University",
+  "name_uz": "Teylor universiteti (Taylor's University)",
+  "city": "Subang Jaya",
+  "website": "https://university.taylors.edu.my/",
+  "attribute": "application_deadlines",
+  "value_uz": "Taylor's bakalavr (Computer Science) oqimlari: fevral, aprel, sentyabr; magistratura: fevral, aprel, iyun, sentyabr, noyabr. Ariza oqimdan 2–3 oy oldin (viza uchun) topshiriladi.",
+  "value": {
+   "value_text": "UG intakes February, April, September.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://university.taylors.edu.my/en/study/explore-all-programmes/computer-science/undergraduate/bachelor-of-computer-science.html",
+    "quote": "Intake Month February, April, September",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Universiti Putra Malaysia",
+  "name_uz": "Putra Malayziya universiteti (UPM)",
+  "city": "Serdang",
+  "website": "https://www.upm.edu.my/",
+  "attribute": "official_website",
+  "value_uz": "Magistratura/PhD qabuli (Graduate Studies maktabi): https://sgs.upm.edu.my/admissions-2964. Bakalavrga xalqaro qabul onlayn tizim orqali.",
+  "value": {
+   "value_text": "https://sgs.upm.edu.my/admissions-2964",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sgs.upm.edu.my/admissions-2964",
+    "quote": "Application for admission is open throughout the year and UPM offers seven (7) intakes per year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Universiti Putra Malaysia",
+  "name_uz": "Putra Malayziya universiteti (UPM)",
+  "city": "Serdang",
+  "website": "https://www.upm.edu.my/",
+  "attribute": "admission_requirements",
+  "value_uz": "PhD: tegishli sohada magistr darajasi (yoki birinchi darajali bakalavr). Tadqiqot magistraturasi: bakalavr CGPA kamida 2.75/4.00. Ingliz tili: IELTS 6.0–6.5 (to'liq taklif uchun), TOEFL iBT 72–79; IELTS Indicator, Duolingo, MoI xati qabul qilinmaydi.",
+  "value": {
+   "value_text": "PhD: Master's degree; Master by research: bachelor CGPA 2.75; English IELTS 6.0–6.5 / TOEFL iBT 72–79.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "http://sgs.upm.edu.my/content/academic_requirement-40575",
+    "quote": "A Bachelor’s degree in the field or related fields with a minimum CGPA of 2.750 or equivalent, as accepted by the UPM Senate",
+    "language": "en"
+   },
+   {
+    "url": "http://sgs.upm.edu.my/content/english_language_requirements-40581",
+    "quote": "IELTS INDICATOR, APTIS, DUOLINGO, TOEFL ITP and Medium of Instruction (MoI) letter are not accepted to meet the English Language requirements.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Universiti Putra Malaysia",
+  "name_uz": "Putra Malayziya universiteti (UPM)",
+  "city": "Serdang",
+  "website": "https://www.upm.edu.my/",
+  "attribute": "application_deadlines",
+  "value_uz": "UPM magistratura/PhD (xalqaro): mart semestri uchun 30-noyabr, oktyabr semestri uchun 30-iyun. Yil davomida 7 ta oqim.",
+  "value": {
+   "value_text": "International PG: 30 November (March semester), 30 June (October semester).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sgs.upm.edu.my/admissions-2964",
+    "quote": "Dual-Semester First Semester (October) 30 June 31 July Second Semester (March) 30 November 31 December",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Universiti Sains Malaysia",
+  "name_uz": "Malayziya fanlar universiteti (USM)",
+  "city": "George Town",
+  "website": "https://www.usm.my/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro bakalavr qabuli: https://admission.usm.my/index.php/main/undergraduate/international (Pohon@USM xalqaro kanali orqali to'g'ridan-to'g'ri ariza).",
+  "value": {
+   "value_text": "https://admission.usm.my/index.php/main/undergraduate/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.usm.my/index.php/main/undergraduate/international",
+    "quote": "International Channel: Direct admission pathway for international applicants with recognised qualifications.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Universiti Sains Malaysia",
+  "name_uz": "Malayziya fanlar universiteti (USM)",
+  "city": "George Town",
+  "website": "https://www.usm.my/",
+  "attribute": "programs",
+  "value_uz": "USM xalqaro talabalarga 60 dan ortiq bakalavr dasturi (fan, muhandislik, tibbiyot, biznes, san'at) va 200 dan ortiq magistratura/PhD dasturini taklif etadi.",
+  "value": {
+   "value_text": "Over 60 undergraduate programmes (Sciences, Engineering, Medicine, Business, Arts) for internationals.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Sciences",
+    "Engineering",
+    "Medicine",
+    "Business",
+    "Arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.usm.my/index.php/main/undergraduate/international",
+    "quote": "60 world-class undergraduate programmes across Sciences, Engineering, Medicine, Business, and the Arts.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Universiti Sains Malaysia",
+  "name_uz": "Malayziya fanlar universiteti (USM)",
+  "city": "George Town",
+  "website": "https://www.usm.my/",
+  "attribute": "tuition",
+  "value_uz": "USM magistratura/PhD (xalqaro, 2025/2026): tadqiqot PhD semestriga 1 400–2 500 USD (yiliga ~2 800–5 000 USD); kurs magistraturasi butun dastur uchun ~6 400–9 600 USD (masalan, MBA 9 600 USD, Data Science 8 000 USD).",
+  "value": {
+   "value_text": "International PG: research PhD USD 1,400–2,500 per semester; coursework master USD ~6,400–9,600 per programme (MBA USD 9,600).",
+   "number_min": 2800,
+   "number_max": 5000,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.usm.my/index.php/postgraduate/fee-pg",
+    "quote": "Rate per semester 3400.00 2865.00 1400.00 1190.00",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.usm.my/index.php/postgraduate/fee-pg",
+    "quote": "Master of Business Administration 23,760.00 9,600.00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Universiti Sains Malaysia",
+  "name_uz": "Malayziya fanlar universiteti (USM)",
+  "city": "George Town",
+  "website": "https://www.usm.my/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavrga xalqaro abituriyentlar tan olingan o'rta/pre-university ma'lumot bilan Pohon@USM orqali to'g'ridan-to'g'ri topshiradi. PhD ga xalqaro talabalar 1 000 USD shaxsiy kafolat (personal bond) to'laydi.",
+  "value": {
+   "value_text": "Direct application via Pohon@USM international channel with recognised qualifications; international PG pay USD 1,000 personal bond.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.usm.my/index.php/main/undergraduate/international",
+    "quote": "International Channel: Direct admission pathway for international applicants with recognised qualifications.",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.usm.my/index.php/postgraduate/fee-pg",
+    "quote": "Personal Bond N/A 1000.00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Universiti Teknologi PETRONAS",
+  "name_uz": "PETRONAS texnologiya universiteti (UTP)",
+  "city": "Seri Iskandar",
+  "website": "https://www.utp.edu.my/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro bakalavr qabuli: https://www.utp.edu.my/admissions/undergraduate/international/how-to-apply/ (onlayn ariza, 50 USD to'lov).",
+  "value": {
+   "value_text": "https://www.utp.edu.my/admissions/undergraduate/international/how-to-apply/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.utp.edu.my/admissions/undergraduate/international/how-to-apply/",
+    "quote": "Proof of payment of Processing Fee (Internet Banking/Cash Deposit/Electronic Fund Transfer/Telegraphic Transfer) – USD 50.00 (Non-refundable)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Universiti Teknologi PETRONAS",
+  "name_uz": "PETRONAS texnologiya universiteti (UTP)",
+  "city": "Seri Iskandar",
+  "website": "https://www.utp.edu.my/",
+  "attribute": "tuition",
+  "value_uz": "UTP xalqaro bakalavr (2026-yil may holatiga, butun dastur): muhandislik (kimyo, elektr, mexanika, neft) 165 000 RM / 4 yil (~41 250 RM ≈ 10 300 USD/yil), qurilish/kompyuter muhandisligi 156 500 RM, informatika/IT 123 700 RM / 3 yil 4 oy, biznes 110 000 RM; Foundation 31 500 RM. +6% SST.",
+  "value": {
+   "value_text": "International UG total tuition: Engineering RM156,500–165,000 (4 yrs), Computing/IT RM123,700, Business RM110,000; Foundation RM31,500. ≈ RM33,000–41,250/year.",
+   "number_min": 33000,
+   "number_max": 41250,
+   "unit": "MYR/year",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.utp.edu.my/admissions/undergraduate/international/fees/",
+    "quote": "Total Tuition Fee (RM) 31,500 240,000 165,000 156,500 142,700 123,700 110,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Universiti Teknologi PETRONAS",
+  "name_uz": "PETRONAS texnologiya universiteti (UTP)",
+  "city": "Seri Iskandar",
+  "website": "https://www.utp.edu.my/",
+  "attribute": "dorm_cost",
+  "value_uz": "UTP yotoqxonasi oyiga 280–1 000 RM (xona turiga qarab).",
+  "value": {
+   "value_text": "Hostel RM280–1,000 per month.",
+   "number_min": 280,
+   "number_max": 1000,
+   "unit": "MYR/month",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.utp.edu.my/admissions/undergraduate/international/fees/",
+    "quote": "RM280 – RM1,000/month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Universiti Teknologi PETRONAS",
+  "name_uz": "PETRONAS texnologiya universiteti (UTP)",
+  "city": "Seri Iskandar",
+  "website": "https://www.utp.edu.my/",
+  "attribute": "admission_requirements",
+  "value_uz": "Muhandislik: A-Level yoki ekvivalentda matematika, fizika, kimyo kamida C (60%), yoki Foundation CGPA 3.00, yoki diplom CGPA 2.00; IB 24 ball. Ingliz tili: IELTS 5.0 (biznes 5.5), TOEFL iBT 40 (46) yoki ingliz tilida o'qitilganligi haqida xat.",
+  "value": {
+   "value_text": "Engineering: A-Level or equivalent min C (60%) in Maths, Physics, Chemistry, or Foundation CGPA 3.00; English IELTS 5.0 (Business 5.5) / TOEFL iBT 40.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.utp.edu.my/admissions/undergraduate/international/entry-requirements/",
+    "quote": "A-Level or​​​​ equivalent Minimum Grade C OR (60%) in: Mathematics Physics Chemistry",
+    "language": "en"
+   },
+   {
+    "url": "https://www.utp.edu.my/admissions/undergraduate/international/entry-requirements/",
+    "quote": "IELTS 5.0 5.0 5.0 5.5 TOEFL iBT 40 40 40 46",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Universiti Teknologi PETRONAS",
+  "name_uz": "PETRONAS texnologiya universiteti (UTP)",
+  "city": "Seri Iskandar",
+  "website": "https://www.utp.edu.my/",
+  "attribute": "application_deadlines",
+  "value_uz": "UTP xalqaro bakalavr: 2027-yil yanvar oqimi — 31-oktyabr 2026; may 2027 oqimi — 23-dekabr 2026 – 28-fevral 2027; sentyabr 2027 oqimi — 23-aprel – 30-iyun 2027.",
+  "value": {
+   "value_text": "Jan 2027 intake: deadline 31 Oct 2026; May 2027: 28 Feb 2027; Sep 2027: 30 Jun 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-28",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.utp.edu.my/admissions/undergraduate/international/how-to-apply/",
+    "quote": "May 2027 23 December 2026 28 February 2027 September 2027 23 April 2027 30 June 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "International Islamic University Malaysia",
+  "name_uz": "Malayziya xalqaro islom universiteti (IIUM)",
+  "city": "Kuala Lumpur",
+  "website": "https://www.iium.edu.my/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro bakalavr qabuli: https://www.iium.edu.my/v2/undergraduate-international/ (kirish talablari, dasturlar, onlayn ariza).",
+  "value": {
+   "value_text": "https://www.iium.edu.my/v2/undergraduate-international/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.iium.edu.my/v2/undergraduate-international/",
+    "quote": "Entry Qualification Programmes Language Requirement Steps to Online Application Student Residential Tuition Fee Structure Student Visa Apply Now",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "International Islamic University Malaysia",
+  "name_uz": "Malayziya xalqaro islom universiteti (IIUM)",
+  "city": "Kuala Lumpur",
+  "website": "https://www.iium.edu.my/",
+  "attribute": "tuition",
+  "value_uz": "IIUM xalqaro bakalavr (2024/2025 dan): muhandislik o'qish to'lovi 86 800 RM / 8 semestr (~21 700 RM/yil), iqtisod va menejment 48 000 RM (~12 000 RM/yil), AKT 50 400 RM / 7 semestr, huquq 67 200 RM; tibbiyot 350 000 RM / 10 semestr. SST qo'shiladi.",
+  "value": {
+   "value_text": "International UG tuition: Engineering RM86,800 (8 sem), Economics & Management RM48,000, ICT RM50,400 (7 sem), Laws RM67,200; ≈ RM12,000–21,700/year.",
+   "number_min": 12000,
+   "number_max": 21700,
+   "unit": "MYR/year",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://division.iium.edu.my/finance/wp-content/uploads/sites/6/2026/10/2.4.2-UG-International-After-Discount-Sem-1-2024-2025-1.8-OCT26.pdf",
+    "quote": "KULLIYYAH OF ENGINEERING (KOE) Type of Fees Total Fees Duration Entrance RM 1,565.00 One-time Fee Tuition RM 86,800.00 8 Semesters",
+    "language": "en"
+   },
+   {
+    "url": "https://division.iium.edu.my/finance/wp-content/uploads/sites/6/2026/10/2.4.2-UG-International-After-Discount-Sem-1-2024-2025-1.8-OCT26.pdf",
+    "quote": "Tuition RM 48,000.00 8 Semesters",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "International Islamic University Malaysia",
+  "name_uz": "Malayziya xalqaro islom universiteti (IIUM)",
+  "city": "Kuala Lumpur",
+  "website": "https://www.iium.edu.my/",
+  "attribute": "dorm_cost",
+  "value_uz": "IIUM yotoqxonasi (mahallah) 4 yil uchun 12 100 RM (semestriga ~1 500 RM, oyiga ~300–350 RM).",
+  "value": {
+   "value_text": "Mahallah RM12,100 for 8 semesters (~RM300–350/month).",
+   "number_min": 300,
+   "number_max": 350,
+   "unit": "MYR/month",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://division.iium.edu.my/finance/wp-content/uploads/sites/6/2026/10/2.4.2-UG-International-After-Discount-Sem-1-2024-2025-1.8-OCT26.pdf",
+    "quote": "Mahallah RM 12,100.00 8 Semesters",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "University of Nottingham Malaysia",
+  "name_uz": "Nottingem universiteti Malayziya kampusi",
+  "city": "Semenyih",
+  "website": "https://www.nottingham.edu.my/",
+  "attribute": "official_website",
+  "value_uz": "Ariza berish tartibi: https://www.nottingham.edu.my/Study/How-to-apply/how-to-apply.aspx (xalqaro abituriyentlar uchun ariza to'lovi 100 RM; vizaga 2 oygacha vaqt ketadi).",
+  "value": {
+   "value_text": "https://www.nottingham.edu.my/Study/How-to-apply/how-to-apply.aspx",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nottingham.edu.my/Study/How-to-apply/how-to-apply.aspx",
+    "quote": "International applicants should apply as early as possible as your visa application can take up to two months to process.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "University of Nottingham Malaysia",
+  "name_uz": "Nottingem universiteti Malayziya kampusi",
+  "city": "Semenyih",
+  "website": "https://www.nottingham.edu.my/",
+  "attribute": "tuition",
+  "value_uz": "Nottingham Malaysia xalqaro talabalar uchun (2027-yil kirish): biznes/iqtisod/moliya bakalavri 59 000 RM/yil, kimyo muhandisligi (MEng) 69 000 RM/yil. To'lov o'qish davomida qat'iy (fixed) saqlanadi.",
+  "value": {
+   "value_text": "International fee 2027 entry: Business Economics & Finance RM59,000/year; Chemical Engineering MEng RM69,000/year; fixed for duration.",
+   "number_min": 59000,
+   "number_max": 69000,
+   "unit": "MYR/year",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nottingham.edu.my/ugstudy/course/business-economics-and-finance-bsc-hons",
+    "quote": "International fee: RM59,000 per year*",
+    "language": "en"
+   },
+   {
+    "url": "https://www.nottingham.edu.my/ugstudy/course/chemical-engineering-meng-hons",
+    "quote": "International fee: RM69,000 per year*",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "University of Nottingham Malaysia",
+  "name_uz": "Nottingem universiteti Malayziya kampusi",
+  "city": "Semenyih",
+  "website": "https://www.nottingham.edu.my/",
+  "attribute": "admission_requirements",
+  "value_uz": "2027 kirish (masalan, kimyo muhandisligi): A Level BBC (matematika va kimyo yoki fizika bilan), IB 26 ball, Australian ATAR 82. O'zbekiston abituriyentlari odatda Nottingham Foundation dasturi orqali kiradi.",
+  "value": {
+   "value_text": "E.g. Chemical Engineering 2027: A Level BBC incl. Mathematics and Chemistry/Physics; IB 26; ATAR 82.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nottingham.edu.my/ugstudy/course/chemical-engineering-meng-hons",
+    "quote": "A Level BBC, including Mathematics and either Chemistry or Physics, excluding Critical Thinking and General Studies.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "University of Nottingham Malaysia",
+  "name_uz": "Nottingem universiteti Malayziya kampusi",
+  "city": "Semenyih",
+  "website": "https://www.nottingham.edu.my/",
+  "attribute": "application_deadlines",
+  "value_uz": "Barcha bakalavr dasturlari (sentyabr oqimi): xalqaro abituriyentlar uchun muddat 31-iyul (2026-yilda 31-iyul 2026); Foundation ham 31-iyul. Bakalavr qabuli yiliga bir marta — sentyabr.",
+  "value": {
+   "value_text": "All UG programmes (September intake): international deadline 31 July 2026.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nottingham.edu.my/Study/How-to-apply/When-to-apply.aspx",
+    "quote": "All Undergraduate Programmes Application deadline: Malaysian: 18 September 2026 International: 31 July 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Xiamen University Malaysia",
+  "name_uz": "Syamen universiteti Malayziya kampusi (XMUM)",
+  "city": "Sepang",
+  "website": "https://www.xmu.edu.my/",
+  "attribute": "official_website",
+  "value_uz": "Ariza tartibi: https://www.xmu.edu.my/admissions/how-to-apply (onlayn, email yoki shaxsan; ariza va ro'yxat to'lovi 300 RM + 6% SST).",
+  "value": {
+   "value_text": "https://www.xmu.edu.my/admissions/how-to-apply",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xmu.edu.my/admissions/how-to-apply",
+    "quote": "Applying to Xiamen University Malaysia is a simple and guided process designed to accommodate both local and international applicants.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Xiamen University Malaysia",
+  "name_uz": "Syamen universiteti Malayziya kampusi (XMUM)",
+  "city": "Sepang",
+  "website": "https://www.xmu.edu.my/",
+  "attribute": "dorm_cost",
+  "value_uz": "XMUM kampus yotoqxonasi: ikki kishilik xona (D blok) oyiga 360 RM (elektr alohida); yotoqxona depoziti 500 RM.",
+  "value": {
+   "value_text": "Twin sharing RM360 per student per month (excl. electricity).",
+   "number_min": 360,
+   "number_max": 360,
+   "unit": "MYR/month",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xmu.edu.my/campus-life/accommodation-services",
+    "quote": "Monthly rental per student: RM 360",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Xiamen University Malaysia",
+  "name_uz": "Syamen universiteti Malayziya kampusi (XMUM)",
+  "city": "Sepang",
+  "website": "https://www.xmu.edu.my/",
+  "attribute": "application_deadlines",
+  "value_uz": "XMUM bakalavr dasturlariga yiliga uch oqim: fevral, aprel, sentyabr (ingliz tilida o'qitiladi). Ariza oqimdan 2–3 oy oldin topshirilishi tavsiya etiladi.",
+  "value": {
+   "value_text": "Intakes February / April / September.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xmu.edu.my/courses/bachelor-engineering-computer-science-and-technology-honours",
+    "quote": "Intake: February / April / September Medium of Instruction: English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Xiamen University Malaysia",
+  "name_uz": "Syamen universiteti Malayziya kampusi (XMUM)",
+  "city": "Sepang",
+  "website": "https://www.xmu.edu.my/",
+  "attribute": "tuition",
+  "value_uz": "XMUM xalqaro talabalar uchun qo'shimcha yillik to'lov 2 650 RM (admin, EMGS, viza) va 1 000 RM qaytariladigan depozit; o'qish to'lovi dasturga qarab (sayt jadvali).",
+  "value": {
+   "value_text": "International Student Fee RM2,650/year plus programme tuition; security deposit RM1,000.",
+   "number_min": null,
+   "number_max": null,
+   "unit": "MYR/year",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xmu.edu.my/admissions/tuition-fees",
+    "quote": "International Student Fee* - 2,650/year Non-refundable",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Multimedia University",
+  "name_uz": "Multimedia universiteti (MMU)",
+  "city": "Cyberjaya",
+  "website": "https://www.mmu.edu.my/",
+  "attribute": "official_website",
+  "value_uz": "Onlayn ariza: https://www.mmu.edu.my/apply-now/ ; xalqaro to'lovlar: https://www.mmu.edu.my/fee-structure-international/",
+  "value": {
+   "value_text": "https://www.mmu.edu.my/apply-now/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mmu.edu.my/apply-now/",
+    "quote": "New Application Applying online is quick, easy and secure. All you need is a valid email address.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Multimedia University",
+  "name_uz": "Multimedia universiteti (MMU)",
+  "city": "Cyberjaya",
+  "website": "https://www.mmu.edu.my/",
+  "attribute": "tuition",
+  "value_uz": "MMU xalqaro bakalavr: informatika/IT (3 yil) jami 77 250 RM (~25 750 RM/yil), muhandislik (4 yil) 94 500 RM (~23 625 RM/yil), biznes 67 250 RM (~22 417 RM/yil). Bir martalik ro'yxat+viza+depozit 7 000 RM.",
+  "value": {
+   "value_text": "International UG: Computer Science RM77,250 (3 yrs, ~RM25,750/yr); Engineering RM94,500 (4 yrs, ~RM23,625/yr); Business RM67,250 (~RM22,417/yr).",
+   "number_min": 22417,
+   "number_max": 25750,
+   "unit": "MYR/year",
+   "currency": "MYR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mmu.edu.my/fee-structure-international/",
+    "quote": "Bachelor of Computer Science (Hons.) Specializations: Software Engineering Game Development Data Science Cybersecurity 3 years RM 77,250 RM 25,750",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mmu.edu.my/fee-structure-international/",
+    "quote": "Bachelor of Mechanical Engineering with Honours 4 years RM 94,500 RM 23,625",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "MY",
+  "name": "Multimedia University",
+  "name_uz": "Multimedia universiteti (MMU)",
+  "city": "Cyberjaya",
+  "website": "https://www.mmu.edu.my/",
+  "attribute": "application_deadlines",
+  "value_uz": "MMU magistratura (kurs) oqimlari: mart/aprel va oktyabr/noyabr (ba'zi dasturlarda iyul/avgust ham). Bakalavr qabuli yil davomida bir necha oqimda.",
+  "value": {
+   "value_text": "PG coursework intakes March/April and October/November.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mmu.edu.my/fee-structure-international/",
+    "quote": "Master of Computer Science Full Time: Min. 1 year, Max. 3 years March/April, October/November RM 29,000",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,973 @@
+[
+ {
+  "iso2": "EG",
+  "name": "Cairo University",
+  "name_uz": "Qohira universiteti",
+  "city": "Giza",
+  "website": "https://cu.edu.eg/",
+  "entity": "university",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://cu.edu.eg/. Xorijiy talabalar (masalan, tibbiyot bakalavriati) Study in Egypt platformasi orqali ariza beradi: https://admission.study-in-egypt.gov.eg/",
+  "value": {
+   "value_text": "https://admission.study-in-egypt.gov.eg/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://medicine.cu.edu.eg/international-students-undergraduate/",
+    "quote": "For Bachelor Degree of Medicine and general surgery: Please apply at: https://admission.study-in-egypt.gov.eg/categories/5f1851aa863d96d579e5ee91",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Cairo University",
+  "name_uz": "Qohira universiteti",
+  "city": "Giza",
+  "website": "https://cu.edu.eg/",
+  "entity": "university",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 347-o'rin (teng); Misrdagi eng yuqori o'rinlardan biri.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 347,
+   "number_max": 347,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Cairo_University",
+    "quote": "QS World [ 24 ] =347 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Cairo University",
+  "name_uz": "Qohira universiteti",
+  "city": "Giza",
+  "website": "https://cu.edu.eg/",
+  "entity": "university",
+  "attribute": "fields_offered",
+  "value_uz": "Tibbiyot, muhandislik, huquq, tabiiy fanlar, gumanitar fanlar, ijtimoiy fanlar, biznes, qishloq xo'jaligi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine",
+    "engineering",
+    "law",
+    "natural_sciences",
+    "humanities",
+    "social_sciences",
+    "business",
+    "agriculture"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/programs-and-universities/",
+    "quote": "Cairo University is Egypt's largest and most prestigious public university, with faculties spanning medicine, engineering, law, the sciences, the humanities, and the social sciences.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Cairo_University",
+    "quote": "5 School of Agriculture 1823 6 School of Law 1868 7 Dar Al-Uloom (House of Science) 1872 8 School of Commerce 1837",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Cairo University",
+  "name_uz": "Qohira universiteti",
+  "city": "Giza",
+  "website": "https://cu.edu.eg/",
+  "entity": "university",
+  "attribute": "programs",
+  "value_uz": "Bakalavr: Tibbiyot va umumiy jarrohlik (MBBCh, Kasr Al-Ainy; AR/EN), Muhandislik (AR/EN kredit-soat dasturlari), Farmatsiya, Veterinariya, Qishloq xo'jaligi, Huquq, Tijorat (biznes), Dar Al-Uloom (arab tili va islomshunoslik). Asosiy til arab tili, ayrim yo'nalishlarda ingliz tilli treklar.",
+  "value": {
+   "value_text": "Bachelor: Medicine & General Surgery (MBBCh), Engineering, Pharmacy, Veterinary Medicine, Agriculture, Law, Commerce, Dar Al-Uloom (Arabic studies); mainly Arabic with English-taught tracks.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MBBCh Medicine and General Surgery (AR/EN)",
+    "BSc Engineering (AR/EN)",
+    "BPharm Pharmacy",
+    "BVSc Veterinary Medicine",
+    "BSc Agriculture",
+    "LLB Law (AR)",
+    "BCom Commerce",
+    "BA Dar Al-Uloom Arabic & Islamic Studies (AR)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Cairo_University",
+    "quote": "School Est. 1 School of Engineering 1816 2 School of Medicine 1827 3 School of Pharmacy 1829 4 School of Veterinary Medicine 1827",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/programs-and-universities/",
+    "quote": "International students fit into established programs, though Arabic is the main language outside specific English-taught tracks.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Cairo University",
+  "name_uz": "Qohira universiteti",
+  "city": "Giza",
+  "website": "https://cu.edu.eg/",
+  "entity": "university",
+  "attribute": "tuition",
+  "value_uz": "Davlat universitetlarida xorijiy talabalar uchun (Study in Egypt platformasi, 2026): tibbiyot yiliga 6 000–8 000 USD, boshqa amaliy yo'nalishlar (muhandislik, farmatsiya va h.k.) 5 000–8 000 USD, gumanitar yo'nalishlar ~3 500 USD. Aniq narx fakultet va yilga qarab Wafedeen (xorijiy talabalar) bo'limida tasdiqlanadi. Qohira universitetida 110 dan ortiq davlatdan 33 000+ xorijiy talaba o'qiydi.",
+  "value": {
+   "value_text": "Public-university international tuition (Study in Egypt, 2026): medicine USD 6,000–8,000/yr; other practical majors USD 5,000–8,000; humanities ~USD 3,500.",
+   "number_min": 3500,
+   "number_max": 8000,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://enterpriseam.com/egypt/blackboards/egypts-higher-education-export-strategy-comes-with-both-low-prices-and-low-bars-for-admission/",
+    "quote": "USD 6k-8k for medicine at public universities, dropping to USD 5k-8k for other practical majors, and around USD 3.5k for humanities tracks.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Cairo University",
+  "name_uz": "Qohira universiteti",
+  "city": "Giza",
+  "website": "https://cu.edu.eg/",
+  "entity": "university",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: o'rta maktab attestati (Misr Thanaweya Amma ekvivalenti) va fakultet fan talablari; magistratura: tegishli bakalavr diplomi. Arizalar Study in Egypt platformasi va universitetning xorijiy talabalar (Wafedeen) bo'limi orqali; arab tilidagi dasturlar uchun arab tili, ingliz tilidagilar uchun IELTS 6.0–6.5 / TOEFL 79–95. Hujjatlar legalizatsiya qilinadi.",
+  "value": {
+   "value_text": "Bachelor: recognised secondary certificate (Thanaweya Amma equivalent) + subject requirements; master: relevant bachelor. Apply via Study in Egypt / foreign-students office; Arabic for Arabic-taught, IELTS 6.0–6.5 for English tracks.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/admissions-and-application/",
+    "quote": "Bachelor's: a recognised upper-secondary / high-school qualification (Thanaweya Amma equivalent, A-Levels, IB, US high-school diploma, or similar), meeting the program's subject requirements.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/admissions-and-application/",
+    "quote": "public universities like Cairo University and Ain Shams have foreign-student offices.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Cairo University",
+  "name_uz": "Qohira universiteti",
+  "city": "Giza",
+  "website": "https://cu.edu.eg/",
+  "entity": "university",
+  "attribute": "research_strengths",
+  "value_uz": "Tibbiyot (Kasr Al-Ainy), muhandislik, farmatsiya, qishloq xo'jaligi; Misrda xorijiy talabalar soni bo'yicha birinchi (33 000+).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Medicine",
+    "Engineering",
+    "Pharmacy",
+    "Agriculture"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://enterpriseam.com/egypt/blackboards/egypts-higher-education-export-strategy-comes-with-both-low-prices-and-low-bars-for-admission/",
+    "quote": "Cairo University alone accounted for a quarter of that total , hosting more than 33k foreign students from over 110 countries, more than any other institution in Egypt.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Ain Shams University",
+  "name_uz": "Ayn Shams universiteti",
+  "city": "Cairo",
+  "website": "https://www.asu.edu.eg/",
+  "entity": "university",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.asu.edu.eg/ ; xorijiy talabalar Study in Egypt platformasi orqali ariza topshiradi.",
+  "value": {
+   "value_text": "https://www.asu.edu.eg/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Ain_Shams_University",
+    "quote": "Location Cairo , Egypt Campus Abbassia , Cairo Website asu.edu.eg",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Ain Shams University",
+  "name_uz": "Ayn Shams universiteti",
+  "city": "Cairo",
+  "website": "https://www.asu.edu.eg/",
+  "entity": "university",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 542-o'rin (teng).",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 542,
+   "number_max": 542,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Ain_Shams_University",
+    "quote": "QS World [ 10 ] =542 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Ain Shams University",
+  "name_uz": "Ayn Shams universiteti",
+  "city": "Cairo",
+  "website": "https://www.asu.edu.eg/",
+  "entity": "university",
+  "attribute": "fields_offered",
+  "value_uz": "Tibbiyot, muhandislik, ta'lim, gumanitar fanlar, tabiiy fanlar, huquq, biznes.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine",
+    "engineering",
+    "education",
+    "humanities",
+    "natural_sciences",
+    "law",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/programs-and-universities/",
+    "quote": "It is particularly strong in medicine, engineering, education, and the humanities, with a long-running international student presence",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Ain Shams University",
+  "name_uz": "Ayn Shams universiteti",
+  "city": "Cairo",
+  "website": "https://www.asu.edu.eg/",
+  "entity": "university",
+  "attribute": "programs",
+  "value_uz": "Bakalavr: Tibbiyot (MBBCh, AR/EN), Muhandislik (kredit-soat ingliz tilli dasturlar), Stomatologiya, Farmatsiya, Ta'lim, Al-Alsun (tillar), Huquq, Tijorat. Magistratura/PhD: tibbiyot va muhandislik yo'nalishlari.",
+  "value": {
+   "value_text": "Bachelor: Medicine (MBBCh), Engineering (credit-hour EN programmes), Dentistry, Pharmacy, Education, Al-Alsun (languages), Law, Commerce.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MBBCh Medicine (AR/EN)",
+    "BSc Engineering credit-hour programmes (EN)",
+    "BDS Dentistry",
+    "BPharm Pharmacy",
+    "BEd Education (AR)",
+    "BA Al-Alsun Languages",
+    "LLB Law (AR)",
+    "BCom Commerce"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/programs-and-universities/",
+    "quote": "Ain Shams , founded in 1950 in Cairo, is the country's second large public university. It is particularly strong in medicine, engineering, education, and the humanities",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Ain Shams University",
+  "name_uz": "Ayn Shams universiteti",
+  "city": "Cairo",
+  "website": "https://www.asu.edu.eg/",
+  "entity": "university",
+  "attribute": "tuition",
+  "value_uz": "Davlat universitetlarida xorijiy talabalar uchun (Study in Egypt platformasi, 2026): tibbiyot yiliga 6 000–8 000 USD, boshqa amaliy yo'nalishlar (muhandislik, farmatsiya va h.k.) 5 000–8 000 USD, gumanitar yo'nalishlar ~3 500 USD. Aniq narx fakultet va yilga qarab Wafedeen (xorijiy talabalar) bo'limida tasdiqlanadi.",
+  "value": {
+   "value_text": "Public-university international tuition (Study in Egypt, 2026): medicine USD 6,000–8,000/yr; other practical majors USD 5,000–8,000; humanities ~USD 3,500.",
+   "number_min": 3500,
+   "number_max": 8000,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://enterpriseam.com/egypt/blackboards/egypts-higher-education-export-strategy-comes-with-both-low-prices-and-low-bars-for-admission/",
+    "quote": "USD 6k-8k for medicine at public universities, dropping to USD 5k-8k for other practical majors, and around USD 3.5k for humanities tracks.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Ain Shams University",
+  "name_uz": "Ayn Shams universiteti",
+  "city": "Cairo",
+  "website": "https://www.asu.edu.eg/",
+  "entity": "university",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: o'rta maktab attestati (Misr Thanaweya Amma ekvivalenti) va fakultet fan talablari; magistratura: tegishli bakalavr diplomi. Arizalar Study in Egypt platformasi va universitetning xorijiy talabalar (Wafedeen) bo'limi orqali; arab tilidagi dasturlar uchun arab tili, ingliz tilidagilar uchun IELTS 6.0–6.5 / TOEFL 79–95. Hujjatlar legalizatsiya qilinadi.",
+  "value": {
+   "value_text": "Bachelor: recognised secondary certificate (Thanaweya Amma equivalent) + subject requirements; master: relevant bachelor. Apply via Study in Egypt / foreign-students office; Arabic for Arabic-taught, IELTS 6.0–6.5 for English tracks.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/admissions-and-application/",
+    "quote": "Bachelor's: a recognised upper-secondary / high-school qualification (Thanaweya Amma equivalent, A-Levels, IB, US high-school diploma, or similar), meeting the program's subject requirements.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/admissions-and-application/",
+    "quote": "public universities like Cairo University and Ain Shams have foreign-student offices.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Alexandria University",
+  "name_uz": "Iskandariya universiteti",
+  "city": "Alexandria",
+  "website": "https://alexu.edu.eg/",
+  "entity": "university",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://alexu.edu.eg/ (23 fakultet).",
+  "value": {
+   "value_text": "https://alexu.edu.eg/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Alexandria_University",
+    "quote": "Number Of Faculties 23 Website alexu .edu .eg",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Alexandria University",
+  "name_uz": "Iskandariya universiteti",
+  "city": "Alexandria",
+  "website": "https://alexu.edu.eg/",
+  "entity": "university",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 781–790-o'rinlar.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 781,
+   "number_max": 790,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Alexandria_University",
+    "quote": "QS World [ 11 ] 781-790 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Alexandria University",
+  "name_uz": "Iskandariya universiteti",
+  "city": "Alexandria",
+  "website": "https://alexu.edu.eg/",
+  "entity": "university",
+  "attribute": "fields_offered",
+  "value_uz": "Tibbiyot, muhandislik, tabiiy fanlar, gumanitar fanlar, huquq, biznes, qishloq xo'jaligi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine",
+    "engineering",
+    "natural_sciences",
+    "humanities",
+    "law",
+    "business",
+    "agriculture"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/programs-and-universities/",
+    "quote": "It is known for medicine, pharmacy, engineering, and the sciences, set in Egypt's second city and historic port.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Alexandria University",
+  "name_uz": "Iskandariya universiteti",
+  "city": "Alexandria",
+  "website": "https://alexu.edu.eg/",
+  "entity": "university",
+  "attribute": "programs",
+  "value_uz": "Bakalavr: Tibbiyot (MBBCh), Farmatsiya, Stomatologiya, Muhandislik (ingliz tilli maxsus dasturlar), Fanlar (fizika, kimyo, biologiya), Qishloq xo'jaligi, Huquq, Tijorat. Iskandariyada ~17 000 xorijiy talaba.",
+  "value": {
+   "value_text": "Bachelor: Medicine, Pharmacy, Dentistry, Engineering (special EN programmes), Sciences, Agriculture, Law, Commerce.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MBBCh Medicine (AR/EN)",
+    "BPharm Pharmacy",
+    "BDS Dentistry",
+    "BSc Engineering special programmes (EN)",
+    "BSc Science (Physics/Chemistry/Biology)",
+    "BSc Agriculture",
+    "LLB Law",
+    "BCom Commerce"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/programs-and-universities/",
+    "quote": "Alexandria University is the leading public institution outside Cairo. It is known for medicine, pharmacy, engineering, and the sciences",
+    "language": "en"
+   },
+   {
+    "url": "https://enterpriseam.com/egypt/blackboards/egypts-higher-education-export-strategy-comes-with-both-low-prices-and-low-bars-for-admission/",
+    "quote": "Alexandria follows at about 17k, a government official told us earlier.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Alexandria University",
+  "name_uz": "Iskandariya universiteti",
+  "city": "Alexandria",
+  "website": "https://alexu.edu.eg/",
+  "entity": "university",
+  "attribute": "tuition",
+  "value_uz": "Davlat universitetlarida xorijiy talabalar uchun (Study in Egypt platformasi, 2026): tibbiyot yiliga 6 000–8 000 USD, boshqa amaliy yo'nalishlar (muhandislik, farmatsiya va h.k.) 5 000–8 000 USD, gumanitar yo'nalishlar ~3 500 USD. Aniq narx fakultet va yilga qarab Wafedeen (xorijiy talabalar) bo'limida tasdiqlanadi.",
+  "value": {
+   "value_text": "Public-university international tuition (Study in Egypt, 2026): medicine USD 6,000–8,000/yr; other practical majors USD 5,000–8,000; humanities ~USD 3,500.",
+   "number_min": 3500,
+   "number_max": 8000,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://enterpriseam.com/egypt/blackboards/egypts-higher-education-export-strategy-comes-with-both-low-prices-and-low-bars-for-admission/",
+    "quote": "USD 6k-8k for medicine at public universities, dropping to USD 5k-8k for other practical majors, and around USD 3.5k for humanities tracks.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Alexandria University",
+  "name_uz": "Iskandariya universiteti",
+  "city": "Alexandria",
+  "website": "https://alexu.edu.eg/",
+  "entity": "university",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: o'rta maktab attestati (Misr Thanaweya Amma ekvivalenti) va fakultet fan talablari; magistratura: tegishli bakalavr diplomi. Arizalar Study in Egypt platformasi va universitetning xorijiy talabalar (Wafedeen) bo'limi orqali; arab tilidagi dasturlar uchun arab tili, ingliz tilidagilar uchun IELTS 6.0–6.5 / TOEFL 79–95. Hujjatlar legalizatsiya qilinadi.",
+  "value": {
+   "value_text": "Bachelor: recognised secondary certificate (Thanaweya Amma equivalent) + subject requirements; master: relevant bachelor. Apply via Study in Egypt / foreign-students office; Arabic for Arabic-taught, IELTS 6.0–6.5 for English tracks.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/admissions-and-application/",
+    "quote": "Bachelor's: a recognised upper-secondary / high-school qualification (Thanaweya Amma equivalent, A-Levels, IB, US high-school diploma, or similar), meeting the program's subject requirements.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/admissions-and-application/",
+    "quote": "public universities like Cairo University and Ain Shams have foreign-student offices.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Mansoura University",
+  "name_uz": "Mansura universiteti",
+  "city": "Mansoura",
+  "website": "https://www.mans.edu.eg/en",
+  "entity": "university",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.mans.edu.eg/en",
+  "value": {
+   "value_text": "https://www.mans.edu.eg/en",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mansoura_University",
+    "quote": "Location Mansoura , Egypt Website https://www.mans.edu.eg/en",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Mansoura University",
+  "name_uz": "Mansura universiteti",
+  "city": "Mansoura",
+  "website": "https://www.mans.edu.eg/en",
+  "entity": "university",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2024 reytingida 1001–1200-o'rinlar.",
+  "value": {
+   "value_text": "QS 2024",
+   "number_min": 1001,
+   "number_max": 1200,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mansoura_University",
+    "quote": "QS World [ 6 ] 1001–1200 (2024)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Mansoura University",
+  "name_uz": "Mansura universiteti",
+  "city": "Mansoura",
+  "website": "https://www.mans.edu.eg/en",
+  "entity": "university",
+  "attribute": "fields_offered",
+  "value_uz": "Tibbiyot, muhandislik, tabiiy fanlar, biznes, huquq, ta'lim.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine",
+    "engineering",
+    "natural_sciences",
+    "business",
+    "law",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/programs-and-universities/",
+    "quote": "Both have substantial medical faculties (Mansoura's urology and nephrology centres are well-regarded regionally) and offer the same low public-route tuition.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Mansoura University",
+  "name_uz": "Mansura universiteti",
+  "city": "Mansoura",
+  "website": "https://www.mans.edu.eg/en",
+  "entity": "university",
+  "attribute": "programs",
+  "value_uz": "Bakalavr: Tibbiyot (MBBCh, shu jumladan Manchester bilan hamkorlikdagi ingliz tilli dastur), Stomatologiya, Farmatsiya, Muhandislik, Fanlar, Tijorat, Huquq. Kuchli yo'nalish: urologiya va nefrologiya markazlari.",
+  "value": {
+   "value_text": "Bachelor: Medicine (MBBCh), Dentistry, Pharmacy, Engineering, Science, Commerce, Law; strong urology/nephrology.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MBBCh Medicine (AR/EN)",
+    "BDS Dentistry",
+    "BPharm Pharmacy",
+    "BSc Engineering",
+    "BSc Science",
+    "BCom Commerce",
+    "LLB Law"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/programs-and-universities/",
+    "quote": "Mansoura University in the Nile Delta and Assiut University in Upper Egypt are major regional public universities.",
+    "language": "en"
+   },
+   {
+    "url": "https://enterpriseam.com/egypt/blackboards/egypts-higher-education-export-strategy-comes-with-both-low-prices-and-low-bars-for-admission/",
+    "quote": "Ain Shams and Mansoura rank among the most recognized abroad too, the official adds.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Mansoura University",
+  "name_uz": "Mansura universiteti",
+  "city": "Mansoura",
+  "website": "https://www.mans.edu.eg/en",
+  "entity": "university",
+  "attribute": "tuition",
+  "value_uz": "Davlat universitetlarida xorijiy talabalar uchun (Study in Egypt platformasi, 2026): tibbiyot yiliga 6 000–8 000 USD, boshqa amaliy yo'nalishlar (muhandislik, farmatsiya va h.k.) 5 000–8 000 USD, gumanitar yo'nalishlar ~3 500 USD. Aniq narx fakultet va yilga qarab Wafedeen (xorijiy talabalar) bo'limida tasdiqlanadi.",
+  "value": {
+   "value_text": "Public-university international tuition (Study in Egypt, 2026): medicine USD 6,000–8,000/yr; other practical majors USD 5,000–8,000; humanities ~USD 3,500.",
+   "number_min": 3500,
+   "number_max": 8000,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://enterpriseam.com/egypt/blackboards/egypts-higher-education-export-strategy-comes-with-both-low-prices-and-low-bars-for-admission/",
+    "quote": "USD 6k-8k for medicine at public universities, dropping to USD 5k-8k for other practical majors, and around USD 3.5k for humanities tracks.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Mansoura University",
+  "name_uz": "Mansura universiteti",
+  "city": "Mansoura",
+  "website": "https://www.mans.edu.eg/en",
+  "entity": "university",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: o'rta maktab attestati (Misr Thanaweya Amma ekvivalenti) va fakultet fan talablari; magistratura: tegishli bakalavr diplomi. Arizalar Study in Egypt platformasi va universitetning xorijiy talabalar (Wafedeen) bo'limi orqali; arab tilidagi dasturlar uchun arab tili, ingliz tilidagilar uchun IELTS 6.0–6.5 / TOEFL 79–95. Hujjatlar legalizatsiya qilinadi.",
+  "value": {
+   "value_text": "Bachelor: recognised secondary certificate (Thanaweya Amma equivalent) + subject requirements; master: relevant bachelor. Apply via Study in Egypt / foreign-students office; Arabic for Arabic-taught, IELTS 6.0–6.5 for English tracks.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/admissions-and-application/",
+    "quote": "Bachelor's: a recognised upper-secondary / high-school qualification (Thanaweya Amma equivalent, A-Levels, IB, US high-school diploma, or similar), meeting the program's subject requirements.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/admissions-and-application/",
+    "quote": "public universities like Cairo University and Ain Shams have foreign-student offices.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Assiut University",
+  "name_uz": "Asyut universiteti",
+  "city": "Assiut",
+  "website": "http://www.aun.edu.eg/",
+  "entity": "university",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: http://www.aun.edu.eg/",
+  "value": {
+   "value_text": "http://www.aun.edu.eg/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Assiut_University",
+    "quote": "Location Assiut , Egypt Website http://www.aun.edu.eg",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Assiut University",
+  "name_uz": "Asyut universiteti",
+  "city": "Assiut",
+  "website": "http://www.aun.edu.eg/",
+  "entity": "university",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 1001–1200-o'rinlar.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 1001,
+   "number_max": 1200,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Assiut_University",
+    "quote": "QS World [ 1 ] 1001–1200 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Assiut University",
+  "name_uz": "Asyut universiteti",
+  "city": "Assiut",
+  "website": "http://www.aun.edu.eg/",
+  "entity": "university",
+  "attribute": "fields_offered",
+  "value_uz": "Tibbiyot, muhandislik, tabiiy fanlar, qishloq xo'jaligi, biznes, huquq.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine",
+    "engineering",
+    "natural_sciences",
+    "agriculture",
+    "business",
+    "law"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/programs-and-universities/",
+    "quote": "Both have substantial medical faculties (Mansoura's urology and nephrology centres are well-regarded regionally) and offer the same low public-route tuition.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Assiut University",
+  "name_uz": "Asyut universiteti",
+  "city": "Assiut",
+  "website": "http://www.aun.edu.eg/",
+  "entity": "university",
+  "attribute": "programs",
+  "value_uz": "Bakalavr: Tibbiyot (MBBCh), Stomatologiya, Farmatsiya, Veterinariya, Muhandislik, Fanlar, Qishloq xo'jaligi, Tijorat, Huquq (asosan arab tilida).",
+  "value": {
+   "value_text": "Bachelor: Medicine, Dentistry, Pharmacy, Veterinary, Engineering, Science, Agriculture, Commerce, Law (mostly Arabic).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MBBCh Medicine",
+    "BDS Dentistry",
+    "BPharm Pharmacy",
+    "BVSc Veterinary Medicine",
+    "BSc Engineering",
+    "BSc Science",
+    "BSc Agriculture",
+    "BCom Commerce",
+    "LLB Law"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/programs-and-universities/",
+    "quote": "Mansoura University in the Nile Delta and Assiut University in Upper Egypt are major regional public universities.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Assiut University",
+  "name_uz": "Asyut universiteti",
+  "city": "Assiut",
+  "website": "http://www.aun.edu.eg/",
+  "entity": "university",
+  "attribute": "tuition",
+  "value_uz": "Davlat universitetlarida xorijiy talabalar uchun (Study in Egypt platformasi, 2026): tibbiyot yiliga 6 000–8 000 USD, boshqa amaliy yo'nalishlar (muhandislik, farmatsiya va h.k.) 5 000–8 000 USD, gumanitar yo'nalishlar ~3 500 USD. Aniq narx fakultet va yilga qarab Wafedeen (xorijiy talabalar) bo'limida tasdiqlanadi.",
+  "value": {
+   "value_text": "Public-university international tuition (Study in Egypt, 2026): medicine USD 6,000–8,000/yr; other practical majors USD 5,000–8,000; humanities ~USD 3,500.",
+   "number_min": 3500,
+   "number_max": 8000,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://enterpriseam.com/egypt/blackboards/egypts-higher-education-export-strategy-comes-with-both-low-prices-and-low-bars-for-admission/",
+    "quote": "USD 6k-8k for medicine at public universities, dropping to USD 5k-8k for other practical majors, and around USD 3.5k for humanities tracks.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "EG",
+  "name": "Assiut University",
+  "name_uz": "Asyut universiteti",
+  "city": "Assiut",
+  "website": "http://www.aun.edu.eg/",
+  "entity": "university",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: o'rta maktab attestati (Misr Thanaweya Amma ekvivalenti) va fakultet fan talablari; magistratura: tegishli bakalavr diplomi. Arizalar Study in Egypt platformasi va universitetning xorijiy talabalar (Wafedeen) bo'limi orqali; arab tilidagi dasturlar uchun arab tili, ingliz tilidagilar uchun IELTS 6.0–6.5 / TOEFL 79–95. Hujjatlar legalizatsiya qilinadi.",
+  "value": {
+   "value_text": "Bachelor: recognised secondary certificate (Thanaweya Amma equivalent) + subject requirements; master: relevant bachelor. Apply via Study in Egypt / foreign-students office; Arabic for Arabic-taught, IELTS 6.0–6.5 for English tracks.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/admissions-and-application/",
+    "quote": "Bachelor's: a recognised upper-secondary / high-school qualification (Thanaweya Amma equivalent, A-Levels, IB, US high-school diploma, or similar), meeting the program's subject requirements.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-egypt/admissions-and-application/",
+    "quote": "public universities like Cairo University and Ain Shams have foreign-student offices.",
+    "language": "en"
+   }
+  ]
+ }
+]

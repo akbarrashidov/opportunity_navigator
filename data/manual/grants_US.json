@@ -1,0 +1,2357 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Fulbright Foreign Student Program",
+  "name_uz": "Fulbright xorijiy talabalar dasturi",
+  "provider": "U.S. Department of State (ECA) / IIE / U.S. Embassy Tashkent",
+  "website": "https://foreign.fulbrightonline.org/about/foreign-student-program",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "AQSh Davlat departamenti (Ta'lim va madaniyat byurosi) moliyalashtiradi; AQShda IIE boshqaradi, O'zbekistonda tanlovni AQShning Toshkentdagi elchixonasi o'tkazadi.",
+  "value": {
+   "value_text": "U.S. Department of State (ECA); administered by IIE; in Uzbekistan run by the U.S. Embassy in Tashkent",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://foreign.fulbrightonline.org/apply",
+    "quote": "In the United States, the Institute of International Education (IIE) as well as AMIDEAST administer the Fulbright Foreign Student Program on behalf of the U.S. Department of State.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Fulbright Foreign Student Program",
+  "name_uz": "Fulbright xorijiy talabalar dasturi",
+  "provider": "U.S. Department of State (ECA) / IIE / U.S. Embassy Tashkent",
+  "website": "https://foreign.fulbrightonline.org/about/foreign-student-program",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://foreign.fulbrightonline.org/about/foreign-student-program (O'zbekiston bo'yicha ariza AQSh elchixonasi orqali).",
+  "value": {
+   "value_text": "https://foreign.fulbrightonline.org/about/foreign-student-program",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://foreign.fulbrightonline.org/about/foreign-student-program",
+    "quote": "The Fulbright Foreign Student Program enables graduate students, young professionals and artists from abroad to study and conduct research in the United States.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Fulbright Foreign Student Program",
+  "name_uz": "Fulbright xorijiy talabalar dasturi",
+  "provider": "U.S. Department of State (ECA) / IIE / U.S. Embassy Tashkent",
+  "website": "https://foreign.fulbrightonline.org/about/foreign-student-program",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq grant: o'qish to'lovi, oylik yashash stipendiyasi, aviachipta (borish-qaytish), tibbiy sug'urta, kitoblar uchun nafaqa.",
+  "value": {
+   "value_text": "Full: tuition and fees, monthly living stipend, round-trip airfare, health insurance, book allowance",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/2876/usa-fulbright-scholarships-for-international-students/",
+    "quote": "Grants generally cover tuition, airfare, a living stipend and health insurance.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.timeshighereducation.com/student/advice/scholarship-month-fulbright-foreign-student-program-2024-2025",
+    "quote": "Tuition and fees to cover their graduate studies in the US Allowances for books, equipment and travel during their studies A monthly stipend to cover accommodation and meals",
+    "language": "en"
+   },
+   {
+    "url": "https://globalscholarships.com/external/fulbright-foreign-student-program/",
+    "quote": "Roundtrip transportation from the country of origin to the US Monthly living stipend Tuition fees Book and supplies allowance Health and accident insurance",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Fulbright Foreign Student Program",
+  "name_uz": "Fulbright xorijiy talabalar dasturi",
+  "provider": "U.S. Department of State (ECA) / IIE / U.S. Embassy Tashkent",
+  "website": "https://foreign.fulbrightonline.org/about/foreign-student-program",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Qat'iy summa yo'q: o'qish to'lovi to'liq qoplanadi, oylik stipendiya AQSh shahriga qarab belgilanadi, aviachipta va sug'urta ham to'lanadi. Grant shartlari mamlakatga qarab farq qiladi.",
+  "value": {
+   "value_text": "No fixed sum: full tuition + monthly living stipend set by U.S. location + airfare + insurance; terms vary by country",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/2876/usa-fulbright-scholarships-for-international-students/",
+    "quote": "Grants generally cover tuition, airfare, a living stipend and health insurance. Grant terms vary by country",
+    "language": "en"
+   },
+   {
+    "url": "https://www.timeshighereducation.com/student/advice/scholarship-month-fulbright-foreign-student-program-2024-2025",
+    "quote": "A monthly stipend to cover accommodation and meals Health and accident insurance coverage",
+    "language": "en"
+   },
+   {
+    "url": "https://globalscholarships.com/external/fulbright-foreign-student-program/",
+    "quote": "Roundtrip transportation from the country of origin to the US Monthly living stipend Tuition fees",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Fulbright Foreign Student Program",
+  "name_uz": "Fulbright xorijiy talabalar dasturi",
+  "provider": "U.S. Department of State (ECA) / IIE / U.S. Embassy Tashkent",
+  "website": "https://foreign.fulbrightonline.org/about/foreign-student-program",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura (AQShda 2 yilgacha o'qib magistr darajasini olish).",
+  "value": {
+   "value_text": "Master's degree (up to two years)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sammu.uz/en/announcements/2570440",
+    "quote": "The Fulbright Foreign Student Program allows graduate students and young professionals to study in the United States for up to two years and obtain a master's degree.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Fulbright Foreign Student Program",
+  "name_uz": "Fulbright xorijiy talabalar dasturi",
+  "provider": "U.S. Department of State (ECA) / IIE / U.S. Embassy Tashkent",
+  "website": "https://foreign.fulbrightonline.org/about/foreign-student-program",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar, bemorlar bilan bevosita ishlashni talab qiladigan klinik tibbiyot bundan mustasno (tibbiyot bitiruvchilari jamoat salomatligi, biologiya, kimyo, shifoxona boshqaruvi kabi yo'nalishlarda o'qishi mumkin).",
+  "value": {
+   "value_text": "All fields except clinical medicine with direct patient care",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sammu.uz/en/announcements/2570440",
+    "quote": "The Fulbright International Student Program is open to all fields of study except medical sciences that involve direct patient care.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Fulbright Foreign Student Program",
+  "name_uz": "Fulbright xorijiy talabalar dasturi",
+  "provider": "U.S. Department of State (ECA) / IIE / U.S. Embassy Tashkent",
+  "website": "https://foreign.fulbrightonline.org/about/foreign-student-program",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha. O'zbekiston fuqarolari uchun ochiq: ariza topshirish va tanlov davomida O'zbekistonda yashash, bakalavr diplomi va kamida 2 yillik ish tajribasi talab qilinadi.",
+  "value": {
+   "value_text": "Yes - Uzbekistan is a participating country; applicants must be Uzbek citizens residing in Uzbekistan",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://sammu.uz/en/announcements/2570440",
+    "quote": "Becoming a citizen of Uzbekistan and living in the country during the application and selection process.",
+    "language": "en"
+   },
+   {
+    "url": "https://2012-2025.eca.state.gov/fulbright/country/uzbekistan.html",
+    "quote": "The Fulbright Program offers grants to qualified Uzbek graduate students to study at the graduate level in the United States.",
+    "language": "en"
+   },
+   {
+    "url": "https://foreign.fulbrightonline.org/about/foreign-student-program",
+    "quote": "United Kingdom Uruguay * Uzbekistan Vanuatu Venezuela",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Fulbright Foreign Student Program",
+  "name_uz": "Fulbright xorijiy talabalar dasturi",
+  "provider": "U.S. Department of State (ECA) / IIE / U.S. Embassy Tashkent",
+  "website": "https://foreign.fulbrightonline.org/about/foreign-student-program",
+  "recurring": true,
+  "attribute": "min_ielts",
+  "value_uz": "Tavsiya etilgan minimal ball: IELTS 6.5 (yoki TOEFL iBT 79-80).",
+  "value": {
+   "value_text": "Recommended IELTS 6.5 overall or TOEFL iBT 79-80",
+   "number_min": 6.5,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://foreign.fulbrightonline.org/apply",
+    "quote": "79-80 (Internet Based TOEFL - IBT), or 6.5(Overall Score International English Language Testing System - IELTS)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Fulbright Foreign Student Program",
+  "name_uz": "Fulbright xorijiy talabalar dasturi",
+  "provider": "U.S. Department of State (ECA) / IIE / U.S. Embassy Tashkent",
+  "website": "https://foreign.fulbrightonline.org/about/foreign-student-program",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "Bakalavr diplomi va baholar varaqasi, TOEFL hamda GRE/GMAT natijalari, kamida 2 yillik ish tajribasi haqida ma'lumot, insholar va tavsiyanomalar (onlayn ariza).",
+  "value": {
+   "value_text": "Bachelor's diploma and transcripts, TOEFL and GRE/GMAT scores, proof of 2+ years professional experience, essays, recommendations",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor's diploma and transcript",
+    "TOEFL score",
+    "GRE/GMAT score",
+    "Proof of 2+ years work experience",
+    "Essays",
+    "Recommendation letters"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sammu.uz/en/announcements/2570440",
+    "quote": "required TOEFL and GRE/GMAT test scores",
+    "language": "en"
+   },
+   {
+    "url": "https://sammu.uz/en/announcements/2570440",
+    "quote": "He completed his undergraduate education and has a bachelor's degree. Having at least two years of professional experience.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Fulbright Foreign Student Program",
+  "name_uz": "Fulbright xorijiy talabalar dasturi",
+  "provider": "U.S. Department of State (ECA) / IIE / U.S. Embassy Tashkent",
+  "website": "https://foreign.fulbrightonline.org/about/foreign-student-program",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Ochiq tanlov: ariza AQSh elchixonasiga topshiriladi, so'ngra suhbat; joylashtirish IIE orqali (IIE-Placement) yoki talabaning o'zi universitetlarga hujjat topshirishi (Self-Placement) orqali amalga oshiriladi.",
+  "value": {
+   "value_text": "Open competition via U.S. Embassy; interview; placement through IIE-Placement or Self-Placement",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sammu.uz/en/announcements/2570440",
+    "quote": "Participants are recruited on the basis of an open competition.",
+    "language": "en"
+   },
+   {
+    "url": "https://foreign.fulbrightonline.org/about/foreign-student-program",
+    "quote": "There are two placement models: IIE-Placement and Self-Placement.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Global Undergraduate Exchange Program (Global UGRAD)",
+  "name_uz": "Global UGRAD bakalavriat almashinuv dasturi",
+  "provider": "U.S. Department of State (ECA) / World Learning",
+  "website": "https://www.worldlearning.org/program/global-undergraduate-exchange-program/",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "AQSh Davlat departamenti moliyalashtiradi, World Learning tashkiloti boshqaradi.",
+  "value": {
+   "value_text": "U.S. Department of State; administered by World Learning",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.worldlearning.org/program/global-undergraduate-exchange-program/",
+    "quote": "The Global Undergraduate Exchange Program is sponsored by the U.S. Department of State with funding provided by the U.S. Government and administered by World Learning.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Global Undergraduate Exchange Program (Global UGRAD)",
+  "name_uz": "Global UGRAD bakalavriat almashinuv dasturi",
+  "provider": "U.S. Department of State (ECA) / World Learning",
+  "website": "https://www.worldlearning.org/program/global-undergraduate-exchange-program/",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://www.worldlearning.org/program/global-undergraduate-exchange-program/ (O'zbekistonda ariza AQSh elchixonasi orqali).",
+  "value": {
+   "value_text": "https://www.worldlearning.org/program/global-undergraduate-exchange-program/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.worldlearning.org/program/global-undergraduate-exchange-program/",
+    "quote": "brings exceptional undergraduate student leaders from over 50 countries and other areas to the United States.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Global Undergraduate Exchange Program (Global UGRAD)",
+  "name_uz": "Global UGRAD bakalavriat almashinuv dasturi",
+  "provider": "U.S. Department of State (ECA) / World Learning",
+  "website": "https://www.worldlearning.org/program/global-undergraduate-exchange-program/",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: AQShga borish-qaytish, bir semestrlik o'qish to'lovi, yotoqxona va ovqatlanish, tibbiy sug'urta, kitoblar va oylik stipendiya.",
+  "value": {
+   "value_text": "Full: travel, tuition, room and board, insurance, books, monthly stipend (one semester)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/global-undergraduate-exchange-program-global-ugrad/",
+    "quote": "The scholarship covers one academic semester, including international travel, tuition, room and board, accident and sickness insurance, a small monthly stipend and money for books.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.spot.uz/oz/2024/11/05/global-ugrad/",
+    "quote": "bir semestr davomida o‘qish to‘lovlaridan ozod etiladi; AQShga borish va qaytish xarajatlari qoplab beriladi; universitet yotoqxonasidan bepul turar joy; tibbiy sug‘urta;",
+    "language": "uz"
+   },
+   {
+    "url": "https://infoedu.uz/aqsh-toliq-moliyalashtiriladigan-talabalar-almashinuv-dasturi-global-ugrad",
+    "quote": "Global UGRAD – bu to‘liq moliyalashtirilgan talabalar almashinuv dasturi.",
+    "language": "uz"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Global Undergraduate Exchange Program (Global UGRAD)",
+  "name_uz": "Global UGRAD bakalavriat almashinuv dasturi",
+  "provider": "U.S. Department of State (ECA) / World Learning",
+  "website": "https://www.worldlearning.org/program/global-undergraduate-exchange-program/",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Bir semestrlik barcha xarajatlar qoplanadi (o'qish, yotoqxona, ovqat, aviachipta, sug'urta) va kichik oylik stipendiya beriladi; aniq summa e'lon qilinmaydi.",
+  "value": {
+   "value_text": "All costs for one semester plus a small monthly stipend; no fixed amount published",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/global-undergraduate-exchange-program-global-ugrad/",
+    "quote": "including international travel, tuition, room and board, accident and sickness insurance, a small monthly stipend and money for books.",
+    "language": "en"
+   },
+   {
+    "url": "https://infoedu.uz/aqsh-toliq-moliyalashtiriladigan-talabalar-almashinuv-dasturi-global-ugrad",
+    "quote": "Tasodifiy xarajatlar uchun oylik stipendiya.",
+    "language": "uz"
+   },
+   {
+    "url": "https://www.spot.uz/oz/2024/11/05/global-ugrad/",
+    "quote": "zarur adabiyotlar va boshqa xarajatlar uchun oylik stipendiya",
+    "language": "uz"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Global Undergraduate Exchange Program (Global UGRAD)",
+  "name_uz": "Global UGRAD bakalavriat almashinuv dasturi",
+  "provider": "U.S. Department of State (ECA) / World Learning",
+  "website": "https://www.worldlearning.org/program/global-undergraduate-exchange-program/",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "O'zbekiston OTMlarining 1-3-kurs bakalavr talabalari uchun bir semestrlik (darajasiz) almashinuv.",
+  "value": {
+   "value_text": "Undergraduate students (years 1-3), one-semester non-degree exchange",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "short"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.spot.uz/oz/2024/11/05/global-ugrad/",
+    "quote": "Unda O‘zbekistondagi OTMlarning 1-, 2-, 3-bosqich talabalari ham ishtirok etishlari mumkin.",
+    "language": "uz"
+   },
+   {
+    "url": "https://www.scholars4dev.com/global-undergraduate-exchange-program-global-ugrad/",
+    "quote": "gives outstanding undergraduate students from around the world one semester of non-degree study at a US college or university",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Global Undergraduate Exchange Program (Global UGRAD)",
+  "name_uz": "Global UGRAD bakalavriat almashinuv dasturi",
+  "provider": "U.S. Department of State (ECA) / World Learning",
+  "website": "https://www.worldlearning.org/program/global-undergraduate-exchange-program/",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha akademik yo'nalishlar.",
+  "value": {
+   "value_text": "All academic fields",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/global-undergraduate-exchange-program-global-ugrad/",
+    "quote": "One semester of non-degree undergraduate study in all academic fields.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Global Undergraduate Exchange Program (Global UGRAD)",
+  "name_uz": "Global UGRAD bakalavriat almashinuv dasturi",
+  "provider": "U.S. Department of State (ECA) / World Learning",
+  "website": "https://www.worldlearning.org/program/global-undergraduate-exchange-program/",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha. O'zbekistonda yashovchi va akkreditatsiyalangan OTMda kunduzgi bakalavriatda o'qiyotgan O'zbekiston fuqarolari (18 yoshdan katta) ariza bera oladi.",
+  "value": {
+   "value_text": "Yes - Uzbek citizens residing and studying full-time in Uzbekistan",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://infoedu.uz/aqsh-toliq-moliyalashtiriladigan-talabalar-almashinuv-dasturi-global-ugrad",
+    "quote": "Hozirda O‘zbekistonda istiqomat qilayotgan va akkreditatsiyadan o'tgan universitetlarda tahsil olayotgan O‘zbekiston fuqarolari.",
+    "language": "uz"
+   },
+   {
+    "url": "https://www.spot.uz/oz/2024/11/05/global-ugrad/",
+    "quote": "O‘zbekiston fuqarosi bo‘lsa, hozirda O‘zbekistonda yashayotgan va tahsil olayotgan",
+    "language": "uz"
+   },
+   {
+    "url": "https://international.tiiame.uz/uz/page/pdf/UGRAD",
+    "quote": "https://uz.usembassy.gov/education-culture/exchange-programs/global-undergraduate-exchange-program/",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Global Undergraduate Exchange Program (Global UGRAD)",
+  "name_uz": "Global UGRAD bakalavriat almashinuv dasturi",
+  "provider": "U.S. Department of State (ECA) / World Learning",
+  "website": "https://www.worldlearning.org/program/global-undergraduate-exchange-program/",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Oxirgi umumiy muddat: 2025-yil 15-dekabr. Tanlov har yili kuzda e'lon qilinadi, muddat odatda noyabr-dekabr; 2027-28 tanlovi hali e'lon qilinmagan.",
+  "value": {
+   "value_text": "Last global deadline 15 Dec 2025; recurs yearly (autumn call, Nov-Dec deadline)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2025-12-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/global-undergraduate-exchange-program-global-ugrad/",
+    "quote": "The last global deadline was 15 December 2025.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Global Undergraduate Exchange Program (Global UGRAD)",
+  "name_uz": "Global UGRAD bakalavriat almashinuv dasturi",
+  "provider": "U.S. Department of State (ECA) / World Learning",
+  "website": "https://www.worldlearning.org/program/global-undergraduate-exchange-program/",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "Baholarning ingliz tilidagi tarjimasi, akademik va qo'shimcha tavsiyanoma, o'qish joyidan ma'lumotnoma, shaxsni tasdiqlovchi hujjat, 2 ta insho.",
+  "value": {
+   "value_text": "English transcript, academic + additional recommendation, enrollment certificate, ID, 2 essays",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Transcript in English",
+    "Academic recommendation",
+    "Additional recommendation",
+    "Enrollment certificate",
+    "ID document",
+    "2 essays"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.spot.uz/oz/2024/11/05/global-ugrad/",
+    "quote": "Qabul jarayonida baholarning ingliz tilidagi tarjimasi, akadem va qo‘shimcha tavsiyanoma, o‘qish joyi haqida ma’lumotnoma, shaxsni tasdiqlovchi hujjat hamda 2ta insho jo‘natilishi kerak.",
+    "language": "uz"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Global Undergraduate Exchange Program (Global UGRAD)",
+  "name_uz": "Global UGRAD bakalavriat almashinuv dasturi",
+  "provider": "U.S. Department of State (ECA) / World Learning",
+  "website": "https://www.worldlearning.org/program/global-undergraduate-exchange-program/",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Onlayn ariza -> finalchilar tanlanadi -> finalchilar TOEFL iBT topshiradi (xarajatini dastur qoplaydi) -> AQSh universitetiga joylashtirish (universitetni talaba tanlamaydi).",
+  "value": {
+   "value_text": "Online application, finalists take TOEFL iBT (paid by program), placement by program",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.spot.uz/oz/2024/11/05/global-ugrad/",
+    "quote": "Finalchilar TOEFL iBT topshirishlari kerak bo‘ladi, bunda imtihonining xarajatlari dastur tashkilotchilari tomonidan qoplab beriladi.",
+    "language": "uz"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Hubert H. Humphrey Fellowship Program",
+  "name_uz": "Hubert Xamfri stipendiya dasturi",
+  "provider": "U.S. Department of State / IIE",
+  "website": "https://www.humphreyfellowship.org/",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "AQSh Davlat departamenti moliyalashtiradi, IIE boshqaradi; O'zbekistonda AQSh elchixonasi orqali.",
+  "value": {
+   "value_text": "U.S. Department of State; administered by IIE",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.humphreyfellowship.org/",
+    "quote": "The Humphrey Program is funded by the U.S. Department of State and administered by the Institute of International Education.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Hubert H. Humphrey Fellowship Program",
+  "name_uz": "Hubert Xamfri stipendiya dasturi",
+  "provider": "U.S. Department of State / IIE",
+  "website": "https://www.humphreyfellowship.org/",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://www.humphreyfellowship.org/",
+  "value": {
+   "value_text": "https://www.humphreyfellowship.org/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.humphreyfellowship.org/how-to-apply/eligibility/",
+    "quote": "Humphrey Fellows who meet the eligibility requirements apply for the program through their Binational Fulbright Commissions or Public Affairs Section of the U.S. Embassy in their home countries.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Hubert H. Humphrey Fellowship Program",
+  "name_uz": "Hubert Xamfri stipendiya dasturi",
+  "provider": "U.S. Department of State / IIE",
+  "website": "https://www.humphreyfellowship.org/",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovi, oylik yashash nafaqasi, sug'urta, kitob va kompyuter nafaqasi, aviachiptalar, kasbiy rivojlanish nafaqasi.",
+  "value": {
+   "value_text": "Full: tuition and fees, maintenance allowance, insurance, books, computer subsidy, air travel, professional development",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.humphreyfellowship.org/how-to-apply/frequently-asked-questions/",
+    "quote": "Payment of tuition and fees at the assigned host university A maintenance (living) allowance, including a one-time settling-in allowance Accident and sickness coverage",
+    "language": "en"
+   },
+   {
+    "url": "https://www.usief.org.in/fulbright-fellowships/fellowships-for-indian-citizen/hubert-h-humphrey-fellowship-program/",
+    "quote": "The fellowship provides tuition and fees, a monthly maintenance allowance, Accident and Sickness Program for Exchanges per U.S. Government guidelines",
+    "language": "en"
+   },
+   {
+    "url": "https://fulbright.org.ph/index.php/humphrey-fellowship-program",
+    "quote": "The fellowship provides for tuition and fees, a monthly maintenance allowance, book and supplies, and round-trip international travel",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Hubert H. Humphrey Fellowship Program",
+  "name_uz": "Hubert Xamfri stipendiya dasturi",
+  "provider": "U.S. Department of State / IIE",
+  "website": "https://www.humphreyfellowship.org/",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Qat'iy summa e'lon qilinmaydi: o'qish to'liq to'lanadi, oylik yashash nafaqasi, bir martalik joylashish va kompyuter nafaqasi, kitob va kasbiy faoliyat uchun mablag' beriladi (10 oy).",
+  "value": {
+   "value_text": "No fixed sum: tuition + monthly maintenance allowance + settling-in, computer, book and professional-development allowances (10 months)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.humphreyfellowship.org/how-to-apply/frequently-asked-questions/",
+    "quote": "A book allowance A one-time computer subsidy Air travel",
+    "language": "en"
+   },
+   {
+    "url": "https://www.usief.org.in/fulbright-fellowships/fellowships-for-indian-citizen/hubert-h-humphrey-fellowship-program/",
+    "quote": "a modest allowance for books and supplies, round-trip international air travel to the host institution",
+    "language": "en"
+   },
+   {
+    "url": "https://fulbright.org.ph/index.php/humphrey-fellowship-program",
+    "quote": "Supplementary funds are available for professional activities such as field trips or attendance at conferences.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Hubert H. Humphrey Fellowship Program",
+  "name_uz": "Hubert Xamfri stipendiya dasturi",
+  "provider": "U.S. Department of State / IIE",
+  "website": "https://www.humphreyfellowship.org/",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "10 oylik darajasiz (non-degree) akademik va kasbiy dastur, o'rta bo'g'in mutaxassislar uchun.",
+  "value": {
+   "value_text": "10-month non-degree program for mid-career professionals",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "short"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.humphreyfellowship.org/how-to-apply/frequently-asked-questions/",
+    "quote": "The Humphrey Program is a non-degree program",
+    "language": "en"
+   },
+   {
+    "url": "https://fulbright.org.ph/index.php/humphrey-fellowship-program",
+    "quote": "The Hubert H. Humphrey Fellowship Program provides ten months of non-degree academic study and related professional experiences in the United States.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Hubert H. Humphrey Fellowship Program",
+  "name_uz": "Hubert Xamfri stipendiya dasturi",
+  "provider": "U.S. Department of State / IIE",
+  "website": "https://www.humphreyfellowship.org/",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Huquq va boshqaruv, tabiiy resurslar siyosati (energetika, suv, qishloq xo'jaligi), davlat va iqtisodiy siyosat (ta'lim siyosati ham), sog'liqni saqlash siyosati va boshqaruvi.",
+  "value": {
+   "value_text": "Law and governance; natural resources policy; public and economic policy (incl. education policy); public health policy",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "law",
+    "social_sciences",
+    "business",
+    "education",
+    "medicine",
+    "agriculture"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.humphreyfellowship.org/fields-of-study/",
+    "quote": "They work in fields such as trade and investment, workforce development, education policy and administration, fiscal and monetary policy",
+    "language": "en"
+   },
+   {
+    "url": "https://www.humphreyfellowship.org/fields-of-study/",
+    "quote": "Humphrey Fellows advance rules-based systems that support U.S. security interests by working as attorneys, judges",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Hubert H. Humphrey Fellowship Program",
+  "name_uz": "Hubert Xamfri stipendiya dasturi",
+  "provider": "U.S. Department of State / IIE",
+  "website": "https://www.humphreyfellowship.org/",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha. O'zbekiston ishtirokchi davlatlar ro'yxatida (Janubiy va Markaziy Osiyo); ariza AQShning Toshkentdagi elchixonasi orqali topshiriladi.",
+  "value": {
+   "value_text": "Yes - Uzbekistan listed; applications via U.S. Embassy Uzbekistan",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.humphreyfellowship.org/how-to-apply/u-s-embassies-commissions/",
+    "quote": "Info End table-profile end U.S. Embassy Uzbekistan",
+    "language": "en"
+   },
+   {
+    "url": "https://www.humphreyfellowship.org/how-to-apply/eligibility/",
+    "quote": "Be a citizen of an eligible country Have an undergraduate (first university or Bachelor’s) degree Have a minimum of five years of full-time professional experience",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Hubert H. Humphrey Fellowship Program",
+  "name_uz": "Hubert Xamfri stipendiya dasturi",
+  "provider": "U.S. Department of State / IIE",
+  "website": "https://www.humphreyfellowship.org/",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "Inglizcha insholar, 2 ta inglizcha tavsiyanoma (biri ish beruvchidan), rasmiy inglizcha baholar varaqasi (diplom faqat zarur bo'lsa).",
+  "value": {
+   "value_text": "Essays in English, two recommendation letters (one from employer), official transcripts in English",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Essays in English",
+    "Two recommendation letters (one from current employer)",
+    "Official transcripts in English"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.humphreyfellowship.org/how-to-apply/eligibility/",
+    "quote": "Two letters of recommendation in English; one must be from the applicant’s current employer. Official transcripts in English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Hubert H. Humphrey Fellowship Program",
+  "name_uz": "Hubert Xamfri stipendiya dasturi",
+  "provider": "U.S. Department of State / IIE",
+  "website": "https://www.humphreyfellowship.org/",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Milliy tanlov (elchixona) -> elchixona sentabr o'rtasigacha IIEga nomzodlarni yuboradi -> AQShda mustaqil komissiyalar ko'rib chiqadi -> Fulbright kengashi tasdiqlaydi; natijalar mart oyida, dastur avgust-sentabrda boshlanadi. Talab: bakalavr diplomi, kamida 5 yil to'liq ish tajribasi.",
+  "value": {
+   "value_text": "National selection; nominations to IIE by mid-September; U.S. review committees; FSB approval; results in March; start Aug-Sep",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.humphreyfellowship.org/how-to-apply/eligibility/",
+    "quote": "After national selection, independent review committees review nominations in the United States, and final candidate approval is determined by the J. William Fulbright Foreign Scholarship Board.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.humphreyfellowship.org/how-to-apply/frequently-asked-questions/",
+    "quote": "Selection of Fellows are announced in March the following year, and Humphrey Fellows start their program in the U.S. between August and September of the same year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "P.E.O. International Peace Scholarship",
+  "name_uz": "P.E.O. Xalqaro tinchlik stipendiyasi (ayollar uchun)",
+  "provider": "P.E.O. International",
+  "website": "https://www.peointernational.org/about-peo-international-peace-scholarship-ips",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "P.E.O. International (AQSh ayollar xayriya tashkiloti).",
+  "value": {
+   "value_text": "P.E.O. International",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.peointernational.org/about-peo-international-peace-scholarship-ips",
+    "quote": "The P.E.O. International Peace Scholarship Fund (IPS) is a fund established in 1949 to provide scholarships for women from other countries for graduate study in the U.S. or Canada.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "P.E.O. International Peace Scholarship",
+  "name_uz": "P.E.O. Xalqaro tinchlik stipendiyasi (ayollar uchun)",
+  "provider": "P.E.O. International",
+  "website": "https://www.peointernational.org/about-peo-international-peace-scholarship-ips",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://www.peointernational.org/about-peo-international-peace-scholarship-ips",
+  "value": {
+   "value_text": "https://www.peointernational.org/about-peo-international-peace-scholarship-ips",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.peointernational.org/about-peo-international-peace-scholarship-ips",
+    "quote": "The maximum award amount is $12,500.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "P.E.O. International Peace Scholarship",
+  "name_uz": "P.E.O. Xalqaro tinchlik stipendiyasi (ayollar uchun)",
+  "provider": "P.E.O. International",
+  "website": "https://www.peointernational.org/about-peo-international-peace-scholarship-ips",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Qisman: o'qish uchun maksimal 12 500 USD gacha stipendiya.",
+  "value": {
+   "value_text": "Partial: up to USD 12,500",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.peointernational.org/about-peo-international-peace-scholarship-ips",
+    "quote": "The maximum award amount is $12,500.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "P.E.O. International Peace Scholarship",
+  "name_uz": "P.E.O. Xalqaro tinchlik stipendiyasi (ayollar uchun)",
+  "provider": "P.E.O. International",
+  "website": "https://www.peointernational.org/about-peo-international-peace-scholarship-ips",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Maksimal miqdor: 12 500 USD.",
+  "value": {
+   "value_text": "Up to USD 12,500",
+   "number_min": null,
+   "number_max": 12500,
+   "unit": "USD total",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.peointernational.org/about-peo-international-peace-scholarship-ips",
+    "quote": "The maximum award amount is $12,500.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "P.E.O. International Peace Scholarship",
+  "name_uz": "P.E.O. Xalqaro tinchlik stipendiyasi (ayollar uchun)",
+  "provider": "P.E.O. International",
+  "website": "https://www.peointernational.org/about-peo-international-peace-scholarship-ips",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat ayollar uchun: AQSh yoki Kanadada magistratura va doktorantura.",
+  "value": {
+   "value_text": "Graduate (master's, doctoral) - women only",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.peointernational.org/about-peo-international-peace-scholarship-ips",
+    "quote": "Women outside the United States and Canada who are seeking advanced degrees from accredited colleges or universities in the U.S. or Canada",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "P.E.O. International Peace Scholarship",
+  "name_uz": "P.E.O. Xalqaro tinchlik stipendiyasi (ayollar uchun)",
+  "provider": "P.E.O. International",
+  "website": "https://www.peointernational.org/about-peo-international-peace-scholarship-ips",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": "All fields",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.peointernational.org/about-peo-international-peace-scholarship-ips",
+    "quote": "provides scholarships to international women pursuing graduate degrees in the U.S. and Canada",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "P.E.O. International Peace Scholarship",
+  "name_uz": "P.E.O. Xalqaro tinchlik stipendiyasi (ayollar uchun)",
+  "provider": "P.E.O. International",
+  "website": "https://www.peointernational.org/about-peo-international-peace-scholarship-ips",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha (ayollar uchun): AQSh va Kanadadan tashqaridagi barcha davlatlar ayollari ariza bera oladi.",
+  "value": {
+   "value_text": "Yes - women from any country outside the US/Canada",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.peointernational.org/about-peo-international-peace-scholarship-ips",
+    "quote": "Women outside the United States and Canada who are seeking advanced degrees from accredited colleges or universities in the U.S. or Canada",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "P.E.O. International Peace Scholarship",
+  "name_uz": "P.E.O. Xalqaro tinchlik stipendiyasi (ayollar uchun)",
+  "provider": "P.E.O. International",
+  "website": "https://www.peointernational.org/about-peo-international-peace-scholarship-ips",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Arizalar har yili 15-dekabrgacha qabul qilinadi (keyingi muddat: 2026-yil 15-dekabr).",
+  "value": {
+   "value_text": "Applications accepted through December 15 (yearly)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.peointernational.org/about-peo-international-peace-scholarship-ips",
+    "quote": "Applications are accepted through December 15.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "AAUW International Fellowships",
+  "name_uz": "AAUW xalqaro stipendiyalari (ayollar uchun)",
+  "provider": "American Association of University Women (AAUW)",
+  "website": "https://www.aauw.org/resources/programs/international-fellowships/",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "AAUW - Amerika universitet ayollari assotsiatsiyasi.",
+  "value": {
+   "value_text": "American Association of University Women (AAUW)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/1877/aauw-international-fellowships-in-usa-for-women/",
+    "quote": "AAUW (the American Association of University Women) awards International Fellowships for full-time study or research in the United States to women who are not United States citizens or permanent residents.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "AAUW International Fellowships",
+  "name_uz": "AAUW xalqaro stipendiyalari (ayollar uchun)",
+  "provider": "American Association of University Women (AAUW)",
+  "website": "https://www.aauw.org/resources/programs/international-fellowships/",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Qisman: magistratura uchun 20 000 USD, doktorantura uchun 25 000 USD stipendiya.",
+  "value": {
+   "value_text": "Partial stipend",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/1877/aauw-international-fellowships-in-usa-for-women/",
+    "quote": "Master’s/Professional Fellowship: $20,000 Doctorate Fellowship: $25,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "AAUW International Fellowships",
+  "name_uz": "AAUW xalqaro stipendiyalari (ayollar uchun)",
+  "provider": "American Association of University Women (AAUW)",
+  "website": "https://www.aauw.org/resources/programs/international-fellowships/",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Magistratura/professional daraja: 20 000 USD; doktorantura: 25 000 USD (ikki qismda to'lanadi).",
+  "value": {
+   "value_text": "Master's USD 20,000; doctorate USD 25,000",
+   "number_min": 20000,
+   "number_max": 25000,
+   "unit": "USD total",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/1877/aauw-international-fellowships-in-usa-for-women/",
+    "quote": "Master’s/Professional Fellowship: $20,000 Doctorate Fellowship: $25,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "AAUW International Fellowships",
+  "name_uz": "AAUW xalqaro stipendiyalari (ayollar uchun)",
+  "provider": "American Association of University Women (AAUW)",
+  "website": "https://www.aauw.org/resources/programs/international-fellowships/",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura va doktorantura (birinchi magistr yoki doktorlik darajasi).",
+  "value": {
+   "value_text": "Master's and doctoral",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/1877/aauw-international-fellowships-in-usa-for-women/",
+    "quote": "Applicants must be admitted or enrolled in their first master’s or an academic or professional doctorate degree at the time of application",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "AAUW International Fellowships",
+  "name_uz": "AAUW xalqaro stipendiyalari (ayollar uchun)",
+  "provider": "American Association of University Women (AAUW)",
+  "website": "https://www.aauw.org/resources/programs/international-fellowships/",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "STEM yo'nalishlari: fan, texnologiya, muhandislik, matematika va tibbiyot.",
+  "value": {
+   "value_text": "STEM incl. medicine",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/1877/aauw-international-fellowships-in-usa-for-women/",
+    "quote": "Master’s and academic and professional doctoral degree programs in STEM disciplines",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "AAUW International Fellowships",
+  "name_uz": "AAUW xalqaro stipendiyalari (ayollar uchun)",
+  "provider": "American Association of University Women (AAUW)",
+  "website": "https://www.aauw.org/resources/programs/international-fellowships/",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha (ayollar uchun): AQSh fuqarosi yoki doimiy rezidenti bo'lmagan har qanday ayol.",
+  "value": {
+   "value_text": "Yes - any non-US woman",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/1877/aauw-international-fellowships-in-usa-for-women/",
+    "quote": "Women who are not United States citizens or permanent residents.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "AAUW International Fellowships",
+  "name_uz": "AAUW xalqaro stipendiyalari (ayollar uchun)",
+  "provider": "American Association of University Women (AAUW)",
+  "website": "https://www.aauw.org/resources/programs/international-fellowships/",
+  "recurring": true,
+  "attribute": "min_gpa",
+  "value_uz": "Eng yuqori darajadan GPA kamida 3.5 (4.0 shkalada) - 5 ballik shkalada taxminan 4.4.",
+  "value": {
+   "value_text": "Min GPA 3.5/4.0 (~4.4/5)",
+   "number_min": 4.4,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/1877/aauw-international-fellowships-in-usa-for-women/",
+    "quote": "must have a minimum cumulative GPA of 3.5 on a 4.0 scale",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "AAUW International Fellowships",
+  "name_uz": "AAUW xalqaro stipendiyalari (ayollar uchun)",
+  "provider": "American Association of University Women (AAUW)",
+  "website": "https://www.aauw.org/resources/programs/international-fellowships/",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Muddat: 2026-yil 17-sentabr (2027-28 o'quv yili uchun). Har yili avgustda ochiladi, sentabrda yopiladi.",
+  "value": {
+   "value_text": "17 Sep 2026; yearly (Aug-Sep)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-09-17",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/1877/aauw-international-fellowships-in-usa-for-women/",
+    "quote": "Annual deadline 17 Sept 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Knight-Hennessy Scholars",
+  "name_uz": "Knight-Hennessy stipendiyasi (Stenford)",
+  "provider": "Stanford University",
+  "website": "https://knight-hennessy.stanford.edu/",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Stenford universiteti (Knight-Hennessy Scholars dasturi).",
+  "value": {
+   "value_text": "Stanford University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/25420/knight-hennessy-scholars-at-stanford-university/",
+    "quote": "The Knight-Hennessy Scholars program at Stanford University cultivates a diverse, multidisciplinary community of emerging leaders from around the world",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Knight-Hennessy Scholars",
+  "name_uz": "Knight-Hennessy stipendiyasi (Stenford)",
+  "provider": "Stanford University",
+  "website": "https://knight-hennessy.stanford.edu/",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://knight-hennessy.stanford.edu/",
+  "value": {
+   "value_text": "https://knight-hennessy.stanford.edu/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.purdue.edu/niso/scholarship/majorlist/Knight-Hennessy%20Scholars.html",
+    "quote": "Website: https://knight-hennessy.stanford.edu/",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Knight-Hennessy Scholars",
+  "name_uz": "Knight-Hennessy stipendiyasi (Stenford)",
+  "provider": "Stanford University",
+  "website": "https://knight-hennessy.stanford.edu/",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovi va to'lovlar, yashash va akademik xarajatlar uchun stipendiya, yiliga bir marta borish-qaytish aviachiptasi, bir martalik ko'chish stipendiyasi (3 yilgacha).",
+  "value": {
+   "value_text": "Full: tuition and fees, living stipend, annual travel stipend, relocation stipend (up to 3 years)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/25420/knight-hennessy-scholars-at-stanford-university/",
+    "quote": "a fellowship applied directly to cover tuition and associated fees • a stipend for living and academic expenses",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gsb.stanford.edu/programs/mba/financial-aid/types-aid/knight-hennessy-scholars-program",
+    "quote": "The program awards high-achieving students every year with full funding to pursue any graduate degree at Stanford, including joint and dual degrees.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.purdue.edu/niso/scholarship/majorlist/Knight-Hennessy%20Scholars.html",
+    "quote": "Funding for: 1-3 years of graduate studies at Stanford University",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Knight-Hennessy Scholars",
+  "name_uz": "Knight-Hennessy stipendiyasi (Stenford)",
+  "provider": "Stanford University",
+  "website": "https://knight-hennessy.stanford.edu/",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Stenford magistratura/doktoranturasining to'liq narxi (o'qish + yashash stipendiyasi + yo'l) 3 yilgacha; aniq summa e'lon qilinmaydi.",
+  "value": {
+   "value_text": "Full cost of Stanford graduate study for up to 3 years; no fixed amount published",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/25420/knight-hennessy-scholars-at-stanford-university/",
+    "quote": "Knight-Hennessy scholars receive funding for up to three years for any graduate degree(s) at Stanford.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.purdue.edu/niso/scholarship/majorlist/Knight-Hennessy%20Scholars.html",
+    "quote": "Funding for: 1-3 years of graduate studies at Stanford University",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Knight-Hennessy Scholars",
+  "name_uz": "Knight-Hennessy stipendiyasi (Stenford)",
+  "provider": "Stanford University",
+  "website": "https://knight-hennessy.stanford.edu/",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Stenforddagi to'liq kunduzgi magistratura va doktorantura (MA, MS, MBA, JD, MD, PhD va boshqalar).",
+  "value": {
+   "value_text": "Full-time Stanford graduate degrees (master's, PhD, professional)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/25420/knight-hennessy-scholars-at-stanford-university/",
+    "quote": "Full-time Masters and PhD degrees in any subject offered at Stanford",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Knight-Hennessy Scholars",
+  "name_uz": "Knight-Hennessy stipendiyasi (Stenford)",
+  "provider": "Stanford University",
+  "website": "https://knight-hennessy.stanford.edu/",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar (Stenfordning 7 ta maktabi).",
+  "value": {
+   "value_text": "All fields",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/25420/knight-hennessy-scholars-at-stanford-university/",
+    "quote": "The Knight-Hennessy Scholars span all 7 schools at Stanford.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Knight-Hennessy Scholars",
+  "name_uz": "Knight-Hennessy stipendiyasi (Stenford)",
+  "provider": "Stanford University",
+  "website": "https://knight-hennessy.stanford.edu/",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha: fuqarolik bo'yicha cheklov yo'q, barcha davlatlar fuqarolari ariza bera oladi.",
+  "value": {
+   "value_text": "Yes - no citizenship restrictions",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/25420/knight-hennessy-scholars-at-stanford-university/",
+    "quote": "Applicants from all countries – there are no restrictions based on citizenship",
+    "language": "en"
+   },
+   {
+    "url": "https://www.purdue.edu/niso/scholarship/majorlist/Knight-Hennessy%20Scholars.html",
+    "quote": "Eligibility Requirements Citizen of any country",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Knight-Hennessy Scholars",
+  "name_uz": "Knight-Hennessy stipendiyasi (Stenford)",
+  "provider": "Stanford University",
+  "website": "https://knight-hennessy.stanford.edu/",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Muddat: 2026-yil 6-oktabr (2027 kuzgi qabul uchun). Har yili oktabr boshida; Stenford dasturiga alohida ariza ham kerak.",
+  "value": {
+   "value_text": "6 Oct 2026; yearly (early October)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-10-06",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/25420/knight-hennessy-scholars-at-stanford-university/",
+    "quote": "Annual deadline 6 Oct 2026 Course starts Autumn 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Knight-Hennessy Scholars",
+  "name_uz": "Knight-Hennessy stipendiyasi (Stenford)",
+  "provider": "Stanford University",
+  "website": "https://knight-hennessy.stanford.edu/",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Knight-Hennessy dasturiga va Stenforddagi magistratura dasturiga alohida ariza topshiriladi; dasturga qabul qilinib, o'qishga kirish shart.",
+  "value": {
+   "value_text": "Separate applications to KHS and to a Stanford graduate program; must be admitted to both",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholars4dev.com/25420/knight-hennessy-scholars-at-stanford-university/",
+    "quote": "in addition to applying to Knight-Hennessy Scholars (KHS), you must apply to, be accepted by, and enroll in a full-time Stanford graduate degree program",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "MSU Non-resident Scholarship (International)",
+  "name_uz": "MSU xalqaro talabalar stipendiyasi",
+  "provider": "Michigan State University",
+  "website": "https://admissions.msu.edu/cost-aid/scholarships/international",
+  "university": "Michigan State University",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Michigan shtat universiteti.",
+  "value": {
+   "value_text": "Michigan State University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.msu.edu/cost-aid/scholarships/international",
+    "quote": "The following scholarships are awarded to incoming first-year students with non-U.S. residency status.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "MSU Non-resident Scholarship (International)",
+  "name_uz": "MSU xalqaro talabalar stipendiyasi",
+  "provider": "Michigan State University",
+  "website": "https://admissions.msu.edu/cost-aid/scholarships/international",
+  "university": "Michigan State University",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://admissions.msu.edu/cost-aid/scholarships/international",
+  "value": {
+   "value_text": "https://admissions.msu.edu/cost-aid/scholarships/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.msu.edu/cost-aid/scholarships/international",
+    "quote": "All international students admitted to MSU are automatically considered for this award.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "MSU Non-resident Scholarship (International)",
+  "name_uz": "MSU xalqaro talabalar stipendiyasi",
+  "provider": "Michigan State University",
+  "website": "https://admissions.msu.edu/cost-aid/scholarships/international",
+  "university": "Michigan State University",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Qisman: o'qish to'lovidan yillik chegirma (3 000-18 000 USD).",
+  "value": {
+   "value_text": "Partial tuition scholarship",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.msu.edu/cost-aid/scholarships/international",
+    "quote": "President's Award: $18,000 Provost's Award: $15,000 Dean's Award: $12,000 1855 Scholarship: $9,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "MSU Non-resident Scholarship (International)",
+  "name_uz": "MSU xalqaro talabalar stipendiyasi",
+  "provider": "Michigan State University",
+  "website": "https://admissions.msu.edu/cost-aid/scholarships/international",
+  "university": "Michigan State University",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Yiliga 3 000 dan 18 000 USD gacha (President's 18 000, Provost's 15 000, Dean's 12 000, 1855 - 9 000, Beaumont Tower - 5 000, Global Community - 3 000).",
+  "value": {
+   "value_text": "USD 3,000-18,000 per year",
+   "number_min": 3000,
+   "number_max": 18000,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.msu.edu/cost-aid/scholarships/international",
+    "quote": "President's Award: $18,000 Provost's Award: $15,000 Dean's Award: $12,000 1855 Scholarship: $9,000 Beaumont Tower Scholarship: $5,000 Global Community Scholars Scholarship: $3,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "MSU Non-resident Scholarship (International)",
+  "name_uz": "MSU xalqaro talabalar stipendiyasi",
+  "provider": "Michigan State University",
+  "website": "https://admissions.msu.edu/cost-aid/scholarships/international",
+  "university": "Michigan State University",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Birinchi kurs bakalavr talabalari.",
+  "value": {
+   "value_text": "Incoming first-year undergraduates",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.msu.edu/cost-aid/scholarships/international",
+    "quote": "The following scholarships are awarded to incoming first-year students with non-U.S. residency status.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "MSU Non-resident Scholarship (International)",
+  "name_uz": "MSU xalqaro talabalar stipendiyasi",
+  "provider": "Michigan State University",
+  "website": "https://admissions.msu.edu/cost-aid/scholarships/international",
+  "university": "Michigan State University",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": "All fields",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.msu.edu/cost-aid/scholarships/international",
+    "quote": "All international students admitted to MSU are automatically considered for this award.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "MSU Non-resident Scholarship (International)",
+  "name_uz": "MSU xalqaro talabalar stipendiyasi",
+  "provider": "Michigan State University",
+  "website": "https://admissions.msu.edu/cost-aid/scholarships/international",
+  "university": "Michigan State University",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha: MSUga qabul qilingan barcha xalqaro talabalar avtomatik ko'rib chiqiladi.",
+  "value": {
+   "value_text": "Yes - all admitted international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://admissions.msu.edu/cost-aid/scholarships/international",
+    "quote": "All international students admitted to MSU are automatically considered for this award.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "MSU Non-resident Scholarship (International)",
+  "name_uz": "MSU xalqaro talabalar stipendiyasi",
+  "provider": "Michigan State University",
+  "website": "https://admissions.msu.edu/cost-aid/scholarships/international",
+  "university": "Michigan State University",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Stipendiyaga ko'rib chiqilish uchun 1-noyabrgacha (Early Action) topshirish tavsiya etiladi; keyingi: 2026-11-01. Natijalar fevral o'rtasida.",
+  "value": {
+   "value_text": "Apply by Nov 1 early action; decisions mid-February",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.msu.edu/cost-aid/scholarships/international",
+    "quote": "Applying by the Nov. 1 early action deadline guarantees a decision by January 15.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "MSU Non-resident Scholarship (International)",
+  "name_uz": "MSU xalqaro talabalar stipendiyasi",
+  "provider": "Michigan State University",
+  "website": "https://admissions.msu.edu/cost-aid/scholarships/international",
+  "university": "Michigan State University",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Alohida ariza shart emas - qabul arizasi asosida akademik natijalar va o'quv dasturi murakkabligi bo'yicha; qarorlar fevral o'rtasida.",
+  "value": {
+   "value_text": "No separate application; based on academic record; decisions mid-February",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.msu.edu/cost-aid/scholarships/international",
+    "quote": "Scholarship decisions for the MSU Non-resident Scholarship will be released by mid-February.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "USC Merit Scholarships",
+  "name_uz": "USC merit stipendiyalari",
+  "provider": "University of Southern California",
+  "website": "https://admission.usc.edu/cost-and-financial-aid/scholarships/",
+  "university": "University of Southern California",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Janubiy Kaliforniya universiteti (qabul bo'limi).",
+  "value": {
+   "value_text": "University of Southern California",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.usc.edu/cost-and-financial-aid/scholarships/",
+    "quote": "Administered through the Office of Admission",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "USC Merit Scholarships",
+  "name_uz": "USC merit stipendiyalari",
+  "provider": "University of Southern California",
+  "website": "https://admission.usc.edu/cost-and-financial-aid/scholarships/",
+  "university": "University of Southern California",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Bir necha ming dollardan to'liq o'qish to'lovigacha (qisman yoki to'liq tuition).",
+  "value": {
+   "value_text": "Partial up to full tuition",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.usc.edu/cost-and-financial-aid/scholarships/",
+    "quote": "ranging in value from a few thousand dollars up to full tuition, USC Merit Scholarships are awarded based on academic excellence, leadership, service and talent.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "USC Merit Scholarships",
+  "name_uz": "USC merit stipendiyalari",
+  "provider": "University of Southern California",
+  "website": "https://admission.usc.edu/cost-and-financial-aid/scholarships/",
+  "university": "University of Southern California",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Bir necha ming USD dan to'liq o'qish to'lovigacha (~75 000 USD/yil); 1 000+ talaba yiliga 10 000 USD dan ortiq oladi.",
+  "value": {
+   "value_text": "From a few thousand USD up to full tuition",
+   "number_min": null,
+   "number_max": 75384,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.usc.edu/cost-and-financial-aid/scholarships/",
+    "quote": "last year, over 1,000 admitted students earned scholarships of $10,000 per year or more.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "USC Merit Scholarships",
+  "name_uz": "USC merit stipendiyalari",
+  "provider": "University of Southern California",
+  "website": "https://admission.usc.edu/cost-and-financial-aid/scholarships/",
+  "university": "University of Southern California",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Birinchi kurs bakalavr.",
+  "value": {
+   "value_text": "First-year undergraduates",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.usc.edu/prospective-students/how-to-apply/international-students/",
+    "quote": "All international applicants who apply by the appropriate deadline are eligible for USC Merit Scholarships .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "USC Merit Scholarships",
+  "name_uz": "USC merit stipendiyalari",
+  "provider": "University of Southern California",
+  "website": "https://admission.usc.edu/cost-and-financial-aid/scholarships/",
+  "university": "University of Southern California",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": "All fields",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.usc.edu/cost-and-financial-aid/scholarships/",
+    "quote": "USC Merit Scholarships are awarded based on academic excellence, leadership, service and talent.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "USC Merit Scholarships",
+  "name_uz": "USC merit stipendiyalari",
+  "provider": "University of Southern California",
+  "website": "https://admission.usc.edu/cost-and-financial-aid/scholarships/",
+  "university": "University of Southern California",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha: muddatda topshirgan barcha xalqaro abituriyentlar ko'rib chiqiladi.",
+  "value": {
+   "value_text": "Yes - all international applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://admission.usc.edu/prospective-students/how-to-apply/international-students/",
+    "quote": "All international applicants who apply by the appropriate deadline are eligible for USC Merit Scholarships .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "USC Merit Scholarships",
+  "name_uz": "USC merit stipendiyalari",
+  "provider": "University of Southern California",
+  "website": "https://admission.usc.edu/cost-and-financial-aid/scholarships/",
+  "university": "University of Southern California",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Merit stipendiyalar uchun ariza 1-dekabrgacha (har yili); keyingi: 2026-12-01.",
+  "value": {
+   "value_text": "Dec 1 yearly",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.usc.edu/prospective-students/how-to-apply/international-students/",
+    "quote": "Apply Regular Decision by December 1 to be considered for first-year admission to our performing arts majors and USC Merit Scholarships.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Clark University Presidential Scholarship",
+  "name_uz": "Klark universiteti Prezident stipendiyasi",
+  "provider": "Clark University",
+  "website": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/",
+  "university": "Clark University",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Klark universiteti.",
+  "value": {
+   "value_text": "Clark University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/",
+    "quote": "Clark offers the highly competitive Presidential Scholarship , covering tuition, room, and board.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Clark University Presidential Scholarship",
+  "name_uz": "Klark universiteti Prezident stipendiyasi",
+  "provider": "Clark University",
+  "website": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/",
+  "university": "Clark University",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish, yotoqxona va ovqat qoplanadi; qo'shimcha xarajatlar yiliga ~12 000-15 000 USD talabaning o'zida.",
+  "value": {
+   "value_text": "Tuition, room and board",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/",
+    "quote": "Clark offers the highly competitive Presidential Scholarship , covering tuition, room, and board.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Clark University Presidential Scholarship",
+  "name_uz": "Klark universiteti Prezident stipendiyasi",
+  "provider": "Clark University",
+  "website": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/",
+  "university": "Clark University",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "O'qish (62 070 USD) + yotoqxona va ovqat; talaba yiliga ~12 000-15 000 USD qo'shimcha xarajat to'laydi. Yiliga 3-5 talabaga.",
+  "value": {
+   "value_text": "Tuition + room + board; student pays ~12,000-15,000/yr extra",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/",
+    "quote": "Awarded to 3-5 students annually, recipients are responsible for additional costs totaling approximately $12,000-$15,000 per year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Clark University Presidential Scholarship",
+  "name_uz": "Klark universiteti Prezident stipendiyasi",
+  "provider": "Clark University",
+  "website": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/",
+  "university": "Clark University",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat (birinchi kurs).",
+  "value": {
+   "value_text": "Undergraduate",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/",
+    "quote": "All undergraduate admitted students, regardless of citizenship, are automatically considered for merit scholarships",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Clark University Presidential Scholarship",
+  "name_uz": "Klark universiteti Prezident stipendiyasi",
+  "provider": "Clark University",
+  "website": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/",
+  "university": "Clark University",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha: fuqarolikdan qat'i nazar barcha qabul qilinganlar ko'rib chiqiladi.",
+  "value": {
+   "value_text": "Yes - regardless of citizenship",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/",
+    "quote": "All undergraduate admitted students, regardless of citizenship, are automatically considered for merit scholarships, and no separate application is required.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "US",
+  "name": "Clark University Presidential Scholarship",
+  "name_uz": "Klark universiteti Prezident stipendiyasi",
+  "provider": "Clark University",
+  "website": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/",
+  "university": "Clark University",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Alohida ariza yo'q: qabul arizasi asosida stipendiya qo'mitasi finalchilarni tanlaydi.",
+  "value": {
+   "value_text": "No separate application; committee selects finalists",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/",
+    "quote": "There is no separate application process for the Presidential Scholarship. All admitted students will be considered by the scholarship committee based on the strength of the admissions application.",
+    "language": "en"
+   }
+  ]
+ }
+]

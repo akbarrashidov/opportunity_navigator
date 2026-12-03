@@ -1,0 +1,462 @@
+[
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Hanyang University",
+  "name_uz": "Hanyang universiteti",
+  "city": "Seoul",
+  "website": "https://www.hanyang.ac.kr/web/eng",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar qabuli (OIA): https://oia.hanyang.ac.kr/admission",
+  "value": {
+   "value_text": "https://oia.hanyang.ac.kr/admission",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oia.hanyang.ac.kr/admission",
+    "quote": "Undergraduate Admission Guide Download",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Hanyang University",
+  "name_uz": "Hanyang universiteti",
+  "city": "Seoul",
+  "website": "https://www.hanyang.ac.kr/web/eng",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings reytingida 159-o'rin; THE – 251–300",
+  "value": {
+   "value_text": "QS World",
+   "number_min": 159,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hanyang_University",
+    "quote": "QS World [ 40 ] General 159",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Hanyang University",
+  "name_uz": "Hanyang universiteti",
+  "city": "Seoul",
+  "website": "https://www.hanyang.ac.kr/web/eng",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, IT/informatika, tabiiy fanlar, biznes, ijtimoiy fanlar, gumanitar fanlar, tibbiyot, huquq, san'at, ta'lim.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business",
+    "social_sciences",
+    "humanities",
+    "medicine",
+    "law",
+    "arts",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hanyang_University",
+    "quote": "The Seoul campus is home to 15 colleges and 60 departments.",
+    "language": "en"
+   },
+   {
+    "url": "https://gsis.hanyang.ac.kr/%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95-eng-",
+    "quote": "Master's / Doctoral Programs: East Asia Studies (Northeast Asia Track / Russia Track), Sustainable Development and Economics, Global Strategy and Information",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Hanyang University",
+  "name_uz": "Hanyang universiteti",
+  "city": "Seoul",
+  "website": "https://www.hanyang.ac.kr/web/eng",
+  "attribute": "programs",
+  "value_uz": "Magistratura/doktorantura (GSIS, ingliz tilida): Sharqiy Osiyo tadqiqotlari (Shimoli-Sharqiy Osiyo / Rossiya treki), Barqaror rivojlanish va iqtisodiyot, Global strategiya va axborot. Bakalavr: Seul kampusida 15 kollej, 60 ta kafedra (asosan koreys tilida, ayrim ingliz tilidagi yo'nalishlar).",
+  "value": {
+   "value_text": "MA East Asia Studies – Northeast Asia / Russia Track (EN); MA Sustainable Development and Economics (EN); MA Global Strategy and Information (EN); PhD East Asia Studies (EN); BA/BS programmes at 15 colleges (KO/EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MA East Asia Studies – Northeast Asia / Russia Track (EN)",
+    "MA Sustainable Development and Economics (EN)",
+    "MA Global Strategy and Information (EN)",
+    "PhD East Asia Studies (EN)",
+    "BA/BS programmes at 15 colleges (KO/EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gsis.hanyang.ac.kr/%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95-eng-",
+    "quote": "Master's / Doctoral Programs: East Asia Studies (Northeast Asia Track / Russia Track), Sustainable Development and Economics, Global Strategy and Information",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Hanyang University",
+  "name_uz": "Hanyang universiteti",
+  "city": "Seoul",
+  "website": "https://www.hanyang.ac.kr/web/eng",
+  "attribute": "university_scholarships",
+  "value_uz": "GSIS: to'liq kunduzgi talabalarning ko'pchiligi stipendiya oladi; Hanyang bitiruvchisi bo'lgan chet elliklarga Foreign Alumni Scholarship – o'qish haqining 50% gacha, hamda tadqiqot/o'qitish assistentligi.",
+  "value": {
+   "value_text": "GSIS scholarships for full-time students; Foreign Alumni Scholarship up to 50% tuition; RA/TA",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Foreign Alumni Scholarship (up to 50% tuition)",
+    "GSIS RA/TA scholarships"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gsis.hanyang.ac.kr/%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95-eng-",
+    "quote": "you can receive the Foreign Alumni Scholarship , which covers up to 50% of the tuition fee, in addition to research or teaching assistantships.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Hanyang University",
+  "name_uz": "Hanyang universiteti",
+  "city": "Seoul",
+  "website": "https://www.hanyang.ac.kr/web/eng",
+  "attribute": "admission_requirements",
+  "value_uz": "Ariza OIA sayti (oia.hanyang.ac.kr) orqali onlayn, hujjatlar faqat pochta orqali qabul qilinadi; ism, tug'ilgan sana, pasport ma'lumotlari aniq kiritilishi shart.",
+  "value": {
+   "value_text": "Online application via OIA; documents by post only",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gsis.hanyang.ac.kr/international-students-admissions",
+    "quote": "Only submission by post will be accepted",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "Hanyang University",
+  "name_uz": "Hanyang universiteti",
+  "city": "Seoul",
+  "website": "https://www.hanyang.ac.kr/web/eng",
+  "attribute": "application_deadlines",
+  "value_uz": "GSIS (2026 kuzgi semestr): onlayn ariza 2026-yil 4–27-mart, hujjatlar 3-aprelgacha, natijalar 12-iyun, o'qish 1-sentabrdan. Har yili mart oyida (kuzgi qabul) takrorlanadi.",
+  "value": {
+   "value_text": "GSIS Fall 2026: online application 4–27 Mar 2026; documents by 3 Apr; results 12 Jun",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-03-27",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gsis.hanyang.ac.kr/international-students-admissions",
+    "quote": "Online Application March 4 (10:00) ~ March 27 (17:00) 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "DGIST",
+  "name_uz": "Tegu-Kyonbuk fan va texnologiya instituti (DGIST)",
+  "city": "Daegu",
+  "website": "https://www.dgist.ac.kr/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro magistratura qabuli: https://www.dgist.ac.kr/iadm/",
+  "value": {
+   "value_text": "https://www.dgist.ac.kr/iadm/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kecla.org/uploads/board/attach1/20260714134907.pdf",
+    "quote": "2027 Graduate School Admission Guide 2027 GRADUATE SCHOOL ADMISSION GUIDE",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "DGIST",
+  "name_uz": "Tegu-Kyonbuk fan va texnologiya instituti (DGIST)",
+  "city": "Daegu",
+  "website": "https://www.dgist.ac.kr/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings reytingida 385-o'rin; THE – 351–400",
+  "value": {
+   "value_text": "QS World",
+   "number_min": 385,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Daegu_Gyeongbuk_Institute_of_Science_and_Technology",
+    "quote": "QS World [ 8 ] General 385",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "DGIST",
+  "name_uz": "Tegu-Kyonbuk fan va texnologiya instituti (DGIST)",
+  "city": "Daegu",
+  "website": "https://www.dgist.ac.kr/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: tabiiy fanlar, muhandislik, IT/informatika, tibbiyot, biznes.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "engineering",
+    "it",
+    "medicine",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kecla.org/uploads/board/attach1/20260714134907.pdf",
+    "quote": "Physics and Chemistry Electrical Engineering and Computer Science Robotics and Mechatronics Engineering Energy Science and Engineering Brain Sciences New Biology",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "DGIST",
+  "name_uz": "Tegu-Kyonbuk fan va texnologiya instituti (DGIST)",
+  "city": "Daegu",
+  "website": "https://www.dgist.ac.kr/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura / MS-PhD / PhD (ingliz tilida): Fizika va kimyo, Elektrotexnika va kompyuter fanlari, Robototexnika va mexatronika, Energetika fan va muhandisligi, Miya fanlari, Yangi biologiya, Sun'iy intellekt, Biotibbiyot fan va muhandisligi, Kvant axborot fani, Texnologiya va innovatsiyalar menejmenti.",
+  "value": {
+   "value_text": "MS/PhD Physics and Chemistry (EN); MS/PhD Electrical Engineering and Computer Science (EN); MS/PhD Robotics and Mechatronics Engineering (EN); MS/PhD Energy Science and Engineering (EN); MS/PhD Brain Sciences (EN); MS/PhD New Biology (EN); MS/PhD Artificial Intelligence (EN); MS/PhD Biomedical Science & Engineering (EN); MS/PhD Quantum Information Science (EN); MS Technology and Innovation Management – AIMS (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MS/PhD Physics and Chemistry (EN)",
+    "MS/PhD Electrical Engineering and Computer Science (EN)",
+    "MS/PhD Robotics and Mechatronics Engineering (EN)",
+    "MS/PhD Energy Science and Engineering (EN)",
+    "MS/PhD Brain Sciences (EN)",
+    "MS/PhD New Biology (EN)",
+    "MS/PhD Artificial Intelligence (EN)",
+    "MS/PhD Biomedical Science & Engineering (EN)",
+    "MS/PhD Quantum Information Science (EN)",
+    "MS Technology and Innovation Management – AIMS (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kecla.org/uploads/board/attach1/20260714134907.pdf",
+    "quote": "Interdisciplinary Studies Interdisciplinary Engineering Artificial Intelligence Biomedical Science & Engineering Quantum Information Science",
+    "language": "en"
+   },
+   {
+    "url": "https://kecla.org/uploads/board/attach1/20260714134907.pdf",
+    "quote": "All classes of DGIST Graduate School are delivered in English language.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "DGIST",
+  "name_uz": "Tegu-Kyonbuk fan va texnologiya instituti (DGIST)",
+  "city": "Daegu",
+  "website": "https://www.dgist.ac.kr/en/",
+  "attribute": "tuition",
+  "value_uz": "Magistratura o'qish haqi semestriga 3,84 mln KRW (yiliga ~7,68 mln KRW); stipendiya olganlar uchun to'liq qoplanadi.",
+  "value": {
+   "value_text": "Graduate tuition KRW 3.84 million per semester (covered in full by scholarship)",
+   "number_min": 7680000,
+   "number_max": 7680000,
+   "unit": "KRW/year",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kecla.org/uploads/board/attach1/20260714134907.pdf",
+    "quote": "Coverage Full tuition(3.84 million KRW per semester)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "DGIST",
+  "name_uz": "Tegu-Kyonbuk fan va texnologiya instituti (DGIST)",
+  "city": "Daegu",
+  "website": "https://www.dgist.ac.kr/en/",
+  "attribute": "university_scholarships",
+  "value_uz": "Hukumat / DGIST stipendiyasi: to'liq o'qish haqi (semestriga 3,84 mln KRW) + stipendiya: magistratura – yiliga kamida 9,6 mln KRW, doktorantura – kamida 14,04 mln KRW (+ qo'shimcha rag'batlar). Alohida ariza shart emas.",
+  "value": {
+   "value_text": "Full tuition + stipend (MS min KRW 9.6M/yr, PhD min KRW 14.04M/yr)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "DGIST Scholarship (full tuition + stipend)",
+    "Government Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kecla.org/uploads/board/attach1/20260714134907.pdf",
+    "quote": "Stipend - Master’s : A minimum of 9.6 million KRW annually + additional incentives - Doctoral : A minimum of 14.04 million KRW annually + additional incentives",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "DGIST",
+  "name_uz": "Tegu-Kyonbuk fan va texnologiya instituti (DGIST)",
+  "city": "Daegu",
+  "website": "https://www.dgist.ac.kr/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: bakalavr diplomi (bahor qabuli uchun 2027-yil fevralgacha, kuz uchun avgustgacha). Ingliz tili sertifikati ko'pchilik bo'limlar uchun ixtiyoriy; New Biology va AIMS uchun majburiy: TOEFL iBT 60 / IELTS 5.5 / TOEIC 700.",
+  "value": {
+   "value_text": "Master: bachelor's by Feb/Aug 2027; English test optional except New Biology & AIMS (TOEFL 60/IELTS 5.5)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kecla.org/uploads/board/attach1/20260714134907.pdf",
+    "quote": "Minimum scores : TOEFL iBT 60, IELTS 5.5, TOEIC 700",
+    "language": "en"
+   },
+   {
+    "url": "https://kecla.org/uploads/board/attach1/20260714134907.pdf",
+    "quote": "Applicants who have acquired or are expected to acquire a Bachelor’s degree by February 2027(for Spring 2027 intake) or by August 2027(for Fall 2027 intake)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "KR",
+  "name": "DGIST",
+  "name_uz": "Tegu-Kyonbuk fan va texnologiya instituti (DGIST)",
+  "city": "Daegu",
+  "website": "https://www.dgist.ac.kr/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 qabuli: Bahor 1 – 2026-yil 25-iyun–9-iyul; Bahor 2 – 27-avgust–10-sentabr; Bahor 3 – 5–19-noyabr 2026; Kuz 2027 – 2027-yil 8–22-aprel.",
+  "value": {
+   "value_text": "Spring 2027: rounds Jun 25–Jul 9, Aug 27–Sep 10, Nov 5–19 2026; Fall 2027: Apr 8–22 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-22",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kecla.org/uploads/board/attach1/20260714134907.pdf",
+    "quote": "Online Application ‘26.6.25.(Thu) ~7.9.(Thu) ‘26.8.27.(Thu) ~9.10.(Thu) ‘26.11.5.(Thu) ~11.19.(Thu) ‘27.4.8.(Thu) ~4.22.(Thu)",
+    "language": "en"
+   }
+  ]
+ }
+]

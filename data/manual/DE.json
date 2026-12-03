@@ -1,0 +1,652 @@
+[
+ {
+  "entity": "country",
+  "iso2": "DE",
+  "attribute": "part_time_wage",
+  "value_uz": "Talabalar ishiga ham qonuniy minimal ish haqi qo'llaniladi: 2026-yil 1-yanvardan soatiga 13,90 EUR (brutto); 2027-yil 1-yanvardan 14,60 EUR. Minijob chegarasi 2026-yilda oyiga 603 EUR.",
+  "value": {
+   "value_text": "Statutory minimum wage applies to student jobs: EUR 13.90 gross/hour since 1 Jan 2026, EUR 14.60 from 1 Jan 2027; minijob limit EUR 603/month (2026).",
+   "number_min": 13.9,
+   "number_max": 14.6,
+   "unit": "EUR/hour",
+   "currency": "EUR",
+   "date": "2026-01-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://stadt.muenchen.de/infos/studium-arbeiten-aufenthaltsrecht.html",
+    "quote": "Bezüglich der beabsichtigten Beschäftigung gelten – außer dem gesetzlichen Mindestlohn – keine Höchst- oder Mindestgehaltsgrenzen.",
+    "language": "de"
+   },
+   {
+    "url": "https://www.bmas.de/DE/Arbeit/Arbeitsrecht/Mindestlohn/Informationen-zum-Mindestlohn/informationen-zum-mindestlohn-deutsch.html",
+    "quote": "Seit dem 1. Januar 2026 beträgt er 13,90 Euro (brutto) pro Zeitstunde und wird zum 1. Januar 2027 auf 14,60 Euro (brutto) pro Zeitstunde angehoben.",
+    "language": "de"
+   },
+   {
+    "url": "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010",
+    "quote": "Seit 1. Januar 2026 liegt der gesetzliche Mindestlohn bei 13,90 Euro brutto pro Stunde. 2027 wird er auf 14,60 Euro steigen",
+    "language": "de"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "DE",
+  "attribute": "post_study_work_visa",
+  "value_uz": "O'qishni (§16b AufenthG) muvaffaqiyatli tugatgandan so'ng ish qidirish uchun yashash ruxsatnomasi (AufenthG §20) beriladi — odatda 18 oyga; bu davrda istalgan ishda ishlash mumkin; 18 oydan ortiq uzaytirilmaydi. Mutaxassislikka mos ish topilgach, malakali ishchi ruxsatnomasiga (§18a/§18b) yoki EU Blue Card'ga o'tiladi.",
+  "value": {
+   "value_text": "Residence permit to seek employment after graduation (Section 20 AufenthG): usually 18 months, any employment allowed during it, not extendable beyond 18 months; then switch to skilled-worker permit or EU Blue Card.",
+   "number_min": 18,
+   "number_max": 18,
+   "unit": "months",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__20.html",
+    "quote": "wird einem Ausländer nach erfolgreichem Abschluss eines Studiums im Bundesgebiet im Rahmen eines Aufenthalts nach § 16b oder § 16c eine Aufenthaltserlaubnis erteilt",
+    "language": "de"
+   },
+   {
+    "url": "https://www.germany.info/resource/blob/2435500/d4beca8da37c3570d38b2bf5e9bdd64c/study-data.pdf",
+    "quote": "Upon completing your studies, you will have the opportunity to look for a job.",
+    "language": "en"
+   },
+   {
+    "url": "https://service.berlin.de/dienstleistung/324661/en/",
+    "quote": "The residence permit is usually issued for 18 months and entitles the holder to take up any gainful employment.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "DE",
+  "attribute": "residence_path",
+  "value_uz": "Yo'l: talaba vizasi (§16b) → o'qishdan keyin 18 oylik ish qidirish ruxsatnomasi → malakali ishchi ruxsatnomasi (§18a/§18b) → doimiy yashash (Niederlassungserlaubnis). Germaniyada o'qigan bitiruvchilar uchun: 2 yil malakali ishchi sifatida ishlash + 24 oy pensiya badali + B1 nemis tili. Umumiy tartib: 3 yil (36 oy badal) yoki umumiy holatda 5 yil ruxsatnoma (o'qish davri yarmi hisoblanadi). EU Blue Card egalari: 27 oy (B1 nemis tili bilan 21 oy).",
+  "value": {
+   "value_text": "Study permit -> 18-month job-search permit -> skilled-worker permit (§18a/18b) -> settlement permit. German graduates: after 2 years as skilled worker with 24 months pension contributions and B1 German (§18c(1)); otherwise 3 years/36 months; general route 5 years (study periods count half); EU Blue Card 27 months (21 with B1 German).",
+   "number_min": 2,
+   "number_max": 5,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html",
+    "quote": "Die Frist nach Satz 1 Nummer 1 verkürzt sich auf zwei Jahre und die Frist nach Satz 1 Nummer 3 verkürzt sich auf 24 Monate, wenn die Fachkraft eine inländische Berufsausbildung oder ein inländisches Studium erfolgreich abgeschlossen hat.",
+    "language": "de"
+   },
+   {
+    "url": "https://www.stadt-muenster.de/auslaenderamt/niederlassungserlaubnis/fachkraefte",
+    "quote": "Wenn Sie einen Berufsabschluss oder einen Hochschulabschluss in Deutschland erworben haben, reduziert sich die Frist auf zwei Jahre.",
+    "language": "de"
+   },
+   {
+    "url": "https://www.stadt-koeln.de/service/produkte/20359/index.html",
+    "quote": "Wenn Sie eine Berufsausbildung oder ein Hochschulstudium in Deutschland erfolgreich abgeschlossen haben, müssen Sie nur 24 Monate Pflichtbeiträge zur gesetzlichen Rentenversicherung nachweisen.",
+    "language": "de"
+   },
+   {
+    "url": "https://welcome.hamburg.com/entry-and-residence/residence-permit/settlement-permit-17664",
+    "quote": "You have been gainfully employed as a skilled worker for at least two years (with a residence permit in accordance with Sections 18a, 18b or 18d AufenthG)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "DE",
+  "attribute": "rent_monthly",
+  "value_uz": "Studierendenwerk yotoqxonasi: o'rtacha oyiga 318,18 EUR (2024-yil 31-dekabr holatiga). Talabalar uy-joyga o'rtacha ~410–489 EUR to'laydi. WG (umumiy kvartira) xonasi: 2026/27 qishki semestrda o'rtacha oyiga 510 EUR (shaharga qarab katta farq).",
+  "value": {
+   "value_text": "Student hall (Studierendenwerk) avg EUR 318.18/month (31 Dec 2024); average student rent ~EUR 410-489; shared-flat (WG) room avg EUR 510/month (winter semester 2026/27).",
+   "number_min": 318.18,
+   "number_max": 510,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": "2026-10-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.daad.de/de/in-deutschland-studieren/leben-in-deutschland/wohnen",
+    "quote": "Im Schnitt zahlen sie rund 489 Euro für ihre Unterkunft, wobei die Preise je nach Stadt stark variieren.",
+    "language": "de"
+   },
+   {
+    "url": "https://www.studierendenwerke.de/fileadmin/user_upload/DSW_Wohnenraumstatisik_25.pdf",
+    "quote": "Die Monatsmiete in einer Wohnanlage der Studierendenwerke betrug zum 31. Dezember 2024 durchschnittlich 318,18 Euro, einschließlich aller Nebenkosten.",
+    "language": "de"
+   },
+   {
+    "url": "https://www.daad.de/en/study-and-research-in-germany/plan-your-studies/costs-of-education-and-living/",
+    "quote": "Rent (including utility costs): EUR 410",
+    "language": "en"
+   },
+   {
+    "url": "https://www.wg-gesucht.de/presse/studentische-wohnkosten/wintersemester-2026-2027-wg-zimmer-mieten",
+    "quote": "Ein WG-Zimmer kostet an den untersuchten deutschen Hochschulstandorten rund 510 Euro pro Monat.",
+    "language": "de"
+   },
+   {
+    "url": "https://www.stwno.de/en/international-en/financing-your-studies-in-germany/cost-of-living",
+    "quote": "Rent (including additional costs) 410,- euros",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "DE",
+  "attribute": "food_monthly",
+  "value_uz": "Talabaning oziq-ovqat xarajati o'rtacha oyiga 198 EUR (DZHW 22-ijtimoiy so'rovi, 2023); ayrim universitetlar 200–250 EUR deb baholaydi.",
+  "value": {
+   "value_text": "Average student food spending EUR 198/month (DZHW 22nd Social Survey 2023); some universities estimate EUR 200-250.",
+   "number_min": 198,
+   "number_max": 250,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": "2023-01-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.daad.de/en/study-and-research-in-germany/plan-your-studies/costs-of-education-and-living/",
+    "quote": "Food: EUR 198",
+    "language": "en"
+   },
+   {
+    "url": "https://www.stwno.de/en/international-en/financing-your-studies-in-germany/cost-of-living",
+    "quote": "Food 198,- euros",
+    "language": "en"
+   },
+   {
+    "url": "https://www.karlsruhe.dhbw.de/en/exchange-students/living-in-germany/prices-in-germany.html",
+    "quote": "Food € 200 - 250",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "DE",
+  "attribute": "transport_monthly",
+  "value_uz": "Deutschlandticket (butun Germaniya bo'ylab mahalliy/mintaqaviy transport): 2026-yilda oyiga 63 EUR; 2027-yil 1-yanvardan 66,80 EUR. Talabalar uchun Deutschland-Semesterticket 2027-yilda oyiga 40,08 EUR (ko'pincha semestr badaliga kiradi).",
+  "value": {
+   "value_text": "Deutschlandticket EUR 63/month in 2026, EUR 66.80 from 1 Jan 2027; student Deutschland-Semesterticket EUR 40.08/month in 2027 (often part of semester contribution).",
+   "number_min": 40.08,
+   "number_max": 66.8,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": "2026-01-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.deutschlandticket.de/",
+    "quote": "Dein D-Ticket Startmonat November 2026 Jetzt bestellen 63,00 €",
+    "language": "de"
+   },
+   {
+    "url": "https://www.bahn.de/faq/gk/angebot/zeitkarten/deutschland-ticket/kauf",
+    "quote": "Das Deutschland-Ticket kostet bis zum 31. Dezember 2026 noch 63 Euro pro Monat.",
+    "language": "de"
+   },
+   {
+    "url": "https://www.stmb.bayern.de/med/pressemitteilungen/pressearchiv/2026/115/index.php",
+    "quote": "Neben dem Preis für das Deutschlandticket werden auch die Preise für das Deutschlandticket als Jobticket mit 63,46 Euro und als Semesterticket mit 40,08 Euro für 2027 neu festgelegt.",
+    "language": "de"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "DE",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Bloklangan hisob/viza uchun isbot: oyiga €992, yiliga (12 oy) jami €11,904; 2026 va 2027 uchun ham €992 (ministrlik xabari); summa tanlangan maqsad va nemis talabalari yordam stavkalariga asoslanadi; 2025 yil 1 yanvar holatiga ko'ra non-EU arizachilar uchun oyiga €992 isbot. Yashash xarajatlari joyga qarab oyiga €900-1200; DZHW 2023 so'rovi bo'yicha talabalarning o'rtacha xarajati oyiga €876. Provayder to'lovlari: boshlang'ich €159, oyiga €9.90 (bitta provayder).",
+  "value": {
+   "date": "2025-01-01",
+   "unit": "EUR/month",
+   "items": null,
+   "boolean": null,
+   "currency": "EUR",
+   "number_max": 992.0,
+   "number_min": 992.0,
+   "value_text": "Applicant must have at least €992 per month available to stay in Germany; total €11,904 for at least one year"
+  },
+  "sources": [
+   {
+    "url": "https://www.germany.info/resource/blob/2435500/d4beca8da37c3570d38b2bf5e9bdd64c/study-data.pdf",
+    "quote": "To stay in Germany the applicant must have at their disposal at least 992.00 EUR per month.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.auswaertiges-amt.de/en/visa-service/visabestimmungen-node/sperrkonto-seite",
+    "quote": "The amount to be paid into the account varies depending on the purpose of your stay and is based on the maximum rates for support received by German students.",
+    "language": "en"
+   },
+   {
+    "url": "https://arrivegermany.com/guides/blocked-account",
+    "quote": "For 2026 the figure is €992 a month, or €11,904 for a year",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mygermanuniversity.com/blocked-account-germany/Uzbekistan",
+    "quote": "The German blocked account amount for 2026 is € 992 per month and € 11,904 per year",
+    "language": "en"
+   },
+   {
+    "url": "https://www.daad.de/en/study-and-research-in-germany/plan-your-studies/costs-of-education-and-living/",
+    "quote": "Depending on where in Germany you wish to study, you will need between 900 and 1,200 Euros per month.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "DE",
+  "attribute": "tuition_range",
+  "value_uz": "Davlat universitetlarida bakalavr va ko'pchilik magistratura bepul (faqat semestr badali 70–430 EUR). Istisnolar: Baden-Vyurtemberg EI dan tashqari talabalar uchun semestriga 1 500 EUR; Bavariya (masalan TUM): bakalavr semestriga 2 000 yoki 3 000 EUR, magistratura 4 000 yoki 6 000 EUR (2027/28 dan 2 300–3 400 / 4 600–6 800 EUR). Xususiy oliygohlar qimmatroq.",
+  "value": {
+   "value_text": "Public universities: generally no tuition for bachelor's and most master's (semester contribution EUR 70-430). Baden-Württemberg charges non-EU students EUR 1,500/semester; Bavaria may charge (e.g. TUM: bachelor EUR 2,000/3,000, master EUR 4,000/6,000 per semester; from WS 2027/28 EUR 2,300/3,400 and 4,600/6,800). Private institutions higher.",
+   "number_min": 0,
+   "number_max": 6800,
+   "unit": "EUR/semester",
+   "currency": "EUR",
+   "date": "2026-01-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.daad.de/en/study-and-research-in-germany/plan-your-studies/costs-of-education-and-living/",
+    "quote": "The Federal State of Baden-Württemberg charges non-EU citizens tuition fees of EUR 1,500 per semester",
+    "language": "en"
+   },
+   {
+    "url": "https://www.daad.de/en/study-and-research-in-germany/plan-your-studies/costs-of-education-and-living/",
+    "quote": "The semester contribution varies between higher education institutions and comes to between 70 and 430 EUR.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tum.de/en/studies/fees/tuition",
+    "quote": "Bachelor's degree programs: usually 2,000 or 3,000 euros per semester Master's degree programs: usually 4,000 or 6,000 euros per semester",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-heidelberg.de/de/studium/studienorganisation/beitraege-gebuehren/studiengebuehren-fuer-internationale-studierende",
+    "quote": "werden an allen Hochschulen Baden-Württembergs Studiengebühren in Höhe von 1.500 Euro pro Semester erhoben.",
+    "language": "de"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "DE",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "Talabalik milliy vizasi (§16b AufenthG, D viza): Germaniya universitetiga yoki Studienkolleg'ga qabul talab qilinadi. Hujjatlar: ariza, biometrik foto (3 dona), pasport, qabul isboti (Zulassung), CV, motivatsion xat, til bilimi (odatda kamida B2, tayyorlov kursisiz), moliyaviy isbot (bloklangan hisob/Sperrkonto €11,904, 2026 yil uchun), sog'liqni saqlash sug'urtasi, diplom va transkriptlar. Ariza Toshkentdagi Nemis elchixonasi orqali topshiriladi. Viza to'lovi €75, faqat naqd pulda. Ko'rib chiqish odatda 6–12 hafta.",
+  "value": {
+   "date": "2025-01-01",
+   "unit": null,
+   "items": [
+    "Fully completed and signed application",
+    "Biometric passport photo",
+    "Valid passport",
+    "Proof of admittance to study course",
+    "Curriculum vitae",
+    "Letter of motivation",
+    "Proof of language skills (at least B2 without preparatory course)",
+    "Proof of adequate financial means (EUR 11,904)",
+    "Proof of health insurance"
+   ],
+   "boolean": null,
+   "currency": null,
+   "number_max": null,
+   "number_min": null,
+   "value_text": "National visa for students (Section 16b Residence Act): applicant must be accepted by a German university or Studienkolleg; checklist includes application, biometric photo, passport, admission proof, CV, motivation letter, proof of language (at least B2 without prep course), proof of financial means, health insurance; visa fee payable in cash"
+  },
+  "sources": [
+   {
+    "url": "https://www.germany.info/resource/blob/2435500/d4beca8da37c3570d38b2bf5e9bdd64c/study-data.pdf",
+    "quote": "Without a preparatory language course as a rule at least B2 in the language of instruction.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gogermany.ma/en/articles/293",
+    "quote": "For 2026 you must deposit €11,904 — the account then releases a maximum of €992 per month once you arrive.",
+    "language": "en"
+   },
+   {
+    "url": "https://taschkent.diplo.de/resource/blob/2122768/e65c24fa93a4abd5ac5b128fe0f7f9ca/nationales-visum-studium-data.pdf",
+    "quote": "Консульский сбор для оформления студенческой визы составляет 75 евро",
+    "language": "ru"
+   },
+   {
+    "url": "https://taschkent.diplo.de/resource/blob/2122768/e65c24fa93a4abd5ac5b128fe0f7f9ca/nationales-visum-studium-data.pdf",
+    "quote": "Запись на прием осуществляется исключительно по интернету",
+    "language": "ru"
+   },
+   {
+    "url": "https://www.auswaertiges-amt.de/en/visa-service/visabestimmungen-node/sperrkonto-seite",
+    "quote": "The amount to be paid into the account varies depending on the purpose of your stay",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "DE",
+  "attribute": "hidden_costs",
+  "value_uz": "Bloklangan hisob (Sperrkonto) birinchi yil yashash uchun moliyaviy isbot sifatida ishlatiladi; ochish to'lovi bankka qarab taxminan €49–€150 (ustma-ust tushadi); bloklangan summadan tashqari bank to'lovlari to'lanadi; oyiga belgilangan miqdor yechiladi; odatda bir yilga ochiladi. Viza to'lovi €75; ishlov berish 6–12 hafta. Schengen hududiga kirishda sog'liqni saqlash sug'urtasi talab qilinadi; statutsiz sug'urta kuchga kirguncha EI standartiga mos sayohat sug'urtasi (kamida €30,000) kerak. Oylik €992 tarkibida €102 sog'liqni saqlash va €35 uzoq muddatli parvarish sug'urtasi, €380 turar joy (ota-ona bilan yashamasa). Semestr badali semestriga €70–€430, ro'yxatdan o'tishda va har semestrda to'lanadi; u talabalar xizmatlari va AStA ni qamrab oladi. Depozit (Kaution) odatda sovuq ijaraning uch oylik miqdori.",
+  "value": {
+   "date": null,
+   "unit": null,
+   "items": null,
+   "boolean": true,
+   "currency": null,
+   "number_max": null,
+   "number_min": null,
+   "value_text": "Health insurance coverage required at the time of entry into the Schengen area"
+  },
+  "sources": [
+   {
+    "url": "https://arrivegermany.com/guides/blocked-account",
+    "quote": "€102 health insurance and €35 long-term care insurance supplement",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gogermany.ma/en/articles/293",
+    "quote": "Visa fee: €75 (paid in local currency at current rate).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.daad.de/en/study-and-research-in-germany/plan-your-studies/costs-of-education-and-living/",
+    "quote": "The semester contribution varies between higher education institutions and comes to between 70 and 430 EUR.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.daad.de/de/in-deutschland-studieren/leben-in-deutschland/wohnen",
+    "quote": "Sie beträgt meistens drei monatliche Kaltmieten und dient dem Vermieter oder der Vermieterin als Sicherheit.",
+    "language": "de"
+   },
+   {
+    "url": "https://www.auswaertiges-amt.de/en/visa-service/visabestimmungen-node/sperrkonto-seite",
+    "quote": "In addition to the amount blocked in the account, you have to pay the requisite banking fees.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.berlin.de/einwanderung/en/residence/study",
+    "quote": "For the first year of residence, proof of a secure livelihood can be provided by setting up a blocked account.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.germany.info/resource/blob/2435500/d4beca8da37c3570d38b2bf5e9bdd64c/study-data.pdf",
+    "quote": "Health insurance coverage is required at the time of entry into the Schengen area.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "DE",
+  "attribute": "safety",
+  "value_uz": "Germaniya umuman xavfsiz: jinoyatchilik darajasi Buyuk Britaniyaga o'xshash; aeroport, vokzal va gavjum joylarda cho'ntakkesarlik va sumka o'g'irligidan ehtiyot bo'lish kerak. Terror xavfi yuqori deb baholanadi (Buyuk Britaniya FCDO, 2026).",
+  "value": {
+   "value_text": "Crime levels similar to the UK; pickpocketing/bag-snatching risk at airports, stations, crowds. Terrorist attacks considered very likely (UK FCDO advice, 2026).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/germany/safety-and-security",
+    "quote": "Crime levels are similar to the UK. Take sensible precautions to avoid mugging, bag-snatching and pickpocketing.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/germany/safety-and-security",
+    "quote": "Terrorists are very likely to try to carry out attacks in Germany.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "DE",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Asosiy rad etish sabablari: to'liq bo'lmagan yoki xato hujjatlar; moliyaviy ta'minot yetarli emasligi yoki bloklangan hisob muammolari (2026: oyiga 992 EUR); tibbiy sug'urta yetarli emasligi; o'qish niyatiga shubha (Toshkentdagi elchixona: bunday holatda ko'rib chiqish 6–8 haftagacha cho'ziladi).",
+  "value": {
+   "value_text": "Incomplete/missing documents; insufficient proof of funds or blocked account problems; invalid health insurance; doubts about genuine study intent.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Incomplete or missing documents",
+    "Insufficient financial proof / blocked account problems",
+    "Invalid or insufficient health insurance",
+    "Doubts about genuine intention to study"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.fintiba.com/germany/visa/rejection",
+    "quote": "One of the most frequent reasons for a German visa rejection is not providing all the required application documents.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.fintiba.com/germany/visa/rejection",
+    "quote": "Insufficient funds are among the top reasons for student visa denials.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.fintiba.com/germany/visa/rejection",
+    "quote": "Another common reason for a German visa rejection is not having sufficient (travel) health insurance coverage.",
+    "language": "en"
+   },
+   {
+    "url": "https://taschkent.diplo.de/resource/blob/2122768/e65c24fa93a4abd5ac5b128fe0f7f9ca/nationales-visum-studium-data.pdf",
+    "quote": "при наличии сомнений в том, что заявитель действительно намерен проходить обучение",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "DE",
+  "attribute": "language_requirements",
+  "value_uz": "Nemis tilidagi dasturlar: odatda DSH-2 yoki TestDaF barcha 4 qismda 4-daraja (C1); ayrim dasturlar DSH-1 (TestDaF 3) yoki tibbiyot uchun DSH-3. Ingliz tilidagi dasturlar: nemis tili talab qilinmaydi, ingliz tili sertifikati kerak (masalan HTW Berlin: IELTS Academic 7.0, PTE 76).",
+  "value": {
+   "value_text": "German-taught: usually DSH-2 or TestDaF level 4 in all four parts (C1); some DSH-1/TestDaF 3, medicine DSH-3. English-taught: no German needed, English certificate required (e.g. HTW Berlin IELTS Academic 7.0, PTE Academic 76).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-muenster.de/studieninteressierte/en/studienvoraussetzungen/sprachkurse/",
+    "quote": "To gain admission to a German-language degree programme at the University of Münster, you need very good German language skills, usually at the DSH-2 level.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-muenster.de/studieninteressierte/en/studienvoraussetzungen/sprachkurse/",
+    "quote": "A DSH-2 certificate (or higher) TestDaF level 4 in all four skill areas (or higher)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.htw-berlin.de/en/studies/application/admission-requirements/language-certificate",
+    "quote": "IELTS (Academic) 7.0 PTE Academic 76 points",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "DE",
+  "attribute": "graduate_job_market",
+  "value_uz": "2025-yilda 157 kasbda malakali kadrlar tanqisligi (2024: 163). Eng katta tanqislik: hamshiralik va sog'liqni saqlash, qurilish va hunarmandchilik, oshpazlar, haydovchilar, tarbiyachilar; yangi: geodeziya, ijtimoiy ish. 2025-yilda dasturiy ta'minot ishlab chiqish va IT savdosida tanqislik qayd etilmadi. Tanqis kasblarda xorijliklar ulushi ~14%.",
+  "value": {
+   "value_text": "157 shortage occupations in 2025 (163 in 2024): healthcare/nursing, construction and crafts, cooks, professional drivers, educators; new: surveying, social work. No shortage in software development or IT sales in 2025. Foreign workers ~14% in shortage occupations.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.arbeitsagentur.de/presse/2026-32-fachkraefte-bleiben-knapp-zuwanderung-gewinnt-weiter-an-bedeutung",
+    "quote": "Für 2025 weist die Statistik der BA 157 Berufsgattungen mit Fachkräfteengpässen aus – sechs weniger als im Vorjahr.",
+    "language": "de"
+   },
+   {
+    "url": "https://www.arbeitsagentur.de/presse/2026-32-fachkraefte-bleiben-knapp-zuwanderung-gewinnt-weiter-an-bedeutung",
+    "quote": "Zu den Berufen mit den stärksten Engpässen zählten 2025 weiterhin vor allem Pflege- und Gesundheitsberufe, Engpässe bestanden auch in Bau- und Handwerksberufen.",
+    "language": "de"
+   },
+   {
+    "url": "https://www.arbeitsagentur.de/presse/2026-32-fachkraefte-bleiben-knapp-zuwanderung-gewinnt-weiter-an-bedeutung",
+    "quote": "Anders als im Vorjahr konnten 2025 unter anderem keine Engpässe mehr in der spanenden Metallbearbeitung, im IT-Vertrieb oder in der Softwareentwicklung festgestellt werden.",
+    "language": "de"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "DE",
+  "attribute": "top_universities_by_field",
+  "value_uz": "Federal Excellence Strategy (Exzellenzstrategie) universitetlari, 2027-yildan: texnika/muhandislik — RWTH Aachen, KIT Karlsruhe, TU München, TU Dresden, TU Darmstadt (Rhein-Main), TU Dortmund (Ruhr Innovation Lab); keng profilli (tibbiyot, tabiiy va ijtimoiy fanlar) — LMU München, Heidelberg, Bonn, Tübingen, Hamburg, Berlin University Alliance (FU, HU, TU Berlin), Freiburg, Jena, Köln, Ruhr-Universität Bochum, Frankfurt, Mainz.",
+  "value": {
+   "value_text": "Excellence Strategy universities (funding from 2027): technical — RWTH Aachen, KIT, TUM, TU Dresden, TU Darmstadt, TU Dortmund; comprehensive — LMU Munich, Heidelberg, Bonn, Tübingen, Hamburg, Berlin University Alliance (FU, HU, TU Berlin), Freiburg, Jena, Cologne, Bochum, Frankfurt, Mainz.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "RWTH Aachen",
+    "Berlin University Alliance (FU, HU, TU Berlin)",
+    "Universität Bonn",
+    "TU Dresden",
+    "Universität Hamburg",
+    "Universität Heidelberg",
+    "KIT Karlsruhe",
+    "LMU München",
+    "TU München",
+    "Universität Tübingen",
+    "Ruhr Innovation Lab (RUB Bochum, TU Dortmund)",
+    "Rhein-Main-Universitäten (TU Darmstadt, Goethe-Universität Frankfurt, JGU Mainz)",
+    "Universität Freiburg",
+    "Universität Jena",
+    "Universität zu Köln"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.dfg.de/resource/blob/390424/260311-exstra-exu-liste.pdf",
+    "quote": "Rheinisch-Westfälische Technische Hochschule Aachen",
+    "language": "de"
+   },
+   {
+    "url": "https://www.dfg.de/resource/blob/390424/260311-exstra-exu-liste.pdf",
+    "quote": "Karlsruher Institut für Technologie Ludwig-Maximilians-Universität München Technische Universität München Eberhard Karls Universität Tübingen",
+    "language": "de"
+   },
+   {
+    "url": "https://www.forschung-und-lehre.de/politik/neue-exzellenzstandorte-jubeln-7936",
+    "quote": "Ruhr Innovation Lab (Ruhr-Universität Bochum, Technische Universität Dortmund) Rhein-Main-Universitäten (Technische Universität Darmstadt, Goethe-Universität Frankfurt am Main, Johannes Gutenberg-Universität Mainz) Universität Freiburg Friedrich-Schiller-Universität Jena Universität zu Köln",
+    "language": "de"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "DE",
+  "attribute": "country_scholarships",
+  "value_uz": "DAAD stipendiyalari: talabalarga oyiga 992 EUR, doktorantlarga 1 300 EUR + yo'l puli, ko'pincha sug'urta (ma'lumotlar bazasi: www.funding-guide.de). Deutschlandstipendium — universitetlar orqali beriladigan stipendiya, xalqaro talabalar ham olishi mumkin (2025-yilda ~33 500 talaba).",
+  "value": {
+   "value_text": "DAAD scholarships: EUR 992/month for students, EUR 1,300 for doctoral candidates, plus travel allowance and often insurance (www.funding-guide.de). Deutschlandstipendium via universities, open also to international students (~33,500 holders in 2025).",
+   "number_min": 992,
+   "number_max": 1300,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": [
+    "DAAD scholarships (funding-guide.de): EUR 992/month students, EUR 1,300 PhD",
+    "Deutschlandstipendium (deutschlandstipendium.de)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/",
+    "quote": "They usually consist of a monthly scholarship payment (currently, for example,  € 992 for students and € 1,300 for doctoral/PhD students) and a flat-rate travel allowance.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.deutschlandstipendium.de/deutschlandstipendium/de/home/home_node.html",
+    "quote": "Gerade auch für internationale Studierende hat das Deutschlandstipendium in den 15 Jahren seines Bestehens an Bedeutung gewonnen.",
+    "language": "de"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "DE",
+  "attribute": "uzbek_community",
+  "value_uz": "Berlinda O'zbekiston Respublikasi elchixonasi (botschaft@uzbekistan.de) va Frankfurt-Maynda bosh konsulxona bor. Germaniyada bakalavr, magistratura va doktoranturada o'qiyotgan o'zbek talabalari va yosh tadqiqotchilar mavjud (2026-yil iyunda elchixonada vazir bilan uchrashuv). 2024-yilda migratsiya va mobillik bo'yicha hamkorlik bitimi imzolangan; 74 ta universitetlararo hamkorlik.",
+  "value": {
+   "value_text": "Embassy of Uzbekistan in Berlin and Consulate General in Frankfurt am Main; Uzbek bachelor/master/PhD students and researchers in Germany (meeting at embassy June 2026); 2024 migration & mobility agreement; 74 university cooperations.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.auswaertiges-amt.de/de/service/laender/usbekistan-node/vertretungenusbekistan-206798",
+    "quote": "Generalkonsulat der Republik Usbekistan Frankfurt am Main",
+    "language": "de"
+   },
+   {
+    "url": "https://gov.uz/en/edu/news/view/178878",
+    "quote": "The open dialogue, held at the Embassy of the Republic of Uzbekistan in Berlin, brought together students pursuing bachelor's, master's, and doctoral degrees at prestigious German universities",
+    "language": "en"
+   },
+   {
+    "url": "https://www.auswaertiges-amt.de/de/service/laender/usbekistan-node/bilaterale-beziehungen/206796",
+    "quote": "Es gibt 74 Hochschulkooperationen zwischen Deutschland und Usbekistan.",
+    "language": "de"
+   }
+  ]
+ }
+]

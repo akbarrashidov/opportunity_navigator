@@ -1,0 +1,1043 @@
+[
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "National University of Singapore",
+  "name_uz": "Singapur milliy universiteti (NUS)",
+  "city": "Singapore",
+  "website": "https://www.nus.edu.sg/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro abituriyentlar uchun rasmiy sahifa: https://www.nus.edu.sg/oam (nus.edu/internationalapply); ariza Applicant Portal orqali topshiriladi.",
+  "value": {
+   "value_text": "https://www.nus.edu.sg/oam/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nus.edu.sg/oam/docs/default-source/nus-publications/intlprospectus.pdf",
+    "quote": "For other qualifications, please refer to our website: nus.edu/internationalapply",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "National University of Singapore",
+  "name_uz": "Singapur milliy universiteti (NUS)",
+  "city": "Singapore",
+  "website": "https://www.nus.edu.sg/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 10-o'rin (QS 2026 – 8-o'rin); THE 2027 – 15-o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 10,
+   "number_max": 10,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/National_University_of_Singapore",
+    "quote": "In the 2027 QS World University Rankings released on June 18 2026, NUS ranked 10th globally.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "National University of Singapore",
+  "name_uz": "Singapur milliy universiteti (NUS)",
+  "city": "Singapore",
+  "website": "https://www.nus.edu.sg/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, IT, tabiiy fanlar, tibbiyot, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, san'at (musiqa, dizayn, arxitektura).",
+  "value": {
+   "value_text": "Engineering, computing, sciences, medicine, business, social sciences, humanities, law, arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nus.edu.sg/oam/docs/default-source/nus-publications/intlprospectus.pdf",
+    "quote": "Business Administration bba.nus.edu.sg Majors: Accountancy, Applied Business Analytics",
+    "language": "en"
+   },
+   {
+    "url": "https://www.nus.edu.sg/oam/docs/default-source/nus-publications/intlprospectus.pdf",
+    "quote": "Law law.nus.edu.sg High level of proficiency in the English Language",
+    "language": "en"
+   },
+   {
+    "url": "https://www.nus.edu.sg/oam/docs/default-source/nus-publications/intlprospectus.pdf",
+    "quote": "Majors from Faculty of Science: Chemistry, Data Science & Analytics, Life Sciences, Mathematics, Physics, Quantitative Finance, Statistics",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "National University of Singapore",
+  "name_uz": "Singapur milliy universiteti (NUS)",
+  "city": "Singapore",
+  "website": "https://www.nus.edu.sg/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Computer Science / Artificial Intelligence, Computer Engineering, Business Analytics, Business Administration (Accountancy, Finance, Marketing va b.), Engineering (Biomedical, Chemical, Civil, Electrical, Mechanical, Robotics & Machine Intelligence va b.), Humanities and Sciences (Economics, Psychology, Data Science & Analytics, Mathematics, Physics va b.), Architecture, Industrial Design, Law, Medicine, Dentistry, Nursing, Food Science & Technology; Magistratura/PhD: kurs va tadqiqot (research) dasturlari – Computing, Design & Engineering, Science, Public Health va b.",
+  "value": {
+   "value_text": "BComp Computer Science/AI (EN); BEng Computer Engineering (EN); BSc Business Analytics (EN); BBA Business Administration (EN); BEng Biomedical/Chemical/Civil/Electrical/Mechanical Engineering (EN); BEng Robotics & Machine Intelligence (EN); Humanities & Sciences – Economics, Psychology, Data Science (EN); BArch Architecture (EN); LLB Law (EN); MBBS Medicine (EN); Research Master's/PhD in Computing, Engineering, Science (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BComp Computer Science / Artificial Intelligence (EN)",
+    "BEng Computer Engineering (EN)",
+    "BSc Business Analytics (EN)",
+    "BBA Business Administration (EN)",
+    "BEng Biomedical Engineering (EN)",
+    "BEng Chemical Engineering (EN)",
+    "BEng Civil Engineering (EN)",
+    "BEng Electrical Engineering (EN)",
+    "BEng Mechanical Engineering (EN)",
+    "BEng Robotics & Machine Intelligence (EN)",
+    "BSc/BA Humanities and Sciences – Economics, Psychology, Data Science & Analytics (EN)",
+    "Bachelor of Architecture / Industrial Design (EN)",
+    "LLB Law (EN)",
+    "MBBS Medicine (EN)",
+    "Research Master's / PhD – Computing, Design & Engineering, Science (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nus.edu.sg/oam/docs/default-source/nus-publications/intlprospectus.pdf",
+    "quote": "Common Computer Science Programmes comp.nus.edu.sg Majors: Artificial Intelligence, Computer Science",
+    "language": "en"
+   },
+   {
+    "url": "https://www.nus.edu.sg/oam/docs/default-source/nus-publications/intlprospectus.pdf",
+    "quote": "Engineering cde.nus.edu.sg Majors: Biomedical Engineering, Chemical Engineering, Civil Engineering, Electrical Engineering, Engineering Science",
+    "language": "en"
+   },
+   {
+    "url": "https://nus.edu.sg/registrar/docs/default-source/administrative-policies-procedures/gdtuitioncurrent.pdf",
+    "quote": "Computing • Design & Engineering • Integrative Sciences and Engineering • Public Health • Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "National University of Singapore",
+  "name_uz": "Singapur milliy universiteti (NUS)",
+  "city": "Singapore",
+  "website": "https://www.nus.edu.sg/",
+  "attribute": "tuition",
+  "value_uz": "2026/27 qabul, ASEAN bo'lmagan xalqaro talabalar (GST bilan, yiliga): MOE Tuition Grant bilan – Computing/Engineering/Humanities & Sciences 21 400 SGD, Business 22 200, Law 30 450, Medicine 87 800 SGD; grantsiz – 33 400–44 450 SGD (Computing 39 700). Grant olinsa bitirgach 3 yil Singapurda ishlash shart. Tadqiqot magistraturasi/PhD (Computing, Engineering, Science) grant bilan 41 700 SGD.",
+  "value": {
+   "value_text": "AY2026/27 intake, non-ASEAN international, per year incl. GST: with Tuition Grant S$21,400 (Computing/Engineering/H&S) – S$30,450 (Law); without grant S$33,400–44,450.",
+   "number_min": 21400,
+   "number_max": 44450,
+   "unit": "SGD/year",
+   "currency": "SGD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nus.edu.sg/registrar/docs/default-source/administrative-policies-procedures/ugtuitioncurrent.pdf",
+    "quote": "Computing 8,300 11,600 18,050 21,400 39,700",
+    "language": "en"
+   },
+   {
+    "url": "https://nus.edu.sg/registrar/docs/default-source/administrative-policies-procedures/ugtuitioncurrent.pdf",
+    "quote": "Business7,8 9,700 13,550 21,150 22,200 33,400",
+    "language": "en"
+   },
+   {
+    "url": "https://nus.edu.sg/registrar/docs/default-source/administrative-policies-procedures/ugtuitioncurrent.pdf",
+    "quote": "Law 12,750 17,800 27,750 30,450 44,450",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "National University of Singapore",
+  "name_uz": "Singapur milliy universiteti (NUS)",
+  "city": "Singapore",
+  "website": "https://www.nus.edu.sg/",
+  "attribute": "admission_requirements",
+  "value_uz": "12 yillik umumiy ta'lim; O'zbekiston attestati 'Other High School Qualifications' toifasida – standartlashtirilgan test natijalari bilan: SAT (Reading & Writing 600, Math 650, bir urinishda) yoki ACT (29, Writing 8) yoki AP. Ingliz tili: IELTS 6.5 (overall, reading, writing), TOEFL iBT 92–93, PTE 62 yoki C1 Advanced 180. Huquq uchun IELTS 7.0/TOEFL 100. Ariza to'lovi 20 SGD. Ayrim yo'nalishlarga test/intervyu.",
+  "value": {
+   "value_text": "Other high school qualifications: SAT (RW 600, Math 650) or ACT 29/Writing 8 or AP; English: IELTS 6.5 / TOEFL iBT 92–93 / PTE 62; Law IELTS 7.0; application fee S$20.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.nus.edu.sg/oam/docs/default-source/nus-publications/intlprospectus.pdf",
+    "quote": "Other High School Qualifications* Completed High School qualification supported with standardised test scores.",
+    "language": "en"
+   },
+   {
+    "url": "https://nus.edu.sg/oam/docs/default-source/default-document-library/standardised_test.pdf",
+    "quote": "SAT • Reading and Writing: 600 • Mathematics: 650 • All sections of the SAT must be taken in one sitting.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.nus.edu.sg/oam/docs/default-source/nus-publications/intlprospectus.pdf",
+    "quote": "IELTS1, 2 6.5 for overall, reading and writing",
+    "language": "en"
+   },
+   {
+    "url": "https://nus.edu.sg/oam/docs/default-source/application-guide/international-qualifications-application-guide.pdf",
+    "quote": "S$20 (International applicants)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "National University of Singapore",
+  "name_uz": "Singapur milliy universiteti (NUS)",
+  "city": "Singapore",
+  "website": "https://www.nus.edu.sg/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr (xalqaro attestatlar): oxirgi qabul oynasi 2025-yil 3-dekabr – 2026-yil 23-fevral edi; har yili dekabr–fevral oralig'ida ochiladi (keyingisi taxminan 2026-yil dekabr – 2027-yil fevral). Natijalar iyulgacha.",
+  "value": {
+   "value_text": "International qualifications window: 3 Dec 2025 – 23 Feb 2026 (annual, Dec–Feb).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-02-23",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://poilam.edu.my/?p=22803",
+    "quote": "opens today, 3 December 2025, 12pm (SGT), and closes on 23 February 2026, 11.59pm (SGT).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Nanyang Technological University",
+  "name_uz": "Nanyang texnologiya universiteti (NTU)",
+  "city": "Singapore",
+  "website": "https://www.ntu.edu.sg/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro bakalavr qabul sahifasi: https://www.ntu.edu.sg/undergraduate/admissions",
+  "value": {
+   "value_text": "https://www.ntu.edu.sg/undergraduate/admissions",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/undergraduate/admissions",
+    "quote": "Application for AY2027 opens for students with international qualifications (including IB Diploma)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Nanyang Technological University",
+  "name_uz": "Nanyang texnologiya universiteti (NTU)",
+  "city": "Singapore",
+  "website": "https://www.ntu.edu.sg/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 12-o'rin; THE 2027 – 28-o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 12,
+   "number_max": 12,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Nanyang_Technological_University",
+    "quote": "QS World [ 150 ] 12 (2027) THE World [ 151 ] 28 (2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Nanyang Technological University",
+  "name_uz": "Nanyang texnologiya universiteti (NTU)",
+  "city": "Singapore",
+  "website": "https://www.ntu.edu.sg/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, IT (kompyuter va ma'lumotlar fani), tabiiy fanlar, tibbiyot, biznes, ijtimoiy va gumanitar fanlar, pedagogika (NIE), san'at/dizayn/media.",
+  "value": {
+   "value_text": "Engineering, computing, science, medicine, business, humanities & social sciences, education, art/design/media",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "education",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Nanyang_Technological_University",
+    "quote": "NTU is organised into several colleges and schools covering engineering, business, science, computing, humanities, education, and medicine.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Nanyang_Technological_University",
+    "quote": "School of Art, Design and Media 2009",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Nanyang Technological University",
+  "name_uz": "Nanyang texnologiya universiteti (NTU)",
+  "city": "Singapore",
+  "website": "https://www.ntu.edu.sg/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Computer Science, Data Science & AI, Computer Engineering, Mechanical/Electrical/Civil/Chemical Engineering, Renaissance Engineering Programme, Accountancy, Business, Business & Computing, Business & Computer Engineering, Applied Computing in Finance, Medicine (MBBS), Biological Sciences, Physics, Mathematics, Communication Studies, Art Design & Media; Magistratura: MSc dasturlari (College of Computing and Data Science, EEE); PhD tadqiqot dasturlari.",
+  "value": {
+   "value_text": "NTU bachelor programmes (EN) in engineering, computing, business, science, medicine, humanities; MSc and PhD.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BEng Computer Science (EN)",
+    "BSc Data Science & Artificial Intelligence (EN)",
+    "BEng Computer Engineering (EN)",
+    "BEng Mechanical / Electrical & Electronic Engineering (EN)",
+    "Renaissance Engineering Programme (EN)",
+    "BAcc Accountancy (EN)",
+    "BBus Business (EN)",
+    "Business & Computing double degree (EN)",
+    "Applied Computing in Finance (EN)",
+    "MBBS Medicine (EN)",
+    "MSc programmes – College of Computing and Data Science (EN)",
+    "MSc programmes – Electrical & Electronic Engineering (EN)",
+    "PhD by research (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees/accepted-programme-offer-in-2026",
+    "quote": "Accountancy Accountancy (Sustainability Management and Analytics) Applied computing in Finance Business Accountancy & Business Business & Computing Business & Computer Engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees/accepted-programme-offer-in-2026",
+    "quote": "Renaissance Engineering Programme",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Nanyang_Technological_University",
+    "quote": "including the College of Engineering, College of Science, Nanyang Business School, Lee Kong Chian School of Medicine , College of Humanities, Arts and Social Sciences, College of Computing and Data Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Nanyang Technological University",
+  "name_uz": "Nanyang texnologiya universiteti (NTU)",
+  "city": "Singapore",
+  "website": "https://www.ntu.edu.sg/",
+  "attribute": "tuition",
+  "value_uz": "2026-yil qabul, ASEAN bo'lmagan xalqaro talabalar (GST bilan, yiliga): Tuition Grant bilan ko'pchilik dasturlar 21 400 SGD, biznes/buxgalteriya 21 800, Renaissance Engineering 32 000, Medicine 91 250 SGD; grantsiz (non-subsidised) 36 350–45 600 SGD. Narx o'qish davomida qat'iy. Grant – 3 yil Singapurda ishlash majburiyati bilan.",
+  "value": {
+   "value_text": "2026 intake, other international, per year incl. GST: with Tuition Grant S$21,400 (most), S$21,800 business; without grant S$36,350–45,600; Medicine S$91,250.",
+   "number_min": 21400,
+   "number_max": 45600,
+   "unit": "SGD/year",
+   "currency": "SGD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees/accepted-programme-offer-in-2026",
+    "quote": "All Programmes (except for those listed below) $ 8,300 $ 11,600 $ 18,050 $ 21,400 $ 40,600 $ 36,350",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees/accepted-programme-offer-in-2026",
+    "quote": "Annual tuition fee is fixed at the 2026 rate for the duration of the degree programme.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Nanyang Technological University",
+  "name_uz": "Nanyang texnologiya universiteti (NTU)",
+  "city": "Singapore",
+  "website": "https://www.ntu.edu.sg/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampusdagi aspirantlar yotoqxonasi oyiga 400–600 SGD (NTU talabalari bahosi); umumiy oylik xarajat 1 300–1 600 SGD.",
+  "value": {
+   "value_text": "On-campus graduate housing S$400–600/month.",
+   "number_min": 400,
+   "number_max": 600,
+   "unit": "SGD/month",
+   "currency": "SGD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/eee/admissions/programmes/graduate-programmes/international-students",
+    "quote": "On-Campus Graduate Housing $400 - $600",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Nanyang Technological University",
+  "name_uz": "Nanyang texnologiya universiteti (NTU)",
+  "city": "Singapore",
+  "website": "https://www.ntu.edu.sg/",
+  "attribute": "university_scholarships",
+  "value_uz": "Xalqaro talabalar uchun ham ochiq: Nanyang Scholarship (barcha millatlar; subsidiyalangan to'lov to'liq, yiliga 6 500 SGD yashash nafaqasi, 2 000 SGD gacha yotoqxona, 8 000 SGD gacha xorij safari granti); College Scholarship (barcha millatlar; to'lov, yiliga 5 000 SGD, 4 000 SGD sayohat granti). ASEAN Undergraduate Scholarship faqat ASEAN fuqarolari uchun.",
+  "value": {
+   "value_text": "Nanyang Scholarship (all nationalities): subsidised tuition + S$6,500/yr living + up to S$2,000 accommodation + up to S$8,000 travel; College Scholarship (all nationalities): tuition + S$5,000/yr.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Nanyang Scholarship",
+    "College Scholarship",
+    "ASEAN Undergraduate Scholarship (ASEAN only)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/nanyang-scholarship",
+    "quote": "Living allowance of S$6,500 per academic year.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/college-scholarship",
+    "quote": "Living allowance of S$5,000 per academic year. $4000 Travel Grant (one-off)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Nanyang Technological University",
+  "name_uz": "Nanyang texnologiya universiteti (NTU)",
+  "city": "Singapore",
+  "website": "https://www.ntu.edu.sg/",
+  "attribute": "admission_requirements",
+  "value_uz": "12 yillik ta'lim attestati (o'zbek attestati – 'Other International Qualifications'); ingliz tili: IELTS 6.5 (writing 6.5, speaking 6.5) yoki TOEFL iBT 90 yoki PTE 55 yoki C1 Advanced 170 yoki SAT 1250 (RW 600) yoki ACT 30. Tibbiyot uchun UCAT. Natijalar ariza muddatigacha topshirilishi shart.",
+  "value": {
+   "value_text": "High school (12 yrs); English: IELTS 6.5 (W6.5,S6.5) / TOEFL 90 / PTE 55 / C1 170 / SAT 1250 / ACT 30; UCAT for Medicine.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ntu.edu.sg/admissions/undergraduate/admission-guide/international-qualifications",
+    "quote": "IELTS Academic; IELTS UKAI Academic Overall score - 6.5 Writing - 6.5, Speaking - 6.5 TOEFL / TOEFL iBT Home Edition Total Score - 90",
+    "language": "en"
+   },
+   {
+    "url": "https://ntu.edu.sg/admissions/undergraduate/admission-guide/international-qualifications",
+    "quote": "SAT Total score – 1250 Reading and Writing – 600",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/undergraduate/admissions",
+    "quote": "you must register for and take the University Clinical Aptitude Test (UCAT) within 12 months prior to admission",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Nanyang Technological University",
+  "name_uz": "Nanyang texnologiya universiteti (NTU)",
+  "city": "Singapore",
+  "website": "https://www.ntu.edu.sg/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/28 o'quv yili uchun xalqaro attestatlar bo'yicha ariza oynasi 2026-yil 15-oktabr – 2027-yil 19-mart (ayrim attestatlar uchun 20-yanvar). Takliflar martdan yuboriladi; o'qish avgustda boshlanadi.",
+  "value": {
+   "value_text": "International qualifications: 15 Oct 2026 – 19 Mar 2027 (some to 20 Jan 2027).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-19",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ntu.edu.sg/undergraduate/admissions",
+    "quote": "International qualifications Application window: 15 October to 19 March 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://ntu.edu.sg/admissions/undergraduate/admission-guide/international-qualifications",
+    "quote": "American High School Diploma/High School Diploma with AP (Advanced Placement) Open 15 Oct 2026 - 19 Mar 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Singapore Management University",
+  "name_uz": "Singapur menejment universiteti (SMU)",
+  "city": "Singapore",
+  "website": "https://www.smu.edu.sg/",
+  "attribute": "official_website",
+  "value_uz": "Bakalavr qabul sahifasi: https://admissions.smu.edu.sg (onlayn ariza).",
+  "value": {
+   "value_text": "https://admissions.smu.edu.sg/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.smu.edu.sg/sites/admissions.smu.edu.sg/files/brochures/2026/International%20Leaflet%202026%20Web.pdf",
+    "quote": "You can apply online via admissions.smu.edu.sg",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Singapore Management University",
+  "name_uz": "Singapur menejment universiteti (SMU)",
+  "city": "Singapore",
+  "website": "https://www.smu.edu.sg/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida =411-o'rin (biznes bo'yicha QS – 36-o'rin).",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 411,
+   "number_max": 411,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Singapore_Management_University",
+    "quote": "QS World [ 86 ] =411 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Singapore Management University",
+  "name_uz": "Singapur menejment universiteti (SMU)",
+  "city": "Singapore",
+  "website": "https://www.smu.edu.sg/",
+  "attribute": "fields_offered",
+  "value_uz": "Biznes (buxgalteriya, menejment), IT (axborot tizimlari, kompyuter fanlari), ijtimoiy fanlar (iqtisod), huquq.",
+  "value": {
+   "value_text": "Business, IT, economics/social sciences, law",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "it",
+    "social_sciences",
+    "law"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.smu.edu.sg/sites/admissions.smu.edu.sg/files/brochures/2026/International%20Leaflet%202026%20Web.pdf",
+    "quote": "Bachelor of Accountancy Bachelor of Business Management Bachelor of Science (Economics) Bachelor of Science (Information Systems) Bachelor of Science (Computing & Law) Bachelor of Science (Computer Science) Bachelor of Science (Software Engineering) Bachelor of Social Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Singapore Management University",
+  "name_uz": "Singapur menejment universiteti (SMU)",
+  "city": "Singapore",
+  "website": "https://www.smu.edu.sg/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida, 4 yil): Bachelor of Accountancy, Bachelor of Business Management, BSc Economics, BSc Information Systems, BSc Computer Science, BSc Software Engineering, BSc Computing & Law, Bachelor of Social Science, Bachelor of Laws (LLB).",
+  "value": {
+   "value_text": "SMU bachelor programmes (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Accountancy (EN)",
+    "Bachelor of Business Management (EN)",
+    "BSc Economics (EN)",
+    "BSc Information Systems (EN)",
+    "BSc Computer Science (EN)",
+    "BSc Software Engineering (EN)",
+    "BSc Computing & Law (EN)",
+    "Bachelor of Social Science (EN)",
+    "LLB Bachelor of Laws (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.smu.edu.sg/sites/admissions.smu.edu.sg/files/brochures/2026/International%20Leaflet%202026%20Web.pdf",
+    "quote": "Bachelor of Accountancy Bachelor of Business Management Bachelor of Science (Economics) Bachelor of Science (Information Systems) Bachelor of Science (Computing & Law) Bachelor of Science (Computer Science) Bachelor of Science (Software Engineering) Bachelor of Social Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Singapore Management University",
+  "name_uz": "Singapur menejment universiteti (SMU)",
+  "city": "Singapore",
+  "website": "https://www.smu.edu.sg/",
+  "attribute": "tuition",
+  "value_uz": "2026/27 qabul (GST bilan, yiliga): ASEAN bo'lmagan xalqaro talabalar uchun Tuition Grant bilan taxminan 26 200 SGD (huquq 30 450 SGD); grantsiz 47 700 SGD (huquq 56 150 SGD). Narx 4 yil davomida o'zgarmaydi. Tuition Grant soni cheklangan, tanlov asosida.",
+  "value": {
+   "value_text": "AY2026/27: subsidised (non-ASEAN IS) ~S$26,200 (Law S$30,450); non-subsidised S$47,700 (Law S$56,150).",
+   "number_min": 26200,
+   "number_max": 56150,
+   "unit": "SGD/year",
+   "currency": "SGD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.smu.edu.sg/sites/admissions.smu.edu.sg/files/brochures/2026/International%20Leaflet%202026%20Web.pdf",
+    "quote": "Annual Non-Subsidised Fees (inclusive of GST) SGD47,700 SGD56,150 SGD26,200 SGD30,450",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Singapore Management University",
+  "name_uz": "Singapur menejment universiteti (SMU)",
+  "city": "Singapore",
+  "website": "https://www.smu.edu.sg/",
+  "attribute": "admission_requirements",
+  "value_uz": "12 yillik rasmiy ta'lim, yaxshi milliy/xalqaro baholar; xalqaro attestat bilan (IB dan tashqari) SAT, ACT, IELTS, TOEFL, C1 Advanced yoki PTE Academic natijasi talab qilinadi. Yagona qabul – avgust.",
+  "value": {
+   "value_text": "12 years of education; one of SAT/ACT/IELTS/TOEFL/C1/PTE for international qualifications; August intake.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.smu.edu.sg/sites/admissions.smu.edu.sg/files/brochures/2026/International%20Leaflet%202026%20Web.pdf",
+    "quote": "12 years of formal education • Good national and international qualiﬁcations • Applicants applying with international qualiﬁcations (except IB Diploma) are required to submit one of the following: SAT, ACT, IELTS, TOEFL, C1 Advanced or PTE Academic",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Singapore Management University",
+  "name_uz": "Singapur menejment universiteti (SMU)",
+  "city": "Singapore",
+  "website": "https://www.smu.edu.sg/",
+  "attribute": "application_deadlines",
+  "value_uz": "Arizalar har yili noyabrda ochilib, keyingi yil martida yopiladi (2027-yil avgust qabuli uchun: 2026-yil noyabr – 2027-yil mart). Yagona qabul – avgust.",
+  "value": {
+   "value_text": "Applications open November, close March; single August intake.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.smu.edu.sg/sites/admissions.smu.edu.sg/files/brochures/2026/International%20Leaflet%202026%20Web.pdf",
+    "quote": "Applications open in November and close in March of the following year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Singapore Management University",
+  "name_uz": "Singapur menejment universiteti (SMU)",
+  "city": "Singapore",
+  "website": "https://www.smu.edu.sg/",
+  "attribute": "university_scholarships",
+  "value_uz": "SMU Global Impact Scholarship – xalqaro talabalar uchun ham ochiq: Tuition Grant'dan keyingi to'lov to'liq, yiliga 5 000 SGD yashash nafaqasi, 9 000 SGD moslashuvchan grant; umumiy qiymat 130 800 SGD gacha. Shuningdek SMU International Scholarship (faqat xalqaro talabalar).",
+  "value": {
+   "value_text": "SMU Global Impact Scholarship (incl. international): tuition waiver after TG, S$5,000/yr allowance, S$9,000 grant; SMU International Scholarship.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "SMU Global Impact Scholarship",
+    "SMU International Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.smu.edu.sg/sites/admissions.smu.edu.sg/files/brochures/2026/SMU%20Scholarships%20Brochure%202026.pdf",
+    "quote": "Eligible applicants: Singapore Citizens, Singapore Permanent Residents, International Students S$9,000 Enhanced Flexibility Grant",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.smu.edu.sg/sites/admissions.smu.edu.sg/files/brochures/2026/SMU%20Scholarships%20Brochure%202026.pdf",
+    "quote": "SMU International Scholarship Any IS",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Singapore University of Technology and Design",
+  "name_uz": "Singapur texnologiya va dizayn universiteti (SUTD)",
+  "city": "Singapore",
+  "website": "https://www.sutd.edu.sg/",
+  "attribute": "official_website",
+  "value_uz": "Bakalavr qabul (boshqa xalqaro attestatlar): https://www.sutd.edu.sg/admissions/undergraduate/other-international-qualifications",
+  "value": {
+   "value_text": "https://www.sutd.edu.sg/admissions/undergraduate/other-international-qualifications",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sutd.edu.sg/admissions/undergraduate/other-international-qualifications",
+    "quote": "Use this application form only if you are applying with other international qualifications.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Singapore University of Technology and Design",
+  "name_uz": "Singapur texnologiya va dizayn universiteti (SUTD)",
+  "city": "Singapore",
+  "website": "https://www.sutd.edu.sg/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida =266-o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 266,
+   "number_max": 266,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Singapore_University_of_Technology_and_Design",
+    "quote": "QS World [ 12 ] =266 (2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Singapore University of Technology and Design",
+  "name_uz": "Singapur texnologiya va dizayn universiteti (SUTD)",
+  "city": "Singapore",
+  "website": "https://www.sutd.edu.sg/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, IT (kompyuter fanlari, sun'iy intellekt), arxitektura va dizayn.",
+  "value": {
+   "value_text": "Engineering, computer science, architecture/design",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sutd.edu.sg/education/undergraduate/",
+    "quote": "SUTD offers five undergraduate programmes, providing a modern, interdisciplinary approach to engineering, computer science, design science and architecture education.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Singapore University of Technology and Design",
+  "name_uz": "Singapur texnologiya va dizayn universiteti (SUTD)",
+  "city": "Singapore",
+  "website": "https://www.sutd.edu.sg/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): BSc Architecture and Sustainable Design, BEng Engineering Product Development, BEng Computer Science and Design, BEng Engineering Systems and Design, BSc Design and Artificial Intelligence.",
+  "value": {
+   "value_text": "SUTD bachelor programmes (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Architecture and Sustainable Design (EN)",
+    "BEng Engineering Product Development (EN)",
+    "BEng Computer Science and Design (EN)",
+    "BEng Engineering Systems and Design (EN)",
+    "BSc Design and Artificial Intelligence (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sutd.edu.sg/education/undergraduate/",
+    "quote": "ISTD Computer Science and Design Bachelor of Engineering DAI Design and Artificial Intelligence Bachelor of Science EPD Engineering Product Development Bachelor of Engineering ESD Engineering Systems and Design Bachelor of Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Singapore University of Technology and Design",
+  "name_uz": "Singapur texnologiya va dizayn universiteti (SUTD)",
+  "city": "Singapore",
+  "website": "https://www.sutd.edu.sg/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun subsidiyalangan (Tuition Grant bilan) to'lov 1-term uchun 15 700 SGD (AY2025 bahosi) + 232 SGD majburiy yig'im; 1-term umumiy taxminiy xarajat (yotoqxona, ovqat bilan) 20 996 SGD.",
+  "value": {
+   "value_text": "International subsidised tuition S$15,700 per term (AY2025) + S$232 misc fees; est. gross per term S$20,996.",
+   "number_min": 15700,
+   "number_max": null,
+   "unit": "SGD/term",
+   "currency": "SGD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sutd.edu.sg/admissions/undergraduate/education-expenses/financial-estimates/",
+    "quote": "Subsidised Tuition Fee S$6,750.00 S$9,675.00 S$15,700.00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Singapore University of Technology and Design",
+  "name_uz": "Singapur texnologiya va dizayn universiteti (SUTD)",
+  "city": "Singapore",
+  "website": "https://www.sutd.edu.sg/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona 1-term uchun taxminan 1 710 SGD (AY2025).",
+  "value": {
+   "value_text": "Hostel ~S$1,710 per term (AY2025).",
+   "number_min": 1710,
+   "number_max": null,
+   "unit": "SGD/term",
+   "currency": "SGD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sutd.edu.sg/admissions/undergraduate/education-expenses/financial-estimates/",
+    "quote": "Hostel Accommodation* S$1,710.00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Singapore University of Technology and Design",
+  "name_uz": "Singapur texnologiya va dizayn universiteti (SUTD)",
+  "city": "Singapore",
+  "website": "https://www.sutd.edu.sg/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tili o'qitish tili bo'lmagan attestatlar uchun IELTS, TOEFL, SAT, PTE, ACT yoki C1 Advanced majburiy (minimal ball belgilanmagan, kompleks baholanadi). Hujjatlar ingliz tilida yoki tasdiqlangan tarjima bilan; saralanganlar SUTD kirish imtihonini (UEE) topshiradi; ixtiyoriy tavsiyanomalar va yutuqlar.",
+  "value": {
+   "value_text": "IELTS/TOEFL/SAT/PTE/ACT/C1 compulsory (no minimum); English documents; shortlisted take SUTD UEE.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sutd.edu.sg/admissions/undergraduate/other-international-qualifications",
+    "quote": "There is no prescribed minimum score as your application will be reviewed comprehensively based on both academic and non-academic achievements.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sutd.edu.sg/admissions/undergraduate/other-international-qualifications",
+    "quote": "Shortlisted applicants will be required to take the SUTD University Entrance Examination (UEE) .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SG",
+  "name": "Singapore University of Technology and Design",
+  "name_uz": "Singapur texnologiya va dizayn universiteti (SUTD)",
+  "city": "Singapore",
+  "website": "https://www.sutd.edu.sg/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil qabuli uchun ariza 2027-yil 4-yanvardan ochiladi (oldingi tsiklda xalqaro attestatlar uchun yanvar–mart). O'qish sentyabrda.",
+  "value": {
+   "value_text": "Application for 2027 opens 4 January 2027 (closing date not yet published).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sutd.edu.sg/admissions/undergraduate/other-international-qualifications",
+    "quote": "Application for 2027 opens from 4 January 2027",
+    "language": "en"
+   }
+  ]
+ }
+]

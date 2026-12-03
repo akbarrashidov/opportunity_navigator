@@ -1,0 +1,1095 @@
+[
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Politecnico di Milano",
+  "name_uz": "Milan politexnika universiteti",
+  "city": "Milan",
+  "website": "https://www.polimi.it/en/",
+  "attribute": "official_website",
+  "value_uz": "Xorijiy diplom bilan magistraturaga qabul: https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification",
+  "value": {
+   "value_text": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/requirements",
+    "quote": "All applicants need to provide a document attesting their English language knowledge.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Politecnico di Milano",
+  "name_uz": "Milan politexnika universiteti",
+  "city": "Milan",
+  "website": "https://www.polimi.it/en/",
+  "attribute": "tuition",
+  "value_uz": "Yillik to'lov ISEE (daromad)ga bog'liq: 157 EUR dan maksimal 3 943 EUR gacha. Xorijda bakalavr olgan EIdan tashqari (rezerv toifadagi) magistrantlar stipendiyasi bo'lmasa maksimal summani (~3 943 EUR) to'laydi.",
+  "value": {
+   "value_text": null,
+   "number_min": 157,
+   "number_max": 3943,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/laurea-laurea-magistrale-and-single-cycle-programmes",
+    "quote": "for a higher-value ISEE, the amount gradually increases up to a maximum of € 3,943.04",
+    "language": "en"
+   },
+   {
+    "url": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/laurea-laurea-magistrale-and-single-cycle-programmes",
+    "quote": "are required to pay the maximum amount in relation to the percentage corresponding to the number of ECTS in their study plan.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Politecnico di Milano",
+  "name_uz": "Milan politexnika universiteti",
+  "city": "Milan",
+  "website": "https://www.polimi.it/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: tegishli yo'nalishdagi bakalavr diplomi (EQF 7-darajaga kirish huquqi), ingliz tili sertifikati (ingliz tilida o'qigan bo'lsa universitet ma'lumotnomasi); ko'pi bilan 2 dasturga ariza. Italyan tili B2 bitirish uchun talab qilinadi (bepul kurs).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/requirements",
+    "quote": "Applicants to Master of Science programmes are required to have a Bachelor degree or to be in the process of completing a Bachelor degree.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/requirements",
+    "quote": "must contain subjects closely related to the MSc programme you are applying to.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Politecnico di Milano",
+  "name_uz": "Milan politexnika universiteti",
+  "city": "Milan",
+  "website": "https://www.polimi.it/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/28 MSc (Arxitektura va Dizayn, umumiy chaqiruv): 2026-yil 1-oktabr – 2027-yil 28-yanvar; 'early bird' 2026-yil 1-dekabrgacha (ariza to'lovi 50 EUR, keyin 150 EUR). Muhandislik dasturlari bir necha chaqiruvga ega (sentabr va fevral qabuli).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-28",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/deadlines",
+    "quote": "Application period 1st October 2026 - 28th January 2027 (11.59pm CET) Early bird deadline 1st December 2026 (11.59pm CET)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/deadlines",
+    "quote": "Early Bird fee of €50 : from 1st October to 1st December Standard fee of €150 : from 2nd December",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Politecnico di Milano",
+  "name_uz": "Milan politexnika universiteti",
+  "city": "Milan",
+  "website": "https://www.polimi.it/en/",
+  "attribute": "university_scholarships",
+  "value_uz": "Merit-based international scholarships: Platinum 10 000 EUR, Gold 8 000 EUR + o'qish to'lovidan ozod; DSU (Lombardiya) daromadga asoslangan stipendiyasi; Invest Your Talent in Italy.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Merit-Based International Scholarships (Platinum/Gold)",
+    "DSU income-based scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships",
+    "quote": "All scholarships include a full tuition-fee waiver, some of them will provide also an additional gross allowance up to 10,000€/year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Bologna",
+  "name_uz": "Bolonya universiteti",
+  "city": "Bologna",
+  "website": "https://www.unibo.it/en",
+  "attribute": "official_website",
+  "value_uz": "Qabul va to'lovlar: https://www.unibo.it/en/study/enrolment-fees-and-other-procedures",
+  "value": {
+   "value_text": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/enrolling-in-second-cycle-degree-programmes/enrolling-in-second-cycle-degree-programmes",
+    "quote": "Choose the degree programme and go to the applicable website, in the Enrolment section.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Bologna",
+  "name_uz": "Bolonya universiteti",
+  "city": "Bologna",
+  "website": "https://www.unibo.it/en",
+  "attribute": "tuition",
+  "value_uz": "Yillik to'lov: qat'iy 157,04 EUR + oila daromadiga bog'liq o'zgaruvchan qism (dasturga qarab maksimal miqdorgacha; odatda ~2 000–3 500 EUR). Oila ko'rsatkichi ≤ 27 000 EUR bo'lsa, faqat 157,04 EUR to'lanadi; xorijiy daromad hujjatlari topshirilmasa — maksimal summa.",
+  "value": {
+   "value_text": null,
+   "number_min": 157.04,
+   "number_max": 3500,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/fees-and-exemptions-amounts-deadlines",
+    "quote": "the amount to be paid each year ranges from a minimum of €157.04 to a maximum that varies depending on the programme you enrol on.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/fees-and-exemptions-amounts-deadlines",
+    "quote": "the indicator of the family unit’s financial situation is equal to or lower than €27,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Bologna",
+  "name_uz": "Bolonya universiteti",
+  "city": "Bologna",
+  "website": "https://www.unibo.it/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Har bir dastur talablar va shaxsiy tayyorgarlikni tekshiradi (hujjatlar baholash/test); xalqaro dasturlar uchun til (odatda ingliz B2) sertifikati; EIdan tashqari xorijda yashovchilar Universitaly orqali dastlabki ro'yxatdan o'tib, viza oladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/enrolling-in-second-cycle-degree-programmes/enrolling-in-second-cycle-degree-programmes",
+    "quote": "Every degree programme always includes verification of the requirements and adequacy of your personal skills: check the methods and deadlines on the website of your degree programme. Prove your knowledge of the programme language.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Bologna",
+  "name_uz": "Bolonya universiteti",
+  "city": "Bologna",
+  "website": "https://www.unibo.it/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Muddatlar har bir dastur saytida e'lon qilinadi (xalqaro dasturlar uchun odatda yanvar–aprel). To'lovning 1-qismi 2026-yil 24-sentabrgacha.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/enrolling-in-second-cycle-degree-programmes/enrolling-in-second-cycle-degree-programmes",
+    "quote": "check the methods and deadlines on the website of your degree programme",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/fees-and-exemptions-amounts-deadlines",
+    "quote": "first instalment of €157.04 by 24 September 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Padova",
+  "name_uz": "Padova universiteti",
+  "city": "Padua",
+  "website": "https://www.unipd.it/en/",
+  "attribute": "official_website",
+  "value_uz": "Ariza: https://apply.unipd.it (qabul tartibi: https://www.unipd.it/en/how-apply)",
+  "value": {
+   "value_text": "https://www.unipd.it/en/how-apply",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipd.it/en/how-apply",
+    "quote": "In order to submit your application (except for our single-cycle degree programme in Medicine and Surgery), please go to apply.unipd.it",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Padova",
+  "name_uz": "Padova universiteti",
+  "city": "Padua",
+  "website": "https://www.unipd.it/en/",
+  "attribute": "tuition",
+  "value_uz": "Oilasi Italiyada yashamaydigan EIdan tashqari talabalar uchun qat'iy yillik to'lov: gumanitar (A guruh) — 2 790 EUR, ilmiy (B guruh) — 2 990 EUR; kam rivojlangan mamlakatlar uchun 930–997 EUR. Qo'shimcha 1-qism 208 EUR (mintaqaviy soliq + gerb yig'imi).",
+  "value": {
+   "value_text": null,
+   "number_min": 2790,
+   "number_max": 2990,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipd.it/en/tuition-fees",
+    "quote": "extra-EU students (with citizenship of countries not belonging to the European Union and with a household not resident in Italy) pay a fixed, non-recalculable fee",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unipd.it/en/tuition-fees",
+    "quote": "belonging to the European Union and not resident in Italy (A1) € 2790",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unipd.it/en/tuition-fees",
+    "quote": "belonging to the European Union and not resident in Italy (B1) € 2990",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Padova",
+  "name_uz": "Padova universiteti",
+  "city": "Padua",
+  "website": "https://www.unipd.it/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Kirish malakasi (attestat/bakalavr diplomi) mamlakatlar ro'yxati bo'yicha tekshiriladi; ingliz tilidagi dasturlar uchun ariza apply.unipd.it orqali, har bir dastur talablari va til sertifikati factsheet'da.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipd.it/en/how-apply",
+    "quote": "country-based list of qualifications in order to verify whether your entry qualification is suitable to access the degree programme(s) you are interested in.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Padova",
+  "name_uz": "Padova universiteti",
+  "city": "Padua",
+  "website": "https://www.unipd.it/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Ingliz tilidagi dasturlar uchun muddatlar dastur factsheet'larida (odatda 1-chaqiruv yanvar–mart, 2-chaqiruv aprel–may); o'qish sentabr oxiri/oktabr boshida, 2-semestrga qabul yo'q.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipd.it/en/how-apply",
+    "quote": "Please note that courses at the University of Padua start at the end of September/beginning of October. Direct enrolment in the second semester is not available.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Padova",
+  "name_uz": "Padova universiteti",
+  "city": "Padua",
+  "website": "https://www.unipd.it/en/",
+  "attribute": "university_scholarships",
+  "value_uz": "Padua International Excellence Scholarship: 8 000 EUR/yil + o'qish to'lovidan ozod; ESU Padova (Veneto) daromadga asoslangan stipendiyasi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Padua International Excellence Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+    "quote": "Scholarship amount : €8,000.00 (gross) + exemption from student fees for each academic year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Sapienza University of Rome",
+  "name_uz": "Rim Sapienza universiteti",
+  "city": "Rome",
+  "website": "https://www.uniroma1.it/en",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul (ingliz tilidagi dasturlar, MoveIn pre-selection): https://www.uniroma1.it/en/pagina/international-admissions-2026-2027",
+  "value": {
+   "value_text": "https://www.uniroma1.it/en/pagina/international-admissions-2026-2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uniroma1.it/en/pagina/international-admissions-2026-2027",
+    "quote": "pre-selection procedure on MoveIn platform",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Sapienza University of Rome",
+  "name_uz": "Rim Sapienza universiteti",
+  "city": "Rome",
+  "website": "https://www.uniroma1.it/en",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr va magistratura uchun to'liq to'lov yashash mamlakatiga qarab yiliga 300–1 500 EUR. Pre-selection ariza to'lovi 30 EUR.",
+  "value": {
+   "value_text": null,
+   "number_min": 300,
+   "number_max": 1500,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uniroma1.it/en/pagina/international-admissions-2026-2027",
+    "quote": "Full tuition for our Bachelor's and Master's programmes is € 300-1500/year, according to country of residence",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Sapienza University of Rome",
+  "name_uz": "Rim Sapienza universiteti",
+  "city": "Rome",
+  "website": "https://www.uniroma1.it/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: kamida 12 yillik ta'limdan keyingi attestat; magistratura: kamida 3 yillik tegishli bakalavr diplomi; ingliz yoki italyan tili B2; ayrim dasturlarda kirish testi (masalan, tibbiyot).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uniroma1.it/en/pagina/international-admissions-2026-2027",
+    "quote": "Students applying for a Bachelor's programme must hold a high school diploma earned after at least 12 years of studies; Students applying for a Master's programme must hold at least a 3-year Bachelors degree",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Sapienza University of Rome",
+  "name_uz": "Rim Sapienza universiteti",
+  "city": "Rome",
+  "website": "https://www.uniroma1.it/en",
+  "attribute": "application_deadlines",
+  "value_uz": "2026/27: vizaga muhtoj EIdan tashqari nomzodlar uchun pre-selection 2025-yil 22-dekabr – 2026-yil 15-may; Universitaly'da 30-iyungacha ro'yxatdan o'tish. 2027/28 uchun ham shunga o'xshash (dekabr–may) kutiladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-05-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uniroma1.it/en/pagina/international-admissions-2026-2027",
+    "quote": "Non-EU candidates residing abroad and requiring a visa December 22, 2025 - May 15, 2026: pre-selection procedure on MoveIn platform",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Sapienza University of Rome",
+  "name_uz": "Rim Sapienza universiteti",
+  "city": "Rome",
+  "website": "https://www.uniroma1.it/en",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida 8 ta bakalavr va 45 ta magistratura dasturi (shu jumladan Medicine and Surgery).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "8 English-taught Bachelor's",
+    "45 English-taught Master's",
+    "Medicine and Surgery (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uniroma1.it/en/pagina/applying-sapienza-international-student",
+    "quote": "8 Bachelor's Degree Programmes (First-cycle); 45 Master's Degree Programmes (Second-cycle)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Politecnico di Torino",
+  "name_uz": "Turin politexnika universiteti",
+  "city": "Turin",
+  "website": "https://www.polito.it/en",
+  "attribute": "official_website",
+  "value_uz": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/master-s-degree-programmes/applicants-with-a-non-italian-qualification",
+  "value": {
+   "value_text": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/master-s-degree-programmes/applicants-with-a-non-italian-qualification",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/master-s-degree-programmes/applicants-with-a-non-italian-qualification",
+    "quote": "Admission Procedure Deadlines for Academic Year 2026/2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Politecnico di Torino",
+  "name_uz": "Turin politexnika universiteti",
+  "city": "Turin",
+  "website": "https://www.polito.it/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: tegishli bakalavr diplomi, motivatsiya xati/sertifikatlar (onlayn yuklanadi); ingliz tilidagi dasturlar uchun ingliz tili B2+, italyan tilidagi dasturlar uchun qo'shimcha italyan B2.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/master-s-degree-programmes/applicants-with-a-non-italian-qualification",
+    "quote": "English-taught programmes English level B2 or higher",
+    "language": "en"
+   },
+   {
+    "url": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/master-s-degree-programmes/applicants-with-a-non-italian-qualification",
+    "quote": "You can upload your documents directly to the online application",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Politecnico di Torino",
+  "name_uz": "Turin politexnika universiteti",
+  "city": "Turin",
+  "website": "https://www.polito.it/en",
+  "attribute": "application_deadlines",
+  "value_uz": "2026/27 magistratura (xorijiy diplom): 1-chaqiruv 2025-yil 19-dekabr – 2026-yil 13-fevral (uzaytirilgan), 2-chaqiruv 2026-yil 18-mart – 20-aprel; viza uchun pre-enrolment 30-iyun/15-iyul. Har yili dekabr–aprel.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-02-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/master-s-degree-programmes/applicants-with-a-non-italian-qualification",
+    "quote": "1st Call Phase of the procedure Current deadlines Extended deadlines Opening 19 December 2025 - Closing 29 January 2026, 2:00 p.m. (Italian time) 13 February 2026, 2:00 p.m. (Italian time)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Politecnico di Torino",
+  "name_uz": "Turin politexnika universiteti",
+  "city": "Turin",
+  "website": "https://www.polito.it/en",
+  "attribute": "university_scholarships",
+  "value_uz": "EDISU Piemonte daromadga asoslangan stipendiyasi, PoliTo stipendiya va mukofotlari, ijara uchun yordam.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "EDISU Piemonte scholarship",
+    "PoliTo scholarships and awards"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polito.it/en/education/services-and-life-at-politecnico/right-to-education-and-tuition-fees/tuition-fees",
+    "quote": "ISEE Declarations of first-year students who have not applied for an Edisu scholarship but meet the income requirements to compete for it.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Bocconi University",
+  "name_uz": "Bokkoni universiteti",
+  "city": "Milan",
+  "website": "https://www.unibocconi.it/en",
+  "attribute": "official_website",
+  "value_uz": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
+  "value": {
+   "value_text": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
+    "quote": "For the 2027/28 academic year, four selection rounds are available for international candidates.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Bocconi University",
+  "name_uz": "Bokkoni universiteti",
+  "city": "Milan",
+  "website": "https://www.unibocconi.it/en",
+  "attribute": "tuition",
+  "value_uz": "MSc 2027/28 1-kurs: yiliga 19 300 EUR (20% chegirma bilan 15 440 EUR, 60% bilan 7 720 EUR).",
+  "value": {
+   "value_text": null,
+   "number_min": 19300,
+   "number_max": 19300,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/fees",
+    "quote": "For 2027-28 a.y., for students enrolled to their first year in a Master of Science programme, tuition and fees at Bocconi are set at € 19,300 per year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Bocconi University",
+  "name_uz": "Bokkoni universiteti",
+  "city": "Milan",
+  "website": "https://www.unibocconi.it/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Majburiy: GMAT/GRE yoki onlayn Bocconi testi, bakalavr GPA va transkript, CV/arizaning boshqa qismlari; ingliz tili sertifikati qabul qilinganidan so'ng 2027-yil iyun oxirigacha talab qilinadi. Ariza Apply2B orqali.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
+    "quote": "Results of the GMAT/GRE test or the online Bocconi test",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
+    "quote": "in case of admission, a valid English language requirement MUST be provided by the enrollment deadline and in any case by the end of June 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Bocconi University",
+  "name_uz": "Bokkoni universiteti",
+  "city": "Milan",
+  "website": "https://www.unibocconi.it/en",
+  "attribute": "application_deadlines",
+  "value_uz": "MSc 2027/28 xalqaro nomzodlar uchun 4 raund: I — 1–29 oktabr 2026; II — 30 oktabr 2026 – 26 yanvar 2027; III — 27 yanvar – 11 mart 2027; IV — 12 mart – 29 aprel 2027 (15:00). Stipendiyalar asosan erta raundlarda.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-26",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
+    "quote": "II round 30 October 2026 - 26 January 2027 4 March 2027 III round 27 January - 11 March 2027 13 April 2027 IV round 12 March - 29 April 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "Bocconi University",
+  "name_uz": "Bokkoni universiteti",
+  "city": "Milan",
+  "website": "https://www.unibocconi.it/en",
+  "attribute": "university_scholarships",
+  "value_uz": "Bocconi Graduate Merit Award (100% o'qish to'lovidan ozod), qisman chegirmalar (20%, 60%), ISU Bocconi daromadga asoslangan stipendiyasi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bocconi Graduate Merit Award",
+    "Partial tuition waivers 20%/60%",
+    "ISU Bocconi scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2026-27",
+    "quote": "100% waiver on the Bocconi ordinary academic tuition and fees",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Pisa",
+  "name_uz": "Piza universiteti",
+  "city": "Pisa",
+  "website": "https://www.unipi.it/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar qabuli: https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/",
+  "value": {
+   "value_text": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/bachelors-and-single-cycle-masters-degree-courses-no-eu-citizenship/",
+    "quote": "non-EU applicants requiring a study visa must complete the pre-enrolment application on the Universitaly portal",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Pisa",
+  "name_uz": "Piza universiteti",
+  "city": "Pisa",
+  "website": "https://www.unipi.it/en/",
+  "attribute": "tuition",
+  "value_uz": "Italiyada rezident bo'lmagan xorijliklar uchun maksimal yillik to'lov 2 900 EUR (5 bo'lib to'lanadi); DSU stipendiyasi g'oliblari ozod.",
+  "value": {
+   "value_text": null,
+   "number_min": 140,
+   "number_max": 2900,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipi.it/en/education/registration/fees/tuition-fees-for-degree-courses/",
+    "quote": "The maximum annual tuition contribution is € 2,900 for: foreign nationals who are not resident in Italy",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Pisa",
+  "name_uz": "Piza universiteti",
+  "city": "Pisa",
+  "website": "https://www.unipi.it/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "EIdan tashqari nomzodlar Universitaly'da dastlabki ro'yxatdan o'tishi va viza olishi shart; italyan tilidagi kurslar uchun masofaviy italyan tili testi majburiy; cheklangan qabulli kurslarda tanlov testi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/bachelors-and-single-cycle-masters-degree-courses-no-eu-citizenship/",
+    "quote": "The test is compulsory for non-European citizens residing abroad who have applied for pre-enrolment through the Italian diplomatic mission in their country",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Pisa",
+  "name_uz": "Piza universiteti",
+  "city": "Pisa",
+  "website": "https://www.unipi.it/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "2026/27: ochiq qabulli bakalavr va yagona sikl kurslariga ro'yxatdan o'tish 2026-yil 8-iyuldan 31-dekabrgacha; cheklangan qabulli kurslar va ingliz tilidagi magistratura uchun alohida muddatlar (kurs sahifasida).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/bachelors-and-single-cycle-masters-degree-courses-no-eu-citizenship/",
+    "quote": "The deadlines for enrolment in open-admission Bachelor’s Degree Courses and Single-Cycle Master’s Degree Courses run from 8 July to 31 December 2026 .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Pisa",
+  "name_uz": "Piza universiteti",
+  "city": "Pisa",
+  "website": "https://www.unipi.it/en/",
+  "attribute": "university_scholarships",
+  "value_uz": "DSU Toscana stipendiyasi (to'lovdan ozod, yotoqxona, ovqat, pul) — har qanday fuqarolik uchun.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "DSU Toscana scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unipi.it/didattica/iscrizioni/immatricolazioni-e-iscrizioni/iscrizioni-per-studenti-internazionali/borsa-di-studio-del-dsu/",
+    "quote": "La borsa è aperta agli studenti di qualsiasi nazionalità",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Messina",
+  "name_uz": "Messina universiteti",
+  "city": "Messina",
+  "website": "https://international.unime.it/",
+  "attribute": "official_website",
+  "value_uz": "https://international.unime.it/study-us/application-and-admission",
+  "value": {
+   "value_text": "https://international.unime.it/study-us/application-and-admission",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.unime.it/study-us/application-and-admission",
+    "quote": "Application Timeline - A. Y. 2027/2028",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Messina",
+  "name_uz": "Messina universiteti",
+  "city": "Messina",
+  "website": "https://international.unime.it/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun to'lov mamlakat guruhiga bog'liq: O'zbekiston B guruhida — yiliga atigi 256 EUR (100 EUR + mintaqaviy soliq). C guruhi 356 EUR, D guruhi 506 EUR.",
+  "value": {
+   "value_text": null,
+   "number_min": 256,
+   "number_max": 256,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.unime.it/study-us/fees-and-fundings",
+    "quote": "Tajikistan - Tunisia - Uzbekistan - Vanuatu - Vietnam - West Bank and Gaza – Zimbabwe € 256,00 (€ 100,00 + regional tax)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Messina",
+  "name_uz": "Messina universiteti",
+  "city": "Messina",
+  "website": "https://international.unime.it/",
+  "attribute": "admission_requirements",
+  "value_uz": "Onlayn pre-evaluation arizasi (to'lov 40 EUR, 2027/28), yakuniy ta'lim hujjatlari, til sertifikati, DoV yoki CIMEA solishtirish ma'lumotnomasi (Early Bird uchun); ijobiy natijadan so'ng Universitaly va D-viza.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.unime.it/study-us/application-and-admission",
+    "quote": "holding final academic documents, valid languague proficiency certificate and a DoV/CIMEA Statement of Comparability",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Messina",
+  "name_uz": "Messina universiteti",
+  "city": "Messina",
+  "website": "https://international.unime.it/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/28 viza talab qiladigan nomzodlar: 1-chaqiruv (Early Bird) 2026-yil 1–20-dekabr; 2-chaqiruv 2027-yil 2-fevral – 19-mart; 3-chaqiruv 8-aprel – 8-may.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-20",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.unime.it/study-us/application-and-admission",
+    "quote": "Timeframe: From 1 December, 2026 (00:01 am CET) to 20 December, 2026 (11:59 pm CEST) ✅ 2nd Call - Visa Applicants",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Messina",
+  "name_uz": "Messina universiteti",
+  "city": "Messina",
+  "website": "https://international.unime.it/",
+  "attribute": "programs",
+  "value_uz": "Ingliz va italyan tilidagi bakalavr va magistratura dasturlari, italyan tilidagi yagona sikl (shu jumladan Medicina e Chirurgia), Foundation Course.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "English-taught Bachelor's & Master's",
+    "Italian-taught single-cycle (Medicine, Dentistry, Veterinary)",
+    "UniME Foundation Course"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.unime.it/study-us/application-and-admission",
+    "quote": "Italian-taught Single-Cycle Degrees Programmes (except 'Semestre Aperto' Degree Programmes)",
+    "language": "en"
+   }
+  ]
+ }
+]

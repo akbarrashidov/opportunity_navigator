@@ -1,0 +1,1657 @@
+[
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The University of Hong Kong",
+  "name_uz": "Gonkong universiteti (HKU)",
+  "city": "Hong Kong",
+  "website": "https://www.hku.hk/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://admissions.hku.hk/apply/international-qualifications",
+  "value": {
+   "value_text": "https://admissions.hku.hk/apply/international-qualifications",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+    "quote": "An overall band score of 6.5 or above in the IELTS Academic Module",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The University of Hong Kong",
+  "name_uz": "Gonkong universiteti (HKU)",
+  "city": "Hong Kong",
+  "website": "https://www.hku.hk/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 11-o'rin (THE 2026 – 33).",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 11,
+   "number_max": 11,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Hong_Kong",
+    "quote": "QS World [ 82 ] 11 (2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The University of Hong Kong",
+  "name_uz": "Gonkong universiteti (HKU)",
+  "city": "Hong Kong",
+  "website": "https://www.hku.hk/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, it, tabiiy fanlar, tibbiyot, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, pedagogika, san'at/dizayn.",
+  "value": {
+   "value_text": "engineering, it, natural_sciences, medicine, business, social_sciences, humanities, law, education, arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+    "quote": "Faculties of Architecture, Arts, Business and Economics, Education, Law, and Social Sciences; and Schools of Future Media, and Governance and Policy",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+    "quote": "Faculties of Engineering, Medicine (except MBBS), and Science; and Schools of Biomedical Engineering, Computing and Data Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The University of Hong Kong",
+  "name_uz": "Gonkong universiteti (HKU)",
+  "city": "Hong Kong",
+  "website": "https://www.hku.hk/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida, 4 yil): muhandislik (Faculty of Engineering), kompyuter va ma'lumotlar fani (School of Computing and Data Science), biotibbiyot muhandisligi, tabiiy fanlar (BSc), biznes va iqtisod (BBA, BEcon&Fin), huquq (LLB), ijtimoiy fanlar (BSocSc), arxitektura, san'at (BA), pedagogika, tibbiyot (MBBS), stomatologiya (BDS).",
+  "value": {
+   "value_text": "HKU bachelor programmes (EN) by faculty",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BEng – Faculty of Engineering (EN)",
+    "Computing and Data Science programmes (EN)",
+    "Biomedical Engineering (EN)",
+    "BSc – Faculty of Science (EN)",
+    "BBA / Business and Economics (EN)",
+    "LLB Law (EN)",
+    "BSocSc Social Sciences (EN)",
+    "Architecture (EN)",
+    "BA Arts (EN)",
+    "Education (EN)",
+    "MBBS Medicine (EN)",
+    "BDS Dental Surgery (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+    "quote": "Faculties of Engineering, Medicine (except MBBS), and Science; and Schools of Biomedical Engineering, Computing and Data Science",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+    "quote": "For the Bachelor of Medicine and Bachelor of Surgery (MBBS) and the Bachelor of Dental Surgery (BDS) HK$ 590,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The University of Hong Kong",
+  "name_uz": "Gonkong universiteti (HKU)",
+  "city": "Hong Kong",
+  "website": "https://www.hku.hk/",
+  "attribute": "tuition",
+  "value_uz": "2027/28 xalqaro talabalar uchun yillik to'lov: STEM fakultetlari 280 000 HKD, non-STEM (biznes, huquq, ijtimoiy fanlar va b.) 250 000 HKD, MBBS/BDS 590 000 HKD.",
+  "value": {
+   "value_text": "2027/28 non-local: STEM HK$280,000; non-STEM HK$250,000; MBBS/BDS HK$590,000 per year.",
+   "number_min": 250000,
+   "number_max": 280000,
+   "unit": "HKD/year",
+   "currency": "HKD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+    "quote": "For STEM Faculties and Schools HK$ 280,000",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+    "quote": "For Non-STEM Faculties and Schools HK$ 250,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.admissions.hku.hk/sites/default/files/2026-09/HKU%20International%20UG%20Admissions%20Pamphlet%202027%20%28Sep%202026%29_1.pdf",
+    "quote": "Programmes^: USD 31,970 (HK$280,000)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The University of Hong Kong",
+  "name_uz": "Gonkong universiteti (HKU)",
+  "city": "Hong Kong",
+  "website": "https://www.hku.hk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Xalqaro/milliy attestat (IAS/NJ sxemasi); ingliz tili: IELTS Academic 6.5 (Writing va Speaking kamida 6.0, bitta urinishda), yoki TOEFL iBT (yangi shkala) 5.0; ariza to'lovi 780 HKD; 3 tagacha yo'nalish tanlash; ayrim dasturlarda intervyu/test. Qabul qilinganda 20 000 HKD depozit.",
+  "value": {
+   "value_text": "IELTS 6.5 (W/S ≥6.0) or TOEFL iBT 5.0 (new scale); application fee HK$780; up to 3 choices; deposit HK$20,000.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+    "quote": "An overall band score of 6.5 or above in the IELTS Academic Module, with no less than 6.0 in both the Writing and Speaking components, achieved in the same attempt.",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.hku.hk/sites/default/files/2026-09/HKU_General_Information_NJ_2027.pdf",
+    "quote": "All applicants are required to pay an application fee in an amount of HKD$780",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The University of Hong Kong",
+  "name_uz": "Gonkong universiteti (HKU)",
+  "city": "Hong Kong",
+  "website": "https://www.hku.hk/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil sentabr qabuli: birinchi baholash bosqichi 2026-yil 25-noyabrgacha topshirilgan arizalar uchun (takliflar dekabrdan); arizalar 2027-yil 25-avgustgacha uzluksiz (rolling) qabul qilinadi – joylar to'lgani sari kamayadi, erta topshirish tavsiya etiladi.",
+  "value": {
+   "value_text": "First-round: 25 Nov 2026; rolling until 25 Aug 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-08-25",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.hku.hk/sites/default/files/2026-09/HKU_General_Information_NJ_2027.pdf",
+    "quote": "The University will carry out evaluation on applications received by November 25, 2026 (12:00 noon Hong Kong Time).",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.hku.hk/sites/default/files/2026-09/HKU_General_Information_NJ_2027.pdf",
+    "quote": "Applicants may still submit an application until August 25, 2027 (12:00 noon Hong Kong Time) through the application system.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The University of Hong Kong",
+  "name_uz": "Gonkong universiteti (HKU)",
+  "city": "Hong Kong",
+  "website": "https://www.hku.hk/",
+  "attribute": "university_scholarships",
+  "value_uz": "HKU kirish stipendiyalari xalqaro talabalarga ham beriladi: akademik va noakademik yutuqlar asosida; 2025-yil qabuli uchun umumiy 400 mln HKD dan ortiq kirish stipendiyalari ajratilgan. Merit-based, Talent Development va davlat/tashqi stipendiyalar.",
+  "value": {
+   "value_text": "Merit-based entrance scholarships; over HK$400m committed for 2025 intake.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "HKU Entrance Scholarships (merit-based)",
+    "Talent Development Scholarships",
+    "Government & external schemes"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.admissions.hku.hk/sites/default/files/2026-09/HKU%20International%20UG%20Admissions%20Pamphlet%202027%20%28Sep%202026%29_1.pdf",
+    "quote": "Over HK$400 million Total Amount of Entrance Scholarships Committed for the 2025 Intake",
+    "language": "en"
+   },
+   {
+    "url": "https://www.admissions.hku.hk/sites/default/files/2026-09/HKU%20International%20UG%20Admissions%20Pamphlet%202027%20%28Sep%202026%29_1.pdf",
+    "quote": "Merit-Based Scholarships Talent Development Scholarships Government & External Schemes",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Chinese University of Hong Kong",
+  "name_uz": "Gonkong Xitoy universiteti (CUHK)",
+  "city": "Hong Kong",
+  "website": "https://www.cuhk.edu.hk/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/",
+  "value": {
+   "value_text": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
+    "quote": "OVERSEAS / OTHER QUALIFICATIONS (NON-LOCAL) (INTERNATIONAL)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Chinese University of Hong Kong",
+  "name_uz": "Gonkong Xitoy universiteti (CUHK)",
+  "city": "Hong Kong",
+  "website": "https://www.cuhk.edu.hk/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 18-o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 18,
+   "number_max": 18,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Chinese_University_of_Hong_Kong",
+    "quote": "QS World [ 50 ] 18 (2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Chinese University of Hong Kong",
+  "name_uz": "Gonkong Xitoy universiteti (CUHK)",
+  "city": "Hong Kong",
+  "website": "https://www.cuhk.edu.hk/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, it, tabiiy fanlar, tibbiyot, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, pedagogika.",
+  "value": {
+   "value_text": "engineering, it, natural_sciences, medicine, business, social_sciences, humanities, law, education",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Chinese_University_of_Hong_Kong",
+    "quote": "organised into eight faculties, namely the Faculties of Arts , Business Administration, Education, Engineering, Law , Medicine , Science, and Social Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Chinese University of Hong Kong",
+  "name_uz": "Gonkong Xitoy universiteti (CUHK)",
+  "city": "Hong Kong",
+  "website": "https://www.cuhk.edu.hk/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (asosan ingliz tilida): Faculty of Engineering (Computer Science, Artificial Intelligence, Electronic Engineering va b.), Business Administration (BBA), Science (BSc), Social Science, Arts, Law (LLB), Education, Medicine (MBChB); kollej tizimi (9 kollej).",
+  "value": {
+   "value_text": "CUHK bachelor programmes by faculty",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Engineering programmes – Computer Science, AI (EN)",
+    "BBA Business Administration (EN)",
+    "BSc Science programmes (EN)",
+    "Social Science programmes (EN)",
+    "Arts programmes",
+    "LLB Law (EN)",
+    "Education programmes",
+    "MBChB Medicine (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Chinese_University_of_Hong_Kong",
+    "quote": "organised into eight faculties, namely the Faculties of Arts , Business Administration, Education, Engineering, Law , Medicine , Science, and Social Science",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/application-guides/",
+    "quote": "MBChB programme Advance Offer is not applicable to the Medicine programme",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Chinese University of Hong Kong",
+  "name_uz": "Gonkong Xitoy universiteti (CUHK)",
+  "city": "Hong Kong",
+  "website": "https://www.cuhk.edu.hk/",
+  "attribute": "tuition",
+  "value_uz": "2027/28 xalqaro talabalar uchun yiliga 230 000 HKD (2027 kogortasi uchun yillik oshish 3% bilan cheklangan); 450 HKD garov to'lovi.",
+  "value": {
+   "value_text": "Non-local HK$230,000/yr (2027/28).",
+   "number_min": 230000,
+   "number_max": 230000,
+   "unit": "HKD/year",
+   "currency": "HKD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.cuhk.edu.hk/fees-financing-your-studies/",
+    "quote": "2027-2028 annual tuition fees for non-local students HK$230,000 per annum",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.cuhk.edu.hk/fees-financing-your-studies/",
+    "quote": "Any yearly fee adjustment for the 2027 cohort will be capped at 3%.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Chinese University of Hong Kong",
+  "name_uz": "Gonkong Xitoy universiteti (CUHK)",
+  "city": "Hong Kong",
+  "website": "https://www.cuhk.edu.hk/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampus yotoqxonasi yiliga taxminan 17 000 HKD; 9 000 dan ortiq yotoqxona joyi; yashash xarajatlari yiliga ~45 000 HKD.",
+  "value": {
+   "value_text": "On-campus ~HK$17,000/yr.",
+   "number_min": 17000,
+   "number_max": 17000,
+   "unit": "HKD/year",
+   "currency": "HKD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.cuhk.edu.hk/fees-financing-your-studies/",
+    "quote": "On-Campus Accommodation: about HK$17,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Chinese University of Hong Kong",
+  "name_uz": "Gonkong Xitoy universiteti (CUHK)",
+  "city": "Hong Kong",
+  "website": "https://www.cuhk.edu.hk/",
+  "attribute": "admission_requirements",
+  "value_uz": "1-sentabrgacha o'z mamlakatida universitetga kirish huquqini beruvchi o'rta ta'lim attestati (masalan, attestat + SAT/ACT; O'zbekiston ro'yxatda alohida ko'rsatilmagan – individual ko'rib chiqiladi; qo'shni Qozog'iston/Qirg'iziston uchun har fandan 4 va milliy test 80%). Ingliz tili: IELTS 6.0 yoki TOEFL iBT 80 (yangi shkala 4.5). Ariza to'lovi 500 HKD.",
+  "value": {
+   "value_text": "Recognised national qualification (case-by-case if not listed); IELTS 6.0 / TOEFL 80 (4.5 new); fee HK$500.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
+    "quote": "English Language Test Requirement IELTS (Academic) 6.0 (Overall Band Score)",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
+    "quote": "If your country / qualification is not listed here, your application will be considered on a case-by",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/application-guides/",
+    "quote": "You will need to pay a non-refundable application fee of HK$500 for 2027 entry",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Chinese University of Hong Kong",
+  "name_uz": "Gonkong Xitoy universiteti (CUHK)",
+  "city": "Hong Kong",
+  "website": "https://www.cuhk.edu.hk/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil qabuli: Advance Offer bosqichi 2026-yil 12-noyabr; asosiy (Regular) bosqich – 2027-yil 7-yanvar; keyin faqat bo'sh joy bo'lsa.",
+  "value": {
+   "value_text": "Advance: 12 Nov 2026; Regular: 7 Jan 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-07",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/faq",
+    "quote": "Advance Offer Round Deadline: 12 November 2026 Regular Round Deadline: 7 January 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Hong Kong University of Science and Technology",
+  "name_uz": "Gonkong fan va texnologiya universiteti (HKUST)",
+  "city": "Hong Kong",
+  "website": "https://hkust.edu.hk/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://join.hkust.edu.hk/admissions/international-qualifications",
+  "value": {
+   "value_text": "https://join.hkust.edu.hk/admissions/international-qualifications",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://join.hkust.edu.hk/admissions/international-qualifications",
+    "quote": "All applicants with international qualifications must fulfill the General Admissions Requirements, School/Program-specific Requirements, and English Language Requirements.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Hong Kong University of Science and Technology",
+  "name_uz": "Gonkong fan va texnologiya universiteti (HKUST)",
+  "city": "Hong Kong",
+  "website": "https://hkust.edu.hk/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 33-o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 33,
+   "number_max": 33,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hong_Kong_University_of_Science_and_Technology",
+    "quote": "QS World [ 45 ] 33 (2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Hong Kong University of Science and Technology",
+  "name_uz": "Gonkong fan va texnologiya universiteti (HKUST)",
+  "city": "Hong Kong",
+  "website": "https://hkust.edu.hk/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, it, tabiiy fanlar, biznes, ijtimoiy fanlar.",
+  "value": {
+   "value_text": "engineering, it, natural_sciences, business, social_sciences",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://join.hkust.edu.hk/admissions/international-qualifications",
+    "quote": "School of Business and Management -Business and Management -BBA in Economics -BBA in Finance",
+    "language": "en"
+   },
+   {
+    "url": "https://join.hkust.edu.hk/admissions/international-qualifications",
+    "quote": "School of Humanities and Social Science -BSc in Global China Studies",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Hong Kong University of Science and Technology",
+  "name_uz": "Gonkong fan va texnologiya universiteti (HKUST)",
+  "city": "Hong Kong",
+  "website": "https://hkust.edu.hk/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): BEng Artificial Intelligence, Computer Science, Computer Engineering, Mechanical, Aerospace, Civil, Chemical Engineering; BSc Data Analytics and AI in Science, Mathematics, Physics, Chemistry, Biotechnology; BBA Finance, Economics, Global Business, Information Systems, Marketing, Professional Accounting; BSc Economics and Finance, Quantitative Finance.",
+  "value": {
+   "value_text": "HKUST bachelor programmes (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BEng Artificial Intelligence (EN)",
+    "BEng Computer Science (EN)",
+    "BEng Computer Engineering (EN)",
+    "BEng Mechanical Engineering (EN)",
+    "BEng Aerospace Engineering (EN)",
+    "BEng Civil Engineering (EN)",
+    "BEng Chemical Engineering (EN)",
+    "BSc Data Analytics and AI in Science (EN)",
+    "BSc Mathematics / Physics (EN)",
+    "BBA Finance (EN)",
+    "BBA Global Business (EN)",
+    "BBA Information Systems (EN)",
+    "BSc Economics and Finance (EN)",
+    "BSc Quantitative Finance (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://join.hkust.edu.hk/admissions/international-qualifications",
+    "quote": "-Mechanical and Aerospace Engineering --BEng in Aerospace Engineering --BEng in Mechanical Engineering -BEng in Computer Engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://join.hkust.edu.hk/admissions/international-qualifications",
+    "quote": "-BSc in Data Analytics and Artificial Intelligence in Science -BSc in Mathematics",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Hong Kong University of Science and Technology",
+  "name_uz": "Gonkong fan va texnologiya universiteti (HKUST)",
+  "city": "Hong Kong",
+  "website": "https://hkust.edu.hk/",
+  "attribute": "tuition",
+  "value_uz": "2027/28 xalqaro talabalar uchun yiliga 260 000 HKD (~33 300 USD).",
+  "value": {
+   "value_text": "Non-local HK$260,000/yr (2027/28).",
+   "number_min": 260000,
+   "number_max": 260000,
+   "unit": "HKD/year",
+   "currency": "HKD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://join.hkust.edu.hk/fees",
+    "quote": "Tuition Fee (Non-local Students) * HKD 260,000(~USD33,300) per academic year in 2027/28 academic year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Hong Kong University of Science and Technology",
+  "name_uz": "Gonkong fan va texnologiya universiteti (HKUST)",
+  "city": "Hong Kong",
+  "website": "https://hkust.edu.hk/",
+  "attribute": "dorm_cost",
+  "value_uz": "Universitet yotoqxonasi (xalqaro talabalar) butun yashash davri uchun yiliga ~21 000–51 000 HKD (ovqat va konditsionersiz); shaxsiy xarajatlar yiliga ~65 000 HKD.",
+  "value": {
+   "value_text": "HK$21,000–51,000 per residential year.",
+   "number_min": 21000,
+   "number_max": 51000,
+   "unit": "HKD/year",
+   "currency": "HKD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://join.hkust.edu.hk/fees",
+    "quote": "~HKD 21,000 – HKD 51,000 (~USD 2,700 – USD 6,500) per residential year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Hong Kong University of Science and Technology",
+  "name_uz": "Gonkong fan va texnologiya universiteti (HKUST)",
+  "city": "Hong Kong",
+  "website": "https://hkust.edu.hk/",
+  "attribute": "admission_requirements",
+  "value_uz": "O'rta maktabni tamomlash va umumiy, dasturga xos hamda ingliz tili talablarini bajarish. O'zbekiston attestati HKUST tan oladigan milliy attestatlar ro'yxatida bor. Akademik stipendiyalarga alohida ariza shart emas.",
+  "value": {
+   "value_text": "High school completion + general, programme and English requirements; Uzbekistan listed among accepted national qualifications.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://join.hkust.edu.hk/admissions/international-qualifications",
+    "quote": "All applicants with international qualifications are expected to graduate from high school and be able to fulfil the General Admissions Requirements, School/Program-specific Requirements, and English Language Requirements.",
+    "language": "en"
+   },
+   {
+    "url": "https://join.hkust.edu.hk/admissions/international-qualifications",
+    "quote": "Turkey Uganda United Arab Emirates Uzbekistan",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Hong Kong University of Science and Technology",
+  "name_uz": "Gonkong fan va texnologiya universiteti (HKUST)",
+  "city": "Hong Kong",
+  "website": "https://hkust.edu.hk/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil qabuli: onlayn ariza 2026-yil 2-oktabrdan; ustuvor (Priority) bosqich – 2026-yil 25-noyabr; keyin rolling asosda; ariza qabul qilish 2027-yil 30-iyunda yopiladi.",
+  "value": {
+   "value_text": "Priority round 25 Nov 2026; rolling; closes 30 Jun 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-06-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://join.hkust.edu.hk/admissions/international-qualifications",
+    "quote": "Deadline for Priority Round Applications Date Checker 20261125",
+    "language": "en"
+   },
+   {
+    "url": "https://join.hkust.edu.hk/admissions/international-qualifications",
+    "quote": "June. 30 Year 2027 Description Title Application Closes",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Hong Kong University of Science and Technology",
+  "name_uz": "Gonkong fan va texnologiya universiteti (HKUST)",
+  "city": "Hong Kong",
+  "website": "https://hkust.edu.hk/",
+  "attribute": "university_scholarships",
+  "value_uz": "Barcha abituriyentlar akademik stipendiyalarga avtomatik ko'rib chiqiladi (University Admissions Scholarship for Other Qualifications), alohida ariza shart emas.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "University Admissions Scholarship for Other Qualifications"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://join.hkust.edu.hk/fees",
+    "quote": "All applicants are considered for academic scholarships. No separate application is required for academic scholarships.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Hong Kong Polytechnic University",
+  "name_uz": "Gonkong politexnika universiteti (PolyU)",
+  "city": "Hong Kong",
+  "website": "https://www.polyu.edu.hk/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://polyu.edu.hk/study/ug/international-other-qualifications",
+  "value": {
+   "value_text": "https://polyu.edu.hk/study/ug/international-other-qualifications",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://polyu.edu.hk/study/ug/international-other-qualifications",
+    "quote": "Home Admissions Non-Local International / Other Qualifications International Overview",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Hong Kong Polytechnic University",
+  "name_uz": "Gonkong politexnika universiteti (PolyU)",
+  "city": "Hong Kong",
+  "website": "https://www.polyu.edu.hk/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 50-o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 50,
+   "number_max": 50,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hong_Kong_Polytechnic_University",
+    "quote": "Globally, PolyU is #50 in the QS World University Rankings 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Hong Kong Polytechnic University",
+  "name_uz": "Gonkong politexnika universiteti (PolyU)",
+  "city": "Hong Kong",
+  "website": "https://www.polyu.edu.hk/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, it, tabiiy fanlar, tibbiyot, biznes, ijtimoiy fanlar, gumanitar fanlar, san'at/dizayn.",
+  "value": {
+   "value_text": "engineering, it, natural_sciences, medicine, business, social_sciences, humanities, arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polyu.edu.hk/study/ug/fees-and-scholarships/scholarships",
+    "quote": "Faculty of Business Faculty of Computer and Mathematical Sciences Faculty of Construction and Environment Faculty of Engineering Faculty of Health and Social Sciences Faculty of Humanities",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Hong Kong Polytechnic University",
+  "name_uz": "Gonkong politexnika universiteti (PolyU)",
+  "city": "Hong Kong",
+  "website": "https://www.polyu.edu.hk/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida, 2027-yil sentabr): Computing and AI (Computer Science / Enterprise Information Systems), Computer and Mathematical Sciences, Civil Engineering, Building Sciences and Engineering, Accounting and Finance (BBA), Business Administration, Applied Biology with Biotechnology, Applied Mathematics and Finance Analytics; shuningdek dizayn, mehmonxona va turizm menejmenti, hamshiralik.",
+  "value": {
+   "value_text": "PolyU bachelor programmes (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Computing and AI – Computer Science (EN)",
+    "Computer and Mathematical Sciences Scheme (EN)",
+    "BEng Civil Engineering (EN)",
+    "BEng Building Sciences and Engineering (EN)",
+    "BBA Accounting and Finance (EN)",
+    "Business Administration Scheme (EN)",
+    "BSc Applied Biology with Biotechnology (EN)",
+    "BSc Applied Mathematics and Finance Analytics (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://polyu.edu.hk/study/ug/international-other-qualifications",
+    "quote": "Computing and AI (Computer Science / Enterprise Information Systems) - BSc (Hons) Scheme",
+    "language": "en"
+   },
+   {
+    "url": "https://polyu.edu.hk/study/ug/international-other-qualifications",
+    "quote": "Civil Engineering - BEng (Hons) - Bachelor of Engineering (Honours)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Hong Kong Polytechnic University",
+  "name_uz": "Gonkong politexnika universiteti (PolyU)",
+  "city": "Hong Kong",
+  "website": "https://www.polyu.edu.hk/",
+  "attribute": "tuition",
+  "value_uz": "2027/28 xalqaro talabalar uchun yiliga 240 000 HKD; yotoqxona, ovqat va shaxsiy xarajatlar bilan umumiy ~330 272 HKD.",
+  "value": {
+   "value_text": "Non-local HK$240,000/yr; total ~HK$330,272/yr.",
+   "number_min": 240000,
+   "number_max": 240000,
+   "unit": "HKD/year",
+   "currency": "HKD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://polyu.edu.hk/study/ug/fees-and-scholarships/fees-ug",
+    "quote": "Amount per academic year Tuition Fee Image HK$240,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Hong Kong Polytechnic University",
+  "name_uz": "Gonkong politexnika universiteti (PolyU)",
+  "city": "Hong Kong",
+  "website": "https://www.polyu.edu.hk/",
+  "attribute": "dorm_cost",
+  "value_uz": "Universitet yotoqxonasi (odatda 1-yilga kafolatlanadi) yiliga 18 515 HKD (2026/27 narxi).",
+  "value": {
+   "value_text": "HK$18,515/yr (first year normally).",
+   "number_min": 18515,
+   "number_max": 18515,
+   "unit": "HKD/year",
+   "currency": "HKD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://polyu.edu.hk/study/ug/fees-and-scholarships/fees-ug",
+    "quote": "University-managed accommodation # # Normally granted for the first year for 2027/28 intake cohort Image HK$18,515",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Hong Kong Polytechnic University",
+  "name_uz": "Gonkong politexnika universiteti (PolyU)",
+  "city": "Hong Kong",
+  "website": "https://www.polyu.edu.hk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Xalqaro/boshqa attestatlar; ingliz tili: IELTS Academic 6.0 (bitta urinish) yoki TOEFL iBT 80 (yangi shkala 4.5), test 2 yildan eski bo'lmasligi kerak. O'qitish tili ingliz tili.",
+  "value": {
+   "value_text": "IELTS 6.0 / TOEFL 80 (4.5 new scale), within 2 years.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://polyu.edu.hk/study/international-other-qualifications-english-language-requirements",
+    "quote": "IELTS (Academic) An overall band score of 6.0 or above in one sitting",
+    "language": "en"
+   },
+   {
+    "url": "https://www.polyu.edu.hk/study/2027/international-other-qualifications-frequently-asked-questions",
+    "quote": "English is the medium of instruction for classes, written assignments and examinations",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Hong Kong Polytechnic University",
+  "name_uz": "Gonkong politexnika universiteti (PolyU)",
+  "city": "Hong Kong",
+  "website": "https://www.polyu.edu.hk/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil sentabr qabuli: asosiy bosqich muddati – 2027-yil 11-fevral; kech arizalar (faqat xalqaro talabalar) 2027-yil 14-maygacha, bo'sh joy bo'lsa.",
+  "value": {
+   "value_text": "Main round 11 Feb 2027; late until 14 May 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-11",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://polyu.edu.hk/study/ug/international-other-qualifications",
+    "quote": "Application Deadline: 11 Feb 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.polyu.edu.hk/study/2027/international-other-qualifications-frequently-asked-questions",
+    "quote": "Late applications submitted after the Main Round will be accepted until 14 May 2027, subject to the availability of study places.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "The Hong Kong Polytechnic University",
+  "name_uz": "Gonkong politexnika universiteti (PolyU)",
+  "city": "Hong Kong",
+  "website": "https://www.polyu.edu.hk/",
+  "attribute": "university_scholarships",
+  "value_uz": "Kirish (merit) stipendiyalari mahalliy va xalqaro talabalarga ochiq, alohida ariza shart emas; 26 xil stipendiya.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "PolyU entrance scholarships (merit-based)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.polyu.edu.hk/study/ug/fees-and-scholarships/scholarships",
+    "quote": "These scholarships are available to both local and non-local students",
+    "language": "en"
+   },
+   {
+    "url": "https://www.polyu.edu.hk/study/2027/international-other-qualifications-frequently-asked-questions",
+    "quote": "Eligible students are automatically considered for academic entry scholarships upon applying to PolyU’s undergraduate programme(s).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "City University of Hong Kong",
+  "name_uz": "Gonkong shahar universiteti (CityUHK)",
+  "city": "Hong Kong",
+  "website": "https://www.cityu.edu.hk/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://www.cityu.edu.hk/admo/",
+  "value": {
+   "value_text": "https://www.cityu.edu.hk/admo/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+    "quote": "https://www.cityu.edu.hk/admo/(852) 3442 9368 ugadm.intl@cityu.edu.hk",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "City University of Hong Kong",
+  "name_uz": "Gonkong shahar universiteti (CityUHK)",
+  "city": "Hong Kong",
+  "website": "https://www.cityu.edu.hk/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 52-o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 52,
+   "number_max": 52,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/City_University_of_Hong_Kong",
+    "quote": "QS World [ 35 ] 52 (2027)",
+    "language": "en"
+   },
+   {
+    "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+    "quote": "WORLD UNIVERSITY RANKINGS 2027 #52",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "City University of Hong Kong",
+  "name_uz": "Gonkong shahar universiteti (CityUHK)",
+  "city": "Hong Kong",
+  "website": "https://www.cityu.edu.hk/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, it, tabiiy fanlar, tibbiyot, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq.",
+  "value": {
+   "value_text": "engineering, it, natural_sciences, medicine, business, social_sciences, humanities, law",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+    "quote": "SCHOOL OF LAW Bachelor of Laws",
+    "language": "en"
+   },
+   {
+    "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+    "quote": "COLLEGE OF LIBERAL ARTS AND SOCIAL SCIENCES BA Chinese and History",
+    "language": "en"
+   },
+   {
+    "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+    "quote": "Bachelor of Veterinary Medicine Programme",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "City University of Hong Kong",
+  "name_uz": "Gonkong shahar universiteti (CityUHK)",
+  "city": "Hong Kong",
+  "website": "https://www.cityu.edu.hk/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): BSc Computer Science (AI, Cybersecurity, Data Science yo'nalishlari), BSc Cybersecurity, BSc Data Science, BEng Mechanical / Aerospace Engineering, BEng Energy / Environmental Science and Engineering, BBA Accountancy, BBA Finance, BBA Business Economics, Bachelor of Laws, BA English, Bachelor of Veterinary Medicine.",
+  "value": {
+   "value_text": "CityUHK bachelor programmes (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Computer Science (EN)",
+    "BSc Cybersecurity (EN)",
+    "BSc Data Science (EN)",
+    "BEng Mechanical Engineering (EN)",
+    "BEng Aerospace Engineering (EN)",
+    "BEng Environmental Science and Engineering (EN)",
+    "BBA Accountancy (EN)",
+    "BBA Finance (EN)",
+    "Bachelor of Laws (EN)",
+    "BA English (EN)",
+    "Bachelor of Veterinary Medicine (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+    "quote": "BSc Computer Science (Streams: Artificial Intelligence / Cybersecurity / Data Science / Multimedia Computing / Software Engineering and Project Management)",
+    "language": "en"
+   },
+   {
+    "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+    "quote": "Mechanical Engineering (Majors: BEng Aerospace Engineering / BEng Mechanical Engineering / BEng Nuclear and Risk Engineering)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "City University of Hong Kong",
+  "name_uz": "Gonkong shahar universiteti (CityUHK)",
+  "city": "Hong Kong",
+  "website": "https://www.cityu.edu.hk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun yiliga ~240 000 HKD (~30 770 USD); veterinariya 400 000 HKD. Shaxsiy xarajatlar yiliga ~50 000 HKD.",
+  "value": {
+   "value_text": "HK$240,000/yr (Vet Med HK$400,000).",
+   "number_min": 240000,
+   "number_max": 240000,
+   "unit": "HKD/year",
+   "currency": "HKD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+    "quote": "Tuition Fee Approx. USD 30,770* HKD 240,000 per annum",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "City University of Hong Kong",
+  "name_uz": "Gonkong shahar universiteti (CityUHK)",
+  "city": "Hong Kong",
+  "website": "https://www.cityu.edu.hk/",
+  "attribute": "dorm_cost",
+  "value_uz": "Universitet yotoqxonasi yiliga ~2 700 USD (~21 000 HKD); xususiy ijara yiliga ~6 400–7 700 USD.",
+  "value": {
+   "value_text": "University accommodation ~US$2,700/yr; private US$6,400–7,700/yr.",
+   "number_min": 2700,
+   "number_max": 7700,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+    "quote": "Accommodation Approx. USD 2,700 Approx. USD 6,400 – 7,700",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "City University of Hong Kong",
+  "name_uz": "Gonkong shahar universiteti (CityUHK)",
+  "city": "Hong Kong",
+  "website": "https://www.cityu.edu.hk/",
+  "attribute": "admission_requirements",
+  "value_uz": "IB 30 ball yoki 3 ta A-level yoki AQSh diplomi + SAT ≥1190; boshqa attestatlar alohida; ingliz tili: IELTS 6.5 yoki TOEFL iBT 4.5 (yangi shkala). Ariza to'lovi 600 HKD; ikki tagacha dastur.",
+  "value": {
+   "value_text": "IB 30 / 3 A-levels / HS diploma + SAT 1190; IELTS 6.5 / TOEFL 4.5; fee HK$600.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+    "quote": "TOEFL: INTERNET-BASED TEST OF 4.5 OR ABOVE • IELTS: OVERALL BAND SCORE OF 6.5 OR ABOVE",
+    "language": "en"
+   },
+   {
+    "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+    "quote": "USA: HIGH SCHOOL DIPLOMA + SAT ≥ 1190",
+    "language": "en"
+   },
+   {
+    "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+    "quote": "APPLICATION FEE: APPROX. USD 77 (HKD 600)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "City University of Hong Kong",
+  "name_uz": "Gonkong shahar universiteti (CityUHK)",
+  "city": "Hong Kong",
+  "website": "https://www.cityu.edu.hk/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil qabuli: ariza 2026-yil 24-sentabrdan; erta muddat – 2026-yil 15-noyabr; asosiy muddat – 2027-yil 15-yanvar; rolling asosda ko'rib chiqiladi.",
+  "value": {
+   "value_text": "Early 15 Nov 2026; regular 15 Jan 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+    "quote": "APPLICATION OPENS 24 SEP 2026 EARLY APPLICATION DEADLINE 15 NOV 2026 REGULAR APPLICATION DEADLINE 15 JAN 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "City University of Hong Kong",
+  "name_uz": "Gonkong shahar universiteti (CityUHK)",
+  "city": "Hong Kong",
+  "website": "https://www.cityu.edu.hk/",
+  "attribute": "university_scholarships",
+  "value_uz": "Barcha xalqaro abituriyentlar avtomatik ko'rib chiqiladi: Top Scholarship (100% to'lov + yashash nafaqasi), Full Tuition (100%), Half Tuition (50%) – CGPA ≥2.5 bo'lsa har yili yangilanadi; kam vakillik qilingan millatlar uchun Diversity Grant yiliga 30 000 HKD.",
+  "value": {
+   "value_text": "Top (100% tuition + living), Full (100%), Half (50%); Diversity Grant HK$30,000/yr.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Top Scholarship",
+    "Full Tuition Scholarship",
+    "Half Tuition Scholarship",
+    "Diversity Grant"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+    "quote": "All non-local applicants are automatically considered for the scholarships, which are renewable annually for recipients with CGPA ≥ 2.5 while studying in CityUHK.",
+    "language": "en"
+   },
+   {
+    "url": "https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf",
+    "quote": "TOP SCHOLARSHIP 100% TUITION FEE + LIVING ALLOWANCE FULL TUITION SCHOLARSHIP 100% TUITION FEE HALF TUITION SCHOLARSHIP 50% TUITION FEE",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "Hong Kong Baptist University",
+  "name_uz": "Gonkong baptist universiteti (HKBU)",
+  "city": "Hong Kong",
+  "website": "https://www.hkbu.edu.hk/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://admissions.hkbu.edu.hk/en/international.html",
+  "value": {
+   "value_text": "https://admissions.hkbu.edu.hk/en/international.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.hkbu.edu.hk/en/international.html",
+    "quote": "HKBU welcomes applicants from all over the world, accepting major international / regional / national qualifications.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "Hong Kong Baptist University",
+  "name_uz": "Gonkong baptist universiteti (HKBU)",
+  "city": "Hong Kong",
+  "website": "https://www.hkbu.edu.hk/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 216-o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 216,
+   "number_max": 216,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hong_Kong_Baptist_University",
+    "quote": "QS World [ 10 ] 216 (2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "Hong Kong Baptist University",
+  "name_uz": "Gonkong baptist universiteti (HKBU)",
+  "city": "Hong Kong",
+  "website": "https://www.hkbu.edu.hk/",
+  "attribute": "fields_offered",
+  "value_uz": "Tabiiy fanlar, biznes, ijtimoiy fanlar, gumanitar fanlar, san'at/dizayn, tibbiyot, it.",
+  "value": {
+   "value_text": "natural_sciences, business, social_sciences, humanities, arts, medicine, it",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "business",
+    "social_sciences",
+    "humanities",
+    "arts",
+    "medicine",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.hkbu.edu.hk/en/international.html",
+    "quote": "The six Faculties/Schools -- Arts and Social Sciences, Business, Chinese Medicine, Communication, Creative Arts, and also Science and",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "Hong Kong Baptist University",
+  "name_uz": "Gonkong baptist universiteti (HKBU)",
+  "city": "Hong Kong",
+  "website": "https://www.hkbu.edu.hk/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): BBA (AI for Business, Finance, Marketing, Accounting va b.), BA/BSocSc (English Language and Literature, Translation, Geography, Government and International Studies), Bachelor of Social Work, Communication, Creative Arts, Science and Technology dasturlari, Bachelor of Chinese Medicine.",
+  "value": {
+   "value_text": "HKBU bachelor programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BBA – AI for Business, Finance, Marketing (EN)",
+    "BBA Accounting (EN)",
+    "BA English Language and Literature (EN)",
+    "BA/BSocSc Government and International Studies (EN)",
+    "Bachelor of Social Work (EN)",
+    "Communication programmes (EN)",
+    "Creative Arts programmes (EN)",
+    "Science and Technology programmes (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.hkbu.edu.hk/ug/intl_prospectus",
+    "quote": "Bachelor of Business Administration (Hons) – Accounting Concentration",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.hkbu.edu.hk/ug/intl_prospectus",
+    "quote": "Bachelor of Social Work (Hons) SCHOOL OF BUSINESS",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "Hong Kong Baptist University",
+  "name_uz": "Gonkong baptist universiteti (HKBU)",
+  "city": "Hong Kong",
+  "website": "https://www.hkbu.edu.hk/",
+  "attribute": "tuition",
+  "value_uz": "2027/28 xalqaro talabalar uchun yiliga 240 000 HKD; yotoqxona 24 000–30 000 HKD; jami yillik xarajat 286 500–320 000 HKD.",
+  "value": {
+   "value_text": "Non-local HK$240,000/yr; total HK$286,500–320,000.",
+   "number_min": 240000,
+   "number_max": 240000,
+   "unit": "HKD/year",
+   "currency": "HKD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.hkbu.edu.hk/fees-and-scholarships.html",
+    "quote": "Non-local students: HK$240,000",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.hkbu.edu.hk/ug/intl_prospectus",
+    "quote": "Tuition Fee 2 240,000 30,800 for 2027/28 academic year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "Hong Kong Baptist University",
+  "name_uz": "Gonkong baptist universiteti (HKBU)",
+  "city": "Hong Kong",
+  "website": "https://www.hkbu.edu.hk/",
+  "attribute": "dorm_cost",
+  "value_uz": "Talabalar turar joyi yiliga 24 000–30 000 HKD.",
+  "value": {
+   "value_text": "Student residence HK$24,000–30,000/yr.",
+   "number_min": 24000,
+   "number_max": 30000,
+   "unit": "HKD/year",
+   "currency": "HKD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.hkbu.edu.hk/ug/intl_prospectus",
+    "quote": "Student Residence Fee 2 24,000-30,000 3,000-3,800",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "Hong Kong Baptist University",
+  "name_uz": "Gonkong baptist universiteti (HKBU)",
+  "city": "Hong Kong",
+  "website": "https://www.hkbu.edu.hk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Tan olingan milliy attestat (masalan, Qozog'iston attestati o'rtacha 4/5 yoki UNT); ingliz tili: IELTS Academic 6.0 yoki TOEFL iBT 79.",
+  "value": {
+   "value_text": "Recognised national qualification; IELTS 6.0 / TOEFL 79.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.hkbu.edu.hk/ug/intl_prospectus",
+    "quote": "TOEFL IELTS Academic Overall Band: 6.0 (IELTS One Skill Retake is not accepted.)",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.hkbu.edu.hk/en/international.html",
+    "quote": "with an overall average of 4 or above (5-point scale)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HK",
+  "name": "Hong Kong Baptist University",
+  "name_uz": "Gonkong baptist universiteti (HKBU)",
+  "city": "Hong Kong",
+  "website": "https://www.hkbu.edu.hk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Xalqaro talabalar uchun 2027-yil qabuli: erta bosqich 2026-yil 2-oktabr – 16-noyabr; asosiy bosqich 2027-yil 1-fevralgacha; kengaytirilgan bosqich 2027-yil 31-maygacha.",
+  "value": {
+   "value_text": "Early to 16 Nov 2026; main to 1 Feb 2027; extended to 31 May 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.hkbu.edu.hk/ug/intl_prospectus",
+    "quote": "Main Round 17 Nov 2026 1 Feb 2 2027 Early Round 2 Oct 2026 16 Nov 1 2026 Extended Round 2 Feb 2027 31 May 2 2027",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1183 @@
+[
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Vrije Universiteit Amsterdam",
+  "name_uz": "Amsterdam Erkin universiteti (VU)",
+  "city": "Amsterdam",
+  "website": "https://vu.nl/en",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://vu.nl/en; magistratura arizasi: https://vu.nl/en/education/more-about/apply-masters-programme",
+  "value": {
+   "value_text": "https://vu.nl/en/education/more-about/apply-masters-programme",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://vu.nl/en/education/more-about/apply-masters-programme",
+    "quote": "Go to Studielink and create an application for the study programme you wish to apply for.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Vrije Universiteit Amsterdam",
+  "name_uz": "Amsterdam Erkin universiteti (VU)",
+  "city": "Amsterdam",
+  "website": "https://vu.nl/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 194-o'rin (THE 2025: 136).",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 194,
+   "number_max": 194,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Vrije_Universiteit_Amsterdam",
+    "quote": "QS World [ 30 ] =194 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Vrije Universiteit Amsterdam",
+  "name_uz": "Amsterdam Erkin universiteti (VU)",
+  "city": "Amsterdam",
+  "website": "https://vu.nl/en",
+  "attribute": "fields_offered",
+  "value_uz": "Gumanitar fanlar, ijtimoiy fanlar, falsafa, iqtisod va biznes, ilohiyot, huquq, tabiiy fanlar (IT), tibbiyot.",
+  "value": {
+   "value_text": "Arts, Social Sciences, Philosophy, Economics & Business, Theology, Law, Science, Medicine.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "social_sciences",
+    "business",
+    "law",
+    "natural_sciences",
+    "it",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Vrije_Universiteit_Amsterdam",
+    "quote": "The Main Building is home to the faculties of Arts, Social Science, Philosophy, Economics and Business, and Theology.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Vrije_Universiteit_Amsterdam",
+    "quote": "New faculties were subsequently added to the original three, including a science faculty (1930) and a medical faculty (1950).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Vrije Universiteit Amsterdam",
+  "name_uz": "Amsterdam Erkin universiteti (VU)",
+  "city": "Amsterdam",
+  "website": "https://vu.nl/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura (xorijiy diplom): Studielink'da ariza, 48 soat ichida VUnetID, VU dashboard'da arizani 100% to'ldirish (hujjatlar + ariza to'lovi); fakultet Admission Board 4–6 haftada qaror qiladi; ro'yxatdan o'tish 31-avgustgacha yakunlanadi. Studielink orqali Niderlandiyada jami 4 tagacha dasturga ariza.",
+  "value": {
+   "value_text": "Studielink + VU dashboard, documents and application fee; decision in 4-6 weeks; max 4 applications in Studielink.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://vu.nl/en/education/more-about/apply-masters-programme",
+    "quote": "In Studielink you can apply for a maximum of 4 courses in total in the Netherlands.",
+    "language": "en"
+   },
+   {
+    "url": "https://vu.nl/en/education/more-about/apply-masters-programme",
+    "quote": "The Admission Board of the faculty will make a decision within 4-6 weeks and inform you by email.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Vrije Universiteit Amsterdam",
+  "name_uz": "Amsterdam Erkin universiteti (VU)",
+  "city": "Amsterdam",
+  "website": "https://vu.nl/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura (sentyabr 2027): VU stipendiyalariga da'vogarlar uchun tavsiya etilgan muddat 1-dekabr 2026 (ko'p stipendiyalar uchun yakuniy muddat 1-fevral). Fevral 2027 qabuli: viza kerak bo'lgan EI dan tashqari talabalar uchun 1-noyabr 2026. Dasturlarning aniq muddati dastur sahifasida.",
+  "value": {
+   "value_text": "Advised 1 Dec 2026 for scholarship applicants; scholarships mostly 1 Feb; Feb intake non-EU 1 Nov.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://vu.nl/en/education/more-about/apply-masters-programme",
+    "quote": "1 December 2026: This is the advised programme application deadline for all students wishing to apply for one of the VU Amsterdam scholarships .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Vrije Universiteit Amsterdam",
+  "name_uz": "Amsterdam Erkin universiteti (VU)",
+  "city": "Amsterdam",
+  "website": "https://vu.nl/en",
+  "attribute": "tuition",
+  "value_uz": "EI talabalari uchun qonuniy to'lov 2027/28: 2 771 EUR; EI dan tashqari talabalar dasturga qarab institutsional to'lov to'laydi (odatda magistratura ~20 000–25 000 EUR — aniq summa dastur jadvalida).",
+  "value": {
+   "value_text": "Statutory EUR 2,771 (2027-28); institutional fee per programme for non-EU.",
+   "number_min": null,
+   "number_max": null,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://vu.nl/en/education/more-about/tuition-fee-rates-masters",
+    "quote": "If you do not meet all the conditions for the statutory tuition fee, you will pay the institutional fee for a programme at VU Amsterdam.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Wageningen University & Research",
+  "name_uz": "Vageningen universiteti (WUR)",
+  "city": "Wageningen",
+  "website": "https://www.wur.nl/en",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.wur.nl/en; magistratura arizasi: https://www.wur.nl/en/education/master/application-admission-masters/apply-masters-programme",
+  "value": {
+   "value_text": "https://www.wur.nl/en/education/master/application-admission-masters/apply-masters-programme",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.wur.nl/en/education/master/application-admission-masters/apply-masters-programme",
+    "quote": "Below you can find how to apply for a master’s programme, the admission requirements, the application procedure and the deadlines.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Wageningen University & Research",
+  "name_uz": "Vageningen universiteti (WUR)",
+  "city": "Wageningen",
+  "website": "https://www.wur.nl/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 153-o'rin; qishloq xo'jaligi va o'rmonchilik bo'yicha dunyoda yetakchi.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 153,
+   "number_max": 153,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Wageningen_University_and_Research",
+    "quote": "QS World [ 30 ] =153 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Wageningen University & Research",
+  "name_uz": "Vageningen universiteti (WUR)",
+  "city": "Wageningen",
+  "website": "https://www.wur.nl/en",
+  "attribute": "fields_offered",
+  "value_uz": "Qishloq xo'jaligi va hayvonchilik, biotexnologiya, biologiya, atrof-muhit fanlari, oziq-ovqat texnologiyasi, biotizimlar muhandisligi, o'rmon va tabiatni muhofaza qilish, ijtimoiy fanlar/iqtisod.",
+  "value": {
+   "value_text": "Agriculture & life sciences, environment, biotechnology, biosystems engineering.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "agriculture",
+    "natural_sciences",
+    "engineering",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.wur.nl/en/education/master/application-admission-masters/apply-masters-programme",
+    "quote": "Animal Sciences Biosystems Engineering Biotechnology Biology Environmental Sciences Forest and Nature Conservation",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Wageningen University & Research",
+  "name_uz": "Vageningen universiteti (WUR)",
+  "city": "Wageningen",
+  "website": "https://www.wur.nl/en",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida, sentyabr va fevral qabuli): MSc Animal Sciences, MSc Biosystems Engineering, MSc Biotechnology, MSc Biology, MSc Environmental Sciences, MSc Forest and Nature Conservation.",
+  "value": {
+   "value_text": "MSc programmes also starting in February",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Animal Sciences (EN)",
+    "MSc Biosystems Engineering (EN)",
+    "MSc Biotechnology (EN)",
+    "MSc Biology (EN)",
+    "MSc Environmental Sciences (EN)",
+    "MSc Forest and Nature Conservation (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.wur.nl/en/education/master/application-admission-masters/apply-masters-programme",
+    "quote": "The following master's programmes start each year in February: Animal Sciences Biosystems Engineering Biotechnology Biology Environmental Sciences Forest and Nature Conservation",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Wageningen University & Research",
+  "name_uz": "Vageningen universiteti (WUR)",
+  "city": "Wageningen",
+  "website": "https://www.wur.nl/en",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari talabalar uchun magistratura: 2026/27 — 21 900 EUR, 2027/28 — taxminan 22 500 EUR yiliga. Qabul qilingandan keyin 1-yil to'lovi, 12,5 oylik yashash puli, sug'urta va ruxsatnoma (254 EUR) uchun hisob-faktura 1-iyulgacha to'lanadi; 2 yillik umumiy xarajat ~74 500 EUR.",
+  "value": {
+   "value_text": "Non-EU master: EUR 21,900 (2026-27), ~EUR 22,500 (2027-28, estimate).",
+   "number_min": 21900,
+   "number_max": 22500,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.wur.nl/en/education/master/study-expenses-masters",
+    "quote": "Tuition Fee 2026/2027 €2,694.00 €21,900.00 Tuition Fee 2027/2028 €2,775.00 (estimate) €22,500.00 (estimate)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Wageningen University & Research",
+  "name_uz": "Vageningen universiteti (WUR)",
+  "city": "Wageningen",
+  "website": "https://www.wur.nl/en",
+  "attribute": "application_deadlines",
+  "value_uz": "EI dan tashqari talabalar (sentyabr qabuli): Studielink'da ariza — 15-aprel, hujjatlar WU portalida — 1-may (WU stipendiyasi uchun 1-dekabrgacha). Fevral qabuli: 15-sentyabr / 1-oktabr. Keyingi: 2027-yil 15-aprel.",
+  "value": {
+   "value_text": "Non-EU Sept intake: Studielink 15 Apr, documents 1 May (scholarship: before 1 Dec).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.wur.nl/en/education/master/application-admission-masters/apply-masters-programme",
+    "quote": "Non-EU/Non-EFTA students Programmes starting in September* Application in Studielink: 15 April Submit application documents in WU application portal: 1 May (before 1 December if you want to apply for a WU scholarship)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Wageningen University & Research",
+  "name_uz": "Vageningen universiteti (WUR)",
+  "city": "Wageningen",
+  "website": "https://www.wur.nl/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Qabul qilingan EI dan tashqari talabalar 1-yil o'qish to'lovi, 12,5 oylik yashash puli, sug'urta va ruxsatnoma xarajatini oldindan to'lashi kerak (sentyabr qabuli uchun 1-iyulgacha). Bakalavr diplomi (tegishli yo'nalish), ingliz tili sertifikati, motivatsion xat talab qilinadi.",
+  "value": {
+   "value_text": "Prepayment of first-year fee + 12.5 months living allowance by 1 July for non-EU.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.wur.nl/en/education/master/study-expenses-masters",
+    "quote": "every admitted prospective non-EU and non-EFTA student will receive an invoice with the first year tuition fees, 12,5 months living allowance, Health & Liability insurance and the cost of the residence permit.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Eindhoven University of Technology",
+  "name_uz": "Eyndxoven texnologiya universiteti (TU/e)",
+  "city": "Eindhoven",
+  "website": "https://www.tue.nl/en/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.tue.nl/en/; TU/e talabasi bo'lish: https://www.tue.nl/en/education/become-a-tue-student",
+  "value": {
+   "value_text": "https://www.tue.nl/en/education/become-a-tue-student/tuition-fees-and-other-study-costs/tuition-fee",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tue.nl/en/education/become-a-tue-student/tuition-fees-and-other-study-costs/tuition-fee",
+    "quote": "When you start at TU/e, you pay a one-time deposit .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Eindhoven University of Technology",
+  "name_uz": "Eyndxoven texnologiya universiteti (TU/e)",
+  "city": "Eindhoven",
+  "website": "https://www.tue.nl/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 140-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 140,
+   "number_max": 140,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Eindhoven_University_of_Technology",
+    "quote": "QS World [ 13 ] =140 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Eindhoven University of Technology",
+  "name_uz": "Eyndxoven texnologiya universiteti (TU/e)",
+  "city": "Eindhoven",
+  "website": "https://www.tue.nl/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik (mexanika, elektrotexnika, kimyo, qurilish/arxitektura, sanoat dizayni), IT va data science (JADS), tabiiy fanlar (fizika, matematika), sanoat muhandisligi va innovatsiya.",
+  "value": {
+   "value_text": "Engineering, IT/data science, natural sciences, industrial engineering.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tue.nl/en/education/become-a-tue-student/tuition-fees-and-other-study-costs/tuition-fee",
+    "quote": "Data Science master’s students (JADS) who are not EU/EEA, Swiss or Surinamese citizens or who have already obtained a master’s degree. € 23,900",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Eindhoven University of Technology",
+  "name_uz": "Eyndxoven texnologiya universiteti (TU/e)",
+  "city": "Eindhoven",
+  "website": "https://www.tue.nl/en/",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari talabalar uchun institutsional to'lov: bakalavr 2026/27 — 18 600 EUR, 2027/28 — 22 400 EUR; magistratura 2026/27 — 21 700 EUR, 2027/28 — 22 400 EUR yiliga (JADS Data Science magistraturasi 23 900 EUR). Birinchi yil to'lovi bir martalik depozitga kiradi.",
+  "value": {
+   "value_text": "Non-EEA institutional fee 2027-28: bachelor EUR 22,400; master EUR 22,400.",
+   "number_min": 18600,
+   "number_max": 22400,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tue.nl/en/education/become-a-tue-student/tuition-fees-and-other-study-costs/tuition-fee",
+    "quote": "Institutional fee for bachelor’s students € 18,600 € 22,400 Institutional fee for master’s students € 21,700 € 22,400",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "University of Twente",
+  "name_uz": "Tvente universiteti",
+  "city": "Enschede",
+  "website": "https://www.utwente.nl/en/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.utwente.nl/en/; magistratura: https://www.utwente.nl/en/education/master/",
+  "value": {
+   "value_text": "https://www.utwente.nl/en/education/master/financial/tuition-fees/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.utwente.nl/en/education/master/financial/tuition-fees/",
+    "quote": "The tuition fee you will need to pay depends on two factors: your nationality and the type of programme you have chosen to follow.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "University of Twente",
+  "name_uz": "Tvente universiteti",
+  "city": "Enschede",
+  "website": "https://www.utwente.nl/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 203-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 203,
+   "number_max": 203,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Twente",
+    "quote": "QS World [ 12 ] =203 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "University of Twente",
+  "name_uz": "Tvente universiteti",
+  "city": "Enschede",
+  "website": "https://www.utwente.nl/en/",
+  "attribute": "fields_offered",
+  "value_uz": "5 fakultet: xulq-atvor, menejment va ijtimoiy fanlar (BMS); fan va texnologiya; muhandislik texnologiyasi; elektrotexnika, matematika va informatika; geoinformatika (ITC). Texnik universitet.",
+  "value": {
+   "value_text": "Five faculties incl. BMS; Science & Technology; Engineering Technology; EEMCS; ITC.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "social_sciences",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Twente",
+    "quote": "There are five faculties at the University of Twente; each faculty is in turn organized into several departments: Behavioural, Management and Social Sciences (BMS)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.utwente.nl/en/education/master/programmes/chemical-engineering/programme/factsheet",
+    "quote": "Faculty Science and Technology Duration 2 years",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "University of Twente",
+  "name_uz": "Tvente universiteti",
+  "city": "Enschede",
+  "website": "https://www.utwente.nl/en/",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari talabalar uchun magistratura (sentyabr qabuli): 2026/27 — past stavka 18 200 EUR, yuqori stavka 21 700 EUR; 2027/28 — 18 720 EUR / 22 320 EUR yiliga. Nibud bo'yicha Enschede'da yashash ~1 311 EUR/oy.",
+  "value": {
+   "value_text": "Non-EU master 2027-28: EUR 18,720 (lower rate) / EUR 22,320 (higher rate).",
+   "number_min": 18720,
+   "number_max": 22320,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.utwente.nl/en/education/master/financial/tuition-fees/",
+    "quote": "Fulltime lower rate master's € 18,200 per year € 18,720 per year Fulltime higher rate master's € 21,700 per year € 22,320 per year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "University of Twente",
+  "name_uz": "Tvente universiteti",
+  "city": "Enschede",
+  "website": "https://www.utwente.nl/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura (1-sentyabr 2027): EI dan tashqari arizachilar uchun 1-may 2027, EI uchun 1-iyul 2027. Har yili takrorlanadi.",
+  "value": {
+   "value_text": "Master: non-EU 1 May 2027, EU 1 July 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-05-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.utwente.nl/en/education/master/programmes/chemical-engineering/programme/factsheet",
+    "quote": "Admission deadline 1 July 2027 (EU) 1 May 2027 (non-EU)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "University of Twente",
+  "name_uz": "Tvente universiteti",
+  "city": "Enschede",
+  "website": "https://www.utwente.nl/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura (masalan, Chemical Science & Engineering): tegishli bakalavr (BSc/BE), CGPA maksimal ballning kamida 70%, aniq motivatsiya; ingliz tilida o'qitiladi; numerus fixus yo'q.",
+  "value": {
+   "value_text": "Relevant BSc, CGPA >= 70% of max, motivation.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.utwente.nl/en/education/master/programmes/chemical-engineering/programme/factsheet",
+    "quote": "Minimum CGPA of at least 70% of the maximum score Personal Motivation Clear motivation of goals",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "University of Twente",
+  "name_uz": "Tvente universiteti",
+  "city": "Enschede",
+  "website": "https://www.utwente.nl/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): MSc Chemical Science & Engineering (2 yil); shuningdek MSc Health Sciences, Humanitarian Engineering, Sustainable Energy Technology, Spatial Engineering, Embedded Systems, Computer Science, Business Administration.",
+  "value": {
+   "value_text": "Master's examples",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Chemical Science & Engineering (EN)",
+    "MSc Health Sciences (EN)",
+    "MSc Computer Science (EN)",
+    "MSc Business Administration (EN)",
+    "MSc Embedded Systems (EN)",
+    "MSc Sustainable Energy Technology (EN)",
+    "MSc Spatial Engineering (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.utwente.nl/en/education/master/programmes/chemical-engineering/programme/factsheet",
+    "quote": "Degree MSc | Chemical Science & Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Maastricht University",
+  "name_uz": "Maastrixt universiteti",
+  "city": "Maastricht",
+  "website": "https://www.maastrichtuniversity.nl/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.maastrichtuniversity.nl/ (ariza MyApplication portali orqali).",
+  "value": {
+   "value_text": "https://www.maastrichtuniversity.nl/education/master/programmes/european-studies/admission-requirements",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.maastrichtuniversity.nl/education/master/programmes/european-studies/admission-requirements",
+    "quote": "For the master's programme in European Studies enrolment is based on your quality and suitability.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Maastricht University",
+  "name_uz": "Maastrixt universiteti",
+  "city": "Maastricht",
+  "website": "https://www.maastrichtuniversity.nl/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 239-o'rin (THE 2025: 132).",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 239,
+   "number_max": 239,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Maastricht_University",
+    "quote": "QS World [ 42 ] 239 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Maastricht University",
+  "name_uz": "Maastrixt universiteti",
+  "city": "Maastricht",
+  "website": "https://www.maastrichtuniversity.nl/",
+  "attribute": "fields_offered",
+  "value_uz": "6 fakultet: biznes va iqtisod, huquq, san'at va ijtimoiy fanlar, sog'liq-tibbiyot-hayot fanlari, psixologiya va neyrofanlar, fan va muhandislik (data science, AI). Muammoli ta'lim (PBL).",
+  "value": {
+   "value_text": "Six faculties incl. health/medicine/life sciences, business & economics, law, arts & social sciences, psychology, science & engineering.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "law",
+    "social_sciences",
+    "humanities",
+    "medicine",
+    "natural_sciences",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Maastricht_University",
+    "quote": "Together with the faculty of health, medicine and life sciences (established in 2007 as a merger between the faculty of health sciences and the faculty of medicine) Maastricht University currently has six faculties.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Maastricht University",
+  "name_uz": "Maastrixt universiteti",
+  "city": "Maastricht",
+  "website": "https://www.maastrichtuniversity.nl/",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura (masalan, European Studies, sentyabr 2027): EI dan tashqari arizachilar uchun 1-may 2027 (Studielink + MyApplication), EI uchun 1-iyun 2027. Universitet IND'ga viza arizasini 1-iyulgacha yuboradi — barcha shartlar 30-iyungacha bajarilishi kerak.",
+  "value": {
+   "value_text": "Master (European Studies) Sept 2027: non-EU 1 May 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-05-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.maastrichtuniversity.nl/education/master/programmes/european-studies/admission-requirements",
+    "quote": "1 May 2027, 23:59 CET Deadline for applicants with a non-EU/EEA nationality to: apply via Studielink",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Maastricht University",
+  "name_uz": "Maastrixt universiteti",
+  "city": "Maastricht",
+  "website": "https://www.maastrichtuniversity.nl/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: tegishli bakalavr diplomi, motivatsion xat, CV, transkript, pasport, portret surati; EI dan tashqari o'quv dasturi asosidagi diplom egalari uchun handling fee; ingliz tili sertifikati. Tanlov sifat va moslik asosida.",
+  "value": {
+   "value_text": "Relevant bachelor's, CV, motivation, transcript, passport; handling fee for non-EU curriculum diplomas.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.maastrichtuniversity.nl/education/master/programmes/european-studies/admission-requirements",
+    "quote": "Applicants for this study programme whose diploma is based on a non-EU/EEA curriculum are required to pay a handling fee.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Maastricht University",
+  "name_uz": "Maastrixt universiteti",
+  "city": "Maastricht",
+  "website": "https://www.maastrichtuniversity.nl/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): MA European Studies; MSc Artificial Intelligence; MSc Data Science for Decision Making; European Public Affairs; Cognitive and Clinical Neuroscience (Research).",
+  "value": {
+   "value_text": "Master's examples",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MA European Studies (EN)",
+    "MSc Artificial Intelligence (EN)",
+    "MSc Data Science for Decision Making (EN)",
+    "MA European Public Affairs (EN)",
+    "MSc Cognitive and Clinical Neuroscience (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.maastrichtuniversity.nl/education/master/programmes/european-studies/admission-requirements",
+    "quote": "details of the application process (such as deadlines, admission requirements, required documents and application assessment) for the master’s programme in European Studies for academic year 2027-2028",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Radboud University",
+  "name_uz": "Radboud universiteti",
+  "city": "Nijmegen",
+  "website": "https://www.ru.nl/en",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.ru.nl/en; magistratura muddatlari: https://www.ru.nl/en/education/application-and-admission/application-procedure-masters/deadlines",
+  "value": {
+   "value_text": "https://www.ru.nl/en/education/application-and-admission/application-procedure-masters/deadlines",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ru.nl/en/education/application-and-admission/application-procedure-masters/deadlines",
+    "quote": "If you wish to apply for a Master’s programme, you need to make sure that you submit your enrolment request via Studielink before the application deadline.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Radboud University",
+  "name_uz": "Radboud universiteti",
+  "city": "Nijmegen",
+  "website": "https://www.ru.nl/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 279-o'rin (THE 2025: 143).",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 279,
+   "number_max": 279,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Radboud_University_Nijmegen",
+    "quote": "QS World [ 12 ] 279 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Radboud University",
+  "name_uz": "Radboud universiteti",
+  "city": "Nijmegen",
+  "website": "https://www.ru.nl/en",
+  "attribute": "fields_offered",
+  "value_uz": "7 fakultet: tabiiy fanlar (IT, kimyo, fizika), tibbiyot, huquq, menejment, ijtimoiy fanlar, gumanitar fanlar, falsafa-ilohiyot.",
+  "value": {
+   "value_text": "Seven faculties.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "it",
+    "medicine",
+    "law",
+    "business",
+    "social_sciences",
+    "humanities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Radboud_University_Nijmegen",
+    "quote": "RU has seven faculties and more than 24,000 students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Radboud University",
+  "name_uz": "Radboud universiteti",
+  "city": "Nijmegen",
+  "website": "https://www.ru.nl/en",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari talabalar uchun magistratura (masalan, MSc Information Sciences) 2027/28: 25 118 EUR (hali o'zgarishi mumkin); boshqa dasturlarda ~15 000–25 000 EUR. EI: 2 771 EUR.",
+  "value": {
+   "value_text": "Non-EEA master (Information Sciences) 2027-28: EUR 25,118.",
+   "number_min": 25118,
+   "number_max": 25118,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ru.nl/en/education/masters/information-sciences/tuition",
+    "quote": "Institutional tuition fee non-EEA €25,118.00*",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Radboud University",
+  "name_uz": "Radboud universiteti",
+  "city": "Nijmegen",
+  "website": "https://www.ru.nl/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura (sentyabr qabuli): stipendiya bilan — EI dan tashqari talabalar uchun 31-yanvar; stipendiyasiz — 1-aprel; fevral qabuli — 1-noyabr. Keyingi: 2027-yil 31-yanvar (stipendiya), 2027-yil 1-aprel.",
+  "value": {
+   "value_text": "Non-EU: 31 Jan with scholarship; 1 Apr without (Sept intake); 1 Nov (Feb intake).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ru.nl/en/education/application-and-admission/application-procedure-masters/deadlines",
+    "quote": "31 January for non-EU/EEA students who wish to apply for a scholarship (September intake only)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ru.nl/en/education/application-and-admission/application-procedure-masters/deadlines",
+    "quote": "1 April for non-EU/EEA students for Master’s programmes with September intake",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Radboud University",
+  "name_uz": "Radboud universiteti",
+  "city": "Nijmegen",
+  "website": "https://www.ru.nl/en",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): MSc Information Sciences; MSc Medicinal Chemistry; MSc Physical Chemistry; MSc Chemical Biology; MSc Particle and Astrophysics; MSc Human Biology; MSc Environment & Sustainability; LLM European Law and Global Affairs.",
+  "value": {
+   "value_text": "Master's examples",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Information Sciences (EN)",
+    "MSc Medicinal Chemistry (EN)",
+    "MSc Physical Chemistry (EN)",
+    "MSc Chemical Biology (EN)",
+    "MSc Particle and Astrophysics (EN)",
+    "MSc Human Biology (EN)",
+    "MSc Environment and Sustainability (EN)",
+    "LLM European Law and Global Affairs (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ru.nl/en/education/masters/information-sciences/tuition",
+    "quote": "Academic year 2027 - 2028 Statutory tuition fee €2,771.00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Tilburg University",
+  "name_uz": "Tilburg universiteti",
+  "city": "Tilburg",
+  "website": "https://www.tilburguniversity.edu/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.tilburguniversity.edu/",
+  "value": {
+   "value_text": "https://www.tilburguniversity.edu/node/6201",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tilburguniversity.edu/node/6201",
+    "quote": "On this page, we explain the three main tuition fee rates and the exceptions to these rates.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Tilburg University",
+  "name_uz": "Tilburg universiteti",
+  "city": "Tilburg",
+  "website": "https://www.tilburguniversity.edu/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 347-o'rin; iqtisod va biznes bo'yicha kuchli.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 347,
+   "number_max": 347,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tilburg_University",
+    "quote": "QS World [ 10 ] =347 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Tilburg University",
+  "name_uz": "Tilburg universiteti",
+  "city": "Tilburg",
+  "website": "https://www.tilburguniversity.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Iqtisod va menejment (TiSEM), huquq, ijtimoiy va xulq-atvor fanlari, falsafa va ilohiyot, gumanitar fanlar/san'at, data science.",
+  "value": {
+   "value_text": "Economics & Management, Law, Social & Behavioral Sciences, Philosophy & Theology, Arts.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "law",
+    "social_sciences",
+    "humanities",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tilburg_University",
+    "quote": "The other four faculties—Law (1963), Social and Behavioral Sciences (1963), Philosophy and Theology (1967), Arts (1981)—were founded more recently.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "NL",
+  "name": "Tilburg University",
+  "name_uz": "Tilburg universiteti",
+  "city": "Tilburg",
+  "website": "https://www.tilburguniversity.edu/",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari talabalar uchun 2026/27: bakalavr 13 400 EUR, magistratura 19 900 EUR yiliga (dasturga qarab farq qilishi mumkin).",
+  "value": {
+   "value_text": "Non-EU 2026-27: bachelor EUR 13,400; master EUR 19,900.",
+   "number_min": 13400,
+   "number_max": 19900,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tilburguniversity.edu/node/6201",
+    "quote": "Bachelor's program non-EU/EEA student: €13,400 in the 2026-2027 academic year.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tilburguniversity.edu/node/6201",
+    "quote": "Master's program non-EU/EEA student: €19,900 in the 2026-2027 academic year.",
+    "language": "en"
+   }
+  ]
+ }
+]

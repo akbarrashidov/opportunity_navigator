@@ -1,0 +1,1512 @@
+[
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Kent",
+  "name_uz": "Kent universiteti",
+  "city": "Canterbury",
+  "website": "https://www.kent.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar sahifasi: https://www.kent.ac.uk/international",
+  "value": {
+   "value_text": "https://www.kent.ac.uk/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kent.ac.uk/international",
+    "quote": "In the QS World University Rankings 2027, Kent has been ranked 415th in the world and in the top 50 within the UK.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Kent",
+  "name_uz": "Kent universiteti",
+  "city": "Canterbury",
+  "website": "https://www.kent.ac.uk/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 415-o'rin",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 415,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Kent",
+    "quote": "QS (2027) [ 76 ] 415",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kent.ac.uk/international",
+    "quote": "In the QS World University Rankings 2027, Kent has been ranked 415th in the world",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Kent",
+  "name_uz": "Kent universiteti",
+  "city": "Canterbury",
+  "website": "https://www.kent.ac.uk/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: biznes, IT/informatika, muhandislik, tabiiy fanlar, ijtimoiy fanlar, gumanitar fanlar, huquq, ta'lim, san'at, tibbiyot.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "it",
+    "engineering",
+    "natural_sciences",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education",
+    "arts",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kent.ac.uk/courses/postgraduate/search",
+    "quote": "Subject categories Accounting and Finance Actuarial Science Architecture and Design Arts Biology Biomedical Science Business Chemistry Classics and Archaeology Computer Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Kent",
+  "name_uz": "Kent universiteti",
+  "city": "Canterbury",
+  "website": "https://www.kent.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Xalqaro biznes, Kompyuter fanlari, Iqtisodiyot, Huquq (LLB), Psixologiya, Farmatsiya; Magistratura: MBA, Kompyuter fanlari, Moliya, Ma'lumotlar fani.",
+  "value": {
+   "value_text": "BSc International Business (EN); BSc Computer Science (EN); BSc Economics (EN); LLB Law (EN); BSc Psychology (EN); MPharm Pharmacy (EN); MBA (EN); MSc Computer Science (EN); MSc Finance (EN); MSc Data Science (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc International Business (EN)",
+    "BSc Computer Science (EN)",
+    "BSc Economics (EN)",
+    "LLB Law (EN)",
+    "BSc Psychology (EN)",
+    "MPharm Pharmacy (EN)",
+    "MBA (EN)",
+    "MSc Computer Science (EN)",
+    "MSc Finance (EN)",
+    "MSc Data Science (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kent.ac.uk/courses/postgraduate/search",
+    "quote": "Computer Science Digital Media, Production and Technology Drama, Theatre and Performing Arts Ecology and Conservation Economics Education Engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kent.ac.uk/courses/undergraduate/865",
+    "quote": "Full-time (International) £21,950",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Kent",
+  "name_uz": "Kent universiteti",
+  "city": "Canterbury",
+  "website": "https://www.kent.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun bakalavr (masalan, Xalqaro biznes BSc) 2027-yil qabul: yiliga 21 950 GBP. Kent International Scholarships: magistraturaga 3 000–5 000 GBP, bakalavrga 5 000 GBP gacha chegirma.",
+  "value": {
+   "value_text": "International UG fee (BSc International Business, 2027 entry): GBP 21,950/year",
+   "number_min": 21950,
+   "number_max": 21950,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kent.ac.uk/courses/undergraduate/865",
+    "quote": "International panel Full-time (International) £21,950",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Kent",
+  "name_uz": "Kent universiteti",
+  "city": "Canterbury",
+  "website": "https://www.kent.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "Kent International Scholarships – avtomatik beriladigan o'qish haqi chegirmasi: Kent Business School magistraturasi 3 000 GBP, boshqa magistraturalar 5 000 GBP, bakalavr 5 000 GBP gacha; alohida ariza shart emas.",
+  "value": {
+   "value_text": "Kent International Scholarships: automatic tuition discounts (PGT GBP 3,000–5,000; UG up to GBP 5,000)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Kent International Scholarship (tuition discount, GBP 3,000–5,000)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kent.ac.uk/international/international-scholarships",
+    "quote": "Our Kent International Scholarships are guaranteed tuition fee discounts to international applicants who meet the criteria listed. There's no need to apply",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Kent",
+  "name_uz": "Kent universiteti",
+  "city": "Canterbury",
+  "website": "https://www.kent.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: A level BBB / IB 30 ball yoki ekvivalent; ingliz tili B2 – IELTS 6.0 (har bo'limdan kamida 5.5). Magistratura arizalari to'g'ridan-to'g'ri universitetga, ariza to'lovi yo'q.",
+  "value": {
+   "value_text": "UG: A level BBB / IB 30; English B2 (IELTS 6.0, min 5.5 each); PG direct application, no fee",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kent.ac.uk/courses/undergraduate/865",
+    "quote": "Examples: IELTS 6.0 with a minimum of 5.5 in each component",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kent.ac.uk/international/how-to-apply",
+    "quote": "There is no application fee required.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Kent",
+  "name_uz": "Kent universiteti",
+  "city": "Canterbury",
+  "website": "https://www.kent.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Sentabr 2027 qabuli: bakalavr va magistratura (taught) uchun ariza muddati 2027-yil 31-avgust. Yanvar 2027 qabuli ham mavjud (doktorantura uchun 2026-yil 1-oktyabr).",
+  "value": {
+   "value_text": "Sept 2027 intake: UG and PGT deadline 31 Aug 2027; January intake also available",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-08-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kent.ac.uk/international/international-admission-deadlines",
+    "quote": "31 August 2027 – Application Deadline for Undergraduate courses and Postgraduate taught courses",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Royal Holloway, University of London",
+  "name_uz": "London universiteti Royal Holloway",
+  "city": "Egham",
+  "website": "https://www.royalholloway.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar sahifasi: https://www.royalholloway.ac.uk/studying-here/international-students/",
+  "value": {
+   "value_text": "https://www.royalholloway.ac.uk/studying-here/international-students/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.royalholloway.ac.uk/studying-here/international-students/find-your-country/uzbekistan",
+    "quote": "Royal Holloway, University of London welcomes applications from students from Uzbekistan to join our growing international community.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Royal Holloway, University of London",
+  "name_uz": "London universiteti Royal Holloway",
+  "city": "Egham",
+  "website": "https://www.royalholloway.ac.uk/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 485-o'rin (teng)",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 485,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Royal_Holloway,_University_of_London",
+    "quote": "QS (2027) [ 59 ] 485=",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Royal Holloway, University of London",
+  "name_uz": "London universiteti Royal Holloway",
+  "city": "Egham",
+  "website": "https://www.royalholloway.ac.uk/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: tabiiy fanlar, biznes, IT/informatika, muhandislik, ijtimoiy fanlar, gumanitar fanlar, huquq, san'at.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "business",
+    "it",
+    "engineering",
+    "social_sciences",
+    "humanities",
+    "law",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.royalholloway.ac.uk/studying-here/fees-and-funding/scholarships",
+    "quote": "Biological Sciences Business School Classics Comparative Literature and Culture Computer Science Criminology Digital Media Arts Drama and Theatre Earth Sciences Economics Electronic Engineering English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Royal Holloway, University of London",
+  "name_uz": "London universiteti Royal Holloway",
+  "city": "Egham",
+  "website": "https://www.royalholloway.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Kompyuter fanlari, Elektron muhandislik, Iqtisodiyot, Biznes va menejment, Huquq (LLB), Psixologiya, Siyosatshunoslik va xalqaro munosabatlar, Matematika; Magistratura: Axborot xavfsizligi (MSc), Ma'lumotlar fani, Xalqaro munosabatlar.",
+  "value": {
+   "value_text": "BSc Computer Science (EN); BEng Electronic Engineering (EN); BSc Economics (EN); BSc Business and Management (EN); LLB Law (EN); BSc Psychology (EN); BA Politics and International Relations (EN); BSc Mathematics (EN); MSc Information Security (EN); MA International Relations (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Computer Science (EN)",
+    "BEng Electronic Engineering (EN)",
+    "BSc Economics (EN)",
+    "BSc Business and Management (EN)",
+    "LLB Law (EN)",
+    "BSc Psychology (EN)",
+    "BA Politics and International Relations (EN)",
+    "BSc Mathematics (EN)",
+    "MSc Information Security (EN)",
+    "MA International Relations (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.royalholloway.ac.uk/studying-here/fees-and-funding/scholarships",
+    "quote": "Information Security Law School Liberal Arts Mathematics Modern Languages Music Philosophy Physics and Astronomy Politics and International Relations Psychology",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Royal Holloway, University of London",
+  "name_uz": "London universiteti Royal Holloway",
+  "city": "Egham",
+  "website": "https://www.royalholloway.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun bakalavr (masalan, Kompyuter fanlari BSc, 2027/28): yiliga 27 900 GBP. Royal Holloway International Undergraduate Scholarship – har yili 3 000 GBP chegirma.",
+  "value": {
+   "value_text": "International UG fee (BSc Computer Science 2027/28): GBP 27,900/year",
+   "number_min": 27900,
+   "number_max": 27900,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.royalholloway.ac.uk/studying-here/undergraduate/computer-science/computer-science/",
+    "quote": "EU and international students tuition fee per year**: £27,900",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Royal Holloway, University of London",
+  "name_uz": "London universiteti Royal Holloway",
+  "city": "Egham",
+  "website": "https://www.royalholloway.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "Royal Holloway International Undergraduate Scholarship 2027 – har bir o'quv yili uchun 3 000 GBP o'qish haqi chegirmasi; Royal Holloway International Masters Scholarship ham mavjud.",
+  "value": {
+   "value_text": "International Undergraduate Scholarship (GBP 3,000/year fee reduction); International Masters Scholarship",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Royal Holloway International Undergraduate Scholarship (GBP 3,000/year)",
+    "Royal Holloway International Masters Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.royalholloway.ac.uk/studying-here/fees-and-funding/scholarships",
+    "quote": "Royal Holloway International Undergraduate Scholarship 2027 International Tuition fee reduction of £3,000 for each year of study",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Royal Holloway, University of London",
+  "name_uz": "London universiteti Royal Holloway",
+  "city": "Egham",
+  "website": "https://www.royalholloway.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: UCAS orqali; A level/IB bilan to'g'ridan-to'g'ri, O'zbekiston attestati bilan odatda International Foundation Year orqali. Magistratura: bakalavr diplomida odatda 70% va undan yuqori; doktorantura: GPA 3.0/4.0. IELTS 6.5 (har bo'limdan kamida 5.5) – masalan Kompyuter fanlari.",
+  "value": {
+   "value_text": "UG via UCAS (A level/IB direct, otherwise Foundation Year); Masters: usually 70%+ on Uzbek Diplomi; PhD GPA 3.0/4.0; IELTS 6.5 (min 5.5)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.royalholloway.ac.uk/studying-here/international-students/find-your-country/uzbekistan",
+    "quote": "Exact requirements will depend upon the programme, but departments will usually ask for 70% or above on Diplomi.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.royalholloway.ac.uk/studying-here/undergraduate/computer-science/computer-science/",
+    "quote": "IELTS: 6.5 overall. No subscore lower than 5.5.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Royal Holloway, University of London",
+  "name_uz": "London universiteti Royal Holloway",
+  "city": "Egham",
+  "website": "https://www.royalholloway.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura: yanvar 2027 qabuli – 2026-yil 7-dekabr; sentabr 2027 qabuli – xalqaro abituriyentlar uchun yakuniy muddat 2027-yil 20-avgust (erta muddatlar 27-iyun, 30-iyul). Bakalavr: UCAS muddatlari.",
+  "value": {
+   "value_text": "PG: Jan 2027 intake 7 Dec 2026; Sept 2027 final deadline for international applicants 20 Aug 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-08-20",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.royalholloway.ac.uk/studying-here/applying",
+    "quote": "The deadline for applying for courses starting in January 2027 is 7 December 2026.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.royalholloway.ac.uk/studying-here/applying",
+    "quote": "Final deadlines are 20 August 2027 for international applicants and 27 August 2027 for home applicants.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Swansea University",
+  "name_uz": "Suonsi universiteti",
+  "city": "Swansea",
+  "website": "https://www.swansea.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "O'zbekistonlik talabalar sahifasi: https://www.swansea.ac.uk/international-students/my-country/uzbekistan/",
+  "value": {
+   "value_text": "https://www.swansea.ac.uk/international-students/my-country/uzbekistan/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.swansea.ac.uk/international-students/my-country/uzbekistan/",
+    "quote": "Swansea University has a growing Uzbek student body and looks forward to more students joining our vibrant community.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Swansea University",
+  "name_uz": "Suonsi universiteti",
+  "city": "Swansea",
+  "website": "https://www.swansea.ac.uk/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 322-o'rin (teng)",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 322,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Swansea_University",
+    "quote": "QS (2027) [ 65 ] 322=",
+    "language": "en"
+   },
+   {
+    "url": "https://www.swansea.ac.uk/international-students/my-country/uzbekistan/",
+    "quote": "In the top 350 in the world QS World University Rankings 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Swansea University",
+  "name_uz": "Suonsi universiteti",
+  "city": "Swansea",
+  "website": "https://www.swansea.ac.uk/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, IT/informatika, tibbiyot, biznes, tabiiy fanlar, ijtimoiy fanlar, gumanitar fanlar, huquq, ta'lim.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "medicine",
+    "business",
+    "natural_sciences",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.swansea.ac.uk/postgraduate/taught/",
+    "quote": "MSc Computer Science",
+    "language": "en"
+   },
+   {
+    "url": "https://www.swansea.ac.uk/postgraduate/taught/",
+    "quote": "MSc International Commercial Law",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Swansea University",
+  "name_uz": "Suonsi universiteti",
+  "city": "Swansea",
+  "website": "https://www.swansea.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): Aerokosmik muhandislik, Kimyo muhandisligi, Kompyuter fanlari, Moliyaviy texnologiyalar, Sog'liqni saqlash ma'lumotlar fani, Xalqaro biznes, Xalqaro tijorat huquqi, Iqtisodiyot; Bakalavr: Kompyuter fanlari, Muhandislik, Tibbiy fanlar.",
+  "value": {
+   "value_text": "MSc Aerospace Engineering (EN); MSc Chemical Engineering (EN); MSc Computer Science (EN); MSc Financial Technology (EN); MSc Health Data Science (EN); MSc International Business (EN); MSc International Commercial Law (EN); MSc Economics (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Aerospace Engineering (EN)",
+    "MSc Chemical Engineering (EN)",
+    "MSc Computer Science (EN)",
+    "MSc Financial Technology (EN)",
+    "MSc Health Data Science (EN)",
+    "MSc International Business (EN)",
+    "MSc International Commercial Law (EN)",
+    "MSc Economics (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.swansea.ac.uk/postgraduate/taught/",
+    "quote": "MSc Health Data Science",
+    "language": "en"
+   },
+   {
+    "url": "https://www.swansea.ac.uk/postgraduate/taught/",
+    "quote": "MSc International Business",
+    "language": "en"
+   },
+   {
+    "url": "https://www.swansea.ac.uk/postgraduate/taught/",
+    "quote": "MSc Financial Technology",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Swansea University",
+  "name_uz": "Suonsi universiteti",
+  "city": "Swansea",
+  "website": "https://www.swansea.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun magistratura (masalan, MSc Aerokosmik muhandislik, 1 yil): 2026-yil sentabr – 24 500 GBP, 2027-yil sentabr – 25 750 GBP. Bakalavr narxlari kurs sahifalarida. Xalqaro talabalar CAS olish uchun kamida 4 000 GBP depozit to'laydi.",
+  "value": {
+   "value_text": "International PGT fee (MSc Aerospace Engineering): GBP 24,500 (Sept 2026), GBP 25,750 (Sept 2027)",
+   "number_min": 24500,
+   "number_max": 25750,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.swansea.ac.uk/postgraduate/taught/aerospace-civil-electrical-mechanical-engineering/aerospace/msc-aerospace-engineering/",
+    "quote": "Start Date UK International September 2026 £ 12,100 £ 24,500 September 2027 £ 12,100 £ 25,750",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Swansea University",
+  "name_uz": "Suonsi universiteti",
+  "city": "Swansea",
+  "website": "https://www.swansea.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "Xalqaro bakalavr va magistratura stipendiyalari; O'zbekistonda yashovchi talabalar Thrive Bursary olishi mumkin – ariza shart emas, mezonlarga mos barcha talabalarga avtomatik beriladi.",
+  "value": {
+   "value_text": "International UG/PG scholarships; Thrive Bursary automatically awarded to eligible students domiciled in Uzbekistan",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Thrive Bursary (automatic, students from Uzbekistan)",
+    "International Undergraduate/Postgraduate Scholarships"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.swansea.ac.uk/international-students/my-country/uzbekistan/",
+    "quote": "Students domiciled in Uzbekistan may be eligible for a Thrive Bursary . There is no application process, as the bursary is automatically awarded to all eligible students who meet the criteria.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Swansea University",
+  "name_uz": "Suonsi universiteti",
+  "city": "Swansea",
+  "website": "https://www.swansea.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ariza Learner Gateway portali orqali (transkript va motivatsion xat). Ingliz tili: IELTS 6.5 (har bo'limdan 5.5) – masalan MSc Aerokosmik muhandislik. Javob 15 kungacha.",
+  "value": {
+   "value_text": "Apply via Learner Gateway (transcripts + personal statement); IELTS 6.5 (5.5 each) for e.g. MSc Aerospace Engineering",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.swansea.ac.uk/international-students/my-country/uzbekistan/",
+    "quote": "You will be required to send us your transcripts and a personal statement.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.swansea.ac.uk/postgraduate/taught/aerospace-civil-electrical-mechanical-engineering/aerospace/msc-aerospace-engineering/",
+    "quote": "the British Council IELTS test (with a score of at least 6.5 and 5.5 in each component)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Swansea University",
+  "name_uz": "Suonsi universiteti",
+  "city": "Swansea",
+  "website": "https://www.swansea.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Sentabr qabuli: magistratura uchun barcha shartlar (hujjatlar) 21-avgustgacha bajarilishi kerak (2027 qabuli: 2027-yil 21-avgust). Yanvar qabuli ham bor.",
+  "value": {
+   "value_text": "September intake: PGT document deadline 21 August (all conditions met)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-08-21",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.swansea.ac.uk/international-students/international-student-courses/how-to-apply/",
+    "quote": "Please note, the Postgraduate Taught document deadline is 21st August - all conditions must be met by this date",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Aston University",
+  "name_uz": "Aston universiteti",
+  "city": "Birmingham",
+  "website": "https://www.aston.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar sahifasi: https://www.aston.ac.uk/international",
+  "value": {
+   "value_text": "https://www.aston.ac.uk/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aston.ac.uk/international/scholarships",
+    "quote": "Recognising and supporting outstan",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Aston University",
+  "name_uz": "Aston universiteti",
+  "city": "Birmingham",
+  "website": "https://www.aston.ac.uk/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 416-o'rin (teng)",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 416,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Aston_University",
+    "quote": "Global rankings QS (2027) [ 49 ] 416=",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Aston University",
+  "name_uz": "Aston universiteti",
+  "city": "Birmingham",
+  "website": "https://www.aston.ac.uk/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: biznes, IT/informatika, muhandislik, tabiiy fanlar, tibbiyot, ijtimoiy fanlar, gumanitar fanlar, huquq.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "it",
+    "engineering",
+    "natural_sciences",
+    "medicine",
+    "social_sciences",
+    "humanities",
+    "law"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aston.ac.uk/study/courses/electronic-engineering-and-computer-science-meng",
+    "quote": "Courses by subject Audiology Biosciences Business Computer Science Cybersecurity Economics Engineering and Physical Sciences English Language and Literature History Law Mathematics Medicine Neuroscience Nursing Optometry Pharmacy Politics and International Relations Psychology",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Aston University",
+  "name_uz": "Aston universiteti",
+  "city": "Birmingham",
+  "website": "https://www.aston.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Elektron muhandislik va kompyuter fanlari (MEng), Kompyuter fanlari, Kiberxavfsizlik, Iqtisodiyot, Biznes, Farmatsiya, Optometriya, Psixologiya; Magistratura: Advanced Computer Science (MSc), MBA.",
+  "value": {
+   "value_text": "MEng Electronic Engineering and Computer Science (EN); BSc Computer Science (EN); BSc Cybersecurity (EN); BSc Economics (EN); BSc Business (EN); MPharm Pharmacy (EN); BSc Optometry (EN); BSc Psychology (EN); MSc Advanced Computer Science (EN); MBA (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MEng Electronic Engineering and Computer Science (EN)",
+    "BSc Computer Science (EN)",
+    "BSc Cybersecurity (EN)",
+    "BSc Economics (EN)",
+    "BSc Business (EN)",
+    "MPharm Pharmacy (EN)",
+    "BSc Optometry (EN)",
+    "BSc Psychology (EN)",
+    "MSc Advanced Computer Science (EN)",
+    "MBA (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aston.ac.uk/study/courses/electronic-engineering-and-computer-science-meng",
+    "quote": "Business Computer Science Cybersecurity Economics Engineering and Physical Sciences",
+    "language": "en"
+   },
+   {
+    "url": "https://www.aston.ac.uk/study/courses/electronic-engineering-and-computer-science-meng",
+    "quote": "UCAS code(s) GH64 Start date September 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Aston University",
+  "name_uz": "Aston universiteti",
+  "city": "Birmingham",
+  "website": "https://www.aston.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun bakalavr (MEng Elektron muhandislik va kompyuter fanlari, 2026/27): birinchi yil 22 575 GBP, amaliyot yili 2 500 GBP.",
+  "value": {
+   "value_text": "International UG fee (MEng EE & CS, 2026/27): GBP 22,575 first year",
+   "number_min": 22575,
+   "number_max": 22575,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aston.ac.uk/study/courses/electronic-engineering-and-computer-science-meng",
+    "quote": "International students (2026/27) First year tuition fee: £22,575**",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Aston University",
+  "name_uz": "Aston universiteti",
+  "city": "Birmingham",
+  "website": "https://www.aston.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "Sir Adrian Cadbury Chancellor's Scholarship (magistratura) – 10 000 GBP o'qish haqi chegirmasi; International Community Scholarship – depozitni muddatida to'lagan barcha xalqaro abituriyentlarga avtomatik chegirma (masalan, yanvar qabuli 4 000 GBP).",
+  "value": {
+   "value_text": "Sir Adrian Cadbury Chancellor's Scholarship (PGT, GBP 10,000); International Community Scholarship (automatic, e.g. GBP 4,000)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Sir Adrian Cadbury Chancellor's Scholarship (GBP 10,000)",
+    "International Community Scholarship (GBP 4,000 discount)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aston.ac.uk/international/scholarships",
+    "quote": "Scholarship value: £10,000 tuition fee reduction Who can apply: Open to self-funded international offer-holders on postgraduate taught course",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Aston University",
+  "name_uz": "Aston universiteti",
+  "city": "Birmingham",
+  "website": "https://www.aston.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: faqat UCAS orqali (akademik tavsiyanoma bilan), masalan MEng EE&CS uchun A level BBC; A level/IB/AP/SAT bo'lmasa – International Foundation Programme. Ingliz tili talablari alohida sahifada.",
+  "value": {
+   "value_text": "UG via UCAS only (with academic reference); e.g. A level BBC for MEng EE&CS",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aston.ac.uk/study/courses/electronic-engineering-and-computer-science-meng",
+    "quote": "In order to be considered you will need to submit a UCAS application as we do not accept direct applications and this must include an academic reference from your current institution.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.aston.ac.uk/study/courses/electronic-engineering-and-computer-science-meng",
+    "quote": "Entry requirements BBC Duration 4 years",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Aston University",
+  "name_uz": "Aston universiteti",
+  "city": "Birmingham",
+  "website": "https://www.aston.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr (2027 qabuli): UCAS teng ko'rib chiqish muddati – 2027-yil 13-yanvar. Magistratura: yanvar va sentabr qabullari (taklif xatidagi muddatlar).",
+  "value": {
+   "value_text": "UG 2027 entry: UCAS equal consideration deadline 13 Jan 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucas.com/advisers/help-and-training/toolkits/2027-cycle-toolkit",
+    "quote": "The January equal consideration date will be 13 January 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "SOAS University of London",
+  "name_uz": "London universiteti SOAS (Sharq va Afrika tadqiqotlari maktabi)",
+  "city": "London",
+  "website": "https://www.soas.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar sahifasi: https://www.soas.ac.uk/international",
+  "value": {
+   "value_text": "https://www.soas.ac.uk/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.soas.ac.uk/how-apply-postgraduate-study",
+    "quote": "We offer more than 200 postgraduate programmes",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "SOAS University of London",
+  "name_uz": "London universiteti SOAS (Sharq va Afrika tadqiqotlari maktabi)",
+  "city": "London",
+  "website": "https://www.soas.ac.uk/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 458-o'rin (teng)",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 458,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/SOAS_University_of_London",
+    "quote": "QS (2027) [ 61 ] 458=",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "SOAS University of London",
+  "name_uz": "London universiteti SOAS (Sharq va Afrika tadqiqotlari maktabi)",
+  "city": "London",
+  "website": "https://www.soas.ac.uk/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: gumanitar fanlar, ijtimoiy fanlar, huquq, biznes, san'at.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "social_sciences",
+    "law",
+    "business",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.soas.ac.uk/study/student-fees-and-funding/tuition-fees/postgraduate-taught-fees",
+    "quote": "Band 2: Finance, Management Home Overseas",
+    "language": "en"
+   },
+   {
+    "url": "https://www.soas.ac.uk/study/student-fees-and-funding/tuition-fees/postgraduate-taught-fees",
+    "quote": "Band 3: Law Home Overseas",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/SOAS_University_of_London",
+    "quote": "SOAS consists of three colleges and these are further divided into schools and departments.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "SOAS University of London",
+  "name_uz": "London universiteti SOAS (Sharq va Afrika tadqiqotlari maktabi)",
+  "city": "London",
+  "website": "https://www.soas.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): Xalqaro tadqiqotlar va diplomatiya, Rivojlanish iqtisodiyoti, Moliya, Menejment, Xalqaro huquq (LLM), Inson huquqlari, Siyosatshunoslik, Antropologiya, Osiyo/Yaqin Sharq tadqiqotlari. Bakalavr: Iqtisodiyot, Huquq (LLB), Xalqaro munosabatlar, Tillar va madaniyat.",
+  "value": {
+   "value_text": "MSc International Studies and Diplomacy (EN); MSc Development Economics (EN); MSc Finance (EN); MSc Management (EN); LLM International Law (EN); MA Human Rights (EN); BSc Economics (EN); LLB Law (EN); BA International Relations (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc International Studies and Diplomacy (EN)",
+    "MSc Development Economics (EN)",
+    "MSc Finance (EN)",
+    "MSc Management (EN)",
+    "LLM International Law (EN)",
+    "MA Human Rights (EN)",
+    "BSc Economics (EN)",
+    "LLB Law (EN)",
+    "BA International Relations (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.soas.ac.uk/study/student-fees-and-funding/tuition-fees/postgraduate-taught-fees",
+    "quote": "Band 4: International Studies and Di",
+    "language": "en"
+   },
+   {
+    "url": "https://www.soas.ac.uk/study/student-fees-and-funding/tuition-fees/postgraduate-taught-fees",
+    "quote": "Band 2: Finance, Management",
+    "language": "en"
+   },
+   {
+    "url": "https://www.soas.ac.uk/study/student-fees-and-funding/tuition-fees/postgraduate-taught-fees",
+    "quote": "Band 3: Law",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "SOAS University of London",
+  "name_uz": "London universiteti SOAS (Sharq va Afrika tadqiqotlari maktabi)",
+  "city": "London",
+  "website": "https://www.soas.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro (overseas) talabalar uchun 2027/28: bakalavr yiliga 24 730 GBP; magistratura – 25 320 GBP (asosiy fanlar), 26 000 GBP (Moliya, Menejment), 27 840 GBP (Huquq).",
+  "value": {
+   "value_text": "Overseas 2027/28: UG GBP 24,730; PGT GBP 25,320 (Band 1), 26,000 (Finance/Management), 27,840 (Law)",
+   "number_min": 24730,
+   "number_max": 27840,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.soas.ac.uk/study/student-fees-and-funding/tuition-fees/undergraduate-fees",
+    "quote": "Undergraduate – Full-time £10,050 £24,730",
+    "language": "en"
+   },
+   {
+    "url": "https://www.soas.ac.uk/study/student-fees-and-funding/tuition-fees/postgraduate-taught-fees",
+    "quote": "Band 1: all other subjects Home Overseas Full-time (over 1 or 2 years) £12,965 £25,320",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "SOAS University of London",
+  "name_uz": "London universiteti SOAS (Sharq va Afrika tadqiqotlari maktabi)",
+  "city": "London",
+  "website": "https://www.soas.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "2026-27 o'quv yili uchun 320 dan ortiq stipendiya (jami 4 mln GBP); xalqaro magistrantlarning har uchtasidan biri stipendiya olgan; SOAS Academic Excellence Scholarship: International.",
+  "value": {
+   "value_text": "Over 320 awards totalling GBP 4m for 2026-27; SOAS Academic Excellence Scholarship: International",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "SOAS Academic Excellence Scholarship: International",
+    "SOAS postgraduate taught scholarships (320+ awards)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.soas.ac.uk/study/fees-and-funding/scholarships-bursaries-and-awards/postgraduate-taught-scholarships",
+    "quote": "Over 320 awards totalling £4m being offered for the 2026-27 academic year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "SOAS University of London",
+  "name_uz": "London universiteti SOAS (Sharq va Afrika tadqiqotlari maktabi)",
+  "city": "London",
+  "website": "https://www.soas.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tili (to'g'ridan-to'g'ri qabul): IELTS Academic 6.5 (har bo'limdan 6.0) yoki Duolingo 120 va boshqa testlar. Magistraturaga faqat bitta dasturga ariza berish mumkin.",
+  "value": {
+   "value_text": "Direct entry English: IELTS 6.5 (6.0 each) or Duolingo 120; one PG programme per year",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.soas.ac.uk/international/english-language-requirements",
+    "quote": "IELTS Academic/for UKVI/ Online 6.5 6.0",
+    "language": "en"
+   },
+   {
+    "url": "https://www.soas.ac.uk/how-apply-postgraduate-study",
+    "quote": "You can only apply to and hold an offer for one postgraduate programme at SOAS per year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "SOAS University of London",
+  "name_uz": "London universiteti SOAS (Sharq va Afrika tadqiqotlari maktabi)",
+  "city": "London",
+  "website": "https://www.soas.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura: ariza muddati har yili 31-iyul (2027 qabuli – 2027-yil 31-iyul). Bakalavr: UCAS teng ko'rib chiqish muddati – 2027-yil 13-yanvar.",
+  "value": {
+   "value_text": "Masters deadline 31 July (2027: 31 Jul 2027); UG UCAS 13 Jan 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-07-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.soas.ac.uk/how-apply-postgraduate-study",
+    "quote": "The application deadline for Masters programmes is the 31st of July.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucas.com/advisers/help-and-training/toolkits/2027-cycle-toolkit",
+    "quote": "The January equal consideration date will be 13 January 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Northumbria University",
+  "name_uz": "Nortumbriya universiteti",
+  "city": "Newcastle upon Tyne",
+  "website": "https://www.northumbria.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar sahifasi: https://www.northumbria.ac.uk/international/",
+  "value": {
+   "value_text": "https://www.northumbria.ac.uk/international/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.northumbria.ac.uk/international/international-application-guide/",
+    "quote": "From key dates and deadlines to entry requirements based on your country, explore everything you need to consider before and during your application.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Northumbria University",
+  "name_uz": "Nortumbriya universiteti",
+  "city": "Newcastle upon Tyne",
+  "website": "https://www.northumbria.ac.uk/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 528-o'rin (teng)",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 528,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Northumbria_University",
+    "quote": "QS (2027) [ 42 ] 528=",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Northumbria University",
+  "name_uz": "Nortumbriya universiteti",
+  "city": "Newcastle upon Tyne",
+  "website": "https://www.northumbria.ac.uk/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: san'at, gumanitar fanlar, ijtimoiy fanlar, biznes, huquq, IT/informatika, muhandislik, tabiiy fanlar, tibbiyot, ta'lim.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "arts",
+    "humanities",
+    "social_sciences",
+    "business",
+    "law",
+    "it",
+    "engineering",
+    "natural_sciences",
+    "medicine",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.northumbria.ac.uk/study-at-northumbria/fees-funding/international-fees-funding/international-ug-fees/",
+    "quote": "Arts Courses £19,850 Design Courses £19,850 Humanities Courses £19,850 Social Science Courses £19,850 Business Courses £21,500 Law Courses £19,850",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Northumbria University",
+  "name_uz": "Nortumbriya universiteti",
+  "city": "Newcastle upon Tyne",
+  "website": "https://www.northumbria.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr va magistratura (ingliz tilida): Biznes va menejment, Kompyuter va axborot fanlari, Elektrotexnika, Mexanika va qurilish muhandisligi, Arxitektura, Huquq, Hamshiralik va sog'liqni saqlash, Dizayn, San'at; London kampusida biznes va IT magistraturalari.",
+  "value": {
+   "value_text": "BSc/MSc Business and Management (EN); BSc/MSc Computer and Information Sciences (EN); BEng Electrical Engineering (EN); BEng Mechanical Engineering (EN); BSc Architecture (EN); LLB Law (EN); BSc Nursing (EN); BA Design (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc/MSc Business and Management (EN)",
+    "BSc/MSc Computer and Information Sciences (EN)",
+    "BEng Electrical Engineering (EN)",
+    "BEng Mechanical Engineering (EN)",
+    "BSc Architecture (EN)",
+    "LLB Law (EN)",
+    "BSc Nursing (EN)",
+    "BA Design (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.northumbria.ac.uk/study-at-northumbria/fees-funding/international-fees-funding/international-ug-fees/",
+    "quote": "Computer and Information Science Courses £21,500",
+    "language": "en"
+   },
+   {
+    "url": "https://www.northumbria.ac.uk/study-at-northumbria/fees-funding/international-fees-funding/international-ug-fees/",
+    "quote": "Physics and Electrical Engineering Courses £21,500 Mechanical and Construction Engineering Courses £21,500",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Northumbria University",
+  "name_uz": "Nortumbriya universiteti",
+  "city": "Newcastle upon Tyne",
+  "website": "https://www.northumbria.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun 2027/28: bakalavr – yiliga 19 850 GBP (san'at, gumanitar, ijtimoiy fanlar, huquq) yoki 21 500 GBP (biznes, IT, muhandislik); magistratura (1 yil) – san'at/ijtimoiy fanlar 19 850 GBP.",
+  "value": {
+   "value_text": "International 2027/28: UG GBP 19,850–21,500/year; PGT arts/social sciences GBP 19,850",
+   "number_min": 19850,
+   "number_max": 21500,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.northumbria.ac.uk/study-at-northumbria/fees-funding/international-fees-funding/international-ug-fees/",
+    "quote": "Business Courses £21,500",
+    "language": "en"
+   },
+   {
+    "url": "https://www.northumbria.ac.uk/study-at-northumbria/fees-funding/international-fees-funding/international-masters-fees/",
+    "quote": "Arts, Design and Social Sciences Courses (1 year route) £19,850",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Northumbria University",
+  "name_uz": "Nortumbriya universiteti",
+  "city": "Newcastle upon Tyne",
+  "website": "https://www.northumbria.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tili: IELTS Academic, TOEFL iBT, PTE Academic, LanguageCert va boshqalar qabul qilinadi; mamlakatlar bo'yicha standart talablar sahifasi bor. Bakalavr – UCAS yoki to'g'ridan-to'g'ri, magistratura – to'g'ridan-to'g'ri ariza.",
+  "value": {
+   "value_text": "English: IELTS Academic, TOEFL iBT, PTE, LanguageCert etc.; country-specific entry requirements",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.northumbria.ac.uk/international/english-language-centre/acceptable-english-qualifications-1/",
+    "quote": "Recognised English Language Tests IELTS Academic Trinity College Integrated Skills in English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Northumbria University",
+  "name_uz": "Nortumbriya universiteti",
+  "city": "Newcastle upon Tyne",
+  "website": "https://www.northumbria.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Sentabr 2027 (xalqaro, bakalavr va magistratura): \"boshqa barcha mamlakatlar\" (O'zbekiston ham) uchun ariza muddati 2027-yil 10-avgust, depozit 13-avgust, CAS so'rovi 20-avgust. UCAS: 2027-yil 13-yanvar.",
+  "value": {
+   "value_text": "Sept 2027 international (all other markets): application 10 Aug 2027, deposit 13 Aug, CAS request 20 Aug; UCAS 13 Jan 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-08-10",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.northumbria.ac.uk/study-at-northumbria/admissions/application-deadlines-and-key-dates/",
+    "quote": "Application deadline 10 July 2027 10 August 2027 Deposit deadline 20 July 2027 13 August 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.northumbria.ac.uk/study-at-northumbria/admissions/application-deadlines-and-key-dates/",
+    "quote": "Apply via UCAS by 13 January 2027",
+    "language": "en"
+   }
+  ]
+ }
+]

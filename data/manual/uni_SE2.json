@@ -1,0 +1,1904 @@
+[
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Uppsala University",
+  "name_uz": "Uppsala universiteti",
+  "city": "Uppsala",
+  "website": "https://www.uu.se/en",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://www.uu.se/en/study/masters-studies",
+  "value": {
+   "value_text": "https://www.uu.se/en/study/masters-studies",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinsweden.se/university/uppsala-university",
+    "quote": "Location : Uppsala & Visby Founded : 1477 Students : 54000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Uppsala University",
+  "name_uz": "Uppsala universiteti",
+  "city": "Uppsala",
+  "website": "https://www.uu.se/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 93-o'rin (ARWU 2024: 88).",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 93,
+   "number_max": 93,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Uppsala_University",
+    "quote": "QS World [ 28 ] 93 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Uppsala University",
+  "name_uz": "Uppsala universiteti",
+  "city": "Uppsala",
+  "website": "https://www.uu.se/en",
+  "attribute": "fields_offered",
+  "value_uz": "tabiiy fanlar, IT/informatika, muhandislik, tibbiyot, biznes/iqtisodiyot, ijtimoiy fanlar, gumanitar fanlar, huquq, pedagogika (120 dan ortiq ingliz tilidagi magistratura yo'nalishi).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "it",
+    "engineering",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinsweden.se/university/uppsala-university",
+    "quote": "We offer over 120 Master’s specialisations taught in English that cover a wide range of scientific fields.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Uppsala_University",
+    "quote": "QS Rankings by broad subject area 2023: Broad subject area Uppsala's world rank Life Sciences & Medicine 77 Natural Sciences 120 Arts and Humanities 151",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Uppsala University",
+  "name_uz": "Uppsala universiteti",
+  "city": "Uppsala",
+  "website": "https://www.uu.se/en",
+  "attribute": "programs",
+  "value_uz": "Magistratura (120+ ingliz tilidagi yo'nalish): Computer Science, Data Science, Sustainable Management, Global Health, Bioinformatics, Economics, International Law, Physics. Bakalavr: cheklangan sondagi xalqaro dasturlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Computer Science (EN)",
+    "MSc Data Science (EN)",
+    "MSc Sustainable Management (EN)",
+    "MSc Global Health (EN)",
+    "MSc Bioinformatics (EN)",
+    "MSc Economics (EN)",
+    "LLM International Law (EN)",
+    "MSc Physics (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinsweden.se/university/uppsala-university",
+    "quote": "– Lativa, Master’s in Sustainable Management",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinsweden.se/university/uppsala-university",
+    "quote": "We offer over 120 Master’s specialisations taught in English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Uppsala University",
+  "name_uz": "Uppsala universiteti",
+  "city": "Uppsala",
+  "website": "https://www.uu.se/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr (magistratura uchun) yoki o'rta maktab attestati (bakalavr uchun) + dasturga xos talablar + ingliz tili English 6 (odatda IELTS Academic 6.5, har bo'lim ≥5.5). Ariza va hujjatlar universityadmissions.se orqali, ariza to'lovi 900 SEK.",
+  "value": {
+   "value_text": "Bachelor's degree + specific requirements + English 6 (≈IELTS 6.5); apply via universityadmissions.se.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+    "quote": "For most master's level courses and programmes, the requirement is also the equivalent of the Swedish upper secondary course English 6/English Level 2*.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Uppsala University",
+  "name_uz": "Uppsala universiteti",
+  "city": "Uppsala",
+  "website": "https://www.uu.se/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Asosiy qabul (avgust 2027): universityadmissions.se da ariza 16-oktabr 2026 da ochiladi, muddat — 15-yanvar 2027; hujjatlar va 900 SEK to'lov 1-fevralgacha. Har yili takrorlanadi.",
+  "value": {
+   "value_text": "Autumn 2027 intake: 16 Oct 2026 – 15 Jan 2027 via universityadmissions.se",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+    "quote": "16 October 2026 Application round opens 15 January 2027 Application deadline",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Stockholm University",
+  "name_uz": "Stokgolm universiteti",
+  "city": "Stockholm",
+  "website": "https://www.su.se/english/",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://www.su.se/english/education/how-to-apply",
+  "value": {
+   "value_text": "https://www.su.se/english/education/how-to-apply",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.su.se/english/education/how-to-apply/costs-fees-and-scholarships",
+    "quote": "The application fee is 900 SEK (Swedish kronor) and is paid directly to University Admissions in Sweden",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Stockholm University",
+  "name_uz": "Stokgolm universiteti",
+  "city": "Stockholm",
+  "website": "https://www.su.se/english/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida =147-o'rin (ARWU 2025: =100).",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 147,
+   "number_max": 147,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Stockholm_University",
+    "quote": "QS World [ 24 ] =147 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Stockholm University",
+  "name_uz": "Stokgolm universiteti",
+  "city": "Stockholm",
+  "website": "https://www.su.se/english/",
+  "attribute": "fields_offered",
+  "value_uz": "tabiiy fanlar, IT/informatika, ijtimoiy fanlar, gumanitar fanlar, huquq, biznes/iqtisodiyot, pedagogika.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "it",
+    "social_sciences",
+    "humanities",
+    "law",
+    "business",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinsweden.se/university/stockholm-university",
+    "quote": "We have more than 100 study programmes taught in English within a wide range of subject areas: science, social sciences, humanities and law.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Stockholm University",
+  "name_uz": "Stokgolm universiteti",
+  "city": "Stockholm",
+  "website": "https://www.su.se/english/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (100+ ingliz tilidagi dastur): Computer and Systems Sciences, Economics, Microbiology, Environmental Science, Physics, ijtimoiy fanlar va huquq (LLM) dasturlari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Computer and Systems Sciences (EN)",
+    "MSc Economics (EN)",
+    "MSc Microbiology (EN)",
+    "MSc Environmental Science (EN)",
+    "MSc Physics (EN)",
+    "MA Social Sciences programmes (EN)",
+    "LLM European Law (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinsweden.se/university/stockholm-university",
+    "quote": "We have more than 100 study programmes taught in English within a wide range of subject areas",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Stockholm University",
+  "name_uz": "Stokgolm universiteti",
+  "city": "Stockholm",
+  "website": "https://www.su.se/english/",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari: gumanitar/ijtimoiy fanlar/huquq — yiliga 90 000 SEK; tabiiy fanlar — yiliga 140 000 SEK (ayrim dasturlar boshqacha). Ariza to'lovi 900 SEK.",
+  "value": {
+   "value_text": "SEK 90,000/year (humanities, social sciences, law); SEK 140,000/year (sciences).",
+   "number_min": 90000,
+   "number_max": 140000,
+   "unit": "SEK/year",
+   "currency": "SEK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.su.se/english/education/how-to-apply/costs-fees-and-scholarships",
+    "quote": "The price per academic year for studies within the Humanities/Social Sciences/Law is SEK 90,000 and within the Sciences SEK 140,000.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Stockholm University",
+  "name_uz": "Stokgolm universiteti",
+  "city": "Stockholm",
+  "website": "https://www.su.se/english/",
+  "attribute": "university_scholarships",
+  "value_uz": "Stockholm University Scholarship Scheme (o'qish to'lovini qoplaydi) va SI stipendiyasi — grant berilsa to'langan to'lov to'liq qaytariladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Stockholm University Scholarship Scheme (tuition)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.su.se/english/education/how-to-apply/costs-fees-and-scholarships/faq-about-costs-fees-and-scholarships",
+    "quote": "FAQ about Costs, fees and scholarships",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Stockholm University",
+  "name_uz": "Stokgolm universiteti",
+  "city": "Stockholm",
+  "website": "https://www.su.se/english/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr (magistratura uchun) yoki o'rta maktab attestati (bakalavr uchun) + dasturga xos talablar + ingliz tili English 6 (odatda IELTS Academic 6.5, har bo'lim ≥5.5). Ariza va hujjatlar universityadmissions.se orqali, ariza to'lovi 900 SEK.",
+  "value": {
+   "value_text": "Bachelor's + specific + English 6.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+    "quote": "For most master's level courses and programmes, the requirement is also the equivalent of the Swedish upper secondary course English 6/English Level 2*.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Stockholm University",
+  "name_uz": "Stokgolm universiteti",
+  "city": "Stockholm",
+  "website": "https://www.su.se/english/",
+  "attribute": "application_deadlines",
+  "value_uz": "Asosiy qabul (avgust 2027): universityadmissions.se da ariza 16-oktabr 2026 da ochiladi, muddat — 15-yanvar 2027; hujjatlar va 900 SEK to'lov 1-fevralgacha. Har yili takrorlanadi.",
+  "value": {
+   "value_text": "Autumn 2027 intake: 16 Oct 2026 – 15 Jan 2027 via universityadmissions.se",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+    "quote": "16 October 2026 Application round opens 15 January 2027 Application deadline",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "University of Gothenburg",
+  "name_uz": "Gyoteborg universiteti",
+  "city": "Gothenburg",
+  "website": "https://www.gu.se/en",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://www.gu.se/en/study-in-gothenburg",
+  "value": {
+   "value_text": "https://www.gu.se/en/study-in-gothenburg",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gu.se/en/study-in-gothenburg/programs-and-courses/masters-programs",
+    "quote": "The University offers around 80 international master’s programs. All programs are taught in English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "University of Gothenburg",
+  "name_uz": "Gyoteborg universiteti",
+  "city": "Gothenburg",
+  "website": "https://www.gu.se/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 202-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 202,
+   "number_max": 202,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Gothenburg",
+    "quote": "QS World [ 9 ] 202 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "University of Gothenburg",
+  "name_uz": "Gyoteborg universiteti",
+  "city": "Gothenburg",
+  "website": "https://www.gu.se/en",
+  "attribute": "fields_offered",
+  "value_uz": "IT/informatika, biznes/iqtisodiyot, tabiiy fanlar, tibbiyot, pedagogika, ijtimoiy fanlar, gumanitar fanlar, huquq, san'at/dizayn.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "it",
+    "business",
+    "natural_sciences",
+    "medicine",
+    "education",
+    "social_sciences",
+    "humanities",
+    "law",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gu.se/en/study-in-gothenburg/programs-and-courses/masters-programs",
+    "quote": "AI, Computer Science and Technology",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gu.se/en/study-in-gothenburg/programs-and-courses/masters-programs",
+    "quote": "Business and Management Advance your career",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinsweden.se/university/university-of-gothenburg",
+    "quote": "We offer 80 international master’s programmes and 10 bachelor’s programmes",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "University of Gothenburg",
+  "name_uz": "Gyoteborg universiteti",
+  "city": "Gothenburg",
+  "website": "https://www.gu.se/en",
+  "attribute": "programs",
+  "value_uz": "Bakalavr: Computer Science and AI (3 yil). Magistratura (~80 dastur, ingliz tilida): Computer Science, Software and AI Engineering, Human-centered AI, Game Design and Technology, Economics, International Business and Trade, Logistics and Transport Management, Bioinformatics, Global Health, Public Health, Marine Science.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Computer Science and AI (EN)",
+    "MSc Computer Science (EN)",
+    "MSc Software and AI Engineering (EN)",
+    "MSc Human-centered Artificial Intelligence (EN)",
+    "MSc Game Design and Technology (EN)",
+    "MSc Economics (EN)",
+    "MSc International Business and Trade (EN)",
+    "MSc Logistics and Transport Management (EN)",
+    "MSc Bioinformatics (EN)",
+    "MSc Global Health (EN)",
+    "MSc Public Health (EN)",
+    "MSc Marine Science (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gu.se/en/study-in-gothenburg/programs-and-courses/masters-programs",
+    "quote": "Computer Science Digital Leadership Game Design and Technology Human-centered Artificial Intelligence Information Technology and Learning Language Technology Logic Software and AI Engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gu.se/en/study-in-gothenburg/programs-and-courses/masters-programs",
+    "quote": "International Business and Trade Management Marketing and Consumption Innovation & Industrial Management Knowledge Based Entrepreneurship Logistics and Transport Management",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gu.se/en/study-gothenburg/89cbbd49-68a1-11f1-a7a1-694995ee4bc9",
+    "quote": "Bachelor's Programme in Computer Science and AI",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "University of Gothenburg",
+  "name_uz": "Gyoteborg universiteti",
+  "city": "Gothenburg",
+  "website": "https://www.gu.se/en",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari (2027 qabul): MSc Computer Science — jami 294 000 SEK (2 yil, ~147 000 SEK/yil), birinchi to'lov 73 500 SEK; BSc Computer Science and AI — jami 441 000 SEK (3 yil). Ariza to'lovi 900 SEK.",
+  "value": {
+   "value_text": "MSc Computer Science 2027: SEK 294,000 total (~147,000/year); BSc CS&AI SEK 441,000 total (3 years).",
+   "number_min": 147000,
+   "number_max": 147000,
+   "unit": "SEK/year",
+   "currency": "SEK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gu.se/en/study-gothenburg/1695f3ae-964d-11f1-8158-f751c37a40ac",
+    "quote": "January 15 2027 Application code GU-86005 Curriculum Syllabus Tuition Full education cost: 294 000 SEK First payment: 73 500 SEK",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gu.se/en/study-gothenburg/89cbbd49-68a1-11f1-a7a1-694995ee4bc9",
+    "quote": "Full education cost: 441 000 SEK First payment: 73 500 SEK",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "University of Gothenburg",
+  "name_uz": "Gyoteborg universiteti",
+  "city": "Gothenburg",
+  "website": "https://www.gu.se/en",
+  "attribute": "university_scholarships",
+  "value_uz": "Gyoteborg universitetining to'lov to'lovchi talabalar uchun stipendiyalari (o'qish to'lovini qisman qoplaydi).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "University of Gothenburg scholarships for fee-paying students"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students",
+    "quote": "Scholarships for fee-paying students A scholarship can help cover the costs of your studies at the University of Gothenburg.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "University of Gothenburg",
+  "name_uz": "Gyoteborg universiteti",
+  "city": "Gothenburg",
+  "website": "https://www.gu.se/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr (magistratura uchun) yoki o'rta maktab attestati (bakalavr uchun) + dasturga xos talablar + ingliz tili English 6 (odatda IELTS Academic 6.5, har bo'lim ≥5.5). Ariza va hujjatlar universityadmissions.se orqali, ariza to'lovi 900 SEK.",
+  "value": {
+   "value_text": "Bachelor's + specific + English 6.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+    "quote": "For most master's level courses and programmes, the requirement is also the equivalent of the Swedish upper secondary course English 6/English Level 2*.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "University of Gothenburg",
+  "name_uz": "Gyoteborg universiteti",
+  "city": "Gothenburg",
+  "website": "https://www.gu.se/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Asosiy qabul (avgust 2027): universityadmissions.se da ariza 16-oktabr 2026 da ochiladi, muddat — 15-yanvar 2027; hujjatlar va 900 SEK to'lov 1-fevralgacha. Har yili takrorlanadi.",
+  "value": {
+   "value_text": "Autumn 2027 intake: 16 Oct 2026 – 15 Jan 2027 via universityadmissions.se",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+    "quote": "16 October 2026 Application round opens 15 January 2027 Application deadline",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gu.se/en/study-gothenburg/1695f3ae-964d-11f1-8158-f751c37a40ac",
+    "quote": "January 15 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Karolinska Institutet",
+  "name_uz": "Karolinska instituti",
+  "city": "Solna",
+  "website": "https://ki.se/en",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://education.ki.se/bachelors-masters-studies",
+  "value": {
+   "value_text": "https://education.ki.se/bachelors-masters-studies",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://education.ki.se/bachelors-masters-studies",
+    "quote": "Karolinska Institutet offers the widest range of medical education in Sweden",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Karolinska Institutet",
+  "name_uz": "Karolinska instituti",
+  "city": "Solna",
+  "website": "https://ki.se/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS umumiy reytingida qatnashmaydi (faqat ko'p fakultetli universitetlarni baholaydi); THE 2024 reytingida 50-o'rin.",
+  "value": {
+   "value_text": "THE 2024",
+   "number_min": 50,
+   "number_max": 50,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Karolinska_Institutet",
+    "quote": "THE World [ 15 ] 50 (2024)",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Karolinska_Institutet",
+    "quote": "The Karolinska Institute is not listed in the overall QS World University Rankings since it only ranks multi-faculty universities.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Karolinska Institutet",
+  "name_uz": "Karolinska instituti",
+  "city": "Solna",
+  "website": "https://ki.se/en",
+  "attribute": "fields_offered",
+  "value_uz": "tibbiyot, sog'liqni saqlash, hayot fanlari (biomeditsina), sog'liq iqtisodiyoti.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine",
+    "natural_sciences",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinsweden.se/university/karolinska-institutet",
+    "quote": "We offer 11 global master’s programmes and one global bachelor’s programme in the fields of public health and life sciences, all taught in English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Karolinska Institutet",
+  "name_uz": "Karolinska instituti",
+  "city": "Solna",
+  "website": "https://ki.se/en",
+  "attribute": "programs",
+  "value_uz": "Magistratura (11 ta global dastur, ingliz tilida): Global Health, Health Economics Policy and Management, Public Health Sciences, Biomedicine, Bioentrepreneurship, Toxicology. Bakalavr: 1 ta global dastur.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Global Health (EN)",
+    "MSc Health Economics, Policy and Management (EN)",
+    "MSc Public Health Sciences (EN)",
+    "MSc Biomedicine (EN)",
+    "MSc Bioentrepreneurship (EN)",
+    "MSc Toxicology (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://education.ki.se/programme/masters-programme-in-global-health",
+    "quote": "Master's Programme in Global Health",
+    "language": "en"
+   },
+   {
+    "url": "https://education.ki.se/bachelors-masters-studies/programmes-and-courses/masters-programme-in-health-economics-policy-and-management",
+    "quote": "Master's Programme in Health Economics, Policy and Management",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinsweden.se/university/karolinska-institutet",
+    "quote": "We offer 11 global master’s programmes and one global bachelor’s programme",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Karolinska Institutet",
+  "name_uz": "Karolinska instituti",
+  "city": "Solna",
+  "website": "https://ki.se/en",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari: Global Health va Health Economics magistraturasi — jami 360 000 SEK (2 yil, 180 000 SEK/yil), birinchi to'lov 90 000 SEK. Ariza to'lovi 900 SEK.",
+  "value": {
+   "value_text": "MSc Global Health / Health Economics: SEK 360,000 total (SEK 180,000/year).",
+   "number_min": 180000,
+   "number_max": 180000,
+   "unit": "SEK/year",
+   "currency": "SEK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://education.ki.se/programme/masters-programme-in-global-health",
+    "quote": "Tuition fee Total amount: 360 000 SEK First instalment: 90 000 SEK",
+    "language": "en"
+   },
+   {
+    "url": "https://education.ki.se/bachelors-masters-studies/programmes-and-courses/masters-programme-in-health-economics-policy-and-management",
+    "quote": "Tuition fee Total amount: 360 000 SEK First instalment: 90 000 SEK",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Karolinska Institutet",
+  "name_uz": "Karolinska instituti",
+  "city": "Solna",
+  "website": "https://ki.se/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Kamida 180 kreditli bakalavr darajasi (dasturga mos soha), ingliz tili English 6 (IELTS 6.5), dasturga xos talablar; ariza universityadmissions.se orqali.",
+  "value": {
+   "value_text": "Bachelor's ≥180 credits + English 6.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://education.ki.se/programme/masters-programme-in-global-health",
+    "quote": "Proficiency in English equivalent to the Swedish upper secondary school course English 6/English level 2.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Karolinska Institutet",
+  "name_uz": "Karolinska instituti",
+  "city": "Solna",
+  "website": "https://ki.se/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Asosiy qabul (avgust 2027): universityadmissions.se da ariza 16-oktabr 2026 da ochiladi, muddat — 15-yanvar 2027; hujjatlar va 900 SEK to'lov 1-fevralgacha. Har yili takrorlanadi.",
+  "value": {
+   "value_text": "Autumn 2027 intake: 16 Oct 2026 – 15 Jan 2027 via universityadmissions.se",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+    "quote": "16 October 2026 Application round opens 15 January 2027 Application deadline",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Linköping University",
+  "name_uz": "Linchyoping universiteti",
+  "city": "Linköping",
+  "website": "https://liu.se/en",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://liu.se/en/education",
+  "value": {
+   "value_text": "https://liu.se/en/education",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinsweden.se/university/linkoping-university",
+    "quote": "Location : Linköping & Norrköping Founded : 1975",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Linköping University",
+  "name_uz": "Linchyoping universiteti",
+  "city": "Linköping",
+  "website": "https://liu.se/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida =308-o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 308,
+   "number_max": 308,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Link%C3%B6ping_University",
+    "quote": "QS World [ 24 ] =308 (2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Linköping University",
+  "name_uz": "Linchyoping universiteti",
+  "city": "Linköping",
+  "website": "https://liu.se/en",
+  "attribute": "fields_offered",
+  "value_uz": "muhandislik, IT/informatika, tabiiy fanlar, tibbiyot, pedagogika, ijtimoiy fanlar, gumanitar fanlar, biznes/iqtisodiyot.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "education",
+    "social_sciences",
+    "humanities",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinsweden.se/university/linkoping-university",
+    "quote": "Engineering (aeronautics, computer science, electronics, industrial, machine learning, mechanical) Environmental studies",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinsweden.se/university/linkoping-university",
+    "quote": "Education (adult learning, outdoor education) Social sciences and humanities (ageing, ethics and policy, computational social science, business administration, urban planning, migration studies)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Linköping University",
+  "name_uz": "Linchyoping universiteti",
+  "city": "Linköping",
+  "website": "https://liu.se/en",
+  "attribute": "programs",
+  "value_uz": "Magistratura (~30 ingliz tilidagi dastur): Statistics and Machine Learning, Aeronautical Engineering, Computer Science, Electronics, Industrial Engineering and Management, Mechanical Engineering, Sustainability Engineering, Science for Sustainable Development, Strategic Urban and Regional Planning, Computational Social Science. Bakalavr: Biomedicine.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Statistics and Machine Learning (EN)",
+    "MSc Aeronautical Engineering (EN)",
+    "MSc Computer Science (EN)",
+    "MSc Electronics Engineering (EN)",
+    "MSc Industrial Engineering and Management (EN)",
+    "MSc Mechanical Engineering (EN)",
+    "MSc Sustainability Engineering and Management (EN)",
+    "MSc Science for Sustainable Development (EN)",
+    "MSc Strategic Urban and Regional Planning (EN)",
+    "MSc Computational Social Science (EN)",
+    "BSc Biomedicine (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinsweden.se/university/linkoping-university",
+    "quote": "We offer some 30 English taught master’s programmes",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinsweden.se/university/linkoping-university",
+    "quote": "In addition, we offer one bachelor’s programmes in biomedicine.",
+    "language": "en"
+   },
+   {
+    "url": "https://liu.se/en/education/master-s-studies-close-to-business-world",
+    "quote": "Akshay from India, Master’s programme in Statistics and Machine Learning",
+    "language": "en"
+   },
+   {
+    "url": "https://liu.se/en/education/master-s-studies-close-to-business-world",
+    "quote": "Mohammad from Iran, Master’s programme in Strategic Urban and Regional Planning",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Linköping University",
+  "name_uz": "Linchyoping universiteti",
+  "city": "Linköping",
+  "website": "https://liu.se/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr (magistratura uchun) yoki o'rta maktab attestati (bakalavr uchun) + dasturga xos talablar + ingliz tili English 6 (odatda IELTS Academic 6.5, har bo'lim ≥5.5). Ariza va hujjatlar universityadmissions.se orqali, ariza to'lovi 900 SEK.",
+  "value": {
+   "value_text": "Bachelor's + specific + English 6.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+    "quote": "For most master's level courses and programmes, the requirement is also the equivalent of the Swedish upper secondary course English 6/English Level 2*.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Linköping University",
+  "name_uz": "Linchyoping universiteti",
+  "city": "Linköping",
+  "website": "https://liu.se/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Asosiy qabul (avgust 2027): universityadmissions.se da ariza 16-oktabr 2026 da ochiladi, muddat — 15-yanvar 2027; hujjatlar va 900 SEK to'lov 1-fevralgacha. Har yili takrorlanadi.",
+  "value": {
+   "value_text": "Autumn 2027 intake: 16 Oct 2026 – 15 Jan 2027 via universityadmissions.se",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+    "quote": "16 October 2026 Application round opens 15 January 2027 Application deadline",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Umeå University",
+  "name_uz": "Umeo universiteti",
+  "city": "Umeå",
+  "website": "https://www.umu.se/en/",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://www.umu.se/en/education/application-and-admission/",
+  "value": {
+   "value_text": "https://www.umu.se/en/education/application-and-admission/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.umu.se/en/education/studies/masters-programmes/",
+    "quote": "Umeå University offers a wide-range of one and two-year master's degree programmes - taught entirely in English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Umeå University",
+  "name_uz": "Umeo universiteti",
+  "city": "Umeå",
+  "website": "https://www.umu.se/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida =401-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 401,
+   "number_max": 401,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Ume%C3%A5_University",
+    "quote": "QS World [ 16 ] =401 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Umeå University",
+  "name_uz": "Umeo universiteti",
+  "city": "Umeå",
+  "website": "https://www.umu.se/en/",
+  "attribute": "fields_offered",
+  "value_uz": "tabiiy fanlar, IT/informatika, muhandislik, tibbiyot, biznes/iqtisodiyot, ijtimoiy fanlar, gumanitar fanlar, pedagogika, san'at/dizayn.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "it",
+    "engineering",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "education",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinsweden.se/university/umea-university",
+    "quote": "Choose from more than 40 master’s programmes and 4 bachelor’s programmes taught entirely in English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Umeå University",
+  "name_uz": "Umeo universiteti",
+  "city": "Umeå",
+  "website": "https://www.umu.se/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura: 40 dan ortiq ingliz tilidagi dastur (masalan, Environmental Science and Sustainability, Computing Science, Public Health, Molecular Biology, Business Administration); bakalavr: 4 ta ingliz tilidagi dastur.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Environmental Science and Sustainability (EN)",
+    "MSc Computing Science (EN)",
+    "MSc Public Health (EN)",
+    "MSc Molecular Biology (EN)",
+    "MSc Business Administration (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinsweden.se/university/umea-university",
+    "quote": "Choose from more than 40 master’s programmes and 4 bachelor’s programmes taught entirely in English",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinsweden.se/university/umea-university",
+    "quote": "global health and biotechnology",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Umeå University",
+  "name_uz": "Umeo universiteti",
+  "city": "Umeå",
+  "website": "https://www.umu.se/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr (magistratura uchun) yoki o'rta maktab attestati (bakalavr uchun) + dasturga xos talablar + ingliz tili English 6 (odatda IELTS Academic 6.5, har bo'lim ≥5.5). Ariza va hujjatlar universityadmissions.se orqali, ariza to'lovi 900 SEK.",
+  "value": {
+   "value_text": "Bachelor's + specific + English 6.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+    "quote": "For most master's level courses and programmes, the requirement is also the equivalent of the Swedish upper secondary course English 6/English Level 2*.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Umeå University",
+  "name_uz": "Umeo universiteti",
+  "city": "Umeå",
+  "website": "https://www.umu.se/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Asosiy qabul (avgust 2027): universityadmissions.se da ariza 16-oktabr 2026 da ochiladi, muddat — 15-yanvar 2027; hujjatlar va 900 SEK to'lov 1-fevralgacha. Har yili takrorlanadi.",
+  "value": {
+   "value_text": "Autumn 2027 intake: 16 Oct 2026 – 15 Jan 2027 via universityadmissions.se",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+    "quote": "16 October 2026 Application round opens 15 January 2027 Application deadline",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Luleå University of Technology",
+  "name_uz": "Lulea texnologiya universiteti",
+  "city": "Luleå",
+  "website": "https://www.ltu.se/en",
+  "attribute": "official_website",
+  "value_uz": "Dasturlar va qabul: https://www.ltu.se/en/education/master-and-bachelor-programmes",
+  "value": {
+   "value_text": "https://www.ltu.se/en/education/master-and-bachelor-programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ltu.se/en/education/master-and-bachelor-programmes",
+    "quote": "Welcome to Sweden's northernmost technical university!",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Luleå University of Technology",
+  "name_uz": "Lulea texnologiya universiteti",
+  "city": "Luleå",
+  "website": "https://www.ltu.se/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS umumiy reytingida yo'q; ARWU 2026: 601–700.",
+  "value": {
+   "value_text": "ARWU 2026",
+   "number_min": 601,
+   "number_max": 700,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Lule%C3%A5_University_of_Technology",
+    "quote": "ARWU World [ 7 ] 601-700 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Luleå University of Technology",
+  "name_uz": "Lulea texnologiya universiteti",
+  "city": "Luleå",
+  "website": "https://www.ltu.se/en",
+  "attribute": "fields_offered",
+  "value_uz": "muhandislik, IT/informatika, tabiiy fanlar, san'at/dizayn (konchilik, kosmik texnika, musiqa, o'yin ishlab chiqish).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinsweden.se/university/lulea-university-of-technology",
+    "quote": "such as AI and Data Science, Cyber Security, Spacecraft Design, Civil Engineering, Mining and Environmental Geoscience, as well as creative programmes in Music Performance and Game Development.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Luleå University of Technology",
+  "name_uz": "Lulea texnologiya universiteti",
+  "city": "Luleå",
+  "website": "https://www.ltu.se/en",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilidagi bakalavr va magistratura: AI and Data Science, Cyber Security, Spacecraft Design, Civil Engineering, Mining and Environmental Geoscience, Music Performance, Game Development.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc AI and Data Science (EN)",
+    "MSc Cyber Security (EN)",
+    "MSc Spacecraft Design (EN)",
+    "MSc Civil Engineering (EN)",
+    "MSc Mining and Environmental Geoscience (EN)",
+    "BA/MA Music Performance (EN)",
+    "BSc Game Development (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinsweden.se/university/lulea-university-of-technology",
+    "quote": "We offer international master’s and bachelor’s programmes in some of the world’s most in-demand fields, such as AI and Data Science, Cyber Security, Spacecraft Design",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Luleå University of Technology",
+  "name_uz": "Lulea texnologiya universiteti",
+  "city": "Luleå",
+  "website": "https://www.ltu.se/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr (magistratura uchun) yoki o'rta maktab attestati (bakalavr uchun) + dasturga xos talablar + ingliz tili English 6 (odatda IELTS Academic 6.5, har bo'lim ≥5.5). Ariza va hujjatlar universityadmissions.se orqali, ariza to'lovi 900 SEK.",
+  "value": {
+   "value_text": "Bachelor's + specific + English 6.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+    "quote": "For most master's level courses and programmes, the requirement is also the equivalent of the Swedish upper secondary course English 6/English Level 2*.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Luleå University of Technology",
+  "name_uz": "Lulea texnologiya universiteti",
+  "city": "Luleå",
+  "website": "https://www.ltu.se/en",
+  "attribute": "university_scholarships",
+  "value_uz": "LTU xalqaro talabalar uchun stipendiyalar (o'qish to'lovini qisman/to'liq qoplaydi).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "LTU scholarships for fee-paying students"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ltu.se/en/education/master-and-bachelor-programmes",
+    "quote": "We offer scholarships, tailored to different needs, and you could potentially qualify for one of them.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Luleå University of Technology",
+  "name_uz": "Lulea texnologiya universiteti",
+  "city": "Luleå",
+  "website": "https://www.ltu.se/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Asosiy qabul (avgust 2027): universityadmissions.se da ariza 16-oktabr 2026 da ochiladi, muddat — 15-yanvar 2027; hujjatlar va 900 SEK to'lov 1-fevralgacha. Har yili takrorlanadi.",
+  "value": {
+   "value_text": "Autumn 2027 intake: 16 Oct 2026 – 15 Jan 2027 via universityadmissions.se",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+    "quote": "16 October 2026 Application round opens 15 January 2027 Application deadline",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Stockholm School of Economics",
+  "name_uz": "Stokgolm iqtisodiyot maktabi",
+  "city": "Stockholm",
+  "website": "https://www.hhs.se/en/",
+  "attribute": "official_website",
+  "value_uz": "Magistratura: https://www.hhs.se/education/master/",
+  "value": {
+   "value_text": "https://www.hhs.se/education/master/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hhs.se/education/master/",
+    "quote": "We offer six two-year Master programs, all taught in English.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Stockholm School of Economics",
+  "name_uz": "Stokgolm iqtisodiyot maktabi",
+  "city": "Stockholm",
+  "website": "https://www.hhs.se/en/",
+  "attribute": "fields_offered",
+  "value_uz": "biznes, iqtisodiyot, moliya, davlat siyosati.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hhs.se/education/master/",
+    "quote": "We offer six two-year Master programs, all taught in English.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Stockholm School of Economics",
+  "name_uz": "Stokgolm iqtisodiyot maktabi",
+  "city": "Stockholm",
+  "website": "https://www.hhs.se/en/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr: Business and Economics, Retail Management. Magistratura (6 ta, ingliz tilida): Accounting Valuation and Financial Management, Business Innovation, Economics, Finance, International Business, Public Policy.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Business and Economics (EN)",
+    "BSc Retail Management (EN)",
+    "MSc Accounting, Valuation and Financial Management (EN)",
+    "MSc Business Innovation (EN)",
+    "MSc Economics (EN)",
+    "MSc Finance (EN)",
+    "MSc International Business (EN)",
+    "MSc Public Policy (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hhs.se/education/master/",
+    "quote": "Master programs Accounting, Valuation and Financial Management Business Innovation Economics Finance International Business Public Policy",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hhs.se/education/master/",
+    "quote": "Bachelor programs Business and Economics Retail Management",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Stockholm School of Economics",
+  "name_uz": "Stokgolm iqtisodiyot maktabi",
+  "city": "Stockholm",
+  "website": "https://www.hhs.se/en/",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari: BSc dasturi jami 360 000 SEK, MSc dasturi jami 360 000 SEK (2 yil, ~180 000 SEK/yil); PhD bepul.",
+  "value": {
+   "value_text": "BSc and MSc: SEK 360,000 per program.",
+   "number_min": 120000,
+   "number_max": 180000,
+   "unit": "SEK/year",
+   "currency": "SEK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hhs.se/education/information/tuition-and-fees/",
+    "quote": "BSc programs: SEK 360,000 per program if you are required to pay MSc programs : SEK 360,000 per program if you are required to pay",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Stockholm School of Economics",
+  "name_uz": "Stokgolm iqtisodiyot maktabi",
+  "city": "Stockholm",
+  "website": "https://www.hhs.se/en/",
+  "attribute": "university_scholarships",
+  "value_uz": "SSE EI dan tashqari talabalarga bir nechta 50% va cheklangan sondagi 100% o'qish to'lovi grantlarini beradi (BSc, MSc).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "SSE half tuition fee waivers",
+    "SSE full tuition fee waivers"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hhs.se/education/information/scholarships/",
+    "quote": "For non-EU/EEA/Swiss/Ukrainian citizens, SSE offers several half tuition fee waivers and a limited number of full tuition fee waivers.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Stockholm School of Economics",
+  "name_uz": "Stokgolm iqtisodiyot maktabi",
+  "city": "Stockholm",
+  "website": "https://www.hhs.se/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr darajasi, ingliz tili (English 6), GMAT/GRE kabi testlar (MSc uchun qabul qilingan testlar ro'yxati saytda); ariza universityadmissions.se orqali.",
+  "value": {
+   "value_text": "Bachelor's + English 6 + accepted tests (GMAT/GRE) for MSc.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+    "quote": "For most master's level courses and programmes, the requirement is also the equivalent of the Swedish upper secondary course English 6/English Level 2*.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Stockholm School of Economics",
+  "name_uz": "Stokgolm iqtisodiyot maktabi",
+  "city": "Stockholm",
+  "website": "https://www.hhs.se/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Asosiy qabul (avgust 2027): universityadmissions.se da ariza 16-oktabr 2026 da ochiladi, muddat — 15-yanvar 2027; hujjatlar va 900 SEK to'lov 1-fevralgacha. Har yili takrorlanadi.",
+  "value": {
+   "value_text": "Autumn 2027 intake: 16 Oct 2026 – 15 Jan 2027 via universityadmissions.se",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+    "quote": "16 October 2026 Application round opens 15 January 2027 Application deadline",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Jönköping University",
+  "name_uz": "Yonchyoping universiteti",
+  "city": "Jönköping",
+  "website": "https://ju.se/en",
+  "attribute": "official_website",
+  "value_uz": "https://ju.se/en (dasturlar: bakalavr va magistratura, ingliz tilida)",
+  "value": {
+   "value_text": "https://ju.se/en",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinsweden.se/university/jonkoping-university",
+    "quote": "Location : Jönköping Founded : 1977 Students : 11500",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Jönköping University",
+  "name_uz": "Yonchyoping universiteti",
+  "city": "Jönköping",
+  "website": "https://ju.se/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS da yo'q; THE 2024 reytingida 601–800.",
+  "value": {
+   "value_text": "THE 2024",
+   "number_min": 601,
+   "number_max": 800,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/J%C3%B6nk%C3%B6ping_University",
+    "quote": "In THE's World University Rankings 2024, it is ranked 601-800 globally, and 11th in Sweden.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Jönköping University",
+  "name_uz": "Yonchyoping universiteti",
+  "city": "Jönköping",
+  "website": "https://ju.se/en",
+  "attribute": "fields_offered",
+  "value_uz": "biznes/iqtisodiyot, muhandislik, IT/informatika, ijtimoiy fanlar, pedagogika, tibbiyot (sog'liqni saqlash fanlari, media, global tadqiqotlar).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "engineering",
+    "it",
+    "social_sciences",
+    "education",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinsweden.se/university/jonkoping-university",
+    "quote": "Programmes are offered within the following areas: Business and Management Economics Engineering (Production Systems, Product Development, Built Environment, Informatics, Computer Science) Global Studies Media Communication Education Child Studies Health Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Jönköping University",
+  "name_uz": "Yonchyoping universiteti",
+  "city": "Jönköping",
+  "website": "https://ju.se/en",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilidagi bakalavr va magistratura: Business and Management (JIBS, EQUIS+AACSB), Economics, Production Systems, Product Development, Informatics, Computer Science, Global Studies, Media Communication; tayyorlov (Pathway) dasturlari ham bor.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc International Management (EN)",
+    "MSc Management (EN)",
+    "MSc Production Systems (EN)",
+    "MSc Product Development (EN)",
+    "MSc Informatics (EN)",
+    "MSc Computer Science (EN)",
+    "MSc Global Studies (EN)",
+    "MSc Media Communication (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinsweden.se/university/jonkoping-university",
+    "quote": "Business and Management Economics Engineering (Production Systems, Product Development, Built Environment, Informatics, Computer Science)",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinsweden.se/university/jonkoping-university",
+    "quote": "FT also ranks our master’s in management among the top 100 globally.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Jönköping University",
+  "name_uz": "Yonchyoping universiteti",
+  "city": "Jönköping",
+  "website": "https://ju.se/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr (magistratura uchun) yoki o'rta maktab attestati (bakalavr uchun) + dasturga xos talablar + ingliz tili English 6 (odatda IELTS Academic 6.5, har bo'lim ≥5.5). Ariza va hujjatlar universityadmissions.se orqali, ariza to'lovi 900 SEK. Ingliz tili yetmasa — Pathway tayyorlov dasturlari.",
+  "value": {
+   "value_text": "Bachelor's + English 6; pathway programmes available.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+    "quote": "For most master's level courses and programmes, the requirement is also the equivalent of the Swedish upper secondary course English 6/English Level 2*.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinsweden.se/university/jonkoping-university",
+    "quote": "JU offers Pathway Programmes- preparatory programmes at various levels designed to help international students improve their English proficiency",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "SE",
+  "name": "Jönköping University",
+  "name_uz": "Yonchyoping universiteti",
+  "city": "Jönköping",
+  "website": "https://ju.se/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Asosiy qabul (avgust 2027): universityadmissions.se da ariza 16-oktabr 2026 da ochiladi, muddat — 15-yanvar 2027; hujjatlar va 900 SEK to'lov 1-fevralgacha. Har yili takrorlanadi.",
+  "value": {
+   "value_text": "Autumn 2027 intake: 16 Oct 2026 – 15 Jan 2027 via universityadmissions.se",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+    "quote": "16 October 2026 Application round opens 15 January 2027 Application deadline",
+    "language": "en"
+   }
+  ]
+ }
+]

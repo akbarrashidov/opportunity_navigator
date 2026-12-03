@@ -1,0 +1,989 @@
+[
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Salzburg",
+  "name_uz": "Zalsburg universiteti (Paris Lodron)",
+  "city": "Salzburg",
+  "website": "https://www.plus.ac.at/en/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.plus.ac.at/en/ (qabul — Studien- und Prüfungsabteilung)",
+  "value": {
+   "value_text": "https://www.plus.ac.at/en/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/university-of-salzburg",
+    "quote": "Faculty of Digital and Analytical Sciences | Faculty of Law, Business and Economics | Faculty of Natural and Life Sciences | Faculty of Social Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Salzburg",
+  "name_uz": "Zalsburg universiteti (Paris Lodron)",
+  "city": "Salzburg",
+  "website": "https://www.plus.ac.at/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida =650-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 650,
+   "number_max": 650,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Salzburg",
+    "quote": "QS World [ 3 ] =650 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Salzburg",
+  "name_uz": "Zalsburg universiteti (Paris Lodron)",
+  "city": "Salzburg",
+  "website": "https://www.plus.ac.at/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: gumanitar fanlar, IT, huquq, biznes, tabiiy fanlar, ijtimoiy fanlar, ta'lim, san'at.",
+  "value": {
+   "value_text": "humanities, it, law, business, natural_sciences, social_sciences, education, arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "it",
+    "law",
+    "business",
+    "natural_sciences",
+    "social_sciences",
+    "education",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/university-of-salzburg",
+    "quote": "Faculty of Catholic Theology | Faculty of Humanities | Faculty of Digital and Analytical Sciences | Faculty of Law, Business and Economics | Faculty of Natural and Life Sciences | Faculty of Social Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Salzburg",
+  "name_uz": "Zalsburg universiteti (Paris Lodron)",
+  "city": "Salzburg",
+  "website": "https://www.plus.ac.at/en/",
+  "attribute": "programs",
+  "value_uz": "Dasturlar (tanlangan): Artificial Intelligence, Data Science, Computer Science, Applied Geoinformatics, Copernicus Master in Digital Earth (EN), Digital Communication Leadership (EN), Human-Computer Interaction, Applied Image and Signal Processing, Business and Economics, Philosophy, Politics and Economics, European Union Studies, Molecular Biology, Psychology.",
+  "value": {
+   "value_text": "Selected programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Copernicus Master in Digital Earth (EN)",
+    "MA Digital Communication Leadership (EN)",
+    "MSc Data Science",
+    "MSc Artificial Intelligence",
+    "MSc Computer Science",
+    "MSc Applied Geoinformatics",
+    "MSc Human-Computer Interaction",
+    "MSc Applied Image and Signal Processing",
+    "BSc Business and Economics",
+    "BA Philosophy, Politics and Economics",
+    "MA European Union Studies",
+    "MSc Molecular Biology"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/university-of-salzburg",
+    "quote": "Communication Studies | Computer Science | Copernicus Master in Digital Earth | Data Science | Digital Communication Leadership | Digitalisation – Innovation – Society",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/university-of-salzburg",
+    "quote": "Applied Geoinformatics | Applied Image and Signal Processing | Artificial Intelligence",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Salzburg",
+  "name_uz": "Zalsburg universiteti (Paris Lodron)",
+  "city": "Salzburg",
+  "website": "https://www.plus.ac.at/en/",
+  "attribute": "tuition",
+  "value_uz": "Uchinchi davlat (EI dan tashqari) talabalari uchun barcha darajalarda semestriga 726,72 EUR (yiliga 1 453,44 EUR) + talabalar ittifoqi (ÖH) badali semestriga ~26 EUR. Stipendiya yoki hamkorlik dasturlari ishtirokchilari ozod qilinishi mumkin.",
+  "value": {
+   "value_text": "EUR 726.72 per semester for non-EU students (all levels) + ÖH fee ≈ EUR 26/semester",
+   "number_min": 1453.44,
+   "number_max": 1453.44,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/tuition-fees",
+    "quote": "For all other students from third countries (who hold a Residence Permit–Student ), a fee of €726.72 per semester is generally required.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.oesterreich.gv.at/en/themen/bildung_und_ausbildung/hochschulen/universitaet/Seite.160104",
+    "quote": "officially enrolled students from third countries with leave to remain in Austria as students in accordance with Section 64 NAG must pay fees of 726.72",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Salzburg",
+  "name_uz": "Zalsburg universiteti (Paris Lodron)",
+  "city": "Salzburg",
+  "website": "https://www.plus.ac.at/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: tan olinadigan attestat + nemis tili; magistratura: tegishli bakalavr diplomi; nemis tilidagi dasturlar uchun nemis tili, ingliz tilidagilar uchun ingliz tili sertifikati. Hujjatlar legallashtirilgan va tarjima qilingan bo'lishi kerak.",
+  "value": {
+   "value_text": "School-leaving certificate + German (bachelor); relevant bachelor's (master); language proof; legalised documents.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/application-and-admission",
+    "quote": "Students with non-EU/EEA school leaving certificate: Proof of nationality (photocopy of your passport) An equivalent secondary school leaving certificate German language proficiency",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Salzburg",
+  "name_uz": "Zalsburg universiteti (Paris Lodron)",
+  "city": "Salzburg",
+  "website": "https://www.plus.ac.at/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Umumiy muddat: qishki semestr — 5-sentyabr, yozgi semestr — 5-fevral; EI dan tashqari abituriyentlarga oldinroq topshirish tavsiya etiladi.",
+  "value": {
+   "value_text": "General: 5 Sep / 5 Feb",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-05",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/application-and-admission",
+    "quote": "At universities the closing dates for application for the winter semester are September 5 , and for the summer semester February 5 .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Montanuniversität Leoben",
+  "name_uz": "Leoben tog'-kon universiteti (Montanuniversität)",
+  "city": "Leoben",
+  "website": "https://www.unileoben.ac.at/en/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.unileoben.ac.at/en/",
+  "value": {
+   "value_text": "https://www.unileoben.ac.at/en/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/montanuniversitaet-leoben",
+    "quote": "Graduate Studies. Applied Geosciences | Geoenergy Engineering | Mining and Tunnelling | Raw Materials Engineering | International Master of Science in Advanced Mineral Resources",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Montanuniversität Leoben",
+  "name_uz": "Leoben tog'-kon universiteti (Montanuniversität)",
+  "city": "Leoben",
+  "website": "https://www.unileoben.ac.at/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, tabiiy fanlar, IT.",
+  "value": {
+   "value_text": "engineering, natural_sciences, it",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "natural_sciences",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/montanuniversitaet-leoben",
+    "quote": "Applied Geosciences | Energy Technology | Geoenergy Engineering | Mineral Resources Engineering | Materials Science and Technology | Industrial Data Science | Industrial Logistics | Mechanical Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Montanuniversität Leoben",
+  "name_uz": "Leoben tog'-kon universiteti (Montanuniversität)",
+  "city": "Leoben",
+  "website": "https://www.unileoben.ac.at/en/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr: Applied Geosciences, Energy Technology, Geoenergy Engineering, Mineral Resources Engineering, Materials Science and Technology, Industrial Data Science, Industrial Logistics, Mechanical Engineering, Recycling Technology, Metallurgy and Metal Recycling; Magistratura: Applied Geosciences, Geoenergy Engineering (EN), Mining and Tunnelling, Raw Materials Engineering, International MSc in Advanced Mineral Resources (EN).",
+  "value": {
+   "value_text": "Mining, materials, energy engineering",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Advanced Mineral Resources (EN, international)",
+    "MSc Geoenergy Engineering (EN)",
+    "MSc Applied Geosciences",
+    "MSc Mining and Tunnelling",
+    "MSc Raw Materials Engineering",
+    "BSc Energy Technology",
+    "BSc Materials Science and Technology",
+    "BSc Industrial Data Science",
+    "BSc Mechanical Engineering",
+    "BSc Metallurgy and Metal Recycling"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/montanuniversitaet-leoben",
+    "quote": "Undergraduate Studies. Applied Geosciences | Energy Technology | Geoenergy Engineering | Mineral Resources Engineering | Materials Science and Technology | Industrial Data Science | Industrial Logistics | Mechanical Engineering | Recycling Technology | Metallurgy and Metal Recycling",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/montanuniversitaet-leoben",
+    "quote": "Graduate Studies. Applied Geosciences | Geoenergy Engineering | Mining and Tunnelling | Raw Materials Engineering | International Master of Science in Advanced Mineral Resources",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Montanuniversität Leoben",
+  "name_uz": "Leoben tog'-kon universiteti (Montanuniversität)",
+  "city": "Leoben",
+  "website": "https://www.unileoben.ac.at/en/",
+  "attribute": "tuition",
+  "value_uz": "Uchinchi davlat (EI dan tashqari) talabalari uchun barcha darajalarda semestriga 726,72 EUR (yiliga 1 453,44 EUR) + talabalar ittifoqi (ÖH) badali semestriga ~26 EUR. Stipendiya yoki hamkorlik dasturlari ishtirokchilari ozod qilinishi mumkin.",
+  "value": {
+   "value_text": "EUR 726.72 per semester for non-EU students (all levels) + ÖH fee ≈ EUR 26/semester",
+   "number_min": 1453.44,
+   "number_max": 1453.44,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/tuition-fees",
+    "quote": "For all other students from third countries (who hold a Residence Permit–Student ), a fee of €726.72 per semester is generally required.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.oesterreich.gv.at/en/themen/bildung_und_ausbildung/hochschulen/universitaet/Seite.160104",
+    "quote": "officially enrolled students from third countries with leave to remain in Austria as students in accordance with Section 64 NAG must pay fees of 726.72",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Montanuniversität Leoben",
+  "name_uz": "Leoben tog'-kon universiteti (Montanuniversität)",
+  "city": "Leoben",
+  "website": "https://www.unileoben.ac.at/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: tan olinadigan attestat + nemis tili (aksariyat bakalavr dasturlari nemis tilida); magistratura: tegishli bakalavr diplomi + ingliz/nemis tili sertifikati; hujjatlar legallashtirilgan bo'lishi kerak.",
+  "value": {
+   "value_text": "School-leaving certificate + German; relevant bachelor's for master's; legalised documents.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/application-and-admission",
+    "quote": "Foreign documents (e.g. transcripts) have to be presented in the original (and in photocopy) and have to be legalised.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Montanuniversität Leoben",
+  "name_uz": "Leoben tog'-kon universiteti (Montanuniversität)",
+  "city": "Leoben",
+  "website": "https://www.unileoben.ac.at/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Umumiy muddat: qishki semestr — 5-sentyabr, yozgi semestr — 5-fevral.",
+  "value": {
+   "value_text": "General: 5 Sep / 5 Feb",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-05",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/application-and-admission",
+    "quote": "At universities the closing dates for application for the winter semester are September 5 , and for the summer semester February 5 .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Klagenfurt",
+  "name_uz": "Klagenfurt universiteti",
+  "city": "Klagenfurt",
+  "website": "https://www.aau.at/en/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.aau.at/en/",
+  "value": {
+   "value_text": "https://www.aau.at/en/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/university-of-klagenfurt",
+    "quote": "Arts, Humanities & Education | Management, Economics & Law | Social Sciences | Technical Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Klagenfurt",
+  "name_uz": "Klagenfurt universiteti",
+  "city": "Klagenfurt",
+  "website": "https://www.aau.at/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida =697-o'rin; THE 2026 — 601–800.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 697,
+   "number_max": 697,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Klagenfurt",
+    "quote": "QS World [ 20 ] =697 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Klagenfurt",
+  "name_uz": "Klagenfurt universiteti",
+  "city": "Klagenfurt",
+  "website": "https://www.aau.at/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: gumanitar fanlar, ta'lim, biznes, huquq, ijtimoiy fanlar, IT, muhandislik.",
+  "value": {
+   "value_text": "humanities, education, business, law, social_sciences, it, engineering",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "education",
+    "business",
+    "law",
+    "social_sciences",
+    "it",
+    "engineering"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/university-of-klagenfurt",
+    "quote": "Faculties and programmes Arts, Humanities & Education | Management, Economics & Law | Social Sciences | Technical Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Klagenfurt",
+  "name_uz": "Klagenfurt universiteti",
+  "city": "Klagenfurt",
+  "website": "https://www.aau.at/en/",
+  "attribute": "tuition",
+  "value_uz": "Uchinchi davlat (EI dan tashqari) talabalari uchun barcha darajalarda semestriga 726,72 EUR (yiliga 1 453,44 EUR) + talabalar ittifoqi (ÖH) badali semestriga ~26 EUR. Stipendiya yoki hamkorlik dasturlari ishtirokchilari ozod qilinishi mumkin.",
+  "value": {
+   "value_text": "EUR 726.72 per semester for non-EU students (all levels) + ÖH fee ≈ EUR 26/semester",
+   "number_min": 1453.44,
+   "number_max": 1453.44,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/tuition-fees",
+    "quote": "For all other students from third countries (who hold a Residence Permit–Student ), a fee of €726.72 per semester is generally required.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.oesterreich.gv.at/en/themen/bildung_und_ausbildung/hochschulen/universitaet/Seite.160104",
+    "quote": "officially enrolled students from third countries with leave to remain in Austria as students in accordance with Section 64 NAG must pay fees of 726.72",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Klagenfurt",
+  "name_uz": "Klagenfurt universiteti",
+  "city": "Klagenfurt",
+  "website": "https://www.aau.at/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: tan olinadigan attestat + nemis tili; magistratura: tegishli bakalavr; ingliz tilidagi magistraturalar (masalan, Artificial Intelligence and Cybersecurity, Information and Communications Engineering, Game Studies and Engineering, International Management) uchun ingliz tili sertifikati.",
+  "value": {
+   "value_text": "Relevant previous degree; English proof for English-taught master's.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/application-and-admission",
+    "quote": "For many programmes proof of proficiency in German is necessary and should also be included in the application documents",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Klagenfurt",
+  "name_uz": "Klagenfurt universiteti",
+  "city": "Klagenfurt",
+  "website": "https://www.aau.at/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Umumiy muddat: qishki semestr — 5-sentyabr, yozgi semestr — 5-fevral.",
+  "value": {
+   "value_text": "General: 5 Sep / 5 Feb",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-05",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/application-and-admission",
+    "quote": "At universities the closing dates for application for the winter semester are September 5 , and for the summer semester February 5 .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Medical University of Vienna",
+  "name_uz": "Vena tibbiyot universiteti",
+  "city": "Vienna",
+  "website": "https://www.meduniwien.ac.at/web/en/",
+  "attribute": "official_website",
+  "value_uz": "Tibbiyot/stomatologiya qabuli (MedAT): https://www.medizinstudieren.at/",
+  "value": {
+   "value_text": "https://www.medizinstudieren.at/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.medizinstudieren.at/",
+    "quote": "In order to study at a public medical university in Austria, it is required to pass the admission test (MedAT).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Medical University of Vienna",
+  "name_uz": "Vena tibbiyot universiteti",
+  "city": "Vienna",
+  "website": "https://www.meduniwien.ac.at/web/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: tibbiyot.",
+  "value": {
+   "value_text": "medicine",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/medical-university-of-vienna",
+    "quote": "Medicine degree programme | Dentistry degree programme | Medical Informatics master’s programme | Molecular Precision Medicine master's programme",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Medical University of Vienna",
+  "name_uz": "Vena tibbiyot universiteti",
+  "city": "Vienna",
+  "website": "https://www.meduniwien.ac.at/web/en/",
+  "attribute": "programs",
+  "value_uz": "Tibbiyot (Human Medicine, nemis tilida, 6 yil), Stomatologiya (Dentistry, nemis tilida), Magistratura: Medical Informatics, Molecular Precision Medicine; ko'plab ingliz tilidagi PhD dasturlari (Immunology, Neuroscience, Medical Physics va b.).",
+  "value": {
+   "value_text": "Medicine, Dentistry, MSc Medical Informatics, MSc Molecular Precision Medicine, PhD programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Diploma Human Medicine (DE)",
+    "Diploma Dentistry (DE)",
+    "MSc Medical Informatics",
+    "MSc Molecular Precision Medicine",
+    "PhD Immunology (EN)",
+    "PhD Neuroscience (EN)",
+    "PhD Medical Physics (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/medical-university-of-vienna",
+    "quote": "Medicine degree programme | Dentistry degree programme | Medical Informatics master’s programme | Molecular Precision Medicine master's programme",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Medical University of Vienna",
+  "name_uz": "Vena tibbiyot universiteti",
+  "city": "Vienna",
+  "website": "https://www.meduniwien.ac.at/web/en/",
+  "attribute": "tuition",
+  "value_uz": "Uchinchi davlat (EI dan tashqari) talabalari uchun barcha darajalarda semestriga 726,72 EUR (yiliga 1 453,44 EUR) + talabalar ittifoqi (ÖH) badali semestriga ~26 EUR. Stipendiya yoki hamkorlik dasturlari ishtirokchilari ozod qilinishi mumkin.",
+  "value": {
+   "value_text": "EUR 726.72 per semester for non-EU students (all levels) + ÖH fee ≈ EUR 26/semester",
+   "number_min": 1453.44,
+   "number_max": 1453.44,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/plan-your-studies/tuition-fees",
+    "quote": "For all other students from third countries (who hold a Residence Permit–Student ), a fee of €726.72 per semester is generally required.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.oesterreich.gv.at/en/themen/bildung_und_ausbildung/hochschulen/universitaet/Seite.160104",
+    "quote": "officially enrolled students from third countries with leave to remain in Austria as students in accordance with Section 64 NAG must pay fees of 726.72",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Medical University of Vienna",
+  "name_uz": "Vena tibbiyot universiteti",
+  "city": "Vienna",
+  "website": "https://www.meduniwien.ac.at/web/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Tibbiyot va stomatologiya uchun MedAT qabul imtihonidan o'tish shart; imtihon materiallari va testning o'zi faqat nemis tilida. O'rinlar kvota bilan taqsimlanadi (EI dan tashqari fuqarolar uchun juda kam o'rin). Nemis tili C1 talab qilinadi.",
+  "value": {
+   "value_text": "MedAT entrance exam required (German only); quota system; German proficiency.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.medizinstudieren.at/",
+    "quote": "Please note, that the preparatory materials for the MedAT as well as the admission test (instructions and questions) are solely available in German!",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Medical University of Vienna",
+  "name_uz": "Vena tibbiyot universiteti",
+  "city": "Vienna",
+  "website": "https://www.meduniwien.ac.at/web/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "MedAT uchun internetda ro'yxatdan o'tish har yili martda (2026-yil: 2-martdan mart oxirigacha); imtihon iyul oyida. Keyingi: taxminan 2027-yil mart oxiri.",
+  "value": {
+   "value_text": "MedAT online registration each March (2026: from 2 March to end of March)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.medizinstudieren.at/",
+    "quote": "Ab dem 2. März 2026 beginnt die Anmeldephase für die Aufnahmeverfahren 2026 für die Studienplätze der Studien",
+    "language": "de"
+   },
+   {
+    "url": "https://www.medizinstudieren.at/",
+    "quote": "Ende März endete die Anmeldefrist für eine Teilnahme an den gemeinsamen Aufnahmeverfahren der Medizinischen Universitäten in Wien, Innsbruck und Graz",
+    "language": "de"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Central European University",
+  "name_uz": "Markaziy Yevropa universiteti (CEU)",
+  "city": "Vienna",
+  "website": "https://www.ceu.edu/",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://www.ceu.edu/admissions",
+  "value": {
+   "value_text": "https://www.ceu.edu/admissions",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ceu.edu/admissions/master",
+    "quote": "Admission Round 1 Deadline: October 15, 2026 (23:59, Central European Time)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Central European University",
+  "name_uz": "Markaziy Yevropa universiteti (CEU)",
+  "city": "Vienna",
+  "website": "https://www.ceu.edu/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 239-o'rin; THE 2027 — 269-o'rin; siyosatshunoslik bo'yicha QS 45-o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 239,
+   "number_max": 239,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Central_European_University",
+    "quote": "It is ranked 239th in QS World University Rankings and 269th in Times Higher Education World University Rankings in 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Central European University",
+  "name_uz": "Markaziy Yevropa universiteti (CEU)",
+  "city": "Vienna",
+  "website": "https://www.ceu.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: ijtimoiy fanlar, gumanitar fanlar, huquq, biznes, IT.",
+  "value": {
+   "value_text": "social_sciences, humanities, law, business, it",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "social_sciences",
+    "humanities",
+    "law",
+    "business",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Central_European_University",
+    "quote": "Politics 45 Philosophy 51–100 Sociology 100 History 51–100 Social Policy and Administration 51–100 Anthropology 101–200 Law and Legal Studies",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Central European University",
+  "name_uz": "Markaziy Yevropa universiteti (CEU)",
+  "city": "Vienna",
+  "website": "https://www.ceu.edu/",
+  "attribute": "programs",
+  "value_uz": "Barchasi ingliz tilida. Magistratura: MA Public Policy, MA International Relations, MA/LLM Human Rights, LLM Global Business Law and Regulation, LLM Comparative Constitutional Law, MS Environmental Sciences and Policy, MS Finance and AI, MS Business Analytics and AI, MS Social Data Science, Master of Public Administration; Bakalavr: 2 ta BA dasturi (ingliz tilida).",
+  "value": {
+   "value_text": "English-taught master's (one- and two-year)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MA Public Policy (EN)",
+    "MA International Relations (EN)",
+    "MA Human Rights (EN)",
+    "LLM Human Rights (EN)",
+    "LLM Global Business Law and Regulation (EN)",
+    "LLM Comparative Constitutional Law (EN)",
+    "MS Environmental Sciences and Policy (EN)",
+    "MS Finance and AI (EN)",
+    "MS Business Analytics and AI (EN)",
+    "MS Social Data Science (EN)",
+    "Master of Public Administration (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ceu.edu/admissions/master",
+    "quote": "MS in Environmental Sciences and Policy, MA in Public Policy, MA and LLM in Human Rights, LLM in Global Business Law and Regulation, LLM in Comparative Constitutional Law, MS in Finance and MS in Business Analytics",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ceu.edu/admissions/tuition-fees",
+    "quote": "Master of Public Administration 14,500 EUR 7,250 EUR MS in Business Analytics and AI 15,000 EUR 7,500 EUR MS in Finance and AI 15,000 EUR",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Central European University",
+  "name_uz": "Markaziy Yevropa universiteti (CEU)",
+  "city": "Vienna",
+  "website": "https://www.ceu.edu/",
+  "attribute": "tuition",
+  "value_uz": "Xususiy universitet: bakalavr — yiliga 8 000 EUR; magistratura — yiliga 12 000 EUR (huquq 13 000, MPA 14 500, Business Analytics/Finance and AI 15 000 EUR); doktorantura 1-yil 15 000 EUR. Qo'shimcha: ÖH badali 52,40 EUR/yil, ro'yxatga olish 200 EUR, registratsiya to'lovi 500–3 000 EUR. Moliyaviy yordam (grant) keng beriladi.",
+  "value": {
+   "value_text": "Bachelor EUR 8,000/yr; Master EUR 12,000–15,000/yr; PhD year 1 EUR 15,000",
+   "number_min": 8000,
+   "number_max": 15000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ceu.edu/admissions/tuition-fees",
+    "quote": "Tuition Fee 4,000 EUR 8,000 EUR Payable in one or two installments",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ceu.edu/admissions/tuition-fees",
+    "quote": "Master's degree programs in Legal Studies 13,000 EUR 6,500 EUR Master of Public Administration 14,500 EUR 7,250 EUR",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Central European University",
+  "name_uz": "Markaziy Yevropa universiteti (CEU)",
+  "city": "Vienna",
+  "website": "https://www.ceu.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr diplomi (magistratura uchun), transkript, ingliz tili: IELTS Academic 6.5 (yoki TOEFL iBT 88, PTE 59, Cambridge C1 180), motivatsion xat, tavsiyanomalar. Barcha dasturlar kampusda o'qiladi.",
+  "value": {
+   "value_text": "Bachelor's, transcripts, English: IELTS 6.5 / TOEFL 88, statement, references",
+   "number_min": 6.5,
+   "number_max": 6.5,
+   "unit": "IELTS",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ceu.edu/admissions/master",
+    "quote": "IELTS (Academic; not older than two years at the time of application) 6.5",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "Central European University",
+  "name_uz": "Markaziy Yevropa universiteti (CEU)",
+  "city": "Vienna",
+  "website": "https://www.ceu.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/28 magistratura qabuli 4 bosqichda: 1-bosqich — 2026-yil 15-oktabr (barcha, moliyaviy yordam bilan); 2-bosqich — 2027-yil 2-fevral (viza talab qilinadigan 'visa-sensitive' mamlakatlardan tashqari); 3-bosqich — 2027-yil 15-aprel. O'zbekiston fuqarolariga 1-bosqichda topshirish tavsiya etiladi.",
+  "value": {
+   "value_text": "Round 1: 15 Oct 2026; Round 2: 2 Feb 2027 (not for visa-sensitive countries); Round 3: 15 Apr 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-02",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ceu.edu/admissions/master",
+    "quote": "Admission Round 2 Deadline: February 2, 2027 (23:59, Central European Time) Admission decisions: April 1 - 30, 2027 Application for CEU financial aid: open Applicable to: all applicants except those from visa-sensitive countries",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ceu.edu/admissions/master",
+    "quote": "Admission Round 1 Deadline: October 15, 2026 (23:59, Central European Time)",
+    "language": "en"
+   }
+  ]
+ }
+]

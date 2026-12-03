@@ -1,0 +1,672 @@
+[
+ {
+  "iso2": "BN",
+  "name": "Universiti Brunei Darussalam",
+  "name_uz": "Bruney Dorussalom universiteti (UBD)",
+  "city": "Bandar Seri Begawan",
+  "website": "https://ubd.edu.bn/",
+  "entity": "university",
+  "attribute": "official_website",
+  "value_uz": "Bakalavr to'lovlari va qabul: https://ubd.edu.bn/admission/undergraduate/ ; ariza portali Oasys.",
+  "value": {
+   "value_text": "https://ubd.edu.bn/admission/undergraduate/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/applying-university-brunei-all-you-need-know",
+    "quote": "UBD application portal (Oasys)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Universiti Brunei Darussalam",
+  "name_uz": "Bruney Dorussalom universiteti (UBD)",
+  "city": "Bandar Seri Begawan",
+  "website": "https://ubd.edu.bn/",
+  "entity": "university",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 367-o'rin (teng).",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 367,
+   "number_max": 367,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Universiti_Brunei_Darussalam",
+    "quote": "QS World [ 15 ] =367 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Universiti Brunei Darussalam",
+  "name_uz": "Bruney Dorussalom universiteti (UBD)",
+  "city": "Bandar Seri Begawan",
+  "website": "https://ubd.edu.bn/",
+  "entity": "university",
+  "attribute": "fields_offered",
+  "value_uz": "Biznes, tabiiy fanlar, tibbiyot, san'at, gumanitar fanlar, muhandislik, ijtimoiy fanlar, ta'lim.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "natural_sciences",
+    "medicine",
+    "arts",
+    "humanities",
+    "engineering",
+    "social_sciences",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/applying-university-brunei-all-you-need-know",
+    "quote": "offers undergraduate degrees in the fields of business, science, health science (including dentistry and medicine), arts and engineering.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Universiti Brunei Darussalam",
+  "name_uz": "Bruney Dorussalom universiteti (UBD)",
+  "city": "Bandar Seri Begawan",
+  "website": "https://ubd.edu.bn/",
+  "entity": "university",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida. Bakalavr (GenNEXT/GenBESTARI): biznes va iqtisodiyot, fanlar, san'at va gumanitar, Bachelor of Engineering, Bachelor of Pharmacy, Health Science (Nursing/Midwifery), Health Science in Medicine va Dentistry (3 yil Bruneyda + 3 yil UK/Irlandiya/Avstraliya hamkorlarida). Magistratura va PhD (kurs va tadqiqot asosida). UniBridge tayyorlov dasturi.",
+  "value": {
+   "value_text": "English-taught GenBESTARI bachelor programmes; BEng, BPharm, Health Science (Nursing/Midwifery, Medicine, Dentistry); master's and PhD; UniBridge pathway.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor GenBESTARI non-lab programmes – business, arts, social sciences (EN)",
+    "Bachelor GenBESTARI lab-based science programmes (EN)",
+    "Bachelor of Engineering (EN)",
+    "Bachelor of Pharmacy (Honours) (EN)",
+    "BHSc Nursing / Midwifery (EN)",
+    "BHSc (Honours) in Medicine (EN)",
+    "BHSc (Honours) in Dentistry (EN)",
+    "Master by coursework/research (EN)",
+    "PhD (EN)",
+    "UniBridge pathway (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ubd.edu.bn/admission/undergraduate/undergraduate-why-ubd/gennext-degree-programme/undergraduate-fees-funding/",
+    "quote": "[4 years] Bachelor of Pharmacy (Honours) Brunei Citizen and Permanent Resident B$36,000.00 International Student B$42,000.00 [4 years] Bachelor of Engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/applying-university-brunei-all-you-need-know",
+    "quote": "Dentistry and medicine students complete the first three years of their degree in Brunei and then go on to partner universities in the UK, Ireland or Australia for the final three years of their degre",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Universiti Brunei Darussalam",
+  "name_uz": "Bruney Dorussalom universiteti (UBD)",
+  "city": "Bandar Seri Begawan",
+  "website": "https://ubd.edu.bn/",
+  "entity": "university",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun dastur narxi (jami): GenBESTARI laboratoriyasiz bakalavr 16 500 BND, laboratoriyali 18 500 BND; Hamshiralik (3 yil) 30 000 BND; Tibbiyot (3 yil) 54 000 BND; Stomatologiya 60 000 BND; Farmatsiya va Muhandislik (4 yil) 42 000 BND. Yiliga taxminan 4 000–20 000 BND.",
+  "value": {
+   "value_text": "International programme fees: GenBESTARI non-lab BND 16,500, lab-based BND 18,500; Medicine (3 yrs) BND 54,000; Dentistry BND 60,000; Pharmacy/Engineering (4 yrs) BND 42,000.",
+   "number_min": 16500,
+   "number_max": 60000,
+   "unit": "BND/programme",
+   "currency": "BND",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ubd.edu.bn/admission/undergraduate/undergraduate-why-ubd/gennext-degree-programme/undergraduate-fees-funding/",
+    "quote": "GenBESTARI Non-Lab-Based Bachelor Degree Programmes Brunei Citizen and Permanent Resident B$12,000.00 International Students B$16,500.00 GenBESTARI Lab-Based Bachelor Degree Programmes Brunei Citizen and Permanent Resident B$14,000.00 International Students B$18,500.00",
+    "language": "en"
+   },
+   {
+    "url": "https://ubd.edu.bn/admission/undergraduate/undergraduate-why-ubd/gennext-degree-programme/undergraduate-fees-funding/",
+    "quote": "[3 years] Bachelor of Health Science (Honours) in Medicine Brunei Citizen and Permanent Resident B$30,000.00 International Student B$54,000.00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Universiti Brunei Darussalam",
+  "name_uz": "Bruney Dorussalom universiteti (UBD)",
+  "city": "Bandar Seri Begawan",
+  "website": "https://ubd.edu.bn/",
+  "entity": "university",
+  "attribute": "dorm_cost",
+  "value_uz": "Pullik talabalar uchun yotoqxona kuniga 10 BND (~300 BND/oy); BDGS stipendiatlari uchun bepul.",
+  "value": {
+   "value_text": "B$10/night for fee-paying students (~BND 300/month).",
+   "number_min": 300,
+   "number_max": 300,
+   "unit": "BND/month",
+   "currency": "BND",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ubd.edu.bn/admission/undergraduate/undergraduate-why-ubd/gennext-degree-programme/undergraduate-fees-funding/",
+    "quote": "Accommodation (for fee-paying students only) B$10.00 / night",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Universiti Brunei Darussalam",
+  "name_uz": "Bruney Dorussalom universiteti (UBD)",
+  "city": "Bandar Seri Begawan",
+  "website": "https://ubd.edu.bn/",
+  "entity": "university",
+  "attribute": "admission_requirements",
+  "value_uz": "Kamida 2–3 ta A-level (160–200 tariff ball) yoki 24 IB ball; muhandislik va sog'liqni saqlash uchun yuqoriroq. Talablarga mos kelmasa — UniBridge (2 ta A-level D baho yoki 22 IB). IELTS/TOEFL talab qilinishi mumkin. Qabul to'lovi 100 BND, ro'yxat 100 BND.",
+  "value": {
+   "value_text": "2–3 A levels (160–200 UCAS points) or 24 IB; higher for engineering/health; UniBridge pathway (2 A levels at D or 22 IB); IELTS/TOEFL may be required.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/applying-university-brunei-all-you-need-know",
+    "quote": "Minimum entry requirements start at two or three A levels (minimum of 160 to 200 tariff points) or 24 IBDP points, and increase for the engineering and health science programmes.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/applying-university-brunei-all-you-need-know",
+    "quote": "Students with two A levels at grade D or above or 22 IB points are eligible to apply for this.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Universiti Brunei Darussalam",
+  "name_uz": "Bruney Dorussalom universiteti (UBD)",
+  "city": "Bandar Seri Begawan",
+  "website": "https://ubd.edu.bn/",
+  "entity": "university",
+  "attribute": "university_scholarships",
+  "value_uz": "BDGS (IS) — xalqaro bakalavr va magistrlar uchun to'liq hukumat stipendiyasi; PhD uchun UBD Graduate Research Scholarship va UBD Bursary.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BDGS (IS) – full",
+    "UBD Graduate Research Scholarship (PhD)",
+    "UBD Bursary"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ubd.edu.bn/admission/undergraduate/undergraduate-why-ubd/gennext-degree-programme/undergraduate-fees-funding/",
+    "quote": "Doctor of Philosophy BDGS (LS) UBD Graduate Research Scholarship UBD Bursary",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Universiti Brunei Darussalam",
+  "name_uz": "Bruney Dorussalom universiteti (UBD)",
+  "city": "Bandar Seri Begawan",
+  "website": "https://ubd.edu.bn/",
+  "entity": "university",
+  "attribute": "application_deadlines",
+  "value_uz": "Xalqaro talabalar odatda iyul/avgust qabuliga ariza beradi; BDGS stipendiyasi uchun muddat har yili fevral boshi–o'rtasi (2026/27 uchun 15-fevral 2026; 2027/28 chaqiruvi hali e'lon qilinmagan, taxminan 2027-yil fevral). Pullik abituriyentlar universitet portali muddatlarini tekshirsin.",
+  "value": {
+   "value_text": "Scholarship deadline early/mid February for July/August intake (15 Feb 2026 for 2026/27).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/applying-university-brunei-all-you-need-know",
+    "quote": "the deadline for the foreign scholarships is the start of February for admission in July/August.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Universiti Teknologi Brunei",
+  "name_uz": "Bruney texnologiya universiteti (UTB)",
+  "city": "Bandar Seri Begawan",
+  "website": "https://www.utb.edu.bn/",
+  "entity": "university",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.utb.edu.bn/",
+  "value": {
+   "value_text": "https://www.utb.edu.bn/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Universiti_Teknologi_Brunei",
+    "quote": "Website www .utb .edu .bn",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Universiti Teknologi Brunei",
+  "name_uz": "Bruney texnologiya universiteti (UTB)",
+  "city": "Bandar Seri Begawan",
+  "website": "https://www.utb.edu.bn/",
+  "entity": "university",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 578-o'rin (teng); QS Asia 2025 da 134-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 578,
+   "number_max": 578,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Universiti_Teknologi_Brunei",
+    "quote": "QS World [ 17 ] =578 (2026) Regional – Overall QS Asia [ 18 ] =134 (2025)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Universiti Teknologi Brunei",
+  "name_uz": "Bruney texnologiya universiteti (UTB)",
+  "city": "Bandar Seri Begawan",
+  "website": "https://www.utb.edu.bn/",
+  "entity": "university",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, it, biznes, tabiiy fanlar, san'at.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "business",
+    "natural_sciences",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Universiti_Teknologi_Brunei",
+    "quote": "The UTB School of Business, the Faculty of Engineering, and the School of Computing and Informatics (SCI) all provide undergraduate and graduate academic programs.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Universiti Teknologi Brunei",
+  "name_uz": "Bruney texnologiya universiteti (UTB)",
+  "city": "Bandar Seri Begawan",
+  "website": "https://www.utb.edu.bn/",
+  "entity": "university",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: 20 ta bakalavr, 5 ta kurs asosidagi magistratura, tadqiqot magistraturasi va PhD. Bakalavr: Civil / Electrical & Electronic / Mechanical / Petroleum / Chemical Engineering, Computer Science / Computing & Informatics, Business (accounting, marketing, finance), Design, Applied Sciences & Mathematics.",
+  "value": {
+   "value_text": "English-taught: 20 bachelor's, 5 taught master's, research master's and PhD across Engineering, Computing & Informatics, Business, Design, Applied Sciences.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BEng Civil Engineering (EN)",
+    "BEng Electrical and Electronic Engineering (EN)",
+    "BEng Mechanical Engineering (EN)",
+    "BEng Petroleum Engineering (EN)",
+    "BSc Computer Science / Computing and Informatics (EN)",
+    "BBA Business (EN)",
+    "BA Design (EN)",
+    "MSc taught programmes (EN)",
+    "PhD (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Universiti_Teknologi_Brunei",
+    "quote": "Twenty undergraduate degrees, five taught master's degrees, master's by research degrees, and doctorate programs are available.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Universiti Teknologi Brunei",
+  "name_uz": "Bruney texnologiya universiteti (UTB)",
+  "city": "Bandar Seri Begawan",
+  "website": "https://www.utb.edu.bn/",
+  "entity": "university",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun yillik narx: biznes 8 000 BND, muhandislik 13 500 BND.",
+  "value": {
+   "value_text": "International: BND 8,000/yr (business) to BND 13,500/yr (engineering).",
+   "number_min": 8000,
+   "number_max": 13500,
+   "unit": "BND/year",
+   "currency": "BND",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/applying-university-brunei-all-you-need-know",
+    "quote": "Annual international tuition fees range from $8,000BND (roughly £4,700) a year for business degrees to $13,500BND (approximately £8,000) a year for engineering degrees.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Universiti Teknologi Brunei",
+  "name_uz": "Bruney texnologiya universiteti (UTB)",
+  "city": "Bandar Seri Begawan",
+  "website": "https://www.utb.edu.bn/",
+  "entity": "university",
+  "attribute": "admission_requirements",
+  "value_uz": "Kamida 2–3 ta A-level (180 tariff ball) yoki 24 IB ball; muhandislik uchun yuqoriroq; ta'lim tili ingliz (IELTS 6.0 yoki ekvivalent).",
+  "value": {
+   "value_text": "2–3 A levels (180 points) or 24 IB; higher for engineering; English medium.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/applying-university-brunei-all-you-need-know",
+    "quote": "Minimum entry requirements start at two to three A levels (minimum of 180 tariff points) or 24 IBDP points, and increase for engineering programmes. English is the main medium of instruction at UTB.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Universiti Teknologi Brunei",
+  "name_uz": "Bruney texnologiya universiteti (UTB)",
+  "city": "Bandar Seri Begawan",
+  "website": "https://www.utb.edu.bn/",
+  "entity": "university",
+  "attribute": "application_deadlines",
+  "value_uz": "Xalqaro talabalar odatda iyul/avgust qabuliga ariza beradi; BDGS stipendiyasi uchun muddat har yili fevral boshi–o'rtasi (2026/27 uchun 15-fevral 2026; 2027/28 chaqiruvi hali e'lon qilinmagan, taxminan 2027-yil fevral). Pullik abituriyentlar universitet portali muddatlarini tekshirsin.",
+  "value": {
+   "value_text": "Scholarship deadline early/mid February for July/August intake (15 Feb 2026 for 2026/27).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/applying-university-brunei-all-you-need-know",
+    "quote": "the deadline for the foreign scholarships is the start of February for admission in July/August.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Universiti Islam Sultan Sharif Ali",
+  "name_uz": "Sulton Sharif Ali islom universiteti (UNISSA)",
+  "city": "Bandar Seri Begawan",
+  "website": "https://www.unissa.edu.bn/",
+  "entity": "university",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.unissa.edu.bn/",
+  "value": {
+   "value_text": "https://www.unissa.edu.bn/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sultan_Sharif_Ali_Islamic_University",
+    "quote": "Website www .unissa .edu .bn",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Universiti Islam Sultan Sharif Ali",
+  "name_uz": "Sulton Sharif Ali islom universiteti (UNISSA)",
+  "city": "Bandar Seri Begawan",
+  "website": "https://www.unissa.edu.bn/",
+  "entity": "university",
+  "attribute": "fields_offered",
+  "value_uz": "Gumanitar fanlar, huquq, biznes, qishloq xo'jaligi, ijtimoiy fanlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "law",
+    "business",
+    "agriculture",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sultan_Sharif_Ali_Islamic_University",
+    "quote": "The faculties include the Faculty of Usuluddin, Faculty of Shariah and Law, Faculty of Arabic Language, Faculty of Islamic Economics and Finance, Faculty of Islamic Development Management, Faculty of Agriculture, and Faculty of Islamic Technology.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Universiti Islam Sultan Sharif Ali",
+  "name_uz": "Sulton Sharif Ali islom universiteti (UNISSA)",
+  "city": "Bandar Seri Begawan",
+  "website": "https://www.unissa.edu.bn/",
+  "entity": "university",
+  "attribute": "programs",
+  "value_uz": "Ingliz, arab va malay tillarida. Bakalavr: Shariah, Usuluddin, Arab tili, Islamic Finance/Business/Economics, Islomiy rivojlanish menejmenti, Qishloq xo'jaligi. Magistratura: Master of Usuluddin, Master of Laws, Master of Arabic Language, Master of Islamic Banking and Finance, Master of Halal Science.",
+  "value": {
+   "value_text": "EN/AR/MS: Bachelor of Shariah, Usuluddin, Arabic, Islamic finance/business/economics; Master of Usuluddin, LLM, MA Arabic, Islamic Banking & Finance, Halal Science.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Shariah (AR/MS)",
+    "Bachelor of Usuluddin (AR/MS)",
+    "BA Arabic Language (AR)",
+    "BSc Islamic Finance / Business / Economics (EN)",
+    "Master of Usuluddin",
+    "Master of Laws",
+    "Master of Arabic Language (AR)",
+    "Master of Islamic Banking and Finance (EN)",
+    "Master of Halal Science (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.scholarshipscentral.com/blog/brunei-darussalam-government-scholarship",
+    "quote": "Bachelor of Shariah. Master of Usuluddin. Master of Laws. Master of Arabic Language. Master of Islamic Banking and Finance. Master of Halal Science.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/applying-university-brunei-all-you-need-know",
+    "quote": "The languages of instruction are English, Arabic and Malay, depending on the course.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Universiti Islam Sultan Sharif Ali",
+  "name_uz": "Sulton Sharif Ali islom universiteti (UNISSA)",
+  "city": "Bandar Seri Begawan",
+  "website": "https://www.unissa.edu.bn/",
+  "entity": "university",
+  "attribute": "tuition",
+  "value_uz": "Islomiy moliya, biznes va iqtisodiyot bakalavriati uchun yiliga ~12 000 BND.",
+  "value": {
+   "value_text": "~BND 12,000/year for bachelor's in Islamic finance, business and economics.",
+   "number_min": 12000,
+   "number_max": 12000,
+   "unit": "BND/year",
+   "currency": "BND",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/applying-university-brunei-all-you-need-know",
+    "quote": "Annual tuition fees for bachelor’s degrees in Islamic finance, business and economics are $12,000 (approximately £7,000) per year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Universiti Islam Sultan Sharif Ali",
+  "name_uz": "Sulton Sharif Ali islom universiteti (UNISSA)",
+  "city": "Bandar Seri Begawan",
+  "website": "https://www.unissa.edu.bn/",
+  "entity": "university",
+  "attribute": "admission_requirements",
+  "value_uz": "Talablar kursga qarab; kamida 2 ta A-level (160 tariff ball) yoki 24 IB ball. Arab tilidagi dasturlar uchun arab tili bilimi.",
+  "value": {
+   "value_text": "Course-dependent; minimum two A levels (160 points) or 24 IB.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/applying-university-brunei-all-you-need-know",
+    "quote": "Entry requirements vary depending on the course but students can receive offers with a minimum of two A levels (minimum of 160 tariff points) or 24 points at IB.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "iso2": "BN",
+  "name": "Universiti Islam Sultan Sharif Ali",
+  "name_uz": "Sulton Sharif Ali islom universiteti (UNISSA)",
+  "city": "Bandar Seri Begawan",
+  "website": "https://www.unissa.edu.bn/",
+  "entity": "university",
+  "attribute": "application_deadlines",
+  "value_uz": "Xalqaro talabalar odatda iyul/avgust qabuliga ariza beradi; BDGS stipendiyasi uchun muddat har yili fevral boshi–o'rtasi (2026/27 uchun 15-fevral 2026; 2027/28 chaqiruvi hali e'lon qilinmagan, taxminan 2027-yil fevral). Pullik abituriyentlar universitet portali muddatlarini tekshirsin.",
+  "value": {
+   "value_text": "Scholarship deadline early/mid February for July/August intake (15 Feb 2026 for 2026/27).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/applying-university-brunei-all-you-need-know",
+    "quote": "the deadline for the foreign scholarships is the start of February for admission in July/August.",
+    "language": "en"
+   }
+  ]
+ }
+]

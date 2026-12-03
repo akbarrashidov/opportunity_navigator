@@ -1,0 +1,871 @@
+[
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "Trinity College Dublin",
+  "name_uz": "Dublin Triniti kolleji (TCD)",
+  "city": "Dublin",
+  "website": "https://www.tcd.ie/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.tcd.ie/; xalqaro arizalar: https://tcd.ie/study/international/how-to-apply",
+  "value": {
+   "value_text": "https://tcd.ie/study/international/how-to-apply",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tcd.ie/study/international/how-to-apply",
+    "quote": "The  deadline for receipt of Non-EU Undergraduate Applications is June 30th.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "Trinity College Dublin",
+  "name_uz": "Dublin Triniti kolleji (TCD)",
+  "city": "Dublin",
+  "website": "https://www.tcd.ie/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 75-o'rin (Irlandiyada 1-o'rin).",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 75,
+   "number_max": 75,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Trinity_College_Dublin",
+    "quote": "QS World [ 195 ] 75 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "Trinity College Dublin",
+  "name_uz": "Dublin Triniti kolleji (TCD)",
+  "city": "Dublin",
+  "website": "https://www.tcd.ie/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, tibbiyot va sog'liq, biznes, ijtimoiy fanlar, gumanitar fanlar, tabiiy fanlar, IT, huquq.",
+  "value": {
+   "value_text": "Engineering, health/medicine, business, social sciences, humanities, science, law.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "natural_sciences",
+    "it",
+    "law"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hotcoursesabroad.com/study-in-ireland/student-finances/tuition-fees-in-ireland/",
+    "quote": "Engineering Health sciences and medicine Business and management Social sciences Humanities Trinity College Dublin 29,570 26,880 – 60,000 20,630 – 22,580 22,580 22,580",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Trinity_College_Dublin",
+    "quote": "At postgraduate level, Trinity offers a range of taught and research degrees in all faculties.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "Trinity College Dublin",
+  "name_uz": "Dublin Triniti kolleji (TCD)",
+  "city": "Dublin",
+  "website": "https://www.tcd.ie/",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari talabalar: bakalavr yiliga ~22 580–29 570 EUR (muhandislik 29 570; biznes 20 630–22 580; tibbiyot 60 000 gacha); magistratura ~16 960–28 440 EUR. Ariza to'lovi 55 EUR.",
+  "value": {
+   "value_text": "Non-EU UG EUR 22,580-29,570 (medicine up to 60,000); PG master EUR 16,960-28,440.",
+   "number_min": 16960,
+   "number_max": 29570,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hotcoursesabroad.com/study-in-ireland/student-finances/tuition-fees-in-ireland/",
+    "quote": "Trinity College Dublin 22,580 – 29,570 University College Dublin",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tcd.ie/study/international/welcome/cost-of-living/",
+    "quote": "There is also an online application fee of €55 per course .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "Trinity College Dublin",
+  "name_uz": "Dublin Triniti kolleji (TCD)",
+  "city": "Dublin",
+  "website": "https://www.tcd.ie/",
+  "attribute": "application_deadlines",
+  "value_uz": "EI dan tashqari bakalavr: portal 1-noyabrda ochiladi; ustuvor muddat 1-fevral (qaror 1-aprelgacha); yakuniy muddat 30-iyun (1-maydan keyin rolling). Tibbiyot, stomatologiya, musiqa, drama — 1-fevral. Keyingi: 2027-yil 1-fevral (ustuvor).",
+  "value": {
+   "value_text": "Non-EU UG: priority 1 Feb, final 30 Jun; Medicine/Dental/Music/Drama 1 Feb.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tcd.ie/study/international/how-to-apply",
+    "quote": "Application Portal opens November 1st Final deadline for Application June 30th February 1st is Priority Deadline* to receive a decision by  April 1st.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "Trinity College Dublin",
+  "name_uz": "Dublin Triniti kolleji (TCD)",
+  "city": "Dublin",
+  "website": "https://www.tcd.ie/",
+  "attribute": "admission_requirements",
+  "value_uz": "EI dan tashqari arizachilar my.tcd.ie portali orqali bevosita ariza beradi: transkriptlar, ingliz tili sertifikati (odatda IELTS/TOEFL), 2 ta tavsiyanoma, pasport nusxasi; ariza to'lovi 55 EUR. Fond (foundation) dasturi ham mavjud.",
+  "value": {
+   "value_text": "Transcripts, English proof (IELTS/TOEFL), 2 recommendation letters.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tcd.ie/study/international/how-to-apply/entry-requirements.php",
+    "quote": "Your transcripts Proof of English proficiency (typically IELTS or TOEFL scores) 2 letters of recommendation",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "Trinity College Dublin",
+  "name_uz": "Dublin Triniti kolleji (TCD)",
+  "city": "Dublin",
+  "website": "https://www.tcd.ie/",
+  "attribute": "dorm_cost",
+  "value_uz": "Dublinda TCD hisobi: bakalavr uchun yillik yashash xarajati 19 937–29 050 EUR (turar joy bilan).",
+  "value": {
+   "value_text": "Annual living costs EUR 19,937-29,050 (UG).",
+   "number_min": 1660,
+   "number_max": 2420,
+   "unit": "EUR/month (total living)",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tcd.ie/study/international/welcome/cost-of-living/",
+    "quote": "Undergraduate €19,937 – €29,050",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "University College Dublin",
+  "name_uz": "Dublin universitet kolleji (UCD)",
+  "city": "Dublin",
+  "website": "https://www.ucd.ie/global/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.ucd.ie/global/; ariza: https://www.ucd.ie/courses/apply",
+  "value": {
+   "value_text": "https://www.ucd.ie/global/study-at-ucd/howtoapply/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucd.ie/global/study-at-ucd/howtoapply/",
+    "quote": "From October 1st, you can submit applications at https://www.ucd.ie/courses/apply for the following September.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "University College Dublin",
+  "name_uz": "Dublin universitet kolleji (UCD)",
+  "city": "Dublin",
+  "website": "https://www.ucd.ie/global/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 100-o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 100,
+   "number_max": 100,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_College_Dublin",
+    "quote": "QS World [ 86 ] =100 (2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "University College Dublin",
+  "name_uz": "Dublin universitet kolleji (UCD)",
+  "city": "Dublin",
+  "website": "https://www.ucd.ie/global/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, tibbiyot, biznes (Smurfit), ijtimoiy fanlar, gumanitar fanlar, tabiiy fanlar, qishloq xo'jaligi/veterinariya, huquq.",
+  "value": {
+   "value_text": "Comprehensive.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "natural_sciences",
+    "agriculture",
+    "law",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hotcoursesabroad.com/study-in-ireland/student-finances/tuition-fees-in-ireland/",
+    "quote": "University College Dublin 29,500 29,500 – 63,890 23,170 – 29,500 22,600 22,600",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/University_College_Dublin",
+    "quote": "The former location of the UCD science and engineering faculties.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "University College Dublin",
+  "name_uz": "Dublin universitet kolleji (UCD)",
+  "city": "Dublin",
+  "website": "https://www.ucd.ie/global/",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari: bakalavr ~22 600–29 500 EUR (tibbiyot 63 890 gacha); magistratura ~22 600–29 500 EUR yiliga.",
+  "value": {
+   "value_text": "Non-EU UG/PG ~EUR 22,600-29,500; medicine up to 63,890.",
+   "number_min": 22600,
+   "number_max": 29500,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hotcoursesabroad.com/study-in-ireland/student-finances/tuition-fees-in-ireland/",
+    "quote": "University College Dublin 22,600 – 29,500 University of Galway",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "University College Dublin",
+  "name_uz": "Dublin universitet kolleji (UCD)",
+  "city": "Dublin",
+  "website": "https://www.ucd.ie/global/",
+  "attribute": "application_deadlines",
+  "value_uz": "Arizalar 1-oktabrdan keyingi sentyabr uchun qabul qilinadi; viza talab qilinadigan talabalarga 1-iyulgacha topshirish tavsiya etiladi (dasturlar to'lishi mumkin). Keyingi: 2027-yil 1-iyul (tavsiya).",
+  "value": {
+   "value_text": "Applications from 1 Oct; visa-required students recommended before 1 July.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-07-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucd.ie/global/study-at-ucd/howtoapply/",
+    "quote": "Visa-required students are recommended to submit their applications before July 1st.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "University College Dublin",
+  "name_uz": "Dublin universitet kolleji (UCD)",
+  "city": "Dublin",
+  "website": "https://www.ucd.ie/global/",
+  "attribute": "admission_requirements",
+  "value_uz": "Onlayn ariza; barcha transkriptlar (yakuniy baho bo'lmasa shartli taklif), ingliz tilida bo'lmagan hujjatlar uchun rasmiy tarjima, ingliz tili sertifikati; hujjatlar ro'yxati portalda.",
+  "value": {
+   "value_text": "Transcripts, official translations, English test.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucd.ie/global/study-at-ucd/howtoapply/",
+    "quote": "Official translations must be provided with the original/copy documents where documents are not in English.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "University College Dublin",
+  "name_uz": "Dublin universitet kolleji (UCD)",
+  "city": "Dublin",
+  "website": "https://www.ucd.ie/global/",
+  "attribute": "dorm_cost",
+  "value_uz": "UCD hisobi (2026-aprel): Dublinda turar joy oyiga 830–2 250 EUR (median 1 200); UCD yotoqxonasi garovi 750 EUR.",
+  "value": {
+   "value_text": "Accommodation EUR 830-2,250/month.",
+   "number_min": 830,
+   "number_max": 2250,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/livingcosts",
+    "quote": "Accommodation €830 €1200 €2250",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "University of Galway",
+  "name_uz": "Golvey universiteti",
+  "city": "Galway",
+  "website": "https://www.universityofgalway.ie/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.universityofgalway.ie/",
+  "value": {
+   "value_text": "https://www.universityofgalway.ie/international-students/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Galway",
+    "quote": "the university transitioned from the faculties and departments structure to a structure of five colleges divided into various schools.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "University of Galway",
+  "name_uz": "Golvey universiteti",
+  "city": "Galway",
+  "website": "https://www.universityofgalway.ie/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 284-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 284,
+   "number_max": 284,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Galway",
+    "quote": "QS World [ 113 ] 284 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "University of Galway",
+  "name_uz": "Golvey universiteti",
+  "city": "Galway",
+  "website": "https://www.universityofgalway.ie/",
+  "attribute": "fields_offered",
+  "value_uz": "5 kollej: san'at va ijtimoiy fanlar, biznes va huquq, tibbiyot va sog'liq, fan va muhandislik (IT).",
+  "value": {
+   "value_text": "Five colleges.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "natural_sciences",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hotcoursesabroad.com/study-in-ireland/student-finances/tuition-fees-in-ireland/",
+    "quote": "University of Galway 27,640 27,640 – 55,140 15,640 – 27,640 19,390 – 26,640 19,390 – 21,640",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "University of Galway",
+  "name_uz": "Golvey universiteti",
+  "city": "Galway",
+  "website": "https://www.universityofgalway.ie/",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari: bakalavr ~19 390–28 340 EUR (tibbiyot 55 140 gacha); magistratura ~17 300–28 640 EUR yiliga.",
+  "value": {
+   "value_text": "Non-EU UG EUR 19,390-28,340; master EUR 17,300-28,640.",
+   "number_min": 17300,
+   "number_max": 28640,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hotcoursesabroad.com/study-in-ireland/student-finances/tuition-fees-in-ireland/",
+    "quote": "University of Galway 19,390 – 28,340",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "University College Cork",
+  "name_uz": "Kork universitet kolleji (UCC)",
+  "city": "Cork",
+  "website": "https://www.ucc.ie/en/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.ucc.ie/en/ (xalqaro: https://www.ucc.ie/en/international/)",
+  "value": {
+   "value_text": "https://www.ucc.ie/en/international/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_College_Cork",
+    "quote": "QS World University Rankings assigned a 5-star rating to UCC",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "University College Cork",
+  "name_uz": "Kork universitet kolleji (UCC)",
+  "city": "Cork",
+  "website": "https://www.ucc.ie/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 246-o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 246,
+   "number_max": 246,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_College_Cork",
+    "quote": "QS (2027) [ 59 ] 246",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "University College Cork",
+  "name_uz": "Kork universitet kolleji (UCC)",
+  "city": "Cork",
+  "website": "https://www.ucc.ie/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, tibbiyot va sog'liq, biznes, ijtimoiy fanlar, gumanitar fanlar, tabiiy fanlar, huquq.",
+  "value": {
+   "value_text": "Comprehensive.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "natural_sciences",
+    "law"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hotcoursesabroad.com/study-in-ireland/student-finances/tuition-fees-in-ireland/",
+    "quote": "University College Cork 27,000 19,900 – 56,100 16,300 – 21,700 18,500 – 21,700 18,500",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "University College Cork",
+  "name_uz": "Kork universitet kolleji (UCC)",
+  "city": "Cork",
+  "website": "https://www.ucc.ie/en/",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari: bakalavr ~18 500–27 000 EUR (tibbiyot 56 100 gacha); magistratura ~8 700–28 000 EUR yiliga.",
+  "value": {
+   "value_text": "Non-EU UG EUR 18,500-27,000.",
+   "number_min": 18500,
+   "number_max": 27000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hotcoursesabroad.com/study-in-ireland/student-finances/tuition-fees-in-ireland/",
+    "quote": "University College Cork 18,500 – 27,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "Dublin City University",
+  "name_uz": "Dublin shahar universiteti (DCU)",
+  "city": "Dublin",
+  "website": "https://www.dcu.ie/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.dcu.ie/ (xalqaro: https://www.dcu.ie/international)",
+  "value": {
+   "value_text": "https://www.dcu.ie/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Dublin_City_University",
+    "quote": "The university was named Irish University of the Year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "Dublin City University",
+  "name_uz": "Dublin shahar universiteti (DCU)",
+  "city": "Dublin",
+  "website": "https://www.dcu.ie/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 408-o'rin (THE 2026: 284).",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 408,
+   "number_max": 408,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Dublin_City_University",
+    "quote": "QS (2027) [ 32 ] =408",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "Dublin City University",
+  "name_uz": "Dublin shahar universiteti (DCU)",
+  "city": "Dublin",
+  "website": "https://www.dcu.ie/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik va hisoblash (IT), biznes, sog'liq fanlari, ijtimoiy fanlar, gumanitar fanlar, ta'lim.",
+  "value": {
+   "value_text": "Engineering/computing, business, health, social sciences, humanities, education.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "business",
+    "medicine",
+    "social_sciences",
+    "humanities",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hotcoursesabroad.com/study-in-ireland/student-finances/tuition-fees-in-ireland/",
+    "quote": "Dublin City University 16,400 –17,900 15,900 – 23,000* 17,000 16,900 – 17,300 16,900 – 17,300",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "Dublin City University",
+  "name_uz": "Dublin shahar universiteti (DCU)",
+  "city": "Dublin",
+  "website": "https://www.dcu.ie/",
+  "attribute": "tuition",
+  "value_uz": "EI dan tashqari: bakalavr ~16 900–17 900 EUR; magistratura ~15 800–25 900 EUR yiliga (Irlandiyadagi eng arzon yirik universitetlardan).",
+  "value": {
+   "value_text": "Non-EU UG EUR 16,900-17,900; master EUR 15,800-25,900.",
+   "number_min": 15800,
+   "number_max": 25900,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hotcoursesabroad.com/study-in-ireland/student-finances/tuition-fees-in-ireland/",
+    "quote": "Dublin City University 16,900 – 17,900",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "University of Limerick",
+  "name_uz": "Limerik universiteti",
+  "city": "Limerick",
+  "website": "https://www.ul.ie/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.ul.ie/ (xalqaro: https://www.ul.ie/global)",
+  "value": {
+   "value_text": "https://www.ul.ie/global",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Limerick",
+    "quote": "QS World [ 35 ] =401 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "University of Limerick",
+  "name_uz": "Limerik universiteti",
+  "city": "Limerick",
+  "website": "https://www.ul.ie/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 401-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 401,
+   "number_max": 401,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Limerick",
+    "quote": "QS World [ 35 ] =401 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "Maynooth University",
+  "name_uz": "Meynut universiteti",
+  "city": "Maynooth",
+  "website": "https://www.maynoothuniversity.ie/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 771–780 oralig'ida.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 771,
+   "number_max": 780,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Maynooth_University",
+    "quote": "QS World [ 43 ] 771-780 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IE",
+  "name": "Maynooth University",
+  "name_uz": "Meynut universiteti",
+  "city": "Maynooth",
+  "website": "https://www.maynoothuniversity.ie/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.maynoothuniversity.ie/ (xalqaro: https://www.maynoothuniversity.ie/international)",
+  "value": {
+   "value_text": "https://www.maynoothuniversity.ie/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Maynooth_University",
+    "quote": "QS World [ 43 ] 771-780 (2026)",
+    "language": "en"
+   }
+  ]
+ }
+]

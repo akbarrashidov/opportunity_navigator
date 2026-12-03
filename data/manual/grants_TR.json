@@ -1,0 +1,1486 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Türkiye Scholarships (Türkiye Bursları)",
+  "name_uz": "Türkiye Bursları (Turkiya hukumati granti)",
+  "provider": "Presidency for Turks Abroad and Related Communities (YTB)",
+  "website": "https://www.turkiyeburslari.gov.tr/",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Turkiya Respublikasi Prezidentligi huzuridagi Xorijdagi turklar va qardosh jamoalar boshqarmasi (YTB) tomonidan moliyalashtiriladigan davlat granti.",
+  "value": {
+   "value_text": "Funded by the Government of Türkiye, administered by YTB (Presidency for Turks Abroad and Related Communities)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/T%C3%BCrkiye_Scholarships",
+    "quote": "Parent organization Presidency for Turks Abroad and Related Communities",
+    "language": "en"
+   },
+   {
+    "url": "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2026-applicaiton-period-122",
+    "quote": "co-funded by the Presidency for Turks Abroad and Related Communities (YTB)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Türkiye Scholarships (Türkiye Bursları)",
+  "name_uz": "Türkiye Bursları (Turkiya hukumati granti)",
+  "provider": "Presidency for Turks Abroad and Related Communities (YTB)",
+  "website": "https://www.turkiyeburslari.gov.tr/",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sayt: https://www.turkiyeburslari.gov.tr/ ; ariza tizimi (TBBS): https://tbbs.turkiyeburslari.gov.tr/",
+  "value": {
+   "value_text": "https://www.turkiyeburslari.gov.tr/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121",
+    "quote": "Türkiye Scholarships is a government-funded, competitive scholarship program",
+    "language": "en"
+   },
+   {
+    "url": "https://www.samdu.uz/en/announcements/62907",
+    "quote": "Application Link: https://tbbs.turkiyeburslari.gov.tr/",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Türkiye Scholarships (Türkiye Bursları)",
+  "name_uz": "Türkiye Bursları (Turkiya hukumati granti)",
+  "provider": "Presidency for Turks Abroad and Related Communities (YTB)",
+  "website": "https://www.turkiyeburslari.gov.tr/",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq grant: o'qish to'lovi, universitetga joylashtirish, oylik stipendiya, yotoqxona (turar joy), tibbiy sug'urta, 1 yillik turk tili kursi va bir martalik borish-qaytish aviachiptasi.",
+  "value": {
+   "value_text": "Full: tuition, university placement, monthly stipend, accommodation, health insurance, 1-year Turkish course, one-off return flight",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+    "quote": "Scope of the Scholarship University and Department Placement Monthly Stipend",
+    "language": "en"
+   },
+   {
+    "url": "https://www.samdu.uz/en/announcements/62907",
+    "quote": "The program fully covers the costs for international students pursuing Bachelor’s, Master’s, and Doctoral degrees. Scholarship Benefits: In addition to free tuition, the scholarship provides: • Free accommodation; • Round-trip airfare; • Monthly stipend; • Health insurance; • A one-year Turkish language preparatory course.",
+    "language": "en"
+   },
+   {
+    "url": "https://globalscholarships.com/turkey-government-scholarships",
+    "quote": "This government fully funded scholarship for international students covers the following: Tuition fees 1-year Turkish language course Accommodation fees Roundtrip tickets Health insurance",
+    "language": "en"
+   },
+   {
+    "url": "https://scholarshipunion.com/turkiye-burslari-scholarships-2026-in-turkey/",
+    "quote": "Tuition Fee Once-off Return Flight Ticket Health Insurance Accommodation One year Turkish Language Course.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Türkiye Scholarships (Türkiye Bursları)",
+  "name_uz": "Türkiye Bursları (Turkiya hukumati granti)",
+  "provider": "Presidency for Turks Abroad and Related Communities (YTB)",
+  "website": "https://www.turkiyeburslari.gov.tr/",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oylik stipendiya (2026, rasmiy sayt): bakalavr — 6 500 TL, magistratura — 9 500 TL, doktorantura — 13 000 TL. Merit (a'lochi) dasturida stipendiya ikki baravar. Summalar har yili yangilanadi.",
+  "value": {
+   "value_text": "Monthly stipend: undergraduate 6,500 TL, master's 9,500 TL, PhD 13,000 TL (merit programme: double)",
+   "number_min": 6500,
+   "number_max": 13000,
+   "unit": "TRY/month",
+   "currency": "TRY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+    "quote": "Monthly Stipend Undergraduate : 6.500 TL, Master’s: 9.500 TL, PhD: 13.000 TL",
+    "language": "en"
+   },
+   {
+    "url": "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+    "quote": "Students who granted Merit Scholarship Program will receive a monthly stipend that is twice the regular scholarship amount.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Türkiye Scholarships (Türkiye Bursları)",
+  "name_uz": "Türkiye Bursları (Turkiya hukumati granti)",
+  "provider": "Presidency for Turks Abroad and Related Communities (YTB)",
+  "website": "https://www.turkiyeburslari.gov.tr/",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Ön lisans (2 yillik), bakalavr, magistratura, doktorantura; qisqa muddatli tadqiqot granti ham mavjud.",
+  "value": {
+   "value_text": "Associate, bachelor, master, PhD (+ short-term research)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121",
+    "quote": "Applications will be open to applicants wishing to pursue associate, bachelor’s, master’s, and doctoral degrees.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Türkiye Scholarships (Türkiye Bursları)",
+  "name_uz": "Türkiye Bursları (Turkiya hukumati granti)",
+  "provider": "Presidency for Turks Abroad and Related Communities (YTB)",
+  "website": "https://www.turkiyeburslari.gov.tr/",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar (muhandislik, ijtimoiy, tabiiy va sog'liqni saqlash fanlari, san'at). Magistratura/doktorantura darajasida sog'liqni saqlash fanlari bo'yicha grant berilmaydi.",
+  "value": {
+   "value_text": "All fields; no graduate scholarships in health sciences",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+    "quote": "Türkiye Scholarships does not award scholarships in the field of health sciences.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+    "quote": "which provides education in numerous departments in the fields of engineering, social sciences, health sciences, basic sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Türkiye Scholarships (Türkiye Bursları)",
+  "name_uz": "Türkiye Bursları (Turkiya hukumati granti)",
+  "provider": "Presidency for Turks Abroad and Related Communities (YTB)",
+  "website": "https://www.turkiyeburslari.gov.tr/",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — barcha davlatlar fuqarolari (Turkiya fuqarolaridan tashqari), jumladan O'zbekiston fuqarolari ariza topshirishi mumkin.",
+  "value": {
+   "value_text": "Open to citizens of all countries except Turkish citizens",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms",
+    "quote": "Eligible Groups: Citizens of all countries",
+    "language": "en"
+   },
+   {
+    "url": "https://www.samdu.uz/en/announcements/62907",
+    "quote": "Citizenship: open to all countries except Turkey.",
+    "language": "en"
+   },
+   {
+    "url": "https://scholarshipunion.com/turkiye-burslari-scholarships-2026-in-turkey/",
+    "quote": "International students from all countries are eligible to apply for Turkiye Burslari Scholarships 2026.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.upc.edu/sri/en/news/2026-turkiye-scholarships-call-now-open",
+    "quote": "From January 10th to February 20th, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Türkiye Scholarships (Türkiye Bursları)",
+  "name_uz": "Türkiye Bursları (Turkiya hukumati granti)",
+  "provider": "Presidency for Turks Abroad and Related Communities (YTB)",
+  "website": "https://www.turkiyeburslari.gov.tr/",
+  "recurring": true,
+  "attribute": "min_gpa",
+  "value_uz": "Minimal o'zlashtirish: bakalavr uchun 70% (5 ballik tizimda ≈3,5), magistratura/doktorantura uchun 75% (≈3,75), tibbiyot/stomatologiya/farmatsevtika uchun 90% (≈4,5).",
+  "value": {
+   "value_text": "Min 70% bachelor, 75% graduate, 90% medicine/dentistry/pharmacy",
+   "number_min": 3.5,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms",
+    "quote": "Minimum Academic Achievement For associate and bachelor's degree candidates %70 For graduate candidates: 75% For candidates of Health Sciences (Medicine, Dentistry and Pharmacy): 90%",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Türkiye Scholarships (Türkiye Bursları)",
+  "name_uz": "Türkiye Bursları (Turkiya hukumati granti)",
+  "provider": "Presidency for Turks Abroad and Related Communities (YTB)",
+  "website": "https://www.turkiyeburslari.gov.tr/",
+  "recurring": true,
+  "attribute": "min_ielts",
+  "value_uz": "Oddiy dasturda IELTS majburiy emas (faqat ingliz tilidagi dastur talab qilsa). Merit (a'lochi) dasturi: bakalavr IELTS 6.5 / TOEFL iBT 80, magistratura va PhD IELTS 7.0 / TOEFL 90.",
+  "value": {
+   "value_text": "No general requirement; Merit programme: IELTS 6.5 (bachelor), 7.0 (graduate)",
+   "number_min": 6.5,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+    "quote": "TOEFL IBT 80/120 or • IELTS 6.5/9.0",
+    "language": "en"
+   },
+   {
+    "url": "https://www.turkiyeburslari.gov.tr/applysteps",
+    "quote": "International language test results such as TOEFL, DELF if required by the chosen university or program",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Türkiye Scholarships (Türkiye Bursları)",
+  "name_uz": "Türkiye Bursları (Turkiya hukumati granti)",
+  "provider": "Presidency for Turks Abroad and Related Communities (YTB)",
+  "website": "https://www.turkiyeburslari.gov.tr/",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Har yili 10-yanvardan 20-fevralgacha qabul qilinadi (2026: 10.01–20.02.2026). Keyingi muddat taxminan 20-fevral 2027. Natijalar avgust boshida.",
+  "value": {
+   "value_text": "Yearly 10 Jan – 20 Feb; next ~2027-02-20",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-20",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+    "quote": "between 10 January and 20 February, which is the application period every year",
+    "language": "en"
+   },
+   {
+    "url": "https://www.samdu.uz/en/announcements/62907",
+    "quote": "Deadline: February 20, 2026.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.upc.edu/sri/en/news/2026-turkiye-scholarships-call-now-open",
+    "quote": "From January 10th to February 20th, 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://www.opportunitiesforafricans.com/?p=99576",
+    "quote": "Application Deadline: 20th February 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://globalscholarships.com/turkey-government-scholarships",
+    "quote": "Bachelor's, Master's, PhD February 20, 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Türkiye Scholarships (Türkiye Bursları)",
+  "name_uz": "Türkiye Bursları (Turkiya hukumati granti)",
+  "provider": "Presidency for Turks Abroad and Related Communities (YTB)",
+  "website": "https://www.turkiyeburslari.gov.tr/",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "Pasport/ID, so'nggi 1 yildagi foto, milliy imtihon natijalari (bo'lsa), diplom yoki vaqtinchalik guvohnoma, transkript (baholar varaqasi), xalqaro imtihon (SAT/GRE/GMAT) va til sertifikati (dastur talab qilsa), PhD uchun tadqiqot taklifi va ilmiy ish namunasi.",
+  "value": {
+   "value_text": "ID/passport, photo, national exam results, diploma, transcript, GRE/SAT and language test if required, research proposal (PhD)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "passport/ID",
+    "photo",
+    "national exam results",
+    "diploma",
+    "transcript",
+    "SAT/GRE/GMAT if required",
+    "language certificate if required",
+    "research proposal (PhD)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.turkiyeburslari.gov.tr/applysteps",
+    "quote": "A valid identity document, ID card or passport A photograph of the candidate taken within the last 1 year National exam results (if any) Diploma or temporary graduation certificate Transcript",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Türkiye Scholarships (Türkiye Bursları)",
+  "name_uz": "Türkiye Bursları (Turkiya hukumati granti)",
+  "provider": "Presidency for Turks Abroad and Related Communities (YTB)",
+  "website": "https://www.turkiyeburslari.gov.tr/",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Bosqichlar: dastlabki tekshiruv (o'zlashtirish, yosh, hujjatlar) → ekspert baholashi → bakalavr nomzodlari uchun 30 savollik test (matematika, geometriya, mantiq) → yuzma-yuz suhbat (aprel–iyun) → natijalar avgust boshida.",
+  "value": {
+   "value_text": "Preliminary check, expert evaluation, test (undergrad), interview, results in August",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.turkiyeburslari.gov.tr/evaluationandselectionprocess",
+    "quote": "A 30-question quantitative test consisting of mathematics, geometry, and logic questions is held for undergraduate candidates prior to the face-to-face interviews",
+    "language": "en"
+   },
+   {
+    "url": "https://www.turkiyeburslari.gov.tr/calendar",
+    "quote": "Evaluation Process March–April Interview Period April – June Announcement of Results Early August",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Türkiye Scholarships – IsDB Joint Scholarship Program",
+  "name_uz": "Türkiye Bursları – Islom taraqqiyot banki (IsDB) qo'shma granti",
+  "provider": "YTB and Islamic Development Bank",
+  "website": "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2026-applicaiton-period-122",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Turkiya YTB va Islom taraqqiyot banki (IsDB) birgalikda moliyalashtiradi.",
+  "value": {
+   "value_text": "Co-funded by YTB and IsDB",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2026-applicaiton-period-122",
+    "quote": "co-funded by the Presidency for Turks Abroad and Related Communities (YTB) and the Islamic Development Bank (IsDB)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Türkiye Scholarships – IsDB Joint Scholarship Program",
+  "name_uz": "Türkiye Bursları – Islom taraqqiyot banki (IsDB) qo'shma granti",
+  "provider": "YTB and Islamic Development Bank",
+  "website": "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2026-applicaiton-period-122",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Ariza Türkiye Bursları sayti orqali, 'Joint Scholarship Programs' bo'limida 'Yes' belgilanadi: https://www.turkiyeburslari.gov.tr/",
+  "value": {
+   "value_text": "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2026-applicaiton-period-122",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2026-applicaiton-period-122",
+    "quote": "Applications to the joint scholarship program are accepted only through the Türkiye Scholarships official website.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Türkiye Scholarships – IsDB Joint Scholarship Program",
+  "name_uz": "Türkiye Bursları – Islom taraqqiyot banki (IsDB) qo'shma granti",
+  "provider": "YTB and Islamic Development Bank",
+  "website": "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2026-applicaiton-period-122",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: oylik stipendiya, turar joy yordami, o'qish to'lovi, tibbiy sug'urta, 1 yillik turk tili kursi va bir martalik borish-qaytish aviachiptasi.",
+  "value": {
+   "value_text": "Full",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2026-applicaiton-period-122",
+    "quote": "The scholarship covers a monthly stipend, accommodation support, tuition fees, health insurance, a one-year Turkish language course, and a one-time round-trip airfare.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Türkiye Scholarships – IsDB Joint Scholarship Program",
+  "name_uz": "Türkiye Bursları – Islom taraqqiyot banki (IsDB) qo'shma granti",
+  "provider": "YTB and Islamic Development Bank",
+  "website": "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2026-applicaiton-period-122",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Ön lisans, bakalavr, magistratura va doktorantura.",
+  "value": {
+   "value_text": "Associate, bachelor, master, PhD",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2026-applicaiton-period-122",
+    "quote": "scholarships are offered at the Associate, Bachelor, Master’s, and PhD levels",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Türkiye Scholarships – IsDB Joint Scholarship Program",
+  "name_uz": "Türkiye Bursları – Islom taraqqiyot banki (IsDB) qo'shma granti",
+  "provider": "YTB and Islamic Development Bank",
+  "website": "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2026-applicaiton-period-122",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barqaror rivojlanish maqsadlariga mos yo'nalishlar (ro'yxat har yili e'lon qilinadi).",
+  "value": {
+   "value_text": "SDG-aligned fields (list published yearly)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2026-applicaiton-period-122",
+    "quote": "by supporting promising students in fields aligned with the Sustainable Development Goals",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Türkiye Scholarships – IsDB Joint Scholarship Program",
+  "name_uz": "Türkiye Bursları – Islom taraqqiyot banki (IsDB) qo'shma granti",
+  "provider": "YTB and Islamic Development Bank",
+  "website": "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2026-applicaiton-period-122",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — IsDB a'zo davlatlari talabalari uchun; O'zbekiston 2003-yildan IsDB a'zosi.",
+  "value": {
+   "value_text": "IsDB member countries; Uzbekistan joined IsDB in 2003",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2026-applicaiton-period-122",
+    "quote": "Applications are open to successful international students from IsDB member countries as well as Muslim communities around the world.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.isdb.org/uzbekistan",
+    "quote": "Uzbekistan joined the IsDB in 2003.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Türkiye Scholarships – IsDB Joint Scholarship Program",
+  "name_uz": "Türkiye Bursları – Islom taraqqiyot banki (IsDB) qo'shma granti",
+  "provider": "YTB and Islamic Development Bank",
+  "website": "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2026-applicaiton-period-122",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Türkiye Bursları bilan bir vaqtda: har yili 10-yanvar – 20-fevral (2026: 10.01–20.02.2026). Keyingi taxminiy muddat 20.02.2027.",
+  "value": {
+   "value_text": "Same as Türkiye Bursları, 10 Jan–20 Feb",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-20",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2026-applicaiton-period-122",
+    "quote": "Application Dates: 10 January – 20 February 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "2216C TÜBA-TÜBİTAK Uzbekistan Aziz Sancar Research Fellowship",
+  "name_uz": "TÜBA-TÜBİTAK Aziz Sanjar nomidagi O'zbekiston tadqiqot granti (2216C)",
+  "provider": "TÜBİTAK and Turkish Academy of Sciences (TÜBA)",
+  "website": "https://tubitak.gov.tr/en/scholarships/postgraduate/international-scholarships/2216c-tuba-tubitak-uzbekistan-aziz-sancar-research-fellowship-programme",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "TÜBİTAK (Turkiya ilmiy-texnik tadqiqotlar kengashi) va TÜBA (Turkiya Fanlar akademiyasi).",
+  "value": {
+   "value_text": "TÜBİTAK and TÜBA",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tubitak.gov.tr/en/scholarships/postgraduate/international-scholarships/2216c-tuba-tubitak-uzbekistan-aziz-sancar-research-fellowship-programme",
+    "quote": "pursuant to the protocol signed between TÜBİTAK and TÜBA on 27.12.2022",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "2216C TÜBA-TÜBİTAK Uzbekistan Aziz Sancar Research Fellowship",
+  "name_uz": "TÜBA-TÜBİTAK Aziz Sanjar nomidagi O'zbekiston tadqiqot granti (2216C)",
+  "provider": "TÜBİTAK and Turkish Academy of Sciences (TÜBA)",
+  "website": "https://tubitak.gov.tr/en/scholarships/postgraduate/international-scholarships/2216c-tuba-tubitak-uzbekistan-aziz-sancar-research-fellowship-programme",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://tubitak.gov.tr (2216C sahifasi); ariza TÜBİTAK TYBS tizimi orqali.",
+  "value": {
+   "value_text": "https://tubitak.gov.tr/en/scholarships/postgraduate/international-scholarships/2216c-tuba-tubitak-uzbekistan-aziz-sancar-research-fellowship-programme",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tubitak.gov.tr/en/scholarships/postgraduate/international-scholarships/2216c-tuba-tubitak-uzbekistan-aziz-sancar-research-fellowship-programme",
+    "quote": "Applications are submitted online via the TÜBİTAK online application system through TYBS",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "2216C TÜBA-TÜBİTAK Uzbekistan Aziz Sancar Research Fellowship",
+  "name_uz": "TÜBA-TÜBİTAK Aziz Sanjar nomidagi O'zbekiston tadqiqot granti (2216C)",
+  "provider": "TÜBİTAK and Turkish Academy of Sciences (TÜBA)",
+  "website": "https://tubitak.gov.tr/en/scholarships/postgraduate/international-scholarships/2216c-tuba-tubitak-uzbekistan-aziz-sancar-research-fellowship-programme",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Qisman: oylik stipendiya (yashash xarajatlari), Turkiyaga borish-qaytish yo'l xarajati; ilmiy rahbar va laboratoriya uchun to'lovlar. O'qish to'lovi emas — bu tadqiqot stajirovkasi.",
+  "value": {
+   "value_text": "Partial: stipend + travel (research stay)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tubitak.gov.tr/en/scholarships/postgraduate/international-scholarships/2216c-tuba-tubitak-uzbekistan-aziz-sancar-research-fellowship-programme",
+    "quote": "Monthly Fellowship (stipend) to cover living costs in Türkiye; •    Travel costs for arrival to and departure from Türkiye.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "2216C TÜBA-TÜBİTAK Uzbekistan Aziz Sancar Research Fellowship",
+  "name_uz": "TÜBA-TÜBİTAK Aziz Sanjar nomidagi O'zbekiston tadqiqot granti (2216C)",
+  "provider": "TÜBİTAK and Turkish Academy of Sciences (TÜBA)",
+  "website": "https://tubitak.gov.tr/en/scholarships/postgraduate/international-scholarships/2216c-tuba-tubitak-uzbekistan-aziz-sancar-research-fellowship-programme",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Doktorantlar uchun oyiga 32 500 TL (6–12 oy), postdoktorantlar uchun oyiga 43 500 TL (12–36 oy).",
+  "value": {
+   "value_text": "32,500 TL/month (PhD), 43,500 TL/month (postdoc)",
+   "number_min": 32500,
+   "number_max": 43500,
+   "unit": "TRY/month",
+   "currency": "TRY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tubitak.gov.tr/en/scholarships/postgraduate/international-scholarships/2216c-tuba-tubitak-uzbekistan-aziz-sancar-research-fellowship-programme",
+    "quote": "For doctoral students : A monthly stipend of 32.500 Turkish Liras • For postdoctoral researchers : A monthly stipend of 43.500 Turkish Liras",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "2216C TÜBA-TÜBİTAK Uzbekistan Aziz Sancar Research Fellowship",
+  "name_uz": "TÜBA-TÜBİTAK Aziz Sanjar nomidagi O'zbekiston tadqiqot granti (2216C)",
+  "provider": "TÜBİTAK and Turkish Academy of Sciences (TÜBA)",
+  "website": "https://tubitak.gov.tr/en/scholarships/postgraduate/international-scholarships/2216c-tuba-tubitak-uzbekistan-aziz-sancar-research-fellowship-programme",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "O'zbekistonda doktoranturada o'qiyotganlar (35 yoshgacha) va PhD darajasiga ega postdoktorantlar (45 yoshgacha) — qisqa muddatli tadqiqot.",
+  "value": {
+   "value_text": "PhD students and postdocs (research stay)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "phd",
+    "short"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tubitak.gov.tr/en/scholarships/postgraduate/international-scholarships/2216c-tuba-tubitak-uzbekistan-aziz-sancar-research-fellowship-programme",
+    "quote": "For doctoral researchers : the duration of the support is a minimum of 6 months and a maximum of 12 months.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "2216C TÜBA-TÜBİTAK Uzbekistan Aziz Sancar Research Fellowship",
+  "name_uz": "TÜBA-TÜBİTAK Aziz Sanjar nomidagi O'zbekiston tadqiqot granti (2216C)",
+  "provider": "TÜBİTAK and Turkish Academy of Sciences (TÜBA)",
+  "website": "https://tubitak.gov.tr/en/scholarships/postgraduate/international-scholarships/2216c-tuba-tubitak-uzbekistan-aziz-sancar-research-fellowship-programme",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Tabiiy fanlar (biologiya, fizika, kimyo, matematika, genetika), muhandislik, astronomiya va yer fanlari, axborot texnologiyalari, qishloq xo'jaligi, ijtimoiy fanlar (xalqaro munosabatlar, siyosiy tarix, pedagogika, Alisher Navoiy tadqiqotlari).",
+  "value": {
+   "value_text": "Basic sciences, engineering, IT, agriculture, selected social sciences",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "engineering",
+    "it",
+    "agriculture",
+    "social_sciences",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tubitak.gov.tr/en/scholarships/postgraduate/international-scholarships/2216c-tuba-tubitak-uzbekistan-aziz-sancar-research-fellowship-programme",
+    "quote": "Eligible fields: a.    Basic Sciences (Biology, Physics, Chemistry, Mathematics, Molecular Biology and Genetics), b.    Engineering Sciences, c.    Astronomy, Earth, and Space Sciences, d.    Information Technologies, e.    Agricultural Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "2216C TÜBA-TÜBİTAK Uzbekistan Aziz Sancar Research Fellowship",
+  "name_uz": "TÜBA-TÜBİTAK Aziz Sanjar nomidagi O'zbekiston tadqiqot granti (2216C)",
+  "provider": "TÜBİTAK and Turkish Academy of Sciences (TÜBA)",
+  "website": "https://tubitak.gov.tr/en/scholarships/postgraduate/international-scholarships/2216c-tuba-tubitak-uzbekistan-aziz-sancar-research-fellowship-programme",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — dastur faqat O'zbekistonda doimiy yashovchi O'zbekiston fuqarolari uchun.",
+  "value": {
+   "value_text": "Only for citizens of Uzbekistan",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://tubitak.gov.tr/en/scholarships/postgraduate/international-scholarships/2216c-tuba-tubitak-uzbekistan-aziz-sancar-research-fellowship-programme",
+    "quote": "Being a citizen of Uzbekistan permanently residing in Uzbekistan",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "2216C TÜBA-TÜBİTAK Uzbekistan Aziz Sancar Research Fellowship",
+  "name_uz": "TÜBA-TÜBİTAK Aziz Sanjar nomidagi O'zbekiston tadqiqot granti (2216C)",
+  "provider": "TÜBİTAK and Turkish Academy of Sciences (TÜBA)",
+  "website": "https://tubitak.gov.tr/en/scholarships/postgraduate/international-scholarships/2216c-tuba-tubitak-uzbekistan-aziz-sancar-research-fellowship-programme",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2026/1 chaqiruvi: 01.07.2026 – 14.08.2026. Odatda har yili yozda e'lon qilinadi; yiliga ko'pi bilan 8 tadqiqotchi.",
+  "value": {
+   "value_text": "2026/1 call 1 Jul – 14 Aug 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-08-14",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tubitak.gov.tr/en/scholarships/postgraduate/international-scholarships/2216c-tuba-tubitak-uzbekistan-aziz-sancar-research-fellowship-programme",
+    "quote": "2026/1 01/07/2026 14/08/2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "2216C TÜBA-TÜBİTAK Uzbekistan Aziz Sancar Research Fellowship",
+  "name_uz": "TÜBA-TÜBİTAK Aziz Sanjar nomidagi O'zbekiston tadqiqot granti (2216C)",
+  "provider": "TÜBİTAK and Turkish Academy of Sciences (TÜBA)",
+  "website": "https://tubitak.gov.tr/en/scholarships/postgraduate/international-scholarships/2216c-tuba-tubitak-uzbekistan-aziz-sancar-research-fellowship-programme",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "Pasport nusxasi, TÜBA/TÜBİTAK shaklidagi tadqiqot taklifi, O'zbekiston davlat idorasi/universiteti yoki Fanlar akademiyasidan tavsiyanoma; doktorantlar uchun ro'yxatdan o'tganlik va e'tirozsizlik guvohnomasi; postdoklar uchun PhD diplomi nusxasi. Hujjatlar ingliz tilida.",
+  "value": {
+   "value_text": "Passport, research proposal, reference letter from Uzbek institution, registration certificate / PhD diploma",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "passport",
+    "research proposal form",
+    "reference letter (Uzbek institution)",
+    "registration & no-objection certificate (PhD)",
+    "PhD diploma (postdoc)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tubitak.gov.tr/en/scholarships/postgraduate/international-scholarships/2216c-tuba-tubitak-uzbekistan-aziz-sancar-research-fellowship-programme",
+    "quote": "A reference letter taken from Uzbek Government public institutions, Uzbekistan Universities, or Uzbekistan Academy of Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "2216C TÜBA-TÜBİTAK Uzbekistan Aziz Sancar Research Fellowship",
+  "name_uz": "TÜBA-TÜBİTAK Aziz Sanjar nomidagi O'zbekiston tadqiqot granti (2216C)",
+  "provider": "TÜBİTAK and Turkish Academy of Sciences (TÜBA)",
+  "website": "https://tubitak.gov.tr/en/scholarships/postgraduate/international-scholarships/2216c-tuba-tubitak-uzbekistan-aziz-sancar-research-fellowship-programme",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Dastlabki hujjat tekshiruvi, so'ng TÜBA tavsiyasidagi ilmiy panellar baholaydi; yakuniy ro'yxatdagilar bilan ingliz/turk tili bo'yicha suhbat o'tkazilishi mumkin. Yiliga ko'pi bilan 8 kishi.",
+  "value": {
+   "value_text": "Preliminary check + scientific panel; possible interview; max 8/year",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tubitak.gov.tr/en/scholarships/postgraduate/international-scholarships/2216c-tuba-tubitak-uzbekistan-aziz-sancar-research-fellowship-programme",
+    "quote": "A maximum of 8 researchers will be supported per year. The applications are evaluated in two phases.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Bilkent University International Undergraduate Scholarships",
+  "name_uz": "Bilkent universiteti xalqaro bakalavr grantlari",
+  "provider": "Bilkent University",
+  "website": "https://w3.bilkent.edu.tr/international/scholarships-for-international-students/",
+  "university": "Bilkent University",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Bilkent universiteti (Anqara, xususiy notijorat universitet).",
+  "value": {
+   "value_text": "Bilkent University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://w3.bilkent.edu.tr/international/scholarships-for-international-students/",
+    "quote": "Prospective students who apply for financial assistance are evaluated according to their high school grades",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Bilkent University International Undergraduate Scholarships",
+  "name_uz": "Bilkent universiteti xalqaro bakalavr grantlari",
+  "provider": "Bilkent University",
+  "website": "https://w3.bilkent.edu.tr/international/scholarships-for-international-students/",
+  "university": "Bilkent University",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://w3.bilkent.edu.tr/international/scholarships-for-international-students/",
+  "value": {
+   "value_text": "https://w3.bilkent.edu.tr/international/scholarships-for-international-students/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://w3.bilkent.edu.tr/international/scholarships-for-international-students/",
+    "quote": "Qualified applicants are offered partial or full tuition waiver scholarships.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Bilkent University International Undergraduate Scholarships",
+  "name_uz": "Bilkent universiteti xalqaro bakalavr grantlari",
+  "provider": "Bilkent University",
+  "website": "https://w3.bilkent.edu.tr/international/scholarships-for-international-students/",
+  "university": "Bilkent University",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "O'qish to'lovidan 20–100% ozod qilish (5 daraja); 100% grant olgan eng yaxshi talabalarga cheklangan miqdorda yotoqxona granti. Stipendiya yo'q.",
+  "value": {
+   "value_text": "Tuition waiver 20–100% (+ accommodation for some top students)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://w3.bilkent.edu.tr/international/scholarships-for-international-students/",
+    "quote": "Tuition waiver scholarships are awarded at five levels, ranging from 20% to 100% in increments of 20%.",
+    "language": "en"
+   },
+   {
+    "url": "https://o4af.com/opportunity/bilkent-university-undergraduate-scholarships/",
+    "quote": "Funding Type: Partial or full tuition waiver scholarships",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Bilkent University International Undergraduate Scholarships",
+  "name_uz": "Bilkent universiteti xalqaro bakalavr grantlari",
+  "provider": "Bilkent University",
+  "website": "https://w3.bilkent.edu.tr/international/scholarships-for-international-students/",
+  "university": "Bilkent University",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Yillik to'lov 18 400 USD (2026 qabul) bo'yicha: 20% = 3 680 USD dan 100% = 18 400 USD gacha tejash yiliga.",
+  "value": {
+   "value_text": "Up to 18,400 USD/year tuition waiver",
+   "number_min": 3680,
+   "number_max": 18400,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://w3.bilkent.edu.tr/bilkent/international-and-other-students-tuition-fees/",
+    "quote": "For students admitted in 2026 is 18,400 USD",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Bilkent University International Undergraduate Scholarships",
+  "name_uz": "Bilkent universiteti xalqaro bakalavr grantlari",
+  "provider": "Bilkent University",
+  "website": "https://w3.bilkent.edu.tr/international/scholarships-for-international-students/",
+  "university": "Bilkent University",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr (ingliz tili tayyorlov dasturi bilan).",
+  "value": {
+   "value_text": "Bachelor",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://w3.bilkent.edu.tr/international/scholarships-for-international-students/",
+    "quote": "up to 4 semesters in the English Preparatory Program and up to 10 semesters in 4-year undergraduate programs",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Bilkent University International Undergraduate Scholarships",
+  "name_uz": "Bilkent universiteti xalqaro bakalavr grantlari",
+  "provider": "Bilkent University",
+  "website": "https://w3.bilkent.edu.tr/international/scholarships-for-international-students/",
+  "university": "Bilkent University",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha bakalavr dasturlari.",
+  "value": {
+   "value_text": "All undergraduate programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://o4af.com/opportunity/bilkent-university-undergraduate-scholarships/",
+    "quote": "Field: All undergraduate programs",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Bilkent University International Undergraduate Scholarships",
+  "name_uz": "Bilkent universiteti xalqaro bakalavr grantlari",
+  "provider": "Bilkent University",
+  "website": "https://w3.bilkent.edu.tr/international/scholarships-for-international-students/",
+  "university": "Bilkent University",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — barcha xalqaro abituriyentlar (moliyaviy yordam so'raganlar) ko'rib chiqiladi; O'zbekiston uchun cheklov yo'q.",
+  "value": {
+   "value_text": "Open to all international applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://w3.bilkent.edu.tr/international/scholarships-for-international-students/",
+    "quote": "Prospective students who apply for financial assistance are evaluated according to their high school grades, their national and/or international exam scores",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Bilkent University International Undergraduate Scholarships",
+  "name_uz": "Bilkent universiteti xalqaro bakalavr grantlari",
+  "provider": "Bilkent University",
+  "website": "https://w3.bilkent.edu.tr/international/scholarships-for-international-students/",
+  "university": "Bilkent University",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Bakalavr arizasi bilan birga: 2026 yil 2-fevral – 12-iyul. Har yili fevral–iyul.",
+  "value": {
+   "value_text": "With UG application, 2 Feb – 12 Jul",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-12",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://w3.bilkent.edu.tr/international/how-to-apply/",
+    "quote": "will be open between 2 February – 12 July 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://o4af.com/opportunity/bilkent-university-undergraduate-scholarships/",
+    "quote": "Application Deadline: 2 February – 12 July 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Bilkent University International Undergraduate Scholarships",
+  "name_uz": "Bilkent universiteti xalqaro bakalavr grantlari",
+  "provider": "Bilkent University",
+  "website": "https://w3.bilkent.edu.tr/international/scholarships-for-international-students/",
+  "university": "Bilkent University",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Maktab baholari, milliy/xalqaro imtihon natijalari, tanlangan dastur va boshqa akademik mezonlar asosida. Grantni saqlash uchun yillik GPA ≥2.00 (yotoqxona granti uchun ≥2.50).",
+  "value": {
+   "value_text": "Academic merit; keep GPA ≥2.00",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://w3.bilkent.edu.tr/international/scholarships-for-international-students/",
+    "quote": "maintain a minimum Annual-GPA*** of 2.00/4.00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Koç University Undergraduate International Scholarships",
+  "name_uz": "Koç universiteti xalqaro bakalavr grantlari",
+  "provider": "Koç University",
+  "website": "https://apply.ku.edu.tr/",
+  "university": "Koç University",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Koç universiteti (Istanbul).",
+  "value": {
+   "value_text": "Koç University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://propakistani.pk/edunation/guides/how-to-study-in-turkey-with-the-undergraduate-international-scholarships-bs-2026/",
+    "quote": "The Koç University Undergraduate International Scholarships 2026 support high‑achieving international students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Koç University Undergraduate International Scholarships",
+  "name_uz": "Koç universiteti xalqaro bakalavr grantlari",
+  "provider": "Koç University",
+  "website": "https://apply.ku.edu.tr/",
+  "university": "Koç University",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://apply.ku.edu.tr/ (alohida grant arizasi yo'q — qabul arizasi bilan avtomatik).",
+  "value": {
+   "value_text": "https://apply.ku.edu.tr/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://propakistani.pk/edunation/guides/how-to-study-in-turkey-with-the-undergraduate-international-scholarships-bs-2026/",
+    "quote": "You do not need to fill out a separate scholarship form",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Koç University Undergraduate International Scholarships",
+  "name_uz": "Koç universiteti xalqaro bakalavr grantlari",
+  "provider": "Koç University",
+  "website": "https://apply.ku.edu.tr/",
+  "university": "Koç University",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Faqat o'qish to'lovi: 25%, 50%, 75% yoki 100% chegirma, butun bakalavr davriga (tibbiyotdan tashqari).",
+  "value": {
+   "value_text": "Tuition only, 25–100%",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://propakistani.pk/edunation/guides/how-to-study-in-turkey-with-the-undergraduate-international-scholarships-bs-2026/",
+    "quote": "Coverage: Partial (25 %, 50 %, 75 %) or full (100 %) tuition fee waiver",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Koç University Undergraduate International Scholarships",
+  "name_uz": "Koç universiteti xalqaro bakalavr grantlari",
+  "provider": "Koç University",
+  "website": "https://apply.ku.edu.tr/",
+  "university": "Koç University",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Yillik to'lov 38 000 USD asosida: 25% = 9 500 USD dan 100% = 38 000 USD gacha yiliga.",
+  "value": {
+   "value_text": "9,500–38,000 USD/year waiver",
+   "number_min": 9500,
+   "number_max": 38000,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.ku.edu.tr/courses/course/16-ba-international-relations",
+    "quote": "Tuition fee US$38,000 per year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Koç University Undergraduate International Scholarships",
+  "name_uz": "Koç universiteti xalqaro bakalavr grantlari",
+  "provider": "Koç University",
+  "website": "https://apply.ku.edu.tr/",
+  "university": "Koç University",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr.",
+  "value": {
+   "value_text": "Bachelor",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://propakistani.pk/edunation/guides/how-to-study-in-turkey-with-the-undergraduate-international-scholarships-bs-2026/",
+    "quote": "Study Level: Bachelor’s (Undergraduate)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Koç University Undergraduate International Scholarships",
+  "name_uz": "Koç universiteti xalqaro bakalavr grantlari",
+  "provider": "Koç University",
+  "website": "https://apply.ku.edu.tr/",
+  "university": "Koç University",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Tibbiyotdan tashqari barcha bakalavr dasturlari.",
+  "value": {
+   "value_text": "All except Medicine",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://propakistani.pk/edunation/guides/how-to-study-in-turkey-with-the-undergraduate-international-scholarships-bs-2026/",
+    "quote": "Programme Scope: Eligible undergraduate degrees (except Medicine)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Koç University Undergraduate International Scholarships",
+  "name_uz": "Koç universiteti xalqaro bakalavr grantlari",
+  "provider": "Koç University",
+  "website": "https://apply.ku.edu.tr/",
+  "university": "Koç University",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — barcha millat vakillari uchun.",
+  "value": {
+   "value_text": "All nationalities",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://propakistani.pk/edunation/guides/how-to-study-in-turkey-with-the-undergraduate-international-scholarships-bs-2026/",
+    "quote": "Koç University awards Undergraduate International Scholarships to students from all nationalities",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Koç University Undergraduate International Scholarships",
+  "name_uz": "Koç universiteti xalqaro bakalavr grantlari",
+  "provider": "Koç University",
+  "website": "https://apply.ku.edu.tr/",
+  "university": "Koç University",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Qabul arizasi muddati bilan: 2027/28 uchun 15.12.2026 – 30.06.2027.",
+  "value": {
+   "value_text": "With admission, deadline 2027-06-30",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-06-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.ku.edu.tr/courses/course/16-ba-international-relations",
+    "quote": "Application deadline 30 Jun 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "TR",
+  "name": "Koç University Undergraduate International Scholarships",
+  "name_uz": "Koç universiteti xalqaro bakalavr grantlari",
+  "provider": "Koç University",
+  "website": "https://apply.ku.edu.tr/",
+  "university": "Koç University",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Qabul qilingan barcha xalqaro abituriyentlar akademik natija (SAT/ACT/IB/A-level) asosida avtomatik baholanadi; ehtiyojga asoslangan yordamni arizada belgilash mumkin.",
+  "value": {
+   "value_text": "Automatic merit evaluation",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://propakistani.pk/edunation/guides/how-to-study-in-turkey-with-the-undergraduate-international-scholarships-bs-2026/",
+    "quote": "The university automatically evaluates every admitted international applicant for merit‑based awards",
+    "language": "en"
+   }
+  ]
+ }
+]

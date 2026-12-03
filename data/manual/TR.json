@@ -1,0 +1,670 @@
+[
+ {
+  "entity": "country",
+  "iso2": "TR",
+  "attribute": "student_work_hours",
+  "value_uz": "Bakalavr (va ön lisans) talabalari 1-kursni tugatgandan keyin faqat yarim stavka (kısmi süreli) ishlashi mumkin; ish beruvchi orqali ish ruxsatnomasi (çalışma izni) olish shart. Magistr va doktorantlar uchun ish soati cheklovi yo'q. Rasmiy haftalik soat limiti e'lon qilinmagan.",
+  "value": {
+   "value_text": "Undergraduate/associate students may work part-time only after completing their first year, with a work permit applied for by the employer; graduate students have no restriction on working rights or hours. No official weekly hour cap is published by the Ministry.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://csgb.gov.tr/uigm/calisma-izni/calisma-izni-degerlendirme-kriterleri/",
+    "quote": "9.1. Türkiye'deki bir yükseköğretim kurumunda ön lisans ve lisans düzeyinde örgün öğretim programlarına kayıtlı öğrenim görmekte olan yabancı öğrenciler öğrenimlerinin ilk yılını tamamlamalarının ardından kısmi süreli çalışabilir. 9.2. Örgün öğretim programlarına kayıtlı ve öğrenim görmekte olan lisansüstü öğrencilere ilişkin çalışma izni başvurularında birinci fıkrada belirtilen sınırlamalar uygulanmaz.",
+    "language": "tr"
+   },
+   {
+    "url": "https://ogrencidb.firat.edu.tr/subdomain_files/ogrencidb.firat.edu.tr/files/1889/2025   2/Çift Anadal/Uluslararası Öğrencilerin Çalışma İzni Ve Çalışma İzni Muafiyeti.pdf",
+    "quote": "Lisansüstü öğrenciler için çalışma hakkı ve süresi bakımından kısıtlama yoktur.",
+    "language": "tr"
+   },
+   {
+    "url": "https://iso.metu.edu.tr/en/work-permits",
+    "quote": "Students at the undergraduate level can only get a work permit after they complete their first year at the university. Students at the undergraduate level can only get a work permit for part-time jobs.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TR",
+  "attribute": "part_time_wage",
+  "value_uz": "2026-yil eng kam ish haqi: oyiga brutto 33 030 TL, netto 28 075,50 TL; soatbay brutto taxminan 146,80 TL (talabalar yarim stavka ishida odatda shu minimal stavka asos qilinadi).",
+  "value": {
+   "value_text": "2026 statutory minimum wage: gross 33,030 TL/month, net 28,075.50 TL/month; gross hourly about 146.80 TL.",
+   "number_min": 146.8,
+   "number_max": 146.8,
+   "unit": "per hour (gross minimum wage)",
+   "currency": "TRY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://csgb.gov.tr/haberler/2026-yilinda-gecerli-olacak-yeni-asgari-ucret-28-bin-75-lira-olarak-belirlendi/",
+    "quote": "net asgari ücret 28 bin 75 lira 50 kuruş, brüt asgari ücret tutarı ise 33 bin 30 lira olarak belirlenmiştir.",
+    "language": "tr"
+   },
+   {
+    "url": "https://www.alomaliye.com/2025/12/23/2026-yili-asgari-ucreti-2026-yili-asgari-ucret-bilgilendirme/amp/",
+    "quote": "2026 Yılı Net Asgari Ücret: 28.075,50 TL Oldu. (%3 BES Düşülmemiş ) 2026 Yılı Brüt Asgari Ücret: 33.030 TL Oldu.",
+    "language": "tr"
+   },
+   {
+    "url": "https://www.kariyer.net/ik-blog/?p=19305",
+    "quote": "Saatlik brüt asgari ücret : 146,80 TL",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TR",
+  "attribute": "post_study_work_visa",
+  "value_uz": "Alohida bitiruvchilar ish vizasi yo'q. Turkiyada oliy ta'limni tugatganlar bitirgan sanadan boshlab 6 oy ichida ariza bersa, bir martalik, ko'pi bilan 1 yillik qisqa muddatli yashash ruxsatnomasi (kısa dönem ikamet izni) olishi mumkin; u ishlash huquqini bermaydi — ishlash uchun ish beruvchi orqali alohida ish ruxsatnomasi kerak.",
+  "value": {
+   "value_text": "No dedicated post-study work visa. Graduates of Turkish higher education institutions who apply within 6 months of graduation can get a one-time short-term residence permit of up to 1 year (Law 6458 Art. 31(1)(i)) to seek work; it does not itself give the right to work – a separate employer-sponsored work permit is required.",
+   "number_min": null,
+   "number_max": 12,
+   "unit": "months",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gevhernesibe.erciyes.edu.tr/EditorUpload/Files/turkiyede-yuksekogrenimini-tamamlayanlara-verilecek-kisa-donem-ikamet-izni-hk_mOcRxd1nk60.pdf",
+    "quote": "\"Türkiye'de yükseköğrenimini tamamlayanlardan mezuniyet tarihinden itibaren altı ay içinde müracaat edenler\"",
+    "language": "tr"
+   },
+   {
+    "url": "https://www.ffkpartnerhukuk.com.tr/?p=34402",
+    "quote": "Türkiye’de yükseköğrenimini tamamlayan yabancılar, mezuniyet tarihinden itibaren altı ay içinde başvurmaları hâlinde bir defaya mahsus olmak üzere en fazla bir yıllık kısa dönem ikamet izni alabilir.",
+    "language": "tr"
+   },
+   {
+    "url": "https://kulacoglu.av.tr/kisa-donem-ikamet-izni/",
+    "quote": "i) Yeni mezunlar: Türkiye’de yükseköğrenimini tamamlayıp mezuniyet tarihinden itibaren 6 ay içinde başvuranlar.",
+    "language": "tr"
+   },
+   {
+    "url": "https://iso.metu.edu.tr/en/work-permits",
+    "quote": "Turkish laws allow students who graduate from Turkish higher education institutions to get a one-year-long residence permit, which could be used as an opportunity to seek for a job in Türkiye .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TR",
+  "attribute": "residence_path",
+  "value_uz": "Uzun muddatli (muddatsiz) yashash ruxsatnomasi (uzun dönem ikamet izni) uchun Turkiyada kamida 8 yil uzluksiz qonuniy yashash kerak; talaba yashash ruxsatnomasi davrining faqat yarmi hisoblanadi (masalan, 4 yil o'qish = 2 yil). Qo'shimcha shartlar: oxirgi 3 yilda ijtimoiy yordam olmagan bo'lish, yetarli va muntazam daromad, sog'liq sug'urtasi, jamoat xavfsizligiga tahdid bo'lmaslik.",
+  "value": {
+   "value_text": "Long-term (indefinite) residence permit requires at least 8 years of continuous legal residence; only half of time on a student residence permit counts (Law 6458 Art. 28/2, 43). Other conditions: no social assistance in last 3 years, sufficient regular income, health insurance, no public-order threat.",
+   "number_min": 8,
+   "number_max": 8,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ffkpartnerhukuk.com.tr/uzun-donem-ikamet-izninde-8-yil-nasil-hesaplanir-ogrenci-ikameti-sureye-dahil-mi-2026-guncel-rehber/",
+    "quote": "6458 sayılı Kanunun 28/2. maddesine göre kesintisiz ikamet izin sürelerinin hesaplanmasında öğrenci ikamet izinlerinin yarısı, diğer ikamet izinlerinin ise tamamı dikkate alınmaktadır.",
+    "language": "tr"
+   },
+   {
+    "url": "https://oner.av.tr/uzun-donem-ikamet-izni-uzun-sureli-ikamet-izni/",
+    "quote": "Kesintisiz en az 8 yıl ikamet izniyle Türkiye’de kalmış olmak (m. 43/1-a) Süre hesabı Öğrenci ikamet izninin yarısı, diğer ikamet izinlerinin tamamı sayılır (m. 28/2)",
+    "language": "tr"
+   },
+   {
+    "url": "https://www.tahanci.av.tr/uzun-donem-ikamet-izni-sartlari-ve-surec/",
+    "quote": "Başvuru sahibinin en az sekiz yıl kesintisiz ve yasal ikamet etmiş olması, son üç yıl içinde sosyal yardım almamış bulunması, düzenli ve yeterli gelir sahibi olması, geçerli sağlık sigortasının bulunması ve kamu düzeni ile güvenliği açısından tehdit oluşturmaması gerekir.",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TR",
+  "attribute": "rent_monthly",
+  "value_uz": "Davlat (KYK) yotoqxonasi 2026-2027 o'quv yilida oyiga 1 590 TL gacha (xona turiga qarab ~1 000–1 590 TL). Istanbulda xususiy yotoqxonalar oyiga 25 000–76 000 TL; Anqarada xususiy yotoqxona 12 000–60 000 TL, universitet yotoqxonasi 4 000–20 000 TL.",
+  "value": {
+   "value_text": "State KYK dormitories 2026-27: up to 1,590 TL/month (about 1,000–1,590 TL by room type). Private dorms: Istanbul 25,000–76,000 TL/month; Ankara 12,000–60,000 TL/month; university dorms in Ankara 4,000–20,000 TL/month.",
+   "number_min": 1590,
+   "number_max": 76000,
+   "unit": "per month",
+   "currency": "TRY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ensonhaber.com/kyk-yurtlarinda-2026-2027-donemi-ucretleri-belirlendi-h1562423",
+    "quote": "Gençlik ve Spor Bakanlığı Kredi ve Yurtlar Genel Müdürlüğü’ne bağlı öğrenci yurtlarında 2026-2027 eğitim öğretim yılında uygulanacak ücretler artırıldı. Buna göre geçen yıl aylık 1290 TL olan yurt ücreti 1590 TL’ye yükseldi.",
+    "language": "tr"
+   },
+   {
+    "url": "https://www.evrensel.net/haber/5997057/universite-ogrencilerinin-barinma-telasi-ozel-yurtlarda-aylik-ucret-76-bin-liraya-kadar-cikiyor",
+    "quote": "İstanbul’da özel yurt ücretleri ilçesine ve oda tipine göre aylık 25 bin TL ile 76 bin TL arasına çıkarken",
+    "language": "tr"
+   },
+   {
+    "url": "https://www.milligazete.com.tr/2026-2027-istanbul-ozel-yurt-fiyatlari-ne-kadar-en-ucuz-ogrenci-yurtlari-hangi-ilcelerde-ve-kyk-yurt-ucretleri-aciklandi-mi",
+    "quote": "2026-2027 akademik döneminde özel yurtların aylık ücretleri genel olarak 25 bin ile 76 bin lira arasında değişebiliyor.",
+    "language": "tr"
+   },
+   {
+    "url": "https://iso.metu.edu.tr/en/cost-living",
+    "quote": "On-campus public/university dormitory 4,000–20,000 / month Private student dormitory in Ankara 12,000–60,000 / month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TR",
+  "attribute": "food_monthly",
+  "value_uz": "Oziq-ovqat oyiga taxminan 2 500–7 000 TL (2026): asosan universitet oshxonasida ovqatlansa 2 500–3 500 TL, asosan tashqarida ovqatlansa 5 000–7 000 TL; haftalik oziq-ovqat xaridi 700–1 200 TL.",
+  "value": {
+   "value_text": "About 2,500–7,000 TL/month in 2026: 2,500–3,500 TL eating mainly in the university dining hall, 5,000–7,000 TL eating out; weekly groceries 700–1,200 TL.",
+   "number_min": 2500,
+   "number_max": 7000,
+   "unit": "per month",
+   "currency": "TRY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://erasmus.kilis.edu.tr/en/page/5408",
+    "quote": "Food – mainly dining hall ≈ 2,500 – 3,500 one dining-hall meal a day (35 TL) + groceries Food – mainly eating out ≈ 5,000 – 7,000",
+    "language": "en"
+   },
+   {
+    "url": "https://international.isparta.edu.tr/Home/Accommodation",
+    "quote": "Weekly grocery shopping generally costs between TRY 700 and TRY 1,200",
+    "language": "en"
+   },
+   {
+    "url": "https://iso.metu.edu.tr/en/cost-living",
+    "quote": "University cafeteria lunch 80–120",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TR",
+  "attribute": "transport_monthly",
+  "value_uz": "Talabalar uchun oylik cheksiz abonement: Istanbul (İstanbulkart) — 653 TL (2026-yil 20-iyuldan), Anqara (EGO) — 650 TL (2026-yil 23-avgustdan).",
+  "value": {
+   "value_text": "Student monthly unlimited pass: Istanbul (İstanbulkart) 653 TL from 20 July 2026; Ankara (EGO) 650 TL from 23 August 2026.",
+   "number_min": 650,
+   "number_max": 653,
+   "unit": "per month",
+   "currency": "TRY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.haberturk.com/tam-ve-ogrenci-akbil-ne-kadar-oldu-aylik-abonman-ucreti-kac-tl-2026-istanbul-da-tam-ve-ogrenci-akbil-ne-kadar-oldu-3899253",
+    "quote": "Eski öğrenci abonmanı: 593 TL Yeni öğrenci abonmanı: 653 TL",
+    "language": "tr"
+   },
+   {
+    "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/istanbulkart-akbil-ogrenci-tam-bilet-ne-kadar-mavi-kart-aylik-abonman-ucreti-kac-tl-7625297",
+    "quote": "Öğrenci aylık abonman ücretinin 593 liradan 653 liraya çıkarılması istendi.",
+    "language": "tr"
+   },
+   {
+    "url": "https://www.gzt.com/gundem/ankara-toplu-tasima-ucretleri-zamlandi-ankara-ego-bilet-fiyatlari-2026-ankara-ogrenci-ego-kac-tl-ankara-otobus-ucretleri-ne-kadar-oldu-tam-ve-ogrenci-tarifesi-4251323",
+    "quote": "Buna göre öğrenci abonman ücreti 650 TL olarak belirlendi.",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TR",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Talabaning oylik umumiy xarajati (2026): Anqarada turar joy bilan 15 000 TL dan 40 000 TL dan ortiqgacha; Ispartada 20 000–30 000 TL; arzon shaharlarda (Kilis) 6 000–22 000 TL. Turkiya yashash ruxsatnomasi uchun aniq minimal summa belgilanmagan.",
+  "value": {
+   "value_text": "2026 student monthly budget incl. accommodation: Ankara about 15,000 to 40,000+ TL; Isparta 20,000–30,000 TL; cheap cities (Kilis) 6,000–22,000 TL. No fixed proof-of-funds amount is published for student residence permits.",
+   "number_min": 15000,
+   "number_max": 40000,
+   "unit": "per month",
+   "currency": "TRY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iso.metu.edu.tr/en/cost-living",
+    "quote": "Including accommodation, total monthly expenses may start from around TRY 15,000 and exceed TRY 40,000 depending on the individual's lifestyle.",
+    "language": "en"
+   },
+   {
+    "url": "https://international.isparta.edu.tr/Home/Accommodation",
+    "quote": "As of 2026, the average monthly cost of living, including accommodation, food, transportation, and personal expenses, ranges between TRY 20,000 and TRY 30,000.",
+    "language": "en"
+   },
+   {
+    "url": "https://erasmus.kilis.edu.tr/en/page/5408",
+    "quote": "Student in a dormitory ≈ 6,000 – 9,000 TL/month (dormitory + food + transport + personal) Student in a shared flat ≈ 9,000 – 13,000 TL/month Student in a flat alone ≈ 15,000 – 22,000 TL/month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TR",
+  "attribute": "tuition_range",
+  "value_uz": "Davlat universitetlari xorijliklar uchun (2026-2027, bakalavr): fakultetga qarab yiliga taxminan 770–10 000 USD (masalan, Ege universiteti: ilohiyot 770 USD, ko'pchilik fakultetlar 1 000–3 450 USD, stomatologiya 10 000 USD). Xususiy (vakıf) universitetlar ancha qimmat: masalan, Bilkent 2026-yilda qabul qilinganlar uchun yiliga 18 400 USD; İstinye (2027-2028 qabul) psixologiya 9 000 USD, tibbiyot (ingliz tilida) 29 000 USD gacha.",
+  "value": {
+   "value_text": "Public universities (2026-27 undergraduate, international quota): roughly 770–10,000 USD/year depending on faculty (e.g. Ege University: theology 770 USD, most faculties 1,000–3,450 USD, dentistry 10,000 USD). Private foundation universities are much higher, e.g. Bilkent 18,400 USD/year for 2026 entrants; İstinye (2027-28 entrants) 9,000 USD (psychology) to 29,000 USD (English-taught medicine).",
+   "number_min": 770,
+   "number_max": 29000,
+   "unit": "per year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oidb.ege.edu.tr/files/oidb/icerik/2026_2027_onlisans_lisans_katki_payi_ogrenim_ucreti.pdf",
+    "quote": "BİRGİVİ İLAHİYAT FAKÜLTESİ ₺2.111,00 ₺1.055,50 ₺15.249,00 ₺7.624,50 ₺11.554,81 ₺5.777,41 ₺31.267,24 ₺15.633,62 $770,00",
+    "language": "tr"
+   },
+   {
+    "url": "https://oidb.ege.edu.tr/files/oidb/icerik/2026_2027_onlisans_lisans_katki_payi_ogrenim_ucreti.pdf",
+    "quote": "DİŞ HEKİMLİĞİ FAKÜLTESİ ₺3.669,00 ₺1.834,50 ₺41.641,00 ₺20.820,50 ₺25.081,18 ₺12.540,59 ₺113.838,60 ₺56.919,30 $10.000,00",
+    "language": "tr"
+   },
+   {
+    "url": "https://w3.bilkent.edu.tr/bilkent/international-and-other-students-tuition-fees/",
+    "quote": "Tuition fee for the 2026 – 2027 academic year (including 10% VAT): – For students admitted before 2023 is 16,300 USD – For students admitted in 2023 and 2024 is 16,950 USD – For students admitted in 2025 is 17,600 USD – For students admitted in 2026 is 18,400 USD",
+    "language": "en"
+   },
+   {
+    "url": "https://international.istinye.edu.tr/en/quotas-and-tuition-fees",
+    "quote": "Medicine 6 85 English 29.000 $ 27.550 $ Vadi İstanbul",
+    "language": "en"
+   },
+   {
+    "url": "https://international.istinye.edu.tr/en/quotas-and-tuition-fees",
+    "quote": "Psychology 4 35 Turkish 9.000 $ Vadi İstanbul",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TR",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'zbekiston fuqarolari (oddiy pasport) Turkiyaga har 180 kunda 90 kungacha vizasiz kiradi. O'qish uchun Turkiyada e-ikamet.goc.gov.tr orqali talaba yashash ruxsatnomasi (öğrenci ikamet izni) olinadi. Hujjatlar: ariza formasi, pasport nusxalari (vizasi/so'nggi kirish muhri sahifalari), 4 ta biometrik foto, amaldagi tibbiy sug'urta (GSS yoki xususiy), turar joy hujjati (ijara shartnomasi yoki yotoqxona ma'lumotnomasi), talabalik guvohnomasi va ruxsatnoma kartasi to'lovi kvitansiyasi (2026-yilda 964 TL).",
+  "value": {
+   "value_text": "Uzbek ordinary passport holders are visa-exempt for up to 90 days in any 180 days. Students then apply in Türkiye for a student residence permit via e-İkamet: application form, passport copies (ID, visa/last entry pages), 4 biometric photos, valid health insurance (GSS or private), accommodation proof (notarized lease or dorm letter), student certificate, and the residence permit card fee receipt (964 TL in 2026).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "quote": "Uzbekistan : Diplomatic and ordinary passport holders are exempted from visa up to 90 days within any 180 day period.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mfa.gov.tr/yabancilarin-tabi-oldugu-vize-rejimi.tr.mfa",
+    "quote": "ÖZBEKİSTAN: Diplomatik ve umuma mahsus pasaport hamilleri her 180 gün içinde 90 güne kadar vizeden muaftır.",
+    "language": "tr"
+   },
+   {
+    "url": "https://cdn.comu.edu.tr/cms/tomer/files/116-en-student-residence-permit-presentation.pdf",
+    "quote": "• 4 biometric photos • valid Health Insurance as of the application date",
+    "language": "en"
+   },
+   {
+    "url": "https://intstudent.mu.edu.tr/Newfiles/106/dokuman/ogrenci-ikamet-izni-basvurularinda-istenen-belgeler_pdf.pdf",
+    "quote": "6-Geçerli Sağlık Sigortası (GSS yaptıranlar e-devlet üzerinden veya Sosyal Güvenlik",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TR",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Yashash ruxsatnomasi rad etilishining asosiy sabablari: jamoat tartibi/xavfsizligiga tahdid; yetarli va muntazam moliyaviy imkoniyat yo'qligi; ruxsatnoma muddatini qamraydigan tibbiy sug'urta yo'qligi; zarur hujjatlar yetishmasligi; vizani buzish yoki to'lanmagan qarz/jarimalar; ruxsatnomadan maqsaddan tashqari foydalanish; deport qarori yoki kirish taqiqi; manzilni bildirmaslik.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Threat to public order or security",
+    "Insufficient regular financial means for the stay",
+    "No valid health insurance covering the permit period",
+    "Missing required documents / not meeting permit conditions",
+    "Unpaid debts or fines from visa/permit violations",
+    "Using the permit outside its purpose",
+    "Deportation decision or entry ban",
+    "Not declaring the address of stay"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.harbiyehukuk.com/?p=11470",
+    "quote": "Kamu düzeni veya güvenliği açısından sakıncaların söz konusu olması, Kamu sağlığını tehdit eden bir hastalığının bulunması, Aile ve uzun dönem ikamet izni dışındaki ikamet izni başvurularında ülkede kalınacak süre içerisinde yeterli ve düzenli maddi imkanının olmadığının tespit edilmesi",
+    "language": "tr"
+   },
+   {
+    "url": "https://www.harbiyehukuk.com/?p=11470",
+    "quote": "Yabancılardan, talep ettikleri ikamet izni süresini kapsayan geçerli sağlık sigortasına sahip olunmaması, Yabancı uyruklu kişinin, ikamet izni alabilmesi için sahip olması gereken özelliklere ve hususlara sahip olmaması, Yabancı uyruklu kişinin, başvurmuş olduğu ikamet izni için gerekli olan belgelere sahip olmaması",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TR",
+  "attribute": "language_requirements",
+  "value_uz": "Turk tilidagi dasturlar uchun odatda kamida C1 darajadagi TÖMER (yoki Yunus Emre) sertifikati talab qilinadi; bo'lmasa 1 yillik turk tili tayyorlov kursi. Ingliz tilidagi dasturlar uchun TOEFL iBT taxminan 72–75+, IELTS Academic 6.0 (ba'zi universitetlar IELTSni qabul qilmaydi va o'z imtihonini o'tkazadi). Bakalavrga qabul YÖS/SAT yoki universitetning o'z mezonlari asosida.",
+  "value": {
+   "value_text": "Turkish-taught programmes: TÖMER certificate at least C1 (otherwise Turkish prep year). English-taught: typically TOEFL iBT ~72–75+, IELTS Academic 6.0 at universities that accept it (some, e.g. Okan, Atılım, do not accept IELTS and use their own exam).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ic.atilim.edu.tr/admissions-language-requirements/",
+    "quote": "You must present a TÖMER certificate demonstrating a proficiency level of at least C1 in Turkish.",
+    "language": "en"
+   },
+   {
+    "url": "https://international.istinye.edu.tr/en/language-exam-exemption-criteria",
+    "quote": "TOEFL IBT – 4* (75) TOEFL IBT Home Edition – 4* (75) IELTS Academic – 6.0",
+    "language": "en"
+   },
+   {
+    "url": "https://www.okan.edu.tr/en/internationalstudents/page/7164/language-requirements/",
+    "quote": "students who achieve TOEFL IBT 72, UDS, KPDS, or YDS 60, PTE 55, or CAE Grade C or CPE Grade C are considered exempt from the preparatory program",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TR",
+  "attribute": "hidden_costs",
+  "value_uz": "Majburiy qo'shimcha xarajatlar: yashash ruxsatnomasi kartasi to'lovi 964 TL (2026); tibbiy sug'urta — GSS (davlat sug'urtasi, xorijiy talabalar uchun badal minimal kunlik daromadning 1/3 qismi ×30 asosida hisoblanadi; umumiy GSS badali 2026-yilda oyiga 1 981,80 TL) yoki xususiy sug'urta; turar joy uchun notarial ijara shartnomasi; yotoqxona depoziti; universitet ariza to'lovlari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Residence permit card fee: 964 TL (2026)",
+    "Health insurance: state GSS (foreign students pay premium based on 1/3 of minimum daily earnings ×30) or private insurance; standard GSS premium 1,981.80 TL/month in 2026",
+    "Notarized rental contract / dorm deposit",
+    "University application fees"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ffkpartnerhukuk.com.tr/2026-ikamet-izni-harclari-ne-kadar-oturma-izni-masraflari-ve-belge-bedeli/",
+    "quote": "2026 yılında ikamet izni belge bedeli 964 TL olarak belirlenmiştir.",
+    "language": "tr"
+   },
+   {
+    "url": "https://iso.ankara.edu.tr/2025/09/25/onemli-duyuru-saglik-sigortasi-important-announcement-health-insurance/",
+    "quote": "yabancı uyruklu öğrencilerin, 5510 sayılı Kanunun 82’nci maddesine göre belirlenen prime esas günlük kazanç alt sınırının üçte birinin 30 günlük tutarı üzerinden hesaplanan genel sağlık sigortası priminin kendileri tarafından ödenmesi gerekmektedir.",
+    "language": "tr"
+   },
+   {
+    "url": "https://ydyo.sakarya.edu.tr/sites/ydyo.sakarya.edu.tr/file/EK-1.pdf",
+    "quote": "2026 yılı için aylık  1.981,80 TL (brüt asgari ücretin %6’sı) prim ödeyerek sağlık hizmetlerinden yararlanabilir.",
+    "language": "tr"
+   },
+   {
+    "url": "https://cdn.comu.edu.tr/cms/tomer/files/116-en-student-residence-permit-presentation.pdf",
+    "quote": "Residence permit document fee receipt paid to tax offices or online",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TR",
+  "attribute": "healthcare_students",
+  "value_uz": "Yashash ruxsatnomasi uchun amaldagi tibbiy sug'urta majburiy. Xorijiy talabalar o'qishga birinchi marta yozilgan sanadan 3 oy ichida SGKga yozma ariza berib, 1 yilga davlat umumiy sog'liq sug'urtasiga (GSS) kirishi mumkin; badalni talabaning o'zi to'laydi (minimal kunlik daromadning 1/3 ×30 asosida). Muqobil — xususiy tibbiy sug'urta. Türkiye Bursları stipendiyatlarida sug'urta stipendiyaga kiradi.",
+  "value": {
+   "value_text": "Valid health insurance is required for the residence permit. Foreign students can enrol in state General Health Insurance (GSS) by applying to SGK within 3 months of first enrolment (registered for 1 year; premium paid by the student, based on 1/3 of minimum daily earnings ×30); alternatively private insurance.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iso.ankara.edu.tr/2025/09/25/onemli-duyuru-saglik-sigortasi-important-announcement-health-insurance/",
+    "quote": "provided that they submit a written request to the provincial social security directorate/social security center within three months of their initial enrollment date at their schools.",
+    "language": "en"
+   },
+   {
+    "url": "https://iso.ankara.edu.tr/2025/09/25/onemli-duyuru-saglik-sigortasi-important-announcement-health-insurance/",
+    "quote": "For these foreign students registered under general health insurance, the insurance premium must be paid by the students themselves, calculated on the basis of thirty times one-third of the minimum daily earning used for premium calculations",
+    "language": "en"
+   },
+   {
+    "url": "https://intstudent.mu.edu.tr/Newfiles/106/dokuman/ogrenci-ikamet-izni-basvurularinda-istenen-belgeler_pdf.pdf",
+    "quote": "Özel sağlık sigortası getiren öğrencilerin sigorta poliçesinin ilk sayfasını getirmeleri yeterlidir.",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TR",
+  "attribute": "graduate_job_market",
+  "value_uz": "Xorijlik bitiruvchilar ish ruxsatnomasi bilan ishlaydi; ish beruvchi ariza beradi. Ruxsatnoma mezonlari: odatda 1 xorijlik uchun 5 turk xodim; ish haqi talabi — muhandis va arxitektorlar uchun eng kam ish haqining 4 baravari, boshqa rahbarlar 3 baravar, mutaxassislik talab qiladigan kasblar (o'qituvchi, psixolog, fizioterapevt) 2 baravar. Bakalavr bitiruvchilari uchun ish izlashga 1 yillik yashash ruxsatnomasi mavjud.",
+  "value": {
+   "value_text": "International graduates need an employer-sponsored work permit. Criteria include 5 Turkish employees per foreign hire and salary floors as multiples of the minimum wage: senior managers/pilots ×5, engineers/architects ×4, other managers ×3, specialist professions (teachers, psychologists, physiotherapists) ×2.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ogrencidb.firat.edu.tr/subdomain_files/ogrencidb.firat.edu.tr/files/1889/2025   2/Çift Anadal/Uluslararası Öğrencilerin Çalışma İzni Ve Çalışma İzni Muafiyeti.pdf",
+    "quote": "• 1 Yabancı İstihdamı için 5 Türk İstihdamı",
+    "language": "tr"
+   },
+   {
+    "url": "https://ogrencidb.firat.edu.tr/subdomain_files/ogrencidb.firat.edu.tr/files/1889/2025   2/Çift Anadal/Uluslararası Öğrencilerin Çalışma İzni Ve Çalışma İzni Muafiyeti.pdf",
+    "quote": "• Üst Düzey Yönetici ve Pilot × 5 • Mühendis ve Mimar × 4 • Diğer yöneticiler × 3 • Uzmanlık ve ustalık gerektiren meslekler (öğretmenlik, psikolog, fizyoterapist vb.) × 2",
+    "language": "tr"
+   },
+   {
+    "url": "https://iso.metu.edu.tr/en/work-permits",
+    "quote": "you first need to find a job, and then the company should apply for a work permit for you.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TR",
+  "attribute": "top_universities_by_field",
+  "value_uz": "YÖK tomonidan belgilangan 23 ta 'Tadqiqot universiteti' (Araştırma Üniversitesi): jumladan ODTÜ (METU), İTÜ, Boğaziçi, Bilkent, Koç, Sabancı, Hacettepe, Ankara, İstanbul, Gazi, Ege, Yıldız Texnik, Gebze Texnik, İzmir Texnologiya instituti, Marmara va boshqalar. YÖK ning 2025 tadqiqot ko'rsatkichlari reytingida birinchi o'rinlar: Koç, Sabancı, ODTÜ, İTÜ, Boğaziçi. Muhandislik/texnika: ODTÜ, İTÜ, Yıldız, Gebze, İYTE; tibbiyot/sog'liq: Hacettepe, İstanbul-Cerrahpaşa, Ankara.",
+  "value": {
+   "value_text": "YÖK-designated Research Universities (23), top of YÖK's 2025 research performance list: Koç, Sabancı, METU, ITU, Boğaziçi, Yıldız Technical, Bilkent, Hacettepe, IZTECH, Ankara.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Koç University",
+    "Sabancı University",
+    "Middle East Technical University (METU/ODTÜ)",
+    "Istanbul Technical University",
+    "Boğaziçi University",
+    "Yıldız Technical University",
+    "İhsan Doğramacı Bilkent University",
+    "Hacettepe University",
+    "Izmir Institute of Technology",
+    "Ankara University",
+    "Istanbul University",
+    "Gazi University",
+    "Ege University",
+    "Gebze Technical University"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://proje.yok.gov.tr/en/page/682",
+    "quote": "Research Universities: Ankara University, Atatürk University, Boğaziçi University, Bursa Uludağ University, Çukurova University, Dokuz Eylül University, Ege University, Erciyes University, Fırat University, Gazi University, Gebze Technical University, Hacettepe University, İhsan Doğramacı Bilkent University, Istanbul Technical University",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sozcu.com.tr/odtu-sabanci-veya-istanbul-universitesi-degil-turkiye-nin-en-iyi-arastirma-universitesi-belli-oldu-p268173",
+    "quote": "5. Boğaziçi Üniversitesi 4. İstanbul Teknik Üniversitesi 3. Orta Doğu Teknik Üniversitesi 2. Sabancı Üniversitesi 1. Koç Üniversitesi",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TR",
+  "attribute": "country_scholarships",
+  "value_uz": "Türkiye Bursları (Turkiya hukumat stipendiyasi, turkiyeburslari.gov.tr): o'qish to'lovi, 1 yillik turk tili kursi, yotoqxona, tibbiy sug'urta, bir martalik aviachipta va oylik stipendiya (bakalavr 6 500 TL, magistr 9 500 TL, PhD 13 000 TL). Arizalar har yili 10-yanvar – 20-fevral oralig'ida TBBS tizimi orqali; O'zbekiston fuqarolari ham ariza bera oladi.",
+  "value": {
+   "value_text": "Türkiye Bursları (Türkiye Scholarships, https://turkiyeburslari.gov.tr): tuition, 1-year Turkish course, accommodation, health insurance, flight ticket and monthly stipend (Bachelor 6,500 TL, Master 9,500 TL, PhD 13,000 TL); applications 10 Jan–20 Feb each year via TBBS; open to Uzbek citizens.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Türkiye Bursları – full scholarship (tuition, Turkish course, dorm, insurance, flight, stipend 6,500/9,500/13,000 TL) – https://turkiyeburslari.gov.tr"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://turkiyeburslari.gov.tr/tamzamanlibursprogram",
+    "quote": "Monthly Stipend Undergraduate : 6.500 TL, Master’s: 9.500 TL, PhD: 13.000 TL Tuition Fee Turkish Language Course (1 Year) Accommodation Health Insurance",
+    "language": "en"
+   },
+   {
+    "url": "https://turkiyeburslari.gov.tr/tamzamanlibursprogram",
+    "quote": "are received between 10 January and 20 February, which is the application period every year through the Türkiye Scholarships Application System (TBBS).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.samdu.uz/en/announcements/62907",
+    "quote": "The program fully covers the costs for international students pursuing Bachelor’s, Master’s, and Doctoral degrees.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TR",
+  "attribute": "safety",
+  "value_uz": "Umuman xavfsiz, lekin terrorizm xavfi bor: Kanada 'yuqori ehtiyotkorlik' darajasini tavsiya qiladi (terror xavfi va ommaviy namoyishlar), Iroq va Suriya chegarasidan 10 km ichiga borish tavsiya etilmaydi, Hakkari va Şırnak viloyatlariga zaruratsiz bormaslik kerak. Buyuk Britaniya ma'lumotiga ko'ra hujumlarning aksariyati janubi-sharqda, Anqara va Istanbulda bo'lgan.",
+  "value": {
+   "value_text": "Generally safe for students but with a terrorism threat: Canada advises a high degree of caution (terrorism, demonstrations), avoid all travel within 10 km of Iraq/Syria borders and non-essential travel to Hakkari and Şırnak; UK notes most attacks occurred in the southeast, Ankara and Istanbul.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://travel.gc.ca/destinations/turkey",
+    "quote": "Exercise a high degree of caution in Türkiye due to the threat of terrorism and the possibility of large-scale demonstrations throughout the country.",
+    "language": "en"
+   },
+   {
+    "url": "https://travel.gc.ca/destinations/turkey",
+    "quote": "Avoid all travel to within 10 km of the borders with Iraq and Syria due to the unpredictable security situation and the threat of terrorism.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security",
+    "quote": "Terrorists are likely to try to carry out attacks in Turkey. Most terrorist attacks have occurred in southeast Turkey, Ankara and Istanbul.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TR",
+  "attribute": "uzbek_community",
+  "value_uz": "Turkiyada yashash ruxsatnomasiga ega O'zbekiston fuqarolari soni 58 400 ga yetgan (2025-yil aprel, Turkiya Ichki ishlar vazirligi ma'lumoti) — Turkiyadagi xorijliklar orasida 7-o'rin.",
+  "value": {
+   "value_text": "About 58,400 Uzbek citizens held Turkish residence permits (April 2025, Turkish Interior Ministry), 7th among foreign nationalities.",
+   "number_min": 58400,
+   "number_max": 58400,
+   "unit": "people",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kun.uz/en/news/2025/04/09/trkiye-sees-growing-uzbek-expat-community-amid-surging-regional-migration",
+    "quote": "The number of Uzbeks officially registered with residence permits in Türkiye has reached 58,400, according to the country’s Ministry of Interior.",
+    "language": "en"
+   }
+  ]
+ }
+]

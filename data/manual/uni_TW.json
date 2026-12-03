@@ -1,0 +1,1247 @@
+[
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Taiwan University",
+  "name_uz": "Tayvan milliy universiteti (NTU)",
+  "city": "Taipei",
+  "website": "https://www.ntu.edu.tw/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar qabuli: https://admissions.ntu.edu.tw/ (Apply → Degree Students → International Students).",
+  "value": {
+   "value_text": "https://admissions.ntu.edu.tw/?p=98",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ntu.edu.tw/?p=98",
+    "quote": "2027 September Entry (1st Round) Closed Application Period: September 29 (11AM) – November 19, 2026 (4PM)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Taiwan University",
+  "name_uz": "Tayvan milliy universiteti (NTU)",
+  "city": "Taipei",
+  "website": "https://www.ntu.edu.tw/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 63-o'rin – Tayvandagi eng yuqori.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 63,
+   "number_max": 63,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/National_Taiwan_University",
+    "quote": "QS World [ 79 ] 63 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Taiwan University",
+  "name_uz": "Tayvan milliy universiteti (NTU)",
+  "city": "Taipei",
+  "website": "https://www.ntu.edu.tw/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, it, tabiiy fanlar, tibbiyot, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, qishloq xo'jaligi.",
+  "value": {
+   "value_text": "engineering, it, natural_sciences, medicine, business, social_sciences, humanities, law, agriculture",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "agriculture"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ntu.edu.tw/fees-scholarships/tuition-fees/",
+    "quote": "Liberal Arts, Social Sciences, Law 50,460 1,682 25,230 841 Science, Bio-resources & Agriculture 58,520 1,951 29,260 975 Engineering, Electrical Engineering & Computer Science 58,940",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Taiwan University",
+  "name_uz": "Tayvan milliy universiteti (NTU)",
+  "city": "Taipei",
+  "website": "https://www.ntu.edu.tw/",
+  "attribute": "programs",
+  "value_uz": "200 dan ortiq daraja dasturi, 17 kollej. Bakalavr: Engineering, Electrical Engineering & Computer Science, Science, Bio-resources & Agriculture, Management, Liberal Arts, Social Sciences, Law, Medicine/Public Health, Life Science; ingliz tilidagi Global Undergraduate Program in Semiconductors. Magistratura/PhD: barcha kollejlarda (ko'p dasturlar ingliz tilida yoki yetarli ingliz kurslari bilan).",
+  "value": {
+   "value_text": "NTU programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Global Undergraduate Program in Semiconductors (EN)",
+    "Bachelor – Electrical Engineering & Computer Science",
+    "Bachelor – Engineering",
+    "Bachelor – Management",
+    "Bachelor – Science / Life Science",
+    "Bachelor – Bio-resources & Agriculture",
+    "Master's/PhD – EECS, Engineering, Management (EN options)",
+    "Master's – Global Health (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ntu.edu.tw/fees-scholarships/tuition-fees/",
+    "quote": "International College Global Undergraduate Program in Semiconductors 60,000 2,000 30,000 1,000",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/National_Taiwan_University",
+    "quote": "It hosts over 200 degree programs and consists of 17 colleges",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Taiwan University",
+  "name_uz": "Tayvan milliy universiteti (NTU)",
+  "city": "Taipei",
+  "website": "https://www.ntu.edu.tw/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavr talabalari uchun semestr to'lovi: gumanitar/ijtimoiy/huquq 50 460 NTD, fan/qishloq xo'jaligi 58 520, muhandislik/EECS 58 940, menejment 51 220, tibbiyot/sog'liqni saqlash 62 100 NTD (yiliga ~101 000–124 000 NTD ≈ 3 400–4 100 USD). Magistratura: dastlabki 2 yil to'liq to'lov (gumanitar 51 280 NTD/semestr), keyin faqat asosiy to'lov.",
+  "value": {
+   "value_text": "Bachelor TWD 50,460–62,100 per semester; graduate full tuition first 2 years (e.g. TWD 51,280).",
+   "number_min": 50460,
+   "number_max": 62100,
+   "unit": "TWD/semester",
+   "currency": "TWD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ntu.edu.tw/fees-scholarships/tuition-fees/",
+    "quote": "Engineering, Electrical Engineering & Computer Science 58,940 1,965 29,470 982",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.ntu.edu.tw/fees-scholarships/tuition-fees/",
+    "quote": "Liberal Arts, Social Sciences, Law 51,280 1,709 25,080 836",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Taiwan University",
+  "name_uz": "Tayvan milliy universiteti (NTU)",
+  "city": "Taipei",
+  "website": "https://www.ntu.edu.tw/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampus yotoqxonasi semestriga: oddiy yotoqxonalar 7 900–12 900 NTD, Guo Qing 11 900–12 900 NTD, Prince House 22 480–42 280 NTD.",
+  "value": {
+   "value_text": "TWD 7,900–42,280 per semester.",
+   "number_min": 7900,
+   "number_max": 42280,
+   "unit": "TWD/semester",
+   "currency": "TWD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ntu.edu.tw/fees-scholarships/cost-of-living/",
+    "quote": "Housing On campus: Prince House: TWD 22,480 – 42,280 Guo Qing Dorm: TWD 11,900 – 12,900 General Dorms: TWD 7,900 – 12,900",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Taiwan University",
+  "name_uz": "Tayvan milliy universiteti (NTU)",
+  "city": "Taipei",
+  "website": "https://www.ntu.edu.tw/",
+  "attribute": "admission_requirements",
+  "value_uz": "Onlayn ariza va hujjatlar (PDF), ariza to'lovi (xalqaro to'lov – USD). Ingliz tilidagi dasturlar uchun CEFR B2 darajasidagi ingliz tili sertifikati (IELTS ~5.5–6.0 / TOEFL iBT ~72+), xitoy tilidagi dasturlar uchun TOCFL; har bir fakultet qo'shimcha talablar qo'yadi. Ingliz tili bo'yicha shartli qabul mumkin (1 yil ichida).",
+  "value": {
+   "value_text": "Online application + fee (USD); CEFR B2 English for English-taught programmes; departmental requirements; conditional English admission possible.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ntu.edu.tw/wp-content/uploads/113-2-Admission-Guidelines-for-Intl-Degree-Students_ENG.pdf",
+    "quote": "applicants shall submit proof of English proficiency equivalent to CEFR B2 (Vantage) or above.",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.ntu.edu.tw/wp-content/uploads/113-2-Admission-Guidelines-for-Intl-Degree-Students_ENG.pdf",
+    "quote": "Applications with unpaid application fees will not be processed.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Taiwan University",
+  "name_uz": "Tayvan milliy universiteti (NTU)",
+  "city": "Taipei",
+  "website": "https://www.ntu.edu.tw/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil sentabr qabuli: 1-bosqich 2026-yil 29-sentabr – 19-noyabr (yopilgan); 2-bosqich 2026-yil 1-dekabr – 2027-yil 28-yanvar (16:00). 2027-yil fevral qabuli (faqat magistratura) 2026-yil 3-avgust – 17-sentabr edi.",
+  "value": {
+   "value_text": "Sept 2027: round 2 Dec 1, 2026 – Jan 28, 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-28",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ntu.edu.tw/?p=98",
+    "quote": "2027 September Entry (2nd Round) Not Yet Application Period: December 1, 2026 (11AM) – January 28, 2027 (4PM)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Taiwan University",
+  "name_uz": "Tayvan milliy universiteti (NTU)",
+  "city": "Taipei",
+  "website": "https://www.ntu.edu.tw/",
+  "attribute": "university_scholarships",
+  "value_uz": "NTU xalqaro daraja talabalari uchun ko'plab stipendiyalar taklif qiladi – qabul arizasi bilan birga topshiriladi; Tayvan hukumati va boshqa tashkilotlar stipendiyalari ham mavjud. Stipendiya qabulni kafolatlamaydi.",
+  "value": {
+   "value_text": "NTU scholarships for overseas degree students, applied with admission.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "NTU scholarships for international degree students",
+    "Taiwan government scholarships"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ntu.edu.tw/fees-scholarships/scholarships/",
+    "quote": "NTU has many scholarships available for overseas students that can be applied for along with submitting your application.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Tsing Hua University",
+  "name_uz": "Tsinxua milliy universiteti (NTHU)",
+  "city": "Hsinchu",
+  "website": "https://www.nthu.edu.tw/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul portali: https://apply.nthu.edu.tw/",
+  "value": {
+   "value_text": "https://apply.nthu.edu.tw/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.nthu.edu.tw/article/42-申請前須知",
+    "quote": "Applications for NTHU's Fall 2027 undergraduate programs are now open!",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Tsing Hua University",
+  "name_uz": "Tsinxua milliy universiteti (NTHU)",
+  "city": "Hsinchu",
+  "website": "https://www.nthu.edu.tw/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 176-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 176,
+   "number_max": 176,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/National_Tsing_Hua_University",
+    "quote": "QS World [ 14 ] 176 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Tsing Hua University",
+  "name_uz": "Tsinxua milliy universiteti (NTHU)",
+  "city": "Hsinchu",
+  "website": "https://www.nthu.edu.tw/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, it, tabiiy fanlar, tibbiyot, biznes, ijtimoiy fanlar, gumanitar fanlar, pedagogika, san'at/dizayn.",
+  "value": {
+   "value_text": "engineering, it, natural_sciences, medicine, business, social_sciences, humanities, education, arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "education",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/National_Tsing_Hua_University",
+    "quote": "College of Electrical Engineering and Computer Science Interdisciplinary Program of Electrical Engineering and Computer Science",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/National_Tsing_Hua_University",
+    "quote": "College of Technology Management Interdisciplinary Program of Management and Technology Department of Economics",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/National_Tsing_Hua_University",
+    "quote": "College of Education Interdisciplinary Program of Education",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Tsing Hua University",
+  "name_uz": "Tsinxua milliy universiteti (NTHU)",
+  "city": "Hsinchu",
+  "website": "https://www.nthu.edu.tw/",
+  "attribute": "programs",
+  "value_uz": "12 kollej: Electrical Engineering and Computer Science (Computer Science, Electrical Engineering, Information Security), Engineering (Chemical Engineering, Materials va b.), Science (Physics, Mathematics, Chemistry, Statistics), Life Sciences and Medicine, Technology Management (Economics, Quantitative Finance, IMBA – ingliz tilida), Education. Bakalavr, magistratura va PhD; Hsinchu fan parki yonida.",
+  "value": {
+   "value_text": "NTHU programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS/MS/PhD Computer Science",
+    "BS/MS/PhD Electrical Engineering",
+    "MS Information Security",
+    "Chemical Engineering",
+    "Physics / Mathematics / Chemistry",
+    "Quantitative Finance / Economics",
+    "IMBA (EN)",
+    "Life Science / Medical Science"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/National_Tsing_Hua_University",
+    "quote": "The university is organized into twelve colleges, 26 departments, and 31 research institutes",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/National_Tsing_Hua_University",
+    "quote": "Institute of Service Science EMBA IMBA College of Education",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Tsing Hua University",
+  "name_uz": "Tsinxua milliy universiteti (NTHU)",
+  "city": "Hsinchu",
+  "website": "https://www.nthu.edu.tw/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil kuzgi qabul: bakalavriat 2026-yil 12-noyabr – 2027-yil 25-yanvar; magistratura/PhD 2026-yil 15-dekabr – 2027-yil 25-fevral (15:00, Tayvan vaqti); natijalar 2027-yil 21-may.",
+  "value": {
+   "value_text": "UG: Nov 12, 2026 – Jan 25, 2027; Grad: Dec 15, 2026 – Feb 25, 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-25",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.nthu.edu.tw/article/42-申請前須知",
+    "quote": "2027 Fall Admission: Undergraduate Programs 📅 Application Period: November 12, 2026 – January 25, 2027 (Taiwan Time)",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.nthu.edu.tw/article/42-申請前須知",
+    "quote": "2027 Fall Admission: Graduate Programs Application Period: December 15, 2026 - February 25, 2027 (Taiwan Time)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Tsing Hua University",
+  "name_uz": "Tsinxua milliy universiteti (NTHU)",
+  "city": "Hsinchu",
+  "website": "https://www.nthu.edu.tw/",
+  "attribute": "admission_requirements",
+  "value_uz": "Onlayn ariza; barcha hujjatlar muddatgacha yuklanishi shart; stipendiya natijalari may oxirida; ro'yxatga olishni tasdiqlash 2027-yil 15-iyungacha (magistratura).",
+  "value": {
+   "value_text": "Online application, all documents by deadline; scholarship results late May.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.nthu.edu.tw/article/42-申請前須知",
+    "quote": "All application documents must be uploaded and submitted before the d",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Cheng Kung University",
+  "name_uz": "Chen Kung milliy universiteti (NCKU)",
+  "city": "Tainan",
+  "website": "https://www.ncku.edu.tw/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar bo'limi (OIA): overseas@ncku.edu.tw; qabul qo'llanmasi https://pt.ncku.edu.tw",
+  "value": {
+   "value_text": "https://oia.ncku.edu.tw/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://pt.ncku.edu.tw/var/file/178/1178/img/325820935.pdf",
+    "quote": "NCKU OIA Website Email overseas@ncku.edu.tw",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Cheng Kung University",
+  "name_uz": "Chen Kung milliy universiteti (NCKU)",
+  "city": "Tainan",
+  "website": "https://www.ncku.edu.tw/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 203-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 203,
+   "number_max": 203,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/National_Cheng_Kung_University",
+    "quote": "QS World [ 58 ] 203 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Cheng Kung University",
+  "name_uz": "Chen Kung milliy universiteti (NCKU)",
+  "city": "Tainan",
+  "website": "https://www.ncku.edu.tw/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, it, tabiiy fanlar, tibbiyot, biznes, ijtimoiy fanlar, gumanitar fanlar.",
+  "value": {
+   "value_text": "engineering, it, natural_sciences, medicine, business, social_sciences, humanities",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/National_Cheng_Kung_University",
+    "quote": "Cheng Kung is organized into nine colleges which host undergraduate and graduate programs in 70 departments and 29 research institutes",
+    "language": "en"
+   },
+   {
+    "url": "https://pt.ncku.edu.tw/var/file/178/1178/img/325820935.pdf",
+    "quote": "College of Liberal Arts",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Cheng Kung University",
+  "name_uz": "Chen Kung milliy universiteti (NCKU)",
+  "city": "Tainan",
+  "website": "https://www.ncku.edu.tw/",
+  "attribute": "programs",
+  "value_uz": "9 kollej, 70 kafedra: muhandislik (Mechanical, Chemical, Biomedical Engineering), elektrotexnika va informatika, tibbiyot (7 bakalavr, 17 magistr dasturi), boshqaruv, ijtimoiy fanlar; Academy of Innovative Semiconductor and Sustainable Manufacturing (chip dizayni, yarimo'tkazgich jarayonlari – ingliz tilida magistr/PhD).",
+  "value": {
+   "value_text": "NCKU programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Mechanical Engineering",
+    "Chemical Engineering",
+    "Biomedical Engineering (incl. Medical Device Innovation international master's, EN)",
+    "Chip Design degree program (EN)",
+    "Semiconductor Process degree program (EN)",
+    "Smart and Sustainable Manufacturing (M/D, EN)",
+    "Nursing",
+    "Public Health"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://pt.ncku.edu.tw/var/file/178/1178/img/325820935.pdf",
+    "quote": "Program on Smart and Sustainable Manufacturing",
+    "language": "en"
+   },
+   {
+    "url": "https://pt.ncku.edu.tw/var/file/178/1178/img/325820935.pdf",
+    "quote": "Academy of Innovative Semiconductor and Sustainable Manufacturing",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Cheng Kung University",
+  "name_uz": "Chen Kung milliy universiteti (NCKU)",
+  "city": "Tainan",
+  "website": "https://www.ncku.edu.tw/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr uchun o'rta maktab diplomi, magistr uchun bakalavr, PhD uchun magistr. Ingliz tilidagi dasturlar uchun odatda CEFR B2 (TOEFL iBT 72+, IELTS 5.5+); ayrim kafedralar B1 yoki xitoy tili (TOCFL) talab qiladi; avtobiografiya, o'qish rejasi; PhD uchun onlayn intervyu.",
+  "value": {
+   "value_text": "High school / bachelor / master; English CEFR B2 (TOEFL 72, IELTS 5.5) for most English programmes; autobiography, study plan.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://pt.ncku.edu.tw/var/file/178/1178/img/325820935.pdf",
+    "quote": "A. Minimum TOEFL iBT at least 72 B. Minimum New TOEIC 785 C. GEPT High-Intermediate Level D. IELTS 5.5, no score less than 5.0",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Cheng Kung University",
+  "name_uz": "Chen Kung milliy universiteti (NCKU)",
+  "city": "Tainan",
+  "website": "https://www.ncku.edu.tw/",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuzgi qabul (sentabr): onlayn ariza 20-dekabrdan, muddat 15-mart (2026-yil kuzi uchun: 2025-yil 20-dekabr – 2026-yil 15-mart; 2027 uchun ham shunga o'xshash kutiladi); natijalar iyun boshida.",
+  "value": {
+   "value_text": "Fall intake: Dec 20 – Mar 15 (2026 cycle).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-03-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://pt.ncku.edu.tw/var/file/178/1178/img/325820935.pdf",
+    "quote": "Online Application Open 2025年12月20日 December 20, 2025 申請截止時間 Application Deadline 2026年3月15日 March 15, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Cheng Kung University",
+  "name_uz": "Chen Kung milliy universiteti (NCKU)",
+  "city": "Tainan",
+  "website": "https://www.ncku.edu.tw/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampusdan tashqari xona oyiga 4 000–8 000 NTD; yotoqxonalar mavjud (oilalar uchun yo'q).",
+  "value": {
+   "value_text": "Off-campus NT$4,000–8,000/month.",
+   "number_min": 4000,
+   "number_max": 8000,
+   "unit": "TWD/month",
+   "currency": "TWD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://pt.ncku.edu.tw/var/file/178/1178/img/325820935.pdf",
+    "quote": "The monthly rent ranges from NT$4,000 to NT$8,000, depending on the accommodation type.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Cheng Kung University",
+  "name_uz": "Chen Kung milliy universiteti (NCKU)",
+  "city": "Tainan",
+  "website": "https://www.ncku.edu.tw/",
+  "attribute": "university_scholarships",
+  "value_uz": "NCKU Distinguished International Student Scholarship, PhD Elite Scholarship, kafedra stipendiyalari, sanoat hamkorligi stipendiyalari; davlat stipendiyalari bilan bir vaqtda olinmaydi; barcha nomzodlar video-intervyudan o'tadi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "NCKU Distinguished International Student Scholarship",
+    "Doctoral Elite Scholarship",
+    "Department scholarships",
+    "Industry collaboration scholarships"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://pt.ncku.edu.tw/var/file/178/1178/img/325820935.pdf",
+    "quote": "NCKU Distinguished International Student Scholarship awardees could also be granted with Department scholarship.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Yang Ming Chiao Tung University",
+  "name_uz": "Yang Ming Chiao Tung milliy universiteti (NYCU)",
+  "city": "Hsinchu",
+  "website": "https://www.nycu.edu.tw/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.nycu.edu.tw/ (xalqaro qabul – Office of International Affairs).",
+  "value": {
+   "value_text": "https://www.nycu.edu.tw/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/National_Yang_Ming_Chiao_Tung_University",
+    "quote": "National Yang Ming Chiao Tung University was ranked joint 177th worldwide",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Yang Ming Chiao Tung University",
+  "name_uz": "Yang Ming Chiao Tung milliy universiteti (NYCU)",
+  "city": "Hsinchu",
+  "website": "https://www.nycu.edu.tw/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida =177-o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 177,
+   "number_max": 177,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/National_Yang_Ming_Chiao_Tung_University",
+    "quote": "QS World [ 71 ] 177 (2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Yang Ming Chiao Tung University",
+  "name_uz": "Yang Ming Chiao Tung milliy universiteti (NYCU)",
+  "city": "Hsinchu",
+  "website": "https://www.nycu.edu.tw/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, it, tibbiyot, tabiiy fanlar, huquq.",
+  "value": {
+   "value_text": "engineering, it, medicine, natural_sciences, law",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "medicine",
+    "natural_sciences",
+    "law"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/National_Yang_Ming_Chiao_Tung_University",
+    "quote": "The merger combined Chiao Tung's engineering science programs with Yang-Ming's biomedicine and medical",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/National_Yang_Ming_Chiao_Tung_University",
+    "quote": "The School of Law of",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Yang Ming Chiao Tung University",
+  "name_uz": "Yang Ming Chiao Tung milliy universiteti (NYCU)",
+  "city": "Hsinchu",
+  "website": "https://www.nycu.edu.tw/",
+  "attribute": "programs",
+  "value_uz": "Muhandislik va elektronika (yarimo'tkazgichlar, kompyuter fanlari, elektrotexnika – Chiao Tung an'anasi), tibbiyot va biotibbiyot (College of Medicine, stomatologiya, xitoy tibbiyoti), huquq maktabi; bakalavr, magistr, PhD.",
+  "value": {
+   "value_text": "NYCU programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Computer Science",
+    "Electrical and Computer Engineering",
+    "Semiconductor / Electronics",
+    "Medicine",
+    "Dentistry",
+    "Biomedical Sciences",
+    "Law"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/National_Yang_Ming_Chiao_Tung_University",
+    "quote": "The College of Medicine also offers a degree program in Chinese medicine, alongside graduate programs in traditional medicine.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Chengchi University",
+  "name_uz": "Chengchi milliy universiteti (NCCU)",
+  "city": "Taipei",
+  "website": "https://www.nccu.edu.tw/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sayti: https://nccuadmission.nccu.edu.tw/",
+  "value": {
+   "value_text": "https://nccuadmission.nccu.edu.tw/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nccuadmission.nccu.edu.tw/Post/274",
+    "quote": "Online application: September 22, 2026 - October 15, 2026, 5:00 pm (Taiwan time).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Chengchi University",
+  "name_uz": "Chengchi milliy universiteti (NCCU)",
+  "city": "Taipei",
+  "website": "https://www.nccu.edu.tw/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida =604-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 604,
+   "number_max": 604,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/National_Chengchi_University",
+    "quote": "QS World [ 25 ] =604 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Chengchi University",
+  "name_uz": "Chengchi milliy universiteti (NCCU)",
+  "city": "Taipei",
+  "website": "https://www.nccu.edu.tw/",
+  "attribute": "fields_offered",
+  "value_uz": "Biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, pedagogika, tabiiy fanlar, it.",
+  "value": {
+   "value_text": "business, social_sciences, humanities, law, education, natural_sciences, it",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education",
+    "natural_sciences",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/National_Chengchi_University",
+    "quote": "NCCU has 12 colleges, including colleges of Commerce , Communication, Foreign Languages and Literature , Education, International Affairs, Law, Liberal Arts, Science, Social Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Chengchi University",
+  "name_uz": "Chengchi milliy universiteti (NCCU)",
+  "city": "Taipei",
+  "website": "https://www.nccu.edu.tw/",
+  "attribute": "programs",
+  "value_uz": "12 kollej: Commerce (AACSB/EQUIS akkreditatsiyali, IMBA), Communication, International Affairs, Law, Foreign Languages, Social Sciences, Education, Science, Informatics; ingliz tilidagi dasturlar ro'yxati mavjud (IMBA, International Master's in Asia-Pacific Studies va b.).",
+  "value": {
+   "value_text": "NCCU programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "IMBA (EN)",
+    "International Master's Program in Asia-Pacific Studies (EN)",
+    "Commerce / Business programmes",
+    "International Affairs",
+    "Communication",
+    "Law",
+    "Informatics"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/National_Chengchi_University",
+    "quote": "The College of Commerce is ranked as a five palmes universal business school by Eduniversal",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Chengchi University",
+  "name_uz": "Chengchi milliy universiteti (NCCU)",
+  "city": "Taipei",
+  "website": "https://www.nccu.edu.tw/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil kuzgi qabul 2 bosqichda: 1-bosqich 2026-yil 22-sentabr – 15-oktabr (yopilgan); 2-bosqich 2027-yil 19-yanvar – 4-mart (1-bosqichda ochilmagan dasturlar uchun). Bahor 2027 – faqat magistratura.",
+  "value": {
+   "value_text": "Fall 2027 round 2: Jan 19 – Mar 4, 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-04",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nccuadmission.nccu.edu.tw/Post/274",
+    "quote": "Jan 19 to March 4, 2027 Departments/Programs/Graduate Institutes that are not available in Round-1 Admission",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Chengchi University",
+  "name_uz": "Chengchi milliy universiteti (NCCU)",
+  "city": "Taipei",
+  "website": "https://www.nccu.edu.tw/",
+  "attribute": "admission_requirements",
+  "value_uz": "MOE qoidalariga ko'ra xalqaro talaba maqomi; onlayn ro'yxatdan o'tish, ariza to'lovi va barcha hujjatlarni onlayn yuklash shart; to'liq bo'lmagan arizalar ko'rib chiqilmaydi.",
+  "value": {
+   "value_text": "International student status per MOE; online registration, fee, documents.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nccuadmission.nccu.edu.tw/Post/274",
+    "quote": "The applicants must qualify as international students pursuant to MOE Regulations",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Taiwan University of Science and Technology",
+  "name_uz": "Tayvan milliy fan va texnologiya universiteti (Taiwan Tech)",
+  "city": "Taipei",
+  "website": "https://www.ntust.edu.tw/",
+  "attribute": "official_website",
+  "value_uz": "Qabul sayti: https://admissions.ntust.edu.tw/",
+  "value": {
+   "value_text": "https://admissions.ntust.edu.tw/index/index",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2629/784348636.pdf",
+    "quote": "WEBSITE: https://admissions.ntust.edu.tw/index/index",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Taiwan University of Science and Technology",
+  "name_uz": "Tayvan milliy fan va texnologiya universiteti (Taiwan Tech)",
+  "city": "Taipei",
+  "website": "https://www.ntust.edu.tw/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida =345-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 345,
+   "number_max": 345,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/National_Taiwan_University_of_Science_and_Technology",
+    "quote": "QS World [ 21 ] =345 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Taiwan University of Science and Technology",
+  "name_uz": "Tayvan milliy fan va texnologiya universiteti (Taiwan Tech)",
+  "city": "Taipei",
+  "website": "https://www.ntust.edu.tw/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, it, biznes, san'at/dizayn, gumanitar fanlar, ijtimoiy fanlar.",
+  "value": {
+   "value_text": "engineering, it, business, arts, humanities, social_sciences",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "business",
+    "arts",
+    "humanities",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/National_Taiwan_University_of_Science_and_Technology",
+    "quote": "the university reorganized itself into five colleges － Engineering, Electrical and Computer Engineering, Management, Design, and Liberal Arts and Social Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Taiwan University of Science and Technology",
+  "name_uz": "Tayvan milliy fan va texnologiya universiteti (Taiwan Tech)",
+  "city": "Taipei",
+  "website": "https://www.ntust.edu.tw/",
+  "attribute": "programs",
+  "value_uz": "7 kollej, 14 kafedra, 24 magistratura dasturi: Engineering, Electrical and Computer Engineering, Management, Design, Liberal Arts and Social Sciences; ko'plab ingliz tilidagi magistr/PhD dasturlari (bahor va kuz qabuli).",
+  "value": {
+   "value_text": "NTUST programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MS/PhD Electrical Engineering (EN)",
+    "MS/PhD Computer Science and Information Engineering (EN)",
+    "MS/PhD Mechanical Engineering (EN)",
+    "MBA / Management (EN)",
+    "Design programmes"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/National_Taiwan_University_of_Science_and_Technology",
+    "quote": "Its seven academic colleges host 14 departments and 24 graduate programs.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Taiwan University of Science and Technology",
+  "name_uz": "Tayvan milliy fan va texnologiya universiteti (Taiwan Tech)",
+  "city": "Taipei",
+  "website": "https://www.ntust.edu.tw/",
+  "attribute": "admission_requirements",
+  "value_uz": "Onlayn ariza, har bir kafedra uchun 30 USD (1 000 NTD) to'lov; tavsiyanomalar onlayn; stipendiya olmaganlar uchun so'nggi 6 oy ichidagi kamida 4 000 USD qoldiqli ingliz tilidagi bank ma'lumotnomasi.",
+  "value": {
+   "value_text": "Application fee US$30 per department; online recommendations; bank statement ≥US$4,000 if no scholarship.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2629/784348636.pdf",
+    "quote": "Application fee: USD 30(or TWD 1,000) per department/graduate institute.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2629/784348636.pdf",
+    "quote": "showing an available balance in cash of at least USD 4,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Taiwan University of Science and Technology",
+  "name_uz": "Tayvan milliy fan va texnologiya universiteti (Taiwan Tech)",
+  "city": "Taipei",
+  "website": "https://www.ntust.edu.tw/",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura/PhD 2027-yil bahor qabuli: 2026-yil 1-iyul – 11-sentabr (yopilgan); kuzgi qabul odatda dekabr–mart. Natijalar va stipendiyalar e'lon qilinadi.",
+  "value": {
+   "value_text": "Spring 2027 graduate: Jul 1 – Sep 11, 2026 (closed).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-09-11",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2629/784348636.pdf",
+    "quote": "Jul. 01, 2026 to Sep.11, 2026 (end at 12:00 noon)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TW",
+  "name": "National Taiwan University of Science and Technology",
+  "name_uz": "Tayvan milliy fan va texnologiya universiteti (Taiwan Tech)",
+  "city": "Taipei",
+  "website": "https://www.ntust.edu.tw/",
+  "attribute": "university_scholarships",
+  "value_uz": "NTUST stipendiyalari: to'liq, qisman va o'qish to'lovidan ozod qilish; natijalar qabul bilan birga e'lon qilinadi, keyin yuqoriga ko'tarilishi mumkin.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "NTUST full scholarship",
+    "NTUST partial scholarship",
+    "Tuition waiver scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.admission.ntust.edu.tw/var/file/52/1052/img/2629/784348636.pdf",
+    "quote": "For those who have been awarded a full scholarship, the final result has already been confirmed. For those who have been awarded a partial scholarship, a tuition fees waiver scholarship",
+    "language": "en"
+   }
+  ]
+ }
+]

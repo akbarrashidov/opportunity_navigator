@@ -1,0 +1,422 @@
+[
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "National Research Nuclear University MEPhI",
+  "name_uz": "MIFI milliy tadqiqot yadro universiteti",
+  "city": "Moscow",
+  "website": "https://eng.mephi.ru/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://inter.mephi.ru/",
+  "value": {
+   "value_text": "https://inter.mephi.ru/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://eng.mephi.ru/academics/admissions/tuition-fee",
+    "quote": "June 20 Start of application and document submission August 9 Deadline for applicants taking entrance examinations (main admission stage)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "National Research Nuclear University MEPhI",
+  "name_uz": "MIFI milliy tadqiqot yadro universiteti",
+  "city": "Moscow",
+  "website": "https://eng.mephi.ru/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 591-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 591,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Moscow_Engineering_Physics_Institute",
+    "quote": "QS World [ 1 ] =591 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "National Research Nuclear University MEPhI",
+  "name_uz": "MIFI milliy tadqiqot yadro universiteti",
+  "city": "Moscow",
+  "website": "https://eng.mephi.ru/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, IT/informatika, tabiiy fanlar, biznes.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://eng.mephi.ru/node/121133",
+    "quote": "09.03.01 Computer Science and Computer Engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://eng.mephi.ru/node/121133",
+    "quote": "14.03.02 Nuclear Physics and Technology",
+    "language": "en"
+   },
+   {
+    "url": "https://eng.mephi.ru/node/121133",
+    "quote": "38.03.05 Business Informatics",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "National Research Nuclear University MEPhI",
+  "name_uz": "MIFI milliy tadqiqot yadro universiteti",
+  "city": "Moscow",
+  "website": "https://eng.mephi.ru/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (rus tilida): Amaliy matematika va fizika, Informatika va hisoblash texnikasi, Dasturiy injiniring, Yadro fizikasi va texnologiyalari, Yadro energetikasi va issiqlik fizikasi, Elektronika va nanoelektronika, Iqtisodiyot, Biznes-informatika; Magistratura: Yadro fizikasi va texnologiyalari (ingliz/rus), qo'shma diplom dasturlari.",
+  "value": {
+   "value_text": "BSc Applied Mathematics and Physics (RU); BSc Computer Science and Computer Engineering (RU); BSc Software Engineering (RU); BSc Nuclear Physics and Technology (RU); BSc Nuclear Power Engineering and Thermal Physics (RU); BSc Electronics and Nanoelectronics (RU); BSc Economics (RU); BSc Business Informatics (RU); MSc Nuclear Physics and Technology (EN/RU); Dual degree programmes (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Applied Mathematics and Physics (RU)",
+    "BSc Computer Science and Computer Engineering (RU)",
+    "BSc Software Engineering (RU)",
+    "BSc Nuclear Physics and Technology (RU)",
+    "BSc Nuclear Power Engineering and Thermal Physics (RU)",
+    "BSc Electronics and Nanoelectronics (RU)",
+    "BSc Economics (RU)",
+    "BSc Business Informatics (RU)",
+    "MSc Nuclear Physics and Technology (EN/RU)",
+    "Dual degree programmes (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://eng.mephi.ru/node/121133",
+    "quote": "03.03.01 Applied Mathematics and Physics Applied mathematics and artificial intelligence",
+    "language": "en"
+   },
+   {
+    "url": "https://eng.mephi.ru/node/121133",
+    "quote": "09.03.04 Software Engineering Computer Science and Data Science",
+    "language": "en"
+   },
+   {
+    "url": "https://eng.mephi.ru/node/121133",
+    "quote": "14.03.01 Nuclear Power Engineering and Thermal Physics",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "National Research Nuclear University MEPhI",
+  "name_uz": "MIFI milliy tadqiqot yadro universiteti",
+  "city": "Moscow",
+  "website": "https://eng.mephi.ru/",
+  "attribute": "application_deadlines",
+  "value_uz": "Pullik (kontrakt) asosida xalqaro abituriyentlar: hujjatlar 20-iyundan qabul qilinadi; kirish imtihoni topshiradiganlar uchun asosiy bosqich muddati - 9-avgust, imtihonsiz - 12-avgust; shartnoma imzolash - 14-avgust. Davlat byudjeti o'rinlari uchun muddatlar ertaroq (iyul). Har yili.",
+  "value": {
+   "value_text": "Paid places: documents from Jun 20; deadline Aug 9 (with entrance exams) / Aug 12",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-08-09",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://eng.mephi.ru/academics/admissions/tuition-fee",
+    "quote": "August 9 Deadline for applicants taking entrance examinations (main admission stage) August 12 Deadline for applicants not taking entrance examinations (main admission stage)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "National Research Nuclear University MEPhI",
+  "name_uz": "MIFI milliy tadqiqot yadro universiteti",
+  "city": "Moscow",
+  "website": "https://eng.mephi.ru/",
+  "attribute": "admission_requirements",
+  "value_uz": "Xalqaro abituriyentlar MIFI kirish imtihonlarini topshiradi (yoki EGE natijasi); Rossiya hukumati kvotasi bo'yicha nomzodlar Rossotrudnichestvo/elchixona orqali kirish sinovlari natijasida tanlanadi. Rus tilida o'qish uchun tayyorlov fakulteti mavjud.",
+  "value": {
+   "value_text": "MEPhI entrance examinations; government quota via Rossotrudnichestvo; preparatory faculty for Russian",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://eng.mephi.ru/academics/admissions",
+    "quote": "Based on the results of entrance examinations, Rossotrudnichestvo officers or the Russian embassy officials form a list of candidates for training in the Russian Federation.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Innopolis University",
+  "name_uz": "Innopolis universiteti",
+  "city": "Innopolis (Tatarstan)",
+  "website": "https://innopolis.university/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://apply.innopolis.university/bachelors/",
+  "value": {
+   "value_text": "https://apply.innopolis.university/bachelors/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.innopolis.university/bachelors/",
+    "quote": "язык обучения русский, английский форма обучения очная длительность обучения 4 года",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Innopolis University",
+  "name_uz": "Innopolis universiteti",
+  "city": "Innopolis (Tatarstan)",
+  "website": "https://innopolis.university/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: IT/informatika, muhandislik.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "it",
+    "engineering"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.innopolis.university/bachelors/",
+    "quote": "Информационные технологии — это прикладная сфера, навыки решают все.",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Innopolis University",
+  "name_uz": "Innopolis universiteti",
+  "city": "Innopolis (Tatarstan)",
+  "website": "https://innopolis.university/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (4 yil, oxirgi yil sanoatda amaliyot): Axborot tizimlari injiniringi (ingliz), Ma'lumotlar tahlili va sun'iy intellekt (ingliz), Sun'iy intellektning matematik asoslari (rus), AI360: ma'lumotlar injiniringi (rus), Robototexnika (rus); Magistratura: IT dasturlari.",
+  "value": {
+   "value_text": "BSc Information Systems Engineering (EN); BSc Data Analysis and Artificial Intelligence (EN); BSc Mathematical Foundations of AI (RU); BSc AI360: Data Engineering (RU); BSc Robotics (RU); MSc programmes in IT (EN/RU)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Information Systems Engineering (EN)",
+    "BSc Data Analysis and Artificial Intelligence (EN)",
+    "BSc Mathematical Foundations of AI (RU)",
+    "BSc AI360: Data Engineering (RU)",
+    "BSc Robotics (RU)",
+    "MSc programmes in IT (EN/RU)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.innopolis.university/bachelors/",
+    "quote": "Инженерия информационных систем Очная Форма обучения",
+    "language": "ru"
+   },
+   {
+    "url": "https://apply.innopolis.university/bachelors/",
+    "quote": "Анализ данных и искусственный интеллект",
+    "language": "ru"
+   },
+   {
+    "url": "https://apply.innopolis.university/bachelors/",
+    "quote": "Математические основы искусственного интеллекта",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Innopolis University",
+  "name_uz": "Innopolis universiteti",
+  "city": "Innopolis (Tatarstan)",
+  "website": "https://innopolis.university/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr: grant tanlovida qatnashganda o'qish narxi yiliga 0 RUB dan; pullik o'rinlarda grant bo'yicha 20% dan 100% gacha chegirma. Ta'lim krediti mavjud.",
+  "value": {
+   "value_text": "From RUB 0/year with grant competition; paid places with 20-100% grant discount",
+   "number_min": 0,
+   "number_max": null,
+   "unit": "RUB/year",
+   "currency": "RUB",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.innopolis.university/bachelors/",
+    "quote": "стоимость обучения от 0 ₽/год при участии в грантовом конкурсе",
+    "language": "ru"
+   },
+   {
+    "url": "https://apply.innopolis.university/bachelors/",
+    "quote": "Скидка по гранту от 20% до 100%",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Innopolis University",
+  "name_uz": "Innopolis universiteti",
+  "city": "Innopolis (Tatarstan)",
+  "website": "https://innopolis.university/",
+  "attribute": "university_scholarships",
+  "value_uz": "Byudjet o'rinlarida davlat stipendiyasi oyiga 15 000 RUB gacha; byudjet + grant bilan universitet stipendiyasi oyiga 17 000 RUB gacha; pullik + grant: 6 000 RUB gacha va 20-100% chegirma.",
+  "value": {
+   "value_text": "State stipend up to RUB 15k/month; university stipend up to RUB 17k; grant discounts 20-100%",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Innopolis grant (20-100% tuition discount)",
+    "University stipend up to RUB 17,000/month"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.innopolis.university/bachelors/",
+    "quote": "Государственная стипендия — до 15 тысяч рублей.",
+    "language": "ru"
+   },
+   {
+    "url": "https://apply.innopolis.university/bachelors/",
+    "quote": "Возможность получать стипендию от вуза — до 17 тысяч рублей.",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Innopolis University",
+  "name_uz": "Innopolis universiteti",
+  "city": "Innopolis (Tatarstan)",
+  "website": "https://innopolis.university/",
+  "attribute": "application_deadlines",
+  "value_uz": "Qabul kampaniyasi har yili 20-iyundan 24-avgustgacha (2026); o'qish 1-sentabrda boshlanadi.",
+  "value": {
+   "value_text": "Admission campaign Jun 20 - Aug 24, 2026; start Sep 1",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-08-24",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.innopolis.university/bachelors/",
+    "quote": "Приемная кампания начинается с 20 июня и длится до 24 августа 2026",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "RU",
+  "name": "Innopolis University",
+  "name_uz": "Innopolis universiteti",
+  "city": "Innopolis (Tatarstan)",
+  "website": "https://innopolis.university/",
+  "attribute": "admission_requirements",
+  "value_uz": "Qabul EGE natijalari (byudjet uchun 2025-yilda o'tish bali 278-280) yoki olimpiadalar/universitet ichki sinovlari asosida; MDH fuqarolari uchun alohida tartib; ingliz tilidagi dasturlar uchun ingliz tili bilimi.",
+  "value": {
+   "value_text": "EGE-based (passing score ~278-280 for budget places in 2025) or olympiads; separate CIS track",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.innopolis.university/bachelors/",
+    "quote": "280 Проходной балл ЕГЭ на бюджет на 2025",
+    "language": "ru"
+   }
+  ]
+ }
+]

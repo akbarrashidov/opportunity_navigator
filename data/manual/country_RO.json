@@ -1,0 +1,436 @@
+[
+ {
+  "entity": "country",
+  "iso2": "RO",
+  "attribute": "safety",
+  "value_uz": "Ruminiya umuman xavfsiz: Kanada hukumati 'oddiy xavfsizlik choralari' darajasini beradi. Katta shaharlarda (ayniqsa Buxarestda) mayda o'g'rilik va chalg'itish usulidagi cho'ntakkesarlik uchraydi.",
+  "value": {
+   "value_text": "Generally safe: Canada 'take normal security precautions'; petty theft in large towns, especially Bucharest.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://travel.gc.ca/destinations/romania",
+    "quote": "Take normal security precautions in Romania.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/romania/safety-and-security",
+    "quote": "Be alert to petty theft in large towns, especially Bucharest.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RO",
+  "attribute": "student_work_hours",
+  "value_uz": "Talabalar o'qish davomida ish ruxsatnomasisiz kuniga ko'pi bilan 4 soat (yarim stavka) ishlashi mumkin (≈ haftasiga 20 soat).",
+  "value": {
+   "value_text": "Part-time without work authorisation, max 4 hours/day.",
+   "number_min": 4,
+   "number_max": 4,
+   "unit": "h/day",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-romania_en",
+    "quote": "You are allowed to work part-time during your studies without a work authorisation, for a maximum of four hours per day.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RO",
+  "attribute": "part_time_wage",
+  "value_uz": "Eng kam ish haqi 2026-yil 1-iyuldan: oyiga 4 325 RON (yalpi), soatiga 25,95 RON (2027-yil yanvarida o'zgarmaydi).",
+  "value": {
+   "value_text": "Minimum wage from 1 July 2026: RON 4,325/month gross, RON 25.95/hour.",
+   "number_min": 25.95,
+   "number_max": 25.95,
+   "unit": "RON/hour",
+   "currency": "RON",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://wageindicator.org/ai/work/minimum-wage/updates/2026/minimum-wage-increased-in-romania-from-01-july-2026-july-01-2026/",
+    "quote": "The minimum wage is increased from RON4,050.00 to RON4,325.00 per month and RON24.49 to RON25.95 per hour.",
+    "language": "en"
+   },
+   {
+    "url": "https://spotmedia.ro/en/news/social/minimum-gross-salary-to-rise-to-4325-lei-from-july-1-employees-will-receive-125-lei-more-in-hand",
+    "quote": "Minimum gross salary to rise to 4,325 lei from July 1.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RO",
+  "attribute": "post_study_work_visa",
+  "value_uz": "Alohida 'ish qidirish' vizasi yo'q: Ruminiyada o'qishni bitirgan (o'qish vizasi + o'qish yashash ruxsatnomasi bilan yashagan) bitiruvchi o'z mutaxassisligi bo'yicha to'liq stavkali mehnat shartnomasi bo'lsa, yashash huquqini ish maqsadida uzaytirishi mumkin — yangi ish vizasi kerak emas.",
+  "value": {
+   "value_text": "No job-seeker permit; graduates with full-time job contract in their field can extend stay for work without a new visa.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-romania_en",
+    "quote": "you can request to extend your right to stay in Romania for work purposes if you can prove that you have a full-time work contract related to your field of studies.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RO",
+  "attribute": "residence_path",
+  "value_uz": "Talaba ruxsatnomasi vaqtinchalik bo'lib, uzoq muddatli rezidentlikka to'g'ridan-to'g'ri olib bormaydi; bitirgach mutaxassislik bo'yicha ish shartnomasi bilan ish yashash ruxsatnomasiga o'tiladi, keyin ish asosida yashash yillari bilan uzoq muddatli rezidentlik (EI qoidasi bo'yicha odatda 5 yil).",
+  "value": {
+   "value_text": "Study → work permit via job contract in field → long-term residence after years of legal residence (typically 5 under EU rules).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-romania_en",
+    "quote": "you can request to extend your right to stay in Romania for work purposes if you can prove that you have a full-time work contract related to your field of studies.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RO",
+  "attribute": "rent_monthly",
+  "value_uz": "Ijara: shahar markazidan tashqarida 1 xonali kvartira o'rtacha ~1 833 RON/oy (1 100–2 820), markazda ~2 403 RON. Universitet yotoqxonalari ancha arzon.",
+  "value": {
+   "value_text": "1-bedroom outside centre ~RON 1,833/month; centre ~RON 2,403.",
+   "number_min": 1100,
+   "number_max": 2820,
+   "unit": "RON/month",
+   "currency": "RON",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Romania",
+    "quote": "1 Bedroom Apartment Outside of City Centre 1,833.29 lei 1,100.00 - 2,819.48",
+    "language": "en"
+   },
+   {
+    "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Romania",
+    "quote": "1 Bedroom Apartment in City Centre 2,403.36 lei",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RO",
+  "attribute": "food_monthly",
+  "value_uz": "Bir kishi uchun ijarasiz oylik xarajat ~3 110 RON (oziq-ovqat asosiy qismi); talaba uchun oziq-ovqat taxminan 1 200–1 800 RON/oy.",
+  "value": {
+   "value_text": "Single person monthly costs excl. rent ~RON 3,110 (Numbeo).",
+   "number_min": null,
+   "number_max": 3110,
+   "unit": "RON/month",
+   "currency": "RON",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Romania",
+    "quote": "The estimated monthly costs for a single person are $636.8 (3,109.6 lei) , excluding rent.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RO",
+  "attribute": "transport_monthly",
+  "value_uz": "Oylik jamoat transporti abonementi ~110 RON (80–206 RON); talabalarga ko'pincha 50–90% chegirma.",
+  "value": {
+   "value_text": "Monthly pass ~RON 110 regular price.",
+   "number_min": 80,
+   "number_max": 206,
+   "unit": "RON/month",
+   "currency": "RON",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Romania",
+    "quote": "Monthly Public Transport Pass (Regular Price) 110.00 lei 80.00 - 206.50",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RO",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Viza uchun moliyaviy talab: vizaning har oyi uchun kamida eng kam yalpi ish haqi miqdorida mablag' (2026-yil iyuldan 4 325 RON/oy ≈ 870 EUR) — bank ko'chirmasi; Ruminiya davlat stipendiatlari ozod.",
+  "value": {
+   "value_text": "Proof of funds: at least the gross minimum wage per month of the visa (RON 4,325/month from July 2026).",
+   "number_min": 4325,
+   "number_max": 4325,
+   "unit": "RON/month",
+   "currency": "RON",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-romania_en",
+    "quote": "means of support (at least the sum of the minimum monthly wage for the entire period of the visa except for student",
+    "language": "en"
+   },
+   {
+    "url": "https://international.upt.ro/?p=3996",
+    "quote": "this is a bank statement as proof of means of support at the level of the minimum guaranteed gross salary in Romania",
+    "language": "en"
+   },
+   {
+    "url": "https://wageindicator.org/ai/work/minimum-wage/updates/2026/minimum-wage-increased-in-romania-from-01-july-2026-july-01-2026/",
+    "quote": "The minimum wage is increased from RON4,050.00 to RON4,325.00 per month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RO",
+  "attribute": "tuition_range",
+  "value_uz": "EI dan tashqari talabalar: ko'pchilik bakalavr/magistratura yiliga ~2 000–2 500 EUR (masalan SNSPA 1 980 EUR, UPT 2 430 EUR); tibbiyot/stomatologiya (ingliz tilida) yiliga 7 500–10 000 EUR (UMF Carol Davila 10 000 EUR).",
+  "value": {
+   "value_text": "Non-EU: most programmes ~€2,000–2,500/yr; medicine/dentistry €7,500–10,000/yr.",
+   "number_min": 1980,
+   "number_max": 10000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://snspa.ro/en/non-eu-students/",
+    "quote": "Study Fees for International Students Bachelor Programs: 1980 Euros/year Master Programs: 1980 Euros/year",
+    "language": "en"
+   },
+   {
+    "url": "https://international.upt.ro/?p=3996",
+    "quote": "in the case of a tuition fee of 2430 Euro",
+    "language": "en"
+   },
+   {
+    "url": "https://umfcd.ro/en/wp-content/uploads/2026/INTERNATIONAL_STUDENTS/ADMISSION_2026/DOCUMENTS/Taxe_UMFCD_2026-2027_studenti_internationali_EN.pdf",
+    "quote": "Medicine – English taught program 10.000 euro/year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RO",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'zbekiston fuqarolari uchun: avval universitetga qabul + Ta'lim vazirligidan Letter of Acceptance; so'ng Toshkentdagi Ruminiya elchixonasida (Zanjirbog' ko'chasi 44A) D/SD uzoq muddatli o'qish vizasi (~120 EUR; davlat stipendiatlari ozod). Hujjatlar: pasport, kamida 1 yillik o'qish to'lovi to'langanligi, har oy uchun eng kam ish haqi miqdorida mablag', sudlanmaganlik ma'lumotnomasi, kamida 30 000 EUR qoplamali tibbiy sug'urta. Ruminiyaga kelgach IGI da yashash ruxsatnomasi olinadi.",
+  "value": {
+   "value_text": "D/SD long-stay study visa at Embassy of Romania in Tashkent (~€120): Letter of Acceptance, 1 year tuition paid, funds ≥ minimum wage/month, criminal record, insurance ≥€30,000.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://consular-protection.ec.europa.eu/representation-offices/romania-ro-representation-uzbekistan-uz_en",
+    "quote": "Embassy of Romania, Str. Zanjirbog (fostă Rejametov) nr. 44 A Tashkent Uzbekistan",
+    "language": "en"
+   },
+   {
+    "url": "https://international.upt.ro/?p=3996",
+    "quote": "The Visa you are looking for is called D/SD – it means a long-stay visa for studies, and it costs around 120 euro to apply.",
+    "language": "en"
+   },
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-romania_en",
+    "quote": "payment of the tuition fees for at least one year; means of support (at least the sum of the minimum monthly wage for the entire period of the visa",
+    "language": "en"
+   },
+   {
+    "url": "https://international.upt.ro/?p=3996",
+    "quote": "Travel medical insurance that covers the entire duration of the requested period of stay",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RO",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Rad etish sabablari: Letter of Acceptance yo'q, o'qish to'lovi to'lanmagan, yetarli mablag' ko'rsatilmagan, sudlanmaganlik ma'lumotnomasi yoki sug'urta yo'q; rad etilsa o'qish to'lovi 5% ushlab qolingan holda qaytariladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "No Letter of Acceptance",
+    "Tuition for 1 year not paid",
+    "Insufficient funds",
+    "Missing criminal record certificate",
+    "Insufficient medical insurance"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-romania_en",
+    "quote": "a criminal record certificate or another document with the same legal value; medical insurance during the validity of the visa.",
+    "language": "en"
+   },
+   {
+    "url": "https://international.upt.ro/?p=3996",
+    "quote": "n case your visa is denied. You will not receive back a full refund .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RO",
+  "attribute": "language_requirements",
+  "value_uz": "Davlat (budjet/stipendiya) dasturlari va ko'p bakalavr/magistraturalar rumin tilida — tilni bilmaganlar uchun 1 yillik rumin tili tayyorlov yili (yoki B1 sertifikati). Ingliz tilidagi dasturlar uchun TOEFL/IELTS/Cambridge kamida B2.",
+  "value": {
+   "value_text": "Romanian-taught programmes need preparatory year or B1 Romanian; English-taught need B2 (IELTS/TOEFL/Cambridge).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.tuiasi.ro/?p=321",
+    "quote": "Candidates need International language certificates (TOEFL, IELTS, Cambridge) with a minimum B2 level",
+    "language": "en"
+   },
+   {
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-romania_en",
+    "quote": "required to attend the preparatory year but must pass a test instead.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RO",
+  "attribute": "hidden_costs",
+  "value_uz": "Qo'shimcha xarajatlar: ariza/hujjat ko'rib chiqish to'lovi (masalan TUIASI 80 EUR, UNITBV 75 EUR; tibbiyotda 300–500 EUR yoki til testi 500 EUR), viza ~120 EUR, sug'urta (≥30 000 EUR qoplama), yashash ruxsatnomasi, hujjatlar tarjimasi va tasdiqlash.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Application/file fee €75–500",
+    "Visa ~€120",
+    "Medical insurance ≥€30,000 cover",
+    "Residence permit fee",
+    "Translations/apostille"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.tuiasi.ro/?p=321",
+    "quote": "The 80 Euros application fee is non-refundable.",
+    "language": "en"
+   },
+   {
+    "url": "https://international.upt.ro/?p=3996",
+    "quote": "it costs around 120 euro to apply",
+    "language": "en"
+   },
+   {
+    "url": "https://umfcd.ro/en/wp-content/uploads/2026/INTERNATIONAL_STUDENTS/ADMISSION_2026/DOCUMENTS/Taxe_UMFCD_2026-2027_studenti_internationali_EN.pdf",
+    "quote": "Language test fee – for INTERNATIONAL STUDENTS admission 500 euro",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RO",
+  "attribute": "country_scholarships",
+  "value_uz": "Ruminiya hukumati (Tashqi ishlar vazirligi, HG 288/1993) stipendiyasi: EI dan tashqari barcha davlat fuqarolari (O'zbekiston ham) uchun; o'qish to'lovi, yotoqxona, oylik stipendiya, rumin tili tayyorlov yili; bakalavr/magistratura rumin tilida; tibbiyot/stomatologiya/farmatsiya bundan mustasno; ariza fevral–mart (2026: 16.02–31.03).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Romanian Government (MFA) Scholarships for non-EU citizens – https://scholarships.studyinromania.gov.ro/"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarships.studyinromania.gov.ro/scholarship-about",
+    "quote": "Each year, the Romanian Government, through the Ministry of Foreign Affairs, provides a number of scholarships to citizens from non-EU countries.",
+    "language": "en"
+   },
+   {
+    "url": "https://scholarships.studyinromania.gov.ro/scholarship-about",
+    "quote": "Applications can be submitted only via the online platform, between 16 February 2026 and 31 March 2026",
+    "language": "en"
+   }
+  ]
+ }
+]

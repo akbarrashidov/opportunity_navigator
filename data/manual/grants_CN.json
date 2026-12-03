@@ -1,0 +1,4260 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Bilateral Program (Type A)",
+  "name_uz": "Xitoy hukumati stipendiyasi – Ikki tomonlama dastur (A turi)",
+  "provider": "China Scholarship Council (CSC), Ministry of Education of China",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Xitoy Ta'lim vazirligi topshirig'i bilan Xitoy stipendiyalar kengashi (China Scholarship Council, CSC) boshqaradi; arizalar Xitoy elchixonasi (O'zbekistonda – Toshkentdagi Xitoy elchixonasi) orqali qabul qilinadi.",
+  "value": {
+   "value_text": "China Scholarship Council (CSC), entrusted by China's Ministry of Education; applications via Chinese embassy in home country",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://yz.tsinghua.edu.cn/en/info/1027/1117.htm",
+    "quote": "The China Scholarship Council (hereinafter referred to as “CSC”), entrusted by China’s Ministry of Education, is responsible for the admission, enrollment and administration of Chinese Government Scholarship recipients.",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.blcu.edu.cn/en/2025/1106/c1146a3007/page.htm",
+    "quote": "An applicant shall reach an application receiving agency (usually the Chinese embassy or consulate of their home country ) to learn about the application deadline and obtain a recommendation",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Bilateral Program (Type A)",
+  "name_uz": "Xitoy hukumati stipendiyasi – Ikki tomonlama dastur (A turi)",
+  "provider": "China Scholarship Council (CSC), Ministry of Education of China",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Rasmiy ariza tizimi: Chinese Government Scholarship Information System – www.campuschina.org (Study in China).",
+  "value": {
+   "value_text": "http://www.campuschina.org",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.blcu.edu.cn/en/2025/1106/c1146a3007/page.htm",
+    "quote": "fill in and submit the Application Form for Chinese Government Scholarship online via the Chinese Government Scholarship Information System (http://www.campuschina.org)",
+    "language": "en"
+   },
+   {
+    "url": "https://us.china-embassy.gov.cn/eng/lxfw/studyinchina/chinesegovernmentscholarship/202501/t20250104_11527005.htm",
+    "quote": "Please sign up and apply via Study in China homepage ( http://www.campuschina.org )",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Bilateral Program (Type A)",
+  "name_uz": "Xitoy hukumati stipendiyasi – Ikki tomonlama dastur (A turi)",
+  "provider": "China Scholarship Council (CSC), Ministry of Education of China",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq grant: o'qish to'lovi, bepul yotoqxona (yoki turar joy subsidiyasi), oylik stipendiya va to'liq tibbiy sug'urta (yiliga 800 yuan).",
+  "value": {
+   "value_text": "Full: tuition, free dormitory or accommodation subsidy, monthly stipend, comprehensive medical insurance",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.blcu.edu.cn/en/2025/1106/c1146a3007/page.htm",
+    "quote": "III. Scholarship Coverage 1. Tuition fees; 2. Free university dormitory or accommodation subsidy; 3. Stipend:",
+    "language": "en"
+   },
+   {
+    "url": "https://yz.tsinghua.edu.cn/en/info/1027/1117.htm",
+    "quote": "Full CGS: tuition fees, free university dormitory or accommodation subsidy, stipend, and comprehensive medical insurance.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Bilateral Program (Type A)",
+  "name_uz": "Xitoy hukumati stipendiyasi – Ikki tomonlama dastur (A turi)",
+  "provider": "China Scholarship Council (CSC), Ministry of Education of China",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oylik stipendiya: bakalavr – 2 500 yuan, magistratura va umumiy stajyorlar – 3 000 yuan, doktorantura va katta ilmiy stajyorlar – 3 500 yuan (CNY/oy). Tibbiy sug'urta yiliga 800 yuan alohida qoplanadi.",
+  "value": {
+   "value_text": "Stipend CNY 2,500/month (bachelor), 3,000 (master/general scholar), 3,500 (PhD/senior scholar)",
+   "number_min": 2500,
+   "number_max": 3500,
+   "unit": "CNY/month",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.blcu.edu.cn/en/2025/1106/c1146a3007/page.htm",
+    "quote": "Undergraduates: CNY 2,500 per month; Master’s students/general scholars: CNY 3,000 per month; Doctoral students/senior scholars: CNY 3,500 per month.",
+    "language": "en"
+   },
+   {
+    "url": "https://cie.ecust.edu.cn/chinese_government_scholarship/",
+    "quote": "Undergraduate students: CNY 2,500 per month; Master’s students/general scholars: CNY 3,000 per month; Doctoral students/senior scholars: CNY 3,500 per month.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Bilateral Program (Type A)",
+  "name_uz": "Xitoy hukumati stipendiyasi – Ikki tomonlama dastur (A turi)",
+  "provider": "China Scholarship Council (CSC), Ministry of Education of China",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr (25 yoshgacha), magistratura (35 yoshgacha), doktorantura (40 yoshgacha), shuningdek umumiy (45 yoshgacha) va katta (50 yoshgacha) ilmiy stajyorlik – qisqa muddatli dasturlar.",
+  "value": {
+   "value_text": "Bachelor, master, doctoral, general and senior scholar programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd",
+    "short"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://us.china-embassy.gov.cn/eng/lxfw/studyinchina/chinesegovernmentscholarship/202501/t20250104_11527005.htm",
+    "quote": "The applicant could apply for Degree seeking program at Bachelor, Master or Doctoral level, general scholar program or senior scholar program.",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.blcu.edu.cn/en/2025/1106/c1146a3007/page.htm",
+    "quote": "Chinese Government Scholarship programs sponsor undergraduates, p ostgraduates, general and senior scholars.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Bilateral Program (Type A)",
+  "name_uz": "Xitoy hukumati stipendiyasi – Ikki tomonlama dastur (A turi)",
+  "provider": "China Scholarship Council (CSC), Ministry of Education of China",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar uchun ochiq (qabul qiluvchi universitet dasturlari ro'yxati doirasida).",
+  "value": {
+   "value_text": "All fields offered by host universities",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.blcu.edu.cn/en/2025/1106/c1146a3007/page.htm",
+    "quote": "An applicant shall identify the preferred scholarship program and designated major",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Bilateral Program (Type A)",
+  "name_uz": "Xitoy hukumati stipendiyasi – Ikki tomonlama dastur (A turi)",
+  "provider": "China Scholarship Council (CSC), Ministry of Education of China",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – Xitoydan boshqa istalgan davlat fuqarosi ariza bera oladi; O'zbekiston fuqarolari Toshkentdagi Xitoy elchixonasi (ikki tomonlama kvota) orqali topshiradi.",
+  "value": {
+   "value_text": "Open to citizens of any country other than the PRC; Uzbek applicants apply via the Chinese embassy in Tashkent",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://admission.blcu.edu.cn/en/2025/1106/c1146a3007/page.htm",
+    "quote": "be a citizen of a country other than the PRC and in good health both mentally and physically",
+    "language": "en"
+   },
+   {
+    "url": "https://yz.tsinghua.edu.cn/en/info/1027/1117.htm",
+    "quote": "Be a citizen of a country other than the People’s Republic of China, and be in good health both mentally and physically.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Bilateral Program (Type A)",
+  "name_uz": "Xitoy hukumati stipendiyasi – Ikki tomonlama dastur (A turi)",
+  "provider": "China Scholarship Council (CSC), Ministry of Education of China",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Har yili: A turi bo'yicha qabul odatda noyabr–fevral oralig'ida ochiladi, aniq muddatni har bir davlatdagi Xitoy elchixonasi belgilaydi (O'zbekiston uchun – Toshkentdagi elchixona e'loni). 2027/2028 o'quv yili uchun taxminiy muddat: 2027-yil fevral oxiri.",
+  "value": {
+   "value_text": "Yearly; Type A applications usually open November–February, deadline set by the embassy in each country (approx. end of February 2027)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-28",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://yz.tsinghua.edu.cn/en/info/1027/1117.htm",
+    "quote": "The application for CGS of Program Category Type A usually opens between last November and February. Timelines vary by country.",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.blcu.edu.cn/en/2025/1106/c1146a3007/page.htm",
+    "quote": "usually the Chinese embassy or consulate of their home country ) to learn about the application deadline",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Bilateral Program (Type A)",
+  "name_uz": "Xitoy hukumati stipendiyasi – Ikki tomonlama dastur (A turi)",
+  "provider": "China Scholarship Council (CSC), Ministry of Education of China",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "Hujjatlar: universitet ariza shakli, pasport nusxasi (kamida 12 oy amal qilishi kerak), notarial tasdiqlangan diplom, baholar varaqasi, til sertifikati (HSK yoki ingliz tili), bakalavr uchun CSCA test natijasi, universitetdan oldindan qabul xati (magistr/PhD), o'qish/tadqiqot rejasi (magistr uchun kamida 1000 so'z), 2 ta tavsiyanoma, PhD uchun ilmiy rahbar roziligi, Foreigner Physical Examination Form, sudlanmaganlik haqida ma'lumotnoma.",
+  "value": {
+   "value_text": "Application form, passport, notarized diploma, transcripts, language certificate, CSCA score (bachelor), pre-admission letter, study plan, 2 recommendation letters, supervisor letter (PhD), medical form, police clearance",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "application form",
+    "passport copy",
+    "notarized diploma",
+    "transcripts",
+    "language certificate (HSK/English)",
+    "CSCA score report (bachelor)",
+    "pre-admission letter (master/PhD)",
+    "study/research plan",
+    "two recommendation letters",
+    "supervisor pre-acceptance letter (PhD)",
+    "Foreigner Physical Examination Form",
+    "non-criminal record certificate"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.blcu.edu.cn/en/2025/1106/c1146a3007/page.htm",
+    "quote": "A study or research plan written in Chinese or in English (no less than 200 words/characters for undergraduates; no less than 500 words/characters for scholars; no less than 1000 words/characters for postgraduates)",
+    "language": "en"
+   },
+   {
+    "url": "https://admission.blcu.edu.cn/en/2025/1106/c1146a3007/page.htm",
+    "quote": "Applicants seeking to pursue a bachelor's degree must register for and take the CSCA before the application deadline, and obtain a valid Score Report.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Bilateral Program (Type A)",
+  "name_uz": "Xitoy hukumati stipendiyasi – Ikki tomonlama dastur (A turi)",
+  "provider": "China Scholarship Council (CSC), Ministry of Education of China",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Jarayon: 1) universitet va mutaxassislikni tanlash, universitetdan oldindan qabul xatini olish; 2) Xitoy elchixonasiga murojaat qilib tavsiya olish; 3) campuschina.org da onlayn ariza; 4) elchixona nomzodlar ro'yxatini CSC ga yuboradi; 5) CSC va universitet nomzodlarni ko'rib chiqadi; 6) natija elchixona orqali e'lon qilinadi (odatda iyul).",
+  "value": {
+   "value_text": "Pre-admission from university, embassy recommendation, online CSC application, CSC/university review, results via embassy",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admission.blcu.edu.cn/en/2025/1106/c1146a3007/page.htm",
+    "quote": "The application receiving agency shall submit the recommended candidates list and their application documents; 6. The CSC will notif y BLCU to examine applicants’ eligibility and academic performance before finalizing the short-list candidates",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Chinese University Program (Type B)",
+  "name_uz": "Xitoy hukumati stipendiyasi – Universitet dasturi (B turi)",
+  "provider": "China Scholarship Council (CSC) via Chinese universities",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "CSC (Xitoy Ta'lim vazirligi) tomonidan moliyalashtiriladi, nomzodlarni bevosita Xitoy universitetlari tanlab CSC ga tavsiya qiladi.",
+  "value": {
+   "value_text": "CSC; Chinese universities select and nominate candidates",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://yz.tsinghua.edu.cn/en/info/1027/1117.htm",
+    "quote": "Type B generally refers to CGS programs responsible by Chinese universities under the CGS-Chinese University Program.",
+    "language": "en"
+   },
+   {
+    "url": "https://cie.ecust.edu.cn/chinese_government_scholarship/",
+    "quote": "ECUST 2026 Chinese Government Scholarship Type B Application Deadline: Feb. 15th, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Chinese University Program (Type B)",
+  "name_uz": "Xitoy hukumati stipendiyasi – Universitet dasturi (B turi)",
+  "provider": "China Scholarship Council (CSC) via Chinese universities",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Ariza: tanlangan universitetning xalqaro qabul portali + CSC tizimi www.campuschina.org.",
+  "value": {
+   "value_text": "http://www.campuschina.org (plus each university's admission portal)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://yz.tsinghua.edu.cn/en/info/1027/1117.htm",
+    "quote": "An applicant shall fill in, submit, and download the CGS Online Application form via the CSC System when informed by the pre-admitted schools/departments.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Chinese University Program (Type B)",
+  "name_uz": "Xitoy hukumati stipendiyasi – Universitet dasturi (B turi)",
+  "provider": "China Scholarship Council (CSC) via Chinese universities",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq grant: o'qish to'lovi bekor, yotoqxona (2–4 kishilik xona) yoki turar joy subsidiyasi, oylik stipendiya va tibbiy sug'urta. Qisman grant – shu bandlardan bir qismi.",
+  "value": {
+   "value_text": "Full: tuition, dormitory/accommodation subsidy, stipend, medical insurance; partial variant also exists",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://yz.tsinghua.edu.cn/en/info/1027/1117.htm",
+    "quote": "Full CGS: tuition fees, free university dormitory or accommodation subsidy, stipend, and comprehensive medical insurance.",
+    "language": "en"
+   },
+   {
+    "url": "https://cie.ecust.edu.cn/chinese_government_scholarship/",
+    "quote": "Tuition waiver,  2 or 4-person room, comprehensive medical insurance and monthly stipend",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Chinese University Program (Type B)",
+  "name_uz": "Xitoy hukumati stipendiyasi – Universitet dasturi (B turi)",
+  "provider": "China Scholarship Council (CSC) via Chinese universities",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oylik stipendiya: magistratura – 3 000 yuan, doktorantura – 3 500 yuan (bakalavr bo'lsa 2 500 yuan) CNY/oy.",
+  "value": {
+   "value_text": "CNY 3,000/month master, 3,500/month PhD (2,500 bachelor)",
+   "number_min": 2500,
+   "number_max": 3500,
+   "unit": "CNY/month",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cie.ecust.edu.cn/chinese_government_scholarship/",
+    "quote": "Undergraduate students: CNY 2,500 per month; Master’s students/general scholars: CNY 3,000 per month; Doctoral students/senior scholars: CNY 3,500 per month.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Chinese University Program (Type B)",
+  "name_uz": "Xitoy hukumati stipendiyasi – Universitet dasturi (B turi)",
+  "provider": "China Scholarship Council (CSC) via Chinese universities",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Asosan magistratura (35 yoshgacha, bakalavr diplomi bilan) va doktorantura (40 yoshgacha, magistr diplomi bilan).",
+  "value": {
+   "value_text": "Master's (under 35) and doctoral (under 40)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://yz.tsinghua.edu.cn/en/info/1027/1117.htm",
+    "quote": "Be a bachelor’s degree holder under the age of 35 when applying for master’s programs; be a master’s degree holder under the age of 40 when applying for doctoral programs",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Chinese University Program (Type B)",
+  "name_uz": "Xitoy hukumati stipendiyasi – Universitet dasturi (B turi)",
+  "provider": "China Scholarship Council (CSC) via Chinese universities",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar (universitet ro'yxatidagi magistratura/PhD mutaxassisliklari).",
+  "value": {
+   "value_text": "All graduate majors offered by the university",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cie.ecust.edu.cn/chinese_government_scholarship/",
+    "quote": "All  graduate majors open for enrollment in 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Chinese University Program (Type B)",
+  "name_uz": "Xitoy hukumati stipendiyasi – Universitet dasturi (B turi)",
+  "provider": "China Scholarship Council (CSC) via Chinese universities",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – Xitoydan boshqa davlat fuqarolari, jumladan O'zbekiston fuqarolari ariza bera oladi (ayrim universitetlarda davlatlar ro'yxati cheklangan bo'lishi mumkin).",
+  "value": {
+   "value_text": "Open to non-PRC citizens; some universities restrict nationalities",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://yz.tsinghua.edu.cn/en/info/1027/1117.htm",
+    "quote": "Be a citizen of a country other than the People’s Republic of China, and be in good health both mentally and physically.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Chinese University Program (Type B)",
+  "name_uz": "Xitoy hukumati stipendiyasi – Universitet dasturi (B turi)",
+  "provider": "China Scholarship Council (CSC) via Chinese universities",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "min_ielts",
+  "value_uz": "Ingliz tilidagi dasturlar uchun odatda IELTS 6.0 (yoki TOEFL 85) talab qilinadi (masalan, Central South University); xitoy tilidagi dasturlar uchun HSK 4.",
+  "value": {
+   "value_text": "Typically IELTS 6.0 / TOEFL 85 for English-taught; HSK 4 for Chinese-taught",
+   "number_min": 6.0,
+   "number_max": null,
+   "unit": "IELTS",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://intl.csu.edu.cn/info/1143/3833.htm",
+    "quote": "English-taught program applicants should obtain a minimum score of 6 in IELTS or 85 in TOEFL.",
+    "language": "en"
+   },
+   {
+    "url": "https://yz.tsinghua.edu.cn/en/info/1027/1117.htm",
+    "quote": "Have acquired the Chinese proficiency of HSK Level 4 when applying for Chinese-taught master’s or doctoral programs.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Chinese University Program (Type B)",
+  "name_uz": "Xitoy hukumati stipendiyasi – Universitet dasturi (B turi)",
+  "provider": "China Scholarship Council (CSC) via Chinese universities",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Har yili dekabr–fevral: universitetga oldindan qabul arizasini dekabr o'rtasigacha topshirish tavsiya etiladi; masalan, ECUST muddati – 2026-yil 15-fevral, natijalar iyul–avgustda. 2027 kuzi uchun muddatlar universitetlar tomonidan e'lon qilinadi.",
+  "value": {
+   "value_text": "Yearly, Dec–Feb (e.g. ECUST 15 Feb 2026); results July–August",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-02-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cie.ecust.edu.cn/chinese_government_scholarship/",
+    "quote": "ECUST 2026 Chinese Government Scholarship Type B Application Deadline: Feb. 15th, 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://yz.tsinghua.edu.cn/en/info/1027/1117.htm",
+    "quote": "Applicants are highly recommended to apply before Mid-December, 2025",
+    "language": "en"
+   },
+   {
+    "url": "https://www.isd.pku.edu.cn/en/detail.php?id=819",
+    "quote": "The final scholarship award decision is expected to be announced by email around July and August of 202 6 .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Chinese University Program (Type B)",
+  "name_uz": "Xitoy hukumati stipendiyasi – Universitet dasturi (B turi)",
+  "provider": "China Scholarship Council (CSC) via Chinese universities",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "1) Universitetga ariza berib oldindan qabul va kafedra tavsiyasini olish; 2) CSC tizimida onlayn ariza to'ldirish; 3) universitet nomzodlarni CSC ga tavsiya qiladi; 4) CSC ekspertlari ko'rib chiqib yakuniy ro'yxatni tasdiqlaydi.",
+  "value": {
+   "value_text": "Pre-admission + department recommendation, CSC online form, university nomination, CSC expert review",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://yz.tsinghua.edu.cn/en/info/1027/1117.htm",
+    "quote": "Tsinghua University selects CGS candidates based on recommendations of schools/departments according to requirements of higher authorities, then nominates them to the CSC.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Silk Road Program",
+  "name_uz": "Xitoy hukumati stipendiyasi – \"Ipak yo'li\" dasturi",
+  "provider": "China Scholarship Council (CSC) / Ministry of Education of China",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Xitoy Ta'lim vazirligi (CSC) – \"Belt and Road\" mamlakatlari uchun 2017-yildan beri; belgilangan universitetlar orqali amalga oshiriladi.",
+  "value": {
+   "value_text": "Ministry of Education/CSC via designated universities",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iso.sysu.edu.cn/en/application/scholarship/1421375.htm",
+    "quote": "The final admission results are contingent upon the expert review of the China Scholarship Council.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Silk Road Program",
+  "name_uz": "Xitoy hukumati stipendiyasi – \"Ipak yo'li\" dasturi",
+  "provider": "China Scholarship Council (CSC) / Ministry of Education of China",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Ariza har bir universitet sahifasi va CSC tizimi (campuschina.org) orqali.",
+  "value": {
+   "value_text": "http://www.campuschina.org",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iso.sysu.edu.cn/en/application/scholarship/1421375.htm",
+    "quote": "As one of the designated universities, Sun Yat-sen University (SYSU) welcomes international students to pursue bachelor’s, master’s, or doctoral degrees under this program.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Silk Road Program",
+  "name_uz": "Xitoy hukumati stipendiyasi – \"Ipak yo'li\" dasturi",
+  "provider": "China Scholarship Council (CSC) / Ministry of Education of China",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovi, kampusda yashash, tibbiy sug'urta va oylik stipendiya.",
+  "value": {
+   "value_text": "Full: tuition, on-campus accommodation, insurance, monthly allowance",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://intl.csu.edu.cn/info/1143/3833.htm",
+    "quote": "The full scholarship includes tuition fees, on-campus accommodation, medical insurance fees, and monthly living allowances (CNY 3000 for master's students and CNY 3500 for doctoral students).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Silk Road Program",
+  "name_uz": "Xitoy hukumati stipendiyasi – \"Ipak yo'li\" dasturi",
+  "provider": "China Scholarship Council (CSC) / Ministry of Education of China",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oylik stipendiya: magistratura – 3 000 yuan, PhD – 3 500 yuan; yotoqxona subsidiyasi 700/1000 yuan; sug'urta 800 yuan/yil.",
+  "value": {
+   "value_text": "CNY 3,000/month master, 3,500/month PhD",
+   "number_min": 3000,
+   "number_max": 3500,
+   "unit": "CNY/month",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://intl.csu.edu.cn/info/1143/3833.htm",
+    "quote": "monthly living allowances (CNY 3000 for master's students and CNY 3500 for doctoral students)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.samdu.uz/en/announcements/64474",
+    "quote": "Monthly Stipend: Master’s: 3,000 RMB; PhD: 3,500 RMB",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Silk Road Program",
+  "name_uz": "Xitoy hukumati stipendiyasi – \"Ipak yo'li\" dasturi",
+  "provider": "China Scholarship Council (CSC) / Ministry of Education of China",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr, magistratura va doktorantura (universitetga qarab).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iso.sysu.edu.cn/en/application/scholarship/1421375.htm",
+    "quote": "welcomes international students to pursue bachelor’s, master’s, or doctoral degrees under this program",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Silk Road Program",
+  "name_uz": "Xitoy hukumati stipendiyasi – \"Ipak yo'li\" dasturi",
+  "provider": "China Scholarship Council (CSC) / Ministry of Education of China",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Ustuvor yo'nalishlar: yashil rivojlanish, raqamli iqtisodiyot, sun'iy intellekt, energetika, soliq, moliya, ta'lim va boshqalar; aniq ro'yxatni universitet beradi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "business",
+    "education",
+    "natural_sciences",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iso.sysu.edu.cn/en/application/scholarship/1421375.htm",
+    "quote": "focuses on supporting the development of green development, digital economy, artificial intelligence, energy, taxation, finance, disaster mitigation, education, and other areas",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Silk Road Program",
+  "name_uz": "Xitoy hukumati stipendiyasi – \"Ipak yo'li\" dasturi",
+  "provider": "China Scholarship Council (CSC) / Ministry of Education of China",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha, lekin universitetga bog'liq: har bir universitet \"Belt and Road\" davlatlari ro'yxatini belgilaydi; masalan, Shanghai University dasturi Samarqand davlat universiteti orqali o'zbek talabalariga e'lon qilingan.",
+  "value": {
+   "value_text": "Depends on host university's country list; e.g. Shanghai University call promoted to Uzbek students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.samdu.uz/en/announcements/64474",
+    "quote": "Applications are now open for the prestigious Chinese Government Scholarship (CSC) – Silk Road Program for studies at Shanghai University (SHU) in Shanghai.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Silk Road Program",
+  "name_uz": "Xitoy hukumati stipendiyasi – \"Ipak yo'li\" dasturi",
+  "provider": "China Scholarship Council (CSC) / Ministry of Education of China",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Har yili bahorda (mart–may): masalan, Shanghai University – 2026-yil 10-may, CSU – 20-may, SYSU – 17-may. Keyingi qabul 2027 bahorida kutiladi.",
+  "value": {
+   "value_text": "Yearly, spring (e.g. 10–20 May 2026)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-05-10",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.samdu.uz/en/announcements/64474",
+    "quote": "Application Deadline: May 10, 2026.",
+    "language": "en"
+   },
+   {
+    "url": "https://intl.csu.edu.cn/info/1143/3833.htm",
+    "quote": "From now to May 20, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Chinese Government Scholarship – Silk Road Program",
+  "name_uz": "Xitoy hukumati stipendiyasi – \"Ipak yo'li\" dasturi",
+  "provider": "China Scholarship Council (CSC) / Ministry of Education of China",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "min_ielts",
+  "value_uz": "Ingliz tilidagi dasturlar uchun IELTS 6.0 yoki TOEFL 85 (CSU misolida).",
+  "value": {
+   "value_text": null,
+   "number_min": 6.0,
+   "number_max": null,
+   "unit": "IELTS",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://intl.csu.edu.cn/info/1143/3833.htm",
+    "quote": "English-taught program applicants should obtain a minimum score of 6 in IELTS or 85 in TOEFL.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "International Chinese Language Teachers Scholarship (Confucius Institute Scholarship)",
+  "name_uz": "Xalqaro xitoy tili o'qituvchilari stipendiyasi (Konfutsiy instituti stipendiyasi)",
+  "provider": "Center for Language Education and Cooperation (CLEC), Ministry of Education of China",
+  "website": "http://cis.chinese.cn",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Xitoy Ta'lim vazirligi huzuridagi Til ta'limi va hamkorlik markazi (CLEC, sobiq Hanban); tavsiya Konfutsiy institutlari (Toshkent, Samarqand) va boshqa tashkilotlar orqali.",
+  "value": {
+   "value_text": "Center for Language Education and Cooperation (CLEC)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sjtu.edu.cn/news-events/notice/2477",
+    "quote": "The CLEC will entrust an expert panel to review the applications.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "International Chinese Language Teachers Scholarship (Confucius Institute Scholarship)",
+  "name_uz": "Xalqaro xitoy tili o'qituvchilari stipendiyasi (Konfutsiy instituti stipendiyasi)",
+  "provider": "Center for Language Education and Cooperation (CLEC), Ministry of Education of China",
+  "website": "http://cis.chinese.cn",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sayt: http://cis.chinese.cn",
+  "value": {
+   "value_text": "http://cis.chinese.cn",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sjtu.edu.cn/news-events/notice/2477",
+    "quote": "International Chinese Language Teachers Scholarship Website: http://cis.chinese.cn",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "International Chinese Language Teachers Scholarship (Confucius Institute Scholarship)",
+  "name_uz": "Xalqaro xitoy tili o'qituvchilari stipendiyasi (Konfutsiy instituti stipendiyasi)",
+  "provider": "Center for Language Education and Cooperation (CLEC), Ministry of Education of China",
+  "website": "http://cis.chinese.cn",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovi, yotoqxona, oylik stipendiya va tibbiy sug'urta.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sjtu.edu.cn/news-events/notice/2477",
+    "quote": "The Scholarship supports tuition, accommodation, living allowance and comprehensive medical insurance.",
+    "language": "en"
+   },
+   {
+    "url": "https://iso.sysu.edu.cn/en/application/scholarship/1420914.htm",
+    "quote": "The scholarship provides full coverage on tuition fee, accommodation fee, living allowance and comprehensive medical insurance expenses.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "International Chinese Language Teachers Scholarship (Confucius Institute Scholarship)",
+  "name_uz": "Xalqaro xitoy tili o'qituvchilari stipendiyasi (Konfutsiy instituti stipendiyasi)",
+  "provider": "Center for Language Education and Cooperation (CLEC), Ministry of Education of China",
+  "website": "http://cis.chinese.cn",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oylik stipendiya: bakalavr, bir yillik va bir semestrlik dasturlar – 2 500 yuan; MTCSOL magistratura – 3 000 yuan (CNY/oy).",
+  "value": {
+   "value_text": "CNY 2,500/month (bachelor, one-year, one-semester); CNY 3,000/month (MTCSOL)",
+   "number_min": 2500,
+   "number_max": 3000,
+   "unit": "CNY/month",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sjtu.edu.cn/news-events/notice/2477",
+    "quote": "Bachelor’s Degree program, One Semester program and One-Academic-Year program : 2,500 CNY per person/month MTCSOL: 3,000 CNY per person/month.",
+    "language": "en"
+   },
+   {
+    "url": "https://iso.sysu.edu.cn/en/application/scholarship/1420914.htm",
+    "quote": "For MTCSOL students, the monthly allowance is 3,000 RMB per person.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "International Chinese Language Teachers Scholarship (Confucius Institute Scholarship)",
+  "name_uz": "Xalqaro xitoy tili o'qituvchilari stipendiyasi (Konfutsiy instituti stipendiyasi)",
+  "provider": "Center for Language Education and Cooperation (CLEC), Ministry of Education of China",
+  "website": "http://cis.chinese.cn",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "MTCSOL magistratura (2 yil), xitoy tili bakalavriati (4 yil), bir yillik (11 oy) va bir semestrlik (5 oy) til kurslari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "short"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sjtu.edu.cn/news-events/notice/2477",
+    "quote": "Commences in September 2026 and provides scholarship for a maximum of 11 months.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.sjtu.edu.cn/news-events/notice/2477",
+    "quote": "Commences in September 2026 and provides scholarship for a maximum of two academic years.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "International Chinese Language Teachers Scholarship (Confucius Institute Scholarship)",
+  "name_uz": "Xalqaro xitoy tili o'qituvchilari stipendiyasi (Konfutsiy instituti stipendiyasi)",
+  "provider": "Center for Language Education and Cooperation (CLEC), Ministry of Education of China",
+  "website": "http://cis.chinese.cn",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Xitoy tili, xitoy tilini o'qitish (MTCSOL), xitoy adabiyoti.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sjtu.edu.cn/news-events/notice/2477",
+    "quote": "Bachelor's Degree in Chinese (International Chinese Language Education)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "International Chinese Language Teachers Scholarship (Confucius Institute Scholarship)",
+  "name_uz": "Xalqaro xitoy tili o'qituvchilari stipendiyasi (Konfutsiy instituti stipendiyasi)",
+  "provider": "Center for Language Education and Cooperation (CLEC), Ministry of Education of China",
+  "website": "http://cis.chinese.cn",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – Xitoy fuqarosi bo'lmagan 16–35 yoshdagi har qanday shaxs (o'qituvchilar 45 yoshgacha).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://en.sjtu.edu.cn/news-events/notice/2477",
+    "quote": "Be a non-Chinese citizen; Be friendly to China, have no criminal record",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "International Chinese Language Teachers Scholarship (Confucius Institute Scholarship)",
+  "name_uz": "Xalqaro xitoy tili o'qituvchilari stipendiyasi (Konfutsiy instituti stipendiyasi)",
+  "provider": "Center for Language Education and Cooperation (CLEC), Ministry of Education of China",
+  "website": "http://cis.chinese.cn",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Har yili: sentabr qabuli uchun 15-may, mart qabuli uchun 31-oktabr (2026: 15-may va 31-oktabr). Keyingi asosiy muddat taxminan 2027-yil 15-may.",
+  "value": {
+   "value_text": "Yearly: 15 May (September intake), 31 October (March intake)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-10-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sjtu.edu.cn/news-events/notice/2477",
+    "quote": "May 15, 2026, for programs starting in September 2026 October 31, 2026, for programs starting in March 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://iso.sysu.edu.cn/en/application/scholarship/1420914.htm",
+    "quote": "Ⅵ. Application Deadline (Beijing Time) May 15th, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "International Chinese Language Teachers Scholarship (Confucius Institute Scholarship)",
+  "name_uz": "Xalqaro xitoy tili o'qituvchilari stipendiyasi (Konfutsiy instituti stipendiyasi)",
+  "provider": "Center for Language Education and Cooperation (CLEC), Ministry of Education of China",
+  "website": "http://cis.chinese.cn",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "Pasport nusxasi, HSK va HSKK natijalari (2 yil amal qiladi), tavsiya etuvchi tashkilot rahbarining tavsiyanomasi, o'qituvchilar uchun ish joyidan ma'lumotnoma.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "passport copy",
+    "HSK and HSKK score reports",
+    "recommendation letter from recommending institution",
+    "proof of employment (in-service teachers)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sjtu.edu.cn/news-events/notice/2477",
+    "quote": "A scanned copy of score reports of the HSK and HSKK tests (within the two-year validity)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "International Chinese Language Teachers Scholarship (Confucius Institute Scholarship)",
+  "name_uz": "Xalqaro xitoy tili o'qituvchilari stipendiyasi (Konfutsiy instituti stipendiyasi)",
+  "provider": "Center for Language Education and Cooperation (CLEC), Ministry of Education of China",
+  "website": "http://cis.chinese.cn",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Til talablari: MTCSOL – HSK 6 (180+) va HSKK yuqori; bakalavr – HSK 5 (200+); bir yillik – HSK 3 (210+). CLEC ekspert hay'ati HSK/HSKK ballari va davlatlar taqsimoti asosida tanlaydi, natijalar o'qish boshlanishidan ~3 oy oldin.",
+  "value": {
+   "value_text": "HSK-based; CLEC expert panel review",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sjtu.edu.cn/news-events/notice/2477",
+    "quote": "Decisions will be made based on HSK and HSKK scores and levels, and in consideration of country distribution as well as other factors.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "UNESCO/China “The Great Wall” Co-Sponsored Fellowships Programme",
+  "name_uz": "YuNESKO/Xitoy \"Buyuk Xitoy devori\" stipendiyasi",
+  "provider": "UNESCO and Government of the People's Republic of China (CSC)",
+  "website": "https://www.unesco.org/en/fellowships/greatwall",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "YuNESKO va Xitoy hukumati birgalikda moliyalashtiradi.",
+  "value": {
+   "value_text": "UNESCO and Government of the PRC",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.samdu.uz/en/grants/63028",
+    "quote": "jointly provided by UNESCO and the Government of the PRC",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "UNESCO/China “The Great Wall” Co-Sponsored Fellowships Programme",
+  "name_uz": "YuNESKO/Xitoy \"Buyuk Xitoy devori\" stipendiyasi",
+  "provider": "UNESCO and Government of the People's Republic of China (CSC)",
+  "website": "https://www.unesco.org/en/fellowships/greatwall",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://www.unesco.org/en/fellowships/greatwall",
+  "value": {
+   "value_text": "https://www.unesco.org/en/fellowships/greatwall",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.samdu.uz/en/announcements/58969",
+    "quote": "Or https://www.unesco.org/en/fellowships/greatwall",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "UNESCO/China “The Great Wall” Co-Sponsored Fellowships Programme",
+  "name_uz": "YuNESKO/Xitoy \"Buyuk Xitoy devori\" stipendiyasi",
+  "provider": "UNESCO and Government of the People's Republic of China (CSC)",
+  "website": "https://www.unesco.org/en/fellowships/greatwall",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: xalqaro aviachipta, o'qish to'lovi va Xitoydagi yashash xarajatlari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.samdu.uz/en/grants/63028",
+    "quote": "The scholarship is fully funded, covering international airfare, tuition fees, and living expenses in China",
+    "language": "en"
+   },
+   {
+    "url": "https://www.samdu.uz/en/announcements/58969",
+    "quote": "The international airfare and study-related expenses in China for the winners of the competition will be covered by UNESCO and the Government of the People’s Republic of China.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "UNESCO/China “The Great Wall” Co-Sponsored Fellowships Programme",
+  "name_uz": "YuNESKO/Xitoy \"Buyuk Xitoy devori\" stipendiyasi",
+  "provider": "UNESCO and Government of the People's Republic of China (CSC)",
+  "website": "https://www.unesco.org/en/fellowships/greatwall",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bir yillik magistratura (35 yoshgacha), PhD (40 yoshgacha), ilmiy stajyorlik (45/50 yoshgacha).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd",
+    "short"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.samdu.uz/en/grants/63028",
+    "quote": "Master’s Degree Programs – up to 35 years old; • Doctoral (PhD) Programs – up to 40 years old;",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "UNESCO/China “The Great Wall” Co-Sponsored Fellowships Programme",
+  "name_uz": "YuNESKO/Xitoy \"Buyuk Xitoy devori\" stipendiyasi",
+  "provider": "UNESCO and Government of the People's Republic of China (CSC)",
+  "website": "https://www.unesco.org/en/fellowships/greatwall",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.samdu.uz/en/announcements/58969",
+    "quote": "Applications can be submitted for all fields of study.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "UNESCO/China “The Great Wall” Co-Sponsored Fellowships Programme",
+  "name_uz": "YuNESKO/Xitoy \"Buyuk Xitoy devori\" stipendiyasi",
+  "provider": "UNESCO and Government of the People's Republic of China (CSC)",
+  "website": "https://www.unesco.org/en/fellowships/greatwall",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – O'zbekistonda universitetlar (masalan, SamDU) va Oliy ta'lim vazirligi orqali nomzodlar tanlanadi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.samdu.uz/en/grants/63028",
+    "quote": "Our university will select and nominate 2 candidates for the program.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "UNESCO/China “The Great Wall” Co-Sponsored Fellowships Programme",
+  "name_uz": "YuNESKO/Xitoy \"Buyuk Xitoy devori\" stipendiyasi",
+  "provider": "UNESCO and Government of the People's Republic of China (CSC)",
+  "website": "https://www.unesco.org/en/fellowships/greatwall",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Har yili yanvar: SamDU ichki muddati – 28-yanvar (2026/2027 dasturi uchun 2026-yil 28-yanvar).",
+  "value": {
+   "value_text": "Yearly, late January (internal nomination)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-01-28",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.samdu.uz/en/grants/63028",
+    "quote": "to the Department of International Cooperation and Ratings no later than January 28th.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "UNESCO/China “The Great Wall” Co-Sponsored Fellowships Programme",
+  "name_uz": "YuNESKO/Xitoy \"Buyuk Xitoy devori\" stipendiyasi",
+  "provider": "UNESCO and Government of the People's Republic of China (CSC)",
+  "website": "https://www.unesco.org/en/fellowships/greatwall",
+  "recurring": true,
+  "attribute": "min_ielts",
+  "value_uz": "Ingliz tili sertifikati (IELTS/TOEFL) talab qilinadi, minimal ball ko'rsatilmagan.",
+  "value": {
+   "value_text": "English certificate required; no minimum stated",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.samdu.uz/en/grants/63028",
+    "quote": "English proficiency certificate (IELTS/TOEFL)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "MOFCOM Scholarship (Ministry of Commerce of China – CSC Program)",
+  "name_uz": "Xitoy Savdo vazirligi (MOFCOM) stipendiyasi",
+  "provider": "Ministry of Commerce of the People's Republic of China (MOFCOM) / CSC",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Xitoy Savdo vazirligi (MOFCOM) moliyalashtiradi, CSC boshqaradi; arizalar Xitoy elchixonasi huzuridagi Iqtisodiy va tijorat maslahatchisi idorasi (ECCO) orqali.",
+  "value": {
+   "value_text": "MOFCOM, administered with CSC; applications via the Economic and Commercial Counselor's Office of the Chinese Embassy",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.childwomenmin.gov.lk/uploads/common/mofcom-scholarship-program-in-china---2026.pdf",
+    "quote": "The Economic and Commercial Counselor’s Office (ECCO) of the Chinese Embassy in your country will be open for application until 6th June 2026.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.pso.gov.ki/wp-content/uploads/2026/03/infor-China-PhD.pdf",
+    "quote": "Only applicants recommended by the Economic and Commercial Counselor’s  Office of the Chinese Embassy in the country that accords with the applicant’s  nationality will be considered.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "MOFCOM Scholarship (Ministry of Commerce of China – CSC Program)",
+  "name_uz": "Xitoy Savdo vazirligi (MOFCOM) stipendiyasi",
+  "provider": "Ministry of Commerce of the People's Republic of China (MOFCOM) / CSC",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Onlayn ariza: www.campuschina.org (MOFCOM Scholarship-CSC Program shakli).",
+  "value": {
+   "value_text": "http://www.campuschina.org",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.childwomenmin.gov.lk/uploads/common/mofcom-scholarship-program-in-china---2026.pdf",
+    "quote": "Application Form for MOFCOM Scholarship-CSC Program; Ensure you have both submitted it online (visit www.campuschina.org",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "MOFCOM Scholarship (Ministry of Commerce of China – CSC Program)",
+  "name_uz": "Xitoy Savdo vazirligi (MOFCOM) stipendiyasi",
+  "provider": "Ministry of Commerce of the People's Republic of China (MOFCOM) / CSC",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovi va boshqa o'quv xarajatlari, bepul yotoqxona, stipendiya, bir martalik 3 000 yuan joylashish puli, tibbiy sug'urta va ikki marta borish-kelish aviachiptasi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.childwomenmin.gov.lk/uploads/common/mofcom-scholarship-program-in-china---2026.pdf",
+    "quote": "Students are exempt from tuition fee, teaching material fee, research and survey fee, allowance of English-taught program, dissertation guidance fee",
+    "language": "en"
+   },
+   {
+    "url": "https://www.pso.gov.ki/wp-content/uploads/2026/03/infor-China-PhD.pdf",
+    "quote": "A one-time settlement subsidy of RMB 3,000 per person",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "MOFCOM Scholarship (Ministry of Commerce of China – CSC Program)",
+  "name_uz": "Xitoy Savdo vazirligi (MOFCOM) stipendiyasi",
+  "provider": "Ministry of Commerce of the People's Republic of China (MOFCOM) / CSC",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Stipendiya: magistratura – yiliga 36 000 yuan (3 000 yuan/oy), doktorantura – yiliga 42 000 yuan (3 500 yuan/oy); qo'shimcha 3 000 yuan joylashish puli.",
+  "value": {
+   "value_text": "CNY 36,000/year master, 42,000/year PhD",
+   "number_min": 36000,
+   "number_max": 42000,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.childwomenmin.gov.lk/uploads/common/mofcom-scholarship-program-in-china---2026.pdf",
+    "quote": "Monthly stipend: 36000RMB per year per master student, 42000RMB per year per PhD student",
+    "language": "en"
+   },
+   {
+    "url": "https://www.pso.gov.ki/wp-content/uploads/2026/03/infor-China-PhD.pdf",
+    "quote": "RMB 36,000 per year for each master’s student and RMB 42,000  per year for each doctoral student.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "MOFCOM Scholarship (Ministry of Commerce of China – CSC Program)",
+  "name_uz": "Xitoy Savdo vazirligi (MOFCOM) stipendiyasi",
+  "provider": "Ministry of Commerce of the People's Republic of China (MOFCOM) / CSC",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura va doktorantura (asosan 1–2 yillik xalqaro magistrlik dasturlari, 45 yoshgacha).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.pso.gov.ki/wp-content/uploads/2026/03/infor-China-PhD.pdf",
+    "quote": "The application deadline for both the master and doctoral programs is June 6th, 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "MOFCOM Scholarship (Ministry of Commerce of China – CSC Program)",
+  "name_uz": "Xitoy Savdo vazirligi (MOFCOM) stipendiyasi",
+  "provider": "Ministry of Commerce of the People's Republic of China (MOFCOM) / CSC",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Rivojlanish bilan bog'liq ~40 ta dastur: davlat boshqaruvi, xalqaro biznes, iqtisodiyot, xalqaro munosabatlar, qishloq xo'jaligi, muhandislik va boshqalar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "social_sciences",
+    "law",
+    "agriculture",
+    "engineering",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.pso.gov.ki/wp-content/uploads/2026/03/infor-China-PhD.pdf",
+    "quote": "Public Administration and Leadership Required 3",
+    "language": "en"
+   },
+   {
+    "url": "https://www.childwomenmin.gov.lk/uploads/common/mofcom-scholarship-program-in-china---2026.pdf",
+    "quote": "Academic Education Programs Sponsored by Ministry of Commerce PRC",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "MOFCOM Scholarship (Ministry of Commerce of China – CSC Program)",
+  "name_uz": "Xitoy Savdo vazirligi (MOFCOM) stipendiyasi",
+  "provider": "Ministry of Commerce of the People's Republic of China (MOFCOM) / CSC",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – rivojlanayotgan davlatlar fuqarolari (O'zbekiston ham) uchun, 45 yoshgacha; Toshkentdagi Xitoy elchixonasi ECCO idorasi tavsiyasi kerak.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.childwomenmin.gov.lk/uploads/common/mofcom-scholarship-program-in-china---2026.pdf",
+    "quote": "Individuals who are non-Chinese citizens from developing countries, in good health, and not exceeding the age of 45 years",
+    "language": "en"
+   },
+   {
+    "url": "https://www.pso.gov.ki/wp-content/uploads/2026/03/infor-China-PhD.pdf",
+    "quote": "Applicants must be non-Chinese citizens from developing countries, holding a  valid passport",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "MOFCOM Scholarship (Ministry of Commerce of China – CSC Program)",
+  "name_uz": "Xitoy Savdo vazirligi (MOFCOM) stipendiyasi",
+  "provider": "Ministry of Commerce of the People's Republic of China (MOFCOM) / CSC",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Har yili taxminan iyun boshida (2026-yilda – 6-iyun), ECCO idorasiga hujjat topshirish orqali.",
+  "value": {
+   "value_text": "Yearly, early June",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-06-06",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.childwomenmin.gov.lk/uploads/common/mofcom-scholarship-program-in-china---2026.pdf",
+    "quote": "The application deadline: June 6th , 2026.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.pso.gov.ki/wp-content/uploads/2026/03/infor-China-PhD.pdf",
+    "quote": "The application deadline for both the master and doctoral programs is June 6th, 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "MOFCOM Scholarship (Ministry of Commerce of China – CSC Program)",
+  "name_uz": "Xitoy Savdo vazirligi (MOFCOM) stipendiyasi",
+  "provider": "Ministry of Commerce of the People's Republic of China (MOFCOM) / CSC",
+  "website": "https://www.campuschina.org",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Avval O'zbekistondagi tegishli davlat idorasidan tavsiya olinadi, so'ng Xitoy elchixonasi ECCO idorasiga hujjatlar topshiriladi; ECCO tavsiya xatini universitetga yuboradi, universitet ariza va intervyu orqali tanlaydi.",
+  "value": {
+   "value_text": "Home government recommendation -> ECCO review -> university application/interview",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.pso.gov.ki/wp-content/uploads/2026/03/infor-China-PhD.pdf",
+    "quote": "Applicants shall first of all obtain a recommendation from a relevant government  agency in their home country before applying to the Economic and Commercial  Counselor’s Office of the Chinese Embassy in their locality.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Shanghai Government Scholarship",
+  "name_uz": "Shanxay hukumati stipendiyasi",
+  "provider": "Shanghai Municipal Education Commission (via Shanghai universities)",
+  "website": "https://english.shanghai.gov.cn",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Shanxay shahar hukumati; stipendiya Shanxaydagi universitetlar (Fudan, SJTU, Tongji, ECNU, ECUST va b.) orqali beriladi.",
+  "value": {
+   "value_text": "Shanghai Municipal Government, via host universities",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cie.ecust.edu.cn/shanghai_government_scholarship/",
+    "quote": "Interim Regulations of Shanghai Government Scholarship for International Students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Shanghai Government Scholarship",
+  "name_uz": "Shanxay hukumati stipendiyasi",
+  "provider": "Shanghai Municipal Education Commission (via Shanghai universities)",
+  "website": "https://english.shanghai.gov.cn",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "A turi (to'liq, magistr/PhD): o'qish to'lovi, yotoqxona, oylik stipendiya, sug'urta. B turi (qisman, bakalavr/magistr/PhD): faqat o'qish to'lovi va sug'urta.",
+  "value": {
+   "value_text": "Type A full (tuition, room, stipend, insurance); Type B partial (tuition + insurance)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full",
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cie.ecust.edu.cn/shanghai_government_scholarship/",
+    "quote": "Full tuition, 2 or 4-person room, comprehensive medical insurance and a monthly stipend of 3000RMB for master students and 3500RMB for doctoral students during the study period.",
+    "language": "en"
+   },
+   {
+    "url": "https://lxs.ecnu.edu.cn/en_scholarship_graduate_shanghai_government_scholarship/list.htm",
+    "quote": "Shanghai Government Scholarship Type B: Partial Scholarship Tuition exemption Comprehensive medical insurance",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Shanghai Government Scholarship",
+  "name_uz": "Shanxay hukumati stipendiyasi",
+  "provider": "Shanghai Municipal Education Commission (via Shanghai universities)",
+  "website": "https://english.shanghai.gov.cn",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "A turi: oyiga 3 000 yuan (magistratura) / 3 500 yuan (PhD); 1+4 bakalavr dasturining tayyorlov yilida 2 500 yuan/oy.",
+  "value": {
+   "value_text": null,
+   "number_min": 2500,
+   "number_max": 3500,
+   "unit": "CNY/month",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cie.ecust.edu.cn/shanghai_government_scholarship/",
+    "quote": "a monthly stipend of 3000RMB for master students and 3500RMB for doctoral students",
+    "language": "en"
+   },
+   {
+    "url": "https://lxs.ecnu.edu.cn/en_scholarship_graduate_shanghai_government_scholarship/list.htm",
+    "quote": "RMB 3,000/month for Master's students, RMB 3,500/month for Doctoral students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Shanghai Government Scholarship",
+  "name_uz": "Shanxay hukumati stipendiyasi",
+  "provider": "Shanghai Municipal Education Commission (via Shanghai universities)",
+  "website": "https://english.shanghai.gov.cn",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr (B turi, 1+4 dastur), magistratura va doktorantura.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cie.ecust.edu.cn/shanghai_government_scholarship/",
+    "quote": "Class B （ Partial Scholarship） ---for Bachelor, Master and Doctoral Programs",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Shanghai Government Scholarship",
+  "name_uz": "Shanxay hukumati stipendiyasi",
+  "provider": "Shanghai Municipal Education Commission (via Shanghai universities)",
+  "website": "https://english.shanghai.gov.cn",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar (universitet dasturlari bo'yicha).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://lxs.ecnu.edu.cn/en_scholarship_graduate_shanghai_government_scholarship/list.htm",
+    "quote": "Applicants must be non-Chinese citizens, in good health, and with good academic and personal conduct.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Shanghai Government Scholarship",
+  "name_uz": "Shanxay hukumati stipendiyasi",
+  "provider": "Shanghai Municipal Education Commission (via Shanghai universities)",
+  "website": "https://english.shanghai.gov.cn",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – Xitoy fuqarosi bo'lmagan barcha xorijliklar uchun.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://lxs.ecnu.edu.cn/en_scholarship_graduate_shanghai_government_scholarship/list.htm",
+    "quote": "Applicants must be non-Chinese citizens, in good health, and with good academic and personal conduct.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Shanghai Government Scholarship",
+  "name_uz": "Shanxay hukumati stipendiyasi",
+  "provider": "Shanghai Municipal Education Commission (via Shanghai universities)",
+  "website": "https://english.shanghai.gov.cn",
+  "recurring": true,
+  "attribute": "min_ielts",
+  "value_uz": "Ingliz tilidagi dasturlar uchun IELTS 6.0 / TOEFL 80 (ECNU).",
+  "value": {
+   "value_text": null,
+   "number_min": 6.0,
+   "number_max": null,
+   "unit": "IELTS",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://lxs.ecnu.edu.cn/en_scholarship_graduate_shanghai_government_scholarship/list.htm",
+    "quote": "IELTS ≥ 6.0 / TOEFL ≥ 80",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Shanghai Government Scholarship",
+  "name_uz": "Shanxay hukumati stipendiyasi",
+  "provider": "Shanghai Municipal Education Commission (via Shanghai universities)",
+  "website": "https://english.shanghai.gov.cn",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Har yili bahorda, universitetga qarab: ECUST – magistr/PhD 15-aprel, bakalavr 30-aprel 2026; ECNU – 30-aprel. Ariza universitetga qabul arizasi bilan birga beriladi.",
+  "value": {
+   "value_text": "Yearly, April (university-specific)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-04-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cie.ecust.edu.cn/shanghai_government_scholarship/",
+    "quote": "April 15th,  2026  for Graduate Programs April 30th, 2026 for Undergraduate Programs",
+    "language": "en"
+   },
+   {
+    "url": "https://lxs.ecnu.edu.cn/en_scholarship_graduate_shanghai_government_scholarship/list.htm",
+    "quote": "Application Period April 30",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Beijing Government Scholarship",
+  "name_uz": "Pekin hukumati stipendiyasi",
+  "provider": "Beijing Municipal Government (via Beijing universities)",
+  "website": "https://english.beijing.gov.cn/studyinginbeijing/index.html",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Pekin shahar hukumati; arizalar qabul qiluvchi universitet orqali ko'rib chiqiladi.",
+  "value": {
+   "value_text": "Beijing Municipal Government via host institutions",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.beijing.gov.cn/studyinginbeijing/news/202601/t20260123_4459326.html",
+    "quote": "Both newly admitted students and currently enrolled students may apply for BGS through the host institutions, which are responsible for reviewing applications and determining recipients.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Beijing Government Scholarship",
+  "name_uz": "Pekin hukumati stipendiyasi",
+  "provider": "Beijing Municipal Government (via Beijing universities)",
+  "website": "https://english.beijing.gov.cn/studyinginbeijing/index.html",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "https://english.beijing.gov.cn/studyinginbeijing/index.html",
+  "value": {
+   "value_text": "https://english.beijing.gov.cn/studyinginbeijing/index.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.beijing.gov.cn/studyinginbeijing/news/202601/t20260123_4459326.html",
+    "quote": "(URL: https://english.beijing.gov.cn/studyinginbeijing/index.html)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Beijing Government Scholarship",
+  "name_uz": "Pekin hukumati stipendiyasi",
+  "provider": "Beijing Municipal Government (via Beijing universities)",
+  "website": "https://english.beijing.gov.cn/studyinginbeijing/index.html",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Universitetga qarab to'liq yoki qisman; masalan, BFSU: bir yillik o'qish to'lovi bekor, bepul yotoqxona, oylik stipendiya va sug'urta.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full",
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://osao.bfsu.edu.cn/info/2472/6852.htm",
+    "quote": "Tuition Fee: Full tuition exemption for one academic year, in accordance with the official annual tuition standards of BFSU. Accommodation: Free on-campus dormitory is provided.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Beijing Government Scholarship",
+  "name_uz": "Pekin hukumati stipendiyasi",
+  "provider": "Beijing Municipal Government (via Beijing universities)",
+  "website": "https://english.beijing.gov.cn/studyinginbeijing/index.html",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "BFSU misolida oylik stipendiya: bakalavr – 2 500 yuan, magistr – 3 000 yuan, PhD – 3 500 yuan; sug'urta 800 yuan.",
+  "value": {
+   "value_text": null,
+   "number_min": 2500,
+   "number_max": 3500,
+   "unit": "CNY/month",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://osao.bfsu.edu.cn/info/2472/6852.htm",
+    "quote": "Monthly Living Allowance: Undergraduates: RMB 2,500 Master’s students: RMB 3,000 Doctoral students: RMB 3,500",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Beijing Government Scholarship",
+  "name_uz": "Pekin hukumati stipendiyasi",
+  "provider": "Beijing Municipal Government (via Beijing universities)",
+  "website": "https://english.beijing.gov.cn/studyinginbeijing/index.html",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr, magistratura, doktorantura, shuningdek tayyorlov, stajyor-talaba va ilmiy tadqiqotchi (qisqa muddatli).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd",
+    "short"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.beijing.gov.cn/studyinginbeijing/news/202601/t20260123_4459326.html",
+    "quote": "Outstanding international students enrolled in degree programs, including undergraduate, master's, and doctoral students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Beijing Government Scholarship",
+  "name_uz": "Pekin hukumati stipendiyasi",
+  "provider": "Beijing Municipal Government (via Beijing universities)",
+  "website": "https://english.beijing.gov.cn/studyinginbeijing/index.html",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.beijing.gov.cn/studyinginbeijing/news/202601/t20260123_4459326.html",
+    "quote": "The Beijing Government Scholarship (BGS) is established to support outstanding international students in pursuing studies or conducting research at higher education institutions and research institutes in Beijing.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Beijing Government Scholarship",
+  "name_uz": "Pekin hukumati stipendiyasi",
+  "provider": "Beijing Municipal Government (via Beijing universities)",
+  "website": "https://english.beijing.gov.cn/studyinginbeijing/index.html",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – Pekindagi universitetga qabul qilingan yoki o'qiyotgan istalgan xorijiy talaba uchun.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://english.beijing.gov.cn/studyinginbeijing/news/202601/t20260123_4459326.html",
+    "quote": "Both newly admitted students and currently enrolled students may apply for BGS through the host institutions",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Beijing Government Scholarship",
+  "name_uz": "Pekin hukumati stipendiyasi",
+  "provider": "Beijing Municipal Government (via Beijing universities)",
+  "website": "https://english.beijing.gov.cn/studyinginbeijing/index.html",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Muddat har bir universitet tomonidan belgilanadi (odatda bahor, qabul arizasi bilan); \"Studying in Beijing\" portalida e'lon qilinadi.",
+  "value": {
+   "value_text": "Set by each institution",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.beijing.gov.cn/studyinginbeijing/news/202601/t20260123_4459326.html",
+    "quote": "Application deadlines are determined by each institution and published in the \"Studying in Beijing\" section of the International Web Portal of Beijing.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Jasmine Jiangsu Government Scholarship",
+  "name_uz": "Jasmin Tszyansu hukumati stipendiyasi",
+  "provider": "Jiangsu Provincial Government (Department of Education)",
+  "website": "http://www.studyinjiangsu.org",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Tszyansu provinsiyasi hukumati (2010-yildan); Nanjing, Suzhou va boshqa Tszyansu universitetlarida o'qish uchun.",
+  "value": {
+   "value_text": "Jiangsu Provincial Government, since 2010",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.jsjyt.edu.cn/2020-04/01/c_48374.htm",
+    "quote": "In 2010, Jiangsu Provincial Government established the Jasmine Jiangsu Government Scholarship for International Students .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Jasmine Jiangsu Government Scholarship",
+  "name_uz": "Jasmin Tszyansu hukumati stipendiyasi",
+  "provider": "Jiangsu Provincial Government (Department of Education)",
+  "website": "http://www.studyinjiangsu.org",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "www.studyinjiangsu.org",
+  "value": {
+   "value_text": "http://www.studyinjiangsu.org",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.jsjyt.edu.cn/2020-04/01/c_48374.htm",
+    "quote": "Application Website: www.studyinjiangsu.org",
+    "language": "en"
+   },
+   {
+    "url": "https://govt.chinadaily.com.cn/s/201803/30/WS5b7882ce498e855160e8f465/jasmine-jiangsu-government-scholarship.html",
+    "quote": "Log on to the \"Study in Jiangsu\" website ( www.studyinjiangsu.org ).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Jasmine Jiangsu Government Scholarship",
+  "name_uz": "Jasmin Tszyansu hukumati stipendiyasi",
+  "provider": "Jiangsu Provincial Government (Department of Education)",
+  "website": "http://www.studyinjiangsu.org",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq grant: o'qish to'lovi, yotoqxona (yoki yiliga 10 000 yuan), oyiga 1 500 yuan stipendiya va sug'urta; qisman grant: yiliga 20 000–30 000 yuan (2018 ma'lumoti).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full",
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://govt.chinadaily.com.cn/s/201803/30/WS5b7882ce498e855160e8f465/jasmine-jiangsu-government-scholarship.html",
+    "quote": "A fee waiver of tuition, registration, laboratory experiments, internship, and basic textbooks.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Jasmine Jiangsu Government Scholarship",
+  "name_uz": "Jasmin Tszyansu hukumati stipendiyasi",
+  "provider": "Jiangsu Provincial Government (Department of Education)",
+  "website": "http://www.studyinjiangsu.org",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Qisman grant: bakalavr/magistr/PhD – yiliga 30 000 yuan, kollej – 20 000 yuan; to'liq grantda stipendiya oyiga 1 500 yuan (2018-yilgi qoidalar; universitetdan aniqlang).",
+  "value": {
+   "value_text": null,
+   "number_min": 20000,
+   "number_max": 30000,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://govt.chinadaily.com.cn/s/201803/30/WS5b7882ce498e855160e8f465/jasmine-jiangsu-government-scholarship.html",
+    "quote": "Undergraduate student / Postgraduate student: CNY 30,000 per academic year; Duration: One academic year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Jasmine Jiangsu Government Scholarship",
+  "name_uz": "Jasmin Tszyansu hukumati stipendiyasi",
+  "provider": "Jiangsu Provincial Government (Department of Education)",
+  "website": "http://www.studyinjiangsu.org",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr, magistratura, doktorantura, shuningdek almashinuv/no-daraja talabalar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd",
+    "short"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://govt.chinadaily.com.cn/s/201803/30/WS5b7882ce498e855160e8f465/jasmine-jiangsu-government-scholarship.html",
+    "quote": "Applicants for the doctoral degree program must have a master's degree and be under the age of 40.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Jasmine Jiangsu Government Scholarship",
+  "name_uz": "Jasmin Tszyansu hukumati stipendiyasi",
+  "provider": "Jiangsu Provincial Government (Department of Education)",
+  "website": "http://www.studyinjiangsu.org",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – xorijiy talabalar uchun; boshqa Xitoy hukumati stipendiyasi bilan birga olinmaydi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://govt.chinadaily.com.cn/s/201803/30/WS5b7882ce498e855160e8f465/jasmine-jiangsu-government-scholarship.html",
+    "quote": "This scholarship will be provided to those excellent overseas students or scholars to undertake full time study in universities and colleges of Jia",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Jasmine Jiangsu Government Scholarship",
+  "name_uz": "Jasmin Tszyansu hukumati stipendiyasi",
+  "provider": "Jiangsu Provincial Government (Department of Education)",
+  "website": "http://www.studyinjiangsu.org",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Har yili 1-yanvardan 30-maygacha; g'oliblar 30-iyungacha e'lon qilinadi.",
+  "value": {
+   "value_text": "Yearly 1 Jan – 30 May",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-05-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.jsjyt.edu.cn/2020-04/01/c_48374.htm",
+    "quote": "Application Period: Jan 1 to May 30 (The name list for the recipients to be released prior to Jun 30.)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Zhejiang Provincial Government Scholarship",
+  "name_uz": "Chjeczyan provinsiyasi hukumati stipendiyasi",
+  "provider": "Zhejiang Provincial Government (via Zhejiang universities)",
+  "website": "https://iczu.zju.edu.cn",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Chjeczyan provinsiyasi hukumati (2009-yildan), Zhejiang University, Hangzhou Normal va boshqa universitetlar orqali.",
+  "value": {
+   "value_text": "Zhejiang Provincial Government, since 2009",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sie.zjgsu.edu.cn/gjen/2151/list.htm",
+    "quote": "the Zhejiang Provincial Government established this scholarship program in 2009.",
+    "language": "en"
+   },
+   {
+    "url": "https://gjjyxy.hznu.edu.cn/c/2026-03-04/2960590.shtml",
+    "quote": "Zhejiang government has established Zhejiang Provincial Government Scholarship since the year of 2009.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Zhejiang Provincial Government Scholarship",
+  "name_uz": "Chjeczyan provinsiyasi hukumati stipendiyasi",
+  "provider": "Zhejiang Provincial Government (via Zhejiang universities)",
+  "website": "https://iczu.zju.edu.cn",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Qisman grant – yillik pul mukofoti (o'qish to'lovining bir qismini qoplaydi).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gjjyxy.hznu.edu.cn/c/2026-03-04/2960590.shtml",
+    "quote": "Type A（for postgraduate students ） 30,000/year Type B (for undergraduate students) 20,000/year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Zhejiang Provincial Government Scholarship",
+  "name_uz": "Chjeczyan provinsiyasi hukumati stipendiyasi",
+  "provider": "Zhejiang Provincial Government (via Zhejiang universities)",
+  "website": "https://iczu.zju.edu.cn",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "A turi (magistr/PhD) – yiliga 30 000 yuan; B turi (bakalavr) – yiliga 20 000 yuan.",
+  "value": {
+   "value_text": null,
+   "number_min": 20000,
+   "number_max": 30000,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gjjyxy.hznu.edu.cn/c/2026-03-04/2960590.shtml",
+    "quote": "Type A（for postgraduate students ） 30,000/year Type B (for undergraduate students) 20,000/year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Zhejiang Provincial Government Scholarship",
+  "name_uz": "Chjeczyan provinsiyasi hukumati stipendiyasi",
+  "provider": "Zhejiang Provincial Government (via Zhejiang universities)",
+  "website": "https://iczu.zju.edu.cn",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr, magistratura, doktorantura.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sie.zjgsu.edu.cn/gjen/2151/list.htm",
+    "quote": "Foreign doctoral candidates, master's candidates, and undergraduates who are applying for studying or have been studying in ZJSU",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Zhejiang Provincial Government Scholarship",
+  "name_uz": "Chjeczyan provinsiyasi hukumati stipendiyasi",
+  "provider": "Zhejiang Provincial Government (via Zhejiang universities)",
+  "website": "https://iczu.zju.edu.cn",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – Xitoy fuqarosi bo'lmagan xorijiy pasport egalari uchun.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://sie.zjgsu.edu.cn/gjen/2151/list.htm",
+    "quote": "Applicants must be non-Chinese citizens, holders of a foreign passport, friendly with China and in good physical condition.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Zhejiang Provincial Government Scholarship",
+  "name_uz": "Chjeczyan provinsiyasi hukumati stipendiyasi",
+  "provider": "Zhejiang Provincial Government (via Zhejiang universities)",
+  "website": "https://iczu.zju.edu.cn",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Yiliga bir marta; universitetga qarab (Hangzhou Normal – oktabr, hukumat e'loniga ko'ra).",
+  "value": {
+   "value_text": "Once a year; e.g. October (HZNU)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://gjjyxy.hznu.edu.cn/c/2026-03-04/2960590.shtml",
+    "quote": "Application deadline: October (Follow the Government Notice)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Xinjiang Universities Scholarship for Uzbek Students (Uzbekistan–China agreement)",
+  "name_uz": "Shinjon universitetlarida o'qish uchun O'zbekiston–Xitoy kelishuvi stipendiyasi",
+  "provider": "Government of China / Ministry of Higher Education, Science and Innovation of Uzbekistan",
+  "website": "https://daryo.uz/en/2024/04/01/students-of-uzbekistan-to-receive-scholarships-to-study-at-chinese-universities",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Xitoy hukumati va O'zbekiston Oliy ta'lim, fan va innovatsiyalar vazirligi kelishuvi asosida; vazirlik tavsiya etilgan talabalar ro'yxatini beradi.",
+  "value": {
+   "value_text": "Chinese government; Uzbek Ministry of Higher Education nominates",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://daryo.uz/en/2024/04/01/students-of-uzbekistan-to-receive-scholarships-to-study-at-chinese-universities",
+    "quote": "The Ministry of Higher Education, Science, and Innovation in Uzbekistan will provide a list of recommended students for study in the region.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Xinjiang Universities Scholarship for Uzbek Students (Uzbekistan–China agreement)",
+  "name_uz": "Shinjon universitetlarida o'qish uchun O'zbekiston–Xitoy kelishuvi stipendiyasi",
+  "provider": "Government of China / Ministry of Higher Education, Science and Innovation of Uzbekistan",
+  "website": "https://daryo.uz/en/2024/04/01/students-of-uzbekistan-to-receive-scholarships-to-study-at-chinese-universities",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "Qisman/deyarli to'liq: o'qish to'lovi, yotoqxona, sug'urta va yashash xarajatlarining bir qismi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://daryo.uz/en/2024/04/01/students-of-uzbekistan-to-receive-scholarships-to-study-at-chinese-universities",
+    "quote": "the scholarships will cover tuition fees, housing, insurance premiums (including health insurance), and a portion of living expenses for the students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Xinjiang Universities Scholarship for Uzbek Students (Uzbekistan–China agreement)",
+  "name_uz": "Shinjon universitetlarida o'qish uchun O'zbekiston–Xitoy kelishuvi stipendiyasi",
+  "provider": "Government of China / Ministry of Higher Education, Science and Innovation of Uzbekistan",
+  "website": "https://daryo.uz/en/2024/04/01/students-of-uzbekistan-to-receive-scholarships-to-study-at-chinese-universities",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – maxsus O'zbekiston fuqarolari uchun (Shinjon-Uyg'ur avtonom rayoni universitetlari).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://daryo.uz/en/2024/04/01/students-of-uzbekistan-to-receive-scholarships-to-study-at-chinese-universities",
+    "quote": "Chinese government will provide a list of higher education institutions in Xinjiang Uyghur Autonomous Region where Uzbek students can study",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Xinjiang Universities Scholarship for Uzbek Students (Uzbekistan–China agreement)",
+  "name_uz": "Shinjon universitetlarida o'qish uchun O'zbekiston–Xitoy kelishuvi stipendiyasi",
+  "provider": "Government of China / Ministry of Higher Education, Science and Innovation of Uzbekistan",
+  "website": "https://daryo.uz/en/2024/04/01/students-of-uzbekistan-to-receive-scholarships-to-study-at-chinese-universities",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Nomzodlar xitoy tilini ma'lum darajada bilishi kerak; kerak bo'lsa til kurslari tashkil etiladi. Ro'yxatni O'zbekiston vazirligi tuzadi.",
+  "value": {
+   "value_text": "Chinese proficiency required; ministry nomination",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://daryo.uz/en/2024/04/01/students-of-uzbekistan-to-receive-scholarships-to-study-at-chinese-universities",
+    "quote": "Candidates wishing to study in China are required to have a certain level of proficiency in Chinese language.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Schwarzman Scholars",
+  "name_uz": "Shvartsman stipendiyasi (Tsinghua universiteti)",
+  "provider": "Schwarzman Scholars (Tsinghua University)",
+  "website": "https://www.schwarzmanscholars.org",
+  "recurring": true,
+  "university": "Tsinghua University",
+  "attribute": "provider",
+  "value_uz": "Schwarzman Scholars jamg'armasi; Tsinghua universitetidagi Schwarzman College'da bir yillik magistratura.",
+  "value": {
+   "value_text": "Schwarzman Scholars, Tsinghua University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.schwarzmanscholars.org/",
+    "quote": "Schwarzman Scholars is a prestigious one-year, fully funded master’s program in global affairs at Tsinghua University",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Schwarzman Scholars",
+  "name_uz": "Shvartsman stipendiyasi (Tsinghua universiteti)",
+  "provider": "Schwarzman Scholars (Tsinghua University)",
+  "website": "https://www.schwarzmanscholars.org",
+  "recurring": true,
+  "university": "Tsinghua University",
+  "attribute": "official_url",
+  "value_uz": "https://www.schwarzmanscholars.org/admissions/",
+  "value": {
+   "value_text": "https://www.schwarzmanscholars.org/admissions/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.schwarzmanscholars.org/admissions/",
+    "quote": "The U.S. and Global application for the class of 2028-2029 will be open from April 2027 to September 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Schwarzman Scholars",
+  "name_uz": "Shvartsman stipendiyasi (Tsinghua universiteti)",
+  "provider": "Schwarzman Scholars (Tsinghua University)",
+  "website": "https://www.schwarzmanscholars.org",
+  "recurring": true,
+  "university": "Tsinghua University",
+  "attribute": "coverage",
+  "value_uz": "To'liq moliyalashtirilgan: o'qish to'lovi, yashash va boshqa xarajatlar dastur tomonidan qoplanadi.",
+  "value": {
+   "value_text": "Fully funded",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.schwarzmanscholars.org/",
+    "quote": "one-year, fully funded master’s program in global affairs at Tsinghua University",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Schwarzman Scholars",
+  "name_uz": "Shvartsman stipendiyasi (Tsinghua universiteti)",
+  "provider": "Schwarzman Scholars (Tsinghua University)",
+  "website": "https://www.schwarzmanscholars.org",
+  "recurring": true,
+  "university": "Tsinghua University",
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura (bir yillik, global affairs).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.schwarzmanscholars.org/",
+    "quote": "one-year, fully funded master’s program in global affairs",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Schwarzman Scholars",
+  "name_uz": "Shvartsman stipendiyasi (Tsinghua universiteti)",
+  "provider": "Schwarzman Scholars (Tsinghua University)",
+  "website": "https://www.schwarzmanscholars.org",
+  "recurring": true,
+  "university": "Tsinghua University",
+  "attribute": "eligible_fields",
+  "value_uz": "Bakalavr yo'nalishi cheklanmagan – barcha sohalar; dastur global ishlar (xalqaro munosabatlar, iqtisod, siyosat) bo'yicha.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.schwarzmanscholars.org/admissions/",
+    "quote": "all fields are welcome, but it is important for applicants, regardless of undergraduate major, to articulate how participating in Schwarzman Scholars will help develop their leadership potential within their field.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Schwarzman Scholars",
+  "name_uz": "Shvartsman stipendiyasi (Tsinghua universiteti)",
+  "provider": "Schwarzman Scholars (Tsinghua University)",
+  "website": "https://www.schwarzmanscholars.org",
+  "recurring": true,
+  "university": "Tsinghua University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – global tanlov (AQSh, Xitoy va dunyoning boshqa davlatlari), millat bo'yicha cheklov yo'q; 18–28 yosh, bakalavr diplomi, ingliz tili.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://scholarships.berkeley.edu/schwarzman",
+    "quote": "Schwarzman Scholars supports 150 Scholars annually from the U.S., China, and",
+    "language": "en"
+   },
+   {
+    "url": "https://www.schwarzmanscholars.org/admissions/",
+    "quote": "Candidates must be at least 18 but not yet 29 years of age as of August 1 of their Schwarzman Scholars enrollment year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Schwarzman Scholars",
+  "name_uz": "Shvartsman stipendiyasi (Tsinghua universiteti)",
+  "provider": "Schwarzman Scholars (Tsinghua University)",
+  "website": "https://www.schwarzmanscholars.org",
+  "recurring": true,
+  "university": "Tsinghua University",
+  "attribute": "deadline",
+  "value_uz": "Har yili sentabr: 2028–2029 oqimi uchun global ariza aprel–sentabr 2027 (taxminan 2027-yil sentabr o'rtasi); tanlov oktabr–noyabr.",
+  "value": {
+   "value_text": "Yearly, September (global round)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-09-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.schwarzmanscholars.org/admissions/",
+    "quote": "The U.S. and Global application for the class of 2028-2029 will be open from April 2027 to September 2027.",
+    "language": "en"
+   },
+   {
+    "url": "https://scholarships.berkeley.edu/schwarzman",
+    "quote": "Next deadline: September 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Schwarzman Scholars",
+  "name_uz": "Shvartsman stipendiyasi (Tsinghua universiteti)",
+  "provider": "Schwarzman Scholars (Tsinghua University)",
+  "website": "https://www.schwarzmanscholars.org",
+  "recurring": true,
+  "university": "Tsinghua University",
+  "attribute": "required_documents",
+  "value_uz": "Onlayn ariza, maqsad bayoni (500 so'z), liderlik esse (750 so'z), 2 qisqa javob, barcha universitet transkriptlari, 3 tavsiyanoma, 1 daqiqalik video, rezyume (2 bet).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "online application",
+    "statement of purpose (500 words)",
+    "leadership essay (750 words)",
+    "two short responses",
+    "transcripts",
+    "three recommendation letters",
+    "1-minute video",
+    "resume (2 pages)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://scholarships.berkeley.edu/schwarzman",
+    "quote": "Statement of Purpose (500 words), Leadership Essay (750 words) and two Short Responses (100 words each) Transcripts from all colleges or universities attended Three letters of recommendation Video introduction (1 minute) Resume/C.V. (2-page limit)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Yenching Academy Fellowship (Peking University)",
+  "name_uz": "Yenching akademiyasi stipendiyasi (Pekin universiteti)",
+  "provider": "Yenching Academy of Peking University",
+  "website": "https://yenchingacademy.pku.edu.cn",
+  "recurring": true,
+  "university": "Peking University",
+  "attribute": "provider",
+  "value_uz": "Pekin universiteti Yenching akademiyasi – Xitoyshunoslik bo'yicha magistratura (yiliga ~120 talaba, 75 % xorijliklar).",
+  "value": {
+   "value_text": "Yenching Academy of Peking University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
+    "quote": "The Yenching Academy annually enrolls approximately 120 new students from both the Chinese Mainland and abroad",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Yenching Academy Fellowship (Peking University)",
+  "name_uz": "Yenching akademiyasi stipendiyasi (Pekin universiteti)",
+  "provider": "Yenching Academy of Peking University",
+  "website": "https://yenchingacademy.pku.edu.cn",
+  "recurring": true,
+  "university": "Peking University",
+  "attribute": "official_url",
+  "value_uz": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
+  "value": {
+   "value_text": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
+    "quote": "We accept a pplications for the 2027 cohort of Yenching Scholars starting September 1, 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Yenching Academy Fellowship (Peking University)",
+  "name_uz": "Yenching akademiyasi stipendiyasi (Pekin universiteti)",
+  "provider": "Yenching Academy of Peking University",
+  "website": "https://yenchingacademy.pku.edu.cn",
+  "recurring": true,
+  "university": "Peking University",
+  "attribute": "coverage",
+  "value_uz": "To'liq: o'qish to'lovi, yotoqxona, oylik stipendiya, bir marta borish-kelish yo'l haqi, tibbiy sug'urta va dala tadqiqoti xarajatlari (2-yil uchun ham ariza mumkin).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
+    "quote": "The Yenching Academy provides a generous fellowship to all scholars, including: Tuition fees Accommodation Monthly stipend One round-trip travel fare Field study costs",
+    "language": "en"
+   },
+   {
+    "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS/Frequently_Asked_Questions.htm",
+    "quote": "All admitted students receive the Yenching Fellowship for the first academic year, which covers tuition, accommodation in the Yenching Academy House",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Yenching Academy Fellowship (Peking University)",
+  "name_uz": "Yenching akademiyasi stipendiyasi (Pekin universiteti)",
+  "provider": "Yenching Academy of Peking University",
+  "website": "https://yenchingacademy.pku.edu.cn",
+  "recurring": true,
+  "university": "Peking University",
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura (Xitoyshunoslik – China Studies).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS/Frequently_Asked_Questions.htm",
+    "quote": "Master of Law in China Studies (Politics & International Relations)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Yenching Academy Fellowship (Peking University)",
+  "name_uz": "Yenching akademiyasi stipendiyasi (Pekin universiteti)",
+  "provider": "Yenching Academy of Peking University",
+  "website": "https://yenchingacademy.pku.edu.cn",
+  "recurring": true,
+  "university": "Peking University",
+  "attribute": "eligible_fields",
+  "value_uz": "Ijtimoiy-gumanitar: siyosat va xalqaro munosabatlar, huquq, iqtisod va menejment, tarix, adabiyot, falsafa (Xitoyshunoslik doirasida); bakalavr yo'nalishi istalgan.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "social_sciences",
+    "humanities",
+    "law",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS/Frequently_Asked_Questions.htm",
+    "quote": "Master of Economics in China Studies (Economics & Management); Master of History in China Studies (History & Archaeology)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Yenching Academy Fellowship (Peking University)",
+  "name_uz": "Yenching akademiyasi stipendiyasi (Pekin universiteti)",
+  "provider": "Yenching Academy of Peking University",
+  "website": "https://yenchingacademy.pku.edu.cn",
+  "recurring": true,
+  "university": "Peking University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – amaldagi pasportga ega xorijiy (Xitoy fuqarosi bo'lmagan) nomzodlar uchun.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
+    "quote": "Applicants must be non-Chinese citizens with a valid passport.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Yenching Academy Fellowship (Peking University)",
+  "name_uz": "Yenching akademiyasi stipendiyasi (Pekin universiteti)",
+  "provider": "Yenching Academy of Peking University",
+  "website": "https://yenchingacademy.pku.edu.cn",
+  "recurring": true,
+  "university": "Peking University",
+  "attribute": "deadline",
+  "value_uz": "Har yili 30-noyabr atrofida: 2027 oqimi uchun xalqaro nomzodlar muddati – 2026-yil 30-noyabr, 9:00 (Pekin vaqti).",
+  "value": {
+   "value_text": "Yearly, ~30 November",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
+    "quote": "Application deadline: November 30, 2026 ( 9:00 am Beijing time) .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Yenching Academy Fellowship (Peking University)",
+  "name_uz": "Yenching akademiyasi stipendiyasi (Pekin universiteti)",
+  "provider": "Yenching Academy of Peking University",
+  "website": "https://yenchingacademy.pku.edu.cn",
+  "recurring": true,
+  "university": "Peking University",
+  "attribute": "selection_process",
+  "value_uz": "Talablar: bakalavr diplomi (yoki avgustgacha olinadigan), a'lo akademik ko'rsatkichlar, Xitoyni fanlararo o'rganishga qiziqish, liderlik va ijtimoiy faollik, ingliz tili.",
+  "value": {
+   "value_text": "Bachelor's, strong academics, leadership, English",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
+    "quote": "Minimum of a Bachelor’s degree in any field, or be currently enrolled in a Bachelor's program with the expectation of receiving their diploma in August of the intended enrollment year*; An outstanding academic record;",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Tianjin University International Student Scholarship",
+  "name_uz": "Tyanjin universiteti xalqaro talabalar stipendiyasi",
+  "provider": "Tianjin University",
+  "website": "https://sie.tju.edu.cn/en/jxj/tjdxjxj/",
+  "recurring": true,
+  "university": "Tianjin University",
+  "attribute": "provider",
+  "value_uz": "Tyanjin universiteti (bakalavrlar uchun bir yillik stipendiya).",
+  "value": {
+   "value_text": "Tianjin University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sie.tju.edu.cn/en/jxj/tjdxjxj/202410/t20241015_323982.html",
+    "quote": "Tianjin University International Student Scholarship is a one-year duration scholarship .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Tianjin University International Student Scholarship",
+  "name_uz": "Tyanjin universiteti xalqaro talabalar stipendiyasi",
+  "provider": "Tianjin University",
+  "website": "https://sie.tju.edu.cn/en/jxj/tjdxjxj/",
+  "recurring": true,
+  "university": "Tianjin University",
+  "attribute": "coverage",
+  "value_uz": "Qisman: A turi – 20 000 yuan o'qish subsidiyasi + oyiga 1 400 yuan (10 oy); B – 20 000 yuan; C – 10 000 yuan; D – 6 000 yuan o'qish subsidiyasi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sie.tju.edu.cn/en/jxj/tjdxjxj/202410/t20241015_323982.html",
+    "quote": "Type A Tuition subsidy:20000RMB, Living allowance:1400RMB /month (10 months in total) Type B Tuition subsidy:20000RMB Type C Tuition subsidy:10000RMB Type D Tuition subsidy:6000RMB",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Tianjin University International Student Scholarship",
+  "name_uz": "Tyanjin universiteti xalqaro talabalar stipendiyasi",
+  "provider": "Tianjin University",
+  "website": "https://sie.tju.edu.cn/en/jxj/tjdxjxj/",
+  "recurring": true,
+  "university": "Tianjin University",
+  "attribute": "amount",
+  "value_uz": "O'qish subsidiyasi 6 000–20 000 yuan (bir yil), A turida qo'shimcha 1 400 yuan/oy.",
+  "value": {
+   "value_text": null,
+   "number_min": 6000,
+   "number_max": 20000,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sie.tju.edu.cn/en/jxj/tjdxjxj/202410/t20241015_323982.html",
+    "quote": "Type A Tuition subsidy:20000RMB, Living allowance:1400RMB /month (10 months in total)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Tianjin University International Student Scholarship",
+  "name_uz": "Tyanjin universiteti xalqaro talabalar stipendiyasi",
+  "provider": "Tianjin University",
+  "website": "https://sie.tju.edu.cn/en/jxj/tjdxjxj/",
+  "recurring": true,
+  "university": "Tianjin University",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr (25 yoshgacha, o'rta maktab diplomi bilan).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sie.tju.edu.cn/en/jxj/tjdxjxj/202410/t20241015_323982.html",
+    "quote": "Applicant must have a high school diploma and be under the age of 25.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Tianjin University International Student Scholarship",
+  "name_uz": "Tyanjin universiteti xalqaro talabalar stipendiyasi",
+  "provider": "Tianjin University",
+  "website": "https://sie.tju.edu.cn/en/jxj/tjdxjxj/",
+  "recurring": true,
+  "university": "Tianjin University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – amaldagi pasportga ega xorijiy fuqarolar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://sie.tju.edu.cn/en/jxj/tjdxjxj/202410/t20241015_323982.html",
+    "quote": "Applicants must be non-Chinese citizens with a valid passport.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "Tianjin University International Student Scholarship",
+  "name_uz": "Tyanjin universiteti xalqaro talabalar stipendiyasi",
+  "provider": "Tianjin University",
+  "website": "https://sie.tju.edu.cn/en/jxj/tjdxjxj/",
+  "recurring": true,
+  "university": "Tianjin University",
+  "attribute": "deadline",
+  "value_uz": "Har yili 1-aprel (2026 qabuli uchun 2026-yil 1-aprel); kvota cheklangan, erta topshirish tavsiya etiladi.",
+  "value": {
+   "value_text": "Yearly, 1 April",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-04-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sie.tju.edu.cn/en/jxj/tjdxjxj/202410/t20241015_323982.html",
+    "quote": "Application Deadline Apr. 1st, 202 6",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "BIT International Student Scholarship",
+  "name_uz": "Pekin texnologiya instituti xalqaro talabalar stipendiyasi",
+  "provider": "Beijing Institute of Technology",
+  "website": "https://isc.bit.edu.cn",
+  "recurring": true,
+  "university": "Beijing Institute of Technology",
+  "attribute": "provider",
+  "value_uz": "Pekin texnologiya instituti (BIT).",
+  "value": {
+   "value_text": "Beijing Institute of Technology",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isc.bit.edu.cn/aboutbit/faq/3714638c555d436b815ec089176975e4.htm",
+    "quote": "E. BIT International Student Scholarship",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "BIT International Student Scholarship",
+  "name_uz": "Pekin texnologiya instituti xalqaro talabalar stipendiyasi",
+  "provider": "Beijing Institute of Technology",
+  "website": "https://isc.bit.edu.cn",
+  "recurring": true,
+  "university": "Beijing Institute of Technology",
+  "attribute": "coverage",
+  "value_uz": "1-daraja (to'liq muddat): o'qish to'lovi, yotoqxona, stipendiya va sug'urta; 2–3-daraja: o'qish to'lovi va/yoki yotoqxona; bir yillik 3–4-darajalar: o'qish to'lovining 50 % / 25 %.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full",
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isc.bit.edu.cn/aboutbit/faq/3714638c555d436b815ec089176975e4.htm",
+    "quote": "First Prize √ √ √ √ Standard Duration of Study Master: 2-year; Ph.D.: 4-year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "BIT International Student Scholarship",
+  "name_uz": "Pekin texnologiya instituti xalqaro talabalar stipendiyasi",
+  "provider": "Beijing Institute of Technology",
+  "website": "https://isc.bit.edu.cn",
+  "recurring": true,
+  "university": "Beijing Institute of Technology",
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura (2 yil) va doktorantura (4 yil).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isc.bit.edu.cn/aboutbit/faq/3714638c555d436b815ec089176975e4.htm",
+    "quote": "Standard Duration of Study Master: 2-year; Ph.D.: 4-year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "BIT International Student Scholarship",
+  "name_uz": "Pekin texnologiya instituti xalqaro talabalar stipendiyasi",
+  "provider": "Beijing Institute of Technology",
+  "website": "https://isc.bit.edu.cn",
+  "recurring": true,
+  "university": "Beijing Institute of Technology",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – Xitoy fuqarosi bo'lmagan nomzodlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://isc.bit.edu.cn/admissionsaid/financialaid/scholarships/958501cc93dd4cf285d0e903f24432da.htm",
+    "quote": "Be non-Chinese citizens and in good health both mentally and physically",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "BIT International Student Scholarship",
+  "name_uz": "Pekin texnologiya instituti xalqaro talabalar stipendiyasi",
+  "provider": "Beijing Institute of Technology",
+  "website": "https://isc.bit.edu.cn",
+  "recurring": true,
+  "university": "Beijing Institute of Technology",
+  "attribute": "min_ielts",
+  "value_uz": "Ingliz tilidagi dasturlar uchun IELTS 6.0 (TOEFL 85, Duolingo 110).",
+  "value": {
+   "value_text": null,
+   "number_min": 6.0,
+   "number_max": null,
+   "unit": "IELTS",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isc.bit.edu.cn/admissionsaid/financialaid/scholarships/958501cc93dd4cf285d0e903f24432da.htm",
+    "quote": "a minimum score of 85 in TOEFL, an overall band of 6.0 in IELTS, or a score of 110 in the Duolingo English Test is required.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "BIT International Student Scholarship",
+  "name_uz": "Pekin texnologiya instituti xalqaro talabalar stipendiyasi",
+  "provider": "Beijing Institute of Technology",
+  "website": "https://isc.bit.edu.cn",
+  "recurring": true,
+  "university": "Beijing Institute of Technology",
+  "attribute": "deadline",
+  "value_uz": "Har yili 1-may (2027 qabuli uchun 2027-yil 1-may).",
+  "value": {
+   "value_text": "Yearly, 1 May",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-05-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isc.bit.edu.cn/aboutbit/faq/3714638c555d436b815ec089176975e4.htm",
+    "quote": "Application Deadline: May 1 st , 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "XJTLU Masters ‘BRI Friendship’ Scholarship",
+  "name_uz": "XJTLU magistratura \"BRI Friendship\" stipendiyasi",
+  "provider": "Xi'an Jiaotong-Liverpool University",
+  "website": "https://www.xjtlu.edu.cn/en/admissions/master/fees-and-scholarships",
+  "recurring": true,
+  "university": "Xi'an Jiaotong-Liverpool University",
+  "attribute": "provider",
+  "value_uz": "Sian Jiaotong–Liverpul universiteti (Suzhou).",
+  "value": {
+   "value_text": "Xi'an Jiaotong-Liverpool University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/master/fees-and-scholarships",
+    "quote": "XJTLU offers a range of scholarships to talented applicants joining the full-time master’s programmes.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "XJTLU Masters ‘BRI Friendship’ Scholarship",
+  "name_uz": "XJTLU magistratura \"BRI Friendship\" stipendiyasi",
+  "provider": "Xi'an Jiaotong-Liverpool University",
+  "website": "https://www.xjtlu.edu.cn/en/admissions/master/fees-and-scholarships",
+  "recurring": true,
+  "university": "Xi'an Jiaotong-Liverpool University",
+  "attribute": "official_url",
+  "value_uz": "https://www.xjtlu.edu.cn/en/admissions/master/fees-and-scholarships",
+  "value": {
+   "value_text": "https://www.xjtlu.edu.cn/en/admissions/master/fees-and-scholarships",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/master/fees-and-scholarships",
+    "quote": "XJTLU Masters ‘BRI Friendship’ scholarships Deadline: 1 November 2026 for the 2027 February intake",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "XJTLU Masters ‘BRI Friendship’ Scholarship",
+  "name_uz": "XJTLU magistratura \"BRI Friendship\" stipendiyasi",
+  "provider": "Xi'an Jiaotong-Liverpool University",
+  "website": "https://www.xjtlu.edu.cn/en/admissions/master/fees-and-scholarships",
+  "recurring": true,
+  "university": "Xi'an Jiaotong-Liverpool University",
+  "attribute": "coverage",
+  "value_uz": "Qisman – o'qish to'lovining 30% gacha (yashash xarajatlari qoplanmaydi).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/master/fees-and-scholarships",
+    "quote": "The ‘BRI Friendship’ scholarships will be awarded up to the value of 30 per cent of the total programme tuition fee.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "XJTLU Masters ‘BRI Friendship’ Scholarship",
+  "name_uz": "XJTLU magistratura \"BRI Friendship\" stipendiyasi",
+  "provider": "Xi'an Jiaotong-Liverpool University",
+  "website": "https://www.xjtlu.edu.cn/en/admissions/master/fees-and-scholarships",
+  "recurring": true,
+  "university": "Xi'an Jiaotong-Liverpool University",
+  "attribute": "amount",
+  "value_uz": "Butun dastur o'qish to'lovining 30% gacha (masalan, 200 000 yuanlik dasturda ~60 000 yuangacha).",
+  "value": {
+   "value_text": "Up to 30% of total programme tuition",
+   "number_min": null,
+   "number_max": null,
+   "unit": "% of tuition",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/master/fees-and-scholarships",
+    "quote": "The ‘BRI Friendship’ scholarships will be awarded up to the value of 30 per cent of the total programme tuition fee.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "XJTLU Masters ‘BRI Friendship’ Scholarship",
+  "name_uz": "XJTLU magistratura \"BRI Friendship\" stipendiyasi",
+  "provider": "Xi'an Jiaotong-Liverpool University",
+  "website": "https://www.xjtlu.edu.cn/en/admissions/master/fees-and-scholarships",
+  "recurring": true,
+  "university": "Xi'an Jiaotong-Liverpool University",
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat kunduzgi magistratura.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/master/fees-and-scholarships",
+    "quote": "Currently, there is no scholarship available for part-time programmes.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "XJTLU Masters ‘BRI Friendship’ Scholarship",
+  "name_uz": "XJTLU magistratura \"BRI Friendship\" stipendiyasi",
+  "provider": "Xi'an Jiaotong-Liverpool University",
+  "website": "https://www.xjtlu.edu.cn/en/admissions/master/fees-and-scholarships",
+  "recurring": true,
+  "university": "Xi'an Jiaotong-Liverpool University",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha XJTLU magistratura dasturlari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/master/fees-and-scholarships",
+    "quote": "Tuition fees at the masters level vary depending on the programme being studied.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "XJTLU Masters ‘BRI Friendship’ Scholarship",
+  "name_uz": "XJTLU magistratura \"BRI Friendship\" stipendiyasi",
+  "provider": "Xi'an Jiaotong-Liverpool University",
+  "website": "https://www.xjtlu.edu.cn/en/admissions/master/fees-and-scholarships",
+  "recurring": true,
+  "university": "Xi'an Jiaotong-Liverpool University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – \"Bir makon, bir yo'l\" (BRI) davlatlari fuqarolari uchun; O'zbekiston BRI ishtirokchisi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/master/fees-and-scholarships",
+    "quote": "offered to international students from countries on China’s Belt and Road Initiative",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "XJTLU Masters ‘BRI Friendship’ Scholarship",
+  "name_uz": "XJTLU magistratura \"BRI Friendship\" stipendiyasi",
+  "provider": "Xi'an Jiaotong-Liverpool University",
+  "website": "https://www.xjtlu.edu.cn/en/admissions/master/fees-and-scholarships",
+  "recurring": true,
+  "university": "Xi'an Jiaotong-Liverpool University",
+  "attribute": "deadline",
+  "value_uz": "2027 sentabr qabuli uchun – 1-iyun 2027; fevral qabuli uchun – 1-noyabr 2026.",
+  "value": {
+   "value_text": "1 Jun 2027 (Sept intake); 1 Nov 2026 (Feb intake)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-06-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/master/fees-and-scholarships",
+    "quote": "Deadline: 1 November 2026 for the 2027 February intake or 1 June 2027 for the 2027 September intake",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "XJTLU Entry Scholarship for International Undergraduates",
+  "name_uz": "XJTLU xalqaro bakalavrlar uchun kirish stipendiyasi",
+  "provider": "Xi'an Jiaotong-Liverpool University",
+  "website": "https://www.xjtlu.edu.cn/en/admissions/global/fees-and-scholarships",
+  "recurring": true,
+  "university": "Xi'an Jiaotong-Liverpool University",
+  "attribute": "provider",
+  "value_uz": "Sian Jiaotong–Liverpul universiteti.",
+  "value": {
+   "value_text": "Xi'an Jiaotong-Liverpool University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/global/fees-and-scholarships",
+    "quote": "1) Entry Scholarship for Outstanding Academic Applicants",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "XJTLU Entry Scholarship for International Undergraduates",
+  "name_uz": "XJTLU xalqaro bakalavrlar uchun kirish stipendiyasi",
+  "provider": "Xi'an Jiaotong-Liverpool University",
+  "website": "https://www.xjtlu.edu.cn/en/admissions/global/fees-and-scholarships",
+  "recurring": true,
+  "university": "Xi'an Jiaotong-Liverpool University",
+  "attribute": "official_url",
+  "value_uz": "https://www.xjtlu.edu.cn/en/admissions/global/fees-and-scholarships",
+  "value": {
+   "value_text": "https://www.xjtlu.edu.cn/en/admissions/global/fees-and-scholarships",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/global/fees-and-scholarships",
+    "quote": "International Students: RMB 99,000 per academic year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "XJTLU Entry Scholarship for International Undergraduates",
+  "name_uz": "XJTLU xalqaro bakalavrlar uchun kirish stipendiyasi",
+  "provider": "Xi'an Jiaotong-Liverpool University",
+  "website": "https://www.xjtlu.edu.cn/en/admissions/global/fees-and-scholarships",
+  "recurring": true,
+  "university": "Xi'an Jiaotong-Liverpool University",
+  "attribute": "coverage",
+  "value_uz": "Qisman – yillik o'qish to'lovining 50% gacha (99 000 yuandan).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/global/fees-and-scholarships",
+    "quote": "We offer an entry scholarship of up to 50 percent of the tuition fee per year for international and Hong Kong, Macao and Taiwan undergraduate students, based on academic excellence.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "XJTLU Entry Scholarship for International Undergraduates",
+  "name_uz": "XJTLU xalqaro bakalavrlar uchun kirish stipendiyasi",
+  "provider": "Xi'an Jiaotong-Liverpool University",
+  "website": "https://www.xjtlu.edu.cn/en/admissions/global/fees-and-scholarships",
+  "recurring": true,
+  "university": "Xi'an Jiaotong-Liverpool University",
+  "attribute": "amount",
+  "value_uz": "Yiliga 49 500 yuangacha (99 000 yuan to'lovning 50%); qo'shimcha 10% early bird chegirmasi.",
+  "value": {
+   "value_text": "Up to 50% of CNY 99,000/yr",
+   "number_min": null,
+   "number_max": 49500,
+   "unit": "CNY/year",
+   "currency": "CNY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/global/fees-and-scholarships",
+    "quote": "We offer an entry scholarship of up to 50 percent of the tuition fee per year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "XJTLU Entry Scholarship for International Undergraduates",
+  "name_uz": "XJTLU xalqaro bakalavrlar uchun kirish stipendiyasi",
+  "provider": "Xi'an Jiaotong-Liverpool University",
+  "website": "https://www.xjtlu.edu.cn/en/admissions/global/fees-and-scholarships",
+  "recurring": true,
+  "university": "Xi'an Jiaotong-Liverpool University",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavriat.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/global/fees-and-scholarships",
+    "quote": "undergraduate students, based on academic excellence",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "XJTLU Entry Scholarship for International Undergraduates",
+  "name_uz": "XJTLU xalqaro bakalavrlar uchun kirish stipendiyasi",
+  "provider": "Xi'an Jiaotong-Liverpool University",
+  "website": "https://www.xjtlu.edu.cn/en/admissions/global/fees-and-scholarships",
+  "recurring": true,
+  "university": "Xi'an Jiaotong-Liverpool University",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha bakalavr dasturlari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/global/fees-and-scholarships",
+    "quote": "The Entry Scholarship is awarded exclusively to applicants who demonstrate exceptional academic performance exceeding the University’s standard entry requirements.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "XJTLU Entry Scholarship for International Undergraduates",
+  "name_uz": "XJTLU xalqaro bakalavrlar uchun kirish stipendiyasi",
+  "provider": "Xi'an Jiaotong-Liverpool University",
+  "website": "https://www.xjtlu.edu.cn/en/admissions/global/fees-and-scholarships",
+  "recurring": true,
+  "university": "Xi'an Jiaotong-Liverpool University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – barcha xalqaro abituriyentlar uchun (akademik a'lochilik asosida).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/global/fees-and-scholarships",
+    "quote": "for international and Hong Kong, Macao and Taiwan undergraduate students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "XJTLU Entry Scholarship for International Undergraduates",
+  "name_uz": "XJTLU xalqaro bakalavrlar uchun kirish stipendiyasi",
+  "provider": "Xi'an Jiaotong-Liverpool University",
+  "website": "https://www.xjtlu.edu.cn/en/admissions/global/fees-and-scholarships",
+  "recurring": true,
+  "university": "Xi'an Jiaotong-Liverpool University",
+  "attribute": "deadline",
+  "value_uz": "Har bir qabul raundining muddati bo'yicha; asosiy qabul – 31-may 2027 (early bird 31-mart 2027).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.xjtlu.edu.cn/en/admissions/global/fees-and-scholarships",
+    "quote": "Submit their applications and documents by 31 March 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "SJTU Scholarship for International Graduate Students",
+  "name_uz": "SJTU xalqaro magistrant va doktorantlar stipendiyasi",
+  "provider": "Shanghai Jiao Tong University",
+  "website": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/270",
+  "recurring": true,
+  "university": "Shanghai Jiao Tong University",
+  "attribute": "provider",
+  "value_uz": "Shanxay Jiao Tong universiteti.",
+  "value": {
+   "value_text": "Shanghai Jiao Tong University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/270",
+    "quote": "Scholarships for international master’s students comprise Government Scholarships, SJTU Scholarships, SJTU Tuition Waiver Scholarships and School Scholarships.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "SJTU Scholarship for International Graduate Students",
+  "name_uz": "SJTU xalqaro magistrant va doktorantlar stipendiyasi",
+  "provider": "Shanghai Jiao Tong University",
+  "website": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/270",
+  "recurring": true,
+  "university": "Shanghai Jiao Tong University",
+  "attribute": "official_url",
+  "value_uz": "http://apply.sjtu.edu.cn",
+  "value": {
+   "value_text": "http://apply.sjtu.edu.cn",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/270",
+    "quote": "Details of scholarship amounts and funding periods are available in the application system ( http://apply.sjtu.edu.cn ).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "SJTU Scholarship for International Graduate Students",
+  "name_uz": "SJTU xalqaro magistrant va doktorantlar stipendiyasi",
+  "provider": "Shanghai Jiao Tong University",
+  "website": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/270",
+  "recurring": true,
+  "university": "Shanghai Jiao Tong University",
+  "attribute": "coverage",
+  "value_uz": "O'qish to'lovini to'liq yoki qisman qoplaydi (universitet tasdiqlagan paketga ko'ra).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/270",
+    "quote": "SJTU Scholarships, SJTU Tuition Waiver Scholarships and School Scholarships may cover all or part of the tuition fees.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "SJTU Scholarship for International Graduate Students",
+  "name_uz": "SJTU xalqaro magistrant va doktorantlar stipendiyasi",
+  "provider": "Shanghai Jiao Tong University",
+  "website": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/270",
+  "recurring": true,
+  "university": "Shanghai Jiao Tong University",
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura (35 yoshgacha) va doktorantura (40 yoshgacha).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/270",
+    "quote": "Applicants for doctoral study must be no older than 40. (d) Applicants for master’s study must be no older than 35.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "SJTU Scholarship for International Graduate Students",
+  "name_uz": "SJTU xalqaro magistrant va doktorantlar stipendiyasi",
+  "provider": "Shanghai Jiao Tong University",
+  "website": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/270",
+  "recurring": true,
+  "university": "Shanghai Jiao Tong University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha – SJTU xalqaro magistratura talablariga mos barcha xorijiy abituriyentlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/270",
+    "quote": "Applicants must meet the eligibility requirements for SJTU international graduate programs.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CN",
+  "name": "SJTU Scholarship for International Graduate Students",
+  "name_uz": "SJTU xalqaro magistrant va doktorantlar stipendiyasi",
+  "provider": "Shanghai Jiao Tong University",
+  "website": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/270",
+  "recurring": true,
+  "university": "Shanghai Jiao Tong University",
+  "attribute": "deadline",
+  "value_uz": "2027 kuzgi qabul uchun – 31-mart 2027 (Shanxay hukumati stipendiyasi bilan bir xil).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/270",
+    "quote": "March 31, 2027: Application deadline for the Shanghai Government Scholarship and SJTU Scholarships.",
+    "language": "en"
+   }
+  ]
+ }
+]

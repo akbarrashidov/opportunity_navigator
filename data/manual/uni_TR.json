@@ -1,0 +1,1702 @@
+[
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Middle East Technical University",
+  "name_uz": "O'rta Sharq texnika universiteti (ODTÜ/METU)",
+  "city": "Ankara",
+  "website": "https://www.metu.edu.tr/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar ofisi: https://iso.metu.edu.tr/en/ (bakalavr arizalari, to'lovlar, yotoqxona).",
+  "value": {
+   "value_text": "https://iso.metu.edu.tr/en/how-apply",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iso.metu.edu.tr/en/application-dates",
+    "quote": "International student applications for undergraduate programs offered at METU Ankara campus for the 2026-2027 academic year will be received between June 1 and July 12, 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Middle East Technical University",
+  "name_uz": "O'rta Sharq texnika universiteti (ODTÜ/METU)",
+  "city": "Ankara",
+  "website": "https://www.metu.edu.tr/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro kvota talabalari uchun (2023-yildan keyin o'qishga kirganlar, 2026-27): muhandislik, arxitektura va tabiiy fanlar — semestriga 1 200 USD (yiliga 2 400 USD); ijtimoiy fanlar, iqtisod, pedagogika — semestriga 800 USD (yiliga 1 600 USD); magistratura/doktorantura — semestriga 375 USD (yiliga 750 USD). To'lov TLda markaziy bank kursida.",
+  "value": {
+   "value_text": "UG 1,200 USD/semester (engineering, architecture, sciences) or 800 USD/semester (social sciences, economics, education); graduate 375 USD/semester",
+   "number_min": 750,
+   "number_max": 2400,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iso.metu.edu.tr/en/system/files/2026-2027_tuition_fees_14092026.pdf",
+    "quote": "Faculty of Engineering All programs 1200 USD",
+    "language": "en"
+   },
+   {
+    "url": "https://iso.metu.edu.tr/en/system/files/2026-2027_tuition_fees_14092026.pdf",
+    "quote": "Faculty of Education * All programs 800 USD",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Middle East Technical University",
+  "name_uz": "O'rta Sharq texnika universiteti (ODTÜ/METU)",
+  "city": "Ankara",
+  "website": "https://www.metu.edu.tr/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampusdagi davlat/universitet yotoqxonasi: oyiga 4 000–20 000 TL; Ankaradagi xususiy yotoqxona: 12 000–60 000 TL (2026).",
+  "value": {
+   "value_text": "On-campus dorm 4,000–20,000 TRY/month",
+   "number_min": 4000,
+   "number_max": 20000,
+   "unit": "TRY/month",
+   "currency": "TRY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iso.metu.edu.tr/en/cost-living",
+    "quote": "On-campus public/university dormitory 4,000–20,000 / month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Middle East Technical University",
+  "name_uz": "O'rta Sharq texnika universiteti (ODTÜ/METU)",
+  "city": "Ankara",
+  "website": "https://www.metu.edu.tr/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: SAT, TR-YÖS, A-level, IB, milliy imtihon natijalari kabi asosiy hujjatlardan biri bo'yicha minimal ball talab qilinadi; qabul kvotalar doirasida yaxlit (holistic) baholash asosida. O'qish tili ingliz — ingliz tili sertifikati yoki ODTÜ tayyorlov yili.",
+  "value": {
+   "value_text": "Primary qualification (SAT, TR-YÖS, A-level, IB, etc.) minimum score; holistic evaluation; English-medium",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iso.metu.edu.tr/en/application-requirements",
+    "quote": "A score satisfying at least any one of these exams/qualifications is required.",
+    "language": "en"
+   },
+   {
+    "url": "https://iso.metu.edu.tr/en/application-requirements",
+    "quote": "Admission and rejection decisions are made in line with the quotas announced for the program, based on a holistic evaluation of additional data and documents that the applicant submitted.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Middle East Technical University",
+  "name_uz": "O'rta Sharq texnika universiteti (ODTÜ/METU)",
+  "city": "Ankara",
+  "website": "https://www.metu.edu.tr/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr (xalqaro talabalar): har yili iyun–iyul; 2026-27 uchun 1-iyun – 12-iyul 2026. Keyingi qabul taxminan 2027-yil iyun–iyulida. Magistratura arizalari institutlar e'loniga ko'ra (bahor va kuz).",
+  "value": {
+   "value_text": "UG 1 June – 12 July 2026 (yearly)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-12",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iso.metu.edu.tr/en/application-dates",
+    "quote": "will be received between June 1 and July 12, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Middle East Technical University",
+  "name_uz": "O'rta Sharq texnika universiteti (ODTÜ/METU)",
+  "city": "Ankara",
+  "website": "https://www.metu.edu.tr/",
+  "attribute": "university_scholarships",
+  "value_uz": "Akademik muvaffaqiyatga qarab o'qish to'lovidan chegirma yoki to'liq ozod qilish (ariza shart emas, har yili baholanadi); ODTÜ Rivojlanish jamg'armasining ovqat, yotoqxona va moddiy yordam stipendiyalari.",
+  "value": {
+   "value_text": "Merit-based tuition discounts/exemptions; meal, dorm and cash aid",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "merit tuition discount/exemption",
+    "meal scholarship",
+    "dormitory scholarship",
+    "METU Development Foundation aid"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://iso.metu.edu.tr/en/scholarship-opportunities",
+    "quote": "Our University provides tuition discounts or exemptions for international students according to their academic success.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Bilkent University",
+  "name_uz": "Bilkent universiteti",
+  "city": "Ankara",
+  "website": "https://w3.bilkent.edu.tr/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar sahifasi: https://w3.bilkent.edu.tr/international/ (onlayn ariza, to'lov, stipendiyalar).",
+  "value": {
+   "value_text": "https://w3.bilkent.edu.tr/international/how-to-apply/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://w3.bilkent.edu.tr/international/how-to-apply/",
+    "quote": "Undergraduate applications for the 2026-2027 academic year fall semester will be open between 2 February – 12 July 2026: Online Application Form",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Bilkent University",
+  "name_uz": "Bilkent universiteti",
+  "city": "Ankara",
+  "website": "https://w3.bilkent.edu.tr/",
+  "attribute": "tuition",
+  "value_uz": "2026-27 o'quv yili, xalqaro talabalar (QQS 10% bilan): 2026-yilda qabul qilinganlar uchun yiliga 18 400 USD (ikki teng qismda to'lanadi). Ko'pchilik xalqaro talabalarga 20–100% chegirma beriladi.",
+  "value": {
+   "value_text": "18,400 USD/year for students admitted in 2026 (incl. VAT)",
+   "number_min": 18400,
+   "number_max": 18400,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://w3.bilkent.edu.tr/bilkent/international-and-other-students-tuition-fees/",
+    "quote": "For students admitted in 2026 is 18,400 USD",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Bilkent University",
+  "name_uz": "Bilkent universiteti",
+  "city": "Ankara",
+  "website": "https://w3.bilkent.edu.tr/",
+  "attribute": "admission_requirements",
+  "value_uz": "Minimal talablar: SAT ≥1000 (Math+Critical Reading); yoki 3 ta A-level (kamida C); yoki IB ≥28; yoki TÜBİTAK tan olgan xalqaro olimpiada medali; milliy attestatlar ham qabul qilinadi. O'qish tili ingliz — ingliz tili sertifikati yoki tayyorlov dasturi.",
+  "value": {
+   "value_text": "SAT 1000+, A-levels, IB 28+, olympiad medal, or national qualifications",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://w3.bilkent.edu.tr/international/how-to-apply/",
+    "quote": "SAT (digital & paper-based): Reasoning Test: A minimum score of 1000 out of 1600 in “Math” and “Critical Reading” sections.",
+    "language": "en"
+   },
+   {
+    "url": "https://w3.bilkent.edu.tr/international/how-to-apply/",
+    "quote": "International Baccalaureate (IB): A minimum diploma score of 28 out of 45.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Bilkent University",
+  "name_uz": "Bilkent universiteti",
+  "city": "Ankara",
+  "website": "https://w3.bilkent.edu.tr/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr: har yili fevral–iyul; 2026-27 kuzgi semestr uchun 2-fevral – 12-iyul 2026. Keyingi qabul 2027-yil fevralda ochilishi kutiladi.",
+  "value": {
+   "value_text": "UG 2 Feb – 12 July 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-12",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://w3.bilkent.edu.tr/international/how-to-apply/",
+    "quote": "will be open between 2 February – 12 July 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://o4af.com/opportunity/bilkent-university-undergraduate-scholarships/",
+    "quote": "Application Deadline: 2 February – 12 July 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Bilkent University",
+  "name_uz": "Bilkent universiteti",
+  "city": "Ankara",
+  "website": "https://w3.bilkent.edu.tr/",
+  "attribute": "university_scholarships",
+  "value_uz": "Xalqaro talabalarga o'qish to'lovidan 20%, 40%, 60%, 80% yoki 100% chegirma (alohida ariza shart emas — moliyaviy yordam so'ralganda baholanadi); to'liq grant olgan eng yaxshi talabalarga yotoqxona stipendiyasi.",
+  "value": {
+   "value_text": "Tuition waivers 20–100%; accommodation scholarship for top students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition waiver 20–100%",
+    "accommodation scholarship (top full-waiver students)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://w3.bilkent.edu.tr/international/scholarships-for-international-students/",
+    "quote": "Tuition waiver scholarships are awarded at five levels, ranging from 20% to 100% in increments of 20%. Accommodation scholarships may be available for a limited number of top students who are on full tuition waiver scholarship.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Koç University",
+  "name_uz": "Koç universiteti",
+  "city": "Istanbul",
+  "website": "https://www.ku.edu.tr/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul portali: https://apply.ku.edu.tr/ (barcha dasturlar ingliz tilida, onlayn ariza).",
+  "value": {
+   "value_text": "https://apply.ku.edu.tr/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.ku.edu.tr/courses/course/16-ba-international-relations",
+    "quote": "Koç Üniversitesi Türkiye, Istanbul College of Administrative Sciences How to apply",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Koç University",
+  "name_uz": "Koç universiteti",
+  "city": "Istanbul",
+  "website": "https://www.ku.edu.tr/en/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr (xalqaro talabalar): yiliga 38 000 USD (masalan, Xalqaro munosabatlar, 2027/28); 2026-27 uchun TLdagi narx — yiliga 1 759 500 TL (tibbiyot 2 608 200 TL). Ariza to'lovi 1 000 TL, depozit 1 500 USD. Ko'pchilik xalqaro talabalarga 25–100% grant beriladi.",
+  "value": {
+   "value_text": "UG 38,000 USD/year (medicine higher)",
+   "number_min": 38000,
+   "number_max": 38000,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.ku.edu.tr/courses/course/16-ba-international-relations",
+    "quote": "Tuition fee US$38,000 per year Application fee TRY 1,000 one-time",
+    "language": "en"
+   },
+   {
+    "url": "https://directlyeducation.com/en/blog-en/koc-university-tuition-fees/",
+    "quote": "The university has set tuition fees for the 2026–2027 academic year at 1,759,500 Turkish lira per year for all undergraduate programs except Medicine",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Koç University",
+  "name_uz": "Koç universiteti",
+  "city": "Istanbul",
+  "website": "https://www.ku.edu.tr/en/",
+  "attribute": "dorm_cost",
+  "value_uz": "Rumeli Feneri kampusidagi yotoqxona (2026-27, yillik): 4 kishilik xona 198 500 TL (~oyiga 22 000 TL), 2 kishilik 272 000 TL, 1 kishilik 372 000 TL.",
+  "value": {
+   "value_text": "Dorm 198,500–513,000 TRY/year (~22,000–57,000 TRY/month)",
+   "number_min": 22000,
+   "number_max": 57000,
+   "unit": "TRY/month",
+   "currency": "TRY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://directlyeducation.com/en/blog-en/koc-university-tuition-fees/",
+    "quote": "Four-Person Room 198,500 TL Triple Room 228,000 TL Double Room 272,000 TL Single Room 372,000 TL",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Koç University",
+  "name_uz": "Koç universiteti",
+  "city": "Istanbul",
+  "website": "https://www.ku.edu.tr/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "O'rta maktab attestati (ingliz yoki turk tilida), ingliz tili sertifikati (IELTS/TOEFL va boshqalar), kamida 2 ta tavsiyanoma (o'qituvchi/maslahatchi), SAT/ACT/IB/A-level natijalari tavsiya etiladi. Ariza to'lovi 1 000 TL.",
+  "value": {
+   "value_text": "High-school diploma, English test, 2 references, SAT/ACT/IB recommended",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.ku.edu.tr/courses/course/16-ba-international-relations",
+    "quote": "Entry qualification High school / secondary education (or higher)",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.ku.edu.tr/courses/course/16-ba-international-relations",
+    "quote": "At least 2 reference(s) must be provided.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Koç University",
+  "name_uz": "Koç universiteti",
+  "city": "Istanbul",
+  "website": "https://www.ku.edu.tr/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/28 kuzgi semestr: ariza 15-dekabr 2026 dan ochiladi, yakuniy muddat 30-iyun 2027 (Turkiya vaqti 23:59); o'qish 4-oktabr 2027 da boshlanadi.",
+  "value": {
+   "value_text": "Fall 2027: 15 Dec 2026 – 30 Jun 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-06-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.ku.edu.tr/courses/course/16-ba-international-relations",
+    "quote": "Fall semester 2027/28 Application start 15 Dec 2026 Application deadline 30 Jun 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Koç University",
+  "name_uz": "Koç universiteti",
+  "city": "Istanbul",
+  "website": "https://www.ku.edu.tr/en/",
+  "attribute": "university_scholarships",
+  "value_uz": "Barcha qabul qilingan xalqaro abituriyentlar avtomatik ravishda 25%, 50%, 75% yoki 100% o'qish to'lovi grantiga ko'rib chiqiladi (tibbiyotdan tashqari), butun o'qish davriga; ehtiyojga asoslangan qo'shimcha yordam ham bor.",
+  "value": {
+   "value_text": "Merit tuition waivers 25–100% (not Medicine), need-based support",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "merit tuition waiver 25/50/75/100%",
+    "need-based support"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://propakistani.pk/edunation/guides/how-to-study-in-turkey-with-the-undergraduate-international-scholarships-bs-2026/",
+    "quote": "The university automatically evaluates every admitted international applicant for merit‑based awards ranging from 25 % to 100 % tuition coverage .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Boğaziçi University",
+  "name_uz": "Bo'g'aziçi universiteti",
+  "city": "Istanbul",
+  "website": "https://bogazici.edu.tr/en",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar (Global Students) sahifasi: https://globalstudents.bogazici.edu.tr/en (ariza, to'lov, yotoqxona). Barcha dasturlar ingliz tilida.",
+  "value": {
+   "value_text": "https://globalstudents.bogazici.edu.tr/en/pages/undergraduate-applications/5659",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalstudents.bogazici.edu.tr/en/pages/application-process/6014",
+    "quote": "International student applications for the 2026-2027 academic year undergraduate programs will be made online.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Boğaziçi University",
+  "name_uz": "Bo'g'aziçi universiteti",
+  "city": "Istanbul",
+  "website": "https://bogazici.edu.tr/en",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavr talabalari (2026-27): muhandislik, iqtisod, gumanitar fanlar va ingliz tili tayyorlov — yiliga 10 000 USD; tabiiy fanlar, pedagogika, huquq — yiliga 8 000 USD (semestriga 5 000 / 4 000 USD). Magistratura/doktorantura — yiliga 1 000 USD (semestriga 500 USD). Ariza to'lovi: bakalavr 103 USD.",
+  "value": {
+   "value_text": "UG 8,000–10,000 USD/year; graduate 1,000 USD/year",
+   "number_min": 1000,
+   "number_max": 10000,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalstudents.bogazici.edu.tr/en/pages/tuition-fees/3022",
+    "quote": "Faculty of Education 8.000 USD Faculty of Science 8.000 USD Faculty of Humanities and Social Sciences 10.000 USD Faculty of Engineering 10.000 USD",
+    "language": "en"
+   },
+   {
+    "url": "https://globalstudents.bogazici.edu.tr/en/pages/tuition-fees/3022",
+    "quote": "Fall Semester 500 USD Spring Semester 500 USD Total for one year 1.000 USD",
+    "language": "en"
+   },
+   {
+    "url": "https://mediastore.cc.bogazici.edu.tr/web/userfiles/files/2026-2027%20SAT%20D%C3%B6nemlik%20%C3%9Ccretler.pdf",
+    "quote": "2026-2027 5.000,00 USD 4.000,00 USD 4.000,00 USD 5.000,00 USD 4.000,00 USD 4.000,00 USD",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Boğaziçi University",
+  "name_uz": "Bo'g'aziçi universiteti",
+  "city": "Istanbul",
+  "website": "https://bogazici.edu.tr/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Quyidagilardan biri minimal ball bilan: SAT (muhandislik ≥1350, matematika ≥700; boshqa yo'nalishlar ≥1300), ACT ≥29, IB ≥36, 3 ta A-level (A baho), AP (4 ta fan, ≥4), TR-YÖS va b. Ingliz tili sertifikati yoki BU ingliz tili imtihoni talab qilinadi.",
+  "value": {
+   "value_text": "SAT 1300–1350+, ACT 29, IB 36, A-levels AAA, TR-YÖS etc.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalstudents.bogazici.edu.tr/en/pages/accepted-exams-diplomas/6015",
+    "quote": "Faculty of Engineering: General minimum 1350/1600 , Mathematics minimum 700/800",
+    "language": "en"
+   },
+   {
+    "url": "https://globalstudents.bogazici.edu.tr/en/pages/accepted-exams-diplomas/6015",
+    "quote": "The IB diploma total score must be at least 36/45 .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Boğaziçi University",
+  "name_uz": "Bo'g'aziçi universiteti",
+  "city": "Istanbul",
+  "website": "https://bogazici.edu.tr/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr (xalqaro): 2026-27 uchun 6-aprel – 5-iyun 2026 (asosiy tur), ikkinchi tur 1–16-iyul. Har yili bahorda (aprel–iyun) o'tkaziladi; 2027 sanalari hali e'lon qilinmagan.",
+  "value": {
+   "value_text": "UG 6 Apr – 5 Jun 2026; 2nd round 1–16 Jul",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-06-05",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalstudents.bogazici.edu.tr/en/pages/application-process/6014",
+    "quote": "Applications will be accepted from April 6 to June 5, 2026.",
+    "language": "en"
+   },
+   {
+    "url": "https://globalstudents.bogazici.edu.tr/en/pages/undergraduate-applications/2760",
+    "quote": "Second round of applications: July 1–16",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Boğaziçi University",
+  "name_uz": "Bo'g'aziçi universiteti",
+  "city": "Istanbul",
+  "website": "https://bogazici.edu.tr/en",
+  "attribute": "university_scholarships",
+  "value_uz": "Bo'g'aziçi xalqaro talabalarga o'z grant yoki moliyaviy yordamini bermaydi (Türkiye Bursları orqali o'qish mumkin).",
+  "value": {
+   "value_text": "No scholarships/financial aid for international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalstudents.bogazici.edu.tr/en/pages/tuition-fees/3022",
+    "quote": "Bogazici University does not offer scholarships or financial aid to international students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Boğaziçi University",
+  "name_uz": "Bo'g'aziçi universiteti",
+  "city": "Istanbul",
+  "website": "https://bogazici.edu.tr/en",
+  "attribute": "programs",
+  "value_uz": "Barcha dasturlar ingliz tilida: muhandislik (kompyuter, elektr-elektronika, sanoat, qurilish, kimyo, mexanika), tabiiy fanlar, iqtisod va boshqaruv, siyosatshunoslik va xalqaro munosabatlar, MIS, huquq, gumanitar va ijtimoiy fanlar, pedagogika.",
+  "value": {
+   "value_text": "English-medium: engineering, sciences, economics/management, IR, MIS, law, humanities, education",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Engineering (CE, EE, IE, Civil, Chemical, Mechanical)",
+    "Sciences",
+    "Economics & Management",
+    "Political Science & IR",
+    "MIS",
+    "Law",
+    "Humanities & Social Sciences",
+    "Education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalstudents.bogazici.edu.tr/en/pages/undergraduate-applications/5659",
+    "quote": "Department of Computer Engineering Department of Electrical and Electronics Engineering Department of Industrial Engineering Department of Civil Engineering Department of Chemical Engineering Department of Mechanical Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Istanbul University",
+  "name_uz": "Istanbul universiteti",
+  "city": "Istanbul",
+  "website": "https://www.istanbul.edu.tr/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar qabuli (ISAD): https://isad.istanbul.edu.tr/en — onlayn ariza va yo'riqnomalar.",
+  "value": {
+   "value_text": "https://isad.istanbul.edu.tr/en",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cdn.istanbul.edu.tr/FileHandler2.ashx?f=application-guide-for-international-students_2026.pdf",
+    "quote": "All applications, those from Turkiye and abroad, must be submitted through the following link: https://isad.istanbul.edu.tr/",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Istanbul University",
+  "name_uz": "Istanbul universiteti",
+  "city": "Istanbul",
+  "website": "https://www.istanbul.edu.tr/en/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun 2026-27 yillik to'lov (TL): tibbiyot 476 100; stomatologiya 309 465; farmatsevtika 238 050; huquq, arxitektura, hamshiralik 190 440; tabiiy fanlar va kompyuter/IT 166 635; biznes, siyosiy fanlar, kommunikatsiya 142 830; iqtisod 119 025; filologiya 95 220; magistratura/doktorantura 95 220.",
+  "value": {
+   "value_text": "95,220–476,100 TRY/year (UG), graduate 95,220 TRY/year",
+   "number_min": 95220,
+   "number_max": 476100,
+   "unit": "TRY/year",
+   "currency": "TRY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cdn.istanbul.edu.tr/FileHandler2.ashx?f=ogrenim_ucretleri_2026-2027.pdf",
+    "quote": "İSTANBUL TIP FAKÜLTESİ 1.ÖĞRETİM 476.100 238.050",
+    "language": "tr"
+   },
+   {
+    "url": "https://cdn.istanbul.edu.tr/FileHandler2.ashx?f=ogrenim_ucretleri_2026-2027.pdf",
+    "quote": "LİSANSÜSTÜ 1.ÖĞRETİM 95.220 47.610",
+    "language": "tr"
+   },
+   {
+    "url": "https://cdn.istanbul.edu.tr/FileHandler2.ashx?f=ogrenim_ucretleri_2026-2027.pdf",
+    "quote": "BİLGİSAYAR VE BİLİŞİM TEKNOLOJİLERİ FAKÜLTESİ 1.ÖĞRETİM 166.635 83.317,50",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Istanbul University",
+  "name_uz": "Istanbul universiteti",
+  "city": "Istanbul",
+  "website": "https://www.istanbul.edu.tr/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bitta imtihon/diplom bilan ariza: SAT (tibbiyot ≥1440, IT/stomatologiya/huquq ≥1360, boshqalar 1200–1280), ACT, TR-YÖS (tibbiyot/huquq/IT ≥300/500, boshqalar ≥250), IB, ABITUR va b. Ko'pi bilan 3 dastur tanlanadi; bir davlatdan qabul kvotaning 20% idan oshmaydi. Ariza to'lovi 950 TL yoki 20 USD.",
+  "value": {
+   "value_text": "SAT/ACT/TR-YÖS/IB etc. with faculty minimums; max 3 choices; fee 20 USD",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cdn.istanbul.edu.tr/FileHandler2.ashx?f=application-guide-for-international-students_2026.pdf",
+    "quote": "International students wishing to apply for diploma programs at Istanbul University can submit their applications using one of the following: SAT, ACT, TR-YÖS",
+    "language": "en"
+   },
+   {
+    "url": "https://cdn.istanbul.edu.tr/FileHandler2.ashx?f=application-guide-for-international-students_2026.pdf",
+    "quote": "Applicants are required to pay an application fee of 950 TRY or 20 USD during the application process.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Istanbul University",
+  "name_uz": "Istanbul universiteti",
+  "city": "Istanbul",
+  "website": "https://www.istanbul.edu.tr/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr (xalqaro): 2026 yilda 13–20-iyul onlayn ariza, natijalar 17-avgust, ro'yxatdan o'tish 7–11-sentabr. Har yili iyulda.",
+  "value": {
+   "value_text": "13–20 July 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-20",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cdn.istanbul.edu.tr/FileHandler2.ashx?f=application-guide-for-international-students_2026.pdf",
+    "quote": "Applications must be submitted online between 13 July 2026 and 20 July 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Istanbul University",
+  "name_uz": "Istanbul universiteti",
+  "city": "Istanbul",
+  "website": "https://www.istanbul.edu.tr/en/",
+  "attribute": "programs",
+  "value_uz": "Fakultetlar: tibbiyot, stomatologiya, farmatsevtika, kompyuter va IT, arxitektura, tabiiy fanlar, huquq, siyosiy fanlar, iqtisod, biznes, kommunikatsiya, filologiya, logistika, ilohiyot, hamshiralik, konservatoriya. Asosan turk tilida (ba'zi ingliz tilidagi dasturlar).",
+  "value": {
+   "value_text": "Medicine, dentistry, pharmacy, CIT, architecture, science, law, political science, economics, business, etc.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Medicine",
+    "Dentistry",
+    "Pharmacy",
+    "Computer & IT",
+    "Architecture",
+    "Science",
+    "Law",
+    "Political Sciences",
+    "Economics",
+    "Business",
+    "Communication",
+    "Letters",
+    "Theology",
+    "Nursing",
+    "Conservatory"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cdn.istanbul.edu.tr/FileHandler2.ashx?f=application-guide-for-international-students_2026.pdf",
+    "quote": "Istanbul Faculty of Medicine FM Faculty of Dentistry FD Faculty of Pharmacy FP Faculty of Computer and Information Technologies CIT",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Özyeğin University",
+  "name_uz": "Özyeğin universiteti",
+  "city": "Istanbul",
+  "website": "https://www.ozyegin.edu.tr/en",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://admissions.ozyegin.edu.tr/en/ ; onlayn ariza: apply.ozyegin.edu.tr. Barcha dasturlar 100% ingliz tilida.",
+  "value": {
+   "value_text": "https://admissions.ozyegin.edu.tr/en/admission-process/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ozyegin.edu.tr/en/admission-process/",
+    "quote": "You can complete your application by registering on the portal using your email address at apply.ozyegin.edu.tr",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ozyegin.edu.tr/en/full-time-international-students",
+    "quote": "offering 100% English-medium degree programs",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Özyeğin University",
+  "name_uz": "Özyeğin universiteti",
+  "city": "Istanbul",
+  "website": "https://www.ozyegin.edu.tr/en",
+  "attribute": "tuition",
+  "value_uz": "2026-27 standart narx ko'pchilik bakalavr dasturlari uchun yiliga 25 000 USD; grantdan keyin: 40% — 15 000 USD, 50% — 12 500 USD, 60% — 10 000 USD. Professional Flight — 16 500 USD (grant yo'q).",
+  "value": {
+   "value_text": "Standard 25,000 USD/year; 10,000–15,000 USD after 40–60% scholarship",
+   "number_min": 10000,
+   "number_max": 25000,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ozyegin.edu.tr/en/tuition-fees-and-scholarship/",
+    "quote": "Estimated tuition fees after scholarship discounts applied to the standard rate ($25,000): Scholarship Rate Annual Tuition Fee 40% scholarship $15,000 50% scholarship $12,500 60% scholarship $10,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Özyeğin University",
+  "name_uz": "Özyeğin universiteti",
+  "city": "Istanbul",
+  "website": "https://www.ozyegin.edu.tr/en",
+  "attribute": "dorm_cost",
+  "value_uz": "Universitet yotoqxonasi: yiliga taxminan 3 000 USD dan (~oyiga 300 USD).",
+  "value": {
+   "value_text": "From ~3,000 USD/year",
+   "number_min": 300,
+   "number_max": null,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ozyegin.edu.tr/en/tuition-fees-and-scholarship/",
+    "quote": "Annual accommodation fees at university dormitories start from approximately $3,000 .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Özyeğin University",
+  "name_uz": "Özyeğin universiteti",
+  "city": "Istanbul",
+  "website": "https://www.ozyegin.edu.tr/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Hujjatlar: pasport, o'rta maktab transkripti, attestat (bo'lsa, ingliz/turk tiliga tarjima bilan), ingliz tili sertifikati (bo'lsa), motivatsion xat (2 betgacha). Qabul qilinganlar 1 000 USD oldindan to'lov qiladi (birinchi semestr to'lovidan chegiriladi).",
+  "value": {
+   "value_text": "Passport, transcript, diploma, English test, statement of purpose; 1,000 USD prepayment",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ozyegin.edu.tr/en/admission-process/",
+    "quote": "Passport: A scanned copy of the page containing your personal information. (required) Official High School Transcript: Your official full academic transcript showing all years of study. (required)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Özyeğin University",
+  "name_uz": "Özyeğin universiteti",
+  "city": "Istanbul",
+  "website": "https://www.ozyegin.edu.tr/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Sayt bo'yicha joriy xalqaro qabul muddati: 15-noyabr 2026 (\"Fall 2026-2027\"); qabul yil davomida bosqichma-bosqich, keyingi kuzgi qabul uchun sanalarni saytdan tekshiring.",
+  "value": {
+   "value_text": "Deadline shown: 2026-11-15",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ozyegin.edu.tr/en/admission-process/",
+    "quote": "Fall 2026-2027 Application Deadline: November 15, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Özyeğin University",
+  "name_uz": "Özyeğin universiteti",
+  "city": "Istanbul",
+  "website": "https://www.ozyegin.edu.tr/en",
+  "attribute": "university_scholarships",
+  "value_uz": "Barcha abituriyentlar avtomatik ravishda akademik natija, motivatsion xat va kvotaga ko'ra grantga ko'rib chiqiladi (masalan 40–60% chegirma); alohida ariza shart emas.",
+  "value": {
+   "value_text": "Automatic merit scholarships (e.g. 40–60%)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "merit tuition discount 40–60% (automatic)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ozyegin.edu.tr/en/tuition-fees-and-scholarship/",
+    "quote": "All applicants are automatically considered for scholarship evaluation. No separate scholarship application is required.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "TOBB University of Economics and Technology",
+  "name_uz": "TOBB iqtisodiyot va texnologiya universiteti (TOBB ETÜ)",
+  "city": "Ankara",
+  "website": "https://www.etu.edu.tr/en",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi va onlayn ariza: https://www.etu.edu.tr/en/uluslararasi/basvuru ; savollar: international@etu.edu.tr.",
+  "value": {
+   "value_text": "https://www.etu.edu.tr/en/uluslararasi/basvuru",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.etu.edu.tr/en/haber/shape-your-future-international-undergraduate-applications-for-the-2026-2027-academic-year-are-now-open",
+    "quote": "Application Form: https://www.etu.edu.tr/en/uluslararasi/basvuru",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "TOBB University of Economics and Technology",
+  "name_uz": "TOBB iqtisodiyot va texnologiya universiteti (TOBB ETÜ)",
+  "city": "Ankara",
+  "website": "https://www.etu.edu.tr/en",
+  "attribute": "tuition",
+  "value_uz": "Barcha bakalavr dasturlari (tibbiyotdan tashqari): yiliga 16 500 USD; tibbiyot: yiliga 23 100 USD. 25/50/75% grant bilan: 12 375 / 8 250 / 4 125 USD. To'lov 3 qismda (Co-op tizimi).",
+  "value": {
+   "value_text": "UG 16,500 USD/year; Medicine 23,100 USD/year",
+   "number_min": 16500,
+   "number_max": 23100,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.etu.edu.tr/en/uluslararasi/sayfa/tuition-fees-and-scholarship-opportunities",
+    "quote": "The annual tuition fee for all undergraduate programs, except the Medicine program, is 16,500 USD, while the annual tuition fee for the Medicine program is 23,100 USD.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "TOBB University of Economics and Technology",
+  "name_uz": "TOBB iqtisodiyot va texnologiya universiteti (TOBB ETÜ)",
+  "city": "Ankara",
+  "website": "https://www.etu.edu.tr/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Hujjatlar: foto, pasport (tasdiqlangan turkcha tarjima), xalqaro/milliy imtihon natijasi (SAT kodi 7858 va b.), maktab transkripti, attestat (ixtiyoriy), niyat xati (500 so'zgacha), o'qituvchilardan 2 ta tavsiyanoma, til sertifikati (ixtiyoriy), 3 daqiqalik taqdimot videosi.",
+  "value": {
+   "value_text": "Photo, passport, exam result (SAT etc.), transcript, letter of intent, 2 recommendations, 3-min video",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.etu.edu.tr/en/uluslararasi/sayfa/required-application-documents",
+    "quote": "Two letters of recommendation written by the student's high school teachers",
+    "language": "en"
+   },
+   {
+    "url": "https://www.etu.edu.tr/en/uluslararasi/sayfa/required-application-documents",
+    "quote": "Add a 3-minute video in Turkish, English or French",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "TOBB University of Economics and Technology",
+  "name_uz": "TOBB iqtisodiyot va texnologiya universiteti (TOBB ETÜ)",
+  "city": "Ankara",
+  "website": "https://www.etu.edu.tr/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Xalqaro bakalavr arizalari (2026-27): 2-fevral – 16-avgust 2026. Har yili fevraldan avgustgacha.",
+  "value": {
+   "value_text": "2 Feb – 16 Aug 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-08-16",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.etu.edu.tr/en/haber/shape-your-future-international-undergraduate-applications-for-the-2026-2027-academic-year-are-now-open",
+    "quote": "International Undergraduate Application Period: February 2, 2026 – August 16, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "TOBB University of Economics and Technology",
+  "name_uz": "TOBB iqtisodiyot va texnologiya universiteti (TOBB ETÜ)",
+  "city": "Ankara",
+  "website": "https://www.etu.edu.tr/en",
+  "attribute": "university_scholarships",
+  "value_uz": "Faqat akademik natijaga asoslangan o'qish to'lovi chegirmalari: 25% (tanlangan nomzodlar), 50% va 75% (juda kam). O'qishda GPA ≥3.50 bo'lsa — keyingi semestrga to'liq ozod qilish (Academic Excellence). Stipendiya/yashash xarajati berilmaydi.",
+  "value": {
+   "value_text": "Merit tuition discounts 25/50/75%; Academic Excellence full waiver (GPA 3.5+)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "merit discount 25/50/75%",
+    "Academic Excellence Scholarship (full waiver per term)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.etu.edu.tr/en/uluslararasi/sayfa/tuition-fees-and-scholarship-opportunities",
+    "quote": "Tuition discounts of 25%, 50%, or 75% may be offered under the following conditions",
+    "language": "en"
+   },
+   {
+    "url": "https://www.etu.edu.tr/en/uluslararasi/sayfa/tuition-fees-and-scholarship-opportunities",
+    "quote": "achieve a minimum cumulative GPA of 3.50 out of 4.00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Bahçeşehir University",
+  "name_uz": "Bahçeşehir universiteti (BAU)",
+  "city": "Istanbul",
+  "website": "https://bau.edu.tr/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro ofis: https://int.bau.edu.tr/ ; onlayn ariza: https://applyonline.bau.edu.tr/ (WhatsApp: +90 531 266 36 79).",
+  "value": {
+   "value_text": "https://int.bau.edu.tr/admission/how-to-apply/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://int.bau.edu.tr/admission/undergraduate-application/",
+    "quote": "Upload your documents via: 👉 https://applyonline.bau.edu.tr/",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Bahçeşehir University",
+  "name_uz": "Bahçeşehir universiteti (BAU)",
+  "city": "Istanbul",
+  "website": "https://bau.edu.tr/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr (xalqaro, yillik): iqtisod/ijtimoiy fanlar, arxitektura, kommunikatsiya, pedagogika — 8 500 USD; muhandislik va tabiiy fanlar — 9 000 USD; sun'iy intellekt muhandisligi — 12 000 USD; huquq — 10 000 USD; farmatsevtika — 15 000 USD; stomatologiya — 24 000 USD; tibbiyot — 28 000 USD. Magistratura (tezisli) — butun dastur 14 000 USD, PhD — 40 000 USD.",
+  "value": {
+   "value_text": "UG 8,500–28,000 USD/year; master's 12,000–18,000 USD total",
+   "number_min": 8500,
+   "number_max": 28000,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://int.bau.edu.tr/admission/tuition-fees/",
+    "quote": "School of Engineering & Natural Sciences 4 Years $9,000 per year",
+    "language": "en"
+   },
+   {
+    "url": "https://int.bau.edu.tr/admission/tuition-fees/",
+    "quote": "School of Medicine 6 Years $28,000 per year",
+    "language": "en"
+   },
+   {
+    "url": "https://int.bau.edu.tr/admission/tuition-fees/",
+    "quote": "Master's Programs (Thesis) 2 Years $14,000 /whole program",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Bahçeşehir University",
+  "name_uz": "Bahçeşehir universiteti (BAU)",
+  "city": "Istanbul",
+  "website": "https://bau.edu.tr/",
+  "attribute": "admission_requirements",
+  "value_uz": "Qabul o'rta maktab natijalariga asoslanadi: pasport, maktab transkripti (ingliz/turk tiliga rasmiy tarjima), attestat (bitirgan bo'lsa). Xalqaro imtihon natijalari, portfolio, sertifikatlar ixtiyoriy.",
+  "value": {
+   "value_text": "Passport, transcript, diploma; exams optional",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://int.bau.edu.tr/admission/undergraduate-application/",
+    "quote": "Admissions are based on your high school education. Make sure you have: Passport High school transcript (Officially Translated to English or Turkish) High school diploma (If you are graduated)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Bahçeşehir University",
+  "name_uz": "Bahçeşehir universiteti (BAU)",
+  "city": "Istanbul",
+  "website": "https://bau.edu.tr/",
+  "attribute": "application_deadlines",
+  "value_uz": "2026-27 arizalari 12-yanvar 2026 dan ochilgan; 2027-28 o'quv yili uchun arizalar 2027-yil yanvarida ochiladi (qabul uzluksiz, joylar to'lguncha). 2026-27 uchun viza kechikkanlar ro'yxatdan o'tishi 30-dekabr 2026 gacha uzaytirildi.",
+  "value": {
+   "value_text": "2027-28 applications open Jan 2027; rolling",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://int.bau.edu.tr/news/registrationdeadline/",
+    "quote": "applications for the 2027-2028 academic year at Bahçeşehir University will open in January 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://int.bau.edu.tr/admission/undergraduate-application/",
+    "quote": "apply with confidence starting from 12.01.2026!",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Istinye University",
+  "name_uz": "Istinye universiteti",
+  "city": "Istanbul",
+  "website": "https://www.istinye.edu.tr/en",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar sahifasi: https://international.istinye.edu.tr/ ; onlayn ariza: https://apply.istinye.edu.tr/",
+  "value": {
+   "value_text": "https://international.istinye.edu.tr/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.istinye.edu.tr/tr/basvuru-takvimi",
+    "quote": "2027-2028 Akademik Yılı Güz Dönemi Ön Lisans/Lisans/Lisansüstü Başvuru tarihleri: 23 Kasım 2026 – 31 Ekim 2027",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Istinye University",
+  "name_uz": "Istinye universiteti",
+  "city": "Istanbul",
+  "website": "https://www.istinye.edu.tr/en",
+  "attribute": "tuition",
+  "value_uz": "2027-28 yangi xalqaro talabalar uchun yillik to'lov (bo'lib to'lash): muhandislik (kompyuter, dasturiy, elektr va b.), psixologiya, arxitektura — 9 000 USD; farmatsevtika 14 000–15 000 USD; stomatologiya 20 000 (turkcha) / 24 500 USD (inglizcha); tibbiyot 23 000 (turkcha) / 29 000 USD (inglizcha). Oldindan to'lashda ~5% arzon.",
+  "value": {
+   "value_text": "9,000–29,000 USD/year (2027-28)",
+   "number_min": 9000,
+   "number_max": 29000,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.istinye.edu.tr/tr/ucretler-ve-kontenjanlar",
+    "quote": "Tıp 6 84 Türkçe 23.000 $ 21.850 $ Vadi İstanbul Tıp 6 85 İngilizce 29.000 $ 27.550 $",
+    "language": "tr"
+   },
+   {
+    "url": "https://international.istinye.edu.tr/tr/ucretler-ve-kontenjanlar",
+    "quote": "Bilgisayar Mühendisliği 4 70 İngilizce 9.000 $",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Istinye University",
+  "name_uz": "Istinye universiteti",
+  "city": "Istanbul",
+  "website": "https://www.istinye.edu.tr/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Litsey bitiruvchisi yoki oxirgi sinf o'quvchisi bo'lgan xorijiy fuqarolar. Ro'yxatdan o'tishda: pasport (tarjima bilan), attestat va transkript asli + tasdiqlangan turk/ingliz tarjimasi (tanib olish/denklik), 6 ta foto, imtihon natijasi (bo'lsa), yillik to'lovning kamida yarmi to'langanligi haqida kvitansiya.",
+  "value": {
+   "value_text": "Foreign high-school graduates; diploma+transcript, passport, photos, 50% tuition prepayment at registration",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.istinye.edu.tr/tr/basvuru-kriterleri",
+    "quote": "Eğitim ücretinin minimum yarısının ödendiğini gösterir banka dekontu.",
+    "language": "tr"
+   },
+   {
+    "url": "https://international.istinye.edu.tr/tr/basvuru-kriterleri",
+    "quote": "Ön Lisans ve Lisans kaydı için lise diplomasının ve transkriptinin aslı ve onaylı Türkçe veya İngilizce örneği",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Istinye University",
+  "name_uz": "Istinye universiteti",
+  "city": "Istanbul",
+  "website": "https://www.istinye.edu.tr/en",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-28 kuzgi semestr (bakalavr/magistr): arizalar 23-noyabr 2026 – 31-oktabr 2027; yakuniy ro'yxat 1-iyul – 31-oktabr 2027. Bahorgi magistratura: 19.10.2026–26.02.2027.",
+  "value": {
+   "value_text": "23 Nov 2026 – 31 Oct 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-10-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.istinye.edu.tr/tr/basvuru-takvimi",
+    "quote": "Başvuru tarihleri: 23 Kasım 2026 – 31 Ekim 2027 Kesin kayıt tarihleri: 1 Temmuz 2027 – 31 Ekim 2027",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Istinye University",
+  "name_uz": "Istinye universiteti",
+  "city": "Istanbul",
+  "website": "https://www.istinye.edu.tr/en",
+  "attribute": "dorm_cost",
+  "value_uz": "Universitetning o'z yotoqxonasi yo'q — faqat shartnoma asosidagi xususiy yotoqxonalar (narx yotoqxonaga bog'liq).",
+  "value": {
+   "value_text": "No own dormitory; partner private dorms",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.istinye.edu.tr/tr/konaklama",
+    "quote": "Üniversitemizin kendine ait yurdu bulunmamaktadır.",
+    "language": "tr"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Kadir Has University",
+  "name_uz": "Kadir Has universiteti",
+  "city": "Istanbul",
+  "website": "https://www.khas.edu.tr/en",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro ofis: https://www.khas.edu.tr/en/international/ — barcha dasturlar ingliz tilida (huquq 30%), 70+ millat talabalari.",
+  "value": {
+   "value_text": "https://www.khas.edu.tr/en/international/admission-to-undergraduate-programs-2/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.khas.edu.tr/en/international/",
+    "quote": "All programs in English (Law programs; 30% in English) • International students make up 16.5% of the total population",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Kadir Has University",
+  "name_uz": "Kadir Has universiteti",
+  "city": "Istanbul",
+  "website": "https://www.khas.edu.tr/en",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar: bakalavr — yiliga 20 000 USD; magistratura (tezisli) — yiliga 20 000 USD; tezissiz magistratura va PhD — butun dastur uchun 20 000 USD. Grantlar mavjud.",
+  "value": {
+   "value_text": "UG 20,000 USD/year",
+   "number_min": 20000,
+   "number_max": 20000,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.khas.edu.tr/en/inter-tuition-fee-and-scholarships-for-undergraduate-programs/",
+    "quote": "Programs Tuition Fee (per year) Scholarships Undergraduate 20,000$ Scholarships Available",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Kadir Has University",
+  "name_uz": "Kadir Has universiteti",
+  "city": "Istanbul",
+  "website": "https://www.khas.edu.tr/en",
+  "attribute": "university_scholarships",
+  "value_uz": "Xalqaro bakalavr va magistrlar uchun to'liq va qisman grantlar (75% gacha).",
+  "value": {
+   "value_text": "Full and partial scholarships up to 75%",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "scholarships up to 75% (UG and graduate)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.khas.edu.tr/en/international/",
+    "quote": "Full, partial scholarships for international undergraduate and graduate students (up to 75%)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Sabancı University",
+  "name_uz": "Sabanci universiteti",
+  "city": "Istanbul",
+  "website": "https://www.sabanciuniv.edu/en",
+  "attribute": "official_website",
+  "value_uz": "Grantlar va qabul ma'lumotlari: https://www.sabanciuniv.edu/en/scholarships ; to'lovlar: /en/academic/admissions/scholarships-tuition-fees.",
+  "value": {
+   "value_text": "https://www.sabanciuniv.edu/en/scholarships",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sabanciuniv.edu/en/scholarships",
+    "quote": "International students have the opportunity to gain admission scholarship at Sabancı University.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Sabancı University",
+  "name_uz": "Sabanci universiteti",
+  "city": "Istanbul",
+  "website": "https://www.sabanciuniv.edu/en",
+  "attribute": "university_scholarships",
+  "value_uz": "Har bir xalqaro abituriyent talablarga javob bersa avtomatik ravishda qabul granti uchun ko'rib chiqiladi (soni cheklangan, raqobat kuchli; erta ariza beruvchilarga ustuvorlik). Grant butun o'qish davriga beriladi; 2 semestrdan keyin a'lo baholar bilan grant so'rash mumkin. Magistratura uchun fakultet grantlari.",
+  "value": {
+   "value_text": "Automatic admission scholarships for internationals; graduate faculty scholarships",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "automatic admission scholarship (UG)",
+    "graduate faculty scholarships"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sabanciuniv.edu/en/scholarships",
+    "quote": "Every international candidate, who applies to Sabanci University, is evaluated for a scholarship automatically when they fulfill the application requirements.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sabanciuniv.edu/en/scholarships",
+    "quote": "Please note that early applicants will have a priority for scholarship committee and more likely to earn a scholarship.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Sabancı University",
+  "name_uz": "Sabanci universiteti",
+  "city": "Istanbul",
+  "website": "https://www.sabanciuniv.edu/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Grant va qabulda akademik ma'lumot, tavsiyanomalar, imtihon natijalari, transkriptlar, suhbat natijalari va olimpiada/tanlov sertifikatlari ko'rib chiqiladi.",
+  "value": {
+   "value_text": "Academic record, references, exam results, transcripts, interview, olympiad certificates",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sabanciuniv.edu/en/scholarships",
+    "quote": "your academic background, reference letters, exam results, transcripts, interview results and any document showing your academic success such as prizes in the competitions, any Olympiad certificates will be considered",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Izmir University of Economics",
+  "name_uz": "Izmir iqtisodiyot universiteti",
+  "city": "Izmir",
+  "website": "https://www.ieu.edu.tr/en",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro ofis va onlayn ariza: https://www.ieu.edu.tr/international/en/basvuru",
+  "value": {
+   "value_text": "https://www.ieu.edu.tr/international/en/basvuru",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ieu.edu.tr/international/en/basvuru",
+    "quote": "IUE invites students from all around the world to share this genuine, innovative, and entrepreneurial spirit. APPLY NOW for 2026-2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Izmir University of Economics",
+  "name_uz": "Izmir iqtisodiyot universiteti",
+  "city": "Izmir",
+  "website": "https://www.ieu.edu.tr/en",
+  "attribute": "tuition",
+  "value_uz": "2026-27 yangi xalqaro talabalar uchun yillik to'lov: bakalavr (4 yil) — 12 750 USD; tibbiyot (6 yil) — 23 000 USD; ön lisans (2 yil) — 6 000 USD; 2 qismda to'lanadi. Xalqaro talabalarga 25–50% chegirma mumkin.",
+  "value": {
+   "value_text": "UG 12,750 USD/year; Medicine 23,000 USD/year",
+   "number_min": 12750,
+   "number_max": 23000,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ieu.edu.tr/international/en/egitim-ucretleri",
+    "quote": "Undergraduate Programs (4 Years) 12.750 USD (Yearly) 2 Installments Faculty of Medicine (6 Years) 23.000 USD (Yearly)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "TR",
+  "name": "Izmir University of Economics",
+  "name_uz": "Izmir iqtisodiyot universiteti",
+  "city": "Izmir",
+  "website": "https://www.ieu.edu.tr/en",
+  "attribute": "university_scholarships",
+  "value_uz": "Xalqaro talabalar uchun 25–50% chegirma, akademik muvaffaqiyat chegirmasi, oila a'zolari chegirmasi, tayyorlov yili ikkinchi yil chegirmasi, sportchilar chegirmasi.",
+  "value": {
+   "value_text": "International student discount 25–50%, academic merit discount, etc.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "international student discount 25–50%",
+    "academic merit discount",
+    "sibling/family discount",
+    "athlete discount"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ieu.edu.tr/international/en/financial-support-students",
+    "quote": "International Student Scholarship Types: %25-%50 International Student Discount Academic Merit Discount",
+    "language": "en"
+   }
+  ]
+ }
+]

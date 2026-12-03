@@ -1,0 +1,2753 @@
+[
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Melbourne",
+  "name_uz": "Melburn universiteti",
+  "city": "Melbourne",
+  "website": "https://www.unimelb.edu.au/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.unimelb.edu.au/; xalqaro qabul sahifasi: https://study.unimelb.edu.au/",
+  "value": {
+   "value_text": "https://study.unimelb.edu.au/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Melbourne",
+    "quote": "Website unimelb.edu.au",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Melbourne",
+  "name_uz": "Melburn universiteti",
+  "city": "Melbourne",
+  "website": "https://www.unimelb.edu.au/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 22-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 22,
+   "number_max": 22,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Melbourne",
+    "quote": "QS World [ 142 ] 22 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Melbourne",
+  "name_uz": "Melburn universiteti",
+  "city": "Melbourne",
+  "website": "https://www.unimelb.edu.au/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, IT/kompyuter fanlari, tabiiy fanlar, tibbiyot, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, pedagogika, san'at, qishloq xo'jaligi.",
+  "value": {
+   "value_text": "Fields: engineering, it, natural_sciences, medicine, business, social_sciences, humanities, law, education, arts, agriculture",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education",
+    "arts",
+    "agriculture"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Melbourne",
+    "quote": "Faculty of Architecture, Building and Planning : Julie Willis [ 127 ] Faculty of Arts : Russell Goulbourne [ 128 ] Faculty of Business and Economics : Serge da Motta Veiga Faculty of Education : Marek Tesar",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Melbourne",
+  "name_uz": "Melburn universiteti",
+  "city": "Melbourne",
+  "website": "https://www.unimelb.edu.au/",
+  "attribute": "programs",
+  "value_uz": "Asosiy dasturlar (ingliz tilida): Bachelor of Arts (EN); Bachelor of Commerce (EN); Bachelor of Science (EN); Bachelor of Design (EN); Bachelor of Biomedicine (EN); Bachelor of Fine Arts (EN); Bachelor of Agriculture (EN); Juris Doctor (EN); Master of Engineering (EN); Doctor of Medicine (EN).",
+  "value": {
+   "value_text": "Main programmes (EN): Bachelor of Arts (EN); Bachelor of Commerce (EN); Bachelor of Science (EN); Bachelor of Design (EN); Bachelor of Biomedicine (EN); Bachelor of Fine Arts (EN); Bachelor of Agriculture (EN); Juris Doctor (EN); Master of Engineering (EN); Doctor of Medicine (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Arts (EN)",
+    "Bachelor of Commerce (EN)",
+    "Bachelor of Science (EN)",
+    "Bachelor of Design (EN)",
+    "Bachelor of Biomedicine (EN)",
+    "Bachelor of Fine Arts (EN)",
+    "Bachelor of Agriculture (EN)",
+    "Juris Doctor (EN)",
+    "Master of Engineering (EN)",
+    "Doctor of Medicine (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Melbourne",
+    "quote": "Faculty of Architecture, Building and Planning : Julie Willis [ 127 ] Faculty of Arts : Russell Goulbourne [ 128 ] Faculty of Business and Economics : Serge da Motta Veiga Faculty of Education : Marek Tesar",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Melbourne",
+  "name_uz": "Melburn universiteti",
+  "city": "Melbourne",
+  "website": "https://www.unimelb.edu.au/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavrlar uchun yillik o'qish to'lovi (2026 (2027 narxi hali e'lon qilinmagan)  8 fan to'liq yuklama): Business 57 856 AUD  STEM 62 208 AUD  Arts 44 832 AUD.",
+  "value": {
+   "value_text": "International bachelor annual tuition (2026): Business AUD 57856, STEM AUD 62208, Arts AUD 44832.",
+   "number_min": 44832,
+   "number_max": 62208,
+   "unit": "AUD/year",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://universityreviews.com.au/lowest-tuition-fees/",
+    "quote": "University of Melbourne† $57,856 $62,208 $44,832",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Sydney",
+  "name_uz": "Sidney universiteti",
+  "city": "Sydney",
+  "website": "https://www.sydney.edu.au/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.sydney.edu.au/; xalqaro qabul sahifasi: https://www.sydney.edu.au/study/international-students.html",
+  "value": {
+   "value_text": "https://www.sydney.edu.au/study/international-students.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Sydney",
+    "quote": "Website sydney.edu.au",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Sydney",
+  "name_uz": "Sidney universiteti",
+  "city": "Sydney",
+  "website": "https://www.sydney.edu.au/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 25-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 25,
+   "number_max": 25,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Sydney",
+    "quote": "QS World [ 110 ] =25 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Sydney",
+  "name_uz": "Sidney universiteti",
+  "city": "Sydney",
+  "website": "https://www.sydney.edu.au/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, IT/kompyuter fanlari, tabiiy fanlar, tibbiyot, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, pedagogika, san'at, qishloq xo'jaligi.",
+  "value": {
+   "value_text": "Fields: engineering, it, natural_sciences, medicine, business, social_sciences, humanities, law, education, arts, agriculture",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education",
+    "arts",
+    "agriculture"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Sydney",
+    "quote": "The university comprises eight faculties and schools: [ 85 ] Faculty of Arts and Social Sciences University of Sydney Business School Faculty of Engineering Faculty of Medicine and Health",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Sydney",
+  "name_uz": "Sidney universiteti",
+  "city": "Sydney",
+  "website": "https://www.sydney.edu.au/",
+  "attribute": "programs",
+  "value_uz": "Asosiy dasturlar (ingliz tilida): Bachelor of Arts (EN); Bachelor of Commerce (EN); Bachelor of Engineering Honours (EN); Bachelor of Science (EN); Bachelor of Advanced Computing (EN); Bachelor of Nursing (EN); Bachelor of Economics (EN); Juris Doctor (EN); Doctor of Medicine (EN).",
+  "value": {
+   "value_text": "Main programmes (EN): Bachelor of Arts (EN); Bachelor of Commerce (EN); Bachelor of Engineering Honours (EN); Bachelor of Science (EN); Bachelor of Advanced Computing (EN); Bachelor of Nursing (EN); Bachelor of Economics (EN); Juris Doctor (EN); Doctor of Medicine (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Arts (EN)",
+    "Bachelor of Commerce (EN)",
+    "Bachelor of Engineering Honours (EN)",
+    "Bachelor of Science (EN)",
+    "Bachelor of Advanced Computing (EN)",
+    "Bachelor of Nursing (EN)",
+    "Bachelor of Economics (EN)",
+    "Juris Doctor (EN)",
+    "Doctor of Medicine (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Sydney",
+    "quote": "The university comprises eight faculties and schools: [ 85 ] Faculty of Arts and Social Sciences University of Sydney Business School Faculty of Engineering Faculty of Medicine and Health",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Sydney",
+  "name_uz": "Sidney universiteti",
+  "city": "Sydney",
+  "website": "https://www.sydney.edu.au/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavrlar uchun yillik o'qish to'lovi (2027  8 fan to'liq yuklama): Business 59 100 AUD  STEM 63 600 AUD  Arts 55 100 AUD.",
+  "value": {
+   "value_text": "International bachelor annual tuition (2027): Business AUD 59100, STEM AUD 63600, Arts AUD 55100.",
+   "number_min": 55100,
+   "number_max": 63600,
+   "unit": "AUD/year",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://universityreviews.com.au/lowest-tuition-fees/",
+    "quote": "University of Sydney $59,100 $63,600 $55,100",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Australian National University",
+  "name_uz": "Avstraliya milliy universiteti (ANU)",
+  "city": "Canberra",
+  "website": "https://www.anu.edu.au/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.anu.edu.au/; xalqaro qabul sahifasi: https://study.anu.edu.au/",
+  "value": {
+   "value_text": "https://study.anu.edu.au/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Australian_National_University",
+    "quote": "Website anu.edu.au",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Australian National University",
+  "name_uz": "Avstraliya milliy universiteti (ANU)",
+  "city": "Canberra",
+  "website": "https://www.anu.edu.au/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 29-o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 29,
+   "number_max": 29,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Australian_National_University",
+    "quote": "QS World [ 141 ] =29 (2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Australian National University",
+  "name_uz": "Avstraliya milliy universiteti (ANU)",
+  "city": "Canberra",
+  "website": "https://www.anu.edu.au/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, IT/kompyuter fanlari, tabiiy fanlar, tibbiyot, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, san'at.",
+  "value": {
+   "value_text": "Fields: engineering, it, natural_sciences, medicine, business, social_sciences, humanities, law, arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Australian_National_University",
+    "quote": "College of Arts and Social Sciences is divided into the Research School of Social Sciences (RSSS) and Research School of Humanities and the Arts (RSHA).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Australian National University",
+  "name_uz": "Avstraliya milliy universiteti (ANU)",
+  "city": "Canberra",
+  "website": "https://www.anu.edu.au/",
+  "attribute": "programs",
+  "value_uz": "Asosiy dasturlar (ingliz tilida): Bachelor of Arts (EN); Bachelor of Politics, Philosophy and Economics (EN); Bachelor of International Relations (EN); Bachelor of Commerce (EN); Bachelor of Advanced Computing (Honours) (EN); Bachelor of Engineering (Honours) (EN); Bachelor of Science (EN); Bachelor of Laws (Honours) (EN).",
+  "value": {
+   "value_text": "Main programmes (EN): Bachelor of Arts (EN); Bachelor of Politics, Philosophy and Economics (EN); Bachelor of International Relations (EN); Bachelor of Commerce (EN); Bachelor of Advanced Computing (Honours) (EN); Bachelor of Engineering (Honours) (EN); Bachelor of Science (EN); Bachelor of Laws (Honours) (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Arts (EN)",
+    "Bachelor of Politics, Philosophy and Economics (EN)",
+    "Bachelor of International Relations (EN)",
+    "Bachelor of Commerce (EN)",
+    "Bachelor of Advanced Computing (Honours) (EN)",
+    "Bachelor of Engineering (Honours) (EN)",
+    "Bachelor of Science (EN)",
+    "Bachelor of Laws (Honours) (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Australian_National_University",
+    "quote": "College of Arts and Social Sciences is divided into the Research School of Social Sciences (RSSS) and Research School of Humanities and the Arts (RSHA).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Australian National University",
+  "name_uz": "Avstraliya milliy universiteti (ANU)",
+  "city": "Canberra",
+  "website": "https://www.anu.edu.au/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavrlar uchun yillik o'qish to'lovi (2027  8 fan to'liq yuklama): Business 57 640 AUD  STEM 57 640 AUD  Arts 51 170 AUD.",
+  "value": {
+   "value_text": "International bachelor annual tuition (2027): Business AUD 57640, STEM AUD 57640, Arts AUD 51170.",
+   "number_min": 51170,
+   "number_max": 57640,
+   "unit": "AUD/year",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://universityreviews.com.au/lowest-tuition-fees/",
+    "quote": "Australian National University $57,640 $57,640 $51,170",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "UNSW Sydney",
+  "name_uz": "Yangi Janubiy Uels universiteti (UNSW)",
+  "city": "Sydney",
+  "website": "https://www.unsw.edu.au/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.unsw.edu.au/; xalqaro qabul sahifasi: https://www.unsw.edu.au/study/international-students",
+  "value": {
+   "value_text": "https://www.unsw.edu.au/study/international-students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_New_South_Wales",
+    "quote": "Website unsw.edu.au",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "UNSW Sydney",
+  "name_uz": "Yangi Janubiy Uels universiteti (UNSW)",
+  "city": "Sydney",
+  "website": "https://www.unsw.edu.au/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 19-o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 19,
+   "number_max": 19,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_New_South_Wales",
+    "quote": "QS World [ 70 ] 19 (2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "UNSW Sydney",
+  "name_uz": "Yangi Janubiy Uels universiteti (UNSW)",
+  "city": "Sydney",
+  "website": "https://www.unsw.edu.au/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, IT/kompyuter fanlari, tabiiy fanlar, tibbiyot, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, san'at.",
+  "value": {
+   "value_text": "Fields: engineering, it, natural_sciences, medicine, business, social_sciences, humanities, law, arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_New_South_Wales",
+    "quote": "A School of Sports and Leisure Studies and a School of Arts and Music Education were also subsequently based at St George",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "UNSW Sydney",
+  "name_uz": "Yangi Janubiy Uels universiteti (UNSW)",
+  "city": "Sydney",
+  "website": "https://www.unsw.edu.au/",
+  "attribute": "programs",
+  "value_uz": "Asosiy dasturlar (ingliz tilida): Bachelor of Engineering (Honours) (EN); Bachelor of Computer Science (EN); Bachelor of Commerce (EN); Bachelor of Science (EN); Bachelor of Arts (EN); Bachelor of Design (EN); Bachelor of Laws (EN); Bachelor of Medical Studies / Doctor of Medicine (EN).",
+  "value": {
+   "value_text": "Main programmes (EN): Bachelor of Engineering (Honours) (EN); Bachelor of Computer Science (EN); Bachelor of Commerce (EN); Bachelor of Science (EN); Bachelor of Arts (EN); Bachelor of Design (EN); Bachelor of Laws (EN); Bachelor of Medical Studies / Doctor of Medicine (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Engineering (Honours) (EN)",
+    "Bachelor of Computer Science (EN)",
+    "Bachelor of Commerce (EN)",
+    "Bachelor of Science (EN)",
+    "Bachelor of Arts (EN)",
+    "Bachelor of Design (EN)",
+    "Bachelor of Laws (EN)",
+    "Bachelor of Medical Studies / Doctor of Medicine (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_New_South_Wales",
+    "quote": "A School of Sports and Leisure Studies and a School of Arts and Music Education were also subsequently based at St George",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "UNSW Sydney",
+  "name_uz": "Yangi Janubiy Uels universiteti (UNSW)",
+  "city": "Sydney",
+  "website": "https://www.unsw.edu.au/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavrlar uchun yillik o'qish to'lovi (2026 (2027 narxi hali e'lon qilinmagan)  8 fan to'liq yuklama): Business 56 500 AUD  STEM 61 500 AUD  Arts 51 000 AUD.",
+  "value": {
+   "value_text": "International bachelor annual tuition (2026): Business AUD 56500, STEM AUD 61500, Arts AUD 51000.",
+   "number_min": 51000,
+   "number_max": 61500,
+   "unit": "AUD/year",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://universityreviews.com.au/lowest-tuition-fees/",
+    "quote": "University of New South Wales† $56,500 $61,500 $51,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Monash University",
+  "name_uz": "Monash universiteti",
+  "city": "Melbourne",
+  "website": "https://www.monash.edu/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.monash.edu/; xalqaro qabul sahifasi: https://www.monash.edu/study/international",
+  "value": {
+   "value_text": "https://www.monash.edu/study/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Monash_University",
+    "quote": "Website monash.edu",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Monash University",
+  "name_uz": "Monash universiteti",
+  "city": "Melbourne",
+  "website": "https://www.monash.edu/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 36-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 36,
+   "number_max": 36,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Monash_University",
+    "quote": "QS World [ 113 ] =36 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Monash University",
+  "name_uz": "Monash universiteti",
+  "city": "Melbourne",
+  "website": "https://www.monash.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, IT/kompyuter fanlari, tabiiy fanlar, tibbiyot, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, pedagogika, san'at.",
+  "value": {
+   "value_text": "Fields: engineering, it, natural_sciences, medicine, business, social_sciences, humanities, law, education, arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Monash_University",
+    "quote": "faculties are: Faculty of Art, Design & Architecture (MADA) Faculty of Arts Faculty of Business and Economics Faculty of Education Faculty of Engineering Faculty of Information Technology Faculty of Law Faculty of Medicine, Nursing and Health Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Monash University",
+  "name_uz": "Monash universiteti",
+  "city": "Melbourne",
+  "website": "https://www.monash.edu/",
+  "attribute": "programs",
+  "value_uz": "Asosiy dasturlar (ingliz tilida): Bachelor of Engineering (Honours) (EN); Bachelor of Information Technology (EN); Bachelor of Computer Science (EN); Bachelor of Commerce (EN); Bachelor of Science (EN); Bachelor of Arts (EN); Bachelor of Laws (Honours) (EN); Bachelor of Pharmacy (Honours) (EN); Bachelor of Medical Science and Doctor of Medicine (EN); Bachelor of Design (EN).",
+  "value": {
+   "value_text": "Main programmes (EN): Bachelor of Engineering (Honours) (EN); Bachelor of Information Technology (EN); Bachelor of Computer Science (EN); Bachelor of Commerce (EN); Bachelor of Science (EN); Bachelor of Arts (EN); Bachelor of Laws (Honours) (EN); Bachelor of Pharmacy (Honours) (EN); Bachelor of Medical Science and Doctor of Medicine (EN); Bachelor of Design (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Engineering (Honours) (EN)",
+    "Bachelor of Information Technology (EN)",
+    "Bachelor of Computer Science (EN)",
+    "Bachelor of Commerce (EN)",
+    "Bachelor of Science (EN)",
+    "Bachelor of Arts (EN)",
+    "Bachelor of Laws (Honours) (EN)",
+    "Bachelor of Pharmacy (Honours) (EN)",
+    "Bachelor of Medical Science and Doctor of Medicine (EN)",
+    "Bachelor of Design (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Monash_University",
+    "quote": "faculties are: Faculty of Art, Design & Architecture (MADA) Faculty of Arts Faculty of Business and Economics Faculty of Education Faculty of Engineering Faculty of Information Technology Faculty of Law Faculty of Medicine, Nursing and Health Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Monash University",
+  "name_uz": "Monash universiteti",
+  "city": "Melbourne",
+  "website": "https://www.monash.edu/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavrlar uchun yillik o'qish to'lovi (2026 (2027 narxi hali e'lon qilinmagan)  8 fan to'liq yuklama): Business 55 900 AUD  STEM 59 600 AUD  Arts 44 600 AUD.",
+  "value": {
+   "value_text": "International bachelor annual tuition (2026): Business AUD 55900, STEM AUD 59600, Arts AUD 44600.",
+   "number_min": 44600,
+   "number_max": 59600,
+   "unit": "AUD/year",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://universityreviews.com.au/lowest-tuition-fees/",
+    "quote": "Monash University† $55,900 $59,600 $44,600",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Queensland",
+  "name_uz": "Kvinslend universiteti",
+  "city": "Brisbane",
+  "website": "https://www.uq.edu.au/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.uq.edu.au/; xalqaro qabul sahifasi: https://study.uq.edu.au/",
+  "value": {
+   "value_text": "https://study.uq.edu.au/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Queensland",
+    "quote": "Website uq.edu.au",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Queensland",
+  "name_uz": "Kvinslend universiteti",
+  "city": "Brisbane",
+  "website": "https://www.uq.edu.au/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 42-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 42,
+   "number_max": 42,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Queensland",
+    "quote": "QS World [ 101 ] =42 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Queensland",
+  "name_uz": "Kvinslend universiteti",
+  "city": "Brisbane",
+  "website": "https://www.uq.edu.au/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, IT/kompyuter fanlari, tabiiy fanlar, tibbiyot, biznes, ijtimoiy fanlar, gumanitar fanlar, huquq, qishloq xo'jaligi.",
+  "value": {
+   "value_text": "Fields: engineering, it, natural_sciences, medicine, business, social_sciences, humanities, law, agriculture",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "agriculture"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Queensland",
+    "quote": "faculties in a new university; Arts, Law, Medicine, Science, and Applied Science.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Queensland",
+  "name_uz": "Kvinslend universiteti",
+  "city": "Brisbane",
+  "website": "https://www.uq.edu.au/",
+  "attribute": "programs",
+  "value_uz": "Asosiy dasturlar (ingliz tilida): Bachelor of Engineering (Honours) (EN); Bachelor of Computer Science (EN); Bachelor of Business Management (EN); Bachelor of Science (EN); Bachelor of Arts (EN); Bachelor of Laws (Honours) (EN); Bachelor of Agricultural Science (EN); Doctor of Medicine (EN).",
+  "value": {
+   "value_text": "Main programmes (EN): Bachelor of Engineering (Honours) (EN); Bachelor of Computer Science (EN); Bachelor of Business Management (EN); Bachelor of Science (EN); Bachelor of Arts (EN); Bachelor of Laws (Honours) (EN); Bachelor of Agricultural Science (EN); Doctor of Medicine (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Engineering (Honours) (EN)",
+    "Bachelor of Computer Science (EN)",
+    "Bachelor of Business Management (EN)",
+    "Bachelor of Science (EN)",
+    "Bachelor of Arts (EN)",
+    "Bachelor of Laws (Honours) (EN)",
+    "Bachelor of Agricultural Science (EN)",
+    "Doctor of Medicine (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Queensland",
+    "quote": "faculties in a new university; Arts, Law, Medicine, Science, and Applied Science.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Queensland",
+  "name_uz": "Kvinslend universiteti",
+  "city": "Brisbane",
+  "website": "https://www.uq.edu.au/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavrlar uchun yillik o'qish to'lovi (2027  8 fan to'liq yuklama): Business 56 800 AUD  STEM 60 952 AUD  Arts 48 080 AUD.",
+  "value": {
+   "value_text": "International bachelor annual tuition (2027): Business AUD 56800, STEM AUD 60952, Arts AUD 48080.",
+   "number_min": 48080,
+   "number_max": 60952,
+   "unit": "AUD/year",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://universityreviews.com.au/lowest-tuition-fees/",
+    "quote": "University of Queensland $56,800 $60,952 $48,080",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Western Australia",
+  "name_uz": "G'arbiy Avstraliya universiteti",
+  "city": "Perth",
+  "website": "https://www.uwa.edu.au/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.uwa.edu.au/; xalqaro qabul sahifasi: https://www.uwa.edu.au/study/international-students",
+  "value": {
+   "value_text": "https://www.uwa.edu.au/study/international-students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Western_Australia",
+    "quote": "Website www .uwa .edu .au",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Western Australia",
+  "name_uz": "G'arbiy Avstraliya universiteti",
+  "city": "Perth",
+  "website": "https://www.uwa.edu.au/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 77-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 77,
+   "number_max": 77,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Western_Australia",
+    "quote": "QS World [ 62 ] 77 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Western Australia",
+  "name_uz": "G'arbiy Avstraliya universiteti",
+  "city": "Perth",
+  "website": "https://www.uwa.edu.au/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: muhandislik, tabiiy fanlar, gumanitar fanlar, biznes, ijtimoiy fanlar, huquq, tibbiyot.",
+  "value": {
+   "value_text": "Fields: engineering, natural_sciences, humanities, business, social_sciences, law, medicine",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "natural_sciences",
+    "humanities",
+    "business",
+    "social_sciences",
+    "law",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Western_Australia",
+    "quote": "School of Engineering.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Western Australia",
+  "name_uz": "G'arbiy Avstraliya universiteti",
+  "city": "Perth",
+  "website": "https://www.uwa.edu.au/",
+  "attribute": "programs",
+  "value_uz": "Asosiy dasturlar (ingliz tilida): Bachelor of Science (EN); Bachelor of Commerce (EN); Bachelor of Arts (EN); Bachelor of Philosophy (Honours) (EN); Master of Professional Engineering (EN); Juris Doctor (EN).",
+  "value": {
+   "value_text": "Main programmes (EN): Bachelor of Science (EN); Bachelor of Commerce (EN); Bachelor of Arts (EN); Bachelor of Philosophy (Honours) (EN); Master of Professional Engineering (EN); Juris Doctor (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Science (EN)",
+    "Bachelor of Commerce (EN)",
+    "Bachelor of Arts (EN)",
+    "Bachelor of Philosophy (Honours) (EN)",
+    "Master of Professional Engineering (EN)",
+    "Juris Doctor (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Western_Australia",
+    "quote": "School of Engineering.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Western Australia",
+  "name_uz": "G'arbiy Avstraliya universiteti",
+  "city": "Perth",
+  "website": "https://www.uwa.edu.au/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavrlar uchun yillik o'qish to'lovi (2027  8 fan to'liq yuklama): Business 50 700 AUD  STEM 53 700 AUD  Arts 42 500 AUD.",
+  "value": {
+   "value_text": "International bachelor annual tuition (2027): Business AUD 50700, STEM AUD 53700, Arts AUD 42500.",
+   "number_min": 42500,
+   "number_max": 53700,
+   "unit": "AUD/year",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://universityreviews.com.au/lowest-tuition-fees/",
+    "quote": "University of Western Australia $50,700 $53,700 $42,500",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Adelaide University",
+  "name_uz": "Adelaida universiteti",
+  "city": "Adelaide",
+  "website": "https://www.adelaide.edu.au/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.adelaide.edu.au/; xalqaro qabul sahifasi: https://www.adelaide.edu.au/study/international",
+  "value": {
+   "value_text": "https://www.adelaide.edu.au/study/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Adelaide_University",
+    "quote": "Website adelaide .edu .au",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Adelaide University",
+  "name_uz": "Adelaida universiteti",
+  "city": "Adelaide",
+  "website": "https://www.adelaide.edu.au/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 79-o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 79,
+   "number_max": 79,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Adelaide_University",
+    "quote": "QS World [ 257 ] =79 (2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Adelaide University",
+  "name_uz": "Adelaida universiteti",
+  "city": "Adelaide",
+  "website": "https://www.adelaide.edu.au/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: biznes, huquq, san'at, muhandislik, IT/kompyuter fanlari, tabiiy fanlar, tibbiyot, ijtimoiy fanlar, gumanitar fanlar.",
+  "value": {
+   "value_text": "Fields: business, law, arts, engineering, it, natural_sciences, medicine, social_sciences, humanities",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "law",
+    "arts",
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "social_sciences",
+    "humanities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Adelaide_University",
+    "quote": "College of Business and Law School of Accounting and Finance School of Economics School of Law School of Management School of Marketing College of Creative Arts, Design and",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Adelaide University",
+  "name_uz": "Adelaida universiteti",
+  "city": "Adelaide",
+  "website": "https://www.adelaide.edu.au/",
+  "attribute": "programs",
+  "value_uz": "Asosiy dasturlar (ingliz tilida): Bachelor of Commerce (EN); Bachelor of Laws (EN); Bachelor of Engineering (Honours) (EN); Bachelor of Computer Science (EN); Bachelor of Science (EN); Bachelor of Design (EN); Bachelor of Arts (EN).",
+  "value": {
+   "value_text": "Main programmes (EN): Bachelor of Commerce (EN); Bachelor of Laws (EN); Bachelor of Engineering (Honours) (EN); Bachelor of Computer Science (EN); Bachelor of Science (EN); Bachelor of Design (EN); Bachelor of Arts (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Commerce (EN)",
+    "Bachelor of Laws (EN)",
+    "Bachelor of Engineering (Honours) (EN)",
+    "Bachelor of Computer Science (EN)",
+    "Bachelor of Science (EN)",
+    "Bachelor of Design (EN)",
+    "Bachelor of Arts (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Adelaide_University",
+    "quote": "College of Business and Law School of Accounting and Finance School of Economics School of Law School of Management School of Marketing College of Creative Arts, Design and",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Adelaide University",
+  "name_uz": "Adelaida universiteti",
+  "city": "Adelaide",
+  "website": "https://www.adelaide.edu.au/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavrlar uchun yillik o'qish to'lovi (2026 (2027 narxi hali e'lon qilinmagan)  8 fan to'liq yuklama): Business 52 500 AUD  STEM 57 100 AUD  Arts 45 100 AUD.",
+  "value": {
+   "value_text": "International bachelor annual tuition (2026): Business AUD 52500, STEM AUD 57100, Arts AUD 45100.",
+   "number_min": 45100,
+   "number_max": 57100,
+   "unit": "AUD/year",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://universityreviews.com.au/lowest-tuition-fees/",
+    "quote": "Adelaide University† $52,500 $57,100 $45,100",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Technology Sydney",
+  "name_uz": "Sidney texnologiya universiteti (UTS)",
+  "city": "Sydney",
+  "website": "https://www.uts.edu.au/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.uts.edu.au/; xalqaro qabul sahifasi: https://www.uts.edu.au/future-students/international",
+  "value": {
+   "value_text": "https://www.uts.edu.au/future-students/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Technology_Sydney",
+    "quote": "Website uts.edu.au",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Technology Sydney",
+  "name_uz": "Sidney texnologiya universiteti (UTS)",
+  "city": "Sydney",
+  "website": "https://www.uts.edu.au/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 87-o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 87,
+   "number_max": 87,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Technology_Sydney",
+    "quote": "QS World [ 79 ] =87 (2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Technology Sydney",
+  "name_uz": "Sidney texnologiya universiteti (UTS)",
+  "city": "Sydney",
+  "website": "https://www.uts.edu.au/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: biznes, muhandislik, IT/kompyuter fanlari, tibbiyot, huquq, tabiiy fanlar, san'at, ijtimoiy fanlar.",
+  "value": {
+   "value_text": "Fields: business, engineering, it, medicine, law, natural_sciences, arts, social_sciences",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "engineering",
+    "it",
+    "medicine",
+    "law",
+    "natural_sciences",
+    "arts",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Technology_Sydney",
+    "quote": "UTS Business School Faculty of Design and Society Faculty of Engineering and Information Technology Faculty of Health Graduate Research School Faculty of Law Faculty of Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Technology Sydney",
+  "name_uz": "Sidney texnologiya universiteti (UTS)",
+  "city": "Sydney",
+  "website": "https://www.uts.edu.au/",
+  "attribute": "programs",
+  "value_uz": "Asosiy dasturlar (ingliz tilida): Bachelor of Engineering (Honours) (EN); Bachelor of Information Technology (EN); Bachelor of Computing Science (Honours) (EN); Bachelor of Business (EN); Bachelor of Design (EN); Bachelor of Laws (EN); Bachelor of Nursing (EN); Bachelor of Science (EN).",
+  "value": {
+   "value_text": "Main programmes (EN): Bachelor of Engineering (Honours) (EN); Bachelor of Information Technology (EN); Bachelor of Computing Science (Honours) (EN); Bachelor of Business (EN); Bachelor of Design (EN); Bachelor of Laws (EN); Bachelor of Nursing (EN); Bachelor of Science (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Engineering (Honours) (EN)",
+    "Bachelor of Information Technology (EN)",
+    "Bachelor of Computing Science (Honours) (EN)",
+    "Bachelor of Business (EN)",
+    "Bachelor of Design (EN)",
+    "Bachelor of Laws (EN)",
+    "Bachelor of Nursing (EN)",
+    "Bachelor of Science (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Technology_Sydney",
+    "quote": "UTS Business School Faculty of Design and Society Faculty of Engineering and Information Technology Faculty of Health Graduate Research School Faculty of Law Faculty of Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Technology Sydney",
+  "name_uz": "Sidney texnologiya universiteti (UTS)",
+  "city": "Sydney",
+  "website": "https://www.uts.edu.au/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavrlar uchun yillik o'qish to'lovi (2026 (2027 narxi hali e'lon qilinmagan)  8 fan to'liq yuklama): Business 48 816 AUD  STEM 54 770 AUD  Arts 43 900 AUD.",
+  "value": {
+   "value_text": "International bachelor annual tuition (2026): Business AUD 48816, STEM AUD 54770, Arts AUD 43900.",
+   "number_min": 43900,
+   "number_max": 54770,
+   "unit": "AUD/year",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://universityreviews.com.au/lowest-tuition-fees/",
+    "quote": "University of Technology Sydney† $48,816 $54,770 $43,900",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Macquarie University",
+  "name_uz": "Makkuori universiteti",
+  "city": "Sydney",
+  "website": "https://www.mq.edu.au/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.mq.edu.au/; xalqaro qabul sahifasi: https://www.mq.edu.au/study/international-students",
+  "value": {
+   "value_text": "https://www.mq.edu.au/study/international-students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Macquarie_University",
+    "quote": "Website mq.edu.au",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Macquarie University",
+  "name_uz": "Makkuori universiteti",
+  "city": "Sydney",
+  "website": "https://www.mq.edu.au/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 138-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 138,
+   "number_max": 138,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Macquarie_University",
+    "quote": "QS World [ 84 ] =138 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Macquarie University",
+  "name_uz": "Makkuori universiteti",
+  "city": "Sydney",
+  "website": "https://www.mq.edu.au/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: gumanitar fanlar, ijtimoiy fanlar, biznes, tibbiyot, tabiiy fanlar, muhandislik, IT/kompyuter fanlari.",
+  "value": {
+   "value_text": "Fields: humanities, social_sciences, business, medicine, natural_sciences, engineering, it",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "social_sciences",
+    "business",
+    "medicine",
+    "natural_sciences",
+    "engineering",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Macquarie_University",
+    "quote": "faculties : arts, business, medicine & health, and science & engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Macquarie University",
+  "name_uz": "Makkuori universiteti",
+  "city": "Sydney",
+  "website": "https://www.mq.edu.au/",
+  "attribute": "programs",
+  "value_uz": "Asosiy dasturlar (ingliz tilida): Bachelor of Commerce (EN); Bachelor of Business Analytics (EN); Bachelor of Information Technology (EN); Bachelor of Engineering (Honours) (EN); Bachelor of Science (EN); Bachelor of Arts (EN); Bachelor of Psychology (EN); Bachelor of Laws (EN).",
+  "value": {
+   "value_text": "Main programmes (EN): Bachelor of Commerce (EN); Bachelor of Business Analytics (EN); Bachelor of Information Technology (EN); Bachelor of Engineering (Honours) (EN); Bachelor of Science (EN); Bachelor of Arts (EN); Bachelor of Psychology (EN); Bachelor of Laws (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Commerce (EN)",
+    "Bachelor of Business Analytics (EN)",
+    "Bachelor of Information Technology (EN)",
+    "Bachelor of Engineering (Honours) (EN)",
+    "Bachelor of Science (EN)",
+    "Bachelor of Arts (EN)",
+    "Bachelor of Psychology (EN)",
+    "Bachelor of Laws (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Macquarie_University",
+    "quote": "faculties : arts, business, medicine & health, and science & engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Macquarie University",
+  "name_uz": "Makkuori universiteti",
+  "city": "Sydney",
+  "website": "https://www.mq.edu.au/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavrlar uchun yillik o'qish to'lovi (2027  8 fan to'liq yuklama): Business 46 900 AUD  STEM 46 900 AUD  Arts 41 200 AUD.",
+  "value": {
+   "value_text": "International bachelor annual tuition (2027): Business AUD 46900, STEM AUD 46900, Arts AUD 41200.",
+   "number_min": 41200,
+   "number_max": 46900,
+   "unit": "AUD/year",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://universityreviews.com.au/lowest-tuition-fees/",
+    "quote": "Macquarie University $46,900 $46,900 $41,200",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "RMIT University",
+  "name_uz": "RMIT universiteti",
+  "city": "Melbourne",
+  "website": "https://www.rmit.edu.au/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.rmit.edu.au/; xalqaro qabul sahifasi: https://www.rmit.edu.au/study-with-us/international-students",
+  "value": {
+   "value_text": "https://www.rmit.edu.au/study-with-us/international-students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/RMIT_University",
+    "quote": "Website rmit.edu.au",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "RMIT University",
+  "name_uz": "RMIT universiteti",
+  "city": "Melbourne",
+  "website": "https://www.rmit.edu.au/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 125-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 125,
+   "number_max": 125,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/RMIT_University",
+    "quote": "QS World [ 86 ] 125 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "RMIT University",
+  "name_uz": "RMIT universiteti",
+  "city": "Melbourne",
+  "website": "https://www.rmit.edu.au/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: san'at, muhandislik, IT/kompyuter fanlari, biznes, tabiiy fanlar, ijtimoiy fanlar.",
+  "value": {
+   "value_text": "Fields: arts, engineering, it, business, natural_sciences, social_sciences",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "arts",
+    "engineering",
+    "it",
+    "business",
+    "natural_sciences",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/RMIT_University",
+    "quote": "orld for art and design subjects in the QS World University Rankings .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "RMIT University",
+  "name_uz": "RMIT universiteti",
+  "city": "Melbourne",
+  "website": "https://www.rmit.edu.au/",
+  "attribute": "programs",
+  "value_uz": "Asosiy dasturlar (ingliz tilida): Bachelor of Design (Communication Design) (EN); Bachelor of Fashion (Design) (Honours) (EN); Bachelor of Engineering (Honours) (EN); Bachelor of Information Technology (EN); Bachelor of Computer Science (EN); Bachelor of Business (EN); Bachelor of Architectural Design (EN).",
+  "value": {
+   "value_text": "Main programmes (EN): Bachelor of Design (Communication Design) (EN); Bachelor of Fashion (Design) (Honours) (EN); Bachelor of Engineering (Honours) (EN); Bachelor of Information Technology (EN); Bachelor of Computer Science (EN); Bachelor of Business (EN); Bachelor of Architectural Design (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Design (Communication Design) (EN)",
+    "Bachelor of Fashion (Design) (Honours) (EN)",
+    "Bachelor of Engineering (Honours) (EN)",
+    "Bachelor of Information Technology (EN)",
+    "Bachelor of Computer Science (EN)",
+    "Bachelor of Business (EN)",
+    "Bachelor of Architectural Design (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/RMIT_University",
+    "quote": "orld for art and design subjects in the QS World University Rankings .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "RMIT University",
+  "name_uz": "RMIT universiteti",
+  "city": "Melbourne",
+  "website": "https://www.rmit.edu.au/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavrlar uchun yillik o'qish to'lovi (2027  8 fan to'liq yuklama): Business 47 040 AUD  STEM 48 960 AUD  Arts 41 280 AUD.",
+  "value": {
+   "value_text": "International bachelor annual tuition (2027): Business AUD 47040, STEM AUD 48960, Arts AUD 41280.",
+   "number_min": 41280,
+   "number_max": 48960,
+   "unit": "AUD/year",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://universityreviews.com.au/lowest-tuition-fees/",
+    "quote": "RMIT University $47,040 $48,960 $41,280",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Queensland University of Technology",
+  "name_uz": "Kvinslend texnologiya universiteti (QUT)",
+  "city": "Brisbane",
+  "website": "https://www.qut.edu.au/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.qut.edu.au/; xalqaro qabul sahifasi: https://www.qut.edu.au/international",
+  "value": {
+   "value_text": "https://www.qut.edu.au/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Queensland_University_of_Technology",
+    "quote": "Website qut.edu.au",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Queensland University of Technology",
+  "name_uz": "Kvinslend texnologiya universiteti (QUT)",
+  "city": "Brisbane",
+  "website": "https://www.qut.edu.au/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 226-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 226,
+   "number_max": 226,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Queensland_University_of_Technology",
+    "quote": "QS World [ 51 ] 226 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Queensland University of Technology",
+  "name_uz": "Kvinslend texnologiya universiteti (QUT)",
+  "city": "Brisbane",
+  "website": "https://www.qut.edu.au/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: biznes, pedagogika, muhandislik, IT/kompyuter fanlari, tabiiy fanlar, ijtimoiy fanlar, huquq, san'at.",
+  "value": {
+   "value_text": "Fields: business, education, engineering, it, natural_sciences, social_sciences, law, arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "education",
+    "engineering",
+    "it",
+    "natural_sciences",
+    "social_sciences",
+    "law",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Queensland_University_of_Technology",
+    "quote": "This included the School of Psychology and Counselling and the School of public health and social work, as well as some business, science, and information technology subjects",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Queensland University of Technology",
+  "name_uz": "Kvinslend texnologiya universiteti (QUT)",
+  "city": "Brisbane",
+  "website": "https://www.qut.edu.au/",
+  "attribute": "programs",
+  "value_uz": "Asosiy dasturlar (ingliz tilida): Bachelor of Business (EN); Bachelor of Information Technology (EN); Bachelor of Engineering (Honours) (EN); Bachelor of Science (EN); Bachelor of Laws (Honours) (EN); Bachelor of Design (EN); Bachelor of Education (EN).",
+  "value": {
+   "value_text": "Main programmes (EN): Bachelor of Business (EN); Bachelor of Information Technology (EN); Bachelor of Engineering (Honours) (EN); Bachelor of Science (EN); Bachelor of Laws (Honours) (EN); Bachelor of Design (EN); Bachelor of Education (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Business (EN)",
+    "Bachelor of Information Technology (EN)",
+    "Bachelor of Engineering (Honours) (EN)",
+    "Bachelor of Science (EN)",
+    "Bachelor of Laws (Honours) (EN)",
+    "Bachelor of Design (EN)",
+    "Bachelor of Education (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Queensland_University_of_Technology",
+    "quote": "This included the School of Psychology and Counselling and the School of public health and social work, as well as some business, science, and information technology subjects",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Queensland University of Technology",
+  "name_uz": "Kvinslend texnologiya universiteti (QUT)",
+  "city": "Brisbane",
+  "website": "https://www.qut.edu.au/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavrlar uchun yillik o'qish to'lovi (2027  8 fan to'liq yuklama): Business 46 800 AUD  STEM 50 200 AUD  Arts 41 900 AUD.",
+  "value": {
+   "value_text": "International bachelor annual tuition (2027): Business AUD 46800, STEM AUD 50200, Arts AUD 41900.",
+   "number_min": 41900,
+   "number_max": 50200,
+   "unit": "AUD/year",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://universityreviews.com.au/lowest-tuition-fees/",
+    "quote": "Queensland University of Technology $46,800 $50,200 $41,900",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Deakin University",
+  "name_uz": "Dikin universiteti",
+  "city": "Geelong",
+  "website": "https://www.deakin.edu.au/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.deakin.edu.au/; xalqaro qabul sahifasi: https://www.deakin.edu.au/international-students",
+  "value": {
+   "value_text": "https://www.deakin.edu.au/international-students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Deakin_University",
+    "quote": "Website deakin.edu.au",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Deakin University",
+  "name_uz": "Dikin universiteti",
+  "city": "Geelong",
+  "website": "https://www.deakin.edu.au/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 227-o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 227,
+   "number_max": 227,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Deakin_University",
+    "quote": "QS World [ 65 ] 227 (2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Deakin University",
+  "name_uz": "Dikin universiteti",
+  "city": "Geelong",
+  "website": "https://www.deakin.edu.au/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: tibbiyot, biznes, muhandislik, IT/kompyuter fanlari, tabiiy fanlar, ijtimoiy fanlar, gumanitar fanlar, huquq, pedagogika, san'at.",
+  "value": {
+   "value_text": "Fields: medicine, business, engineering, it, natural_sciences, social_sciences, humanities, law, education, arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine",
+    "business",
+    "engineering",
+    "it",
+    "natural_sciences",
+    "social_sciences",
+    "humanities",
+    "law",
+    "education",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Deakin_University",
+    "quote": "The Faculty of Health has the School of Medicine, along with schools covering nursing and midwifery, exercise and nutrition sciences, psychology",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Deakin University",
+  "name_uz": "Dikin universiteti",
+  "city": "Geelong",
+  "website": "https://www.deakin.edu.au/",
+  "attribute": "programs",
+  "value_uz": "Asosiy dasturlar (ingliz tilida): Bachelor of Commerce (EN); Bachelor of Information Technology (EN); Bachelor of Cyber Security (EN); Bachelor of Engineering (Honours) (EN); Bachelor of Nursing (EN); Bachelor of Psychological Science (EN); Bachelor of Laws (EN).",
+  "value": {
+   "value_text": "Main programmes (EN): Bachelor of Commerce (EN); Bachelor of Information Technology (EN); Bachelor of Cyber Security (EN); Bachelor of Engineering (Honours) (EN); Bachelor of Nursing (EN); Bachelor of Psychological Science (EN); Bachelor of Laws (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Commerce (EN)",
+    "Bachelor of Information Technology (EN)",
+    "Bachelor of Cyber Security (EN)",
+    "Bachelor of Engineering (Honours) (EN)",
+    "Bachelor of Nursing (EN)",
+    "Bachelor of Psychological Science (EN)",
+    "Bachelor of Laws (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Deakin_University",
+    "quote": "The Faculty of Health has the School of Medicine, along with schools covering nursing and midwifery, exercise and nutrition sciences, psychology",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Deakin University",
+  "name_uz": "Dikin universiteti",
+  "city": "Geelong",
+  "website": "https://www.deakin.edu.au/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavrlar uchun yillik o'qish to'lovi (2027  8 fan to'liq yuklama): Business 45 200 AUD  STEM 46 800 AUD  Arts 38 200 AUD.",
+  "value": {
+   "value_text": "International bachelor annual tuition (2027): Business AUD 45200, STEM AUD 46800, Arts AUD 38200.",
+   "number_min": 38200,
+   "number_max": 46800,
+   "unit": "AUD/year",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://universityreviews.com.au/lowest-tuition-fees/",
+    "quote": "Deakin University $45,200 $46,800 $38,200",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Curtin University",
+  "name_uz": "Kertin universiteti",
+  "city": "Perth",
+  "website": "https://www.curtin.edu.au/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.curtin.edu.au/; xalqaro qabul sahifasi: https://www.curtin.edu.au/study/international-students/",
+  "value": {
+   "value_text": "https://www.curtin.edu.au/study/international-students/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Curtin_University",
+    "quote": "Website curtin.edu.au",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Curtin University",
+  "name_uz": "Kertin universiteti",
+  "city": "Perth",
+  "website": "https://www.curtin.edu.au/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 183-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 183,
+   "number_max": 183,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Curtin_University",
+    "quote": "QS World [ 95 ] 183 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Curtin University",
+  "name_uz": "Kertin universiteti",
+  "city": "Perth",
+  "website": "https://www.curtin.edu.au/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: biznes, huquq, tibbiyot, muhandislik, tabiiy fanlar, gumanitar fanlar, IT/kompyuter fanlari.",
+  "value": {
+   "value_text": "Fields: business, law, medicine, engineering, natural_sciences, humanities, it",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "law",
+    "medicine",
+    "engineering",
+    "natural_sciences",
+    "humanities",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Curtin_University",
+    "quote": "Faculty of Business and Law School of Accounting, Economics and Finance School of Management and Marketing Curtin Law School Faculty of Health Sciences Curtin Medical School",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Curtin University",
+  "name_uz": "Kertin universiteti",
+  "city": "Perth",
+  "website": "https://www.curtin.edu.au/",
+  "attribute": "programs",
+  "value_uz": "Asosiy dasturlar (ingliz tilida): Bachelor of Commerce (EN); Bachelor of Engineering (Honours) (EN); Bachelor of Computing (EN); Bachelor of Science (Mining/Geology) (EN); Bachelor of Laws (EN); Bachelor of Nursing (EN).",
+  "value": {
+   "value_text": "Main programmes (EN): Bachelor of Commerce (EN); Bachelor of Engineering (Honours) (EN); Bachelor of Computing (EN); Bachelor of Science (Mining/Geology) (EN); Bachelor of Laws (EN); Bachelor of Nursing (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Commerce (EN)",
+    "Bachelor of Engineering (Honours) (EN)",
+    "Bachelor of Computing (EN)",
+    "Bachelor of Science (Mining/Geology) (EN)",
+    "Bachelor of Laws (EN)",
+    "Bachelor of Nursing (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Curtin_University",
+    "quote": "Faculty of Business and Law School of Accounting, Economics and Finance School of Management and Marketing Curtin Law School Faculty of Health Sciences Curtin Medical School",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Curtin University",
+  "name_uz": "Kertin universiteti",
+  "city": "Perth",
+  "website": "https://www.curtin.edu.au/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavrlar uchun yillik o'qish to'lovi (2027  8 fan to'liq yuklama): Business 41 146 AUD  STEM 47 652 AUD  Arts 41 158 AUD.",
+  "value": {
+   "value_text": "International bachelor annual tuition (2027): Business AUD 41146, STEM AUD 47652, Arts AUD 41158.",
+   "number_min": 41146,
+   "number_max": 47652,
+   "unit": "AUD/year",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://universityreviews.com.au/lowest-tuition-fees/",
+    "quote": "Curtin University $41,146 $47,652 $41,158",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Griffith University",
+  "name_uz": "Griffit universiteti",
+  "city": "Brisbane / Gold Coast",
+  "website": "https://www.griffith.edu.au/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.griffith.edu.au/; xalqaro qabul sahifasi: https://www.griffith.edu.au/international",
+  "value": {
+   "value_text": "https://www.griffith.edu.au/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Griffith_University",
+    "quote": "Website griffith.edu.au",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Griffith University",
+  "name_uz": "Griffit universiteti",
+  "city": "Brisbane / Gold Coast",
+  "website": "https://www.griffith.edu.au/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 230-o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 230,
+   "number_max": 230,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Griffith_University",
+    "quote": "QS World [ 34 ] 230 (2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Griffith University",
+  "name_uz": "Griffit universiteti",
+  "city": "Brisbane / Gold Coast",
+  "website": "https://www.griffith.edu.au/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: gumanitar fanlar, tabiiy fanlar, huquq, pedagogika, san'at, biznes, tibbiyot, muhandislik, IT/kompyuter fanlari.",
+  "value": {
+   "value_text": "Fields: humanities, natural_sciences, law, education, arts, business, medicine, engineering, it",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "natural_sciences",
+    "law",
+    "education",
+    "arts",
+    "business",
+    "medicine",
+    "engineering",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Griffith_University",
+    "quote": "schools: Australian Environmental Studies, Humanities , Modern Asian Studies, and Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Griffith University",
+  "name_uz": "Griffit universiteti",
+  "city": "Brisbane / Gold Coast",
+  "website": "https://www.griffith.edu.au/",
+  "attribute": "programs",
+  "value_uz": "Asosiy dasturlar (ingliz tilida): Bachelor of Business (EN); Bachelor of Information Technology (EN); Bachelor of Engineering (Honours) (EN); Bachelor of Nursing (EN); Bachelor of Laws (EN); Bachelor of Environmental Science (EN).",
+  "value": {
+   "value_text": "Main programmes (EN): Bachelor of Business (EN); Bachelor of Information Technology (EN); Bachelor of Engineering (Honours) (EN); Bachelor of Nursing (EN); Bachelor of Laws (EN); Bachelor of Environmental Science (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Business (EN)",
+    "Bachelor of Information Technology (EN)",
+    "Bachelor of Engineering (Honours) (EN)",
+    "Bachelor of Nursing (EN)",
+    "Bachelor of Laws (EN)",
+    "Bachelor of Environmental Science (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Griffith_University",
+    "quote": "schools: Australian Environmental Studies, Humanities , Modern Asian Studies, and Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "Griffith University",
+  "name_uz": "Griffit universiteti",
+  "city": "Brisbane / Gold Coast",
+  "website": "https://www.griffith.edu.au/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavrlar uchun yillik o'qish to'lovi (2026 (2027 narxi hali e'lon qilinmagan)  8 fan to'liq yuklama): Business 35 000 AUD  STEM 43 500 AUD  Arts 35 000 AUD.",
+  "value": {
+   "value_text": "International bachelor annual tuition (2026): Business AUD 35000, STEM AUD 43500, Arts AUD 35000.",
+   "number_min": 35000,
+   "number_max": 43500,
+   "unit": "AUD/year",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://universityreviews.com.au/lowest-tuition-fees/",
+    "quote": "Griffith University† $35,000 $43,500 $35,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "La Trobe University",
+  "name_uz": "La Trob universiteti",
+  "city": "Melbourne",
+  "website": "https://www.latrobe.edu.au/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.latrobe.edu.au/; xalqaro qabul sahifasi: https://www.latrobe.edu.au/international",
+  "value": {
+   "value_text": "https://www.latrobe.edu.au/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/La_Trobe_University",
+    "quote": "Website latrobe.edu.au",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "La Trobe University",
+  "name_uz": "La Trob universiteti",
+  "city": "Melbourne",
+  "website": "https://www.latrobe.edu.au/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 233-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 233,
+   "number_max": 233,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/La_Trobe_University",
+    "quote": "QS World [ 95 ] =233 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "La Trobe University",
+  "name_uz": "La Trob universiteti",
+  "city": "Melbourne",
+  "website": "https://www.latrobe.edu.au/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: qishloq xo'jaligi, tibbiyot, biznes, IT/kompyuter fanlari, muhandislik, tabiiy fanlar, ijtimoiy fanlar, gumanitar fanlar.",
+  "value": {
+   "value_text": "Fields: agriculture, medicine, business, it, engineering, natural_sciences, social_sciences, humanities",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "agriculture",
+    "medicine",
+    "business",
+    "it",
+    "engineering",
+    "natural_sciences",
+    "social_sciences",
+    "humanities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/La_Trobe_University",
+    "quote": "The university is made up of 10 schools, offering courses at all levels: [ 73 ] School of Agriculture, Biomedicine and Environment School of Allied Health, Human Services and Sport School of Business School of Computing, Engineering and Ma",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "La Trobe University",
+  "name_uz": "La Trob universiteti",
+  "city": "Melbourne",
+  "website": "https://www.latrobe.edu.au/",
+  "attribute": "programs",
+  "value_uz": "Asosiy dasturlar (ingliz tilida): Bachelor of Business (EN); Bachelor of Computer Science (EN); Bachelor of Information Technology (EN); Bachelor of Biomedicine (EN); Bachelor of Agriculture (EN); Bachelor of Nursing (EN).",
+  "value": {
+   "value_text": "Main programmes (EN): Bachelor of Business (EN); Bachelor of Computer Science (EN); Bachelor of Information Technology (EN); Bachelor of Biomedicine (EN); Bachelor of Agriculture (EN); Bachelor of Nursing (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Business (EN)",
+    "Bachelor of Computer Science (EN)",
+    "Bachelor of Information Technology (EN)",
+    "Bachelor of Biomedicine (EN)",
+    "Bachelor of Agriculture (EN)",
+    "Bachelor of Nursing (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/La_Trobe_University",
+    "quote": "The university is made up of 10 schools, offering courses at all levels: [ 73 ] School of Agriculture, Biomedicine and Environment School of Allied Health, Human Services and Sport School of Business School of Computing, Engineering and Ma",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "La Trobe University",
+  "name_uz": "La Trob universiteti",
+  "city": "Melbourne",
+  "website": "https://www.latrobe.edu.au/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavrlar uchun yillik o'qish to'lovi (2027  8 fan to'liq yuklama): Business 43 000 AUD  STEM 43 000 AUD  Arts 35 800 AUD.",
+  "value": {
+   "value_text": "International bachelor annual tuition (2027): Business AUD 43000, STEM AUD 43000, Arts AUD 35800.",
+   "number_min": 35800,
+   "number_max": 43000,
+   "unit": "AUD/year",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://universityreviews.com.au/lowest-tuition-fees/",
+    "quote": "La Trobe University $43,000 $43,000 $35,800",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Wollongong",
+  "name_uz": "Vollongong universiteti",
+  "city": "Wollongong",
+  "website": "https://www.uow.edu.au/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.uow.edu.au/; xalqaro qabul sahifasi: https://www.uow.edu.au/study/international/",
+  "value": {
+   "value_text": "https://www.uow.edu.au/study/international/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Wollongong",
+    "quote": "Website uow .edu .au",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Wollongong",
+  "name_uz": "Vollongong universiteti",
+  "city": "Wollongong",
+  "website": "https://www.uow.edu.au/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 184-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 184,
+   "number_max": 184,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Wollongong",
+    "quote": "QS World [ 48 ] =184 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Wollongong",
+  "name_uz": "Vollongong universiteti",
+  "city": "Wollongong",
+  "website": "https://www.uow.edu.au/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: gumanitar fanlar, ijtimoiy fanlar, biznes, muhandislik, IT/kompyuter fanlari, tabiiy fanlar, tibbiyot.",
+  "value": {
+   "value_text": "Fields: humanities, social_sciences, business, engineering, it, natural_sciences, medicine",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "social_sciences",
+    "business",
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Wollongong",
+    "quote": "the Faculty of the Arts, Society & Business, the Faculty of Engineering & Information Sciences, and the Faculty of Science, Medicine & Health",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Wollongong",
+  "name_uz": "Vollongong universiteti",
+  "city": "Wollongong",
+  "website": "https://www.uow.edu.au/",
+  "attribute": "programs",
+  "value_uz": "Asosiy dasturlar (ingliz tilida): Bachelor of Commerce (EN); Bachelor of Engineering (Honours) (EN); Bachelor of Computer Science (EN); Bachelor of Information Technology (EN); Bachelor of Science (EN); Bachelor of Nursing (EN).",
+  "value": {
+   "value_text": "Main programmes (EN): Bachelor of Commerce (EN); Bachelor of Engineering (Honours) (EN); Bachelor of Computer Science (EN); Bachelor of Information Technology (EN); Bachelor of Science (EN); Bachelor of Nursing (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Commerce (EN)",
+    "Bachelor of Engineering (Honours) (EN)",
+    "Bachelor of Computer Science (EN)",
+    "Bachelor of Information Technology (EN)",
+    "Bachelor of Science (EN)",
+    "Bachelor of Nursing (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Wollongong",
+    "quote": "the Faculty of the Arts, Society & Business, the Faculty of Engineering & Information Sciences, and the Faculty of Science, Medicine & Health",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Wollongong",
+  "name_uz": "Vollongong universiteti",
+  "city": "Wollongong",
+  "website": "https://www.uow.edu.au/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavrlar uchun yillik o'qish to'lovi (2026 (2027 narxi hali e'lon qilinmagan)  8 fan to'liq yuklama): Business 38 976 AUD  STEM 48 768 AUD  Arts 37 584 AUD.",
+  "value": {
+   "value_text": "International bachelor annual tuition (2026): Business AUD 38976, STEM AUD 48768, Arts AUD 37584.",
+   "number_min": 37584,
+   "number_max": 48768,
+   "unit": "AUD/year",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://universityreviews.com.au/lowest-tuition-fees/",
+    "quote": "University of Wollongong† $38,976 $48,768 $37,584",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Newcastle",
+  "name_uz": "Nyukasl universiteti (Avstraliya)",
+  "city": "Newcastle",
+  "website": "https://www.newcastle.edu.au/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.newcastle.edu.au/; xalqaro qabul sahifasi: https://www.newcastle.edu.au/international",
+  "value": {
+   "value_text": "https://www.newcastle.edu.au/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Newcastle_(Australia)",
+    "quote": "Website newcastle.edu.au",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Newcastle",
+  "name_uz": "Nyukasl universiteti (Avstraliya)",
+  "city": "Newcastle",
+  "website": "https://www.newcastle.edu.au/",
+  "attribute": "world_ranking",
+  "value_uz": "QS World University Rankings (so'nggi nashr) reytingida 227-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 227,
+   "number_max": 227,
+   "unit": "rank",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Newcastle_(Australia)",
+    "quote": "QS World [ 75 ] =227 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Newcastle",
+  "name_uz": "Nyukasl universiteti (Avstraliya)",
+  "city": "Newcastle",
+  "website": "https://www.newcastle.edu.au/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro talabalar uchun yo'nalishlar: san'at, huquq, muhandislik, biznes, tabiiy fanlar, tibbiyot, pedagogika.",
+  "value": {
+   "value_text": "Fields: arts, law, engineering, business, natural_sciences, medicine, education",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "arts",
+    "law",
+    "engineering",
+    "business",
+    "natural_sciences",
+    "medicine",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Newcastle_(Australia)",
+    "quote": "The School of Music and Conservatorium is located in the Civic Theatre precinct, the School of Law, Legal Centre, the School of Creative Industr",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Newcastle",
+  "name_uz": "Nyukasl universiteti (Avstraliya)",
+  "city": "Newcastle",
+  "website": "https://www.newcastle.edu.au/",
+  "attribute": "programs",
+  "value_uz": "Asosiy dasturlar (ingliz tilida): Bachelor of Engineering (Honours) (EN); Bachelor of Business (EN); Bachelor of Laws (EN); Bachelor of Science (EN); Bachelor of Nursing (EN); Bachelor of Medical Science / Doctor of Medicine (Joint Medical Program) (EN).",
+  "value": {
+   "value_text": "Main programmes (EN): Bachelor of Engineering (Honours) (EN); Bachelor of Business (EN); Bachelor of Laws (EN); Bachelor of Science (EN); Bachelor of Nursing (EN); Bachelor of Medical Science / Doctor of Medicine (Joint Medical Program) (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor of Engineering (Honours) (EN)",
+    "Bachelor of Business (EN)",
+    "Bachelor of Laws (EN)",
+    "Bachelor of Science (EN)",
+    "Bachelor of Nursing (EN)",
+    "Bachelor of Medical Science / Doctor of Medicine (Joint Medical Program) (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Newcastle_(Australia)",
+    "quote": "The School of Music and Conservatorium is located in the Civic Theatre precinct, the School of Law, Legal Centre, the School of Creative Industr",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AU",
+  "name": "University of Newcastle",
+  "name_uz": "Nyukasl universiteti (Avstraliya)",
+  "city": "Newcastle",
+  "website": "https://www.newcastle.edu.au/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavrlar uchun yillik o'qish to'lovi (2027  8 fan to'liq yuklama): Business 42 567 AUD  STEM 49 030 AUD  Arts 38 273 AUD.",
+  "value": {
+   "value_text": "International bachelor annual tuition (2027): Business AUD 42567, STEM AUD 49030, Arts AUD 38273.",
+   "number_min": 38273,
+   "number_max": 49030,
+   "unit": "AUD/year",
+   "currency": "AUD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://universityreviews.com.au/lowest-tuition-fees/",
+    "quote": "University of Newcastle $42,567 $49,030 $38,273",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,768 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "IE",
+  "name": "Government of Ireland International Education Scholarship (GOI-IES)",
+  "name_uz": "Irlandiya hukumati xalqaro ta'lim stipendiyasi (GOI-IES)",
+  "website": "https://hea.ie/policy/internationalisation/goi-ies/",
+  "provider": "Higher Education Authority (HEA), Government of Ireland",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Irlandiya hukumati; Oliy ta'lim boshqarmasi (HEA) boshqaradi, Irlandiya OTMlari bilan hamkorlikda.",
+  "value": {
+   "value_text": "Government of Ireland / HEA",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://hea.ie/policy/internationalisation/goi-ies/",
+    "quote": "The programme is funded by the Government of Ireland in partnership with Irish higher education institutions (HEIs) and managed by the Higher Education Authority (HEA).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IE",
+  "name": "Government of Ireland International Education Scholarship (GOI-IES)",
+  "name_uz": "Irlandiya hukumati xalqaro ta'lim stipendiyasi (GOI-IES)",
+  "website": "https://hea.ie/policy/internationalisation/goi-ies/",
+  "provider": "Higher Education Authority (HEA), Government of Ireland",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://hea.ie/policy/internationalisation/goi-ies/",
+  "value": {
+   "value_text": "https://hea.ie/policy/internationalisation/goi-ies/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://hea.ie/policy/internationalisation/goi-ies/",
+    "quote": "Information on the 2027 call will be published on this webpage in due course.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IE",
+  "name": "Government of Ireland International Education Scholarship (GOI-IES)",
+  "name_uz": "Irlandiya hukumati xalqaro ta'lim stipendiyasi (GOI-IES)",
+  "website": "https://hea.ie/policy/internationalisation/goi-ies/",
+  "provider": "Higher Education Authority (HEA), Government of Ireland",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: 1 yil uchun o'qish to'lovidan to'liq ozod qilish + 10 000 EUR stipendiya.",
+  "value": {
+   "value_text": "full (fee waiver + EUR 10,000)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tcd.ie/study/international/scholarships/postgraduate/goi/",
+    "quote": "Scholarships provide a full tuition fee waiver and a €10,000 annual stipend to support living costs.",
+    "language": "en"
+   },
+   {
+    "url": "https://hea.ie/assets/uploads/2026/01/2026-GOI-IES-Call-Document.pdf",
+    "quote": "The scholarships amount to €10,000 for one year of study",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IE",
+  "name": "Government of Ireland International Education Scholarship (GOI-IES)",
+  "name_uz": "Irlandiya hukumati xalqaro ta'lim stipendiyasi (GOI-IES)",
+  "website": "https://hea.ie/policy/internationalisation/goi-ies/",
+  "provider": "Higher Education Authority (HEA), Government of Ireland",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "10 000 EUR stipendiya (1 o'quv yili) + to'liq o'qish to'lovi chegirmasi.",
+  "value": {
+   "value_text": "EUR 10,000 stipend + full fee waiver",
+   "number_min": 10000,
+   "number_max": 10000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://hea.ie/assets/uploads/2026/01/2026-GOI-IES-Call-Document.pdf",
+    "quote": "The scholarships amount to €10,000 for one year of study",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IE",
+  "name": "Government of Ireland International Education Scholarship (GOI-IES)",
+  "name_uz": "Irlandiya hukumati xalqaro ta'lim stipendiyasi (GOI-IES)",
+  "website": "https://hea.ie/policy/internationalisation/goi-ies/",
+  "provider": "Higher Education Authority (HEA), Government of Ireland",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "NFQ 9–10 darajalar: taught magistratura, postgraduate diploma, tadqiqot magistraturasi yoki PhD (kamida 1 yillik, to'liq kunlik).",
+  "value": {
+   "value_text": "master, phd",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://hea.ie/policy/internationalisation/goi-ies/",
+    "quote": "wish to study at National Framework of Qualifications (NFQ) levels 9 or 10 (master’s, postgraduate diploma or PhD) in Ireland.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IE",
+  "name": "Government of Ireland International Education Scholarship (GOI-IES)",
+  "name_uz": "Irlandiya hukumati xalqaro ta'lim stipendiyasi (GOI-IES)",
+  "website": "https://hea.ie/policy/internationalisation/goi-ies/",
+  "provider": "Higher Education Authority (HEA), Government of Ireland",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": "all",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://hea.ie/policy/internationalisation/goi-ies/",
+    "quote": "The GOI-IES is a highly competitive scheme that attracts a large number of applications each year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IE",
+  "name": "Government of Ireland International Education Scholarship (GOI-IES)",
+  "name_uz": "Irlandiya hukumati xalqaro ta'lim stipendiyasi (GOI-IES)",
+  "website": "https://hea.ie/policy/internationalisation/goi-ies/",
+  "provider": "Higher Education Authority (HEA), Government of Ireland",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — HEA qoidasi: EI/EEA, Shveytsariya va Buyuk Britaniyadan tashqari domitsil (Rossiya va Belarus fuqarolari bundan mustasno). Diqqat: ayrim OTMlar (masalan, TCD) qo'shimcha ravishda faqat Jahon banki past/o'rtadan past daromadli mamlakatlarni qabul qiladi — OTM shartini tekshiring.",
+  "value": {
+   "value_text": "Open: domicile outside EU/EEA/CH/UK (not Russian/Belarusian); some HEIs add income-group criteria.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://hea.ie/assets/uploads/2026/01/2026-GOI-IES-Call-Document.pdf",
+    "quote": "Have a domiciliary of origin outside the EU/EEA, Switzerland and the United Kingdom.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tcd.ie/study/international/scholarships/postgraduate/goi/",
+    "quote": "Applicants have a domicile of origin in a World Bank classified Low or Lower-Middle Income Country.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IE",
+  "name": "Government of Ireland International Education Scholarship (GOI-IES)",
+  "name_uz": "Irlandiya hukumati xalqaro ta'lim stipendiyasi (GOI-IES)",
+  "website": "https://hea.ie/policy/internationalisation/goi-ies/",
+  "provider": "Higher Education Authority (HEA), Government of Ireland",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2026 chaqiruvi: 2026-yil 12-mart 17:00 (Irlandiya vaqti). 2027 chaqiruvi hali e'lon qilinmagan (odatda yanvarda ochiladi, mart o'rtasida yopiladi). Ariza vaqtida OTMdan taklif (offer) bo'lishi shart.",
+  "value": {
+   "value_text": "Most recent: 12 Mar 2026; 2027 call not yet announced (usually Jan-Mar).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-03-12",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://hea.ie/assets/uploads/2026/01/2026-GOI-IES-Call-Document.pdf",
+    "quote": "The deadline for GOI-IES 2026 applications is 5pm (Irish time) on 12 March 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IE",
+  "name": "Government of Ireland International Education Scholarship (GOI-IES)",
+  "name_uz": "Irlandiya hukumati xalqaro ta'lim stipendiyasi (GOI-IES)",
+  "website": "https://hea.ie/policy/internationalisation/goi-ies/",
+  "provider": "Higher Education Authority (HEA), Government of Ireland",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Avval Irlandiya OTMidan magistratura/PhD taklifini olish; so'ng HEA portalida ariza; juda raqobatli; stipendiyachi butun muddat Irlandiyada yashashi kerak.",
+  "value": {
+   "value_text": "Offer first, then HEA application; highly competitive.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://hea.ie/assets/uploads/2026/01/2026-GOI-IES-Call-Document.pdf",
+    "quote": "To be eligible for the GOI-IES, candidates must already have an offer of admission",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IE",
+  "name": "UCD Global Excellence Scholarships",
+  "name_uz": "UCD Global Excellence stipendiyalari",
+  "website": "https://www.ucd.ie/global/scholarships/globalexcellencescholarships",
+  "provider": "University College Dublin",
+  "recurring": true,
+  "university": "University College Dublin",
+  "attribute": "provider",
+  "value_uz": "University College Dublin (UCD Global).",
+  "value": {
+   "value_text": "UCD",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucd.ie/global/scholarships/globalexcellencescholarships",
+    "quote": "Each year, UCD offers a number of Global Excellence Scholarships for international students (on non-EU fees) starting their courses in September.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IE",
+  "name": "UCD Global Excellence Scholarships",
+  "name_uz": "UCD Global Excellence stipendiyalari",
+  "website": "https://www.ucd.ie/global/scholarships/globalexcellencescholarships",
+  "provider": "University College Dublin",
+  "recurring": true,
+  "university": "University College Dublin",
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://www.ucd.ie/global/scholarships/globalexcellencescholarships",
+  "value": {
+   "value_text": "https://www.ucd.ie/global/scholarships/globalexcellencescholarships",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucd.ie/global/scholarships/globalexcellencescholarships",
+    "quote": "Applications for the 2027/28 Global Excellence Scholarships are Now Open.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IE",
+  "name": "UCD Global Excellence Scholarships",
+  "name_uz": "UCD Global Excellence stipendiyalari",
+  "website": "https://www.ucd.ie/global/scholarships/globalexcellencescholarships",
+  "provider": "University College Dublin",
+  "recurring": true,
+  "university": "University College Dublin",
+  "attribute": "coverage",
+  "value_uz": "O'qish to'lovining 100% yoki 50% i (yashash xarajatlari qoplanmaydi).",
+  "value": {
+   "value_text": "tuition (100% or 50%)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucd.ie/global/scholarships/globalexcellencescholarships",
+    "quote": "Limited 100% and 50% tuition fee scholarships for outstanding international students applying to undergraduate and graduate taught programmes only.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IE",
+  "name": "UCD Global Excellence Scholarships",
+  "name_uz": "UCD Global Excellence stipendiyalari",
+  "website": "https://www.ucd.ie/global/scholarships/globalexcellencescholarships",
+  "provider": "University College Dublin",
+  "recurring": true,
+  "university": "University College Dublin",
+  "attribute": "amount",
+  "value_uz": "To'lovning 50% yoki 100% i (UCD non-EU to'lovi ~22 600–29 500 EUR/yil → 11 300–29 500 EUR).",
+  "value": {
+   "value_text": "50% or 100% tuition",
+   "number_min": 11300,
+   "number_max": 29500,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucd.ie/global/scholarships/globalexcellencescholarships",
+    "quote": "100% and 50% Tuition Fee Scholarships",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IE",
+  "name": "UCD Global Excellence Scholarships",
+  "name_uz": "UCD Global Excellence stipendiyalari",
+  "website": "https://www.ucd.ie/global/scholarships/globalexcellencescholarships",
+  "provider": "University College Dublin",
+  "recurring": true,
+  "university": "University College Dublin",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr va taught magistratura.",
+  "value": {
+   "value_text": "bachelor, master",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucd.ie/global/scholarships/globalexcellencescholarships",
+    "quote": "applying to undergraduate and graduate taught programmes only.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IE",
+  "name": "UCD Global Excellence Scholarships",
+  "name_uz": "UCD Global Excellence stipendiyalari",
+  "website": "https://www.ucd.ie/global/scholarships/globalexcellencescholarships",
+  "provider": "University College Dublin",
+  "recurring": true,
+  "university": "University College Dublin",
+  "attribute": "eligible_fields",
+  "value_uz": "Ko'p yo'nalishlar (klinik dasturlardan tashqari; 'Eligible Programmes 2027' ro'yxati).",
+  "value": {
+   "value_text": "most fields",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucd.ie/global/scholarships/globalexcellencescholarships",
+    "quote": "Eligible Programmes 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IE",
+  "name": "UCD Global Excellence Scholarships",
+  "name_uz": "UCD Global Excellence stipendiyalari",
+  "website": "https://www.ucd.ie/global/scholarships/globalexcellencescholarships",
+  "provider": "University College Dublin",
+  "recurring": true,
+  "university": "University College Dublin",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — non-EU to'lov maqomidagi xalqaro talabalar (O'zbekiston 'All other' mintaqasiga kiradi).",
+  "value": {
+   "value_text": "Non-EU fee status international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.ucd.ie/global/scholarships/globalexcellencescholarships",
+    "quote": "for international students (on non-EU fees)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IE",
+  "name": "UCD Global Excellence Scholarships",
+  "name_uz": "UCD Global Excellence stipendiyalari",
+  "website": "https://www.ucd.ie/global/scholarships/globalexcellencescholarships",
+  "provider": "University College Dublin",
+  "recurring": true,
+  "university": "University College Dublin",
+  "attribute": "deadline",
+  "value_uz": "2027/28: Shimoliy Amerika bakalavrlari 1-fevral; Yaqin Sharq/Afrika/Pokiston 28-fevral; boshqa barcha mintaqalar (O'zbekiston ham) — 2027-yil 31-mart.",
+  "value": {
+   "value_text": "31 Mar 2027 (all other regions)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucd.ie/global/scholarships/globalexcellencescholarships",
+    "quote": "February 28, 2027 – Undergraduate & graduate taught applicants (Middle East, Africa, Pakistan; graduates from South Asia) March 31, 2027 – All other",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IE",
+  "name": "Trinity Global Excellence Undergraduate Scholarship",
+  "name_uz": "Triniti Global Excellence bakalavr stipendiyasi",
+  "website": "https://tcd.ie/study/international/scholarships/undergraduate/geug.php",
+  "provider": "Trinity College Dublin",
+  "recurring": true,
+  "university": "Trinity College Dublin",
+  "attribute": "provider",
+  "value_uz": "Trinity College Dublin.",
+  "value": {
+   "value_text": "TCD",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tcd.ie/study/international/scholarships/undergraduate/geug.php",
+    "quote": "Scholarship Eligibility Applicants must have a non-EU fee status, and their tuition fees must be  billed at a non-EU rate.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IE",
+  "name": "Trinity Global Excellence Undergraduate Scholarship",
+  "name_uz": "Triniti Global Excellence bakalavr stipendiyasi",
+  "website": "https://tcd.ie/study/international/scholarships/undergraduate/geug.php",
+  "provider": "Trinity College Dublin",
+  "recurring": true,
+  "university": "Trinity College Dublin",
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://tcd.ie/study/international/scholarships/undergraduate/geug.php",
+  "value": {
+   "value_text": "https://tcd.ie/study/international/scholarships/undergraduate/geug.php",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tcd.ie/study/international/scholarships/undergraduate/geug.php",
+    "quote": "Final deadlines for each region are listed below.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IE",
+  "name": "Trinity Global Excellence Undergraduate Scholarship",
+  "name_uz": "Triniti Global Excellence bakalavr stipendiyasi",
+  "website": "https://tcd.ie/study/international/scholarships/undergraduate/geug.php",
+  "provider": "Trinity College Dublin",
+  "recurring": true,
+  "university": "Trinity College Dublin",
+  "attribute": "amount",
+  "value_uz": "Mintaqaga qarab 2 000–5 000 EUR (birinchi yil to'lovidan chegirma).",
+  "value": {
+   "value_text": "EUR 2,000-5,000",
+   "number_min": 2000,
+   "number_max": 5000,
+   "unit": "EUR",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tcd.ie/study/international/scholarships/undergraduate/geug.php",
+    "quote": "Scholarships  range in value between €2,000 and €5,000 depending on the region.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IE",
+  "name": "Trinity Global Excellence Undergraduate Scholarship",
+  "name_uz": "Triniti Global Excellence bakalavr stipendiyasi",
+  "website": "https://tcd.ie/study/international/scholarships/undergraduate/geug.php",
+  "provider": "Trinity College Dublin",
+  "recurring": true,
+  "university": "Trinity College Dublin",
+  "attribute": "coverage",
+  "value_uz": "Qisman (o'qish to'lovi chegirmasi).",
+  "value": {
+   "value_text": "partial",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tcd.ie/study/international/scholarships/undergraduate/geug.php",
+    "quote": "Scholarships  range in value between €2,000 and €5,000 depending on the region.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IE",
+  "name": "Trinity Global Excellence Undergraduate Scholarship",
+  "name_uz": "Triniti Global Excellence bakalavr stipendiyasi",
+  "website": "https://tcd.ie/study/international/scholarships/undergraduate/geug.php",
+  "provider": "Trinity College Dublin",
+  "recurring": true,
+  "university": "Trinity College Dublin",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr.",
+  "value": {
+   "value_text": "bachelor",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tcd.ie/study/international/scholarships/undergraduate/geug.php",
+    "quote": "Applicants must have a non-EU fee status",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IE",
+  "name": "Trinity Global Excellence Undergraduate Scholarship",
+  "name_uz": "Triniti Global Excellence bakalavr stipendiyasi",
+  "website": "https://tcd.ie/study/international/scholarships/undergraduate/geug.php",
+  "provider": "Trinity College Dublin",
+  "recurring": true,
+  "university": "Trinity College Dublin",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — non-EU to'lov maqomidagilar (Xitoy fuqarolari bundan mustasno).",
+  "value": {
+   "value_text": "Non-EU fee status (not China)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://tcd.ie/study/international/scholarships/undergraduate/geug.php",
+    "quote": "Students from China are not eligible to apply for the Global Excellence Scholarship.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "IE",
+  "name": "Trinity Global Excellence Undergraduate Scholarship",
+  "name_uz": "Triniti Global Excellence bakalavr stipendiyasi",
+  "website": "https://tcd.ie/study/international/scholarships/undergraduate/geug.php",
+  "provider": "Trinity College Dublin",
+  "recurring": true,
+  "university": "Trinity College Dublin",
+  "attribute": "deadline",
+  "value_uz": "Mintaqaga qarab: Afrika 1-may, Amerika 1-aprel, Janubi-Sharqiy Osiyo 15-iyul, boshqa mintaqalar (O'zbekiston) 15-iyun (2026 tsikli). Har yili takrorlanadi.",
+  "value": {
+   "value_text": "All other regions: 15 June (2026 cycle)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-06-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://tcd.ie/study/international/scholarships/undergraduate/geug.php",
+    "quote": "All other regions: 15 June 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IE",
+  "attribute": "country_scholarships",
+  "value_uz": "Asosiy davlat stipendiyasi — Government of Ireland International Education Scholarship (GOI-IES): magistratura/PhD uchun 10 000 EUR + to'liq to'lov chegirmasi (1 yil; 2026 muddati 12-mart). Universitet stipendiyalari: UCD Global Excellence (50%/100% to'lov), TCD Global Excellence (2 000–5 000 EUR) va boshqalar.",
+  "value": {
+   "value_text": "GOI-IES; UCD/TCD Global Excellence",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "GOI-IES (EUR 10,000 + fee waiver)",
+    "UCD Global Excellence (50%/100%)",
+    "TCD Global Excellence (EUR 2,000-5,000)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tcd.ie/study/international/scholarships/postgraduate/goi/",
+    "quote": "Scholarships provide a full tuition fee waiver and a €10,000 annual stipend to support living costs.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucd.ie/global/scholarships/globalexcellencescholarships",
+    "quote": "100% and 50% Tuition Fee Scholarships",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IE",
+  "attribute": "graduate_job_market",
+  "value_uz": "Stamp 1G davrida bitiruvchilar haftasiga 40 soat ishlab, Employment Permit asosidagi ish (ayniqsa IT, farmatsevtika, moliya — Dublindagi yirik texnologik kompaniyalar) qidiradi; ruxsatnoma olinmasa Stamp 1G oxirida mamlakatni tark etish kerak.",
+  "value": {
+   "value_text": "Graduates may work 40h/week on Stamp 1G and must obtain an employment permit.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/frequently-asked-questions-for-students/",
+    "quote": "This time is given to allow graduates to work 40 hours a week without an employment permit and seek an employment permit based job.",
+    "language": "en"
+   }
+  ]
+ }
+]

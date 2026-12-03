@@ -1,0 +1,864 @@
+[
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Sophia University",
+  "name_uz": "Sofiya universiteti (Jochi)",
+  "city": "Tokyo",
+  "website": "https://www.sophia.ac.jp/eng/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://adm.sophia.ac.jp/eng/admissions/",
+  "value": {
+   "value_text": "https://adm.sophia.ac.jp/eng/admissions/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sophia.ac.jp/eng/",
+    "quote": "Admissions Information Degrees offered by Sophia University",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Sophia University",
+  "name_uz": "Sofiya universiteti (Jochi)",
+  "city": "Tokyo",
+  "website": "https://www.sophia.ac.jp/eng/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 951-1000-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 951,
+   "number_max": 1000,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sophia_University",
+    "quote": "QS [ 51 ] General 951-1000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Sophia University",
+  "name_uz": "Sofiya universiteti (Jochi)",
+  "city": "Tokyo",
+  "website": "https://www.sophia.ac.jp/eng/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: gumanitar fanlar, ijtimoiy fanlar, tabiiy fanlar, muhandislik, huquq, biznes, pedagogika.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "social_sciences",
+    "natural_sciences",
+    "engineering",
+    "law",
+    "business",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sophia.ac.jp/eng/admissions-and-aid/tuition/",
+    "quote": "Faculty of Foreign Studies Faculty of Global Studies Faculty of Liberal Arts Faculty of Science and Technology SPSF: Sophia Program for Sustainable Futures",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sophia.ac.jp/eng/",
+    "quote": "Department of International Legal Studies",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Sophia University",
+  "name_uz": "Sofiya universiteti (Jochi)",
+  "city": "Tokyo",
+  "website": "https://www.sophia.ac.jp/eng/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Liberal Arts (FLA), SPSF - Barqaror kelajak dasturi (sentabrda boshlanadi), Green Science / Green Engineering; Magistratura (ingliz tilida): Global tadqiqotlar, Xalqaro munosabatlar, Ta'lim (ingliz tilida), Amaliy ma'lumotlar fanlari, Green Science and Engineering.",
+  "value": {
+   "value_text": "BA Liberal Arts (Faculty of Liberal Arts, EN); BA Sophia Program for Sustainable Futures - SPSF (EN, September entry); BSc Green Science / Green Engineering (EN); MA/PhD Global Studies (EN); MA International Relations (EN); MA/PhD Education (EN-taught); MSc Applied Data Sciences (EN); MSc/PhD Green Science and Engineering (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BA Liberal Arts (Faculty of Liberal Arts, EN)",
+    "BA Sophia Program for Sustainable Futures - SPSF (EN, September entry)",
+    "BSc Green Science / Green Engineering (EN)",
+    "MA/PhD Global Studies (EN)",
+    "MA International Relations (EN)",
+    "MA/PhD Education (EN-taught)",
+    "MSc Applied Data Sciences (EN)",
+    "MSc/PhD Green Science and Engineering (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sophia.ac.jp/eng/",
+    "quote": "SPSF: Sophia Program for Sustainable Futures",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sophia.ac.jp/eng/",
+    "quote": "Graduate Degree Program of Applied Data Sciences",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sophia.ac.jp/eng/academics/ug/spsf/",
+    "quote": "Enrollment in September The program star ts in autumn",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Sophia University",
+  "name_uz": "Sofiya universiteti (Jochi)",
+  "city": "Tokyo",
+  "website": "https://www.sophia.ac.jp/eng/",
+  "attribute": "tuition",
+  "value_uz": "2026 o'quv yili bakalavr to'lovi (ko'pchilik fakultetlar): 1-yil 1 408 650 JPY (shu jumladan kirish to'lovi 200 000 JPY), keyingi yillar ~1 206 000 JPY; ayrim yo'nalishlar (psixologiya, jurnalistika) biroz qimmatroq.",
+  "value": {
+   "value_text": "Undergraduate 2026: first year JPY 1,408,650 (incl. entrance fee 200,000); later years ~JPY 1,206,000",
+   "number_min": 1206000,
+   "number_max": 1408650,
+   "unit": "JPY/year",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://piloti.sophia.ac.jp/assets/uploads/2025/12/undergraduate_2026.pdf",
+    "quote": "Entrance Fee once at matriculation 200,000 0 0 0 0 0 0",
+    "language": "en"
+   },
+   {
+    "url": "https://piloti.sophia.ac.jp/assets/uploads/2025/12/undergraduate_2026.pdf",
+    "quote": "One Year - 1,408,650 1,206,000 1,246,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Yokohama National University",
+  "name_uz": "Yokogama milliy universiteti",
+  "city": "Yokohama",
+  "website": "https://www.ynu.ac.jp/english/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://global.ynu.ac.jp/en/admissions/allenglish/",
+  "value": {
+   "value_text": "https://global.ynu.ac.jp/en/admissions/allenglish/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://global.ynu.ac.jp/en/admissions/allenglish/",
+    "quote": "The application period, screening method, and notice of results vary according to program.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Yokohama National University",
+  "name_uz": "Yokogama milliy universiteti",
+  "city": "Yokohama",
+  "website": "https://www.ynu.ac.jp/english/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: pedagogika, ijtimoiy fanlar, biznes, muhandislik, IT/informatika, tabiiy fanlar, huquq.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "education",
+    "social_sciences",
+    "business",
+    "engineering",
+    "it",
+    "natural_sciences",
+    "law"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ynu.ac.jp/english/",
+    "quote": "College of Education College of Economics College of Business Administration College of Engineering Science College of Urban Sciences",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ynu.ac.jp/english/admissions/",
+    "quote": "Mathematics, Physics, Electrical Engineering and Computer Sc",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Yokohama National University",
+  "name_uz": "Yokogama milliy universiteti",
+  "city": "Yokohama",
+  "website": "https://www.ynu.ac.jp/english/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr: YOKOHAMA Socrates Program (ingliz va yapon tilida, shahar fanlari kolleji), boshqa dasturlar yapon tilida (JLPT N1); Magistratura/doktorantura (ingliz tilida): Xalqaro infratuzilma (IGSI), Infratuzilma boshqaruvi (IMP), Iqtisodiyot (Soliq agentligi amaliyoti bilan), Transmilliy huquq va siyosat, Biznes boshqaruvi (IPh.D.), Muhandislik fanlari.",
+  "value": {
+   "value_text": "BA YOKOHAMA Socrates Program (EN/JA, College of Urban Sciences); MEng International Infrastructure - IGSI (EN); Infrastructure Management Program - IMP (EN); MA Economics with National Tax Agency practicum (EN); PhD Transnational Law and Policy (EN); IPh.D. Business Administration (EN); MEng/PhD Engineering Science (EN courses); Undergraduate programmes in Japanese (JLPT N1)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BA YOKOHAMA Socrates Program (EN/JA, College of Urban Sciences)",
+    "MEng International Infrastructure - IGSI (EN)",
+    "Infrastructure Management Program - IMP (EN)",
+    "MA Economics with National Tax Agency practicum (EN)",
+    "PhD Transnational Law and Policy (EN)",
+    "IPh.D. Business Administration (EN)",
+    "MEng/PhD Engineering Science (EN courses)",
+    "Undergraduate programmes in Japanese (JLPT N1)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://global.ynu.ac.jp/en/admissions/allenglish/",
+    "quote": "Undergraduate Program YOKOHAMA Socrates Program In April 2024, the YOKOHAMA Socrates Program (YNU Program for Socially Resilient and Sustainable Ecosystems) was launched.",
+    "language": "en"
+   },
+   {
+    "url": "https://global.ynu.ac.jp/en/admissions/allenglish/",
+    "quote": "The program is a full two-year master’s program in Economics grounded in both theory and applied econometrics together with a 10 month practicum at the National Tax Agency",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ynu.ac.jp/english/admissions/",
+    "quote": "International Infrastructure (IGSI)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Yokohama National University",
+  "name_uz": "Yokogama milliy universiteti",
+  "city": "Yokohama",
+  "website": "https://www.ynu.ac.jp/english/",
+  "attribute": "tuition",
+  "value_uz": "Yaponiya milliy universiteti standart to'lovi (barcha yo'nalish va darajalar uchun bir xil): yillik o'qish haqi 535 800 JPY + birinchi yil kirish to'lovi 282 000 JPY.",
+  "value": {
+   "value_text": "National university standard: tuition JPY 535,800/year + enrollment fee JPY 282,000 (first year)",
+   "number_min": 535800,
+   "number_max": 535800,
+   "unit": "JPY/year",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.whystudyat.ynu.ac.jp/international/en/expenses/index.html",
+    "quote": "First Year's Academic Fees Enrollment Fee ¥282,000 Annual Tuition ¥535,800",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Yokohama National University",
+  "name_uz": "Yokogama milliy universiteti",
+  "city": "Yokohama",
+  "website": "https://www.ynu.ac.jp/english/",
+  "attribute": "admission_requirements",
+  "value_uz": "Yapon tilidagi standart bakalavr dasturlari uchun JLPT N1 darajasi talab qilinadi (ariza vaqtida JLPT sertifikati shart emas); faqat ingliz tilida o'qish istaganlar uchun ingliz tilidagi daraja dasturlari (Socrates, IGSI, IMP va b.) - har birining o'z qabul yo'riqnomasi bor.",
+  "value": {
+   "value_text": "Japanese-taught: JLPT N1 level; English-taught degree programmes have own guidelines",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://global.ynu.ac.jp/en/admissions/college_outline/",
+    "quote": "students are NOT required to take the JLPT prior to their application",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Tokyo University of Foreign Studies",
+  "name_uz": "Tokio xorijiy tillar universiteti",
+  "city": "Tokyo",
+  "website": "https://www.tufs.ac.jp/english/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://www.tufs.ac.jp/english/admission/intlstudents/",
+  "value": {
+   "value_text": "https://www.tufs.ac.jp/english/admission/intlstudents/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tufs.ac.jp/english/admission/intlstudents/",
+    "quote": "TUFS Global Admission Office E-mail: gao[at]tufs.ac.jp",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Tokyo University of Foreign Studies",
+  "name_uz": "Tokio xorijiy tillar universiteti",
+  "city": "Tokyo",
+  "website": "https://www.tufs.ac.jp/english/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: gumanitar fanlar, ijtimoiy fanlar, pedagogika.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "social_sciences",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tufs.ac.jp/english/admission/intlstudents/",
+    "quote": "Global Studies Japan Studies Language and Culture Studies Area and International Studies Peace and Conflict Studies Japan Studies Recurrent Course in Japanese Language Education",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Tokyo University of Foreign Studies",
+  "name_uz": "Tokio xorijiy tillar universiteti",
+  "city": "Tokyo",
+  "website": "https://www.tufs.ac.jp/english/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr: Yaponshunoslik maktabi (ingliz tilida so'zlashuvchilar treki, yapon/ingliz), Til va madaniyat, Xalqaro va mintaqaviy tadqiqotlar (yapon tilida); Magistratura: Tinchlik va mojarolar tadqiqoti (ingliz, 1 yil), Global tadqiqotlar, Yaponshunoslik; Doktorantura: Barqarorlik bo'yicha qo'shma dastur (ingliz).",
+  "value": {
+   "value_text": "BA Languages and Area Studies - School of Japan Studies, English-Speaker track (EN/JA); BA Language and Culture Studies (JA); BA International and Area Studies (JA); MA Peace and Conflict Studies (EN, 1 yr); MA Global Studies / Japan Studies (JA); PhD Joint Doctoral Program for Sustainability Research (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BA Languages and Area Studies - School of Japan Studies, English-Speaker track (EN/JA)",
+    "BA Language and Culture Studies (JA)",
+    "BA International and Area Studies (JA)",
+    "MA Peace and Conflict Studies (EN, 1 yr)",
+    "MA Global Studies / Japan Studies (JA)",
+    "PhD Joint Doctoral Program for Sustainability Research (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tufs.ac.jp/english/admission/intlstudents/",
+    "quote": "School of Japan Studies Entrance Examination (English‐Speaker track)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tufs.ac.jp/english/admission/intlstudents/",
+    "quote": "Peace and Conflict Studies course Fall Entrance Examination (April admission)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tufs.ac.jp/english/admission/intlstudents/",
+    "quote": "Joint Doctoral Program for Sustainability Research",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Tokyo University of Foreign Studies",
+  "name_uz": "Tokio xorijiy tillar universiteti",
+  "city": "Tokyo",
+  "website": "https://www.tufs.ac.jp/english/",
+  "attribute": "tuition",
+  "value_uz": "Barcha darajalar uchun (2026-yil aprel holatiga): kirish to'lovi 282 000 JPY, o'qish haqi yiliga 535 800 JPY.",
+  "value": {
+   "value_text": "Admission fee JPY 282,000; tuition JPY 535,800/year (as of Apr 2026)",
+   "number_min": 535800,
+   "number_max": 535800,
+   "unit": "JPY/year",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tufs.ac.jp/english/admission/intlstudents/",
+    "quote": "Admission Fee* 282,000JPY Tuition* 535,800JPY (yearly) *Admission Fee and Tuition are as of Apr. 2026 (subject to change).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Tokyo University of Foreign Studies",
+  "name_uz": "Tokio xorijiy tillar universiteti",
+  "city": "Tokyo",
+  "website": "https://www.tufs.ac.jp/english/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr: ariza oktabr o'rtasida (aprel qabuli); magistratura: kuzgi imtihon - avgust oxiri, qishki imtihon - dekabr o'rtasi; doktorantura: aprel qabuli uchun noyabr o'rtasi, oktabr qabuli uchun mart - may boshi. Har yili.",
+  "value": {
+   "value_text": "Bachelor: mid-October; Master: late Aug / mid-Dec; PhD: mid-Nov / Mar-May",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tufs.ac.jp/english/admission/intlstudents/",
+    "quote": "Application Period Mid October Mid October depending on the type of examination Enrollment April",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tufs.ac.jp/english/admission/intlstudents/",
+    "quote": "Application Period Fall Exam： Late August Winter exam：Mid December",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Tokyo University of Foreign Studies",
+  "name_uz": "Tokio xorijiy tillar universiteti",
+  "city": "Tokyo",
+  "website": "https://www.tufs.ac.jp/english/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: xususiy xorijiy talabalar imtihoni yoki EJU (Japonga o'qish imtihoni) asosida; Yaponshunoslik maktabida ingliz tilida so'zlashuvchilar uchun alohida imtihon. Magistratura: kuzgi/qishki kirish imtihonlari.",
+  "value": {
+   "value_text": "Privately-financed international student exam / EJU-based selection; English-speaker track for Japan Studies",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tufs.ac.jp/english/admission/intlstudents/",
+    "quote": "Type of examination 私費外国人留学生選抜 私費外国人留学生選抜 日本留学試験利用選抜 School of Japan Studies Entrance Examination (English‐Speaker track)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Hitotsubashi University",
+  "name_uz": "Hitotsubashi universiteti",
+  "city": "Tokyo (Kunitachi)",
+  "website": "https://www.hit-u.ac.jp/eng/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://international.hit-u.ac.jp/en/pros/",
+  "value": {
+   "value_text": "https://international.hit-u.ac.jp/en/pros/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.hit-u.ac.jp/en/pros/",
+    "quote": "Privately Financed Students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Hitotsubashi University",
+  "name_uz": "Hitotsubashi universiteti",
+  "city": "Tokyo (Kunitachi)",
+  "website": "https://www.hit-u.ac.jp/eng/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 553-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 553,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hitotsubashi_University",
+    "quote": "QS [ 13 ] General =553",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Hitotsubashi University",
+  "name_uz": "Hitotsubashi universiteti",
+  "city": "Tokyo (Kunitachi)",
+  "website": "https://www.hit-u.ac.jp/eng/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: biznes, ijtimoiy fanlar, huquq, gumanitar fanlar, IT/informatika.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "social_sciences",
+    "law",
+    "humanities",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hit-u.ac.jp/eng/education/graduate_program.html",
+    "quote": "Hitotsubashi University Business School (HUB) School of Business Administration (SBA) School of International Corporate Strategy (Hitotsubashi ICS) Graduate School of Economics Graduate School of Law Graduate School of Social Sciences Graduate School of Language and Society Graduate School of Social Data Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Hitotsubashi University",
+  "name_uz": "Hitotsubashi universiteti",
+  "city": "Tokyo (Kunitachi)",
+  "website": "https://www.hit-u.ac.jp/eng/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): MBA (Hitotsubashi ICS), Iqtisodiyot (Global Economics), Davlat siyosati (Asian Public Policy, IPP); boshqa: Biznes boshqaruvi (HUB), Huquq, Ijtimoiy ma'lumotlar fani. Bakalavr (yapon tilida): Tijorat va menejment, Iqtisodiyot, Huquq, Ijtimoiy fanlar.",
+  "value": {
+   "value_text": "MBA Hitotsubashi ICS (EN); MA/PhD Economics (Global Economics Program, EN); MA Public Policy - School of International and Public Policy (Asian Public Policy Program, EN); MBA/MSc Business Administration (HUB); LLM/PhD Law (Business Law); MA Social Data Science; BA Commerce and Management (JA); BA Economics (JA); BA Law (JA); BA Social Sciences (JA)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MBA Hitotsubashi ICS (EN)",
+    "MA/PhD Economics (Global Economics Program, EN)",
+    "MA Public Policy - School of International and Public Policy (Asian Public Policy Program, EN)",
+    "MBA/MSc Business Administration (HUB)",
+    "LLM/PhD Law (Business Law)",
+    "MA Social Data Science",
+    "BA Commerce and Management (JA)",
+    "BA Economics (JA)",
+    "BA Law (JA)",
+    "BA Social Sciences (JA)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hit-u.ac.jp/eng/education/graduate_program.html",
+    "quote": "School of International Corporate Strategy (Hitotsubashi ICS) Graduate School of Economics Graduate School of Law",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Hitotsubashi University",
+  "name_uz": "Hitotsubashi universiteti",
+  "city": "Tokyo (Kunitachi)",
+  "website": "https://www.hit-u.ac.jp/eng/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr (2020-yildan keyin kirganlar): semestriga 321 480 JPY (yiliga 642 960 JPY); kirish to'lovi 282 000 JPY, imtihon to'lovi 17 000 JPY. Magistratura alohida jadval bo'yicha.",
+  "value": {
+   "value_text": "Undergraduate (AY2020+): JPY 321,480/semester (642,960/year); admission fee JPY 282,000",
+   "number_min": 642960,
+   "number_max": 642960,
+   "unit": "JPY/year",
+   "currency": "JPY",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hit-u.ac.jp/eng/ryugaku/tuition.html",
+    "quote": "Entrance Examination fee ¥17,000 Admission fee ¥282,000 Tuition Spring-Summer Semester ¥267,900 Autumn-Winter Semester ¥267,900 Spring-Summer Semester ¥321,480",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Hitotsubashi University",
+  "name_uz": "Hitotsubashi universiteti",
+  "city": "Tokyo (Kunitachi)",
+  "website": "https://www.hit-u.ac.jp/eng/",
+  "attribute": "admission_requirements",
+  "value_uz": "Xususiy mablag' hisobidan o'quvchi xorijiy talabalar to'g'ridan-to'g'ri dasturlarga qabul shartlariga ko'ra ariza beradi (bakalavr - yapon tilida imtihonlar/EJU; magistratura - dastur talablari, ingliz tilidagi dasturlar uchun TOEFL/IELTS).",
+  "value": {
+   "value_text": "Privately financed students apply directly under each programme's requirements",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.hit-u.ac.jp/en/pros/",
+    "quote": "tions to be admitted into our programs directly.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Institute of Science Tokyo",
+  "name_uz": "Tokio fan instituti (Science Tokyo)",
+  "city": "Tokyo",
+  "website": "https://www.isct.ac.jp/en",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul sahifasi: https://admissions.isct.ac.jp/en",
+  "value": {
+   "value_text": "https://admissions.isct.ac.jp/en",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering",
+    "quote": "International Graduate Program (A) International Graduate Program (B) International Graduate Program (C)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Institute of Science Tokyo",
+  "name_uz": "Tokio fan instituti (Science Tokyo)",
+  "city": "Tokyo",
+  "website": "https://www.isct.ac.jp/en",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 85-o'rin",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 85,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Institute_of_Science_Tokyo",
+    "quote": "QS [ 13 ] General 85",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Institute of Science Tokyo",
+  "name_uz": "Tokio fan instituti (Science Tokyo)",
+  "city": "Tokyo",
+  "website": "https://www.isct.ac.jp/en",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, IT/informatika, tabiiy fanlar, tibbiyot.",
+  "value": {
+   "value_text": "Fields with degree programmes open to international students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Institute_of_Science_Tokyo",
+    "quote": "by a merger between the Tokyo Institute of Technology and Tokyo Medical and Dental University",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Institute of Science Tokyo",
+  "name_uz": "Tokio fan instituti (Science Tokyo)",
+  "city": "Tokyo",
+  "website": "https://www.isct.ac.jp/en",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): GSEP - Global olimlar va muhandislar dasturi (aprel); Magistratura/doktorantura (to'liq ingliz tilida): International Graduate Program (A, B, C), integratsiyalashgan doktorantura; Tibbiyot va stomatologiya (yapon tilida).",
+  "value": {
+   "value_text": "BSc/BEng Global Scientists and Engineers Program - GSEP (EN, April entry); MSc/MEng International Graduate Program A/B/C (EN); PhD International Graduate Program (EN); Integrated Doctoral Education Programs (EN); Medical and Dental programmes (JA)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc/BEng Global Scientists and Engineers Program - GSEP (EN, April entry)",
+    "MSc/MEng International Graduate Program A/B/C (EN)",
+    "PhD International Graduate Program (EN)",
+    "Integrated Doctoral Education Programs (EN)",
+    "Medical and Dental programmes (JA)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.isct.ac.jp/en/013/undergraduate",
+    "quote": "Global Scientists and Engineers Program (GSEP) Commencing in April 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering",
+    "quote": "an opportunity to enroll in master’s programs, doctoral programs, and Integrated Doctoral Education Programs conducted entirely in English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "JP",
+  "name": "Institute of Science Tokyo",
+  "name_uz": "Tokio fan instituti (Science Tokyo)",
+  "city": "Tokyo",
+  "website": "https://www.isct.ac.jp/en",
+  "attribute": "admission_requirements",
+  "value_uz": "International Graduate Program: yapon tilini bilmaydigan xorijiy talabalar ham to'liq ingliz tilidagi magistratura/doktorantura dasturlariga qabul qilinadi (avval ilmiy rahbar topish tavsiya etiladi); bakalavr GSEP - dastlabki saralash va yakuniy tanlov bosqichlari.",
+  "value": {
+   "value_text": "IGP: no Japanese required, fully English; find supervisor; GSEP: preliminary + final screening",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering",
+    "quote": "International Graduate Program offers qualified international students, who may have little or no knowledge of the Japanese language",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.isct.ac.jp/en/013/undergraduate",
+    "quote": "Announcement of Successful Applicants for GSEP 2027 Preliminary Screening",
+    "language": "en"
+   }
+  ]
+ }
+]

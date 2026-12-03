@@ -1,0 +1,2015 @@
+[
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Oxford",
+  "name_uz": "Oksford universiteti",
+  "city": "Oxford",
+  "website": "https://www.ox.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: ox.ac.uk; bakalavriat qabuli: https://www.ox.ac.uk/admissions/undergraduate",
+  "value": {
+   "value_text": "https://www.ox.ac.uk/admissions/undergraduate",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Oxford",
+    "quote": "Website ox .ac .uk",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Oxford",
+  "name_uz": "Oksford universiteti",
+  "city": "Oxford",
+  "website": "https://www.ox.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro (Overseas) bakalavr talabalari uchun 2026/27 o'quv yili kontrakti yo'nalishga qarab yiliga £37 380 dan £62 820 gacha (tibbiyotning klinik yillari qimmatroq). 2027/28 uchun rasmiy sahifa fetcher uchun yopiq; to'lov har yili biroz oshadi.",
+  "value": {
+   "value_text": "Overseas UG course fees 2026/27: £37,380–£62,820 per year depending on course.",
+   "number_min": 37380,
+   "number_max": 62820,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.st-hildas.ox.ac.uk/asset/undergraduate-fees-and-funding-booklet-2026-web.pdf",
+    "quote": "Overseas Between £37,380 and £62,820*",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uniadmissions.co.uk/international-students/international-student-costs/",
+    "quote": "Oxford's international fees range from £37,380 to £62,820 a year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Oxford",
+  "name_uz": "Oksford universiteti",
+  "city": "Oxford",
+  "website": "https://www.ox.ac.uk/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kollej yotoqxonasi (Somerville kolleji misolida, 2026/27): har bir 62 kunlik termga £1 838.30, yiliga 186 kecha uchun £5 514.90 — bu taxminan kechasiga £29.65, ya'ni oyiga ~£900 (kommunal xizmatlar bilan). Universitet umumiy yashash xarajatlarini oyiga £1 405–£2 105 deb baholaydi.",
+  "value": {
+   "value_text": "College room ~£1,838 per 62-night term (~£900/month); total living costs £1,405–£2,105/month (2026/27).",
+   "number_min": 900,
+   "number_max": 900,
+   "unit": "GBP/month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.some.ox.ac.uk/wp-content/uploads/2026/08/2026-UG-financial-information-Overseas.pdf",
+    "quote": "04 October 2026 – 04 December 2026 62 £1,838.30",
+    "language": "en"
+   },
+   {
+    "url": "https://www.st-hildas.ox.ac.uk/asset/undergraduate-fees-and-funding-booklet-2026-web.pdf",
+    "quote": "estimated to be between £1,405 and £2,105 per month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Oxford",
+  "name_uz": "Oksford universiteti",
+  "city": "Oxford",
+  "website": "https://www.ox.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ariza UCAS orqali, o'qishni boshlashdan oldingi yilning 15-oktabrigacha; xalqaro abituriyentlar ham UK talabalari kabi fan bo'yicha yozma test(lar) topshiradi va yozma ishlar yuboradi, saralanganlar suhbatdan o'tadi (tibbiyot — faqat yuzma-yuz). Ingliz tili: Computer Science, Mathematics va ularning qo'shma yo'nalishlarida 'standard', qolganlarida 'higher' daraja (IELTS Academic 7.5, har bo'lim 7.0).",
+  "value": {
+   "value_text": "UCAS application by 15 October; admissions tests, written work, interviews; English standard/higher level by course.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.oriel.ox.ac.uk/study-with-us/undergraduates/international-students/",
+    "quote": "international applicants will need to submit an electronic application via UCAS before the closing date of 15th October the year before you wish to begin your studies",
+    "language": "en"
+   },
+   {
+    "url": "https://www.oriel.ox.ac.uk/study-with-us/undergraduates/international-students/",
+    "quote": "you are required to take the same written test(s) and to submit any written work that is required for your subject",
+    "language": "en"
+   },
+   {
+    "url": "https://www.oriel.ox.ac.uk/study-with-us/undergraduates/international-students/",
+    "quote": "As with UK applicants, we interview all applicants who are short-listed",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Oxford",
+  "name_uz": "Oksford universiteti",
+  "city": "Oxford",
+  "website": "https://www.ox.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavriat: 2027-yilgi qabul uchun UCAS muddati 15-oktabr 2026 (18:00 UK vaqti) — o'tib ketdi; keyingisi (2028-yil qabuli) 15-oktabr 2027. Har yili 15-oktabrda. Magistratura muddatlari kursga qarab (odatda dekabr–yanvar).",
+  "value": {
+   "value_text": "UG UCAS deadline 15 October each year (15 Oct 2026 for 2027 entry; next 15 Oct 2027).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-10-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-the-universities-of-oxford-and-cambridge-and-most-courses-in-medicine-475536",
+    "quote": "Applications for any 2027 entry course at the universities of Oxford and Cambridge, or for most courses in medicine, veterinary medicine/science, and dentistry, should arrive at UCAS by 18:00 (UK time) today",
+    "language": "en"
+   },
+   {
+    "url": "https://www.oriel.ox.ac.uk/study-with-us/undergraduates/international-students/",
+    "quote": "before the closing date of 15th October the year before you wish to begin your studies",
+    "language": "en"
+   },
+   {
+    "url": "https://www.savemyexams.com/learning-hub/university/ucas-deadlines-2026-2027/",
+    "quote": "October 15th 2026, 6pm UK time Deadline for Oxbridge and most medicine, dentistry & veterinary medicine/science applications",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Oxford",
+  "name_uz": "Oksford universiteti",
+  "city": "Oxford",
+  "website": "https://www.ox.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "Reach Oxford Scholarship — kam daromadli mamlakatlar talabalari uchun: kontrakt to'lovi, yillik yashash granti va yiliga bir marta qaytish aviachiptasi; ariza muddati (2026 uchun) 4-fevral 12:00. Simon and June Li Undergraduate Scholarship — muayyan mamlakatlar fuqarolari uchun.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Reach Oxford Scholarship (fees + living grant + airfare, low-income countries)",
+    "Simon and June Li Undergraduate Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.st-hildas.ox.ac.uk/asset/undergraduate-fees-and-funding-booklet-2026-web.pdf",
+    "quote": "Reach Oxford Scholarship Students from low-income countries Course fees, annual grant towards living costs and one return air fare per year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Cambridge",
+  "name_uz": "Kembrij universiteti",
+  "city": "Cambridge",
+  "website": "https://www.cam.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: cam.ac.uk; bakalavriat qabuli: https://www.undergraduate.study.cam.ac.uk/",
+  "value": {
+   "value_text": "https://www.undergraduate.study.cam.ac.uk/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Cambridge",
+    "quote": "Website cam .ac .uk",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Cambridge",
+  "name_uz": "Kembrij universiteti",
+  "city": "Cambridge",
+  "website": "https://www.cam.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "2027-yil qabuli uchun xalqaro bakalavr kontrakti (yiliga, kurs davomida o'zgarmaydi): gumanitar/ijtimoiy fanlar, iqtisod, huquq £30 798; matematika £34 356; arxitektura, geografiya, musiqa £40 296; muhandislik, Computer Science, Natural Sciences, menejment £46 872; tibbiyot va veterinariya £70 554. Bundan tashqari har yili kollej to'lovi (taxminan £11 500–£14 950) olinadi. 2026/27 da diapazon £29 052–£70 554 edi.",
+  "value": {
+   "value_text": "International UG tuition 2027 entry: £30,798–£70,554/year by course group (fixed for course), plus College fee.",
+   "number_min": 30798,
+   "number_max": 70554,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.undergraduate.study.cam.ac.uk/international-students/international-fees-and-costs",
+    "quote": "International tuition fees for 2027 entry The fees below are for 2027 entry.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.undergraduate.study.cam.ac.uk/international-students/international-fees-and-costs",
+    "quote": "Theology, Religion, and Philosophy of Religion £30,798 2 Mathematics £34,356 3 Architecture; Design; Geography; Music £40,296",
+    "language": "en"
+   },
+   {
+    "url": "https://www.undergraduate.study.cam.ac.uk/international-students/international-fees-and-costs",
+    "quote": "Psychological and Behavioural Sciences £46,872 5 Medical and Veterinary Science",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uniadmissions.co.uk/international-students/international-student-costs/",
+    "quote": "at Cambridge from £29,052 to £70,554, with Medicine at the top end",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Cambridge",
+  "name_uz": "Kembrij universiteti",
+  "city": "Cambridge",
+  "website": "https://www.cam.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ariza UCAS orqali. Minimal A-level takliflari kursga qarab A*AA yoki A*A*A (A* yo'q mamlakatlarda odatda uchta A); IB va boshqa xalqaro sertifikatlar qabul qilinadi. Suhbatda qatnashish uchun ariza paytida kamida IELTS Academic 6.5 (har bo'lim 6.0+) tavsiya etiladi, taklif olgach minimal til talabini bajarish kerak. Kollej va kurs bo'yicha talablar farq qilishi mumkin.",
+  "value": {
+   "value_text": "UCAS; minimum offers A*AA–A*A*A; IELTS 6.5 (6.0 each) recommended at application; interviews.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.undergraduate.study.cam.ac.uk/apply/before/entry-requirements",
+    "quote": "your English language ability is equivalent to at least IELTS Academic 6.5 overall, with no element below 6.0",
+    "language": "en"
+   },
+   {
+    "url": "https://www.undergraduate.study.cam.ac.uk/international-students/english-language-requirements",
+    "quote": "If you’re studying in a country where an A* grade is not available, three A grades will usually be acceptable.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.undergraduate.study.cam.ac.uk/international-students/english-language-requirements",
+    "quote": "Courses with a minimum offer level of A*A*A, generally require A1, A1, A2 in Advanced Highers",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Cambridge",
+  "name_uz": "Kembrij universiteti",
+  "city": "Cambridge",
+  "website": "https://www.cam.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavriat: 2027-yil qabuli uchun muddat 15-oktabr 2026 (18:00 UK) — o'tdi; keyingisi 15-oktabr 2027. Magistratura/doktorantura (Gates va universitet stipendiyalari bilan birga): kursga qarab 8-dekabr 2026 yoki 6-yanvar 2027.",
+  "value": {
+   "value_text": "UG: 15 Oct 2026 (2027 entry). PG: 8 Dec 2026 or 6 Jan 2027 depending on course.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-08",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.undergraduate.study.cam.ac.uk/apply/how/ucas-application",
+    "quote": "For most applicants, the deadline for 2027 entry (or deferred entry in 2028) will be 15 October 2026 (6pm UK time)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gatescambridge.org/apply/timeline/",
+    "quote": "usually either Tuesday 8th December 2026 or Wednesday 6th January 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-the-universities-of-oxford-and-cambridge-and-most-courses-in-medicine-475536",
+    "quote": "Applications for any 2027 entry course at the universities of Oxford and Cambridge",
+    "language": "en"
+   },
+   {
+    "url": "https://www.savemyexams.com/learning-hub/university/ucas-deadlines-2026-2027/",
+    "quote": "October 15th 2026, 6pm UK time Deadline for Oxbridge",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Cambridge",
+  "name_uz": "Kembrij universiteti",
+  "city": "Cambridge",
+  "website": "https://www.cam.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Bakalavriat yo'nalishlari (2027): Anglo-Saxon, Norse and Celtic, Archaeology, Asian and Middle Eastern Studies, Classics, Economics, Education, English, History, HSPS, Law, Linguistics, Modern and Medieval Languages, Philosophy, Mathematics, Architecture, Geography, Music, Chemical Engineering, Computer Science, Engineering, Management Studies, Natural Sciences, Psychological and Behavioural Sciences, Medicine, Veterinary Medicine. Hammasi ingliz tilida.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Economics",
+    "Law",
+    "Mathematics",
+    "Computer Science",
+    "Engineering",
+    "Natural Sciences",
+    "Chemical Engineering and Biotechnology",
+    "Management Studies",
+    "Architecture",
+    "Geography",
+    "History",
+    "HSPS",
+    "Medicine",
+    "Veterinary Medicine",
+    "Psychological and Behavioural Sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.undergraduate.study.cam.ac.uk/international-students/international-fees-and-costs",
+    "quote": "Chemical Engineering and Biotechnology; Computer Science; Engineering; Management Studies; Manufacturing Engineering; Natural Sciences; Psychological and Behavioural Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Cambridge",
+  "name_uz": "Kembrij universiteti",
+  "city": "Cambridge",
+  "website": "https://www.cam.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "Gates Cambridge Scholarship (magistratura/PhD, AQSh va Buyuk Britaniyadan tashqari xalqaro talabalar): to'liq kontrakt, yiliga £23 152 yashash nafaqasi (2026-27), aviachipta va viza xarajatlari. Muddat: kursga qarab 8-dekabr 2026 yoki 6-yanvar 2027.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Gates Cambridge Scholarship (full cost + £23,152/yr, PG)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gatescambridge.org/programme/the-scholarship/",
+    "quote": "A Gates Cambridge Scholarship covers the full cost of studying at Cambridge.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gatescambridge.org/programme/the-scholarship/",
+    "quote": "a maintenance allowance for a single student ( £23,152 for 12 months at the 2026-27 rate",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Imperial College London",
+  "name_uz": "London Imperial kolleji",
+  "city": "London",
+  "website": "https://www.imperial.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: imperial.ac.uk; bakalavriat qabuli: https://www.imperial.ac.uk/study/apply/undergraduate/",
+  "value": {
+   "value_text": "https://www.imperial.ac.uk/study/apply/undergraduate/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Imperial_College_London",
+    "quote": "Website imperial .ac .uk",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Imperial College London",
+  "name_uz": "London Imperial kolleji",
+  "city": "London",
+  "website": "https://www.imperial.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro (Overseas) bakalavr kontrakti — 2026-yil qabuli (2026/27) bo'yicha yiliga: matematika va biznes maktabi £42 700; muhandislik, Computing, fizika, kimyo, hayot fanlari, Medical Biosciences £45 500; tibbiyot (MBBS) £58 600. 2027-yil qabuli uchun Overseas narx hali e'lon qilinmagan; keyingi yillarda CPI bo'yicha cheklangan oshish bor.",
+  "value": {
+   "value_text": "Overseas UG tuition 2026 entry: £42,700–£58,600/year (2027 overseas fees TBC).",
+   "number_min": 42700,
+   "number_max": 58600,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.imperial.ac.uk/students/fees-and-funding/tuition-fees/undergraduate-tuition-fees/2026-27/faculty-of-natural-sciences/",
+    "quote": "Department of Mathematics All Programmes Entry Cohort Home and Ireland Overseas 2026 Cohort £ 9,790.00 £ 42,700.00",
+    "language": "en"
+   },
+   {
+    "url": "https://www.imperial.ac.uk/students/fees-and-funding/tuition-fees/undergraduate-tuition-fees/2026-27/faculty-of-engineering/",
+    "quote": "Department of Computing All Programmes Entry Cohort Home and Ireland Overseas 2026 Cohort £ 9,790.00 £ 45,500.00",
+    "language": "en"
+   },
+   {
+    "url": "https://www.imperial.ac.uk/students/fees-and-funding/tuition-fees/undergraduate-tuition-fees/2026-27/faculty-of-medicine/",
+    "quote": "Overseas 2026 Cohort £ 9,790.00 £ 58,600.00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Imperial College London",
+  "name_uz": "London Imperial kolleji",
+  "city": "London",
+  "website": "https://www.imperial.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ariza UCAS orqali. Masalan, Computing BEng (2027): minimal talab A*A*A yoki A*AAA (A-level) yoki IB 41 ball; tanlovga kirish uchun TMUA testini topshirish shart (muhandislik/fanlarda ESAT, tibbiyotda UCAT). Ingliz tili sertifikati talab qilinadi.",
+  "value": {
+   "value_text": "UCAS; e.g. Computing A*A*A/A*AAA or IB 41; admissions tests (TMUA/ESAT/UCAT).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.imperial.ac.uk/study/courses/undergraduate/2027/computing-beng/",
+    "quote": "41 points (International Baccalaureate) 41 points (International Baccalaureate)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.imperial.ac.uk/study/courses/undergraduate/2027/computing-beng/",
+    "quote": "To be eligible for selection for this course for 2027 entry, you must sit the Test of Mathematics for University Admission (TMUA)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Imperial College London",
+  "name_uz": "London Imperial kolleji",
+  "city": "London",
+  "website": "https://www.imperial.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil qabuli: tibbiyot (MBBS, Graduate Entry Medicine) — 15-oktabr 2026 (o'tdi); boshqa barcha bakalavr kurslari — 13-yanvar 2027, 18:00 UK vaqti (UCAS equal consideration). Har yili shu oylarda.",
+  "value": {
+   "value_text": "UG: 13 Jan 2027 18:00 UK (medicine 15 Oct 2026).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.imperial.ac.uk/study/apply/undergraduate/process/deadlines/",
+    "quote": "13 January 2027 (18.00 UK time) – Equal consideration deadline Submit your application by this date to ensure equal consideration for all undergraduate courses (except MBBS Medicine and Graduate Entry Medicine)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uel.ac.uk/blog/ucas-deadlines-explained-clear-guide-2026-2027-entry",
+    "quote": "Main entry deadline: 13 January 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.savemyexams.com/learning-hub/university/ucas-deadlines-2026-2027/",
+    "quote": "January 13th 2027, 6pm UK time Deadline for most undergraduate courses",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Imperial College London",
+  "name_uz": "London Imperial kolleji",
+  "city": "London",
+  "website": "https://www.imperial.ac.uk/",
+  "attribute": "dorm_cost",
+  "value_uz": "Imperial yotoqxonalari 2026/27: haftasiga £155 (standart ikki kishilik) dan £425 gacha (premium en-suite), masalan Beit Hall en-suite single £308/hafta. Oyiga hisoblaganda (hafta × 4.33) taxminan £670–£1 840; birinchi kurs uchun 39 haftalik shartnoma.",
+  "value": {
+   "value_text": "Halls 2026/27: £155–£425/week (~£670–£1,840/month).",
+   "number_min": 670,
+   "number_max": 1840,
+   "unit": "GBP/month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.imperial.ac.uk/study/campus-life/accommodation/prospective/ug/fees/",
+    "quote": "Beit Hall En suite single 154 £308 En suite single RV* 2 £303 Standard single 55 £199 En suite twin 100 £199 En suite twin RV* 20 £194 Standard twin 8 £155",
+    "language": "en"
+   },
+   {
+    "url": "https://unifresher.co.uk/universities/imperial-college-london/",
+    "quote": "University halls cost £150–£425 per week",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University College London",
+  "name_uz": "London universitet kolleji (UCL)",
+  "city": "London",
+  "website": "https://www.ucl.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: ucl.ac.uk; bakalavriat: https://www.ucl.ac.uk/prospective-students/undergraduate/",
+  "value": {
+   "value_text": "https://www.ucl.ac.uk/prospective-students/undergraduate/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_College_London",
+    "quote": "Website ucl .ac .uk",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University College London",
+  "name_uz": "London universitet kolleji (UCL)",
+  "city": "London",
+  "website": "https://www.ucl.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavr kontrakti kursga bog'liq; masalan Economics BSc uchun 2026/27 da yiliga £39 200 (aksariyat xalqaro talabalar uchun 'cohort guarantee' — o'qish davomida narx oshmaydi; tibbiyot bundan mustasno). 2027/28 jadvali e'lon qilingan, ammo raqamlar dinamik qidiruvda; 2027 qabul narxlari biroz yuqori bo'ladi.",
+  "value": {
+   "value_text": "Overseas UG tuition varies by course, e.g. Economics BSc £39,200/year (2026/27); cohort guarantee.",
+   "number_min": 39200,
+   "number_max": 39200,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucl.ac.uk/prospective-students/undergraduate/degrees/economics-bsc-econ-2026",
+    "quote": "Overseas tuition fees (2026/27) £39,200",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucl.ac.uk/study/student-finances/tuition-fees/fee-schedules/fee-schedules-2027-2028/undergraduate-fees-2027-2028",
+    "quote": "Most Overseas undergraduates benefit from a cohort guarantee, meaning that their tuition fees will not increase during their course",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University College London",
+  "name_uz": "London universitet kolleji (UCL)",
+  "city": "London",
+  "website": "https://www.ucl.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ariza UCAS orqali. Masalan, Economics BSc: A-level A*AA (matematika A*), IB 39 ball (uchta HL fandan jami 19); GCSE ingliz tili va matematika C/4. Ingliz tili darajasi kursga qarab belgilanadi.",
+  "value": {
+   "value_text": "UCAS; e.g. Economics A*AA / IB 39.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucl.ac.uk/prospective-students/undergraduate/degrees/economics-bsc-econ-2026",
+    "quote": "Grades A*AA Subjects A* in Mathematics required, plus if Economics is offered it must be grade A.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucl.ac.uk/prospective-students/undergraduate/degrees/economics-bsc-econ-2026",
+    "quote": "Points 39 Subjects A total of 19 points in three higher",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University College London",
+  "name_uz": "London universitet kolleji (UCL)",
+  "city": "London",
+  "website": "https://www.ucl.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil sentyabr qabuli: aksariyat bakalavr kurslari uchun UCAS muddati 13-yanvar 2027, 18:00 UK vaqti; tibbiyot (MBBS) — 15-oktabr 2026 (o'tdi).",
+  "value": {
+   "value_text": "UG: 13 Jan 2027 18:00 UK (Medicine 15 Oct 2026).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucl.ac.uk/prospective-students/undergraduate/degrees/computer-science-bsc-2027",
+    "quote": "Start dates: September 2027, September Block 0 2027 Application deadline: 13 January 2027. Applications close at 6pm UK time.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uel.ac.uk/blog/ucas-deadlines-explained-clear-guide-2026-2027-entry",
+    "quote": "Main entry deadline: 13 January 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.savemyexams.com/learning-hub/university/ucas-deadlines-2026-2027/",
+    "quote": "January 13th 2027, 6pm UK time Deadline for most undergraduate courses",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University College London",
+  "name_uz": "London universitet kolleji (UCL)",
+  "city": "London",
+  "website": "https://www.ucl.ac.uk/",
+  "attribute": "dorm_cost",
+  "value_uz": "UCL yotoqxonalari 2026/27 (bakalavr): haftasiga £163.94 (ikki kishilik xona) dan £455.71 gacha (ovqatli double en-suite); oddiy single xonalar ~£250–£335/hafta; o'rtacha ~£320/hafta. Oyiga (hafta × 4.33) taxminan £710–£1 970; shartnoma asosan 39 hafta.",
+  "value": {
+   "value_text": "Halls 2026/27: ~£164–£456/week (~£710–£1,970/month).",
+   "number_min": 710,
+   "number_max": 1970,
+   "unit": "GBP/month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucl.ac.uk/study/accommodation/fees-guidance-and-payment/fees-and-contract-dates-2026-27",
+    "quote": "Ifor Evans Hall Single catered UG 317 249.9",
+    "language": "en"
+   },
+   {
+    "url": "https://unifresher.co.uk/universities/university-college-london/",
+    "quote": "University halls cost £153.86 to over £455.71 per week",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "London School of Economics and Political Science",
+  "name_uz": "London iqtisodiyot va siyosiy fanlar maktabi (LSE)",
+  "city": "London",
+  "website": "https://www.lse.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: lse.ac.uk; bakalavriat: https://www.lse.ac.uk/study-at-lse/undergraduate",
+  "value": {
+   "value_text": "https://www.lse.ac.uk/study-at-lse/undergraduate",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/London_School_of_Economics",
+    "quote": "Website lse .ac .uk",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "London School of Economics and Political Science",
+  "name_uz": "London iqtisodiyot va siyosiy fanlar maktabi (LSE)",
+  "city": "London",
+  "website": "https://www.lse.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "2027/28 Overseas kontrakti (yiliga): bakalavriat £30 400 (tarix, antropologiya) dan £41 900 gacha (Economics, Econometrics); masalan BSc Accounting and Finance £39 300, LLB £37 500. Magistratura (MSc) Overseas uchun taxminan £32 000 – £53 600 (MSc Finance). Narx har yili oshadi.",
+  "value": {
+   "value_text": "Overseas 2027/28: UG £30,400–£41,900; PGT ~£32,000–£53,600 per year.",
+   "number_min": 30400,
+   "number_max": 53600,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-27-28-final-and-PGR-Structure-Oct-26.pdf",
+    "quote": "BSc in Economic History £10,050 £30,400",
+    "language": "en"
+   },
+   {
+    "url": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-27-28-final-and-PGR-Structure-Oct-26.pdf",
+    "quote": "BSc in Economics £10,050 £41,900",
+    "language": "en"
+   },
+   {
+    "url": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-27-28-final-and-PGR-Structure-Oct-26.pdf",
+    "quote": "MSc in Finance (Full Time) £53,600 £53,600",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "London School of Economics and Political Science",
+  "name_uz": "London iqtisodiyot va siyosiy fanlar maktabi (LSE)",
+  "city": "London",
+  "website": "https://www.lse.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ariza UCAS orqali; talablar dasturga qarab (odatda A-level A*AA–AAB; Yevropa bakalavriati ekvivalenti 88/85/80). Ko'p dasturlarda matematika A* talab qilinadi. Raqobat juda yuqori.",
+  "value": {
+   "value_text": "UCAS; A*AA–AAB depending on programme.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lse.ac.uk/study-at-lse/undergraduate/entry-requirements",
+    "quote": "Our entry requirements vary by programme, and you should visit the individual undergraduate degree programme webpage for this information. A-level grade Equivalent in the European Baccalaureate A*AA 88 AAA 85 AAB 80",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "London School of Economics and Political Science",
+  "name_uz": "London iqtisodiyot va siyosiy fanlar maktabi (LSE)",
+  "city": "London",
+  "website": "https://www.lse.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavriat: UCAS muddati 13-yanvar 2027 (18:00), kech arizalar uchun yakuniy muddat 5-may 2027. Magistratura: 2027/28 qabuli oktyabr 2026 da ochilgan, asosan 'rolling' — erta topshirish tavsiya etiladi; ayrim dasturlarda alohida muddatlar.",
+  "value": {
+   "value_text": "UG: 13 Jan 2027; PG rolling from Oct 2026.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lse.ac.uk/study-at-lse/Undergraduate/Prospective-Students/How-to-Apply/Admissions-Calendar",
+    "quote": "13 January 2027 (18.00 GMT) UCAS equal consideration deadline.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.lse.ac.uk/study-at-lse/graduate/prospective-students/how-to-apply/when-to-apply",
+    "quote": "Applications for entry in 2027/28 opened in October 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uel.ac.uk/blog/ucas-deadlines-explained-clear-guide-2026-2027-entry",
+    "quote": "Main entry deadline: 13 January 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.savemyexams.com/learning-hub/university/ucas-deadlines-2026-2027/",
+    "quote": "January 13th 2027, 6pm UK time Deadline for most undergraduate courses",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "London School of Economics and Political Science",
+  "name_uz": "London iqtisodiyot va siyosiy fanlar maktabi (LSE)",
+  "city": "London",
+  "website": "https://www.lse.ac.uk/",
+  "attribute": "dorm_cost",
+  "value_uz": "LSE yotoqxonalari 2026/27: masalan Robeson House £226.10–£300.30/hafta (51 haftalik shartnoma); ko'pchilik single xonalar £270–£375/hafta. Oyiga (hafta × 4.33) taxminan £980–£1 620.",
+  "value": {
+   "value_text": "Halls 2026/27: ~£226–£375/week (~£980–£1,620/month).",
+   "number_min": 980,
+   "number_max": 1620,
+   "unit": "GBP/month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lse.ac.uk/student-life/accommodation/halls/robeson-house",
+    "quote": "From £226.10 - £300.30 per week",
+    "language": "en"
+   },
+   {
+    "url": "https://unifresher.co.uk/universities/london-school-of-economics-and-political-science/",
+    "quote": "most single rooms cost £270–£375 a week",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "London School of Economics and Political Science",
+  "name_uz": "London iqtisodiyot va siyosiy fanlar maktabi (LSE)",
+  "city": "London",
+  "website": "https://www.lse.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "LSE Undergraduate Support Scheme — Overseas maqomidagi, mablag'i yetmaydigan talabalar uchun: odatda yiliga £15 000–£25 000, har yili yangilanadi (taklif olgandan keyin alohida ariza). Magistratura uchun Graduate Support Scheme.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Undergraduate Support Scheme (£15,000–£25,000/yr, need-based, overseas)",
+    "Graduate Support Scheme"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.lse.ac.uk/study-at-lse/undergraduate/fees-and-funding/undergraduate-support-scheme",
+    "quote": "Award amounts vary depending on individual circumstances but are usually between £15,000 and £25,000 per year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "King's College London",
+  "name_uz": "London King's kolleji",
+  "city": "London",
+  "website": "https://www.kcl.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: kcl.ac.uk; bakalavriat: https://www.kcl.ac.uk/study/undergraduate",
+  "value": {
+   "value_text": "https://www.kcl.ac.uk/study/undergraduate",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/King%27s_College_London",
+    "quote": "Website kcl .ac .uk",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "King's College London",
+  "name_uz": "London King's kolleji",
+  "city": "London",
+  "website": "https://www.kcl.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar uchun 2027/28 kontrakti kursga bog'liq. Magistratura (to'liq kunduzgi) misollari: Music MMus £34 000, Global Affairs MSc £35 900, Advanced Therapies MSc £54 200 yiliga. Bakalavriat narxlari har bir kurs sahifasida (taxminan shu oraliqda). Keyingi yillarda oshishi mumkin.",
+  "value": {
+   "value_text": "International PGT tuition 2027/28: ~£34,000–£54,200/year (examples); UG on course pages.",
+   "number_min": 34000,
+   "number_max": 54200,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/music-mmus/fees",
+    "quote": "Full time tuition fees international £34,000 per year (2027/28)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/global-affairs-msc/fees",
+    "quote": "Full time tuition fees international £35,900 per year (2027/28)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/advanced-therapies-development-commercialisation-msc/fees",
+    "quote": "Full time tuition fees international £54,200 per year (2027/28)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "King's College London",
+  "name_uz": "London King's kolleji",
+  "city": "London",
+  "website": "https://www.kcl.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ariza UCAS orqali (2027 sentyabr). Masalan Computer Science BSc: A-level A*A*A (matematika A), yoki IB 39 ball (uchta HL dan 20, HL Matematika 6). Ingliz tili sertifikati talab qilinadi.",
+  "value": {
+   "value_text": "UCAS; e.g. Computer Science A*A*A / IB 39.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-bsc/entry-requirements",
+    "quote": "A-Levels Required grades: A*A*A Must include grade A in Mathematics or Further Mathematics.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-bsc/entry-requirements",
+    "quote": "International Baccalaureate Diploma 39 points overall or an aggregate score of 20 from three Higher Levels.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "King's College London",
+  "name_uz": "London King's kolleji",
+  "city": "London",
+  "website": "https://www.kcl.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavriat (2027 sentyabr): UCAS umumiy muddati 13-yanvar 2027, 18:00 UK; tibbiyot/stomatologiya — 15-oktabr 2026 (o'tdi). Magistratura: kursga qarab, odatda bosqichma-bosqich; taklif martdan oldin kelsa depozit 20-martgacha.",
+  "value": {
+   "value_text": "UG: 13 Jan 2027 (medicine/dentistry 15 Oct 2026).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uel.ac.uk/blog/ucas-deadlines-explained-clear-guide-2026-2027-entry",
+    "quote": "Main entry deadline: 13 January 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.savemyexams.com/learning-hub/university/ucas-deadlines-2026-2027/",
+    "quote": "January 13th 2027, 6pm UK time Deadline for most undergraduate courses",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-the-universities-of-oxford-and-cambridge-and-most-courses-in-medicine-475536",
+    "quote": "or for most courses in medicine, veterinary medicine/science, and dentistry, should arrive at UCAS by 18:00 (UK time) today",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Queen Mary University of London",
+  "name_uz": "London Queen Mary universiteti",
+  "city": "London",
+  "website": "https://www.qmul.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: qmul.ac.uk; bakalavriat: https://www.qmul.ac.uk/undergraduate/",
+  "value": {
+   "value_text": "https://www.qmul.ac.uk/undergraduate/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Queen_Mary_University_of_London",
+    "quote": "Website qmul .ac .uk",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Queen Mary University of London",
+  "name_uz": "London Queen Mary universiteti",
+  "city": "London",
+  "website": "https://www.qmul.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "2027-yil qabuli (2027/28) uchun Overseas bakalavr kontrakti: History BA £28 300, Computer Science BSc £34 750 yiliga (tibbiyot/stomatologiya ancha qimmat). Xalqaro to'lovlar har yili inflyatsiya bo'yicha oshishi mumkin (2026-27 da 10% gacha cheklangan).",
+  "value": {
+   "value_text": "Overseas UG 2027 entry: e.g. £28,300 (History) – £34,750 (Computer Science) per year.",
+   "number_min": 28300,
+   "number_max": 34750,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/t1/2027/history-ba/",
+    "quote": "Home fees £10,050 Overseas fees £28,300",
+    "language": "en"
+   },
+   {
+    "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/t1/2027/computer-science-bsc/",
+    "quote": "Home fees £10,050 Overseas fees £34,750",
+    "language": "en"
+   },
+   {
+    "url": "https://www.qmul.ac.uk/undergraduate/feesandfunding/tuitionfees/index.html",
+    "quote": "Queen Mary may increase university fees for international students by a standard amount each year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Queen Mary University of London",
+  "name_uz": "London Queen Mary universiteti",
+  "city": "London",
+  "website": "https://www.qmul.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ariza UCAS orqali. Masalan Computer Science BSc: A-level AAA (matematika, informatika yoki fizikadan biri bilan) yoki IB 36 ball (HL 6,6,6). Ingliz tili sertifikati (IELTS yoki ekvivalent) talab qilinadi.",
+  "value": {
+   "value_text": "UCAS; e.g. Computer Science AAA / IB 36.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/t1/2027/computer-science-bsc/",
+    "quote": "Grades AAA at A-Level. This must include one of A-Level Mathematics, Computer Science, or Physics.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/t1/2027/computer-science-bsc/",
+    "quote": "International Baccalaureate Diploma with a minimum of 36 points overall, including 6,6,6 from three Higher Level subjects.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Queen Mary University of London",
+  "name_uz": "London Queen Mary universiteti",
+  "city": "London",
+  "website": "https://www.qmul.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavriat (2027 sentyabr): UCAS umumiy muddati 13-yanvar 2027, 18:00 UK; tibbiyot va stomatologiya — 15-oktabr 2026 (o'tdi). Magistratura: kursga qarab, odatda yil davomida.",
+  "value": {
+   "value_text": "UG: 13 Jan 2027 (medicine/dentistry 15 Oct 2026).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uel.ac.uk/blog/ucas-deadlines-explained-clear-guide-2026-2027-entry",
+    "quote": "Main entry deadline: 13 January 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.savemyexams.com/learning-hub/university/ucas-deadlines-2026-2027/",
+    "quote": "January 13th 2027, 6pm UK time Deadline for most undergraduate courses",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ucas.com/events/2027-entry-deadline-for-the-universities-of-oxford-and-cambridge-and-most-courses-in-medicine-475536",
+    "quote": "or for most courses in medicine, veterinary medicine/science, and dentistry, should arrive at UCAS by 18:00 (UK time) today",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Westminster",
+  "name_uz": "Vestminster universiteti",
+  "city": "London",
+  "website": "https://www.westminster.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: westminster.ac.uk; kurslar va qabul: https://www.westminster.ac.uk/study",
+  "value": {
+   "value_text": "https://www.westminster.ac.uk/study",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Westminster",
+    "quote": "Website westminster .ac .uk",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Westminster",
+  "name_uz": "Vestminster universiteti",
+  "city": "London",
+  "website": "https://www.westminster.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "2027/28 xalqaro kontrakt misollari: bakalavriat (masalan Architectural Technology with Foundation BSc) yiliga £19 000; magistratura (International Business and Management MSc, 1 yil) £18 685. Xalqaro to'lov o'qish davomida oshirilmaydi.",
+  "value": {
+   "value_text": "International 2027/28: UG ~£19,000/year; PGT ~£18,685 (examples); fixed for course duration.",
+   "number_min": 18685,
+   "number_max": 19000,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.westminster.ac.uk/architecture-interiors-and-planning-courses/2027-28/september/full-time/architectural-technology-with-foundation-bsc-honours",
+    "quote": "International tuition fee: £19,000 (Price per academic year)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.westminster.ac.uk/architecture-interiors-and-planning-courses/2027-28/september/full-time/architectural-technology-with-foundation-bsc-honours",
+    "quote": "We do not increase International tuition fees.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.westminster.ac.uk/business-and-management-courses/2027-28/september/full-time/international-business-and-management-msc",
+    "quote": "UK Fees £17,545 * International Fees £18,685 *",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Westminster",
+  "name_uz": "Vestminster universiteti",
+  "city": "London",
+  "website": "https://www.westminster.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavriat: barcha (xalqaro ham) UCAS orqali; masalan A-level CCC (96 UCAS ball) yoki IB 96 ball; ingliz tili ona tili bo'lmasa IELTS 6.0 (har bo'lim 5.5). Magistratura: bakalavr diplomi, IELTS 6.5 (har bo'lim 6.0).",
+  "value": {
+   "value_text": "UG via UCAS, e.g. CCC/96 tariff, IELTS 6.0 (5.5); PGT IELTS 6.5 (6.0).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.westminster.ac.uk/study/undergraduate/how-to-apply",
+    "quote": "Everyone applying for a full-time degree must apply through UCAS - this includes international students.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.westminster.ac.uk/architecture-interiors-and-planning-courses/2027-28/september/full-time/architectural-technology-with-foundation-bsc-honours",
+    "quote": "If your first language is not English, you will need an IELTS of 6.0 overall, with 5.5 in each component.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.westminster.ac.uk/business-and-management-courses/2027-28/september/full-time/international-business-and-management-msc",
+    "quote": "If your first language is not English, you should have an IELTS 6.5 overall, with a minimum of 6.0 in each component.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Westminster",
+  "name_uz": "Vestminster universiteti",
+  "city": "London",
+  "website": "https://www.westminster.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavriat (2027 sentyabr): UCAS umumiy muddati 13-yanvar 2027; xalqaro abituriyentlar uchun yakuniy muddat — Clearing 15-avgust 2027 da yopiladi, shartlarni bajarish va depozit — 27-avgust. Magistratura: sentyabr va yanvar qabullari, arizalar yil davomida.",
+  "value": {
+   "value_text": "UG: 13 Jan 2027 (UCAS); international final 15 Aug 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.westminster.ac.uk/study/undergraduate/how-to-apply",
+    "quote": "Application deadline International – Clearing closes to international applicants on 15 August",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uel.ac.uk/blog/ucas-deadlines-explained-clear-guide-2026-2027-entry",
+    "quote": "Main entry deadline: 13 January 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.savemyexams.com/learning-hub/university/ucas-deadlines-2026-2027/",
+    "quote": "January 13th 2027, 6pm UK time Deadline for most undergraduate courses",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Westminster",
+  "name_uz": "Vestminster universiteti",
+  "city": "London",
+  "website": "https://www.westminster.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "Magistratura: International Postgraduate Excellence Award — £3 000–£5 000 (yanvar 2027 qabuli, muddat 30-noyabr 2026); International Early Acceptance Award — £3 000 (avtomatik). Chevening — to'liq moliyalashtirish (2028 sentyabr uchun arizalar avgust 2027 da ochiladi).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "International Postgraduate Excellence Award (£3,000–£5,000)",
+    "International Early Acceptance Award (£3,000)",
+    "Chevening (fully funded)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.westminster.ac.uk/study/prospective-students/fees-and-funding/scholarships/international-postgraduate-scholarships",
+    "quote": "International Postgraduate Excellence Award – January 2027 Amount : £3,000 – £5,000 Deadline : 30 November 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://www.westminster.ac.uk/study/prospective-students/fees-and-funding/scholarships/international-postgraduate-scholarships",
+    "quote": "International 2027 Early Acceptance Award – January 2027 Amount : £3,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Brunel University London",
+  "name_uz": "London Brunel universiteti",
+  "city": "London",
+  "website": "https://www.brunel.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: brunel.ac.uk; xalqaro talabalar: https://www.brunel.ac.uk/international",
+  "value": {
+   "value_text": "https://www.brunel.ac.uk/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Brunel_University_of_London",
+    "quote": "Website www .brunel .ac .uk",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Brunel University London",
+  "name_uz": "London Brunel universiteti",
+  "city": "London",
+  "website": "https://www.brunel.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "2027/28 xalqaro bakalavr kontrakti misoli: Computer Science BSc — yiliga £17 920 (UK talabalari uchun £10 050). Boshqa kurslar ham taxminan £17 000–£20 000 oralig'ida; narx har yili oshishi mumkin. Magistraturada o'zini o'zi moliyalashtiruvchilar uchun £4 000 chegirma (Postgraduate International Bursary).",
+  "value": {
+   "value_text": "International UG 2027/28 e.g. Computer Science BSc £17,920/year.",
+   "number_min": 17920,
+   "number_max": 17920,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.brunel.ac.uk/courses/undergraduate/Computer-Science-BSc",
+    "quote": "Fees 2027/28 UK £10,050 International £17,920",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Brunel University London",
+  "name_uz": "London Brunel universiteti",
+  "city": "London",
+  "website": "https://www.brunel.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ariza UCAS orqali. Masalan Computer Science BSc: A-level ABB–BBB, BTEC DDD–DDM yoki IB 31–30 ball; ingliz tili IELTS 6.5 (har bo'lim kamida 5.5); viza uchun UKVI tomonidan tasdiqlangan IELTS for UKVI talab qilinadi.",
+  "value": {
+   "value_text": "UCAS; e.g. ABB–BBB / IB 31–30; IELTS 6.5 (5.5).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.brunel.ac.uk/courses/undergraduate/Computer-Science-BSc",
+    "quote": "Entry requirements ABB-BBB (A-level) DDD - DDM (BTEC) 31 - 30 (IB)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.brunel.ac.uk/courses/undergraduate/Computer-Science-BSc",
+    "quote": "IELTS: 6.5 (min 5.5 in all areas) Pearson: 59 (59 in all subscores)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Brunel University London",
+  "name_uz": "London Brunel universiteti",
+  "city": "London",
+  "website": "https://www.brunel.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavriat (2027 sentyabr): UCAS umumiy muddati 13-yanvar 2027, 18:00 UK; undan keyin ham joy bo'lsa ariza qabul qilinadi. Magistratura: sentyabr 2027 va yanvar 2028 qabullari.",
+  "value": {
+   "value_text": "UG: 13 Jan 2027 (UCAS equal consideration).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uel.ac.uk/blog/ucas-deadlines-explained-clear-guide-2026-2027-entry",
+    "quote": "Main entry deadline: 13 January 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.savemyexams.com/learning-hub/university/ucas-deadlines-2026-2027/",
+    "quote": "January 13th 2027, 6pm UK time Deadline for most undergraduate courses",
+    "language": "en"
+   },
+   {
+    "url": "https://www.imperial.ac.uk/study/apply/undergraduate/process/deadlines/",
+    "quote": "13 January 2027 (18.00 UK time) – Equal consideration deadline",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Brunel University London",
+  "name_uz": "London Brunel universiteti",
+  "city": "London",
+  "website": "https://www.brunel.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "Postgraduate International Bursary 2027/28 — sentyabr 2027 yoki yanvar 2028 da boshlanadigan magistratura uchun o'zini o'zi moliyalashtiruvchi xalqaro talabalarga £4 000 chegirma (avtomatik). Vice-Chancellor's Postgraduate International Excellence Award — £6 000 chegirma.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Postgraduate International Bursary (£4,000)",
+    "Vice-Chancellor's Postgraduate International Excellence Award (£6,000)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.brunel.ac.uk/scholarships/the-postgraduate-international-bursary-terms-and-conditions-202728",
+    "quote": "The Postgraduate International Bursary offers a £4,000 fee reduction for self-funded international students across our postgraduate taught (PGT) courses starting in September 2027 or January 2028.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Warwick",
+  "name_uz": "Uorik universiteti",
+  "city": "Coventry",
+  "website": "https://warwick.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: warwick.ac.uk; bakalavriat: https://warwick.ac.uk/study/undergraduate/",
+  "value": {
+   "value_text": "https://warwick.ac.uk/study/undergraduate/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Warwick",
+    "quote": "Website warwick .ac .uk",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Warwick",
+  "name_uz": "Uorik universiteti",
+  "city": "Coventry",
+  "website": "https://warwick.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "2027/28 da o'qishni boshlaydigan Overseas bakalavrlar uchun yillik kontrakt: Band 0 — £21 950; Band 1 — £29 260 (gumanitar va ko'pchilik ijtimoiy fanlar); Band 2 — £37 310 (laboratoriya kurslari, matematika, statistika, iqtisod, Warwick Business School). Keyingi yillarda inflyatsiya bo'yicha oshishi mumkin.",
+  "value": {
+   "value_text": "Overseas UG 2027/28: £21,950 (Band 0), £29,260 (Band 1), £37,310 (Band 2) per year.",
+   "number_min": 21950,
+   "number_max": 37310,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://warwick.ac.uk/study/undergraduate/fees-and-funding/course-costs",
+    "quote": "If you are an overseas student enrolling in 2027-28, your annual tuition fees will be as follows: Band 0 - £21,950 Band 1 – £29,260 per year",
+    "language": "en"
+   },
+   {
+    "url": "https://warwick.ac.uk/study/undergraduate/fees-and-funding/course-costs",
+    "quote": "Band 2 – £37,310 per year (laboratory-based courses, plus Mathematics, Statistics, Theatre and Performance Studies, Economics, and courses provided by Warwick Business School",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Warwick",
+  "name_uz": "Uorik universiteti",
+  "city": "Coventry",
+  "website": "https://warwick.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ariza UCAS orqali. Masalan Computer Science BSc: A-level A*A*A (matematika A*), kontekstual taklif A*AA; TMUA testi talab qilinadi. Ingliz tili talablari kurs bandiga qarab.",
+  "value": {
+   "value_text": "UCAS; e.g. Computer Science A*A*A + TMUA.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://warwick.ac.uk/study/undergraduate/courses/bsc-computer-science",
+    "quote": "A level typical offer A*A*A to include A* in Mathematics.",
+    "language": "en"
+   },
+   {
+    "url": "https://warwick.ac.uk/study/undergraduate/courses/bsc-computer-science",
+    "quote": "TMUA scores will be assessed alongside other factors (including GCSEs, contextual indicators and predicted grades)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Warwick",
+  "name_uz": "Uorik universiteti",
+  "city": "Coventry",
+  "website": "https://warwick.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavriat (2027 sentyabr): UCAS umumiy muddati 13-yanvar 2027, 18:00 UK. Magistratura: kursga qarab, odatda yil davomida (mashhur kurslar erta yopiladi).",
+  "value": {
+   "value_text": "UG: 13 Jan 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uel.ac.uk/blog/ucas-deadlines-explained-clear-guide-2026-2027-entry",
+    "quote": "Main entry deadline: 13 January 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.savemyexams.com/learning-hub/university/ucas-deadlines-2026-2027/",
+    "quote": "January 13th 2027, 6pm UK time Deadline for most undergraduate courses",
+    "language": "en"
+   },
+   {
+    "url": "https://www.imperial.ac.uk/study/apply/undergraduate/process/deadlines/",
+    "quote": "13 January 2027 (18.00 UK time) – Equal consideration deadline",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Warwick",
+  "name_uz": "Uorik universiteti",
+  "city": "Coventry",
+  "website": "https://warwick.ac.uk/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampus yotoqxonalari 2026/27: Rootes — haftasiga £128 dan (umumiy hammom), Lakeside — £227 (en-suite), eng qimmati Bluebell — £255/hafta. Oyiga (hafta × 4.33) taxminan £555–£1 105.",
+  "value": {
+   "value_text": "Campus halls 2026/27: £128–£255/week (~£555–£1,105/month).",
+   "number_min": 555,
+   "number_max": 1105,
+   "unit": "GBP/month",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://warwick.ac.uk/services/accommodation/students/residences/rootes",
+    "quote": "From £128 per week Self-catered Shared bathrooms",
+    "language": "en"
+   },
+   {
+    "url": "https://warwick.ac.uk/services/accommodation/students/residences/lakeside",
+    "quote": "£227 per week Self-catered En suite bathroom",
+    "language": "en"
+   },
+   {
+    "url": "https://theboar.org/2026/03/students-face-fifth-consecutive-year-of-unjustified-price-hikes-for-on-campus-halls",
+    "quote": "Next academic year, Bluebell will cost students £255 per week.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Coventry University",
+  "name_uz": "Koventri universiteti",
+  "city": "Coventry",
+  "website": "https://www.coventry.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: coventry.ac.uk; xalqaro talabalar: https://www.coventry.ac.uk/international-students-hub/",
+  "value": {
+   "value_text": "https://www.coventry.ac.uk/international-students-hub/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Coventry_University",
+    "quote": "Website www .coventry .ac .uk",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Coventry University",
+  "name_uz": "Koventri universiteti",
+  "city": "Coventry",
+  "website": "https://www.coventry.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavr kontrakti (Computer Science MSci/BSc misolida): 2027/28 — yiliga £21 300; 2026/27 — £20 800. Narx kursga qarab farq qiladi.",
+  "value": {
+   "value_text": "International UG e.g. Computer Science £21,300/year (2027/28).",
+   "number_min": 21300,
+   "number_max": 21300,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.coventry.ac.uk/course-structure/ug/eec/computer-science-mscibsc-hons/?term=2027-28",
+    "quote": "£21,300 per year without EU Support Bursary** Not available International £21,300",
+    "language": "en"
+   },
+   {
+    "url": "https://www.coventry.ac.uk/course-structure/ug/2026-27/eec/computer-science-mscibsc-hons/",
+    "quote": "Not available International £20,800 per year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Coventry University",
+  "name_uz": "Koventri universiteti",
+  "city": "Coventry",
+  "website": "https://www.coventry.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Masalan Computer Science BSc: 120 UCAS ball, A-level BBB (matematika/fizika/informatika va h.k. bittasi bilan) yoki IB 29 ball; ingliz tili IELTS 6.0 (har bo'lim kamida 5.5). Xalqaro abituriyentlar UCAS yoki to'g'ridan-to'g'ri universitetga topshirishi mumkin.",
+  "value": {
+   "value_text": "e.g. Computer Science BBB / 120 UCAS / IB 29; IELTS 6.0 (5.5).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.coventry.ac.uk/course-structure/ug/eec/computer-science-mscibsc-hons/?term=2027-28",
+    "quote": "A level BSc (Hons): BBB to include one from Mathematics, Physics, Chemistry, Further Mathematics, Computer Science, Computing or Design Technology.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.coventry.ac.uk/course-structure/ug/eec/computer-science-mscibsc-hons/?term=2027-28",
+    "quote": "IELTS: 6.0 overall, with no component lower than 5.5 (BSc Hons)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Coventry University",
+  "name_uz": "Koventri universiteti",
+  "city": "Coventry",
+  "website": "https://www.coventry.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Ko'p qabul: Computer Science uchun boshlanish sanalari — sentyabr 2027, noyabr 2027, yanvar 2028, mart 2028, may 2028, iyul 2028. UCAS orqali sentyabr qabuli uchun umumiy muddat 13-yanvar 2027.",
+  "value": {
+   "value_text": "Multiple intakes Sep 2027–Jul 2028; UCAS 13 Jan 2027 for September.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.coventry.ac.uk/course-structure/ug/eec/computer-science-mscibsc-hons/?term=2027-28",
+    "quote": "September 2027 November 2027 January 2028 March 2028 May 2028 July 2028",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uel.ac.uk/blog/ucas-deadlines-explained-clear-guide-2026-2027-entry",
+    "quote": "Main entry deadline: 13 January 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.savemyexams.com/learning-hub/university/ucas-deadlines-2026-2027/",
+    "quote": "January 13th 2027, 6pm UK time Deadline for most undergraduate courses",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Coventry University",
+  "name_uz": "Koventri universiteti",
+  "city": "Coventry",
+  "website": "https://www.coventry.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "Coventry University Group Scholarship — Buyuk Britaniya va YeI dan tashqaridagi o'zini o'zi moliyalashtiruvchi xalqaro talabalarga bakalavr yoki magistraturaning har bir yili uchun £2 000 kontrakt chegirmasi. Sport stipendiyalari — £3 000 gacha.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Coventry University Group Scholarship (£2,000/yr)",
+    "Sports Scholarships (up to £3,000)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/undergraduate-vice-chancellors-scholarship/",
+    "quote": "A £2,000 tuition fee scholarship for each year of an eligible undergraduate or postgraduate degree, for self-funded international students outside the UK and EU.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Birmingham",
+  "name_uz": "Birmingem universiteti",
+  "city": "Birmingham",
+  "website": "https://www.birmingham.ac.uk/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: birmingham.ac.uk; xalqaro talabalar: https://www.birmingham.ac.uk/study/international",
+  "value": {
+   "value_text": "https://www.birmingham.ac.uk/study/international",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Birmingham",
+    "quote": "Website birmingham .ac .uk",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Birmingham",
+  "name_uz": "Birmingem universiteti",
+  "city": "Birmingham",
+  "website": "https://www.birmingham.ac.uk/",
+  "attribute": "tuition",
+  "value_uz": "2027 qabuli uchun xalqaro bakalavr narxlari rasmiy sahifada mamlakat tanlash orqali ko'rsatiladi; misol: International Business BSc (4 yil, sentyabr 2027) — yiliga taxminan £35 000 (hali tasdiqlanmagan, indikativ). Aniq narx taklif xatida beriladi.",
+  "value": {
+   "value_text": "International UG 2027 e.g. International Business ~£35,000/year (provisional).",
+   "number_min": 35000,
+   "number_max": 35000,
+   "unit": "GBP/year",
+   "currency": "GBP",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hotcoursesabroad.com/india/course/uk/international-business-bsc-hons/54984188/program.html",
+    "quote": "Tuition fees £35,000.00",
+    "language": "en"
+   },
+   {
+    "url": "https://www.birmingham.ac.uk/study/international/fees",
+    "quote": "If you are made an offer to study by the University, the yearly tuition fee will be quoted on your offer letter.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Birmingham",
+  "name_uz": "Birmingem universiteti",
+  "city": "Birmingham",
+  "website": "https://www.birmingham.ac.uk/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ariza UCAS orqali. Masalan Computer Science BSc: A-level A*AA (matematika A); ingliz tili IELTS 6.0 (har bo'lim kamida 5.5) yoki TOEFL/PTE ekvivalenti. Magistratura (Computer Science MSc konversiya): istalgan fandan 2:1 diplom.",
+  "value": {
+   "value_text": "UCAS; e.g. Computer Science A*AA; IELTS 6.0 (5.5).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-bsc",
+    "quote": "Entry requirements A*AA to include A-level Mathematics grade A",
+    "language": "en"
+   },
+   {
+    "url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-bsc",
+    "quote": "IELTS*: 6.0 overall with no less than 5.5 in any band.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Birmingham",
+  "name_uz": "Birmingem universiteti",
+  "city": "Birmingham",
+  "website": "https://www.birmingham.ac.uk/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavriat (2027 sentyabr): UCAS umumiy muddati 13-yanvar 2027, 18:00 UK; tibbiyot/stomatologiya — 15-oktabr 2026 (o'tdi). Magistratura: sentyabr 2027 va ayrim kurslarda yanvar 2027 qabuli.",
+  "value": {
+   "value_text": "UG: 13 Jan 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uel.ac.uk/blog/ucas-deadlines-explained-clear-guide-2026-2027-entry",
+    "quote": "Main entry deadline: 13 January 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.savemyexams.com/learning-hub/university/ucas-deadlines-2026-2027/",
+    "quote": "January 13th 2027, 6pm UK time Deadline for most undergraduate courses",
+    "language": "en"
+   },
+   {
+    "url": "https://www.imperial.ac.uk/study/apply/undergraduate/process/deadlines/",
+    "quote": "13 January 2027 (18.00 UK time) – Equal consideration deadline",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Birmingham",
+  "name_uz": "Birmingem universiteti",
+  "city": "Birmingham",
+  "website": "https://www.birmingham.ac.uk/",
+  "attribute": "university_scholarships",
+  "value_uz": "Xalqaro talabalar uchun jami £7.5 mln dan ortiq stipendiya fondi (raqobatli, fan bo'yicha a'lochilar uchun).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "International scholarships (>£7.5m total)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.birmingham.ac.uk/study/international/fees",
+    "quote": "More than £7.5 million in scholarships is available for international students coming to study at Birmingham.",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,464 @@
+[
+ {
+  "entity": "country",
+  "iso2": "IT",
+  "attribute": "residence_path",
+  "value_uz": "Yo'l: talaba ruxsatnomasi → o'qishni tugatgach ish qidirish/attesa occupazione ruxsatnomasi (12 oygacha) → ish ruxsatnomasi → 'Permesso di soggiorno UE per soggiornanti di lungo periodo' (muddatsiz). Talablar: Italiyada kamida 5 yil qonuniy va uzluksiz yashash, daromad kamida ijtimoiy nafaqa (assegno sociale) miqdorida, munosib uy-joy, italyan tili testi (A2). Talaba ruxsatnomasi egalari bevosita bu ruxsatnomaga ariza bera olmaydi.",
+  "value": {
+   "date": "2023-12-05",
+   "unit": "years",
+   "items": null,
+   "boolean": true,
+   "currency": null,
+   "number_max": 5.0,
+   "number_min": 5.0,
+   "value_text": "Italian EU long-term resident permit (permesso di soggiorno UE per soggiornanti di lungo periodo): requires at least 5 years of valid residence permit, income at least the annual social allowment amount, suitable housing, and passing an Italian language test; issued within 90 days; valid 10 years; students are excluded from the comma 1 provision"
+  },
+  "sources": [
+   {
+    "url": "https://portalenormativo.it/articolo/dlgs-1998-07-25-286/art-9",
+    "quote": "Lo straniero in possesso, da almeno cinque anni, di un permesso di soggiorno in corso di validità",
+    "language": "it"
+   },
+   {
+    "url": "https://prefettura.interno.gov.it/it/prefetture/roma/permesso-soggiorno-lungo-periodo",
+    "quote": "non può essere richiesto dai titolari di permesso di soggiorno per studio, formazione professionale",
+    "language": "it"
+   },
+   {
+    "url": "https://www.assolombarda.it/servizi/lavoro-e-previdenza/progetto-stranieri/sezioni/il-permesso-di-soggiorno/permesso-ue-per-soggiornanti-di-lungo-periodo",
+    "quote": "che può essere richiesto dai cittadini di paesi terzi e o apolidi che siano regolarmente e continuativamente soggiornanti in Italia da almeno cinque anni.",
+    "language": "it"
+   },
+   {
+    "url": "https://www.thelocal.it/20250714/explained-how-to-apply-for-permanent-residency-in-italy",
+    "quote": "The first requirement for the Long-Term Residency Permit is to clock up five uninterrupted years as a legal Italian resident.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IT",
+  "attribute": "rent_monthly",
+  "value_uz": "Xona ijarasi shaharga bog'liq: Milan (Bocconi) yakka xona 600–1 100 EUR/oy; Rim 550–700 EUR (o'rtacha ~650 EUR); Bolonya 450–550 EUR; Pisa 400–600 EUR; arzonroq shaharlarda 300–600 EUR.",
+  "value": {
+   "value_text": "Room rent by city: Milan single room EUR 600-1,100/month (Bocconi); Rome EUR 550-700 (avg ~650); Bologna EUR 450-550; Pisa EUR 400-600; cheaper cities EUR 300-600.",
+   "number_min": 300,
+   "number_max": 1100,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": "2026-01-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibocconi.it/en/international-students/incoming-exchange-students/estimated-costs",
+    "quote": "Private single room: 600 - 1100€ (per month) Private double room: 500 - 750€ (per month) Flat: 800 - 1800€ (per month)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.applyaz.com/study-in-italy/cost-of-studying-in-italy",
+    "quote": "Single room €300 to €600, plus expenses",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study.eu/article/italy-tuition-fees-and-cost-of-living",
+    "quote": "In the capital, Rome ( Roma ) , you can find rooms from €550-700 a month, plus utilities.",
+    "language": "en"
+   },
+   {
+    "url": "https://housinganywhere.com/blog/studying/student-budget-rome",
+    "quote": "Accommodation is your biggest expense at roughly €650/month for a room .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IT",
+  "attribute": "food_monthly",
+  "value_uz": "Oziq-ovqat: oyiga taxminan 250–350 EUR (study.eu); Rimda ~297 EUR; Padova/Bolonyada haftasiga ~60 EUR (oyiga ~260 EUR).",
+  "value": {
+   "value_text": "Groceries ~EUR 250-350/month (study.eu); Rome ~EUR 297/month; Padua/Bologna ~EUR 60/week (~EUR 260/month).",
+   "number_min": 250,
+   "number_max": 350,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": "2026-01-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.applyaz.com/study-in-italy/cost-of-studying-in-italy",
+    "quote": "About €60 a week (about €260 a month)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study.eu/article/italy-tuition-fees-and-cost-of-living",
+    "quote": "Expect around €250 to €350 per month with a comfortable student lifestyle.",
+    "language": "en"
+   },
+   {
+    "url": "https://housinganywhere.com/blog/studying/student-budget-rome",
+    "quote": "You'll be spending roughly €297 per month on groceries in Rome.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IT",
+  "attribute": "transport_monthly",
+  "value_uz": "Oylik transport abonementi: talabalar uchun ~22–35 EUR (Milan 27 yoshgacha 22 EUR, 27 yoshdan katta 39 EUR; Rim 35 EUR); umumiy o'rtacha talaba chegirmasi bilan ~25 EUR.",
+  "value": {
+   "value_text": "Monthly pass: Milan students under 27 EUR 22 (over 27 EUR 39); Rome EUR 35; typical student monthly ticket ~EUR 25.",
+   "number_min": 22,
+   "number_max": 39,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": "2026-01-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibocconi.it/en/international-students/incoming-exchange-students/estimated-costs",
+    "quote": "Monthly pass for students up to 27: 22€ Monthly pass for students over 27: 39€ Single ride ticket: 2,20€",
+    "language": "en"
+   },
+   {
+    "url": "https://www.applyaz.com/study-in-italy/cost-of-studying-in-italy",
+    "quote": "Student pass €27 a month, up to age 27",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study.eu/article/italy-tuition-fees-and-cost-of-living",
+    "quote": "Expect monthly tickets to be priced around €25",
+    "language": "en"
+   },
+   {
+    "url": "https://housinganywhere.com/blog/studying/student-budget-rome",
+    "quote": "you might want to get a monthly pass of €35 per month.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IT",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Viza uchun talab qilinadigan mablag': yiliga 10 179,85 EUR (oyiga ~848 EUR) — 2026/27 va 2027/28 o'quv yillari uchun (MUR). Amaldagi yashash xarajati: oyiga taxminan 900–1 300 EUR (Rimda ~1 209 EUR ijara bilan).",
+  "value": {
+   "value_text": "Visa proof of funds EUR 10,179.85 per year (~EUR 848/month) for 2026/27 and 2027/28 (MUR); actual living costs ~EUR 900-1,300/month (Rome ~EUR 1,209 incl. rent).",
+   "number_min": 848,
+   "number_max": 1300,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": "2026-09-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unife.it/it/internazionale/venire/iscriversi/informazioni/circolare_2026-2027_studenti_internazionali.pdf",
+    "quote": "euro 10.179,85 annuali.17. La disponibilità di tali mezzi di sostentamento deve provenire da fonti lecite",
+    "language": "it"
+   },
+   {
+    "url": "https://amblavana.esteri.it/wp-content/uploads/2026/06/Visto-per-Studio.pdf",
+    "quote": "Ministero dell’Interno del 01/03/2000 (10.179,85€ annuali), nonché di adeguati mezzi",
+    "language": "it"
+   },
+   {
+    "url": "https://wheretoemigrate.io/pathways/italy-national-study-visa-bachelor-or-single-cycle-degree",
+    "quote": "the student must prove means of subsistence of EUR 10.179,85 per year from lawful and traceable sources",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study.eu/article/italy-tuition-fees-and-cost-of-living",
+    "quote": "you’ll need somewhere between €900 and €1,300 a month to cover rent, food, transportation, entertainment etc.",
+    "language": "en"
+   },
+   {
+    "url": "https://housinganywhere.com/blog/studying/student-budget-rome",
+    "quote": "Plan for €1,209 a month including rent, or €509 a month excluding rent, as your baseline living cost in Rome.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IT",
+  "attribute": "tuition_range",
+  "value_uz": "Davlat universitetlarida yillik to'lov oila daromadiga (ISEE) bog'liq: minimal ~157,04 EUR (Bolonya, Politecnico di Milano), maksimal odatda 2 000–4 000 EUR (Politecnico di Milano maks. 3 943,04 EUR). Xususiy universitetlar ancha qimmat (masalan Bocconi ~13 000 EUR).",
+  "value": {
+   "value_text": "Public universities: income-based (ISEE) fees, minimum ~EUR 157.04/year (Bologna, Politecnico di Milano), maximum typically EUR 2,000-4,000 (Politecnico di Milano max EUR 3,943.04). Private universities much higher.",
+   "number_min": 157.04,
+   "number_max": 3943.04,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": "2026-09-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibo.it/it/studiare/iscrizioni-tasse-e-altre-procedure/lauree-e-lauree-magistrali/tasse-e-contributi",
+    "quote": "l’importo da pagare ogni anno va da un minimo di 157,04 € ad un massimo che cambia a seconda del corso a cui ti iscriverai.",
+    "language": "it"
+   },
+   {
+    "url": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/laurea-laurea-magistrale-and-single-cycle-programmes",
+    "quote": "for a higher-value ISEE, the amount gradually increases up to a maximum of € 3,943.04 .",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study.eu/article/italy-tuition-fees-and-cost-of-living",
+    "quote": "The highest tuition fees at large public universities are often between €2,000 and €3,000 euros and therefore still lower than in most other countries.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IT",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "Talaba vizasi: Italiya milliy 'D' vizasi (91–365 kun, ko'p kirishli), Toshkentdagi Italiya elchixonasi orqali. Avval Universitaly.it da oldindan ro'yxatdan o'tish (preiscrizione), universitet tasdiqlashi kerak. 2026/27 uchun viza arizasi muddati — 2026-yil 30-noyabr. Ariza safardan 6 oy oldin ham, 15 kundan kech ham bo'lmasligi kerak; ko'rib chiqish 90 kungacha. Hujjatlar: anketa, ICAO foto, pasport, ID karta va my.gov.uz yashash ma'lumotnomasi, preiscrizione, qabul xati (italyancha), birinchi to'lov kvitansiyasi, til sertifikati (o'qish tili bo'yicha kamida B2), apostilli diplom va italyancha tarjima, Declaration of Value yoki CIMEA, oxirgi 3 oy bank ko'chirmalari, 30 000 EUR Schengen sug'urtasi, turar joy isboti, aviabilet broni. Mablag': yiliga 10 179,85 EUR.",
+  "value": {
+   "value_text": "National type D study visa (91-365 days, multiple entry) via Italian Embassy Tashkent; pre-enrolment on Universitaly validated by the university; 2026/27 deadline 30 Nov 2026; apply 6 months to 15 days before travel; processing up to 90 days. Documents: form, photo, passport, ID + my.gov.uz residence certificate, pre-enrolment, admission letter, fee receipt, language certificate (B2 for non-Italian courses), apostilled diploma + Italian translation, DoV/CIMEA, 3 months bank statements, EUR 30,000 Schengen insurance, accommodation, flight booking. Funds EUR 10,179.85/year.",
+   "number_min": 91,
+   "number_max": 365,
+   "unit": "days",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ambtashkent.esteri.it/wp-content/uploads/2026/05/6.-Study-enrolment-and-foundation-years-ENGLISH-rev.pdf",
+    "quote": "Application deadline: November 30, 2026 (excluding preparatory courses)",
+    "language": "en"
+   },
+   {
+    "url": "https://ambtashkent.esteri.it/wp-content/uploads/2026/05/6.-Study-enrolment-and-foundation-years-ENGLISH-rev.pdf",
+    "quote": "The proof of residence documentation ONLY for Uzbek citizens is as follows:",
+    "language": "en"
+   },
+   {
+    "url": "https://ambtashkent.esteri.it/wp-content/uploads/2026/05/6.-Study-enrolment-and-foundation-years-ENGLISH-rev.pdf",
+    "quote": "The insurance policy must provide a minimum coverage of €30,000.00, valid throughout the Schengen Area",
+    "language": "en"
+   },
+   {
+    "url": "https://ambtashkent.esteri.it/wp-content/uploads/2026/03/Studio-uni_vaticane_uni_straniere_istituti-privati_IT.pdf",
+    "quote": "Durata del soggiorno: da 91 a 365 giorni",
+    "language": "it"
+   },
+   {
+    "url": "https://www.unife.it/it/internazionale/venire/iscriversi/informazioni/circolare_2026-2027_studenti_internazionali.pdf",
+    "quote": "Per l’anno accademico 2026/2027, le domande di visto dovranno essere presentate presso le Rappresentanze",
+    "language": "it"
+   },
+   {
+    "url": "https://wheretoemigrate.io/pathways/italy-national-study-visa-bachelor-or-single-cycle-degree",
+    "quote": "For a national (type D) study visa for university enrolment and the subsequent residence permit, the student must prove means of subsistence of EUR 10.179,85 per year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IT",
+  "attribute": "language_requirements",
+  "value_uz": "Italyan tilidagi bakalavr/magistratura dasturlari: har bir universitet o'z italyan tili imtihonini o'tkazadi, kamida B2 daraja (ayrim istisnolar bilan); foundation kurslari uchun kamida B1. Boshqa tildagi (masalan ingliz) dasturlar uchun viza bosqichida kamida B2 darajadagi xalqaro tan olingan sertifikat (IELTS/TOEFL va h.k.) talab qilinadi (MUR 2026/27 qoidalari).",
+  "value": {
+   "value_text": "Italian-taught degrees: each university runs an Italian test, at least B2 (with exemptions); foundation courses at least B1. Non-Italian-taught courses: internationally recognised certificate of at least B2 in all four skills required for the visa (MUR procedures 2026/27).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unife.it/it/internazionale/venire/iscriversi/informazioni/circolare_2026-2027_studenti_internazionali.pdf",
+    "quote": "Ogni Istituzione organizza in autonomia una prova di conoscenza della lingua italiana individuandone",
+    "language": "it"
+   },
+   {
+    "url": "https://www.unife.it/it/internazionale/venire/iscriversi/informazioni/circolare_2026-2027_studenti_internazionali.pdf",
+    "quote": "il livello richiesto, almeno pari al B2, obbligatoria per tutti i corsi di Laurea, di Laurea Magistrale e Laurea",
+    "language": "it"
+   },
+   {
+    "url": "https://www.unife.it/it/internazionale/venire/iscriversi/informazioni/circolare_2026-2027_studenti_internazionali.pdf",
+    "quote": "livello B2 del Quadro Comune Europeo di Riferimento per le Lingue (QCER) rilasciate da Istituzioni",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IT",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Rad etish sabablari: barcha hujjatlarning to'liq taqdim etilmasligi; mablag'larning qonuniy va kuzatiladigan manbadan ekanini isbotlay olmaslik (yiliga 10 179,85 EUR); migratsiya xavfi baholanishi; arizaning belgilangan muddatdan tashqari topshirilishi (safardan 6 oydan oldin yoki 15 kundan kech — darhol qaytariladi); universitet preiscrizione'sining tasdiqlanmaganligi.",
+  "value": {
+   "value_text": "Incomplete documents; inability to prove lawful, traceable funds (EUR 10,179.85/yr); migration-risk assessment; applications outside the 6-month/15-day window are rejected; pre-enrolment not validated.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Incomplete documentation",
+    "Insufficient or untraceable financial means",
+    "Migration risk assessment",
+    "Application submitted outside the 6-month / 15-day window",
+    "Pre-enrolment not validated by the university"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ambtashkent.esteri.it/wp-content/uploads/2026/05/6.-Study-enrolment-and-foundation-years-ENGLISH-rev.pdf",
+    "quote": "I understand that failure to submit ALL the documents listed above may result in the denial of my visa application",
+    "language": "en"
+   },
+   {
+    "url": "https://ambtashkent.esteri.it/wp-content/uploads/2026/05/6.-Study-enrolment-and-foundation-years-ENGLISH-rev.pdf",
+    "quote": "Applications submitted outside the aforementioned time",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unife.it/it/internazionale/venire/iscriversi/informazioni/circolare_2026-2027_studenti_internazionali.pdf",
+    "quote": "Ferma restando la valutazione del rischio migratorio (rif. D.I. 850/2011 art. 4 comma 2 e richiamata nella Nota",
+    "language": "it"
+   },
+   {
+    "url": "https://www.unife.it/it/internazionale/venire/iscriversi/informazioni/circolare_2026-2027_studenti_internazionali.pdf",
+    "quote": "e tracciabili e deve essere preferibilmente personale o, in alternativa, messa a disposizione dal nucleo",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IT",
+  "attribute": "graduate_job_market",
+  "value_uz": "AlmaLaurea 2026 hisoboti: bitirgandan 1 yil o'tib bandlik darajasi 81,2% (bakalavr) va 80,8% (magistr); 5 yildan keyin 91,7% va 94,4%. O'rtacha sof oylik maosh 1 yildan keyin 1 491 EUR (bakalavr) / 1 495 EUR (magistr), 5 yildan keyin 1 796 / 1 903 EUR. Shimoliy Italiyada ish topish ehtimoli janubga nisbatan ancha yuqori.",
+  "value": {
+   "value_text": "AlmaLaurea 2026: employment 1 year after graduation 81.2% (first level) / 80.8% (second level); 5 years 91.7% / 94.4%. Net monthly pay after 1 year EUR 1,491 / 1,495; after 5 years EUR 1,796 / 1,903. North much better than South.",
+   "number_min": 1491,
+   "number_max": 1903,
+   "unit": "EUR/month net",
+   "currency": "EUR",
+   "date": "2026-06-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.almalaurea.it/sites/default/files/comunicati/2026/cs-rapporto-almalaurea-2026.pdf",
+    "quote": "A un anno dal titolo il tasso di",
+    "language": "it"
+   },
+   {
+    "url": "https://www.almalaurea.it/sites/default/files/comunicati/2026/cs-rapporto-almalaurea-2026.pdf",
+    "quote": "occupazione ha raggiunto l’81,2% tra chi ha conseguito una laurea di primo livello e l’80,8% nel",
+    "language": "it"
+   },
+   {
+    "url": "https://www.almalaurea.it/sites/default/files/comunicati/2026/cs-rapporto-almalaurea-2026.pdf",
+    "quote": "in media a 1.491 euro nel primo livello e a 1.495 euro nel secondo; al netto dell’inflazione, le retribuzioni",
+    "language": "it"
+   },
+   {
+    "url": "https://www.almalaurea.it/sites/default/files/comunicati/2026/cs-rapporto-almalaurea-2026.pdf",
+    "quote": "chi risiede al Nord ha avuto il 34,8% di",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IT",
+  "attribute": "top_universities_by_field",
+  "value_uz": "Hukumat (MUR) 'Dipartimenti di eccellenza 2023–2027' dasturi bo'yicha eng ko'p mukammal kafedralarga ega universitetlar: Milan davlat universiteti (13), Sapienza Rim (12), Napoli Federico II (12), Bolonya (11), Padova (11), Turin va Milano-Bicocca (8), Trento, Florensiya va Piza (7), Verona va Pavia (6). Eng ko'p mukammal kafedralar: tibbiyot fanlari, sanoat va axborot muhandisligi, tarix/san'at fanlari.",
+  "value": {
+   "value_text": "Most MUR 'Departments of Excellence 2023-2027': Milan State (13), Sapienza Rome (12), Naples Federico II (12), Bologna (11), Padua (11), Turin & Milano-Bicocca (8), Trento, Florence, Pisa (7), Verona, Pavia (6).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Università degli Studi di Milano (13)",
+    "Sapienza Università di Roma (12)",
+    "Università di Napoli Federico II (12)",
+    "Università di Bologna (11)",
+    "Università di Padova (11)",
+    "Università di Torino (8)",
+    "Università di Milano-Bicocca (8)",
+    "Trento, Firenze, Pisa (7)",
+    "Verona, Pavia (6)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://quifinanza.it/lavoro/video/universita-dove-sono-i-dipartimenti-deccellenza-in-italia-la-classifica/685231/amp/",
+    "quote": "L’Università che ha collezionato più dipartimenti d’eccellenza in Italia è la Statale di Milano, con 13 su 15 ammessi a finanziamento",
+    "language": "it"
+   },
+   {
+    "url": "https://quifinanza.it/lavoro/video/universita-dove-sono-i-dipartimenti-deccellenza-in-italia-la-classifica/685231/amp/",
+    "quote": "Al secondo posto, con 12 realtà ciascuna, La Sapienza di Roma e la Federico II di Napoli",
+    "language": "it"
+   },
+   {
+    "url": "https://quifinanza.it/lavoro/video/universita-dove-sono-i-dipartimenti-deccellenza-in-italia-la-classifica/685231/amp/",
+    "quote": "Dietro le prime cinque università, si attestano l’Ateneo di Torino e la Bicocca di Milano con 8 dipartimenti a testa, quindi Trento, Firenze e Pisa con 7",
+    "language": "it"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "IT",
+  "attribute": "uzbek_community",
+  "value_uz": "Italiya universitetlarida o'zbek talabalari soni 2020-yildagi 300 nafardan qariyb 1 000 nafarga oshgan (CRUI, 2026); O'zbekiston vazirligi ma'lumotiga ko'ra 300 dan ortiq talaba o'qimoqda. Rimda O'zbekiston elchixonasi (elchi Abat Fayzullayev); Toshkentda Italiya elchixonasi. 2026-yil fevralda Rimda 2-Rektorlar forumi: 24 ta yangi ikki tomonlama shartnoma.",
+  "value": {
+   "value_text": "Uzbek students in Italian universities grew from 300 to nearly 1,000 since 2020 (CRUI, 2026); Uzbek ministry cites 300+; Embassy of Uzbekistan in Rome; Italian Embassy in Tashkent; 2nd Rectors' Forum Feb 2026 with 24 new agreements.",
+   "number_min": 300,
+   "number_max": 1000,
+   "unit": "students",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.crui.it/home-ri/italy-uzbekistan-second-rectors-forum.html",
+    "quote": "Ramaciotti recalled the number of Uzbek students in Italian universities, which has increased from 300 to nearly 1,000 since 2020.",
+    "language": "en"
+   },
+   {
+    "url": "https://gov.uz/en/edu/news/view/134443",
+    "quote": "more than 300 Uzbek students are currently studying at Italian universities.",
+    "language": "en"
+   },
+   {
+    "url": "https://gov.uz/en/edu/news/view/134443",
+    "quote": "The meeting was also attended by the Ambassador Extraordinary and Plenipotentiary of the Republic of Uzbekistan to the Italian Republic, Abat Fayzullayev.",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1400 @@
+[
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Qatar University",
+  "name_uz": "Qatar universiteti",
+  "city": "Doha",
+  "website": "https://www.qu.edu.qa/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy qabul sahifasi: https://www.qu.edu.qa/students/admission",
+  "value": {
+   "value_text": "https://www.qu.edu.qa/students/admission",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Qatar_University",
+    "quote": "It is the only public university in the country.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Qatar University",
+  "name_uz": "Qatar universiteti",
+  "city": "Doha",
+  "website": "https://www.qu.edu.qa/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2024 reytingida 173-o'rin (teng); THE 2024: 251–300.",
+  "value": {
+   "value_text": "QS 2024",
+   "number_min": 173,
+   "number_max": 173,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Qatar_University",
+    "quote": "QS World [ 24 ] =173 (2024)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Qatar University",
+  "name_uz": "Qatar universiteti",
+  "city": "Doha",
+  "website": "https://www.qu.edu.qa/",
+  "attribute": "fields_offered",
+  "value_uz": "San'at va fanlar, biznes va iqtisod, ta'lim, muhandislik, huquq, shariat va islomshunoslik, farmatsiya, sog'liqni saqlash, tibbiyot, stomatologiya.",
+  "value": {
+   "value_text": "Arts & sciences, business & economics, education, engineering, law, Sharia, pharmacy, health sciences, medicine, dental medicine.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "social_sciences",
+    "natural_sciences",
+    "business",
+    "education",
+    "engineering",
+    "law",
+    "medicine",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Qatar_University",
+    "quote": "The university hosts twelve colleges – Arts and Sciences, Business and Economics, Education, Engineering, Law, Sharia and Islamic Studies, Pharmacy, College of Health Science, College of Medicine, College of Dental Medicine, College of Pharmacy, College of",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Qatar University",
+  "name_uz": "Qatar universiteti",
+  "city": "Doha",
+  "website": "https://www.qu.edu.qa/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (EN/AR): muhandislik (kompyuter, elektr, mexanika, kimyo, qurilish, sanoat), kompyuter fanlari, biznes (buxgalteriya, moliya, marketing, menejment), iqtisod, matematika, fizika, kimyo, biologiya, farmatsiya, tibbiyot, sog'liqni saqlash fanlari, ta'lim, huquq (AR), shariat (AR), media. Magistratura/PhD: muhandislik, fanlar, biznes va b.",
+  "value": {
+   "value_text": "Undergraduate/graduate programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Computer Engineering (EN)",
+    "BSc Electrical Engineering (EN)",
+    "BSc Mechanical Engineering (EN)",
+    "BSc Chemical Engineering (EN)",
+    "BSc Civil Engineering (EN)",
+    "BSc Computer Science (EN)",
+    "BSc Accounting/Finance/Management (EN)",
+    "BSc Pharmacy (EN)",
+    "Doctor of Medicine (EN)",
+    "BSc Biomedical Sciences (EN)",
+    "LLB Law (AR)",
+    "BA Sharia (AR)",
+    "MSc/PhD Engineering (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Qatar_University",
+    "quote": "As of 2011, there are seven colleges: College of Education, College of Arts and Sciences, College of Shariah and Islamic Studies, College of Engineering, College of Law, College of Business & Economics, and College of Pharmacy.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Qatar University",
+  "name_uz": "Qatar universiteti",
+  "city": "Doha",
+  "website": "https://www.qu.edu.qa/",
+  "attribute": "tuition",
+  "value_uz": "Ko'pchilik bakalavr dasturlari: kredit soati 1 100–1 400 QAR (~33 000–42 000 QAR/yil); tibbiyot: yiliga 46 800–133 400 QAR; magistratura 2 000–2 600 QAR/kredit.",
+  "value": {
+   "value_text": "UG QAR 1,100-1,400/credit (~QAR 33,000-42,000/yr); medicine QAR 46,800-133,400/yr; grad QAR 2,000-2,600/credit.",
+   "number_min": 33000,
+   "number_max": 42000,
+   "unit": "QAR/year",
+   "currency": "QAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/cost-studying-living-qatar/",
+    "quote": "Qatar University Most programs: QAR 1,100–1,400 per credit hour",
+    "language": "en"
+   },
+   {
+    "url": "https://expatica.com/qa/education/higher-education/studying-in-qatar-72155",
+    "quote": "Study costs in Qatar for undergraduate courses range between QAR800–QAR1,000 per credit hour.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Qatar University",
+  "name_uz": "Qatar universiteti",
+  "city": "Doha",
+  "website": "https://www.qu.edu.qa/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona (2023-kuzdan qabul qilinganlar): ikki kishilik 1 100–1 300 QAR/oy, bir kishilik 2 000–2 600 QAR/oy; kuniga 3 mahal ovqat va universitetga transport kiradi.",
+  "value": {
+   "value_text": "Shared QAR 1,100-1,300/month, single QAR 2,000-2,600 incl. 3 meals and transport.",
+   "number_min": 1100,
+   "number_max": 2600,
+   "unit": "QAR/month",
+   "currency": "QAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/cost-studying-living-qatar/",
+    "quote": "Qatar University currently publishes monthly residence rates of QAR 1,100–1,300 for shared rooms and QAR 2,000–2,600 for single rooms for students admitted from Fall 2023 onward.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Qatar University",
+  "name_uz": "Qatar universiteti",
+  "city": "Doha",
+  "website": "https://www.qu.edu.qa/",
+  "attribute": "university_scholarships",
+  "value_uz": "Xalqaro talabalar granti (bakalavr, raqobatli): o'qish va darsliklar bepul, oyiga 500 QAR stipendiya, yotoqxona va transport, har yili aviachipta, rezidentlik ruxsatnomasi. Magistratura/PhD uchun ilmiy assistentliklar.",
+  "value": {
+   "value_text": "International Students Scholarship (UG): tuition, books, QAR 500/month, housing, transport, annual flight, RP; graduate assistantships.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "QU International Students Scholarship (full)",
+    "Graduate Assistantships"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/scholarships/international-students-scholarship-6",
+    "quote": "Full tuition fees waiver Full textbook fees waiver Monthly stipend of 500 QR Access to student housing and transportation Annual round trip airfare costs Residence Permit",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Qatar University",
+  "name_uz": "Qatar universiteti",
+  "city": "Doha",
+  "website": "https://www.qu.edu.qa/",
+  "attribute": "admission_requirements",
+  "value_uz": "O'rta maktab attestati (xalqaro grant uchun kamida 95%), ingliz tili (IELTS/TOEFL), attestatni O'zbekiston Ta'lim vazirligi va Qatar elchixonasida legalizatsiya qilish; ayrim dasturlar (masalan, media) yozma test, intervyu talab qiladi.",
+  "value": {
+   "value_text": "School certificate (≥95% for international scholarship), English test, attested documents; some programmes test/interview.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/scholarships/international-students-scholarship-6",
+    "quote": "With a minimum high school GPA of 95% Having a good reputation and background Not receiving other scholarships and sponsorships",
+    "language": "en"
+   },
+   {
+    "url": "https://expatica.com/qa/education/higher-education/studying-in-qatar-72155",
+    "quote": "If you have a high school diploma from a different system, it may need to be attested by the Ministry of Education and your local Qatari embassy.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Hamad Bin Khalifa University",
+  "name_uz": "Hamad bin Xalifa universiteti (HBKU)",
+  "city": "Doha",
+  "website": "https://www.hbku.edu.qa/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy qabul sahifasi: https://www.hbku.edu.qa/ (Education City).",
+  "value": {
+   "value_text": "https://www.hbku.edu.qa/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hbku.edu.qa/chls/admission-requirements",
+    "quote": "Online graduate admission application opens to the public 01 Oct 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Hamad Bin Khalifa University",
+  "name_uz": "Hamad bin Xalifa universiteti (HBKU)",
+  "city": "Doha",
+  "website": "https://www.hbku.edu.qa/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 213-o'rin (teng); THE 2027: 126-o'rin – arab dunyosida 1-o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 213,
+   "number_max": 213,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hamad_Bin_Khalifa_University",
+    "quote": "It was ranked 213th in the QS World University Rankings 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Hamad_Bin_Khalifa_University",
+    "quote": "In the Times Higher Education World University Rankings 2027, Hamad Bin Khalifa University was placed 126th globally",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Hamad Bin Khalifa University",
+  "name_uz": "Hamad bin Xalifa universiteti (HBKU)",
+  "city": "Doha",
+  "website": "https://www.hbku.edu.qa/",
+  "attribute": "fields_offered",
+  "value_uz": "Islomshunoslik, gumanitar va ijtimoiy fanlar, fan va muhandislik (kompyuter, kiberxavfsizlik, data, AI), huquq, sog'liqni saqlash va hayot fanlari, davlat siyosati, iqtisod, ta'lim.",
+  "value": {
+   "value_text": "Islamic studies, humanities & social sciences, science & engineering, law, health & life sciences, public policy, economics, education.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "social_sciences",
+    "engineering",
+    "it",
+    "natural_sciences",
+    "law",
+    "medicine",
+    "business",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hamad_Bin_Khalifa_University",
+    "quote": "Colleges: College of Islamic Studies (CIS) College of Humanities and Social Sciences (CHSS) College of Science and Engineering (CSE) College of Law (CL) College of Health and",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Hamad Bin Khalifa University",
+  "name_uz": "Hamad bin Xalifa universiteti (HBKU)",
+  "city": "Doha",
+  "website": "https://www.hbku.edu.qa/",
+  "attribute": "programs",
+  "value_uz": "Asosan magistratura va PhD (EN): MS Cybersecurity, MS Data Science and Engineering, PhD Computer Science and Engineering, MS Integrated Circuits and Intelligent Systems Design, Master of Public Policy, MS Economics, CHLS (biomedikal, genomika) MS/PhD, JD/LLM, islom moliyasi, tarjimashunoslik. Bakalavr: BSc Artificial Intelligence and Data Engineering (2026).",
+  "value": {
+   "value_text": "Mostly graduate (EN); 51 programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MS Cybersecurity (EN)",
+    "MS Data Science and Engineering (EN)",
+    "PhD Computer Science and Engineering (EN)",
+    "MS Integrated Circuits and Intelligent Systems Design (EN)",
+    "BSc Artificial Intelligence and Data Engineering (EN)",
+    "Master of Public Policy (EN)",
+    "MS Economics (EN)",
+    "MS/PhD Health and Life Sciences (EN)",
+    "JD / LLM (EN)",
+    "MA Islamic Finance",
+    "MA Translation Studies"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hamad_Bin_Khalifa_University",
+    "quote": "the College of Science and Engineering (CSE) added master's degrees in cybersecurity and data science and engineering, as well as a PhD in computer science and engineering, to its programme.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Hamad_Bin_Khalifa_University",
+    "quote": "Since its establishment in 2010, HBKU has expanded to offer 51 educational programmes across six colleges and two schools.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Hamad Bin Khalifa University",
+  "name_uz": "Hamad bin Xalifa universiteti (HBKU)",
+  "city": "Doha",
+  "website": "https://www.hbku.edu.qa/",
+  "attribute": "tuition",
+  "value_uz": "Kredit soati: STEM magistratura/PhD 4 000 QAR, SHAPE (gumanitar, islomshunoslik, siyosat) 2 500 QAR, LLM 2 000 QAR; o'z hisobidan o'qiydiganlar ehtiyojga qarab 2 000 QAR/kredit chegirma olishi mumkin. Bakalavr 2 250 QAR/kredit. HBKU granti bilan PhD – 100%, STEM MS – 75%, SHAPE MS – 60% chegirma.",
+  "value": {
+   "value_text": "Per credit: STEM grad QAR 4,000; SHAPE QAR 2,500; LLM QAR 2,000; UG QAR 2,250. Waivers 60-100% for HBKU-sponsored.",
+   "number_min": 2000,
+   "number_max": 4000,
+   "unit": "QAR/credit",
+   "currency": "QAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hbku.edu.qa/scholarship",
+    "quote": "PhD STEM (CSE and CHLS) 100% 4,000 QAR PhD SHAPE and S.J.D. (CIS, CHSS, and CL) 100% 2,500 QAR STEM MS Programs (CSE and CHLS) 75% 4,000 QAR",
+    "language": "en"
+   },
+   {
+    "url": "https://globalscholarships.com/cost-studying-living-qatar/",
+    "quote": "Hamad Bin Khalifa University QAR 2,250 per credit hour",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Hamad Bin Khalifa University",
+  "name_uz": "Hamad bin Xalifa universiteti (HBKU)",
+  "city": "Doha",
+  "website": "https://www.hbku.edu.qa/",
+  "attribute": "university_scholarships",
+  "value_uz": "HBKU graduate granti: o'qish to'lovidan 60–100% ozod + oylik stipendiya (xalqaro PhD 9 000 QAR, 45 oy; xalqaro magistr 7 000 QAR, 21 oy) RA/TA bo'lib ishlash sharti bilan; alohida ariza yo'q.",
+  "value": {
+   "value_text": "Graduate scholarship: 60-100% tuition waiver + stipend (intl PhD QAR 9,000/month, MS QAR 7,000/month) with RA/TA duties.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "HBKU Graduate Scholarship (waiver + stipend)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hbku.edu.qa/scholarship",
+    "quote": "International PhD 9,000 QAR 108,000 QAR 45 months",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hbku.edu.qa/scholarship",
+    "quote": "International Master’s 7,000 QAR 84,000 QAR 21 months",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Hamad Bin Khalifa University",
+  "name_uz": "Hamad bin Xalifa universiteti (HBKU)",
+  "city": "Doha",
+  "website": "https://www.hbku.edu.qa/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura/PhD: kuchli akademik natija (GPA kamida 3.0/4), MS uchun bakalavr, PhD uchun magistr (yoki bakalavr); IELTS 6.5 yoki TOEFL 79; ariza to'lovi 250 QAR.",
+  "value": {
+   "value_text": "GPA ≥3.0/4; IELTS 6.5 / TOEFL 79; QAR 250 application fee.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hbku.edu.qa/chls/admission-requirements",
+    "quote": "Applicants seeking admissions to the CHLS graduate programs at HBKU should have a strong academic record (minimum 3.0 GPA out of 4) from a recognized university.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hbku.edu.qa/chls/admission-requirements",
+    "quote": "Applicants are required to submit a valid IELTS score of 6.5 or TOEFL score of 79 to demonstrate their proficiency in English.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Hamad Bin Khalifa University",
+  "name_uz": "Hamad bin Xalifa universiteti (HBKU)",
+  "city": "Doha",
+  "website": "https://www.hbku.edu.qa/",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuz 2027 magistratura/PhD: ariza 2026-yil 1-oktyabrda ochilgan; xalqaro abituriyentlar uchun muddat 2027-yil 1-fevral (Qatar fuqarolari/rezidentlari – 15-mart).",
+  "value": {
+   "value_text": "International grad deadline 1 Feb 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hbku.edu.qa/chls/admission-requirements",
+    "quote": "Admission application deadline for international graduate applicants 01 Feb 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Carnegie Mellon University in Qatar",
+  "name_uz": "Karnegi-Mellon universiteti Qatar filiali (CMU-Q)",
+  "city": "Doha",
+  "website": "https://www.qatar.cmu.edu/",
+  "attribute": "official_website",
+  "value_uz": "Qabul va moliyaviy yordam: https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+  "value": {
+   "value_text": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+    "quote": "Merit-based scholarships and need-based grants are available to students of all nationalities.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Carnegie Mellon University in Qatar",
+  "name_uz": "Karnegi-Mellon universiteti Qatar filiali (CMU-Q)",
+  "city": "Doha",
+  "website": "https://www.qatar.cmu.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "IT (sun'iy intellekt, kompyuter fanlari, axborot tizimlari), biznes, tabiiy fanlar (biologiya).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "it",
+    "business",
+    "natural_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University_in_Qatar",
+    "quote": "Undergraduate degrees are in Artificial Intelligence , Computer Science , Business Administration , Information Systems , and Biological Sciences .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Carnegie Mellon University in Qatar",
+  "name_uz": "Karnegi-Mellon universiteti Qatar filiali (CMU-Q)",
+  "city": "Doha",
+  "website": "https://www.qatar.cmu.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (EN, Pittsburgh bilan bir xil diplom): BS Artificial Intelligence, BS Computer Science, BS Business Administration, BS Information Systems, BS Biological Sciences.",
+  "value": {
+   "value_text": "Undergraduate (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS Artificial Intelligence (EN)",
+    "BS Computer Science (EN)",
+    "BS Business Administration (EN)",
+    "BS Information Systems (EN)",
+    "BS Biological Sciences (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University_in_Qatar",
+    "quote": "The Doha campus of Carnegie Mellon offers the same degree programs and curricula that students receive at the Pittsburgh campus .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Carnegie Mellon University in Qatar",
+  "name_uz": "Karnegi-Mellon universiteti Qatar filiali (CMU-Q)",
+  "city": "Doha",
+  "website": "https://www.qatar.cmu.edu/",
+  "attribute": "tuition",
+  "value_uz": "2026–27: o'qish 69 702 USD (254 412 QAR); jami to'lovlar 72 500 USD (264 625 QAR); kampusda yashash bilan umumiy xarajat 86 788 USD (316 777 QAR).",
+  "value": {
+   "value_text": "Tuition USD 69,702 (QAR 254,412); total fees USD 72,500; COA USD 86,788.",
+   "number_min": 254412,
+   "number_max": 264625,
+   "unit": "QAR/year",
+   "currency": "QAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+    "quote": "Tuition USD 69,702 QAR 254,412",
+    "language": "en"
+   },
+   {
+    "url": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+    "quote": "Total cost of attendance USD 86,788 QAR 316,777",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Carnegie Mellon University in Qatar",
+  "name_uz": "Karnegi-Mellon universiteti Qatar filiali (CMU-Q)",
+  "city": "Doha",
+  "website": "https://www.qatar.cmu.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Qatar Foundation yotoqxonasi (bir kishilik xona hisobida): yiliga 5 888 USD (21 492 QAR, ~2 390 QAR/oy); ovqat 16 060 QAR/yil; 2 000 QAR depozit.",
+  "value": {
+   "value_text": "Housing USD 5,888/yr (QAR 21,492 ≈ QAR 2,390/month).",
+   "number_min": 2390,
+   "number_max": 2390,
+   "unit": "QAR/month",
+   "currency": "QAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+    "quote": "Housing 5 USD 5,888 QAR 21,492 Food USD 4,400 QAR 16,060",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Carnegie Mellon University in Qatar",
+  "name_uz": "Karnegi-Mellon universiteti Qatar filiali (CMU-Q)",
+  "city": "Doha",
+  "website": "https://www.qatar.cmu.edu/",
+  "attribute": "university_scholarships",
+  "value_uz": "Qatar Foundation ehtiyojga asoslangan granti – barcha millatlar uchun, qaytarilmaydi, to'liq xarajatgacha (Regular Decision uchun ustuvor muddat 1-fevral; xorijdagi xalqaro abituriyentlar Early Decision'da yordam ololmaydi); QF merit stipendiyasi.",
+  "value": {
+   "value_text": "QF need-based grant (all nationalities, non-repayable, up to full COA); QF merit scholarship.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Qatar Foundation Need-Based Grant",
+    "Qatar Foundation Merit Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+    "quote": "Grants (aid with no repayment) of up to the full cost of attendance are made to families based on their unique financial circumstances.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+    "quote": "International applicants outside of Qatar are not eligible for financial aid during the Early Decision round.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Carnegie Mellon University in Qatar",
+  "name_uz": "Karnegi-Mellon universiteti Qatar filiali (CMU-Q)",
+  "city": "Doha",
+  "website": "https://www.qatar.cmu.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Qabul talablari Pittsburgh kampusi bilan bir xil (juda raqobatli): maktab baholari, standart testlar, ingliz tili, esse va tavsiyanomalar.",
+  "value": {
+   "value_text": "Same requirements as Pittsburgh campus.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University_in_Qatar",
+    "quote": "The degree requirements for admission are the same as those for the Pittsburgh campus.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Carnegie Mellon University in Qatar",
+  "name_uz": "Karnegi-Mellon universiteti Qatar filiali (CMU-Q)",
+  "city": "Doha",
+  "website": "https://www.qatar.cmu.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Regular Decision: QF grant arizasi uchun ustuvor muddat 1-fevral (Kuz 2027 – 2027-02-01); Early Decision grant muddati 20-noyabr (xorijdagi xalqaro abituriyentlar uchun yordamsiz).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.qatar.cmu.edu/admission/tuition-and-financial-aid",
+    "quote": "For Regular Decision, the priority deadline for the grant application is February 1.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Georgetown University in Qatar",
+  "name_uz": "Jorjtaun universiteti Qatar filiali (GU-Q)",
+  "city": "Doha",
+  "website": "https://www.qatar.georgetown.edu/",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://guq.qatar.georgetown.edu/admissions/how-to-apply/",
+  "value": {
+   "value_text": "https://guq.qatar.georgetown.edu/admissions/how-to-apply/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://guq.qatar.georgetown.edu/admissions/how-to-apply/",
+    "quote": "Applications for Fall 2027 are open. Apply via the Common App or the GU-Q Application.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Georgetown University in Qatar",
+  "name_uz": "Jorjtaun universiteti Qatar filiali (GU-Q)",
+  "city": "Doha",
+  "website": "https://www.qatar.georgetown.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Xalqaro munosabatlar, iqtisod, siyosat, tarix, madaniyat (Foreign Service) – ijtimoiy va gumanitar fanlar.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "social_sciences",
+    "humanities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Georgetown_University_in_Qatar",
+    "quote": "Culture and Politics (CULP) International Economics (IECO) International History (IHIST) International Politics (IPOL) Science, Technology and International Affairs (STIA)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Georgetown University in Qatar",
+  "name_uz": "Jorjtaun universiteti Qatar filiali (GU-Q)",
+  "city": "Doha",
+  "website": "https://www.qatar.georgetown.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (EN): Bachelor of Science in Foreign Service – yo'nalishlar: Culture and Politics, International Economics, International History, International Politics, Science Technology and International Affairs. Executive master's: diplomatiya va xalqaro aloqalar va b.",
+  "value": {
+   "value_text": "BSFS majors (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSFS Culture and Politics (EN)",
+    "BSFS International Economics (EN)",
+    "BSFS International History (EN)",
+    "BSFS International Politics (EN)",
+    "BSFS Science, Technology and International Affairs (EN)",
+    "Executive Master's in Diplomacy and International Affairs (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Georgetown_University_in_Qatar",
+    "quote": "Georgetown offers a four-year Bachelor of Science in Foreign Service (BSFS), with five majors within the program",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Georgetown University in Qatar",
+  "name_uz": "Jorjtaun universiteti Qatar filiali (GU-Q)",
+  "city": "Doha",
+  "website": "https://www.qatar.georgetown.edu/",
+  "attribute": "tuition",
+  "value_uz": "2026–27: to'liq kunduzgi o'qish 74 520 USD (271 998 QAR)/yil + darsliklar 4 453 QAR + sug'urta 2 738 QAR.",
+  "value": {
+   "value_text": "USD 74,520 (QAR 271,998)/yr.",
+   "number_min": 271998,
+   "number_max": 271998,
+   "unit": "QAR/year",
+   "currency": "QAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://guq.qatar.georgetown.edu/?p=117709",
+    "quote": "Tuition (Full-time student) $74,520 (QAR271,998)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Georgetown University in Qatar",
+  "name_uz": "Jorjtaun universiteti Qatar filiali (GU-Q)",
+  "city": "Doha",
+  "website": "https://www.qatar.georgetown.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Qatar Foundation yotoqxonasi: semestriga 10 100–13 002 QAR (~2 500–3 250 QAR/oy) + 2 000 QAR qaytariladigan depozit.",
+  "value": {
+   "value_text": "QAR 10,100-13,002 per semester.",
+   "number_min": 2500,
+   "number_max": 3250,
+   "unit": "QAR/month",
+   "currency": "QAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://guq.qatar.georgetown.edu/?p=117709",
+    "quote": "Housing Fee (rate per semester) * $2,767 to $3,562 (QAR10,100 to QAR13,002)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Georgetown University in Qatar",
+  "name_uz": "Jorjtaun universiteti Qatar filiali (GU-Q)",
+  "city": "Doha",
+  "website": "https://www.qatar.georgetown.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Common App yoki GU-Q arizasi, maktab baholari, o'qituvchi tavsiyasi; TOEFL/IELTS/Duolingo majburiy (SAT EBRW ≥620 yoki ACT ≥26 bo'lsa ozod); Kuz 2027 uchun SAT/ACT ixtiyoriy.",
+  "value": {
+   "value_text": "Common App/GU-Q app; TOEFL/IELTS/Duolingo required; test-flexible SAT/ACT for Fall 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://guq.qatar.georgetown.edu/admissions/how-to-apply/",
+    "quote": "Georgetown University in Qatar requires the submission of test results from TOEFL, IELTS, or Duolingo for all applicants.",
+    "language": "en"
+   },
+   {
+    "url": "https://guq.qatar.georgetown.edu/admissions/how-to-apply/",
+    "quote": "We are test flexible for Fall 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Georgetown University in Qatar",
+  "name_uz": "Jorjtaun universiteti Qatar filiali (GU-Q)",
+  "city": "Doha",
+  "website": "https://www.qatar.georgetown.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuz 2027: Early Action 2026-yil 1-noyabr, Regular Decision 2027-yil 15-yanvar (natija 1-aprel).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://guq.qatar.georgetown.edu/admissions/how-to-apply/",
+    "quote": "January 15, 2027 Application Deadline",
+    "language": "en"
+   },
+   {
+    "url": "https://guq.qatar.georgetown.edu/admissions/how-to-apply/",
+    "quote": "November 1, 2026 Application Deadline",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Northwestern University in Qatar",
+  "name_uz": "Nortvestern universiteti Qatar filiali (NU-Q)",
+  "city": "Doha",
+  "website": "https://www.qatar.northwestern.edu/",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://www.qatar.northwestern.edu/admissions/",
+  "value": {
+   "value_text": "https://www.qatar.northwestern.edu/admissions/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.qatar.northwestern.edu/admissions/",
+    "quote": "Northwestern Qatar has a need-aware admission policy for all students from around the globe.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Northwestern University in Qatar",
+  "name_uz": "Nortvestern universiteti Qatar filiali (NU-Q)",
+  "city": "Doha",
+  "website": "https://www.qatar.northwestern.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Kommunikatsiya, jurnalistika, strategik kommunikatsiya, liberal san'at (ijtimoiy/gumanitar fanlar, media san'ati).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "social_sciences",
+    "humanities",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Northwestern_University_in_Qatar",
+    "quote": "Northwestern Qatar's campus offers a liberal arts and media education with undergraduate degrees awarded in communication , journalism , and strategic communication .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Northwestern University in Qatar",
+  "name_uz": "Nortvestern universiteti Qatar filiali (NU-Q)",
+  "city": "Doha",
+  "website": "https://www.qatar.northwestern.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (EN): BS in Communication, BS in Journalism, Strategic Communication.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS Communication (EN)",
+    "BS Journalism (EN)",
+    "BS Strategic Communication (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Northwestern_University_in_Qatar",
+    "quote": "Northwestern Qatar's campus offers a liberal arts and media education with undergraduate degrees awarded in communication , journalism , and strategic communication .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Northwestern University in Qatar",
+  "name_uz": "Nortvestern universiteti Qatar filiali (NU-Q)",
+  "city": "Doha",
+  "website": "https://www.qatar.northwestern.edu/",
+  "attribute": "tuition",
+  "value_uz": "2026–27: o'qish va to'lovlar jami 73 990 USD (269 324 QAR)/yil (o'qish 71 802 USD); kampusda yashash bilan 80 090 USD.",
+  "value": {
+   "value_text": "USD 73,990 (QAR 269,324)/yr.",
+   "number_min": 269324,
+   "number_max": 269324,
+   "unit": "QAR/year",
+   "currency": "QAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://my.qatar.northwestern.edu/finance/tuition.html",
+    "quote": "The total tuition and fees for the 2026-27 academic year are US $ 73,990 or QAR 269,324.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Northwestern University in Qatar",
+  "name_uz": "Nortvestern universiteti Qatar filiali (NU-Q)",
+  "city": "Doha",
+  "website": "https://www.qatar.northwestern.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampus xonasi yiliga 5 550 USD (~1 690 QAR/oy) + 550 USD depozit; ovqat 5 123 USD/yil.",
+  "value": {
+   "value_text": "On-campus room USD 5,550/yr.",
+   "number_min": 1690,
+   "number_max": 1690,
+   "unit": "QAR/month",
+   "currency": "QAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://my.qatar.northwestern.edu/finance/tuition.html",
+    "quote": "On-Campus Room $5,550 N/A Housing Deposit $550 N/A",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Northwestern University in Qatar",
+  "name_uz": "Nortvestern universiteti Qatar filiali (NU-Q)",
+  "city": "Doha",
+  "website": "https://www.qatar.northwestern.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Butun dunyo abituriyentlari uchun 'need-aware' qabul (moliyaviy ehtiyoj qabul qaroriga ta'sir qilishi mumkin); onlayn ariza, maktab hujjatlari, ingliz tili sertifikati.",
+  "value": {
+   "value_text": "Need-aware admission for all students.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.qatar.northwestern.edu/admissions/",
+    "quote": "Northwestern Qatar has a need-aware admission policy for all students from around the globe.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Weill Cornell Medicine-Qatar",
+  "name_uz": "Vayl Kornell tibbiyot maktabi – Qatar (WCM-Q)",
+  "city": "Doha",
+  "website": "https://qatar-weill.cornell.edu/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://qatar-weill.cornell.edu/",
+  "value": {
+   "value_text": "https://qatar-weill.cornell.edu/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Weill_Cornell_Medicine-Qatar",
+    "quote": "WCM-Q offers undergraduate and graduate-entry medical programmes leading to a Doctor of Medicine degree awarded by Cornell University.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Weill Cornell Medicine-Qatar",
+  "name_uz": "Vayl Kornell tibbiyot maktabi – Qatar (WCM-Q)",
+  "city": "Doha",
+  "website": "https://qatar-weill.cornell.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Tibbiyot (Cornell MD diplomi).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Weill_Cornell_Medicine-Qatar",
+    "quote": "WCM-Q offers undergraduate and graduate-entry medical programmes leading to a Doctor of Medicine degree awarded by Cornell University.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "Weill Cornell Medicine-Qatar",
+  "name_uz": "Vayl Kornell tibbiyot maktabi – Qatar (WCM-Q)",
+  "city": "Doha",
+  "website": "https://qatar-weill.cornell.edu/",
+  "attribute": "programs",
+  "value_uz": "6 yillik maktabdan keyingi tibbiyot dasturi (pre-medical + MD, EN) va bakalavrdan keyingi 4 yillik MD dasturi (EN).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Six-year Medical Program – MD (EN)",
+    "Four-year graduate-entry MD (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Weill_Cornell_Medicine-Qatar",
+    "quote": "The school offers a six-year undergraduate-entry medical program, [ 15 ] [ 46 ] as well as a four-year graduate-entry program for students who have previously completed undergraduate degrees elsewhere.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "University of Doha for Science and Technology",
+  "name_uz": "Doha fan va texnologiya universiteti (UDST)",
+  "city": "Doha",
+  "website": "https://www.udst.edu.qa/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.udst.edu.qa/",
+  "value": {
+   "value_text": "https://www.udst.edu.qa/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Doha_for_Science_and_Technology",
+    "quote": "It is recognized as the country’s first national university focused on applied, technical, and professional education.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "University of Doha for Science and Technology",
+  "name_uz": "Doha fan va texnologiya universiteti (UDST)",
+  "city": "Doha",
+  "website": "https://www.udst.edu.qa/",
+  "attribute": "fields_offered",
+  "value_uz": "Biznes, IT, muhandislik va texnologiya, sog'liqni saqlash fanlari (amaliy/kasbiy ta'lim).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "it",
+    "engineering",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Doha_for_Science_and_Technology",
+    "quote": "The university comprises five colleges : the College of Business , College of Computing and Information Technology , College of Engineering and Technology , College of Health Sciences , and the College of General Education .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "University of Doha for Science and Technology",
+  "name_uz": "Doha fan va texnologiya universiteti (UDST)",
+  "city": "Doha",
+  "website": "https://www.udst.edu.qa/",
+  "attribute": "programs",
+  "value_uz": "70 dan ortiq dastur (EN): bakalavr, magistratura va diplom – biznes, kompyuter va IT, muhandislik texnologiyalari, sog'liqni saqlash (hamshiralik, farmatsiya texnikasi va b.).",
+  "value": {
+   "value_text": "70+ programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor Business (EN)",
+    "Bachelor Computing and IT (EN)",
+    "Bachelor Engineering Technology (EN)",
+    "Bachelor Health Sciences (EN)",
+    "Master programmes (EN)",
+    "Diploma programmes (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Doha_for_Science_and_Technology",
+    "quote": "UDST offers a range of over 70 academic programs, including Bachelor’s and Master’s degrees , as well as diploma programs.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "University of Doha for Science and Technology",
+  "name_uz": "Doha fan va texnologiya universiteti (UDST)",
+  "city": "Doha",
+  "website": "https://www.udst.edu.qa/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar: bakalavr 1 463–1 478 QAR/kredit (yiliga ~45 353–52 461 QAR); magistratura 2 194–2 216 QAR/kredit. Ariza to'lovi 300 QAR.",
+  "value": {
+   "value_text": "Intl UG QAR 1,463-1,478/credit (~QAR 45,353-52,461/yr); grad QAR 2,194-2,216/credit.",
+   "number_min": 45353,
+   "number_max": 52461,
+   "unit": "QAR/year",
+   "currency": "QAR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/cost-studying-living-qatar/",
+    "quote": "International students: QAR 1,463–1,478 per credit hour Published annual averages: approximately QAR 45,353–52,461, depending on the college",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "University of Doha for Science and Technology",
+  "name_uz": "Doha fan va texnologiya universiteti (UDST)",
+  "city": "Doha",
+  "website": "https://www.udst.edu.qa/",
+  "attribute": "university_scholarships",
+  "value_uz": "Amiri granti (bakalavr): to'liq o'qish to'lovi + tibbiy sug'urta, stipendiya, kitoblar, yotoqxona va transport, viza to'lovlari, xalqaro talabalarga yillik aviachipta bo'lishi mumkin.",
+  "value": {
+   "value_text": "Amiri Scholarship (UG): full tuition + possible insurance, stipend, books, housing, visa fees, annual airfare.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "UDST Amiri Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://globalscholarships.com/cost-studying-living-qatar/",
+    "quote": "Amiri Scholarship (B; covers full tuition and provides additional benefits that may include health insurance, a stipend, textbooks, housing and transportation, visa fees, and annual airfare for international recipients)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "QA",
+  "name": "University of Doha for Science and Technology",
+  "name_uz": "Doha fan va texnologiya universiteti (UDST)",
+  "city": "Doha",
+  "website": "https://www.udst.edu.qa/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: o'rta maktabni yakuniy yilda kamida 60% o'rtacha ball bilan tamomlash, fanlar bo'yicha talablar; UDST ingliz tili va matematika joylashtirish testlari yoki xalqaro test natijalari (IELTS va b.).",
+  "value": {
+   "value_text": "Min 60% final-year average + subject requirements; UDST English/Math placement tests or equivalent.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Doha_for_Science_and_Technology",
+    "quote": "For undergraduate programs, applicants who have completed high school must typically have a minimum average of 60% in their final year, along with meeting specific subject-related requirements.",
+    "language": "en"
+   }
+  ]
+ }
+]

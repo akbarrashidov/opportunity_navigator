@@ -1,0 +1,4044 @@
+[
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "Free University of Berlin",
+  "name_uz": "Berlin erkin universiteti (Freie Universität Berlin)",
+  "city": "Berlin",
+  "website": "https://www.fu-berlin.de/en/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): North American Studies (BA). Magistratura (to‘liq ingliz tilida): MSc Data Science, Bioinformatics, Computational Sciences, Mathematics, Physics, Chemistry, Biochemistry, Cognitive Neuroscience, Economic Systems, Planetary Sciences and Space Exploration, Polymer Science; MA Global History, Global East Asia, Sociology – European Societies, English Studies, North American Studies, Interdisciplinary Studies of the Middle East.",
+  "value": {
+   "value_text": "Bachelor and master programmes taught fully in English",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BA North American Studies (EN)",
+    "MSc Data Science (EN)",
+    "MSc Bioinformatics (EN)",
+    "MSc Computational Sciences (EN)",
+    "MSc Mathematics (EN)",
+    "MSc Physics (EN)",
+    "MSc Chemistry (EN)",
+    "MSc Biochemistry (EN)",
+    "MSc Cognitive Neuroscience (EN)",
+    "MSc Economic Systems (EN)",
+    "MSc Planetary Sciences and Space Exploration (EN)",
+    "MSc Polymer Science (EN)",
+    "MA Global History (EN)",
+    "MA Global East Asia (EN)",
+    "MA Sociology - European Societies (EN)",
+    "MA English Studies: Literature, Language, Culture (EN)",
+    "MA North American Studies (EN)",
+    "MA Interdisciplinary Studies of the Middle East (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.fu-berlin.de/en/studium/studienangebot/english/index.html",
+    "quote": "Biochemistry Bioinformatics Chemistry Cognitive Neuroscience Computational Sciences Data Science Economic Systems Geographies of Global Inequalities Mathematics Physics Planetary Sciences and Space Exploration",
+    "language": "en"
+   },
+   {
+    "url": "https://www.fu-berlin.de/en/studium/studienangebot/english/index.html",
+    "quote": "Global History Global East Asia History and Societies of the Islamic World Interdisciplinary Studies of the Middle East Iranian Studies North American Studies Ottoman and Turkish Studies Semitic Studies Sociology – European Societies",
+    "language": "en"
+   },
+   {
+    "url": "https://www.fu-berlin.de/en/studium/studienangebot/english/index.html",
+    "quote": "North American Studies (Bachelor of Arts)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "Humboldt University of Berlin",
+  "name_uz": "Berlin Gumboldt universiteti",
+  "city": "Berlin",
+  "website": "https://www.hu-berlin.de/en",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): MA British Studies, MSc Business Administration, Euromasters – MA Contemporary European Studies (ingliz treki), MA English Literatures (75% ingliz, 25% nemis tilida; nemis B2 talab qilinadi).",
+  "value": {
+   "value_text": "English-taught master programmes (DAAD International Programmes)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MA British Studies (EN)",
+    "MSc Business Administration (EN)",
+    "MA Euromasters – Contemporary European Studies (EN track)",
+    "MA English Literatures (EN 75% / DE 25%)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3703/",
+    "quote": "MA British Studies - International Programmes - DAAD",
+    "language": "en"
+   },
+   {
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3703/",
+    "quote": "Humboldt-Universität zu Berlin • Berlin Overview Course details Costs / Funding Requirements / Registration Services Degree Master of Arts Course location Berlin Teaching language English",
+    "language": "en"
+   },
+   {
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6100/",
+    "quote": "Degree Master of Science Course location Berlin Teaching language English Languages The language of instruction and assessment is English (except for some courses in taxation).",
+    "language": "en"
+   },
+   {
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3943/",
+    "quote": "Teaching language English Languages At Humboldt-Universität zu Berlin, it is possible to study in German (Euromasters – German track) as well",
+    "language": "en"
+   },
+   {
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6310/",
+    "quote": "Languages Courses are taught in English (75%) and German (25%). German proficiency B2 is required at the time of application.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "Chemnitz University of Technology",
+  "name_uz": "Kemnits texnika universiteti",
+  "city": "Chemnitz",
+  "website": "https://www.tu-chemnitz.de/index.html.en",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): MSc Automation, Robotics and Control (2026/27 qishki semestrdan), Design and Test for Integrated Circuits, Embedded Systems, Information and Communication Systems, Micro and Nano Systems, Advanced Manufacturing (to‘liq ingliz tilida, 4 semestr).",
+  "value": {
+   "value_text": "English-taught MSc programmes (EE/IT and Mechanical Engineering)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Automation, Robotics and Control (EN)",
+    "MSc Design and Test for Integrated Circuits (EN)",
+    "MSc Embedded Systems (EN)",
+    "MSc Information and Communication Systems (EN)",
+    "MSc Micro and Nano Systems (EN)",
+    "MSc Advanced Manufacturing (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.tu-chemnitz.de/etit/studium/stugang/index.php.en",
+    "quote": "Master of Science · English Design and Test for Integrated Circuits",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tu-chemnitz.de/etit/studium/stugang/index.php.en",
+    "quote": "Master of Science · English Embedded Systems",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tu-chemnitz.de/etit/studium/stugang/index.php.en",
+    "quote": "Master of Science · English Information and Communication Systems",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tu-chemnitz.de/etit/studium/stugang/index.php.en",
+    "quote": "Master of Science · English Micro and Nano Systems",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tu-chemnitz.de/etit/studium/stugang/index.php.en",
+    "quote": "Master of Science · English New from winter semester 2026/2027 Automation, Robotics and Control",
+    "language": "en"
+   },
+   {
+    "url": "https://www.tu-chemnitz.de/mb/am/studiengang/about/about.php",
+    "quote": "The Faculty of Mechanical Engineering offers an entirely English-taught, full-time, research-oriented degree programme alongside the German degree programmes.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "Kiel University",
+  "name_uz": "Kil universiteti (Kristian Albrext universiteti)",
+  "city": "Kiel",
+  "website": "https://www.uni-kiel.de/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): MSc Computer Science, MSc Electrical and Information Engineering, MSc Molecular Biology & Evolution (MAMBE, 100% ingliz), MSc Mathematical Finance, MSc Economics, MSc Environmental and Resource Economics.",
+  "value": {
+   "value_text": "English-taught MSc programmes (DAAD International Programmes)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Computer Science (EN)",
+    "MSc Electrical and Information Engineering (EN)",
+    "MSc Molecular Biology & Evolution MAMBE (EN)",
+    "MSc Mathematical Finance (EN)",
+    "MSc Economics (EN)",
+    "MSc Environmental and Resource Economics (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6148/",
+    "quote": "Degree Master of Science Course location Kiel Teaching language English Languages The Master's programme can be fully studied in English.",
+    "language": "en"
+   },
+   {
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6159/",
+    "quote": "Degree Master of Science Course location Kiel Teaching language English Languages All courses are taught in English.",
+    "language": "en"
+   },
+   {
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4742/",
+    "quote": "Master of Science in Molecular Biology & Evolution (MAMBE) - International Programmes - DAAD",
+    "language": "en"
+   },
+   {
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6122/",
+    "quote": "Degree Master of Science Course location Kiel Teaching language English Languages All mandatory courses and the most relevant elective courses are taught in English.",
+    "language": "en"
+   },
+   {
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4275/",
+    "quote": "Master of Science in Economics - International Programmes - DAAD",
+    "language": "en"
+   },
+   {
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4506/",
+    "quote": "Degree Master of Science Course location Kiel Teaching language English Languages All courses are held in English.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "University of Freiburg",
+  "name_uz": "Frayburg universiteti",
+  "city": "Freiburg im Breisgau",
+  "website": "https://uni-freiburg.de/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): MSc Embedded Systems Engineering, MSc Physics (100% ingliz), MSc Environmental Sciences, MSc Neuroscience, MSc Medical Sciences – Cardiovascular Research (2 semestr), MA Social Sciences (Global Studies Programme).",
+  "value": {
+   "value_text": "English-taught master programmes (DAAD International Programmes)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Embedded Systems Engineering (EN)",
+    "MSc Physics (EN)",
+    "MSc Environmental Sciences (EN)",
+    "MSc Neuroscience (EN)",
+    "MSc Medical Sciences – Cardiovascular Research (EN)",
+    "MA Social Sciences – Global Studies Programme (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4360/",
+    "quote": "Master of Science in Embedded Systems Engineering - International Programmes - DAAD",
+    "language": "en"
+   },
+   {
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4359/",
+    "quote": "Degree Master of Science Course location Freiburg im Breisgau Teaching language English Languages Courses are held entirely in English (100%).",
+    "language": "en"
+   },
+   {
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4337/",
+    "quote": "Degree Master of Science Course location Freiburg im Breisgau Teaching language English Languages It is possible to complete the Master's programme entirely in English.",
+    "language": "en"
+   },
+   {
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6526/",
+    "quote": "MSc Neuroscience - International Programmes - DAAD",
+    "language": "en"
+   },
+   {
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8581/",
+    "quote": "Degree Master of Science Course location Freiburg im Breisgau Teaching language English Languages English only",
+    "language": "en"
+   },
+   {
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3733/",
+    "quote": "Master of Arts in Social Sciences (Global Studies Programme) - International Programmes - DAAD",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "Leipzig University",
+  "name_uz": "Leyptsig universiteti",
+  "city": "Leipzig",
+  "website": "https://www.uni-leipzig.de/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): MSc Mathematics, MSc Mathematical Physics (Maks Plank instituti bilan hamkorlikda), MA American Studies (100% ingliz tilida). Boshqa dasturlarning aksariyati nemis tilida.",
+  "value": {
+   "value_text": "English-taught master programmes (DAAD International Programmes)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Mathematics (EN)",
+    "MSc Mathematical Physics (EN)",
+    "MA American Studies (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10343/",
+    "quote": "Degree Master of Science Course location Leipzig Teaching language English Languages The programme is taught in English.",
+    "language": "en"
+   },
+   {
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6327/",
+    "quote": "Master of Science in Mathematical Physics - International Programmes - DAAD",
+    "language": "en"
+   },
+   {
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8916/",
+    "quote": "Degree Master of Arts Course location Leipzig Teaching language English Languages All courses and exams are held in English (100%).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "University of Bremen",
+  "name_uz": "Bremen universiteti",
+  "city": "Bremen",
+  "website": "https://www.uni-bremen.de/en/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Marine Geosciences, Natural Sciences for Sustainability. Magistratura (ingliz tilida): Artificial Intelligence and Intelligent Systems, Communication and Information Technology, Control, Microsystems, Microelectronics, Space Engineering, Sustainable Process Engineering, Industrial Mathematics and Data Analysis, Mathematics, Physics, Environmental Physics, Biochemistry and Molecular Biology, Marine Biology, Neurosciences, Medical Biometry/Biostatistics, Management Information Systems, The Economics of Global Challenges, MA International Relations: Global Politics and Social Theory.",
+  "value": {
+   "value_text": "Bachelor and master programmes taught in English",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Marine Geosciences (EN)",
+    "BSc Natural Sciences for Sustainability (EN)",
+    "MSc Artificial Intelligence and Intelligent Systems (EN)",
+    "MSc Communication and Information Technology (EN)",
+    "MSc Control, Microsystems, Microelectronics (EN)",
+    "MSc Space Engineering (EN)",
+    "MSc Sustainable Process Engineering (EN)",
+    "MSc Industrial Mathematics and Data Analysis (EN)",
+    "MSc Mathematics (EN)",
+    "MSc Physics (EN)",
+    "MSc Environmental Physics (EN)",
+    "MSc Biochemistry and Molecular Biology (EN)",
+    "MSc Marine Biology (EN)",
+    "MSc Neurosciences (EN)",
+    "MSc Medical Biometry / Biostatistics (EN)",
+    "MSc Management Information Systems (EN)",
+    "MSc The Economics of Global Challenges (EN)",
+    "MA International Relations: Global Politics and Social Theory (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/international-degree-programs",
+    "quote": "The international English-language Bachelor's programme Marine Geosciences deals with scientific aspects of the marine environment",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/international-degree-programs",
+    "quote": "Artificial Intelligence and Intelligent Systems (M.Sc.)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/international-degree-programs",
+    "quote": "Communication and Information Technology (M.Sc.)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/international-degree-programs",
+    "quote": "Medical Biometry / Biostatistics (M.Sc.)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/international-degree-programs",
+    "quote": "International Relations: Global Politics and Social Theory (M.A.)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/international-degree-programs",
+    "quote": "Management Information Systems (MIS) (M.Sc.)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "University of Bremen",
+  "name_uz": "Bremen universiteti",
+  "city": "Bremen",
+  "website": "https://www.uni-bremen.de/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, IT (sun’iy intellekt), tabiiy fanlar, tibbiyot (biostatistika, nevrologiya), biznes (MIS), ijtimoiy fanlar (xalqaro munosabatlar, iqtisodiyot), gumanitar fanlar (ingliz tilli madaniyatlar).",
+  "value": {
+   "value_text": "Fields of English-taught degree programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/international-degree-programs",
+    "quote": "Space Engineering (M.Sc.)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/international-degree-programs",
+    "quote": "Artificial Intelligence and Intelligent Systems (M.Sc.)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/international-degree-programs",
+    "quote": "Marine Biology (M.Sc.)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/international-degree-programs",
+    "quote": "Neurosciences (M.Sc.)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/international-degree-programs",
+    "quote": "The Economics of Global Challenges (M.Sc.)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/international-degree-programs",
+    "quote": "English-Speaking Cultures: Language, Text, Media (M.A.)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "University of Cologne",
+  "name_uz": "Kyoln universiteti",
+  "city": "Cologne",
+  "website": "https://www.uni-koeln.de/",
+  "attribute": "fields_offered",
+  "value_uz": "Biznes va iqtisodiyot, ijtimoiy fanlar, huquq, tibbiyot, gumanitar fanlar, tabiiy fanlar va matematika, ta’lim (pedagogika, Human Sciences fakulteti).",
+  "value": {
+   "value_text": "Faculties: Management/Economics/Social Sciences, Law, Medicine, Arts and Humanities, Mathematics and Natural Sciences, Human Sciences",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "social_sciences",
+    "law",
+    "medicine",
+    "humanities",
+    "natural_sciences",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Cologne",
+    "quote": "Social Sciences, Law, Medicine (with the affiliated University Hospital Cologne), Arts and Humanities, Mathematics and Natural Sciences and Human Sciences",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Cologne",
+    "quote": "In 1980, the two Cologne departments of the Rhineland School of Education were attached to the university as the Faculties of Education and of Special Educat",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "University of Hamburg",
+  "name_uz": "Gamburg universiteti",
+  "city": "Hamburg",
+  "website": "https://www.uni-hamburg.de/en.html",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz yoki ingliz/nemis tilida): Data Science and Artificial Intelligence, Intelligent Adaptive Systems, Atmospheric Sciences, Integrated Climate System Sciences, Ocean and Climate Physics, Marine Ecosystem and Fisheries Sciences, Molecular Plant Science, Physics, Wood Science, Industrial Mathematics, Mathematics, Mathematical Physics, MATHMODS; Business School: MSc Business Administration va MSc Business Mathematics (to‘liq ingliz tilida). Qishki semestr uchun ariza: 15-fevral – 31-mart.",
+  "value": {
+   "value_text": "International master programmes taught in English (MIN Faculty, Business School)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Data Science and Artificial Intelligence (EN)",
+    "MSc Intelligent Adaptive Systems (EN)",
+    "MSc Atmospheric Sciences (EN)",
+    "MSc Integrated Climate System Sciences (EN)",
+    "MSc Ocean and Climate Physics (EN)",
+    "MSc Marine Ecosystem and Fisheries Sciences (EN)",
+    "MSc Molecular Plant Science (EN)",
+    "MSc Physics (EN)",
+    "MSc Wood Science (EN)",
+    "MSc Industrial Mathematics (EN)",
+    "MSc Mathematics (EN)",
+    "MSc Mathematical Physics (EN)",
+    "MSc MATHMODS Mathematical Modelling in Engineering (EN)",
+    "MSc Business Administration (EN)",
+    "MSc Business Mathematics (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.min.uni-hamburg.de/en/studium/studiengaenge/international-master.html",
+    "quote": "Welcome to the international Master's programs offered in English or in English and German at the Faculty of Mathematics, Informatics and Natural Sciences (MIN Faculty) of Universität Hamburg!",
+    "language": "en"
+   },
+   {
+    "url": "https://www.min.uni-hamburg.de/en/studium/studiengaenge/international-master.html",
+    "quote": "M.Sc. Atmospheric Sciences M.Sc. Data Science and Artificial Intelligence M.Sc. Integrated Climate System Sciences M.Sc. Intelligent Adaptive Systems M.Sc. Marine Ecosystem and Fisheries Sciences M.Sc. Molecular Plant Science M.Sc. Ocean and Climate Physics M.Sc. Physics M.Sc. Wood Science M.Sc. Industrial Mathematics M.Sc. Mathematics M.Sc. Mathematical Physics MATHMODS",
+    "language": "en"
+   },
+   {
+    "url": "https://www.bwl.uni-hamburg.de/en/studium/master-studiengaenge.html",
+    "quote": "our M.Sc. in Business Administration , M.Sc. in Business Mathematics and Doctorate in Business Administration programs can be completed fully in English.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "University of Jena",
+  "name_uz": "Yena universiteti (Fridrix Shiller universiteti)",
+  "city": "Jena",
+  "website": "https://www.uni-jena.de/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): MSc Biochemistry, MSc Medical Photonics, MSc Economics (iqtisodiyot fakultetining yagona ingliz tilidagi dasturi). Boshqa dasturlarning aksariyati nemis tilida.",
+  "value": {
+   "value_text": "English-taught master programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Biochemistry (EN)",
+    "MSc Medical Photonics (EN)",
+    "MSc Economics (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4340/",
+    "quote": "Degree Master of Science Course location Jena Teaching language English Languages Courses are held in English.",
+    "language": "en"
+   },
+   {
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4708/",
+    "quote": "Master of Science in Medical Photonics - International Programmes - DAAD",
+    "language": "en"
+   },
+   {
+    "url": "https://www.wiwi.uni-jena.de/en/152/programmes",
+    "quote": "Our M.Sc. Economics is our only study programme that is offered in English .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "University of Passau",
+  "name_uz": "Passau universiteti",
+  "city": "Passau",
+  "website": "https://www.uni-passau.de/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): MSc Artificial Intelligence Engineering, Business Administration, Information Systems, Mathematics (aprel va oktyabr qabul), International Economics and Business (oktyabr), MA Development Studies, Governance and Public Policy (oktyabr), International Education and Global Learning (aprel); MSc Computer Science — nemis va ingliz tilida.",
+  "value": {
+   "value_text": "Master programmes with English as language of instruction",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Artificial Intelligence Engineering (EN)",
+    "MSc Business Administration (EN)",
+    "MSc Information Systems (EN)",
+    "MSc International Economics and Business (EN)",
+    "MSc Mathematics (EN)",
+    "MSc Computer Science (DE/EN)",
+    "MA Development Studies (EN)",
+    "MA Governance and Public Policy (EN)",
+    "MA International Education and Global Learning (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-passau.de/en/masters-degrees",
+    "quote": "M.Sc. Artificial Intelligence Engineering April & October English M.Sc. Business Administration April & October English",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-passau.de/en/masters-degrees",
+    "quote": "M.Sc. Computer Science April & October German & English",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-passau.de/en/masters-degrees",
+    "quote": "M.A. Development Studies October English",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-passau.de/en/masters-degrees",
+    "quote": "M.A. Governance and Public Policy October English",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-passau.de/en/masters-degrees",
+    "quote": "M.Sc. Information Systems April & October English",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-passau.de/en/masters-degrees",
+    "quote": "M.Sc. International Economics and Business October English M.A. International Education and Global Learning April English",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-passau.de/en/masters-degrees",
+    "quote": "M.Sc. Mathematics April & October English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "University of Passau",
+  "name_uz": "Passau universiteti",
+  "city": "Passau",
+  "website": "https://www.uni-passau.de/en/",
+  "attribute": "fields_offered",
+  "value_uz": "IT (sun’iy intellekt, informatika, axborot tizimlari), biznes va iqtisodiyot, ijtimoiy fanlar (rivojlanish, davlat boshqaruvi), tabiiy fanlar (matematika), ta’lim (xalqaro ta’lim).",
+  "value": {
+   "value_text": "Fields of English-taught master programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "it",
+    "business",
+    "social_sciences",
+    "natural_sciences",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-passau.de/en/masters-degrees",
+    "quote": "M.Sc. Artificial Intelligence Engineering April & October English M.Sc. Business Administration April & October English",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-passau.de/en/masters-degrees",
+    "quote": "M.A. Governance and Public Policy October English",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-passau.de/en/masters-degrees",
+    "quote": "M.Sc. Mathematics April & October English",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-passau.de/en/masters-degrees",
+    "quote": "M.A. International Education and Global Learning April English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "DE",
+  "name": "University of Würzburg",
+  "name_uz": "Vyursburg universiteti (Yulius-Maksimilian)",
+  "city": "Würzburg",
+  "website": "https://www.uni-wuerzburg.de/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): Biochemistry, Chemistry, Physics International, Quantum Engineering, Mathematics International, Translational Neuroscience, FOKUS Life Sciences, EAGLE (Yerni masofadan kuzatish), Management International, International Economic Policy, LL.M. Digitalization and Law; nemis yoki ingliz tilida: Computer Science, Artificial Intelligence, Aerospace Informatics. Qishki semestr arizalari odatda 15-iyulgacha (ba’zilari 15-martgacha).",
+  "value": {
+   "value_text": "Master programmes marked 'English degree program' or bilingual",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Biochemistry (EN)",
+    "MSc Chemistry (EN)",
+    "MSc Physics International (EN)",
+    "MSc Quantum Engineering (EN)",
+    "MSc Mathematics International (EN)",
+    "MSc Translational Neuroscience (EN)",
+    "MSc FOKUS Life Sciences (EN)",
+    "MSc Applied Earth Observation and Geoanalysis EAGLE (EN)",
+    "MSc Management International (EN)",
+    "MSc International Economic Policy (EN)",
+    "LL.M. Digitalization and Law (EN)",
+    "MSc Computer Science (DE/EN)",
+    "MSc Artificial Intelligence (DE/EN)",
+    "MSc Aerospace Informatics (DE/EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uni-wuerzburg.de/en/international/studying-in-wuerzburg/degree-programmes/application/master",
+    "quote": "Biochemistry via subject WS 1.4.-1.6.** English degree program",
+    "language": "en"
+   },
+   {
+    "url": "https://uni-wuerzburg.de/en/international/studying-in-wuerzburg/degree-programmes/application/master",
+    "quote": "Chemie (Chemistry) WUESTUDY WS/ SS end of May-15.7./ early Dec.-15.1.** English degree program",
+    "language": "en"
+   },
+   {
+    "url": "https://uni-wuerzburg.de/en/international/studying-in-wuerzburg/degree-programmes/application/master",
+    "quote": "Physics International WUESTUDY WS/ SS end of Jan.-15.3. (WS)/ end of Aug.-31.10. (SS)** English degr",
+    "language": "en"
+   },
+   {
+    "url": "https://uni-wuerzburg.de/en/international/studying-in-wuerzburg/degree-programmes/application/master",
+    "quote": "Quantum Engineering WUESTUDY WS/ SS end of Jan.-15.3. (WS)/ end of Aug.-31.10. (SS)** English degr",
+    "language": "en"
+   },
+   {
+    "url": "https://uni-wuerzburg.de/en/international/studying-in-wuerzburg/degree-programmes/application/master",
+    "quote": "Management International WUESTUDY WS end of Jan.-15.7.** English degr",
+    "language": "en"
+   },
+   {
+    "url": "https://uni-wuerzburg.de/en/international/studying-in-wuerzburg/degree-programmes/application/master",
+    "quote": "Informatik (Computer Science) WUESTUDY WS/ SS 23.1.-15.3. (WS)/ end of Aug.-31.10. (SS)** Either in German or in English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Barcelona",
+  "name_uz": "Barselona universiteti",
+  "city": "Barcelona",
+  "website": "https://www.ub.edu/web/portal/en/",
+  "attribute": "tuition",
+  "value_uz": "Magistratura (EI dan tashqari, talaba vizasidagi talabalar): kredit uchun 82 EUR (60 kredit ≈ 4 920 EUR/yil); kasbiy magistraturalar 71 EUR/kredit (≈4 260 EUR), ayrim iqtisodiyot dasturlari 110 EUR/kredit (≈6 600 EUR). Bakalavr: Kataloniya dekretidagi bazaviy narx 17,69 EUR/kredit (≈1 061 EUR/60 kredit). Ekvivalentlik tekshiruvi 218,15 EUR.",
+  "value": {
+   "value_text": "Non-EU students (incl. student-stay permit): master EUR 82/credit (≈EUR 4,920 per 60 ECTS), some masters EUR 71–110/credit; bachelor base price EUR 17.69/credit (Catalan decree)",
+   "number_min": 4260,
+   "number_max": 6600,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ub.edu/acad/es/matricula/precios.html",
+    "quote": "Estudiantes extranjeros que no sean nacionales de Estados miembros de la UE, de países miembros del Acuerdo Económico Europeo (Islandia, Noruega, Liechtenstein) o de Suiza, Andorra i China; o que tengan un permiso de estancia en España por estudios.",
+    "language": "es"
+   },
+   {
+    "url": "https://www.ub.edu/acad/es/matricula/precios.html",
+    "quote": "Resto de másteres de la UB 82,00€",
+    "language": "es"
+   },
+   {
+    "url": "https://www.ub.edu/acad/es/matricula/precios.html",
+    "quote": "de las universidades públicas de Cataluña que se establece en el Decreto de precios es de 17,69 euros.",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Polytechnic University of Catalonia",
+  "name_uz": "Kataloniya politexnika universiteti (UPC)",
+  "city": "Barcelona",
+  "website": "https://www.upc.edu/en",
+  "attribute": "tuition",
+  "value_uz": "Magistratura (EI fuqarosi bo‘lmagan talabalar, birinchi matrikula): kredit uchun 45 EUR (2025-yil iyunidan; avval 102,52 EUR) — 60 kredit ≈ 2 700 EUR/yil, 90 kredit ≈ 4 050 EUR. Bakalavr narxlari Kataloniya hukumatining yillik narxlar dekreti bilan belgilanadi; UPC norezident EI dan tashqari talabalar uchun alohida narx belgilashi mumkin.",
+  "value": {
+   "value_text": "Non-EU master students: EUR 45 per credit since June 2025 (≈EUR 2,700 per 60 ECTS); bachelor fees per Catalan public-price decree with possible differentiated non-EU fees",
+   "number_min": 2700,
+   "number_max": 2700,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.upc.edu/en/press-room/news/the-upc-reduces-tuition-fees-for-non-eu-students-enrolling-in-master-degrees",
+    "quote": "The price per credit for master’s programmes has been reduced from €102.52 to €45.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.upc.edu/en/press-room/news/the-upc-reduces-tuition-fees-for-non-eu-students-enrolling-in-master-degrees",
+    "quote": "The fees for bachelor’s degrees are set by the Government of Catalonia through the annual decree on public prices . This decree allows the UPC’s Board of Trustees to establish differentiated fees for non-resident international students",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Autonomous University of Barcelona",
+  "name_uz": "Barselona avtonom universiteti (UAB)",
+  "city": "Barcelona",
+  "website": "https://www.uab.cat/web/universitat-autonoma-de-barcelona-1345467954774.html",
+  "attribute": "tuition",
+  "value_uz": "Magistratura: kasbiy yo‘naltirilgan magistraturalar (o‘qituvchilik, psixologiya va h.k.) — EI dan tashqari talabalar uchun kredit 66 EUR (60 kredit ≈ 3 960 EUR), EI uchun 17,69 EUR; boshqa magistraturalar — EI uchun 19,37 EUR/kredit, EI dan tashqari narx UAB to‘lov kalkulyatorida (Vasiylik kengashi har yili belgilaydi).",
+  "value": {
+   "value_text": "Master: professional-oriented masters non-EU EUR 66/credit (EU 17.69); other masters EU EUR 19.37/credit, non-EU via fees calculator (set by UAB Board of Trustees)",
+   "number_min": 3960,
+   "number_max": 3960,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uab.cat/web/enrolment/official-master-s-degrees-prices-1345747162186.html",
+    "quote": "Psychopedagogics – Speciality at Formal Education 17,69 € 66,00 € b) Non-professional-oriented Master's degrees",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uab.cat/web/enrolment/official-master-s-degrees-prices-1345747162186.html",
+    "quote": "All non-professional-oriented Master's degrees 19,37 € Check the fees calculator",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Polytechnic University of Catalonia",
+  "name_uz": "Kataloniya politexnika universiteti (UPC)",
+  "city": "Barcelona",
+  "website": "https://www.upc.edu/en",
+  "attribute": "programs",
+  "value_uz": "Magistratura: UPC'dagi 100 ta magistraturadan 50 tasi ingliz tilida. Misollar: Data Science (FIB, 120 kredit), Artificial Intelligence, Computational and Data-Assisted Engineering (2026/27 dan, 90 kredit), Erasmus Mundus BIOPHAM (120 kredit).",
+  "value": {
+   "value_text": "Master programmes taught in English (50 of 100 UPC masters are English-taught)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Master Data Science (EN)",
+    "Master Artificial Intelligence (EN)",
+    "Master Computational and Data-Assisted Engineering (EN)",
+    "Erasmus Mundus Master Bio and Pharmaceutical Materials Science BIOPHAM (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.upc.edu/en/press-room/news/six-new-masters-degrees-emerging-fields-expand-postgraduate-offer",
+    "quote": "which includes100 master’s degrees (50 of them taught in English)",
+    "language": "en"
+   },
+   {
+    "url": "https://upc.edu/en/masters/data-science",
+    "quote": "Language of instruction English Information on language use in the classroom",
+    "language": "en"
+   },
+   {
+    "url": "https://upc.edu/en/masters/artificial-intelligence",
+    "quote": "Language of instruction English Information on language use in the classroom",
+    "language": "en"
+   },
+   {
+    "url": "https://www.upc.edu/en/press-room/news/six-new-masters-degrees-emerging-fields-expand-postgraduate-offer",
+    "quote": "It will accept 30 students and will be taught entirely in English at the Barcelona School of Civil Engineering (ETSECCPB).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.upc.edu/en/press-room/news/six-new-masters-degrees-emerging-fields-expand-postgraduate-offer",
+    "quote": "The Erasmus Mundus label for the master's degree in Bio and Pharmaceutical Materials Science (BIOPHAM) , has also been renewed. The degree lasts two academic years (120 ECTS credits) and is taught entirely in English.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Polytechnic University of Catalonia",
+  "name_uz": "Kataloniya politexnika universiteti (UPC)",
+  "city": "Barcelona",
+  "website": "https://www.upc.edu/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: tegishli bakalavr diplomi (masalan, Data Science uchun informatika, matematika, fizika, statistika, telekom va h.k.); ingliz tilidagi dasturlar uchun ingliz tili B2 (CEFR) sertifikati; EI dan tashqari mamlakatlarda berilgan barcha hujjatlar legalizatsiya qilingan yoki apostilli bo‘lishi kerak.",
+  "value": {
+   "value_text": "Master: relevant bachelor's degree; English-taught masters require CEFR B2 English; non-EU documents legalised/apostilled",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://upc.edu/en/masters/data-science",
+    "quote": "Since this master’s degree is taught entirely in English, applicants must certify a B2 level (CEFR) of English (or equivalent) .",
+    "language": "en"
+   },
+   {
+    "url": "https://upc.edu/en/masters/data-science",
+    "quote": "All documents issued in non-EU countries must be legalised and bear the corresponding apostille.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Polytechnic University of Valencia",
+  "name_uz": "Valensiya politexnika universiteti (UPV)",
+  "city": "Valencia",
+  "website": "https://www.upv.es/index-en.html",
+  "attribute": "tuition",
+  "value_uz": "Magistratura (EI fuqarosi/rezidenti bo‘lmagan xalqaro talabalar): Generalitat Valenciana belgilagan rasmiy narxning 2 baravari — kredit uchun taxminan 25–70 EUR (60 kredit ≈ 1 500–4 200 EUR/yil) + kichik ma’muriy to‘lovlar. Diplom ekvivalentligi tekshiruvi 155,22 EUR.",
+  "value": {
+   "value_text": "Master, non-EU non-resident: x2 official price, approx. EUR 25–70 per ECTS credit (≈EUR 1,500–4,200 per 60 ECTS)",
+   "number_min": 1500,
+   "number_max": 4200,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.upv.es/admision/internacional/en/master-international-admission/",
+    "quote": "The rate applied to international students is x2 the official prices of Spanish or European Union students.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.upv.es/admision/internacional/en/master-international-admission/",
+    "quote": "Thus, the price per ECTS credit for international students is as follows ranges from 25 to 70 € approximately.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Polytechnic University of Valencia",
+  "name_uz": "Valensiya politexnika universiteti (UPV)",
+  "city": "Valencia",
+  "website": "https://www.upv.es/index-en.html",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura: 0-bosqich (EI dan tashqari, xorijiy diplomli talabalar uchun, viza uchun eng qulay) — taxminan noyabrdan fevral o‘rtasigacha (2027/28 uchun ~2027-yil 15-fevral); 1-bosqich — mart boshidan may boshigacha; 2-bosqich — iyunning ikkinchi yarmi; 3-bosqich — avgust va sentabr boshi (faqat bo‘sh o‘rinlar).",
+  "value": {
+   "value_text": "Master pre-registration: Phase 0 (non-EU, no EU residence) approx. November–mid-February; Phase 1 early March–early May; Phase 2 second half of June; Phase 3 August–early September",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.upv.es/admision/internacional/en/master-international-admission/",
+    "quote": "Phase 0: from approximately November, to mid-February. Phase 1: from early March to early May, approximately. Phase 2: second half of June, approximately.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.upv.es/admision/internacional/en/master-international-admission/",
+    "quote": "Phase 0 opens specifically for foreign graduate students in higher education , with a foreign degree and without residence or European nationality.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Polytechnic University of Valencia",
+  "name_uz": "Valensiya politexnika universiteti (UPV)",
+  "city": "Valencia",
+  "website": "https://www.upv.es/index-en.html",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: EHEA dan tashqari diplom uchun ekvivalentlik tekshiruvi (155,22 EUR, 4 tagacha arizaga amal qiladi), legallashtirilgan diplom, Yevropa formatidagi CV, kerak bo‘lsa til sertifikati (ispan yoki ingliz) va dasturga xos hujjatlar. Ko‘pchilik magistraturalar ispan tilida.",
+  "value": {
+   "value_text": "Master: foreign non-EHEA degree equivalence check (EUR 155.22), legalized degree, EU-format CV, language certificate where required (most masters taught in Spanish)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.upv.es/admision/internacional/en/master-international-admission/",
+    "quote": "This procedure is not free of charge, but it involves a fee , currently 155.22 €, which the applicant must pay at the time of application.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.upv.es/admision/internacional/en/master-international-admission/",
+    "quote": "Curriculum vitae or resume at European Union format , together with the supporting documentation of the merits claimed. Documentation accrediting compliance with the language requirement, if necessary.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.upv.es/admision/internacional/en/master-international-admission/",
+    "quote": "Most of the master’s degrees are taught in Spanish",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Polytechnic University of Valencia",
+  "name_uz": "Valensiya politexnika universiteti (UPV)",
+  "city": "Valencia",
+  "website": "https://www.upv.es/index-en.html",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (to‘liq yoki qisman ingliz tilida): Fundamentals of Architecture, Computer Engineering (65%), Aerospace Engineering (60%), Industrial Electronics and Automation (60%), Business Administration (ADE, 60%), Biotechnology (50%). Magistratura (ingliz tilida): Architecture, Computational Engineering & Industrial Mathematics, Design Engineering, Computational Fluid Dynamics, Quantum Information and Photonics, Erasmus Mundus: Plant Health, Plant Genetics and Breeding, Textile Engineering Science; Business, Product and Service Management (90%), Biomedical Engineering (80%).",
+  "value": {
+   "value_text": "Degrees that can be taken fully or mostly in English (2025-26)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor Fundamentals of Architecture (EN)",
+    "Bachelor Computer Engineering (65% EN)",
+    "Bachelor Aerospace Engineering (60% EN)",
+    "Bachelor Industrial Electronics and Automation (60% EN)",
+    "Bachelor Business Administration and Management (60% EN)",
+    "Bachelor Biotechnology (50% EN)",
+    "Master Architecture (EN)",
+    "Master Computational Engineering & Industrial Mathematics (EN)",
+    "Master Design Engineering (EN)",
+    "Master Computational Fluid Dynamics (EN)",
+    "Master Quantum Information and Photonics (EN)",
+    "Erasmus Mundus Master Plant Health in Sustainable Cropping Systems (EN)",
+    "Erasmus Mundus Master Plant Genetics and Breeding (EN)",
+    "Erasmus Mundus Master Textile Engineering Science (EN)",
+    "Master Business, Product and Service Management (90% EN)",
+    "Master Biomedical Engineering (80% EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.upv.es/noticias-upv/noticia-15278-estudia-en-ing-en.html",
+    "quote": "The UPV's academic offering for the 2025-2026 academic year includes eight bachelor's degrees and twelve master's degrees, in which students can take all or most of their courses in English.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.upv.es/noticias-upv/noticia-15278-estudia-en-ing-en.html",
+    "quote": "Bachelor's Degree in Fundamentals of Architecture Bachelor's Degree in Computer Engineering (65%) Bachelor's Degree in Industrial Electronics and Automation (60%) Bachelor's Degree in Aerospace Engineering (60%)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.upv.es/noticias-upv/noticia-15278-estudia-en-ing-en.html",
+    "quote": "-Master's Degree in Architecture -Master's Degree in Computational Engineering & Industrial Mathematics -Master's Degree in Design Engineering -Master's Degree in Computational Fluid Dynamics -Master's Degree in Quantum Information and Photonics",
+    "language": "en"
+   },
+   {
+    "url": "https://www.upv.es/noticias-upv/noticia-15278-estudia-en-ing-en.html",
+    "quote": "-Master's Degree in Business, Product and Service Management (90%) -Master's Degree in Biomedical Engineering (80%)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "IE University",
+  "name_uz": "IE universiteti",
+  "city": "Madrid",
+  "website": "https://www.ie.edu/university/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida, Madrid/Segoviya): Business Administration, Computer Science and Artificial Intelligence, Data and Business Analytics, Economics, International Relations, Laws (LL.B.), PPLE, Political Science, Applied Mathematics, Behavior and Social Sciences, Communication and Digital Media, Environmental Sciences for Sustainability, Architectural Studies, Design, Fashion Design, Humanities; qo‘shma (dual) dasturlar ham bor.",
+  "value": {
+   "value_text": "Bachelor's degrees (taught in English) offered at IE University",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor in Business Administration (EN)",
+    "Bachelor in Computer Science and Artificial Intelligence (EN)",
+    "Bachelor in Data and Business Analytics (EN)",
+    "Bachelor in Economics (EN)",
+    "Bachelor in International Relations (EN)",
+    "Bachelor of Laws LL.B. (EN)",
+    "Bachelor in Philosophy, Politics, Law and Economics PPLE (EN)",
+    "Bachelor in Political Science (EN)",
+    "Bachelor in Applied Mathematics (EN)",
+    "Bachelor in Behavior and Social Sciences (EN)",
+    "Bachelor in Communication and Digital Media (EN)",
+    "Bachelor in Environmental Sciences for Sustainability (EN)",
+    "Bachelor in Architectural Studies (EN)",
+    "Bachelor in Design (EN)",
+    "Bachelor in Fashion Design (EN)",
+    "Bachelor in Humanities (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ie.edu/university/studies/",
+    "quote": "Bachelor in Applied Mathematics Bachelor in Architectural Studies Bachelor in Behavior and Social Sciences Bachelors in Business Administration",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ie.edu/university/studies/",
+    "quote": "Bachelor in Computer Science and Artificial Intelligence Bachelor in Data and Business Analytics Bachelor in Design Bachelor in Economics Bachelor in Environmental Sciences for Sustainability Bachelor in Fashion Design Bachelor in Humanities Bachelor in International Relations Bachelor of Laws (LL.B.)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ie.edu/university/admission/admission-process/",
+    "quote": "IE University’s Admissions Test is conducted exclusively in English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "IE University",
+  "name_uz": "IE universiteti",
+  "city": "Madrid",
+  "website": "https://www.ie.edu/university/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr, 2027/28 o‘quv yili: Early Round — 2026-yil 18-sentabr (javob 23-oktabr), 1-raund — 2026-yil 6-noyabr (javob 11-dekabr), 2-raund — 2027-yil 15-yanvar (javob 19-fevral), 3-raund — 2027-yil 5-mart (javob 23-aprel); keyin bo‘sh o‘rin bo‘lsa qabul davom etadi.",
+  "value": {
+   "value_text": "Bachelor 2027-28 rounds: Early 18 Sep 2026, R1 6 Nov 2026, R2 15 Jan 2027, R3 5 Mar 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ie.edu/university/admission/admission-process/admissions-rounds/",
+    "quote": "Application deadline: January 15, 2027 Decision communication deadline: February 19, 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ie.edu/university/admission/admission-process/admissions-rounds/",
+    "quote": "Application deadline: March 5, 2027 Decision communication deadline: April 23, 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ie.edu/university/admission/admission-process/admissions-rounds/",
+    "quote": "Application deadline: September 18, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "IE University",
+  "name_uz": "IE universiteti",
+  "city": "Madrid",
+  "website": "https://www.ie.edu/university/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: onlayn ariza; IE Admissions Test (faqat ingliz tilida — og‘zaki, mantiqiy va raqamli fikrlash; SAT yoki LNAT o‘rniga), Science & Technology dasturlari uchun matematika testi; video va yozma onlayn baholash hamda shaxsiy suhbat; yakuniy qarorni qabul komissiyasi chiqaradi.",
+  "value": {
+   "value_text": "Online application; IE Admissions Test in English (alternative to SAT/LNAT), maths assessment for Science & Technology; online assessment and personal interview; committee decision",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ie.edu/university/admission/admission-process/",
+    "quote": "IE University’s Admissions Test is conducted exclusively in English and evaluates verbal, logical, and numerical reasoning skills. This rigorous exam serves as a flexible alternative to standardized tests such as the SAT or LNAT.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ie.edu/university/admission/admission-process/",
+    "quote": "The Admissions Committee will also invite you to a personal interview for further evaluation.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Autonomous University of Madrid",
+  "name_uz": "Madrid avtonom universiteti (UAM)",
+  "city": "Madrid",
+  "website": "https://www.uam.es/uam/en/inicio",
+  "attribute": "programs",
+  "value_uz": "Magistratura (barcha fanlar ingliz tilida, 2026/27): Erasmus Mundus Theoretical Chemistry and Computational Modelling (120 kredit), Nanoscience and Molecular Nanotechnology, Theoretical Physics, Democracy and Government, Literary and Cultural Studies in Great Britain and Anglophone Countries, English Applied Linguistics, Quantitative Economic Analysis (QuEA), Deep Learning for Audio and Video Signal Processing, Image Processing and Computer Vision (120 kredit). Qisman ingliz tilida: Biotechnology, Bioinformatics and Computational Biology.",
+  "value": {
+   "value_text": "Master's degrees where all subjects are taught in English (2026-27)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Erasmus Mundus Master Theoretical Chemistry and Computational Modelling (EN)",
+    "Master Nanoscience and Molecular Nanotechnology (EN)",
+    "Master Theoretical Physics (EN)",
+    "Master Democracy and Government (EN)",
+    "Master Literary and Cultural Studies in Great Britain and Anglophone Countries (EN)",
+    "Master English Applied Linguistics (EN)",
+    "Master Quantitative Economic Analysis QuEA (EN)",
+    "Master Deep Learning for Audio and Video Signal Processing (EN)",
+    "Master Image Processing and Computer Vision (EN)",
+    "Master Biotechnology (ES/EN)",
+    "Master Bioinformatics and Computational Biology (ES/EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uam.es/uam/media/doc/1606990411433/oferta-de-cursos-en-ingles-26-27.pdf",
+    "quote": "Master’s Degrees where all subjects are taught in English Master’s code Master’s title Duration ECTs 616 Erasmus Mundus - Theoretical Chemistry and Computational Modelling 2 academic years 120 676 Nanoscience and Molecular Nanotechnology 1 academic year 60 752 Theoretical Physics 1 academic year 60",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uam.es/uam/media/doc/1606990411433/oferta-de-cursos-en-ingles-26-27.pdf",
+    "quote": "720 Democracy and Government 1 academic year 60",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uam.es/uam/media/doc/1606990411433/oferta-de-cursos-en-ingles-26-27.pdf",
+    "quote": "543 English Applied Linguistics 1 academic year 60",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uam.es/uam/media/doc/1606990411433/oferta-de-cursos-en-ingles-26-27.pdf",
+    "quote": "746 Quantitative Economic Analysis-QuEA 1 academic year 60",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uam.es/uam/media/doc/1606990411433/oferta-de-cursos-en-ingles-26-27.pdf",
+    "quote": "745 Deep Learning for Audio and Video Signal Processing 1 academic year 60 767 Image Processing and Computer Vision 2 academic years 120",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Durham University",
+  "name_uz": "Darem universiteti",
+  "city": "Durham",
+  "website": "https://www.durham.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): MSc Advanced Computer Science, Artificial Intelligence, Applied AI and Data Science, Applied AI and Environmental Data Science, Health Data Science, Data Science in Cultural Heritage, Social & Behavioural Data Science, AI Infrastructure Platforms, AI for Engineering, Computational Astrophysics, Computational Financial Technology, Business Analytics.",
+  "value": {
+   "value_text": "Taught MSc programmes (Computer Science / Faculty of Science), English-taught",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Advanced Computer Science (EN)",
+    "MSc Artificial Intelligence (EN)",
+    "MSc Applied Artificial Intelligence and Data Science (EN)",
+    "MSc Applied Artificial Intelligence and Environmental Data Science (EN)",
+    "MSc Health Data Science (EN)",
+    "MSc Data Science in Cultural Heritage (EN)",
+    "MSc Social & Behavioural Data Science (EN)",
+    "MSc Artificial Intelligence Infrastructure Platforms (EN)",
+    "MSc Artificial Intelligence for Engineering (EN)",
+    "MSc Computational Astrophysics (EN)",
+    "MSc Computational Financial Technology (EN)",
+    "MSc Business Analytics (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://durham.ac.uk/departments/academic/computer-science/postgraduate/taught",
+    "quote": "MSc Applied Artificial Intelligence and Data Science MSc Applied Artificial Intelligence and Environmental Data Science",
+    "language": "en"
+   },
+   {
+    "url": "https://durham.ac.uk/departments/academic/computer-science/postgraduate/taught",
+    "quote": "MSc Data Science in Cultural Heritage MSc Social & Behavioural Data Science",
+    "language": "en"
+   },
+   {
+    "url": "https://durham.ac.uk/departments/academic/computer-science/postgraduate/taught",
+    "quote": "MSc Artificial Intelligence Infrastructure Platforms MSc Artificial Intelligence for Engineering MSc Computational Astrophysics MSc Computational Financial Technology",
+    "language": "en"
+   },
+   {
+    "url": "https://durham.ac.uk/departments/academic/computer-science/postgraduate/taught",
+    "quote": "MSc Business Analytics MSc Computational Financial Technology",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Edinburgh",
+  "name_uz": "Edinburg universiteti",
+  "city": "Edinburgh",
+  "website": "https://www.ed.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida, Informatika maktabi, 1 yil): MSc Artificial Intelligence, Computer Science, Data Science, Cyber Security, Privacy and Trust, Cognitive Science, Design Informatics. Universitetda boshqa fakultetlarda ham yuzlab ingliz tilidagi bakalavr va magistratura dasturlari mavjud.",
+  "value": {
+   "value_text": "Taught MSc programmes, School of Informatics (English-taught)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Artificial Intelligence (EN)",
+    "MSc Computer Science (EN)",
+    "MSc Data Science (EN)",
+    "MSc Cyber Security, Privacy and Trust (EN)",
+    "MSc Cognitive Science (EN)",
+    "MSc Design Informatics (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://informatics.ed.ac.uk/node/3297",
+    "quote": "Our 6 taught MSc programmes at the School of Informatics offer a comprehensive and dynamic education in cutting-edge areas of computing and information sciences.",
+    "language": "en"
+   },
+   {
+    "url": "https://informatics.ed.ac.uk/node/3297",
+    "quote": "Artificial Intelligence AI research is interdisciplinary by nature",
+    "language": "en"
+   },
+   {
+    "url": "https://informatics.ed.ac.uk/node/3297",
+    "quote": "Cyber Security, Privacy and Trust Cyber security and privacy is the study of the computational principles",
+    "language": "en"
+   },
+   {
+    "url": "https://informatics.ed.ac.uk/node/3297",
+    "quote": "Data Science Data science is the study of the computational principles, methods, and systems for extracting knowledge from data.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Heriot-Watt University",
+  "name_uz": "Heriot-Uott universiteti",
+  "city": "Edinburgh",
+  "website": "https://www.hw.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida, Edinburg kampusi, odatda 1 yil, sentabr/yanvar qabul): MSc Software Engineering, Computing (2 yillik), Data Science, Artificial Intelligence, Robotics, Information Technology (Software Systems), Finance.",
+  "value": {
+   "value_text": "Taught MSc programmes on the Edinburgh campus (English-taught)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Software Engineering (EN)",
+    "MSc Computing - 2 years (EN)",
+    "MSc Data Science (EN)",
+    "MSc Artificial Intelligence (EN)",
+    "MSc Robotics (EN)",
+    "MSc Information Technology (Software Systems) (EN)",
+    "MSc Finance (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.hw.ac.uk/uk/study/postgraduate/software-engineering.htm",
+    "quote": "MSc Software Engineering | Heriot-Watt University",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hw.ac.uk/uk/study/postgraduate/computing-2-years.htm",
+    "quote": "The MSc in Computing is a two year postgraduate degree.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hw.ac.uk/uk/study/postgraduate/data-science.htm",
+    "quote": "MSc Data Science | Heriot-Watt University",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hw.ac.uk/uk/study/postgraduate/artificial-intelligence.htm",
+    "quote": "MSc Artificial Intelligence | Heriot-Watt University",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hw.ac.uk/uk/study/postgraduate/robotics.htm",
+    "quote": "MSc Robotics | Heriot-Watt University",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hw.ac.uk/uk/study/postgraduate/finance.htm",
+    "quote": "MSc Finance | Heriot-Watt University",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Lancaster University",
+  "name_uz": "Lankaster universiteti",
+  "city": "Lancaster",
+  "website": "https://www.lancaster.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida, Kompyuter fanlari va kommunikatsiyalar maktabi): MSc Artificial Intelligence, Cyber Security (onlayn varianti ham bor), Data Science (onlayn varianti ham bor), Computer Science by Research, Communication Systems by Research; Executive MBA.",
+  "value": {
+   "value_text": "Master's degrees, School of Computing and Communications (English-taught)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Artificial Intelligence (EN)",
+    "MSc Cyber Security (EN)",
+    "MSc Data Science (EN)",
+    "MSc Computer Science by Research (EN)",
+    "MSc Communication Systems by Research (EN)",
+    "Executive MBA (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://lancaster.ac.uk/scc/study/masters",
+    "quote": "Master's Degrees Artificial Intelligence MSc Communication Systems by Research MSc Computer Science by Research MSc Cyber Security MSc Cyber Security (Online) MSc Data Science MSc",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Leeds",
+  "name_uz": "Lids universiteti",
+  "city": "Leeds",
+  "website": "https://www.leeds.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida, odatda 12 oy): Advanced Computer Science (umumiy, AI, Data Analytics, Cloud Computing), AI for Business, Accounting and Finance, Advanced Chemical Engineering, Advanced Mechanical Engineering, Aerospace Engineering, Economics, Economics and Finance, Drug Discovery and Development, MA Digital Media, MA Design.",
+  "value": {
+   "value_text": "Taught master's courses (English-taught), selection",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Advanced Computer Science (EN)",
+    "MSc Advanced Computer Science (Artificial Intelligence) (EN)",
+    "MSc Advanced Computer Science (Data Analytics) (EN)",
+    "MSc Advanced Computer Science (Cloud Computing) (EN)",
+    "MSc AI for Business (EN)",
+    "MSc Accounting and Finance (EN)",
+    "MSc Advanced Chemical Engineering (EN)",
+    "MSc (Eng) Advanced Mechanical Engineering (EN)",
+    "MSc Aerospace Engineering (EN)",
+    "MSc Economics (EN)",
+    "MSc Economics and Finance (EN)",
+    "MSc Drug Discovery and Development (EN)",
+    "MA Digital Media (EN)",
+    "MA Design (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://courses.leeds.ac.uk/course-search/masters-courses?page=1",
+    "quote": "Advanced Computer Science (Artificial Intelligence) MSc",
+    "language": "en"
+   },
+   {
+    "url": "https://courses.leeds.ac.uk/course-search/masters-courses?page=1",
+    "quote": "AI for Business MSc",
+    "language": "en"
+   },
+   {
+    "url": "https://courses.leeds.ac.uk/course-search/masters-courses?page=1",
+    "quote": "Aerospace Engineering MSc",
+    "language": "en"
+   },
+   {
+    "url": "https://courses.leeds.ac.uk/course-search/masters-courses?page=1",
+    "quote": "Accounting and Finance MSc",
+    "language": "en"
+   },
+   {
+    "url": "https://courses.leeds.ac.uk/course-search/masters-courses?page=6",
+    "quote": "Economics and Finance MSc Duration 12 Months (Full time)",
+    "language": "en"
+   },
+   {
+    "url": "https://courses.leeds.ac.uk/course-search/masters-courses?page=6",
+    "quote": "Drug Discovery and Development MSc Duration 12 Months (Full time)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Warwick",
+  "name_uz": "Uorik universiteti",
+  "city": "Coventry",
+  "website": "https://warwick.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): WMG — Applied Artificial Intelligence, Cyber Security Engineering, Games Engineering, Engineering Business Management, Supply Chain and Logistics Management, Renewable Energy, Autonomous and Electrified Vehicle Technology; Warwick Business School — Business Analytics & AI, Finance, Finance & Economics, Financial Technology, Accounting & Financial Management, Business with Marketing.",
+  "value": {
+   "value_text": "Taught master's degrees at WMG and Warwick Business School (English-taught), selection",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Applied Artificial Intelligence (EN)",
+    "MSc Cyber Security Engineering (EN)",
+    "MSc Games Engineering (EN)",
+    "MSc Engineering Business Management (EN)",
+    "MSc Supply Chain and Logistics Management (EN)",
+    "MSc Renewable Energy (EN)",
+    "MSc Autonomous and Electrified Vehicle Technology (EN)",
+    "MSc Business Analytics & Artificial Intelligence (EN)",
+    "MSc Finance (EN)",
+    "MSc Finance & Economics (EN)",
+    "MSc Financial Technology (EN)",
+    "MSc Accounting & Financial Management (EN)",
+    "MSc Business with Marketing (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://warwick.ac.uk/fac/sci/wmg/education/wmgmasters/",
+    "quote": "MSc Applied Artificial Intelligence MSc Games Engineering MSc Cyber Security Engineering MSc Cyber Security Management",
+    "language": "en"
+   },
+   {
+    "url": "https://warwick.ac.uk/fac/sci/wmg/education/wmgmasters/",
+    "quote": "MSc Engineering Business Management MSc Supply Chain and Logistics Management",
+    "language": "en"
+   },
+   {
+    "url": "https://warwick.ac.uk/fac/sci/wmg/education/wmgmasters/",
+    "quote": "MSc AI-driven Manufacturing Systems MSc Autonomous and Electrified Vehicle Technology MASc Design for Sustainability MSc Renewable Energy",
+    "language": "en"
+   },
+   {
+    "url": "https://www.wbs.ac.uk/courses/masters/",
+    "quote": "MSc Business Analytics & Artificial Intelligence",
+    "language": "en"
+   },
+   {
+    "url": "https://www.wbs.ac.uk/courses/masters/",
+    "quote": "MSc Financial Technology",
+    "language": "en"
+   },
+   {
+    "url": "https://www.wbs.ac.uk/courses/masters/",
+    "quote": "MSc Finance & Economics",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of St Andrews",
+  "name_uz": "Sent-Endryus universiteti",
+  "city": "St Andrews",
+  "website": "https://www.st-andrews.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida, 1 yil): Artificial Intelligence, Computer Science, Computing and Information Technology, Data-Intensive Analysis, Human Computer Interaction, Software Engineering, Health Data Science; IT bo‘lmagan bakalavrlar uchun konversion MSc: Artificial Intelligence, Computer Science, Machine Learning.",
+  "value": {
+   "value_text": "Taught MSc programmes, School of Computer Science (English-taught)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Artificial Intelligence (EN)",
+    "MSc Computer Science (EN)",
+    "MSc Computing and Information Technology (EN)",
+    "MSc Data-Intensive Analysis (EN)",
+    "MSc Human Computer Interaction (EN)",
+    "MSc Software Engineering (EN)",
+    "MSc Health Data Science (EN)",
+    "MSc Artificial Intelligence - conversion (EN)",
+    "MSc Computer Science - conversion (EN)",
+    "MSc Machine Learning - conversion (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://st-andrews.ac.uk/computer-science/prospective/pgt",
+    "quote": "The MSc programmes currently offered are: Artificial Intelligence (MSc) Computer Science (MSc) Computing and Information Technology (MSc) Data-Intensive Analysis (MSc)",
+    "language": "en"
+   },
+   {
+    "url": "https://st-andrews.ac.uk/computer-science/prospective/pgt",
+    "quote": "Human Computer Interaction (MSc) Software Engineering (MSc) Artificial Intelligence (MSc) - conversion Computer Science (MSc) - conversion Machine Learning (MSc) - conversion",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Reading",
+  "name_uz": "Reding universiteti",
+  "city": "Reading",
+  "website": "https://www.reading.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida, 12 oy): Data Science and Advanced Computing, Applied AI for Business, Climate Change and AI; Henley Business School: Finance, Finance, FinTech and Data Analytics, Corporate Finance, Financial Risk Management, Investment Management, International Accounting and Finance, International Business and Finance, Behavioural Finance.",
+  "value": {
+   "value_text": "Taught MSc programmes (English-taught), computing/AI and finance (Henley Business School)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Data Science and Advanced Computing (EN)",
+    "MSc Applied Artificial Intelligence for Business (EN)",
+    "MSc Climate Change and Artificial Intelligence (EN)",
+    "MSc Finance (EN)",
+    "MSc Finance, FinTech and Data Analytics (EN)",
+    "MSc Corporate Finance (EN)",
+    "MSc Financial Risk Management (EN)",
+    "MSc Investment Management (EN)",
+    "MSc International Accounting and Finance (EN)",
+    "MSc International Business and Finance (EN)",
+    "MSc Behavioural Finance (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://reading.ac.uk/ready-to-study/study/2026/computer-science-pg",
+    "quote": "MSc Data Science and Advanced Computing",
+    "language": "en"
+   },
+   {
+    "url": "https://reading.ac.uk/ready-to-study/study/2026/computer-science-pg",
+    "quote": "MSc Applied Artificial Intelligence for Business",
+    "language": "en"
+   },
+   {
+    "url": "https://reading.ac.uk/ready-to-study/study/2026/computer-science-pg",
+    "quote": "MSc Climate Change and Artificial Intelligence (AI)",
+    "language": "en"
+   },
+   {
+    "url": "https://reading.ac.uk/ready-to-study/study/2026/finance-pg",
+    "quote": "MSc Behavioural Finance MSc Climate Change, Sustainable Business and Green Finance MSc Corporate Finance MSc Finance, FinTech and Data Analytics MSc Finance MSc Financial Risk Management MSc International Accounting and Finance MSc International Business and Finance MSc Investment Management",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Oxford",
+  "name_uz": "Oksford universiteti",
+  "city": "Oxford",
+  "website": "https://www.ox.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Computer Science, Mathematics and Computer Science, Computer Science and Philosophy. Magistratura (kunduzgi): MSc Advanced Computer Science, MSc Mathematics and Foundations of Computer Science; sirtqi (mutaxassislar uchun): MSc Software Engineering, Software and Systems Security, AI for Business.",
+  "value": {
+   "value_text": "Department of Computer Science degrees (English-taught)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BA/MCompSci Computer Science (EN)",
+    "BA/MMathCompSci Mathematics and Computer Science (EN)",
+    "BA/MCompPhil Computer Science and Philosophy (EN)",
+    "MSc Advanced Computer Science (EN)",
+    "MSc Mathematics and Foundations of Computer Science (EN)",
+    "MSc Software Engineering - part-time (EN)",
+    "MSc Software and Systems Security - part-time (EN)",
+    "MSc AI for Business - part-time (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.cs.ox.ac.uk/admissions/",
+    "quote": "from our undergraduate degrees (Computer Science, Maths and Computer Science, and Computer Science and Philosophy) and full-time Master’s degrees (MSc in Advanced Computer Science and MSc in Mathematics and Foundations of Computer Science)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.cs.ox.ac.uk/admissions/",
+    "quote": "part-time graduate programmes for professionals (MSc in Software Engineering, MSc in Software and Systems Security, and MSc AI for Business)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "University of Westminster",
+  "name_uz": "Vestminster universiteti",
+  "city": "London",
+  "website": "https://www.westminster.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida, foundation yili bilan ham): Computer Science, Cyber Security and Forensics, Data Science and Analytics, Software Engineering, Business Computing, Computer Games Development. Magistratura (2027/28): MSc Applied Artificial Intelligence, Cyber Security and Forensics, Data Science and Analytics, Software Engineering (Conversion), MA AI, Data and Communication.",
+  "value": {
+   "value_text": "Computer science and engineering courses (English-taught)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Computer Science (EN)",
+    "BSc Cyber Security and Forensics (EN)",
+    "BSc Data Science and Analytics (EN)",
+    "BSc Software Engineering (EN)",
+    "BSc Business Computing (EN)",
+    "BSc Computer Games Development (EN)",
+    "MSc Applied Artificial Intelligence (EN)",
+    "MSc Cyber Security and Forensics (EN)",
+    "MSc Data Science and Analytics (EN)",
+    "MSc Software Engineering (Conversion) (EN)",
+    "MA AI, Data and Communication (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.westminster.ac.uk/computer-science-and-engineering-courses",
+    "quote": "AI, Data and Communication MA Applied Artificial Intelligence MSc Cyber Security and Forensics MSc Data Science and Analytics MSc Software Engineering (Conversion) MSc",
+    "language": "en"
+   },
+   {
+    "url": "https://www.westminster.ac.uk/computer-science-and-engineering-courses",
+    "quote": "BSc Honours Computer Science BSc Honours Computer Science with Foundation BSc Honours Cyber Security and Forensics",
+    "language": "en"
+   },
+   {
+    "url": "https://www.westminster.ac.uk/computer-science-and-engineering-courses",
+    "quote": "BSc Honours Data Science and Analytics",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Brunel University London",
+  "name_uz": "London Brunel universiteti",
+  "city": "London",
+  "website": "https://www.brunel.ac.uk/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik (kimyo, qurilish, elektr, mexanika va aerokosmik), IT (kompyuter fanlari), tabiiy fanlar (matematika, hayot fanlari), san’at/dizayn, biznes, iqtisodiyot va moliya, huquq, ijtimoiy va siyosiy fanlar, gumanitar fanlar, ta’lim, tibbiyot va sog‘liqni saqlash.",
+  "value": {
+   "value_text": "Three colleges: Engineering, Design & Physical Sciences; Business, Arts & Social Sciences; Health, Medicine & Life Sciences",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "arts",
+    "business",
+    "law",
+    "social_sciences",
+    "humanities",
+    "education",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Brunel_University_of_London",
+    "quote": "Brunel Design School Chemical Engineering Civil and Environmental Engineering Computer Science Electronic and Electrical Engineering Mathematics Mechanical and Aerospace Engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Brunel_University_of_London",
+    "quote": "Arts and Humanities Brunel Business School Brunel Law School Economics and Finance Education Social and Political Sciences College of Health, Medicine and Life Sciences",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Brunel_University_of_London",
+    "quote": "Brunel Medical School Health Sciences Life Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "GB",
+  "name": "Brunel University London",
+  "name_uz": "London Brunel universiteti",
+  "city": "London",
+  "website": "https://www.brunel.ac.uk/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Computer Science BSc (Hons). Magistratura (ingliz tilida): Artificial Intelligence MSc, Data Science and Analytics MSc (sentabr va yanvar qabul).",
+  "value": {
+   "value_text": "English-taught degree programmes (selection)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Computer Science (EN)",
+    "MSc Artificial Intelligence (EN)",
+    "MSc Data Science and Analytics (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.brunel.ac.uk/courses/undergraduate/computer-science-bsc",
+    "quote": "Computer Science BSc (Hons) | Brunel University of London",
+    "language": "en"
+   },
+   {
+    "url": "https://www.brunel.ac.uk/study/courses/artificial-intelligence-msc",
+    "quote": "Artificial Intelligence MSc | Brunel University of London",
+    "language": "en"
+   },
+   {
+    "url": "https://www.brunel.ac.uk/courses/postgraduate/data-science-and-analytics-msc",
+    "quote": "Data Science and Analytics MSc | Brunel University of London",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Ferrara",
+  "name_uz": "Ferrara universiteti",
+  "city": "Ferrara",
+  "website": "https://www.unife.it/en",
+  "attribute": "programs",
+  "value_uz": "Magistratura (to‘liq ingliz tilida, 2 yil, 120 kredit): Physics (Paris-Sud bilan qo‘shma diplom imkoniyati), Small Business Management in International Markets (B2 ingliz tili talab qilinadi). Bakalavr dasturlari asosan italyan tilida.",
+  "value": {
+   "value_text": "English-taught master's programmes (selection)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Physics (EN)",
+    "Master Small Business Management in International Markets (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unife.it/scienze/lm.physics/learn-more-about-masters-degree-in-physics/presentation",
+    "quote": "this course is fully taught in English",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unife.it/courses/course/83",
+    "quote": "Small business management in international markets - University of Ferrara",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.unife.it/courses/course/83",
+    "quote": "Study language English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Rome Tor Vergata",
+  "name_uz": "Rim Tor Vergata universiteti",
+  "city": "Rome",
+  "website": "https://en.uniroma2.it/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Business Administration and Economics, Global Governance, Engineering Sciences, Innovation Tourism for Made in Italy. Uzluksiz (6 yil): Medicine and Surgery, Pharmacy. Magistratura (ingliz tilida): Business Administration, Economics, Finance and Banking, European Economy and Business Law, ICT and Internet Engineering, Mechatronics Engineering, Management Engineering, Physics of Complex Systems and Big Data, Astrophysics and Space Science, Biotechnology for Industry and Health va boshqalar.",
+  "value": {
+   "value_text": "Degree programmes held in English",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor Business Administration and Economics (EN)",
+    "Bachelor Global Governance (EN)",
+    "Bachelor Engineering Sciences (EN)",
+    "Bachelor Innovation Tourism for Made in Italy (EN)",
+    "Single-cycle Medicine and Surgery (EN)",
+    "Single-cycle Pharmacy (EN)",
+    "Master Business Administration (EN)",
+    "Master Economics (EN)",
+    "Master Finance and Banking (EN)",
+    "Master European Economy and Business Law (EN)",
+    "Master ICT and Internet Engineering (EN)",
+    "Master Mechatronics Engineering (EN)",
+    "Master Management Engineering (EN)",
+    "Master Physics of Complex Systems and Big Data (EN)",
+    "Master Astrophysics and Space Science (EN)",
+    "Master Biotechnology for Industry and Health (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://web.uniroma2.it/en/percorso/courses/sezione/courses_held_in_english",
+    "quote": "Business Administration and Economics Bachelor Degree (English Taught) - School: Economics - Double Degree 0 Medicine and Surgery One-cycle degree (English Taught)",
+    "language": "en"
+   },
+   {
+    "url": "https://web.uniroma2.it/en/percorso/courses/sezione/courses_held_in_english",
+    "quote": "ICT and Internet Engineering Master Degree (English Taught) - School: Engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://web.uniroma2.it/en/percorso/courses/sezione/courses_held_in_english",
+    "quote": "Engineering Sciences Bachelor Degree (English Taught) - School: Engineering 0 Mechatronics Engineering Master Degree (English Taught)",
+    "language": "en"
+   },
+   {
+    "url": "https://web.uniroma2.it/en/percorso/courses/sezione/courses_held_in_english",
+    "quote": "Global Governance Bachelor Degree (English Taught)",
+    "language": "en"
+   },
+   {
+    "url": "https://web.uniroma2.it/en/percorso/courses/sezione/courses_held_in_english",
+    "quote": "Physics of Complex Systems and Big Data Master Degree (English Taught)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Bologna",
+  "name_uz": "Bolonya universiteti",
+  "city": "Bologna",
+  "website": "https://www.unibo.it/en",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Economics and Finance (cheklangan qabul). Magistratura (Laurea Magistrale, ingliz tilida): Artificial Intelligence, Automation Engineering, International Relations; Physics (ingliz/italyan). Boloniyada jami ~90 ta ingliz tilidagi dastur bor.",
+  "value": {
+   "value_text": "English-taught degree programmes (selection; Unibo has ~90 English-language programmes)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor Economics and Finance (EN)",
+    "Master Artificial Intelligence (EN)",
+    "Master Automation Engineering (EN)",
+    "Master International Relations (EN)",
+    "Master Physics (EN/IT)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://corsi.unibo.it/1cycle/EconomicsFinance",
+    "quote": "Place of teaching Bologna Language English Degree Programme Class L-33 - Economics",
+    "language": "en"
+   },
+   {
+    "url": "https://corsi.unibo.it/2cycle/artificial-intelligence",
+    "quote": "Place of teaching Bologna Language English Degree Programme Class LM-18 - Computer science",
+    "language": "en"
+   },
+   {
+    "url": "https://corsi.unibo.it/2cycle/AutomationEngineering",
+    "quote": "Place of teaching Bologna Language English Degree Programme Class LM-25 - Automation engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://corsi.unibo.it/2cycle/InternationalRelations",
+    "quote": "Place of teaching Bologna Language English Degree Programme Class LM-52 - International relations",
+    "language": "en"
+   },
+   {
+    "url": "https://corsi.unibo.it/2cycle/Physics",
+    "quote": "Place of teaching Bologna Language English, Italian Degree Programme Class LM-17 - Physics",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "IT",
+  "name": "University of Cagliari",
+  "name_uz": "Kalyari universiteti",
+  "city": "Cagliari",
+  "website": "https://www.unica.it/",
+  "attribute": "programs",
+  "value_uz": "Magistratura: International Management (2 yil, 120 kredit, barcha darslar ingliz tilida, Praga va Bielefeld bilan qo‘shma diplom); Computer Engineering, Cybersecurity and AI; Economics, Finance and Data Analysis; Data Science. Uzluksiz (6 yil): Medicine and Surgery — italyan va ingliz tilida. Ingliz tilidagi alohida fanlar soni 220 dan ortiq.",
+  "value": {
+   "value_text": "English-taught programmes (selection)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Master International Management (EN)",
+    "Single-cycle Medicine and Surgery (EN track)",
+    "Master Computer Engineering, Cybersecurity and Artificial Intelligence (double degree with Masaryk University)",
+    "Master Economics, Finance and Data Analysis (IT/EN)",
+    "Master Data Science"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://phd-datascience.unica.it/unica/en/crs_11_84.page",
+    "quote": "All classes are taught in English.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.unica.it/sites/international/files/2026-05/University_UniCa_2026.pdf",
+    "quote": "Medicine and Surgery (in Italian and in English)",
+    "language": "en"
+   },
+   {
+    "url": "https://en.unica.it/sites/international/files/2026-05/University_UniCa_2026.pdf",
+    "quote": "Internet Engineering • Computer Engineering, Cybersecurity and Artificial Intelligence • Biomedical Engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://en.unica.it/sites/international/files/2026-05/University_UniCa_2026.pdf",
+    "quote": "The University of Cagliari offers an increasing number of courses taught in English (over 220).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Kaunas University of Technology",
+  "name_uz": "Kaunas texnologiya universiteti (KTU)",
+  "city": "Kaunas",
+  "website": "https://en.ktu.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida yoki ingliz/litva): Artificial Intelligence, Informatics, Electronics and Electrical Engineering, Mechatronics, Mechanical Engineering, Aviation Engineering, Industrial Biotechnology, Economics, New Media Language. Magistratura: Data Science and AI (1,5 yil), Chemical Engineering, International Business, Innovation Management and Entrepreneurship, Medical Physics, Applied Mathematics, Sustainable Intelligent Habitats, Architectural and Urban Contemporary Heritage.",
+  "value": {
+   "value_text": "Programmes offered in English (2026 admission rules annex)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Artificial Intelligence (EN/LT)",
+    "BSc Informatics (EN/LT)",
+    "BSc Electronics and Electrical Engineering (EN)",
+    "BSc Mechatronics (EN)",
+    "BSc Mechanical Engineering (EN/LT)",
+    "BSc Aviation Engineering (EN/LT)",
+    "BSc Industrial Biotechnology (EN/LT)",
+    "BSc Economics (EN/LT)",
+    "BSc New Media Language (EN)",
+    "MSc Data Science and Artificial Intelligence (EN)",
+    "MSc Chemical Engineering (EN/LT)",
+    "MSc International Business (EN/LT)",
+    "MSc Innovation Management and Entrepreneurship (EN/LT)",
+    "MSc Medical Physics (EN/LT)",
+    "MSc Applied Mathematics (EN/LT)",
+    "MSc Sustainable Intelligent Habitats (EN)",
+    "MSc Architectural and Urban Contemporary Heritage (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ktu.edu/wp-content/uploads/sites/299/2026/01/STUDENTU-PRIEMIMO-2026-M.-TAISYKLIU-PRIEDAI_EN.pdf",
+    "quote": "6121BX035 Artificial Intelligence Innovation development pathway. Lithuanian, English 4 Daytime, on-campus",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.ktu.edu/wp-content/uploads/sites/299/2026/01/STUDENTU-PRIEMIMO-2026-M.-TAISYKLIU-PRIEDAI_EN.pdf",
+    "quote": "6121EX017 Mechatronics (Investors' Spotlight quality label) Innovation development pathway. English 4 Daytime, on-campus",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.ktu.edu/wp-content/uploads/sites/299/2026/01/STUDENTU-PRIEMIMO-2026-M.-TAISYKLIU-PRIEDAI_EN.pdf",
+    "quote": "6123EX002 Electronics and Electrical Engineering (interdisciplinary: Electronics Engineering, Electrical Engineering) Innovation development pathway. English 3 Daytime",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.ktu.edu/wp-content/uploads/sites/299/2026/01/STUDENTU-PRIEMIMO-2026-M.-TAISYKLIU-PRIEDAI_EN.pdf",
+    "quote": "6211AX013 Data Science and Artificial Intelligence (ECMI - European Consortium for Mathematics in Industry certificate) - English 1.5 Daytime, blended",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.ktu.edu/wp-content/uploads/sites/299/2026/01/STUDENTU-PRIEMIMO-2026-M.-TAISYKLIU-PRIEDAI_EN.pdf",
+    "quote": "6211LX029 International Business (double degree with Insubria University, (Italy)6) Interdisciplinary or deeper competence pathway Lithuanian, English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Mykolas Romeris University",
+  "name_uz": "Mikolas Romeris universiteti",
+  "city": "Vilnius",
+  "website": "https://www.mruni.eu/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida, Vilnyus): International Law, European Union Law and Governance (qo‘shma diplom), European and International Business Law, Law, Technology and Business, Cybersecurity Management, Financial Management, Business Economics and Sustainable Development, Logistics Management, Project Management, Public Relations Management. MRU ingliz tilida 10 sohada dastur taklif qiladi: huquq, psixologiya, kommunikatsiya, informatika, filologiya, ijtimoiy ish, menejment, iqtisodiyot, moliya, davlat boshqaruvi.",
+  "value": {
+   "value_text": "Master's study programmes listed on MRU English site (fields offered in English per Study in Lithuania)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Master International Law (EN)",
+    "Master European Union Law and Governance - double degree (EN)",
+    "Master European and International Business Law - joint (EN)",
+    "Master Law, Technology and Business (EN)",
+    "Master Cybersecurity Management (EN)",
+    "Master Financial Management (EN)",
+    "Master Business Economics and Sustainable Development (EN)",
+    "Master Logistics Management (EN)",
+    "Master Project Management (EN)",
+    "Master Public Relations Management (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mruni.eu/en/masters-studies/",
+    "quote": "Business Economics and Sustainable Development Cybersecurity Management English for Specific Purposes and Interculturality European and International Business Law (joint programme) European Union Law and Governance (double degree programme) Financial Management",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mruni.eu/en/masters-studies/",
+    "quote": "International Law Law, Technology and Business",
+    "language": "en"
+   },
+   {
+    "url": "https://www.mruni.eu/en/masters-studies/",
+    "quote": "Logistics Management Project Management Public Relations Management",
+    "language": "en"
+   },
+   {
+    "url": "https://studyin.lt/institutions/mykolas-romeris-university/",
+    "quote": "MRU offers Bachelor, Master and Doctoral study programs in the English language in 10 different study fields: Law, Psychology, Communication, Informatics, Philology, Social Work, Management, Economics, Finance, Public Administration.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Vilnius Gediminas Technical University",
+  "name_uz": "Vilnyus Gediminas texnika universiteti (VILNIUS TECH)",
+  "city": "Vilnius",
+  "website": "https://vilniustech.lt/en",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (xalqaro, ingliz tilida, 4 yil): Applied AI, Information Technologies, Computer Engineering, Civil Engineering, Mechanical Engineering, Mechatronics and Robotics, Aviation Mechanics Engineering, Business Management, Architecture (5 yil). Magistratura (1,5–2 yil): Artificial Intelligence Systems, Data Science and Statistics, Information Systems Software Engineering, IT Security, Structural Engineering, Aerospace Engineering, International Business, Financial Engineering (FinTech).",
+  "value": {
+   "value_text": "International study programmes listed on Study in Lithuania (English-taught)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Applied Artificial Intelligence (EN)",
+    "BSc Information Technologies (EN)",
+    "BSc Computer Engineering (EN)",
+    "BSc Civil Engineering (EN)",
+    "BSc Mechanical Engineering (EN)",
+    "BSc Mechatronics and Robotics (EN)",
+    "BSc Aviation Mechanics Engineering (EN)",
+    "BSc Business Management (EN)",
+    "BSc Architecture (EN)",
+    "MSc Artificial Intelligence Systems (EN)",
+    "MSc Data Science and Statistics (EN)",
+    "MSc Information Systems Software Engineering (EN)",
+    "MSc Information and Information Technologies Security (EN)",
+    "MSc Structural Engineering (EN)",
+    "MSc Aerospace Engineering (EN)",
+    "MSc International Business (EN)",
+    "MSc Financial Engineering (FinTech) (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyin.lt/institutions/vilnius-gediminas-technical-university/",
+    "quote": "Artificial Intelligence Systems 2 years More",
+    "language": "en"
+   },
+   {
+    "url": "https://studyin.lt/institutions/vilnius-gediminas-technical-university/",
+    "quote": "Data Science and Statistics 2 years More",
+    "language": "en"
+   },
+   {
+    "url": "https://studyin.lt/institutions/vilnius-gediminas-technical-university/",
+    "quote": "Applied Artificial Intelligence 4 years More",
+    "language": "en"
+   },
+   {
+    "url": "https://studyin.lt/institutions/vilnius-gediminas-technical-university/",
+    "quote": "International Business 1.5 years More",
+    "language": "en"
+   },
+   {
+    "url": "https://studyin.lt/institutions/vilnius-gediminas-technical-university/",
+    "quote": "Aerospace Engineering 2 years More",
+    "language": "en"
+   },
+   {
+    "url": "https://studyin.lt/institutions/vilnius-gediminas-technical-university/",
+    "quote": "Civil Engineering 4 years More",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Klaipėda University",
+  "name_uz": "Klaypeda universiteti",
+  "city": "Klaipėda",
+  "website": "https://www.ku.lt/en",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (xalqaro dasturlar): Informatics, Mechanical Engineering, Electrical Engineering, Management, Economics, Recreation and Tourism, Physiotherapy, English Philology, Physical Geography and Oceanography, Social Work and Crisis Intervention. Magistratura: Shipping and Port Engineering. Jami 20 dan ortiq xalqaro dastur, bahorgi va kuzgi qabul.",
+  "value": {
+   "value_text": "International study programmes listed on Study in Lithuania (over 20 international programmes)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor Informatics (EN)",
+    "Bachelor Mechanical Engineering (EN)",
+    "Bachelor Electrical Engineering (EN)",
+    "Bachelor Management (EN)",
+    "Bachelor Economics (EN)",
+    "Bachelor Recreation and Tourism (EN)",
+    "Bachelor Physiotherapy (EN)",
+    "Bachelor English Philology (EN)",
+    "Bachelor Physical Geography and Oceanography (EN)",
+    "Master Shipping and Port Engineering (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyin.lt/institutions/klaipeda-university/",
+    "quote": "There is a possibility to choose from over 20 international study programmes.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyin.lt/institutions/klaipeda-university/",
+    "quote": "INFORMATICS 4 years More",
+    "language": "en"
+   },
+   {
+    "url": "https://studyin.lt/institutions/klaipeda-university/",
+    "quote": "MECHANICAL ENGINEERING 4 years More",
+    "language": "en"
+   },
+   {
+    "url": "https://studyin.lt/institutions/klaipeda-university/",
+    "quote": "ECONOMICS 3.5 years More",
+    "language": "en"
+   },
+   {
+    "url": "https://studyin.lt/institutions/klaipeda-university/",
+    "quote": "SHIPPING AND PORT ENGINEERING 2 years",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Tomas Bata University in Zlín",
+  "name_uz": "Zlin Tomash Bata universiteti",
+  "city": "Zlín",
+  "website": "https://www.utb.cz/en/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Economics and Management, Finance and Financial Technologies. Magistratura (ingliz tilida): Management and Marketing, Business Administration and Entrepreneurship, Finance; Automatic Control and Informatics in Industry 4.0, Information Technologies (2 yil). Doktorantura: Economics and Management, Finance, Industrial Engineering, Tourism Economics.",
+  "value": {
+   "value_text": "Degree programmes taught in English (Faculty of Management and Economics, Faculty of Applied Informatics)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor Economics and Management (EN)",
+    "Bachelor Finance and Financial Technologies (EN)",
+    "Master Management and Marketing (EN)",
+    "Master Business Administration and Entrepreneurship (EN)",
+    "Master Finance (EN)",
+    "Master Automatic Control and Informatics in Industry 4.0 (EN)",
+    "Master Information Technologies (EN)",
+    "PhD Economics and Management (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://fame.utb.cz/en/study/degree-courses-offered/degree-studies/",
+    "quote": "International students can choose from a variety of degree programmes taught in English at the Faculty of Management and Economics.",
+    "language": "en"
+   },
+   {
+    "url": "https://fame.utb.cz/en/study/degree-courses-offered/degree-studies/",
+    "quote": "BACHELOR´S PROGRAMMES IN ENGLISH",
+    "language": "en"
+   },
+   {
+    "url": "https://fame.utb.cz/en/study/degree-courses-offered/degree-studies/",
+    "quote": "Finance and Financial Technologies The aim of this professionally focused degree programme",
+    "language": "en"
+   },
+   {
+    "url": "https://fai.utb.cz/en/study/how-to-study/degree-studies/masters-degree-studies/",
+    "quote": "follow-up master’s programs Automatic Control and Informatics in Industry 4.0 and Information Technologies in English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "Mendel University in Brno",
+  "name_uz": "Brno Mendel universiteti",
+  "city": "Brno",
+  "website": "https://mendelu.cz/en/",
+  "attribute": "programs",
+  "value_uz": "Mintaqaviy rivojlanish va xalqaro tadqiqotlar fakulteti (ingliz tilida, pullik): Bakalavr — Regional Development, International Territorial Studies; Magistratura (Ing.) — Regional Development, International Territorial Studies. Boshqa fakultetlarda ham ingliz tilidagi dasturlar bor (agrar, o‘rmonchilik, biznes). Chex tilidagi dasturlar bepul.",
+  "value": {
+   "value_text": "English-taught (paid) programmes of the Faculty of Regional Development and International Studies",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor Regional Development (EN)",
+    "Bachelor International Territorial Studies (EN)",
+    "Master Regional Development (EN)",
+    "Master International Territorial Studies (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mendel_University_in_Brno",
+    "quote": "Regional Development (in English , study is paid) International Territorial Studies (in Czech ) International Territorial Studies (in English study is paid)",
+    "language": "en"
+   },
+   {
+    "url": "https://mendelu.cz/en/admissions/degree-programmes",
+    "quote": "All degree programmes taught in Czech and completed within the standard length of study are free of charge for all accepted students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "VSB - Technical University of Ostrava",
+  "name_uz": "Ostrava texnika universiteti (VŠB-TUO)",
+  "city": "Ostrava",
+  "website": "https://www.vsb.cz/en",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida, 3 yil): Computer Science, Electrical Engineering, Civil Engineering, Architecture and Construction, Materials Engineering, Nanotechnology, Petroleum Engineering, Applied Geology, Geoinformatics, Mineral Economics, Business Administration, Finance, Financial and Accounting Advisory. Magistratura (Ing., 2 yil) ham 7 fakultetda ingliz tilida.",
+  "value": {
+   "value_text": "English-taught bachelor programmes (per Charles University UJOP foundation guide for VSB-TUO)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor Computer Science (EN)",
+    "Bachelor Electrical Engineering (EN)",
+    "Bachelor Civil Engineering (EN)",
+    "Bachelor Architecture and Construction (EN)",
+    "Bachelor Materials Engineering (EN)",
+    "Bachelor Nanotechnology (EN)",
+    "Bachelor Petroleum Engineering (EN)",
+    "Bachelor Applied Geology (EN)",
+    "Bachelor Geoinformatics (EN)",
+    "Bachelor Mineral Economics (EN)",
+    "Bachelor Business Administration (EN)",
+    "Bachelor Finance (EN)",
+    "Bachelor Financial and Accounting Advisory (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ujop.cuni.cz/UJOPEN-470-version1.pdf",
+    "quote": "Choose the Engineering and IT in English FAST programme if you wish to apply to these Bachelor programmes: • Applied Geology • Geoinformatics • Mineral Economics • Mining of Mineral Resources • Materials Engineering • Nanotechnology • Petroleum Engineering • Architecture and Construction • Computer Science • Electrical Engineering • Civil Engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://ujop.cuni.cz/UJOPEN-470-version1.pdf",
+    "quote": "Choose the Economics, Business, and Global Affairs in English FAST programme to study these Bachelor programmes: • Business Administration • Finance • Financial and Accounting Advisory",
+    "language": "en"
+   },
+   {
+    "url": "https://fmt.vsb.cz/en/study/offers-of-studies",
+    "quote": "Gain state-of-the-art knowledge and skills through one of our high-quality, English-taught Master's programmes.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CZ",
+  "name": "University of Chemistry and Technology, Prague",
+  "name_uz": "Praga kimyo va texnologiya universiteti (VŠChT)",
+  "city": "Prague",
+  "website": "https://www.vscht.cz/?jazyk=en",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilidagi dasturlar (study.vscht.cz): Fan va texnologiya — bakalavr (3 yil, Bc./BSc, kimyo), magistratura (2 yil, Ing./MSc), PhD (4 yil); Biznes va menejment — bakalavr (Marketing yoki International Trade), magistratura (Innovation Project Management yoki Chemical Industry); 1 yillik tayyorlov dasturi.",
+  "value": {
+   "value_text": "Degree programmes in English (Science & Technology; Business & Management)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Chemistry (EN)",
+    "MSc Chemistry (EN)",
+    "PhD programmes (EN)",
+    "Bachelor Business & Management – Marketing / International Trade (EN)",
+    "Master Business & Management – Innovation Project Management / Chemical Industry (EN)",
+    "Preparatory Programme (EN, 1 year)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://study.vscht.cz/bachelor-master-information",
+    "quote": "Science & Technology Bachelor Degree Programmes Duration: 3 years Degree awarded: Bakalář (Bc.) equivalent to Bachelor of Science (BSc.) Curriculum: Core scientific and chemistry courses",
+    "language": "en"
+   },
+   {
+    "url": "https://study.vscht.cz/bachelor-master-information",
+    "quote": "Specializations: Marketing or International Trade Master Degree Programmes Duration: 2 years",
+    "language": "en"
+   },
+   {
+    "url": "https://study.vscht.cz/bachelor-master-information",
+    "quote": "Specializations: Innovation Project Managment or Chemical Industry",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Pannonia",
+  "name_uz": "Pannoniya universiteti",
+  "city": "Veszprém",
+  "website": "https://international.uni-pannon.hu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr: Business Administration and Management, International Business Economics, Data Science in Business, Tourism and Catering, English and American Studies, International Studies, Sustainable and Circular Economy-based Tourism. Magistratura: Marketing, Management and Leadership (AACSB), Computer Science Engineering, Chemical Engineering, Environmental Engineering, Environmental Sciences, Chemistry, Materials Engineering, Circular Economy Management. Stipendium Hungaricum orqali ariza berish mumkin.",
+  "value": {
+   "value_text": "Programmes offered to Stipendium Hungaricum applicants (English-taught unless noted)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Business Administration and Management (EN)",
+    "BSc International Business Economics (EN)",
+    "BSc Data Science in Business (EN)",
+    "BSc Tourism and Catering (EN)",
+    "BA English and American Studies (EN)",
+    "BA International Studies (EN)",
+    "MSc Marketing (EN)",
+    "MSc Management and Leadership (EN)",
+    "MSc Computer Science Engineering (EN)",
+    "MSc Chemical Engineering (EN)",
+    "MSc Environmental Engineering (EN)",
+    "MSc Materials Engineering (EN)",
+    "MSc Circular Economy Management (EN)",
+    "PhD Business and Management (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.stipendiumhungaricum.hu/institutions/institution/110-university-pannonia",
+    "quote": "Faculty of Business and Economics Bachelor’s degrees: Business Administration and Management – 7 semester International Business Economics – 8 semesters Tourism and Catering – 8 semesters Data Science in Business - 8 semesters Master’s degrees: Marketing – 4 semesters Management and Leadership – 4 semesters",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.stipendiumhungaricum.hu/institutions/institution/110-university-pannonia",
+    "quote": "Master’s degrees: Environmental Engineering – 4 semesters Environmental Sciences – 4 semesters Chemistry – 4 semesters Chemical Engineering – 4 semesters Materials Engineering – 4 semesters",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.stipendiumhungaricum.hu/institutions/institution/110-university-pannonia",
+    "quote": "Faculty of Information Technology Master’s degree: Computer Science Engineering – 4 semesters",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AT",
+  "name": "University of Klagenfurt",
+  "name_uz": "Klagenfurt universiteti",
+  "city": "Klagenfurt",
+  "website": "https://www.aau.at/en/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): International Business and Economics, Robotics and Artificial Intelligence, Worlds of English, Digital Media, Culture, and Communication. Magistratura (ingliz tilida): Artificial Intelligence and Cybersecurity, Game Studies and Engineering, Information and Communications Engineering, Informatics, Information Management, International Management, Management, Economics, and Data Science, Mathematics, Cross-Border Studies, Media and Convergence Management, Worlds of English.",
+  "value": {
+   "value_text": "English programmes (Study in Austria / OeAD)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc International Business and Economics (EN)",
+    "BSc Robotics and Artificial Intelligence (EN)",
+    "BA Worlds of English (EN)",
+    "BA Digital Media, Culture, and Communication (EN)",
+    "MSc Artificial Intelligence and Cybersecurity (EN)",
+    "MSc Game Studies and Engineering (EN)",
+    "MSc Information and Communications Engineering (EN)",
+    "MSc Informatics (EN)",
+    "MSc Information Management (EN)",
+    "MSc International Management (EN)",
+    "MSc Management, Economics, and Data Science (EN)",
+    "MSc Mathematics (EN)",
+    "MA Cross-Border Studies (EN)",
+    "MA Media and Convergence Management (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/university-of-klagenfurt",
+    "quote": "The University of Klagenfurt offers 55 degree programmes, including various English programmes. Bachelor’s programmes International Business and Economics Robotics and Artificial Intelligence Worlds of English Digital Media, Culture, and Communication",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinaustria.at/en/study/institutions/universities/university-of-klagenfurt",
+    "quote": "Master’s programmes Artificial Intelligence and Cybersecurity Cross-Border Studies Worlds of English Game Studies and Engineering Information and Communications Engineering Informatics Information Management International Management Management, Economics, and Data Science Mathematics Media and Convergence Management",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Michigan State University",
+  "name_uz": "Michigan shtat universiteti",
+  "city": "East Lansing",
+  "website": "https://msu.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (B.S., ingliz tilida): Computer Science, Data Science, Electrical Engineering, Mechanical Engineering, Civil Engineering, Chemical Engineering, Materials Science and Engineering, Biosystems Engineering. Magistratura (M.S.): Computer Science, Artificial Intelligence, Electrical and Computer Engineering, Mechanical Engineering, Biomedical Engineering, Computational Mathematics, Science and Engineering. Universitetda jami 200 dan ortiq dastur.",
+  "value": {
+   "value_text": "College of Engineering degree programmes (English-taught), selection",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS Computer Science (EN)",
+    "BS Data Science (EN)",
+    "BS Electrical Engineering (EN)",
+    "BS Mechanical Engineering (EN)",
+    "BS Civil Engineering (EN)",
+    "BS Chemical Engineering (EN)",
+    "BS Materials Science and Engineering (EN)",
+    "BS Biosystems Engineering (EN)",
+    "MS Computer Science (EN)",
+    "MS Artificial Intelligence (EN)",
+    "MS Electrical and Computer Engineering (EN)",
+    "MS Mechanical Engineering (EN)",
+    "MS Biomedical Engineering (EN)",
+    "MS Computational Mathematics, Science and Engineering (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://engineering.msu.edu/academics/majors-degrees",
+    "quote": "Computer Science (B.S.)",
+    "language": "en"
+   },
+   {
+    "url": "https://engineering.msu.edu/academics/majors-degrees",
+    "quote": "Data Science (B.S.)",
+    "language": "en"
+   },
+   {
+    "url": "https://engineering.msu.edu/academics/majors-degrees",
+    "quote": "Artificial Intelligence (M.S.)",
+    "language": "en"
+   },
+   {
+    "url": "https://engineering.msu.edu/academics/majors-degrees",
+    "quote": "Electrical Engineering (B.S.)",
+    "language": "en"
+   },
+   {
+    "url": "https://engineering.msu.edu/academics/majors-degrees",
+    "quote": "Mechanical Engineering (B.S.)",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Michigan_State_University",
+    "quote": "MSU has over 200 academic programs offered by 17 degree-granting colleges.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Michigan State University",
+  "name_uz": "Michigan shtat universiteti",
+  "city": "East Lansing",
+  "website": "https://msu.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, IT, tabiiy fanlar, tibbiyot (inson va osteopatik tibbiyot, hamshiralik, veterinariya), biznes (Eli Broad College of Business), ijtimoiy fanlar (James Madison College), gumanitar fanlar va san’at, huquq, qishloq xo‘jaligi (yer-grant universiteti).",
+  "value": {
+   "value_text": "17 degree-granting colleges incl. engineering, business, law, medicine, nursing, veterinary, agriculture, arts & humanities, sciences",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine",
+    "business",
+    "social_sciences",
+    "humanities",
+    "law",
+    "agriculture",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Michigan_State_University",
+    "quote": "5.2.1 College of Law 5.2.2 Eli Broad College of Business 5.2.3 College of Nursing 5.2.4 College of Osteopathic Medicine 5.2.5 College of Human Medicine",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Michigan_State_University",
+    "quote": "5.1.1 James Madison College 5.1.2 Lyman Briggs College 5.1.3 Residential College in the Arts and Humanities",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Michigan_State_University",
+    "quote": "Michigan State College of Agriculture and Applied Science",
+    "language": "en"
+   },
+   {
+    "url": "https://engineering.msu.edu/academics/majors-degrees",
+    "quote": "Biosystems Engineering (B.S.)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "University of Southern California",
+  "name_uz": "Janubiy Kaliforniya universiteti (USC)",
+  "city": "Los Angeles",
+  "website": "https://www.usc.edu/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida, Viterbi muhandislik maktabi): MS Computer Science (umumiy, AI, Data Science, Game Development ixtisosliklari, Scientists and Engineers varianti), MS Applied Data Science, Cyber Security Engineering, Communication Data Science, Environmental Data Science, Healthcare Data Science.",
+  "value": {
+   "value_text": "Viterbi Thomas Lord Dept. of Computer Science master's programmes (English-taught)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MS Computer Science - General (EN)",
+    "MS Computer Science - Artificial Intelligence (EN)",
+    "MS Computer Science - Data Science (EN)",
+    "MS Computer Science - Game Development (EN)",
+    "MS Computer Science - Scientists and Engineers (EN)",
+    "MS Applied Data Science (EN)",
+    "MS Cyber Security Engineering (EN)",
+    "MS Communication Data Science (EN)",
+    "MS Environmental Data Science (EN)",
+    "MS Healthcare Data Science (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.cs.usc.edu/academic-programs/masters/",
+    "quote": "Apart from the general Master of Science in Computer Science, the CS Department also offers the degree with the following specializations: Artificial Intelligence Data Science Game Development",
+    "language": "en"
+   },
+   {
+    "url": "https://www.cs.usc.edu/academic-programs/masters/",
+    "quote": "Master of Science in Applied Data Science Master of Science in Cyber Security Engineering Master of Science in Communication Data Science Master of Science in Environmental Data Science Master of Science in Healthcare Data Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "US",
+  "name": "Rutgers University–New Brunswick",
+  "name_uz": "Ratgers universiteti (Nyu-Bransvik)",
+  "city": "New Brunswick",
+  "website": "https://www.rutgers.edu/",
+  "attribute": "programs",
+  "value_uz": "Magistratura/doktorantura (ingliz tilida, Busch kampusi): MS Computer Science (xalqaro abituriyentlar uchun kuzgi qabul muddati 1-fevral, bahorgi — 15-sentabr; MS talabalariga universitet moliyalashtirishi berilmaydi), PhD Computer Science, Master of Science in Data Science (MSDS).",
+  "value": {
+   "value_text": "Computer Science graduate programmes (English-taught)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MS Computer Science (EN)",
+    "PhD Computer Science (EN)",
+    "MS Data Science (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://grad.rutgers.edu/node/696",
+    "quote": "M.S. (Master of Science) Ph.D. (Doctor of Philosophy)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.cs.rutgers.edu/academics/graduate/m-s-program/faq",
+    "quote": "For the Fall semester: February 1st for international; March 1st for domestic MSCS applicants",
+    "language": "en"
+   },
+   {
+    "url": "https://www.cs.rutgers.edu/academics/graduate/m-s-program/course-synopses/course-details/masters-program-in-data-science-msds",
+    "quote": "Data Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Charles III University of Madrid",
+  "name_uz": "Madrid Karlos III universiteti (UC3M)",
+  "city": "Getafe",
+  "website": "https://www.uc3m.es/home",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: ingliz tilidagi dasturlar uchun ingliz tili B2 (TOEFL iBT 72–94, IELTS 5.5–6.5, Cambridge FCE, Linguaskill 160–179, Aptis B2); ispan tilidagi dasturlar uchun ispan tili B2 (DELE/SIELE); ona tili ingliz bo‘lganlar yoki bakalavrni to‘liq ingliz tilida tamomlaganlar hujjat bilan ozod qilinadi. Ayrim dasturlar yuqoriroq daraja talab qiladi.",
+  "value": {
+   "value_text": "Master: English-taught programmes require B2 English (TOEFL iBT 72–94, IELTS 5.5–6.5, FCE, Linguaskill 160–179); Spanish-taught require Spanish B2; waived for native speakers or English-taught degree",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uc3m.es/postgraduate/language-requirements",
+    "quote": "As a general rule, the following minimum scores are required: TOEFL (iBT) : 4.0–4.5 (72–94 on the former 0–120 scale) IELTS : 5.5–6.5 Cambridge ESOL : Certificate of English (FCE)",
+    "language": "en"
+   },
+   {
+    "url": "https://uc3m.es/postgraduate/language-requirements",
+    "quote": "The language requirements will not be required to those students whose mother tongue is English or students who have completed their university degree fully in English, upon presentation of the relevant documentation.",
+    "language": "en"
+   },
+   {
+    "url": "https://uc3m.es/postgraduate/language-requirements",
+    "quote": "Below are the minimum levels for master's degrees languages listed. Some programs require higher levels of languages on its website.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Complutense University of Madrid",
+  "name_uz": "Madrid Komplutense universiteti",
+  "city": "Madrid",
+  "website": "https://www.ucm.es/english",
+  "attribute": "application_deadlines",
+  "value_uz": "Rasmiy magistratura (2026/27): 1-oddiy muddat — 2026-yil 28-yanvar – 20-fevral (natijalar 23-martdan); 2-oddiy muddat — 27-aprel – 22-may (natijalar 17-iyundan); qo‘shimcha muddat (bo‘sh o‘rin bo‘lsa) — 1–4-sentabr. Har yili shunga o‘xshash: 2027/28 uchun birinchi muddat taxminan 2027-yil yanvar oxiri – fevral.",
+  "value": {
+   "value_text": "Official master's admission 2026-27: 1st ordinary period 28 Jan–20 Feb 2026; 2nd 27 Apr–22 May 2026; extraordinary 1–4 Sep 2026 (vacancies). Recurs yearly.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-02-20",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucm.es/masterhistoriaantigua/preinscripcion",
+    "quote": "Primer plazo ordinario: del 28 de enero al 20 de febrero 2026",
+    "language": "es"
+   },
+   {
+    "url": "https://www.ucm.es/masterhistoriaantigua/preinscripcion",
+    "quote": "Segundo plazo ordinario: del 27 de abril al 22 de mayo 2026",
+    "language": "es"
+   },
+   {
+    "url": "https://www.ucm.es/masterhistoriaantigua/preinscripcion",
+    "quote": "Plazo extraordinario (en caso de vacantes): del 1 al 4 de septiembre 2026",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Complutense University of Madrid",
+  "name_uz": "Madrid Komplutense universiteti",
+  "city": "Madrid",
+  "website": "https://www.ucm.es/english",
+  "attribute": "admission_requirements",
+  "value_uz": "Rasmiy magistratura: onlayn ariza; pasport nusxasi, diplom (EHEA dan tashqari diplomlar uchun chaqiruv shartlariga ko‘ra), akademik transkript, ilmiy-akademik CV, rasmiy til sertifikatlari, motivatsion xat. Dasturlarning aksariyati ispan tilida, shuning uchun ispan tili bilimi talab qilinadi; bitirmagan bakalavrlar shartli ariza berishi mumkin.",
+  "value": {
+   "value_text": "Official master: online application with passport, degree (non-EHEA degrees per call rules), transcript, academic CV, official language certificates, motivation letter; Spanish taught (Spanish proficiency needed)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ucm.es/masterhistoriaantigua/preinscripcion",
+    "quote": "Fotocopia del DNI o pasaporte . Título oficial o justificante de solicitud de título",
+    "language": "es"
+   },
+   {
+    "url": "https://www.ucm.es/masterhistoriaantigua/preinscripcion",
+    "quote": "en caso de títulos ajenos al Espacio Europeo de Enseñanza Superior, consultar las bases de la convocatoria .",
+    "language": "es"
+   },
+   {
+    "url": "https://www.ucm.es/masterhistoriaantigua/preinscripcion",
+    "quote": "Carta de motivación que explique los intereses académicos del solicitante y la adecuación de esos intereses a las características de la titulación.",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Technical University of Madrid",
+  "name_uz": "Madrid politexnika universiteti (UPM)",
+  "city": "Madrid",
+  "website": "https://www.upm.es/internacional",
+  "attribute": "application_deadlines",
+  "value_uz": "Rasmiy magistratura (2026/27): uchta oddiy qabul davri — 26-yanvar – 13-mart, 13-mart – 12-may, 13-may – 8-iyul 2026 (ariza 9-iyulgacha). Viza uchun birinchi davrda (mart o‘rtasigacha) topshirish tavsiya etiladi; 2027/28 uchun ham shunga o‘xshash muddatlar kutiladi.",
+  "value": {
+   "value_text": "Official master pre-registration 2026-27: three ordinary periods 26 Jan–13 Mar, 13 Mar–12 May, 13 May–8 Jul 2026 (until 9 Jul). Recurs yearly.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-03-13",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.upm.es/master/etd/?p=5461",
+    "quote": "Hay tres plazos de admisión ordinarios: del 26 de enero al 13 de marzo; del 13 de marzo al 12 de mayo; del 13 de mayo al 8 de julio.",
+    "language": "es"
+   },
+   {
+    "url": "https://www.upm.es/master/etd/?p=5461",
+    "quote": "Hasta el 9 de julio de 2026.",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Technical University of Madrid",
+  "name_uz": "Madrid politexnika universiteti (UPM)",
+  "city": "Madrid",
+  "website": "https://www.upm.es/internacional",
+  "attribute": "programs",
+  "value_uz": "Magistratura (kamida 50% fanlar ingliz tilida): European Master in Software Engineering, Data Science, Biomedical Engineering, Computational Biology, Digital Innovation (Data Science, FinTech, Health Data, HCI), Internet of Things, Industrial Electronics, Materials Engineering, Neurotechnology, Photovoltaic Solar Energy, Software and Systems, Signal Theory and Communications, Telecommunication Engineering, Wireless Communications, AMIR. Bakalavr dasturlari asosan ispan tilida.",
+  "value": {
+   "value_text": "Master programmes taught in English (at least 50% of courses)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "European Master in Software Engineering (EN)",
+    "Master in Data Science (EN)",
+    "Master in Biomedical Engineering (EN)",
+    "Master in Computational Biology (EN)",
+    "Master in Digital Innovation: Data Science / FinTech / Health Data Analytics / HCI (EN)",
+    "Master in Internet of Things (EN)",
+    "Master in Industrial Electronics (EN)",
+    "Master in Materials Engineering (EN)",
+    "Master in Neurotechnology (EN)",
+    "Master in Photovoltaic Solar Energy (EN)",
+    "Master in Software and Systems (EN)",
+    "Master in Signal Theory and Communications (EN)",
+    "Master in Telecommunication Engineering (EN)",
+    "Master in Wireless Communications (EN)",
+    "Master in Advanced Innovative Recycling AMIR (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.upm.es/internacional/Students/CourseCatalogInEnglish",
+    "quote": "Master programs taught in English European Master in Software Engineering Master in Advanced Innovative Recycling (AMIR Master) Master in Biomedical Engineering Master in Computational Biology Master in Data Science",
+    "language": "en"
+   },
+   {
+    "url": "https://www.upm.es/internacional/Students/CourseCatalogInEnglish",
+    "quote": "Master in Industrial Electronics Master in Internet of Things Master in Materials Engineering Master in Neurotechnology Master in Photovoltaic Solar Energy Master in Software and Systems Master in Signal Theory and Communications Master in Telecommunication Engineering Master in Wireless Communications",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Technical University of Madrid",
+  "name_uz": "Madrid politexnika universiteti (UPM)",
+  "city": "Madrid",
+  "website": "https://www.upm.es/internacional",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura (EHEA dan tashqari bitiruvchilar): pasport, CV, diplom va transkript (legallashtirilgan; kasbiy malaka beruvchi magistraturalar — aerokosmik, qurilish, sanoat muhandisligi va h.k. — uchun nostrifikatsiya qilingan), ispan yoki ingliz tiliga tarjima; I-ilovadagi (ingliz tilidagi) dasturlar uchun ingliz tili B2 sertifikati. Hujjatlar tramitacion.master.oficial@upm.es manziliga yuboriladi.",
+  "value": {
+   "value_text": "Official master (non-EHEA graduates): passport, CV, degree certificate and transcript (legalized; homologated for professionally-regulated masters), translations into Spanish/English, B2 English for Appendix I masters",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.upm.es/internacional/Students/StudiesDegrees/UniversityMasters/FAQ",
+    "quote": "Are obliged to submit a Level B2 English language proficiency certificate , according to the Common European Framework of Reference for Languages (CEFR).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.upm.es/internacional/Students/StudiesDegrees/UniversityMasters/FAQ",
+    "quote": "The academic documentation must be duly legalized or homologated depending on the master program you apply for",
+    "language": "en"
+   },
+   {
+    "url": "https://www.upm.es/internacional/Students/StudiesDegrees/UniversityMasters/FAQ",
+    "quote": "Note 2 : All the documents should be duly translated if issued in a language other than Spanish or English.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Autonomous University of Madrid",
+  "name_uz": "Madrid avtonom universiteti (UAM)",
+  "city": "Madrid",
+  "website": "https://www.uam.es/uam/en/inicio",
+  "attribute": "application_deadlines",
+  "value_uz": "Rasmiy magistratura (2026/27): 1-muddat — 2026-yil 4-fevral – 8-aprel (barcha abituriyentlar, hali bitirmaganlar ham); 2-muddat — 18-iyun – 1-sentabr (faqat bo‘sh o‘rinlar qolgan dasturlar). Har yili takrorlanadi; 2027/28 uchun birinchi muddat taxminan 2027-yil fevral–aprel.",
+  "value": {
+   "value_text": "Official master admission 2026-27: 1st period 4 Feb–8 Apr 2026 (all applicants); 2nd period 18 Jun–1 Sep 2026 (only vacancies). Recurs yearly.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-04-08",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uam.es/ciencias/media/doc/1607021494407/2026-27-proceso-admision-y-matricula.pdf",
+    "quote": "PRIMERO: De 4 de febrero a 8 de abril de 2026 (Para todos los estudiantes, aunque no hayan finalizado estudios de acceso). SEGUNDO: De 18 de junio a 1 de septiembre de 2026",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Autonomous University of Madrid",
+  "name_uz": "Madrid avtonom universiteti (UAM)",
+  "city": "Madrid",
+  "website": "https://www.uam.es/uam/en/inicio",
+  "attribute": "admission_requirements",
+  "value_uz": "Rasmiy magistratura: onlayn ariza; xorijiy (ispan bo‘lmagan) diplom egalari o‘rtacha ballni Ispaniya Fan, innovatsiya va universitetlar vazirligining 'equivalencia de nota media' sertifikati bilan tasdiqlashi kerak; har bir dasturning o‘z talablari (til, soha) bor. Ingliz tilidagi dasturlar ro‘yxati UAM saytida.",
+  "value": {
+   "value_text": "Official master: online application; foreign-degree holders must prove GPA with the Ministry's average-grade equivalence certificate; programme-specific requirements",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uam.es/ciencias/media/doc/1607021494407/2026-27-proceso-admision-y-matricula.pdf",
+    "quote": "En el caso de estudiantes con título de acceso de una Universidad no española se acreditará con la certificación de equivalencia de nota media para estudios en el extranjero expedida por el Ministerio de Ciencia, Innovación y Universidades.",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Pompeu Fabra University",
+  "name_uz": "Pompeu Fabra universiteti (UPF)",
+  "city": "Barcelona",
+  "website": "https://www.upf.edu/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: EHEA yoki unga teng xorijiy bakalavr/magistr diplomi, o‘rtacha ball ko‘rsatilgan transkript (katalan/ispan/ingliz/fransuz/portugal/italyan tilida bo‘lmasa — qasamyodli tarjima), CV, maqsad bayonnomasi, dastur talab qilgan til sertifikatlari (masalan, ispan tilidagi dastur uchun C1, ingliz B1+; ingliz tilidagi dasturlar uchun ingliz tili), pasport. Ariza to‘lovisiz ko‘rib chiqilmaydi.",
+  "value": {
+   "value_text": "Master: EHEA or equivalent foreign degree, transcript with average grade (sworn translation if not in CA/ES/EN/FR/PT/IT), CV, statement of purpose, language certificates as required by programme, ID/passport",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.upf.edu/en/web/masters/admission",
+    "quote": "Official university bachelor's or master's degree from the European Higher Education Area (EHEA) or equivalent foreign degree allowing access to a postgraduate degree in the country that issued the degree.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.upf.edu/en/web/masters/admission",
+    "quote": "If the diploma or the academic transcript are not written in Catalan, Spanish, English, French, Portuguese or Italian, you will also have to include the respective sworn translations into Catalan or Spanish.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Pompeu Fabra University",
+  "name_uz": "Pompeu Fabra universiteti (UPF)",
+  "city": "Barcelona",
+  "website": "https://www.upf.edu/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura arizalari bir necha bosqichda (dasturga qarab). Misol, Sound and Music Computing 2026/27: 14-yanvar, 4-mart, 27-aprel, 5-iyun 2026. Xalqaro abituriyentlarga viza va hujjatlarni legallashtirish uchun birinchi yoki ikkinchi bosqichda (yanvar–mart) topshirish tavsiya etiladi. Ariza noyabrda ochiladi.",
+  "value": {
+   "value_text": "Masters use several application rounds; e.g. Master in Sound and Music Computing 2026-27: 14 Jan, 4 Mar, 27 Apr, 5 Jun 2026; internationals advised to apply in first two rounds",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-03-04",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.upf.edu/web/mtg/news/-/asset_publisher/WM181VyAQipW/content/application-open-for-the-master-in-sound-and-music-computing-2026-2027/maximized",
+    "quote": "There are 4 application periods. Deadlines: January 14 / March 4 / April 27 / June 5, 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://www.upf.edu/web/mtg/news/-/asset_publisher/WM181VyAQipW/content/application-open-for-the-master-in-sound-and-music-computing-2026-2027/maximized",
+    "quote": "International candidates are encouraged to apply in the first and second application periods to allow admitted candidates enough time to address visa issues and get their documents legalized.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Navarra",
+  "name_uz": "Navarra universiteti",
+  "city": "Pamplona",
+  "website": "https://www.unav.edu/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr, 2027/28: qabul 2026-yil 1-oktabrda ochiladi. Muddatlar: 2026-yil 9-dekabr (barcha yo‘nalishlar; xalqaro talabalar uchun Tibbiyot, imtihon 12-dekabr), 2027-yil 9-mart (barcha yo‘nalishlar, imtihon 13-mart), 15-aprel va 31-maydan avgustgacha (bo‘sh o‘rin bo‘lsa, har payshanba test).",
+  "value": {
+   "value_text": "Bachelor 2027-28: admissions open 1 Oct 2026; deadlines 9 Dec 2026 (all degrees; Medicine for internationals), 9 Mar 2027 (all degrees), 15 Apr 2027 and May 31–Aug (if places available)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-09",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.unav.edu/web/deadlines",
+    "quote": "On October 1, 2026, the admissions period Degree the 2027–2028 academic year will begin.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.unav.edu/web/deadlines",
+    "quote": "December 9 All Degrees. Medicine, for international students only",
+    "language": "en"
+   },
+   {
+    "url": "https://en.unav.edu/web/deadlines",
+    "quote": "9 March All undergraduate degree programs",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Navarra",
+  "name_uz": "Navarra universiteti",
+  "city": "Pamplona",
+  "website": "https://www.unav.edu/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: xalqaro talabalar attestatni nostrifikatsiya qilish (homologation) yo‘li bilan PAU imtihonisiz qabul qilinadi; har bir fakultetning kirish testi; Tibbiyot uchun xalqaro abituriyentlardan o‘rtacha ball 10 dan kamida 7; rasmiy dasturlar uchun ispan tili (DELE B2) 31-maygacha tasdiqlanishi kerak; ikki tilli dasturlar uchun ingliz tili darajasi.",
+  "value": {
+   "value_text": "Bachelor: international students admitted by homologation without PAU; admission test per school (Medicine GPA ≥7/10 for internationals); Spanish B2 (DELE) required for official degrees; English level for bilingual programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.unav.edu/admission-and-financial-aid/degree/admission",
+    "quote": "International students will not need to take the University test (PAU) in order to enroll in Degrees .",
+    "language": "en"
+   },
+   {
+    "url": "https://en.unav.edu/admission-and-financial-aid/degree/admission",
+    "quote": "Knowledge of Spanish ( language a) is required for admission to any of the University’s official “ Degrees .”",
+    "language": "en"
+   },
+   {
+    "url": "https://en.unav.edu/admission-and-financial-aid/degree/admission",
+    "quote": "For bilingual degree programs, the University requests proof of English level.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.unav.edu/web/deadlines",
+    "quote": "international students applying for admission to School of Medicine who are required to have a grade equal or higher than 7.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Navarra",
+  "name_uz": "Navarra universiteti",
+  "city": "Pamplona",
+  "website": "https://www.unav.edu/en/",
+  "attribute": "tuition",
+  "value_uz": "Xususiy universitet, bakalavr 2026/27 (1-kurs, 60 kredit): taxminan 11 750–19 250 EUR/yil. Misollar: muhandislik (Tecnun) — 16 350 EUR; biznes va iqtisodiyot (ikki tilli) — 19 250,40 EUR; huquq — 15 900 EUR; biologiya — 14 300,40 EUR; psixologiya — 14 100 EUR; pedagogika — 11 750,40 EUR. Narx barcha millatlar uchun bir xil; ma’muriy to‘lovlar alohida.",
+  "value": {
+   "value_text": "Private university, bachelor 2026-27 first-year prices: approx. EUR 11,750–19,250 per year (e.g. engineering EUR 16,350; business/economics bilingual EUR 19,250.40; law EUR 15,900)",
+   "number_min": 11750,
+   "number_max": 19250,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.unav.edu/admission-and-financial-aid/degree/cuanto-cuesta-estudiar-en-la-universidad-",
+    "quote": "School of Engineering. Tecnun Degree Price ECTS credit Total price Biomedical Engineering 272,50 € 16.350,00 €",
+    "language": "en"
+   },
+   {
+    "url": "https://en.unav.edu/admission-and-financial-aid/degree/cuanto-cuesta-estudiar-en-la-universidad-",
+    "quote": "Business Administration and Management + Data Analytics (Bilingual) 320,84 € 19.250,40 €",
+    "language": "en"
+   },
+   {
+    "url": "https://en.unav.edu/admission-and-financial-aid/degree/cuanto-cuesta-estudiar-en-la-universidad-",
+    "quote": "Pedagogy 195,84 € 11.750,40 €",
+    "language": "en"
+   },
+   {
+    "url": "https://en.unav.edu/admission-and-financial-aid/degree/cuanto-cuesta-estudiar-en-la-universidad-",
+    "quote": "Law 265,00 € 15.900,00 €",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Navarra",
+  "name_uz": "Navarra universiteti",
+  "city": "Pamplona",
+  "website": "https://www.unav.edu/en/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ikki tilli — ispan/ingliz yoki xalqaro dastur bilan): Business Administration and Management (Data Analytics, Finance and Accounting, General Management, Innovation — bilingual), Economics (International Economics and Finance, Data Analytics — bilingual), Economics/Law (bilingual), Biology va Biochemistry + International Science Program, Law + Global Law, Nursing + International Nursing Program, Marketing + Global Affairs; muhandislik (AI, biomedikal va boshq.) asosan ispan tilida.",
+  "value": {
+   "value_text": "Bachelor degrees incl. bilingual and international-programme tracks (2026-27 price list)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bachelor Business Administration and Management + Data Analytics (Bilingual)",
+    "Bachelor Business Administration and Management + Finance and Accounting (Bilingual)",
+    "Bachelor Economics + International Economics and Finance (Bilingual)",
+    "Bachelor Economics + Data Analytics (Bilingual)",
+    "Double Degree Economics / Law (Bilingual)",
+    "Bachelor Biology + International Science Program",
+    "Bachelor Biochemistry + International Science Program",
+    "Bachelor Artificial Intelligence Engineering (ES)",
+    "Bachelor Biomedical Engineering (ES)",
+    "Bachelor Industrial Organization Engineering + International Industrial Management Program",
+    "Bachelor Law + Global Law",
+    "Bachelor Nursing + International Nursing Program",
+    "Bachelor Psychology (ES)",
+    "Bachelor Marketing + Global Affairs"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.unav.edu/admission-and-financial-aid/degree/cuanto-cuesta-estudiar-en-la-universidad-",
+    "quote": "Business Administration and Management + Finance and Accounting (Bilingual) 320,84 € 19.250,40 €",
+    "language": "en"
+   },
+   {
+    "url": "https://en.unav.edu/admission-and-financial-aid/degree/cuanto-cuesta-estudiar-en-la-universidad-",
+    "quote": "Economics + International Economics and Finance (Bilingual) 320,84 € 19.250,40 €",
+    "language": "en"
+   },
+   {
+    "url": "https://en.unav.edu/admission-and-financial-aid/degree/cuanto-cuesta-estudiar-en-la-universidad-",
+    "quote": "Biology + International Science Program 238,34 € 14.300,40 €",
+    "language": "en"
+   },
+   {
+    "url": "https://en.unav.edu/admission-and-financial-aid/degree/cuanto-cuesta-estudiar-en-la-universidad-",
+    "quote": "Artificial Intelligence Engineering 272,50 € 16.350,00 €",
+    "language": "en"
+   },
+   {
+    "url": "https://en.unav.edu/admission-and-financial-aid/degree/cuanto-cuesta-estudiar-en-la-universidad-",
+    "quote": "Nursing + International Nursing Program 248,34 € 14.900,40 €",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Salamanca",
+  "name_uz": "Salamanka universiteti",
+  "city": "Salamanca",
+  "website": "https://www.usal.es/en",
+  "attribute": "tuition",
+  "value_uz": "Magistratura 2025/26 (Kastiliya va Leon hukumati dekreti 8/2024): birinchi matrikula — kredit uchun 26,20 EUR (60 kredit ≈ 1 572 EUR/yil); kasbiy malaka beruvchi magistraturalar — 16,34 EUR/kredit (≈980 EUR). Narx ro‘yxatida EI dan tashqari talabalar uchun alohida stavka ko‘rsatilmagan. Takroriy matrikula qimmatroq (76,21 EUR/kredit gacha).",
+  "value": {
+   "value_text": "Master 2025-26 (Castilla y León decree 8/2024, Orden EDU/459/2025): EUR 26.20/credit first enrolment (≈EUR 1,572 per 60 ECTS); professionally-regulated masters EUR 16.34/credit (≈EUR 980). No separate non-EU rate listed.",
+   "number_min": 980,
+   "number_max": 1572,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://usal.es/files/coordinacion/precios2026_master.pdf",
+    "quote": "Másteres que habiliten para el ejercicio de actividades profesionales reguladas en España (*) 16,34 59,09 127,32 176,05 Másteres que no habiliten para el ejercicio de actividades profesionales reguladas en España. 26,20 76,21 76,21 76,21",
+    "language": "es"
+   },
+   {
+    "url": "https://usal.es/files/coordinacion/precios2026_master.pdf",
+    "quote": "APROBADO POR LA JUNTA DE CASTILLA Y LEÓN, DECRETO 8/2024, DE 30 DE MAYO DE 2024",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Salamanca",
+  "name_uz": "Salamanka universiteti",
+  "city": "Salamanca",
+  "website": "https://www.usal.es/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Rasmiy magistratura 2026/27: yagona majburiy onlayn preregistratsiya muddati — 2026-yil 13-aprel – 15-iyul. EHEA dan tashqari diplomni baholash arizasi yil davomida qabul qilinadi va uni oldindan (iloji boricha erta) boshlash tavsiya etiladi. Har yili takrorlanadi (2027/28 uchun taxminan aprel–iyul).",
+  "value": {
+   "value_text": "Official master 2026-27: single compulsory pre-registration period 13 Apr–15 Jul 2026 (online); non-EHEA degree assessment can be requested all year and should be started early",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-07-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://usal.es/files/master/access_pre-registration_and_enrolment_in_university_masters_degree_courses.docx.pdf",
+    "quote": "The once-only and compulsory deadline for submission: 13 April to 15 July 2026.",
+    "language": "en"
+   },
+   {
+    "url": "https://usal.es/files/master/access_pre-registration_and_enrolment_in_university_masters_degree_courses.docx.pdf",
+    "quote": "The period for presenting an application is open throughout the year. It is advisable to start this preliminary procedure as early as possible",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Salamanca",
+  "name_uz": "Salamanka universiteti",
+  "city": "Salamanca",
+  "website": "https://www.usal.es/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Rasmiy magistratura: EHEA dan tashqari diplom egalari avval USAL'da diplom baholash jarayonidan o‘tishi kerak (to‘lov bilan): ariza, pasport nusxasi, legallashtirilgan diplom, fanlar, soatlar va baholar ko‘rsatilgan legallashtirilgan transkript, diplom o‘z mamlakatida magistraturaga kirish huquqini berishini tasdiqlovchi legallashtirilgan sertifikat. Keyin onlayn preregistratsiya.",
+  "value": {
+   "value_text": "Official master: non-EHEA degree must be assessed by USAL beforehand (fee), with passport, legalised degree, legalised transcript and certificate that the degree gives access to master's in issuing country",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://usal.es/files/master/access_pre-registration_and_enrolment_in_university_masters_degree_courses.docx.pdf",
+    "quote": "Hold a degree from an education system outside the European Higher Education Area that is recognised or declared by the Ministry of Science, Innovation and Universities as being equi",
+    "language": "en"
+   },
+   {
+    "url": "https://usal.es/files/master/access_pre-registration_and_enrolment_in_university_masters_degree_courses.docx.pdf",
+    "quote": "● Legalised copy of the degree or equivalent academic qualification.",
+    "language": "en"
+   },
+   {
+    "url": "https://usal.es/files/master/access_pre-registration_and_enrolment_in_university_masters_degree_courses.docx.pdf",
+    "quote": "Original certificate or copy, duly legalised, proving the degree in question entitles the holder, in the country of issue, access to a master’s degree course.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Valencia",
+  "name_uz": "Valensiya universiteti",
+  "city": "Valencia",
+  "website": "https://www.uv.es/uvweb/universitat/en/university-valencia-1285845048380.html",
+  "attribute": "application_deadlines",
+  "value_uz": "Rasmiy magistratura 2027/28: 1-bosqich — 2026-yil 1-dekabr – 2027-yil 15-fevral (natijalar 13-aprel); 2-bosqich — 3-may – 15-iyun (soat 14:00 gacha, natijalar 13-iyul); qo‘shimcha bosqich — 27–30-iyul va 23-avgust – 2-sentabr (bo‘sh o‘rinlar). Xorijiy talabalarga 1-bosqichda topshirish tavsiya etiladi.",
+  "value": {
+   "value_text": "Official master 2027-28: Phase 1 1 Dec 2026–15 Feb 2027 (results 13 Apr); Phase 2 3 May–15 Jun; extraordinary phase 27–30 Jul and 23 Aug–2 Sep (vacancies)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uv.es/uvweb/grado-matematicas/es/del-grado/estudiar-master/preinscripcion-/-admision/preinscripcion-general-2026-2027-1285929208154.html",
+    "quote": "Plazas ofertadas en Fase 1 Periodo de solicitud: del 1 de diciembre de 2026 al 15 de febrero del 2027",
+    "language": "es"
+   },
+   {
+    "url": "https://www.uv.es/uvweb/grado-matematicas/es/del-grado/estudiar-master/preinscripcion-/-admision/preinscripcion-general-2026-2027-1285929208154.html",
+    "quote": "Periodo de solicitud: Del 3 de mayo al 15 de junio a las 14:00h (hora peninsular)",
+    "language": "es"
+   },
+   {
+    "url": "https://www.uv.es/uvweb/grado-matematicas/es/del-grado/estudiar-master/preinscripcion-/-admision/preinscripcion-general-2026-2027-1285929208154.html",
+    "quote": "Periodo de solicitud: del 27 al 30 de julio y del 23 de agosto al 2 de septiembre",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Valencia",
+  "name_uz": "Valensiya universiteti",
+  "city": "Valencia",
+  "website": "https://www.uv.es/uvweb/universitat/en/university-valencia-1285845048380.html",
+  "attribute": "admission_requirements",
+  "value_uz": "Rasmiy magistratura: magistraturaga kirish huquqini beruvchi ispan yoki xorijiy universitet diplomi (1-bosqichda o‘qishni tugatgan bo‘lishi kerak) va dasturning maxsus talablari. Ba’zi dasturlar chet tili B1 va ispan tilida so‘zlashmaydigan mamlakatlardan kelganlar uchun ispan tili C1 talab qiladi. Uchtagacha magistratura tanlash mumkin.",
+  "value": {
+   "value_text": "Official master: completed Spanish or valid foreign university degree giving access to official masters plus programme-specific requirements; language B1 foreign language and Spanish C1 for students from non-Spanish-speaking countries where required",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uv.es/uvweb/grado-matematicas/es/del-grado/estudiar-master/preinscripcion-/-admision/preinscripcion-general-2026-2027-1285929208154.html",
+    "quote": "Estudiantes que hayan finalizado sus estudios, en posesión de un título universitario español o extranjero válido que dé acceso a Másteres Universitarios Oficiales. También deben cumplir con todos los requisitos específicos de admisión.",
+    "language": "es"
+   },
+   {
+    "url": "https://www.uv.es/uvweb/grado-matematicas/es/del-grado/estudiar-master/preinscripcion-/-admision/preinscripcion-general-2026-2027-1285929208154.html",
+    "quote": "y C1 en castellano para estudiantes extranjeros de países no hispanohablantes",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Valencia",
+  "name_uz": "Valensiya universiteti",
+  "city": "Valencia",
+  "website": "https://www.uv.es/uvweb/universitat/en/university-valencia-1285845048380.html",
+  "attribute": "tuition",
+  "value_uz": "Magistratura (misol: Economic Policy and Public Economics, 2025/26): kredit uchun 46,2 EUR, 60 kredit ≈ 2 772 EUR. Narxlar Valensiya hukumati dekreti bilan belgilanadi; EI dan tashqari norezident talabalar uchun stavka yuqoriroq bo‘lishi mumkin (UV saytidagi 'Taxes and Exemptions' bo‘limini tekshiring).",
+  "value": {
+   "value_text": "Master (example: Economic Policy and Public Economics) 2025-26: EUR 46.2 per credit, ≈EUR 2,772 total for 60 ECTS; prices set by Valencian government",
+   "number_min": 2772,
+   "number_max": 2772,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uv.es/uvweb/master-economic-policy-public-economics/en/admission-enrolment/prices-grants/prices-1285926688888.html",
+    "quote": "For the 2025-2026 schoolyear the price for each credit is of €46,2. Hence, as a general rule, the total cost of the Master's degree rises to €2772",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Granada",
+  "name_uz": "Granada universiteti",
+  "city": "Granada",
+  "website": "https://www.ugr.es/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura 2026/27 (Andalusiya yagona okrugi, DUA portali): 1-bosqich — faqat nostrifikatsiya qilinmagan xorijiy diplom egalari uchun, 2026-yil 13–29-yanvar (1-ro‘yxat 19-fevral); umumiy UGR qabuli — 17–26-iyun 2026. Har yili takrorlanadi: 2027/28 uchun xorijiylar bosqichi taxminan 2027-yil yanvar.",
+  "value": {
+   "value_text": "Master 2026-27 (Andalusian Single District): Phase 1 exclusive for non-homologated foreign degree holders 13–29 Jan 2026; general UGR application 17–26 Jun 2026. Recurs yearly.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-01-29",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.juntadeandalucia.es/boja/2025/245/50",
+    "quote": "Fase 1 (exclusiva para extranjeros). • Plazo de entrega de solicitudes: desde el 13 al 29 de enero.",
+    "language": "es"
+   },
+   {
+    "url": "https://www.ugr.es/en/node/54071",
+    "quote": "que permanecerá abierto del 17 al 26 de junio (ambas fechas inclusive) .",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "University of Granada",
+  "name_uz": "Granada universiteti",
+  "city": "Granada",
+  "website": "https://www.ugr.es/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: Andalusiya yagona okrugi (lajunta.es/portaldua) orqali onlayn preregistratsiya; nostrifikatsiya qilinmagan xorijiy diplom egalari uchun alohida tartib — pasport, diplom va ispan tiliga tarjima qilingan transkript (tarjima qasamyodli bo‘lishi shart emas), matrikula paytida asl nusxalar; har bir magistraturaning o‘z maxsus talablari.",
+  "value": {
+   "value_text": "Master: online pre-registration via Andalusian Single District portal (portaldua); non-homologated foreign degree holders use a dedicated procedure (passport, degree, transcript translated into Spanish; originals at enrolment) and must meet each master's specific requirements",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.juntadeandalucia.es/boja/2025/245/50",
+    "quote": "dirigido exclusivamente a personas en posesión de un título universitario extranjero no homologado, para el curso académico 2026-2027",
+    "language": "es"
+   },
+   {
+    "url": "https://www.juntadeandalucia.es/boja/2025/245/50",
+    "quote": "traducida al idioma español, aunque no necesariamente traducida por persona traductora jurada y/o legalizada.",
+    "language": "es"
+   },
+   {
+    "url": "https://www.ugr.es/en/node/54071",
+    "quote": "Las personas interesadas deberán realizar su solicitud de forma telemática a través de la plataforma del Distrito Único Andaluz",
+    "language": "es"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "ES",
+  "name": "Autonomous University of Barcelona",
+  "name_uz": "Barselona avtonom universiteti (UAB)",
+  "city": "Barcelona",
+  "website": "https://www.uab.cat/web/universitat-autonoma-de-barcelona-1345467954774.html",
+  "attribute": "admission_requirements",
+  "value_uz": "Rasmiy magistratura: diplom va transkript (o‘quv yillari, fanlar, kreditlar va baholar bilan); EI dan tashqari mamlakat hujjatlari rasmiy va diplomatik yo‘l bilan yoki Gaaga apostili bilan legallashtirilgan bo‘lishi shart; katalan, ispan yoki ingliz tilidan boshqa tillardagi hujjatlar uchun tarjima; pasport/TIE; 28 yosh va undan kattalar uchun Ispaniyada amal qiladigan sug‘urta.",
+  "value": {
+   "value_text": "Official master: degree certificate and transcript (non-EU documents official and legalised diplomatically or with Hague Apostille), translations unless in Catalan/Spanish/English, passport/TIE, insurance if 28+",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uab.cat/web/study/masters-i-postgraus/enrolment/documents-1345747161994.html",
+    "quote": "Degree certificates and transcripts issued by non-European Union institutions must be official, issued by the competent authorities and legalised diplomatically or, where applicable, through the Hague Convention Apostille or the Andrés Bello Agreement.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uab.cat/web/study/masters-i-postgraus/enrolment/documents-1345747161994.html",
+    "quote": "All documents in Catalan, Spanish or English are admissible.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Wuhan University",
+  "name_uz": "Uxan universiteti",
+  "city": "Wuhan",
+  "website": "https://en.whu.edu.cn",
+  "attribute": "fields_offered",
+  "value_uz": "Gumanitar fanlar (falsafa, filologiya, tarix), san’at, ijtimoiy fanlar (siyosatshunoslik, sotsiologiya), iqtisodiyot va menejment, huquq, ta’lim, tabiiy fanlar (matematika, fizika, kimyo, biologiya), muhandislik (energetika, qurilish, gidrotexnika), IT (kompyuter fanlari, kiberxavfsizlik, masofaviy zondlash), tibbiyot (tibbiyot, farmatsevtika, stomatologiya).",
+  "value": {
+   "value_text": "Faculties: Humanities, Social Sciences (economics, law, education), Sciences, Engineering, Information Sciences, Medical Sciences",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "arts",
+    "social_sciences",
+    "business",
+    "law",
+    "education",
+    "natural_sciences",
+    "engineering",
+    "it",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.whu.edu.cn/jzbf/Schools1.htm",
+    "quote": "Faculty of Social Sciences Economics and Management School School of Law School of Marxism School of Political Science and Public Administration School of Sociology School of Information Management Institute of Education Sciences",
+    "language": "en"
+   },
+   {
+    "url": "https://en.whu.edu.cn/jzbf/Schools1.htm",
+    "quote": "Faculty of Information Sciences Electronic Information School School of Computer Science School of Cyber Science and Engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://en.whu.edu.cn/jzbf/Schools1.htm",
+    "quote": "Faculty of Medical Sciences School of Medicine",
+    "language": "en"
+   },
+   {
+    "url": "https://en.whu.edu.cn/jzbf/Schools1.htm",
+    "quote": "Faculty of Engineering School of Power and Mechanical Engineering School of Electrical Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "East China Normal University",
+  "name_uz": "Sharqiy Xitoy pedagogika universiteti",
+  "city": "Shanghai",
+  "website": "https://english.ecnu.edu.cn",
+  "attribute": "fields_offered",
+  "value_uz": "Ta’lim (pedagogika — ingliz tilidagi Pre-school Education, STEM Education), iqtisodiyot va menejment, ijtimoiy fanlar (siyosatshunoslik, xalqaro munosabatlar, psixologiya, antropologiya), tabiiy fanlar (fizika, geografiya, hayot va ekologiya fanlari), IT (kompyuter fanlari, Software Engineering, AI), muhandislik (geodeziya), san’at (dizayn, musiqa, tasviriy san’at), gumanitar fanlar (xorijiy tillar, xitoy adabiyoti).",
+  "value": {
+   "value_text": "Schools offering graduate programmes to international students (some English-taught)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "education",
+    "business",
+    "social_sciences",
+    "natural_sciences",
+    "it",
+    "engineering",
+    "arts",
+    "humanities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/graduate_program/programs/list.htm",
+    "quote": "The teaching language for the majors marked with an asterisk (*) is English.",
+    "language": "en"
+   },
+   {
+    "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/graduate_program/programs/list.htm",
+    "quote": "Pre-school Education (English-Taught) * 50000 RMB Putuo 2 years Curriculum and Teaching Methodology (English-Taught) *",
+    "language": "en"
+   },
+   {
+    "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/graduate_program/programs/list.htm",
+    "quote": "School of Economics and Management",
+    "language": "en"
+   },
+   {
+    "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/graduate_program/programs/list.htm",
+    "quote": "School of Computer Science and Technology",
+    "language": "en"
+   },
+   {
+    "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/graduate_program/programs/list.htm",
+    "quote": "School of Politics and International Relations",
+    "language": "en"
+   },
+   {
+    "url": "https://lxs.ecnu.edu.cn/en/admission/degree_programs/graduate_program/programs/list.htm",
+    "quote": "College of Fine Arts",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Tianjin University",
+  "name_uz": "Tyanjin universiteti",
+  "city": "Tianjin",
+  "website": "https://en.tju.edu.cn/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida): Chemical Engineering (IChemE akkreditatsiyasi), Environmental Science, Environmental Engineering, Pharmaceutical Science. Magistratura: 111 dasturdan 26 tasi (2026/27 da 29 tasi) to‘liq ingliz tilida, jumladan Pharmaceutical Science (faqat ingliz tilida); doktorantura: 51 dastur ingliz tilida. Ingliz tilidagi dastur bitiruvchilari xitoy tili 3-darajasiga erishishi kerak.",
+  "value": {
+   "value_text": "English-taught programmes for international students (TJU 2022 programme notice; 26–29 English-taught masters)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BEng Chemical Engineering - IChemE accredited (EN)",
+    "BSc Environmental Science (EN)",
+    "BEng Environmental Engineering (EN)",
+    "BSc Pharmaceutical Science (EN)",
+    "Master Pharmaceutical Science (EN only)",
+    "PhD Applied Chemistry - Pharmaceutical Science (EN only)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.tju.edu.cn/info/1010/6034.htm",
+    "quote": "The programs are usually delivered in Chinese, while Chemical Engineering (IChemE Accredited), Environmental Science, Environmental Engineering and Pharmaceutical Science could be taught in English.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.tju.edu.cn/info/1010/6034.htm",
+    "quote": "Among them, 26 master degree programs can be offered fully in English.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.tju.edu.cn/info/1010/6034.htm",
+    "quote": "(Pharmaceutical Science of master level and Applied chemistry pharmaceutical science direction of doctoral level are only delivered in English)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Tianjin University",
+  "name_uz": "Tyanjin universiteti",
+  "city": "Tianjin",
+  "website": "https://en.tju.edu.cn/",
+  "attribute": "fields_offered",
+  "value_uz": "Ingliz tilidagi dasturlar sohalari: muhandislik (kimyo, ekologik muhandislik), tabiiy fanlar (ekologiya fanlari), farmatsevtika. Xitoy tilida 64 bakalavr va 111 magistratura dasturi (arxitektura, iqtisodiyot va boshqalar).",
+  "value": {
+   "value_text": "Fields of English-taught programmes for international students (engineering, environmental and pharmaceutical sciences) plus wider Chinese-taught offer",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "natural_sciences",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.tju.edu.cn/info/1010/6034.htm",
+    "quote": "The programs are usually delivered in Chinese, while Chemical Engineering (IChemE Accredited), Environmental Science, Environmental Engineering and Pharmaceutical Science could be taught in English.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Dalian University of Technology",
+  "name_uz": "Dalyan texnologiya universiteti",
+  "city": "Dalian",
+  "website": "https://en.dlut.edu.cn",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida, 4 yil, 25 500 CNY/yil): Machine Design & Manufacturing and Automation, Civil Engineering, Chemical Engineering and Technology. Ariza 2026-yil 1-noyabrdan keyingi yil iyunigacha; TOEFL 80 / IELTS 5.5 / Duolingo 100. Magistratura va PhD ham ingliz tilida (ro‘yxat SIE ilovasida).",
+  "value": {
+   "value_text": "English-taught bachelor programmes (Faculty of Infrastructure Engineering / SIE)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BEng Machine Design & Manufacturing and Automation (EN)",
+    "BEng Civil Engineering (EN)",
+    "BEng Chemical Engineering and Technology (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sche.dlut.edu.cn/English/Bachelor_Program/English_taught.htm",
+    "quote": "Undergraduates (Machine Design & Manufacturing and Automation) Four Years 25,500 CNY 800 CNY Undergraduates (Civil Engineering) Undergraduates (Chemical Engineering and Technology)",
+    "language": "en"
+   },
+   {
+    "url": "https://sie.dlut.edu.cn/info/1179/2480.htm",
+    "quote": "Undergraduates (English-taught Programs) Four Years 25,500 800",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Dalian University of Technology",
+  "name_uz": "Dalyan texnologiya universiteti",
+  "city": "Dalian",
+  "website": "https://en.dlut.edu.cn",
+  "attribute": "fields_offered",
+  "value_uz": "Ingliz tilidagi bakalavr dasturlari: muhandislik (mashinasozlik, qurilish, kimyo texnologiyasi). Universitet asosan texnika va muhandislik yo‘nalishidagi oliygoh.",
+  "value": {
+   "value_text": "Fields of English-taught programmes: engineering (mechanical, civil, chemical)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sche.dlut.edu.cn/English/Bachelor_Program/English_taught.htm",
+    "quote": "Undergraduates (Machine Design & Manufacturing and Automation) Four Years 25,500 CNY 800 CNY Undergraduates (Civil Engineering) Undergraduates (Chemical Engineering and Technology)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Harbin Institute of Technology",
+  "name_uz": "Xarbin texnologiya instituti",
+  "city": "Harbin",
+  "website": "https://en.hit.edu.cn",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida mumkin): Civil Engineering, Chemical Engineering and Technology. Magistratura (ingliz tilida mumkin): Management, Materials Science, Civil Engineering, Mechanical Engineering, Electronics, Chemical Engineering. Boshqa barcha dasturlar xitoy tilida. Ariza to‘lovi 400 CNY.",
+  "value": {
+   "value_text": "Programmes that can be taught in English (others in Chinese)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BEng Civil Engineering (EN)",
+    "BEng Chemical Engineering and Technology (EN)",
+    "Master Management (EN)",
+    "Master Materials Science (EN)",
+    "Master Civil Engineering (EN)",
+    "Master Mechanical Engineering (EN)",
+    "Master Electronics (EN)",
+    "Master Chemical Engineering (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.hit.edu.cn/2025/0604/c11958a238191/page.htm",
+    "quote": "All bachelor's degree programs are taught in Chinese. Civil Engineering and Chemical Engineering and Technology can be taught in English.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.hit.edu.cn/2025/0807/c11958a238953/page.htm",
+    "quote": "All master's degree programs are taught in Chinese. Management, Materials Science, Civil Engineering, Mechanical Engineering, Electronics, and Chemical Engineering can be taught in English.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Xi'an Jiaotong University",
+  "name_uz": "Sian Jiaotong universiteti",
+  "city": "Xi'an",
+  "website": "http://en.xjtu.edu.cn",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (ingliz tilida, 4 yil, 2026): Electrical Engineering & Automation, Intelligent Manufacturing Engineering, Energy and Power Engineering, Materials Science and Engineering. Ariza: 2025-yil 1-noyabr – 2026-yil 30-iyun; IELTS 6.0 yoki TOEFL 80. Magistratura/PhD ham ingliz tilida (SIE ro‘yxatlari).",
+  "value": {
+   "value_text": "2026 English-taught undergraduate programmes for international students (plus English-taught postgraduate programmes)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BEng Electrical Engineering & Automation (EN)",
+    "BEng Intelligent Manufacturing Engineering (EN)",
+    "BEng Energy and Power Engineering (EN)",
+    "BEng Materials Science and Engineering (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sie.xjtu.edu.cn/en/bke.pdf",
+    "quote": "School of Electrical Engineering Electrical Engineering & Automation English 4 years Bachelor of Engineering School of Mechanical Engineering Intelligent Manufacturing Engineering English 4 years Bachelor of Engineering School of Energy and Power Engineering Energy and Power Engineering English 4 years Bachelor of Engineering School of Materials Science and Engineering Materials Science and Engineering English 4 years Bachelor of Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CN",
+  "name": "Nanjing University",
+  "name_uz": "Nankin universiteti",
+  "city": "Nanjing",
+  "website": "https://www.nju.edu.cn/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): China Studies, Architecture, Urban Planning, Information Resources Management, International MBA, Computer Technology. Bakalavr dasturlari asosan xitoy tilida (HSK 4–5); ingliz tilidagi dasturlar uchun IELTS 6.0 / TOEFL 85 / Duolingo 100.",
+  "value": {
+   "value_text": "Master programmes taught in English (Office of International Affairs; Jiangsu Education Dept profile)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Master China Studies (EN)",
+    "Master Architecture (EN)",
+    "Master Urban Planning (EN)",
+    "Master Information Resources Management (EN)",
+    "International MBA (EN)",
+    "Master Computer Technology (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://stuex.nju.edu.cn/en_/whinawwtudies/list.htm",
+    "quote": "Master Programms Taught in English China Studies Architecture and Urban Planning IMBA",
+    "language": "en"
+   },
+   {
+    "url": "https://english.jsjyt.edu.cn/2023-05/05/c_883024.htm",
+    "quote": "The English-taught programmes involve information management, architecture, and urban planning",
+    "language": "en"
+   },
+   {
+    "url": "https://english.jsjyt.edu.cn/2023-05/05/c_883024.htm",
+    "quote": "a few postgraduate programmes in social sciences, natural sciences, and engineering are taught in English, and the minimum language requirement is IELTS 6.0/TOEFL 85/Duolingo 100.",
+    "language": "en"
+   }
+  ]
+ }
+]

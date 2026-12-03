@@ -1,0 +1,696 @@
+[
+ {
+  "entity": "country",
+  "iso2": "RU",
+  "attribute": "safety",
+  "value_uz": "Buyuk Britaniya (FCDO) va Kanada hukumatlari 2026-yil noyabr holatiga ko'ra Rossiyaga har qanday safarni tavsiya etmaydi: Ukraina bilan qurolli mojaro, dron hujumlari va terrorizm xavfi tufayli; aeroportlarda qisqa muddatli cheklovlar bo'lishi mumkin.",
+  "value": {
+   "value_text": "UK FCDO and Canada advise against all travel to Russia (Nov 2026) due to the armed conflict with Ukraine, drone attacks and terrorism risk.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/russia",
+    "quote": "FCDO advises against all travel to Russia due to the risks and threats from its continuing invasion of Ukraine",
+    "language": "en"
+   },
+   {
+    "url": "https://travel.gc.ca/destinations/russia",
+    "quote": "Avoid all travel to Russia due to the impacts of the armed conflict with Ukraine and the risk of terrorism.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RU",
+  "attribute": "student_work_hours",
+  "value_uz": "Rossiyada haftalik soat chegarasi belgilanmagan: davlat akkreditatsiyasiga ega dasturda kunduzgi (ochnaya) shaklda o'qiyotgan xorijiy talaba o'qishdan bo'sh vaqtida va ta'til davomida ishlash ruxsatnomasi (patent)siz ishlashi mumkin (115-FZ, 13-modda, 4-band, 6, 7, 7.1-kichik bandlar). Ish beruvchi o'qish joyidan ma'lumotnoma oladi va mehnat shartnomasi tuzilgani/bekor qilingani haqida IIVni xabardor qiladi; o'qish tugashi bilan shartnoma bekor bo'ladi.",
+  "value": {
+   "value_text": "No statutory weekly hour cap. Full-time students on state-accredited programmes may work in their free time and during holidays without a work permit/patent (115-FZ Art. 13(4) items 6, 7, 7.1); employer notifies the Interior Ministry (MVD); contract ends when studies end.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://english.spbu.ru/employment-foreign-citizens",
+    "quote": "International full-time students can work in their free time without the appropriate permits",
+    "language": "en"
+   },
+   {
+    "url": "https://www.zakonrf.info/zakon-o-pravovom-polozhenii-inostrancev/13/",
+    "quote": "7.1) обучающихся в Российской Федерации по очной форме в профессиональных образовательных организациях, образовательных организациях высшего образования или научных организациях",
+    "language": "ru"
+   },
+   {
+    "url": "https://misis.ru/university/struktura-universiteta/centers/career-center/employment/",
+    "quote": "он вправе осуществлять трудовую деятельность в свободное от учебы время либо в течение каникул. При этом ему не нужно получать разрешение на работу.",
+    "language": "ru"
+   },
+   {
+    "url": "https://ppt.ru/columns/klub-ekspert-kadrovik/mozhno-li-brat-na-rabotu-inostrannykh-studentov-bez-razreshitelnykh-dokumentov",
+    "quote": "о заключении и расторжении договора стандартно уведомляем МВД",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RU",
+  "attribute": "part_time_wage",
+  "value_uz": "Rossiyada eng kam ish haqi (MROT) 2026-yil 1-yanvardan oyiga 27 093 rubl (to'liq stavka uchun); yarim stavkada ishlovchi talaba ishlagan vaqtiga mutanosib haq oladi. Mintaqaviy MROT yuqoriroq bo'lishi mumkin.",
+  "value": {
+   "value_text": "Federal minimum wage (MROT) from 1 Jan 2026: RUB 27,093 per month (full-time); part-time pay is pro rata.",
+   "number_min": 27093,
+   "number_max": 27093,
+   "unit": "month",
+   "currency": "RUB",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_341912/3d0cac60971a511280cbba229d9b6329c07731f7/",
+    "quote": "Установить минимальный размер оплаты труда с 1 января 2026 года в сумме 27 093 рубля в месяц.",
+    "language": "ru"
+   },
+   {
+    "url": "https://buh.ru/news/s-1-yanvarya-2026-goda-mrot-sostavit-27-093-rublya.html",
+    "quote": "минимальный размер оплаты труда с 1 января 2026 года составит 27 093 рубля в месяц",
+    "language": "ru"
+   },
+   {
+    "url": "https://ppt.ru/obzory/vstupaet-v-silu/federalnyy-zakon-28-11-2025-429-fz",
+    "quote": "С 1 января 2026 года минимальный размер оплаты труда составит 27 093 рубля в месяц, что соответствует 48 процентам медианной заработной платы.",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RU",
+  "attribute": "post_study_work_visa",
+  "value_uz": "Rossiyada alohida \"bitiruvdan keyingi ish vizasi\" yo'q. Ta'lim olish maqsadidagi vaqtinchalik yashash ruxsatnomasi (RVPO) o'qish muddati + bitirgandan keyin 180 kalendar kunga beriladi. O'qishni tugatgach Rossiyada ishlash uchun ishlash ruxsatnomasi yoki patent kerak (O'zbekiston fuqarolari uchun – patent).",
+  "value": {
+   "value_text": "No dedicated post-study work visa. The temporary residence permit for study (RVPO) is valid for the study period plus 180 calendar days after graduation; to work after graduation a work permit or patent is required.",
+   "number_min": 180,
+   "number_max": 180,
+   "unit": "days",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.zakonrf.info/zakon-o-pravovom-polozhenii-inostrancev/6.2/",
+    "quote": "Разрешение на временное проживание в целях получения образования выдается на срок освоения иностранным гражданином программы бакалавриата",
+    "language": "ru"
+   },
+   {
+    "url": "https://ppt.ru/art/inostrannye-grazhdane/razbiraemsya-s-vnzh-rossii-dlya-inostrannykh-studentov",
+    "quote": "РВПО выдается сразу на все время обучения + 180 календарных дней после окончания вуза.",
+    "language": "ru"
+   },
+   {
+    "url": "https://english.spbu.ru/employment-foreign-citizens",
+    "quote": "After completing studies at an educational institution, a foreign citizen wishing to find a job on the territory of the Russian Federation will need to obtain a work permit or a patent.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RU",
+  "attribute": "residence_path",
+  "value_uz": "Yo'l: o'qish davrida RVPO (ta'lim uchun vaqtinchalik yashash ruxsatnomasi) → davlat akkreditatsiyasiga ega bakalavriat/magistratura/aspiranturani davlat OTMda tugatgach, RVP (kvota)siz yashash guvohnomasi (VNJ) olish mumkin; RVPO egasi bitirgandan keyin 3 yil ichida murojaat qilishi mumkin. Kunduzgi shaklni imtiyozli (qizil) diplom bilan tugatganlar RVP/RVPOsiz to'g'ridan-to'g'ri VNJ oladi. VNJ ishlash huquqini beradi va fuqarolikka yo'l ochadi (odatda 5 yildan keyin, bitiruvchilar uchun soddalashtirilgan).",
+  "value": {
+   "value_text": "Study RVPO → after graduating from an accredited state-university programme, residence permit (VNZh) without a quota RVP, applying within 3 years of graduation; graduates of full-time programmes with honours diploma may apply for VNZh directly. VNZh gives work rights and leads to citizenship (normally after 5 years, simplified for graduates).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.zakonrf.info/zakon-o-pravovom-polozhenii-inostrancev/8/",
+    "quote": "Вид на жительство может быть выдан иностранному гражданину, получившему разрешение на временное проживание в целях получения образования, после завершения обучения",
+    "language": "ru"
+   },
+   {
+    "url": "https://ppt.ru/art/inostrannye-grazhdane/razbiraemsya-s-vnzh-rossii-dlya-inostrannykh-studentov",
+    "quote": "Студенту-иностранцу, имеющему РВПО, разрешено обратиться за видом на жительство в течение 3 трех лет с момента окончания обучения",
+    "language": "ru"
+   },
+   {
+    "url": "https://www.garant.ru/news/1760489/",
+    "quote": "иностранные граждане могут получить вид на жительство без предварительного разрешения на временное проживание, если они обучались в российских вузах на очной форме и завершили учебу с отличием",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RU",
+  "attribute": "rent_monthly",
+  "value_uz": "Talabalar yotoqxonasi: oyiga taxminan 1 000–3 800 rubl (HSE 1 000–2 000; ITMO 1 500–3 000; MISIS 2 439–3 769 rubl, 2026). Xususiy ijara: Moskvada kvartiradagi alohida xona ~25 000 rubl/oy (kommunal xizmatlarsiz), studiya 35 000–45 000; Chelyabinskda kvartira 11 000–17 000 rubl/oy.",
+  "value": {
+   "value_text": "Dorm: approx. RUB 1,000–3,800/month (HSE 1,000–2,000; ITMO 1,500–3,000; MISIS 2,439–3,769 in 2026). Private: room in a Moscow flat ~RUB 25,000/month excl. utilities; studio 35,000–45,000; flat in Chelyabinsk 11,000–17,000.",
+   "number_min": 1000,
+   "number_max": 25000,
+   "unit": "month",
+   "currency": "RUB",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://hse.ru/recommends/costs",
+    "quote": "The typical cost to rent a single room in an apartment is around 25,000 RUB per month, excluding utilities.",
+    "language": "en"
+   },
+   {
+    "url": "https://news.itmo.ru/en/news/14977/",
+    "quote": "Students residing at ITMO University dorms can expect to pay between 1,500 rubles and 3,000 rubles a month for their accommodation",
+    "language": "en"
+   },
+   {
+    "url": "https://mel.fm/blog/universitet-misis/72490-skolko-deneg-tratit-moskovsky-student-v-2026-godu-schitayem-byudzhet--ot-obshchezhitiya-do-razvlecheny",
+    "quote": "Стоимость проживания от 2439 до 3769 рублей в месяц.",
+    "language": "ru"
+   },
+   {
+    "url": "https://susu.ru/en/node/804860",
+    "quote": "If you decide to rent a flat, it will usually cost you between 11 000 or 17 000 per month.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RU",
+  "attribute": "food_monthly",
+  "value_uz": "Talabaning oylik oziq-ovqat xarajati taxminan 8 000–20 000 rubl: Moskvada (HSE) ~20 000 rubl; o'zi ovqat tayyorlasa ~10 000 rubl (MISIS, 2026); Sankt-Peterburgda (ITMO) ko'pchilik 10 000 rubldan kam; Chelyabinskda 8 000–10 000 rubl.",
+  "value": {
+   "value_text": "Approx. RUB 8,000–20,000 per month: Moscow (HSE) ~20,000; self-cooking ~10,000 (MISIS 2026); St Petersburg (ITMO) many under 10,000 on groceries; Chelyabinsk 8,000–10,000.",
+   "number_min": 8000,
+   "number_max": 20000,
+   "unit": "month",
+   "currency": "RUB",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://hse.ru/recommends/costs",
+    "quote": "Food 20,000 RUB per month",
+    "language": "en"
+   },
+   {
+    "url": "https://news.itmo.ru/en/news/14977/",
+    "quote": "A little less than half of our respondents stated that they spend less than 10,000 rubles a month on groceries",
+    "language": "en"
+   },
+   {
+    "url": "https://susu.ru/en/node/804860",
+    "quote": "On average, you will spend from 8 000 to 10 000 rubles on food per month",
+    "language": "en"
+   },
+   {
+    "url": "https://mel.fm/blog/universitet-misis/72490-skolko-deneg-tratit-moskovsky-student-v-2026-godu-schitayem-byudzhet--ot-obshchezhitiya-do-razvlecheny",
+    "quote": "я бы заложила на продукты около 10 тысяч рублей в месяц",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RU",
+  "attribute": "transport_monthly",
+  "value_uz": "Talabalar uchun imtiyozli yo'l kartasi: Moskvada 2026-yilda metro + MSK + MSD + yer usti transporti uchun 30 kunlik cheksiz chipta 985 rubl (imtiyozsiz 3 460 rubl); Sankt-Peterburgda talaba kartasi (BSK) 802–1 599 rubl/oy.",
+  "value": {
+   "value_text": "Student pass 2026: Moscow 30-day unlimited (metro+MCC+MCD+surface) RUB 985 (3,460 without student card); St Petersburg student card (BSK) RUB 802–1,599/month.",
+   "number_min": 802,
+   "number_max": 1599,
+   "unit": "month",
+   "currency": "RUB",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://hse.ru/recommends/costs",
+    "quote": "985 RUB per month with a student transport card or 3,460 RUB per month without one",
+    "language": "en"
+   },
+   {
+    "url": "https://mel.fm/blog/universitet-misis/72490-skolko-deneg-tratit-moskovsky-student-v-2026-godu-schitayem-byudzhet--ot-obshchezhitiya-do-razvlecheny",
+    "quote": "В 2026 году стоимость льготного безлимитного проездного на 30 дней на метро + МЦК + МЦД + наземный транспорт — 985 ₽.",
+    "language": "ru"
+   },
+   {
+    "url": "https://news.itmo.ru/en/news/14977/",
+    "quote": "costs between 802 rubles and 1,599 rubles depending on your preferred mode of transport",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RU",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Rossiyada vizasiz kiruvchi O'zbekiston fuqarolari uchun rasmiy \"mablag' isboti\" summasi topilmadi. Universitetlar baholashi: Moskvada asosiy xarajatlar oyiga 35 000–50 000 rubl (HSE); Sankt-Peterburgda yotoqxonada 23 000–26 000 rubl, ijarada ~50 000 rubl (ITMO, 2026); Novosibirskda yotoqxonadan tashqari 20 000–30 000 rubl.",
+  "value": {
+   "value_text": "No proof-of-funds amount applies to visa-free Uzbek entrants. University estimates: Moscow RUB 35,000–50,000/month (HSE); St Petersburg 23,000–26,000 in a dorm, ~50,000 if renting (ITMO 2026); Novosibirsk 20,000–30,000 pocket expenses plus dorm.",
+   "number_min": 23000,
+   "number_max": 50000,
+   "unit": "month",
+   "currency": "RUB",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://hse.ru/recommends/costs",
+    "quote": "the average amount of basic expenses varies between 3 5,000 and 5 0 ,000 RUB per month",
+    "language": "en"
+   },
+   {
+    "url": "https://news.itmo.ru/en/news/14977/",
+    "quote": "you can expect to spend around 23,000-26,000 rubles (including a mobile plan and some extra expenses)",
+    "language": "en"
+   },
+   {
+    "url": "https://ciep.nsu.ru/additionalespenses",
+    "quote": "20000-30000 per month Pocket expenses Expenses for groceries, meals in a canteen or cafe, transport, household goods.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RU",
+  "attribute": "tuition_range",
+  "value_uz": "Davlat OTMlarida xorijliklar uchun yillik to'lov (2026/27): mintaqaviy universitetlarda bakalavriat ~208 600 rubldan (Irkutsk DU), Moskvada ingliz tilidagi magistratura 430 000–565 000 rubl (MISIS), nufuzli dasturlar 1 100 000 rublgacha (HSE \"Biznes-informatika\", Gnesinlar akademiyasi). Xususiy OTMlar bo'yicha ishonchli ma'lumot topilmadi.",
+  "value": {
+   "value_text": "Public universities 2026/27, per year: regional bachelor's from ~RUB 208,600 (Irkutsk State Univ.); English-taught master's in Moscow RUB 430,000–565,000 (MISIS); top programmes up to RUB 1,100,000 (HSE Business Informatics, Gnesin Academy).",
+   "number_min": 208600,
+   "number_max": 1100000,
+   "unit": "year",
+   "currency": "RUB",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://isu.ru/en/education/fees/",
+    "quote": "Applied Mathematics & Computer Science 208 600",
+    "language": "en"
+   },
+   {
+    "url": "https://en.misis.ru/academics/masters-english/tuition/",
+    "quote": "Tuition fees for the International Master Programs in English for the 2026/2027 academic years — 430,000 — 565,000 rubles/year, depending on the program.",
+    "language": "en"
+   },
+   {
+    "url": "https://eng.gnesin-academy.ru/education/tuition-fees/",
+    "quote": "2026-2027 tuition fees for international students (excl. Belorussia, Kazakhstan, Kyrgyzstan, Tajikistan, Abkhazia and South Ossetia) / Russian roubles, per Academic year 1 100 000 rub",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hse.ru/ba/bi/pm",
+    "quote": "1 курс (2026 года набора) 1 100 000 руб.",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RU",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'zbekiston fuqarolariga Rossiyaga o'qish uchun viza kerak emas (pasport bilan kiriladi). Chegarada migratsiya kartasi to'ldiriladi, maqsad \"o'qish\" (education) deb belgilanishi shart. Kelgach migratsiya hisobiga turish: universitetlar 3 ish kuni ichida talab qiladi (umumiy qoida – 7 ish kuni); bu vizasiz kirganlarga ham taalluqli, davlat boji olinmaydi. 90 kundan ortiq qoladigan talabalar 30 kun ichida tibbiy ko'rik, daktiloskopiya va fotosuratga tushishi shart. HSE ma'lumotiga ko'ra 2026-yil 1-iyuldan vizasiz kiruvchilar uchun \"Gosuslugi RuID\" ilovasi majburiy.",
+  "value": {
+   "value_text": "Uzbek citizens need no student visa (visa-free entry). Migration card with purpose 'education'; migration registration within 3 working days per universities (general rule 7 business days), applies to visa-free entrants, no state fee; medical exam, fingerprinting and photo within 30 days for stays over 90 days; per HSE, 'Gosuslugi RuID' app mandatory for visa-free foreigners from 1 July 2026.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ivisa.hse.ru/en/studentvisafree",
+    "quote": "You do not need a student visa to enter Russia if you are a citizen of the following countries: Azerbaijan, Georgia, South Ossetia, Belarus, Kazakhstan, Kyrgyzstan, Moldova, Tajikistan, Ukraine, Armenia, Uzbekistan",
+    "language": "en"
+   },
+   {
+    "url": "https://ivisa.hse.ru/en/bamacis2",
+    "quote": "All foreign students are obliged to undergo the following compulsory procedures within 30 days since their arrival",
+    "language": "en"
+   },
+   {
+    "url": "https://international.msu.ru/after-en",
+    "quote": "This law applies regardless of whether you entered Russia with the visa issued in accordance with MSU invitation, or on a visa-free basis.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ranepa.ru/eng/migration-registration-and-visa-extension/",
+    "quote": "The migration registration period shall be 7 business days after crossing the border.",
+    "language": "en"
+   },
+   {
+    "url": "https://ivisa.hse.ru/en/bamacis2",
+    "quote": "The 'Gosuslugi RuID' app to become mandatory for visa-free foreign citizens starting July 1, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RU",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "O'zbek talabalari vizasiz kirgani uchun asosiy xavf – migratsiya qoidalarini buzish oqibatlari: (1) migratsiya hisobiga o'z vaqtida turmaslik – deportatsiya va 5 yilgacha kirish taqiqi; (2) tibbiy ko'rik/daktiloskopiyadan o'tmaslik yoki kechiktirish – jarima va bo'lish muddatining qisqartirilishi; (3) migratsiya kartasida maqsad noto'g'ri (\"o'qish\" emas) ko'rsatilishi.",
+  "value": {
+   "value_text": "For visa-free Uzbek students the main risks are migration-rule violations: late registration (deportation, entry ban up to 5 years); missing/late medical exam and fingerprinting (fine, shortened stay); wrong purpose on migration card.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Late migration registration: deportation and entry ban up to 5 years",
+    "Missing or late medical exam/fingerprinting: administrative fine, shortened permitted stay",
+    "Migration card purpose not marked as 'education'"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.msu.ru/after-en",
+    "quote": "The consequences of violating this law are extremely serious, up to deportation from Russia and a ban on entry into the Russian Federation for up to 5 years.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.hse.ru/ma/intercomp/freshmanmemo",
+    "quote": "могут быть применены следующие санкции: административный штраф, сокращение срока пребывания иностранного гражданина в России",
+    "language": "ru"
+   },
+   {
+    "url": "https://ivisa.hse.ru/en/bamacis2",
+    "quote": "Make sure the purpose of travel highlighted is \"education\".",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RU",
+  "attribute": "language_requirements",
+  "value_uz": "Rus tilidagi asosiy dasturlar uchun rus tili B1 (TRKI-1) darajasi talab qilinadi; tili yetarli bo'lmaganlar 1 yillik tayyorlov fakultetida o'qiydi (masalan, MISIS: 11 oy, 225 400 rubl). Ingliz tilidagi dasturlar: odatda B1–B2 yoki IELTS 6.0 / TOEFL 87 (masalan, SPbPU – B1, sertifikat shart emas; UrFU – IELTS 6.0).",
+  "value": {
+   "value_text": "Russian-taught programmes require Russian B1 (TRKI-1); otherwise a ~1-year preparatory faculty (e.g. MISIS 11 months, RUB 225,400). English-taught: typically B1–B2 or IELTS 6.0/TOEFL 87 (SPbPU B1, no certificate required; UrFU IELTS 6.0).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://abitur.ivanovo.ac.ru/en/2021/03/25/russian-in-the-humanitarian-field-of-training/",
+    "quote": "Students master B1 level of the Russian language (I Certification Level) required for training in Russian universities in the main educational programs.",
+    "language": "en"
+   },
+   {
+    "url": "https://english.spbstu.ru/education/admissions/masters-degree/",
+    "quote": "Level of Russian proficiency B1 (for Russian-taught programs) Level of English proficiency B1 (for English-taught programs) Official language certificates are not required.",
+    "language": "en"
+   },
+   {
+    "url": "https://foodbio.urfu.ru/en/foodbiourfurups/entry-requirements/",
+    "quote": "We accept the international students with IELTS (International English Language Testing System) an overall band of 6.0, TOEFL (Test of English as a Foreign Language) of 87",
+    "language": "en"
+   },
+   {
+    "url": "https://misis.ru/applicants/school-leavers/pre-university-training/podgotovitel_noeotdelenie/",
+    "quote": "Срок обучения: 11 месяцев. Формат обучения: очно. Стоимость обучения: 225 400 рублей за весь период обучения.",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RU",
+  "attribute": "hidden_costs",
+  "value_uz": "Majburiy qo'shimcha xarajatlar: ixtiyoriy tibbiy sug'urta (DMS) polisi – yiliga 4 000–10 000 rubl (HSE 6 500–10 000; MISIS 8 500; NSU 4 000–5 000); tibbiy ko'rik, daktiloskopiya va fotosurat – 5 900 rubldan; pasportning notarial tarjimasi – 2 000–3 000 rubl; rus tili tayyorlov fakulteti kerak bo'lsa – ~225 400 rubl (MISIS).",
+  "value": {
+   "value_text": "Mandatory extras: voluntary medical insurance RUB 4,000–10,000/year; medical exam + fingerprinting + photo from RUB 5,900; notarised passport translation RUB 2,000–3,000; preparatory Russian year if needed ~RUB 225,400 (MISIS).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Medical insurance: RUB 4,000–10,000 per year",
+    "Medical exam, fingerprinting, photo: from RUB 5,900",
+    "Notarised passport translation: RUB 2,000–3,000",
+    "Preparatory faculty (if needed): ~RUB 225,400"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://hse.ru/recommends/costs",
+    "quote": "These procedures are obligatory and cost upwards of 5,900 RUB, depending on the clinic and its location.",
+    "language": "en"
+   },
+   {
+    "url": "https://hse.ru/recommends/costs",
+    "quote": "Medical Insurance 6,500–10,000 RUB per year",
+    "language": "en"
+   },
+   {
+    "url": "https://ciep.nsu.ru/additionalespenses",
+    "quote": "4000-5000 rubles per year Medical insurance Medical insurance is mandatory for every international student coming to study at NSU.",
+    "language": "en"
+   },
+   {
+    "url": "https://ciep.nsu.ru/additionalespenses",
+    "quote": "2000-3000 rubles Notarized translation of the passport",
+    "language": "en"
+   },
+   {
+    "url": "https://en.misis.ru/academics/masters-english/tuition/",
+    "quote": "Medical insurance 8500 rubles/year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RU",
+  "attribute": "healthcare_students",
+  "value_uz": "Xorijiy talabalar davlat majburiy tibbiy sug'urtasi (OMS)ga kirmaydi; tibbiy yordam talaba o'z hisobidan sotib olgan ixtiyoriy tibbiy sug'urta (DMS) polisi asosida ko'rsatiladi. Universitetlar polisni majburiy talab qiladi; narxi yiliga taxminan 4 000–10 000 rubl (xususiy klinikalar polislari 60 000–100 000 rubl).",
+  "value": {
+   "value_text": "Healthcare via a voluntary medical insurance (DMS) policy bought by the student; universities make it mandatory; approx. RUB 4,000–10,000/year (premium private policies RUB 60,000–100,000).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kpfu.ru/rules-for-the-stay-of-foreign-citizens-on-the.html",
+    "quote": "Medical care for foreign citizens is carried out on the basis of a voluntary medical insurance policy purchased at the expense of the foreign citizen's personal funds.",
+    "language": "en"
+   },
+   {
+    "url": "https://ciep.nsu.ru/additionalespenses",
+    "quote": "Medical insurance is mandatory for every international student coming to study at NSU.",
+    "language": "en"
+   },
+   {
+    "url": "https://hse.ru/recommends/costs",
+    "quote": "Annual medical insurance costs about 6,000 RUB.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RU",
+  "attribute": "graduate_job_market",
+  "value_uz": "Mintrud prognozi (2026–2032): iqtisodiyotga ~12,2 mln qo'shimcha xodim kerak; eng katta ehtiyoj – ishchi kasblar, tibbiyot, muhandislik, IT va ta'lim. 2026-yil iyulida tibbiyot, farmatsevtika va chakana savdoda keskin kadr tanqisligi, marketing va IT da esa raqobat yuqori (IT – 1 vakansiyaga 20 rezyume). Boshlang'ich mediana maosh (hh, 2025): muhandis-konstruktor 81 638 rubl (Moskva 110 242), DevOps 96 165 rubl. Bitirgandan keyin ishlash uchun ruxsatnoma/patent kerak.",
+  "value": {
+   "value_text": "Ministry of Labour forecast 2026–2032: ~12.2m additional workers needed, mainly blue-collar, medicine, engineering, IT, education. July 2026: acute shortages in medicine, pharma, retail; high competition in marketing and IT (20 CVs per vacancy). Entry-level median pay (hh 2025): design engineer RUB 81,638 (Moscow 110,242), DevOps RUB 96,165. Graduates need a work permit/patent.",
+   "number_min": 81638,
+   "number_max": 110242,
+   "unit": "month",
+   "currency": "RUB",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://career.hh.ru/article/deficitnye-professii-kogo-ne-hvataet-na-rynke-truda",
+    "quote": "Наибольшая потребность сохраняется в рабочих профессиях, медицине, инженерии, ИТ и образовании.",
+    "language": "ru"
+   },
+   {
+    "url": "https://career.hh.ru/article/deficitnye-professii-kogo-ne-hvataet-na-rynke-truda",
+    "quote": "Медианная зарплата инженера-конструктора: Уровень специалиста Россия Москва Начинающий специалист 81 638 ₽ 110 242 ₽",
+    "language": "ru"
+   },
+   {
+    "url": "https://www.dp.ru/a/2026/08/06/medicina--farma-i-roznica",
+    "quote": "В медицине, фармацевтике и розничной торговле в России сохраняется острый дефицит кадров",
+    "language": "ru"
+   },
+   {
+    "url": "https://www.dp.ru/a/2026/08/06/medicina--farma-i-roznica",
+    "quote": "Самый высокий уровень конкуренции — у маркетологов и рекламщиков (26 резюме на вакансию), IT-специалистов (20)",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RU",
+  "attribute": "top_universities_by_field",
+  "value_uz": "Davlat \"Prioritet-2030\" dasturi (Minobrnauki) \"Ilmiy yetakchilik\" trekining 1-guruhi: Bauman nomidagi MGTU, MFTI, MISIS, Tomsk davlat universiteti, Tomsk politexnika universiteti, Oliy iqtisodiyot maktabi (HSE), ITMO, MIFI, Pyotr Buyuk nomidagi SPb politexnika universiteti, Ural federal universiteti.",
+  "value": {
+   "value_text": "State 'Priority-2030' programme, research leadership track group 1: Bauman MSTU, MIPT, MISIS, Tomsk State Univ., Tomsk Polytechnic, HSE, ITMO, MEPhI, Peter the Great SPbPU, Ural Federal Univ.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Bauman Moscow State Technical University",
+    "Moscow Institute of Physics and Technology (MIPT)",
+    "NUST MISIS",
+    "Tomsk State University",
+    "Tomsk Polytechnic University",
+    "HSE University",
+    "ITMO University",
+    "MEPhI",
+    "Peter the Great St. Petersburg Polytechnic University",
+    "Ural Federal University"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://skillbox.ru/media/education/obyavleny-vuzy-kotorye-poluchat-spetsgranty-programmy-prioritet2030/",
+    "quote": "Группа 1 Московский государственный технический университет имени Н. Э. Баумана; Московский физико-технический институт; Национальный исследовательский технологический университет МИСиС",
+    "language": "ru"
+   },
+   {
+    "url": "https://www.hse.ru/news/priority/1104955783.html",
+    "quote": "В первую группу вошли НИУ ВШЭ, МФТИ, МИФИ, МИСИС, ДВФУ, УрФУ, ТГУ и другие вузы.",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RU",
+  "attribute": "country_scholarships",
+  "value_uz": "Rossiya Hukumati kvotasi (education-in-russia.com orqali ariza): bakalavriat, magistratura va aspiranturada o'qish to'lovi davlat hisobidan, yotoqxona, oylik stipendiya va talaba imtiyozlari. 2026/27 o'quv yili uchun O'zbekistonga so'ralgan 810 o'rin to'liq ajratilgan. Ariza odatda oktyabr–dekabr oylarida qabul qilinadi.",
+  "value": {
+   "value_text": "Russian Government quota (apply via education-in-russia.com): free tuition (bachelor, master, PhD), dormitory, monthly stipend, student discounts; 810 places approved for Uzbekistan for 2026/27; applications roughly Oct–Dec.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Russian Government quota (education-in-russia.com): free tuition, dormitory, monthly stipend; 810 places for Uzbekistan in 2026/27"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://imo.rshu.ru/en/state-funded-training/",
+    "quote": "Tuition fees by the Government of the Russian Federation in the areas of bachelor’s, master’s and postgraduate studies; Accommodation in a dormitory; Monthly Scholarship; Student discounts.",
+    "language": "en"
+   },
+   {
+    "url": "https://uza.uz/ar/posts/irina-staroselskaya-russian-education-is-in-demand-across-central-asia_912618",
+    "quote": "as part of the quota campaign for the 2026/27 academic year, the Ministry of Higher Education, Science, and Innovation of Uzbekistan requested 810 places. The Russian side approved the request entirely.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.vvsu.ru/eng/academics/programs/scholarship/",
+    "quote": "Tuituion fee is waived for the students enrolled under the quota",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "RU",
+  "attribute": "uzbek_community",
+  "value_uz": "Rossiya O'zbekiston talabalari uchun eng mashhur yo'nalish: 2025-yilda o'qish uchun 6 498 nafar o'zbekistonlik Rossiyaga ketgan (1-o'rin). Rossiya Minobrnaukasi ma'lumotiga ko'ra 2021-yilda Rossiya OTMlarida 48,7 ming O'zbekiston fuqarosi o'qigan; eng mashhur yo'nalishlar – tibbiyot, iqtisodiyot va menejment. O'zbekiston elchixonasi: Moskva, Pogorelskiy pereulok, 12; bosh konsulliklar: Sankt-Peterburg, Qozon, Yekaterinburg, Novosibirsk, Vladivostok.",
+  "value": {
+   "value_text": "Russia is the top study destination for Uzbeks: 6,498 left to study in Russia in 2025. 48.7k Uzbek citizens studied at Russian universities in 2021 (most popular: medicine, economics, management). Embassy in Moscow (Pogorelsky per. 12); consulates general in St Petersburg, Kazan, Yekaterinburg, Novosibirsk, Vladivostok.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kun.uz/en/news/2026/02/12/statistics-committee-reports-decline-in-overseas-study-trips",
+    "quote": "Russia remained the most popular destination, attracting 6,498 Uzbek students.",
+    "language": "en"
+   },
+   {
+    "url": "https://kun.uz/en/93449707",
+    "quote": "According to the Ministry of Science and Higher Education of Russia, in 2021, 48.7 thousand citizens of Uzbekistan studied at Russian universities.",
+    "language": "en"
+   },
+   {
+    "url": "https://gov.uz/ru/mfa/sections/view/52430",
+    "quote": "119017, г. Москва, Погорельский переулок, д.12.",
+    "language": "ru"
+   },
+   {
+    "url": "https://www.uzdaily.uz/ru/posolstvo-uzbekistana-v-rf-zapustilo-call-center/",
+    "quote": "Генеральное консульство Республики Узбекистан в г.Казани (Приволжский федеральный округ)",
+    "language": "ru"
+   }
+  ]
+ }
+]

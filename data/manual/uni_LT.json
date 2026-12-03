@@ -1,0 +1,1263 @@
+[
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Vilnius University",
+  "name_uz": "Vilnyus universiteti",
+  "city": "Vilnius",
+  "website": "https://www.vu.lt/en/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://admissions.vu.lt/ (ariza: apply.vu.lt)",
+  "value": {
+   "value_text": "https://admissions.vu.lt/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.vu.lt/en/studies/master-studies/data-science",
+    "quote": "The application to the international bachelor's or integrated studies degree programmes must be submitted on apply.vu.lt",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Vilnius University",
+  "name_uz": "Vilnyus universiteti",
+  "city": "Vilnius",
+  "website": "https://www.vu.lt/en/",
+  "attribute": "tuition",
+  "value_uz": "Yillik to'lov (davlat moliyalashtirmaydigan o'rin): MSc Data Science — EIdan tashqari talabalar uchun 6 000 EUR; Medicine (integratsiyalashgan) — 14 100 EUR. Ariza to'lovi 100 EUR.",
+  "value": {
+   "value_text": null,
+   "number_min": 6000,
+   "number_max": 14100,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.vu.lt/en/studies/master-studies/data-science",
+    "quote": "Annual tuition fee for a state non-funded place 6 000 EUR for non-EU students",
+    "language": "en"
+   },
+   {
+    "url": "https://www.vu.lt/en/studies/bachelor-studies/medicine-1",
+    "quote": "Annual tuition fee for a state non-funded place 14 100 EUR",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Vilnius University",
+  "name_uz": "Vilnyus universiteti",
+  "city": "Vilnius",
+  "website": "https://www.vu.lt/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: tegishli bakalavr diplomi, ingliz tili B2 (IELTS Academic 6.5+, TOEFL iBT 81+, Duolingo 120+); zarurat bo'lsa masofaviy motivatsion intervyu. Tibbiyot uchun EIdan tashqari abituriyentlar kirish imtihonini 14-maygacha topshirishi kerak (2026).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.vu.lt/en/studies/master-studies/data-science",
+    "quote": "IELTS Academic 6.5+, TOEFL iBT 81+, Cambridge English Exam 176+, Pearson PTE Academic 59+, LanguageCert IESOL B2, Duolingo English Test 120+",
+    "language": "en"
+   },
+   {
+    "url": "https://www.vu.lt/en/studies/bachelor-studies/medicine-1",
+    "quote": "Non-EU citizens must take the entrance exam no later than May 14, 2026 14:00",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Vilnius University",
+  "name_uz": "Vilnyus universiteti",
+  "city": "Vilnius",
+  "website": "https://www.vu.lt/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/28 qabul 2026-yil 1-dekabrda ochiladi; EI/EFTAdan tashqari abituriyentlar uchun muddat — 1-may (2027-05-01); EI fuqarolari va vizasiz rejimdagilar uchun 1-iyul.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-05-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.vu.lt/all-news/study-without-financial-burden-vilnius-university-offers-a-variety-of-funding-opportunities-1",
+    "quote": "We are currently preparing for our next major admissions round for the 2027/2028 academic year, which opens on 1 December 2026. Apply before: 1 May | for applicants from non-EU/EFTA countries",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Vilnius University",
+  "name_uz": "Vilnyus universiteti",
+  "city": "Vilnius",
+  "website": "https://www.vu.lt/en/",
+  "attribute": "programs",
+  "value_uz": "80+ ingliz tilidagi dastur: bakalavr — Software Engineering, Business Data Analytics, Economics and Finance, International Business, Quantitative Economics; Medicine; magistratura — Data Science, Bioinformatics, Biochemistry, Business Process Management va b.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Software Engineering (BSc)",
+    "Business Data Analytics (BSc)",
+    "Economics and Finance (BSc)",
+    "International Business (BSc)",
+    "Medicine (integrated)",
+    "Data Science (MSc)",
+    "Bioinformatics (MSc)",
+    "Biochemistry (MSc)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.vu.lt/en/admissions/admissions-to-master-studies",
+    "quote": "Choose from 80+ study programmes.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Kaunas University of Technology",
+  "name_uz": "Kaunas texnologiya universiteti (KTU)",
+  "city": "Kaunas",
+  "website": "https://en.ktu.edu/",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://admissions.ktu.edu/ (ariza: apply.ktu.edu)",
+  "value": {
+   "value_text": "https://admissions.ktu.edu/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ktu.edu/bachelor/",
+    "quote": "Application for 2026/2027 intake Start End Application period 15 October 2025 1 June 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Kaunas University of Technology",
+  "name_uz": "Kaunas texnologiya universiteti (KTU)",
+  "city": "Kaunas",
+  "website": "https://en.ktu.edu/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr (2026/27): biznes/iqtisod — 3 250 EUR, muhandislik/IT/fanlar — 4 201 EUR, arxitektura — 5 676 EUR/yil. Magistratura: 4 690 / 5 641 / 7 116 EUR/yil.",
+  "value": {
+   "value_text": null,
+   "number_min": 3250,
+   "number_max": 7116,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ktu.edu/bachelor/",
+    "quote": "Communication, Linguistics study fields 3250€ 54,17€ Engineering Sciences, Technology Sciences, Informatics Sciences, Physical Sciences, Mathematics Sciences study field groups, Education Sciences study field group, Translations study field 4201€",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.ktu.edu/master/",
+    "quote": "Philosophy study fields 4690€ 78,17€ Engineering Sciences, Technology Sciences, Informatics Sciences, Physical Sciences, Mathematics, Education Sciences study field groups, Medical Technology, Translations study field 5641€",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Kaunas University of Technology",
+  "name_uz": "Kaunas texnologiya universiteti (KTU)",
+  "city": "Kaunas",
+  "website": "https://en.ktu.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: o'rta ta'lim, har bir kirish fanidan o'rtacha baho >60%, ingliz tili B2 (IELTS 5.5 / TOEFL 75). Magistratura: bakalavr o'rtacha bahosi kamida 60%, ingliz tili C1 (IELTS 6 / TOEFL 85). Sertifikat bo'lmasa KTU bepul onlayn test o'tkazadi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ktu.edu/bachelor/",
+    "quote": "Secondary education; Minimum average grade (CGPA) > 60 % in each entry s",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.ktu.edu/bachelor/",
+    "quote": "IELTS ≥5.5, TOEFL ≥75, CEFR ≥B2",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.ktu.edu/master/",
+    "quote": "IELTS ≥6, TOEFL ≥85, CEFR ≥C1",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Kaunas University of Technology",
+  "name_uz": "Kaunas texnologiya universiteti (KTU)",
+  "city": "Kaunas",
+  "website": "https://en.ktu.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "2026/27 qabul: 2025-yil 15-oktabrdan 2026-yil 1-iyungacha; o'qish 1-sentabrda. Har yili oktabr–iyun (keyingi muddat taxminan 2027-yil 1-iyun).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-06-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ktu.edu/bachelor/",
+    "quote": "Application period 15 October 2025 1 June 2026 Start of studies 1 September 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Kaunas University of Technology",
+  "name_uz": "Kaunas texnologiya universiteti (KTU)",
+  "city": "Kaunas",
+  "website": "https://en.ktu.edu/",
+  "attribute": "university_scholarships",
+  "value_uz": "KTU xalqaro abituriyentlar stipendiyasi: to'liq yoki qisman o'qish to'lovidan ozod qilish (avtomatik ko'rib chiqiladi); Litva davlat stipendiyasi (magistratura, 592 EUR/oy).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "KTU Scholarship for International Applicants (full/partial waiver)",
+    "Lithuanian State Scholarship (MSc)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ktu.edu/master/",
+    "quote": "Kaunas University of Technology offers full or partial tuition fee waiver for candidates with outstanding results depending on their chosen study programme.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Vytautas Magnus University",
+  "name_uz": "Vitautas Magnus universiteti",
+  "city": "Kaunas",
+  "website": "https://www.vdu.lt/en/",
+  "attribute": "official_website",
+  "value_uz": "Ariza portali: https://vytautasmagnus.dreamapply.com/",
+  "value": {
+   "value_text": "https://vytautasmagnus.dreamapply.com/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://vytautasmagnus.dreamapply.com/courses/course/103-master-degree-business-logistics",
+    "quote": "Registration fee €150 one-time",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Vytautas Magnus University",
+  "name_uz": "Vitautas Magnus universiteti",
+  "city": "Kaunas",
+  "website": "https://www.vdu.lt/en/",
+  "attribute": "tuition",
+  "value_uz": "Masalan: bakalavr Accounting and Finance — 3 250 EUR/yil; magistratura Business Logistics — 4 690 EUR/yil. Ro'yxatdan o'tish to'lovi 150 EUR.",
+  "value": {
+   "value_text": null,
+   "number_min": 3250,
+   "number_max": 4690,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://vytautasmagnus.dreamapply.com/courses/course/109-bachelor-degree-accounting-and-finance-ucet-i-finansy",
+    "quote": "Tuition fee €3,250 per year Registration fee €150 one-time",
+    "language": "en"
+   },
+   {
+    "url": "https://vytautasmagnus.dreamapply.com/courses/course/103-master-degree-business-logistics",
+    "quote": "Tuition fee €4,690 per year Registration fee €150 one-time",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Vytautas Magnus University",
+  "name_uz": "Vitautas Magnus universiteti",
+  "city": "Kaunas",
+  "website": "https://www.vdu.lt/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tili sertifikati (IELTS 5.5–6.5, TOEFL iBT 87+, Duolingo 100+, FCE 161+ va b.) yoki ingliz tilida o'qiganlik haqida hujjat; ta'lim hujjatlari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://vytautasmagnus.dreamapply.com/courses/course/103-master-degree-business-logistics",
+    "quote": "The following certificates and scores are acceptable: TOEFL 4,5-5,5 (new scale), 87-109 iBT/534-633 PBT (previous scale) IELTS 5,5-6,5",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Vytautas Magnus University",
+  "name_uz": "Vitautas Magnus universiteti",
+  "city": "Kaunas",
+  "website": "https://www.vdu.lt/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuz 2027/28: portalda 2027-yil 1-iyul ko'rsatilgan (EI fuqarolari uchun; EIdan tashqari abituriyentlar vizaga ko'ra ertaroq topshirishi tavsiya etiladi). Stipendiya arizasi odatda 15-martdan 15-aprelgacha.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-07-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://vytautasmagnus.dreamapply.com/courses/course/103-master-degree-business-logistics",
+    "quote": "Fall semester 2027/28 Application deadline 1 Jul 2027, 23:59:59 Eastern European Time",
+    "language": "en"
+   },
+   {
+    "url": "https://vdu.lt/en/studies/scholarships",
+    "quote": "The selection committee will consider applications received by the following deadline: April 15 th , 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Vytautas Magnus University",
+  "name_uz": "Vitautas Magnus universiteti",
+  "city": "Kaunas",
+  "website": "https://www.vdu.lt/en/",
+  "attribute": "university_scholarships",
+  "value_uz": "VMU chegirmalari: ustuvor mamlakatlar fuqarolariga 25–90% (O'zbekiston bu ro'yxatda yo'q), sobiq almashinuv talabalariga 15%, VMU bitiruvchilariga 25%.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Priority countries waiver 25–90% (not Uzbekistan)",
+    "Former exchange students 15%",
+    "VMU graduates 25%"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://vdu.lt/en/studies/scholarships",
+    "quote": "Type of scholarship: 15 % of tuition fee waiver for the entire study period of full-time Bachelor’s and Master‘s degree study programme taught in English.",
+    "language": "en"
+   },
+   {
+    "url": "https://vdu.lt/en/studies/scholarships",
+    "quote": "Type of scholarship: tuition fee waiver: 25%, 50%, 75%, 90 % for the entire study period of a full-time Master´s degree programme taught in English.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Vilnius Gediminas Technical University",
+  "name_uz": "Vilnyus Gediminas texnika universiteti (VILNIUS TECH)",
+  "city": "Vilnius",
+  "website": "https://vilniustech.lt/en",
+  "attribute": "official_website",
+  "value_uz": "Ariza portali: https://apply.vilniustech.lt/",
+  "value": {
+   "value_text": "https://apply.vilniustech.lt/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.vilniustech.lt/courses/course/100-bachelor-cybersecurity-and-communication-technologies",
+    "quote": "Tuition fee €4,201 per year Application fee €100 one-time",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Vilnius Gediminas Technical University",
+  "name_uz": "Vilnyus Gediminas texnika universiteti (VILNIUS TECH)",
+  "city": "Vilnius",
+  "website": "https://vilniustech.lt/en",
+  "attribute": "tuition",
+  "value_uz": "Masalan, bakalavr Cybersecurity and Communication Technologies — 4 201 EUR/yil; ariza to'lovi 100 EUR.",
+  "value": {
+   "value_text": null,
+   "number_min": 4201,
+   "number_max": 4201,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.vilniustech.lt/courses/course/100-bachelor-cybersecurity-and-communication-technologies",
+    "quote": "Tuition fee €4,201 per year Application fee €100 one-time",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Vilnius Gediminas Technical University",
+  "name_uz": "Vilnyus Gediminas texnika universiteti (VILNIUS TECH)",
+  "city": "Vilnius",
+  "website": "https://vilniustech.lt/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Ta'lim hujjatlari, ingliz tili sertifikati (Cambridge, IELTS, TOEFL), kamida 2 ta tavsiyanoma va motivatsiya xati.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.vilniustech.lt/courses/course/100-bachelor-cybersecurity-and-communication-technologies",
+    "quote": "At least 2 reference(s) should be provided. A motivation letter must be added to your application.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Vilnius Gediminas Technical University",
+  "name_uz": "Vilnyus Gediminas texnika universiteti (VILNIUS TECH)",
+  "city": "Vilnius",
+  "website": "https://vilniustech.lt/en",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuz 2027/28: portalda 2027-yil 15-iyun ko'rsatilgan (o'qish 1-sentabr); stipendiya arizasi 2027-yil 20-aprelgacha.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-06-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.vilniustech.lt/courses/course/100-bachelor-cybersecurity-and-communication-technologies",
+    "quote": "Fall semester 2027/28 Application deadline 15 Jun 2027, 23:59:59 Eastern European Time",
+    "language": "en"
+   },
+   {
+    "url": "https://vilniustech.lt/en/scholarships",
+    "quote": "Applications submitted after 20th of April, 2027 or without proper registration will not be considered for a scholarship at VILNIUS TECH.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Vilnius Gediminas Technical University",
+  "name_uz": "Vilnyus Gediminas texnika universiteti (VILNIUS TECH)",
+  "city": "Vilnius",
+  "website": "https://vilniustech.lt/en",
+  "attribute": "university_scholarships",
+  "value_uz": "VILNIUS TECH bepul (100%) va qisman (50%, 25%) stipendiyalari — 1-kurs xalqaro talabalar uchun.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Tuition-free scholarship (100%)",
+    "Partial scholarships (50%, 25%)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://vilniustech.lt/en/scholarships",
+    "quote": "VILNIUS TECH offers both tuition-free scholarships and partial scholarships (50% and 25% of the tuition fee).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Lithuanian University of Health Sciences",
+  "name_uz": "Litva sog'liqni saqlash fanlari universiteti (LSMU)",
+  "city": "Kaunas",
+  "website": "https://lsmu.lt/en/",
+  "attribute": "official_website",
+  "value_uz": "https://lsmu.lt/en/admission/admission-process/",
+  "value": {
+   "value_text": "https://lsmu.lt/en/admission/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://lsmu.lt/en/admission/admission-process/",
+    "quote": "All applicants must apply at apply.lsmuni.lt and upload copies of all required documents.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Lithuanian University of Health Sciences",
+  "name_uz": "Litva sog'liqni saqlash fanlari universiteti (LSMU)",
+  "city": "Kaunas",
+  "website": "https://lsmu.lt/en/",
+  "attribute": "tuition",
+  "value_uz": "2026/27: Medicine — 12 800 EUR/yil (1–3 kurs), 13 300 EUR (4–6 kurs); Veterinariya 9 200–10 700 EUR; Stomatologiya 13 600–14 100 EUR; Farmatsiya ~5 600 EUR.",
+  "value": {
+   "value_text": null,
+   "number_min": 5600,
+   "number_max": 14100,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://lsmu.lt/en/admission/tuition-fees/",
+    "quote": "MEDICINE €12,800 / I – III study year €13,300 / IV – VI study year VETERINARY MEDICINE €9,200 / I – III study year €10,700 / IV – VI study year ODONTOLOGY €13,600",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Lithuanian University of Health Sciences",
+  "name_uz": "Litva sog'liqni saqlash fanlari universiteti (LSMU)",
+  "city": "Kaunas",
+  "website": "https://lsmu.lt/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Onlayn ariza (to'lov 150 EUR), majburiy onlayn motivatsion intervyu; kerak bo'lsa test: biologiya va kimyo (60 savol) yoki biologiya va matematika (45 savol). Qabuldan so'ng 250 EUR ro'yxatdan o'tish to'lovi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://lsmu.lt/en/admission/admission-process/",
+    "quote": "The motivational interview is mandatory for all applicants, regardless of the study programme they have chosen.",
+    "language": "en"
+   },
+   {
+    "url": "https://lsmu.lt/en/admission/admission-process/",
+    "quote": "the test includes either 60 questions in Biology and Chemistry (30 questions in each subject) or 45 questions in B",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Lithuanian University of Health Sciences",
+  "name_uz": "Litva sog'liqni saqlash fanlari universiteti (LSMU)",
+  "city": "Kaunas",
+  "website": "https://lsmu.lt/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 qabul: arizalarni ko'rib chiqish 2026-yil 10-noyabrdan; testlar 2027-yil 12-yanvardan; ariza muddati 2027-yil 6-iyul.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-07-06",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://lsmu.lt/en/admission/admission-process/",
+    "quote": "6 July 2027 Application deadline. The online application system will be closed on 6 July at 00:00.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Lithuanian University of Health Sciences",
+  "name_uz": "Litva sog'liqni saqlash fanlari universiteti (LSMU)",
+  "city": "Kaunas",
+  "website": "https://lsmu.lt/en/",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: Medicine, Odontology (stomatologiya), Pharmacy, Veterinary Medicine va boshqa sog'liqni saqlash dasturlari.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Medicine",
+    "Odontology",
+    "Pharmacy",
+    "Veterinary Medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://lsmu.lt/en/admission/tuition-fees/",
+    "quote": "Integrated studies 6 years 5 years MEDICINE",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Mykolas Romeris University",
+  "name_uz": "Mikolas Romeris universiteti",
+  "city": "Vilnius",
+  "website": "https://www.mruni.eu/en/",
+  "attribute": "official_website",
+  "value_uz": "Ariza portali: https://apply.mruni.eu/",
+  "value": {
+   "value_text": "https://apply.mruni.eu/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.mruni.eu/courses/course/137-master-law-technology-and-business",
+    "quote": "Application fee €50 one-time Application fee is not refundable.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Mykolas Romeris University",
+  "name_uz": "Mikolas Romeris universiteti",
+  "city": "Vilnius",
+  "website": "https://www.mruni.eu/en/",
+  "attribute": "tuition",
+  "value_uz": "Masalan, magistratura Law, Technology and Business — 3 518 EUR/yil (2027/28 uchun taxminan 3 588 EUR). Ariza to'lovi 50 EUR.",
+  "value": {
+   "value_text": null,
+   "number_min": 3518,
+   "number_max": 3588,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.mruni.eu/courses/course/137-master-law-technology-and-business",
+    "quote": "Tuition fee €3,518 per year The estimated tuition fee for the 2027/2028 academic year is €3,588.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Mykolas Romeris University",
+  "name_uz": "Mikolas Romeris universiteti",
+  "city": "Vilnius",
+  "website": "https://www.mruni.eu/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tili B2 (IELTS 5.5–6.5, TOEFL iBT 72–94, Duolingo 100–125), kamida 2 tavsiyanoma, motivatsiya xati.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.mruni.eu/courses/course/137-master-law-technology-and-business",
+    "quote": "Required level – B2 Assessments of English language proficiency certificates equivalent to level B2: - TOEFL IBT 72-94 (4-4,5) - IELTS 5.5-6.5",
+    "language": "en"
+   },
+   {
+    "url": "https://apply.mruni.eu/courses/course/137-master-law-technology-and-business",
+    "quote": "At least 2 reference(s) should be provided. A motivation letter must be added to your application.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Mykolas Romeris University",
+  "name_uz": "Mikolas Romeris universiteti",
+  "city": "Vilnius",
+  "website": "https://www.mruni.eu/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuz 2027/28: portalda 2027-yil 24-iyul ko'rsatilgan (o'qish 1-sentabr); vizaga muhtojlar ertaroq topshirishi tavsiya etiladi.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-07-24",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.mruni.eu/courses/course/137-master-law-technology-and-business",
+    "quote": "Autumn 2027/28 Application deadline 24 Jul 2027, 23:59:59 Eastern European Time",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "ISM University of Management and Economics",
+  "name_uz": "ISM menejment va iqtisodiyot universiteti",
+  "city": "Vilnius",
+  "website": "https://www.ism.lt/en/",
+  "attribute": "official_website",
+  "value_uz": "https://www.ism.lt/en/admission/",
+  "value": {
+   "value_text": "https://www.ism.lt/en/admission/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ism.lt/en/admission/",
+    "quote": "The online application must be submitted by the deadline: April 30th, 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "ISM University of Management and Economics",
+  "name_uz": "ISM menejment va iqtisodiyot universiteti",
+  "city": "Vilnius",
+  "website": "https://www.ism.lt/en/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr (Business Management and Marketing): 50% ISM stipendiyasi bilan yiliga 3 670 EUR (to'liq narx taxminan 7 340 EUR/yil).",
+  "value": {
+   "value_text": null,
+   "number_min": 3670,
+   "number_max": 7340,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ism.lt/en/bachelor-studies/business-management-and-marketing/",
+    "quote": "Standard yearly price with 50% ISM scholarship 3670 Eur",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "ISM University of Management and Economics",
+  "name_uz": "ISM menejment va iqtisodiyot universiteti",
+  "city": "Vilnius",
+  "website": "https://www.ism.lt/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "O'zbekiston abituriyentlari: o'rta ma'lumot shahodatnomasi va baholar tabeli, DTM test natijalari; ingliz tili: IELTS 6 / TOEFL iBT 60 / Duolingo 115 yoki ISM testi (55); motivatsiya xati, ariza to'lovi 100 EUR; kerak bo'lsa SAT.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ism.lt/en/admission/admission-to-bachelor-studies/",
+    "quote": "Document providing information about centralized entrance exams taken (in the Republic of Uzbekistan), organized by the State Testing Center",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ism.lt/en/admission/",
+    "quote": "TOEFL (minimum score of IBT 60 points); IELTS (minimum score of 6)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "ISM University of Management and Economics",
+  "name_uz": "ISM menejment va iqtisodiyot universiteti",
+  "city": "Vilnius",
+  "website": "https://www.ism.lt/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Bakalavr 2027: erta qabul 3-noyabr–30-aprel (2027-04-30); vizaga muhtoj mamlakatlar uchun asosiy qabul 1–31-may (2027-05-31).",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ism.lt/en/admission/",
+    "quote": "Main admission. For candidates from visa regime countries (May 1 – May 31)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ism.lt/en/admission/",
+    "quote": "The online application must be submitted by the deadline: April 30th, 2027.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "ISM University of Management and Economics",
+  "name_uz": "ISM menejment va iqtisodiyot universiteti",
+  "city": "Vilnius",
+  "website": "https://www.ism.lt/en/",
+  "attribute": "university_scholarships",
+  "value_uz": "ISM stipendiya tanlovi — o'qish to'lovining 50% gacha; ISM Advancement Scholarship (eng yuqori 10 talaba); magistratura uchun 75% Entrepreneurship Scholarship.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "ISM scholarship competition (up to 50%)",
+    "ISM Advancement Scholarship",
+    "ISM Entrepreneurship Scholarship (75%, MSc)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ism.lt/en/bachelor-studies/business-management-and-marketing/",
+    "quote": "Participate in ISM scholarship competition and received funding of up to 50%",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ism.lt/en/financing",
+    "quote": "The ISM 75% Entrepreneurship Scholarship is awarded to applicants to Master’s programmes who are actively developing their own business.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Klaipėda University",
+  "name_uz": "Klaypeda universiteti",
+  "city": "Klaipėda",
+  "website": "https://www.ku.lt/en",
+  "attribute": "official_website",
+  "value_uz": "Ariza portali: https://apply.ku.lt/",
+  "value": {
+   "value_text": "https://apply.ku.lt/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.ku.lt/courses/course/211-bsc-electrical-engineering",
+    "quote": "Tuition fee €4,201 per year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Klaipėda University",
+  "name_uz": "Klaypeda universiteti",
+  "city": "Klaipėda",
+  "website": "https://www.ku.lt/en",
+  "attribute": "tuition",
+  "value_uz": "Masalan, bakalavr Electrical Engineering — 4 201 EUR/yil.",
+  "value": {
+   "value_text": null,
+   "number_min": 4201,
+   "number_max": 4201,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.ku.lt/courses/course/211-bsc-electrical-engineering",
+    "quote": "Tuition fee €4,201 per year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "Klaipėda University",
+  "name_uz": "Klaypeda universiteti",
+  "city": "Klaipėda",
+  "website": "https://www.ku.lt/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Ingliz tili kamida B2 (IELTS 5.5+, TOEFL 75+, Duolingo 110+, PTE 59+), motivatsiya xati va universitet vakili bilan intervyu.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://apply.ku.lt/courses/course/211-bsc-electrical-engineering",
+    "quote": "English language level minimum requirement is B2. Accepted proof of English Language proficiency (not required for native English speakers only): IELTS > 5.5, TOEFEL > 75, Duolingo > 110, PTE > 59",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "LCC International University",
+  "name_uz": "LCC xalqaro universiteti",
+  "city": "Klaipėda",
+  "website": "https://lcc.lt/",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://admissions.lcc.lt/",
+  "value": {
+   "value_text": "https://admissions.lcc.lt/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://lcc.lt/tuition-and-fees",
+    "quote": "Tuition for 2027/2028 Academic Year - 4,500 EUR (60 ECTS credits)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "LCC International University",
+  "name_uz": "LCC xalqaro universiteti",
+  "city": "Klaipėda",
+  "website": "https://lcc.lt/",
+  "attribute": "tuition",
+  "value_uz": "BA dasturlari 2027/28: 4 500 EUR/yil (60 ECTS); talabalarning 63% moliyaviy yordam oladi, o'rtacha 1 500 EUR/yil.",
+  "value": {
+   "value_text": null,
+   "number_min": 4500,
+   "number_max": 4500,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://lcc.lt/tuition-and-fees",
+    "quote": "Tuition for 2027/2028 Academic Year - 4,500 EUR (60 ECTS credits)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "LCC International University",
+  "name_uz": "LCC xalqaro universiteti",
+  "city": "Klaipėda",
+  "website": "https://lcc.lt/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampus yotoqxonasi semestriga 575 EUR dan (~115 EUR/oy).",
+  "value": {
+   "value_text": null,
+   "number_min": 115,
+   "number_max": 115,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://lcc.lt/tuition-and-fees",
+    "quote": "Safe and affordable on-site dormitories starting at just 575 EUR per semester.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "LCC International University",
+  "name_uz": "LCC xalqaro universiteti",
+  "city": "Klaipėda",
+  "website": "https://lcc.lt/",
+  "attribute": "university_scholarships",
+  "value_uz": "LCC grantlari va stipendiyalari: talabalarning 63% oladi, o'rtacha 1 500 EUR/yil.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "LCC grants & scholarships (avg EUR 1,500/year)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://lcc.lt/tuition-and-fees",
+    "quote": "63% of students receive Financial Aid 1,500 EUR Average Financial Aid per student per year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "LCC International University",
+  "name_uz": "LCC xalqaro universiteti",
+  "city": "Klaipėda",
+  "website": "https://lcc.lt/",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuz 2027: erta muddat 2027-yil 15-fevral; umumiy (vizaga muhtojlar) muddat 2027-yil 15-mart; vizasizlar 15-iyul. Bahorgi (yanvar) qabul: umumiy muddat 15-sentabr.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://lcc.lt/admissions",
+    "quote": "Early application deadline - February 15, 2027 Late application deadline: - March 15, 2027 ( general deadline )",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "LT",
+  "name": "LCC International University",
+  "name_uz": "LCC xalqaro universiteti",
+  "city": "Klaipėda",
+  "website": "https://lcc.lt/",
+  "attribute": "admission_requirements",
+  "value_uz": "O'rta maktab attestati va baholar (Litvada tan olish jarayonidan o'tadi), pasport, 2 yildan eski bo'lmagan rasmiy ingliz tili sertifikati (TOEFL ITP ni LCCda topshirish mumkin), intervyu.",
+  "value": {
+   "value_text": null,
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://lcc.lt/admissions",
+    "quote": "Submit an official English proficiency test certificate. It should not be older than 2 years. You can take the TOEFL ITP exam at LCC",
+    "language": "en"
+   }
+  ]
+ }
+]

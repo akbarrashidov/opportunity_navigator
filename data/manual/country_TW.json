@@ -1,0 +1,300 @@
+[
+ {
+  "entity": "country",
+  "iso2": "TW",
+  "attribute": "safety",
+  "value_uz": "Tayvan juda xavfsiz: Kanada 'oddiy ehtiyot choralari' darajasini beradi (2026), jinoyat darajasi past, zo'ravon jinoyat kam; asosiy xavf – tayfun va zilzilalar.",
+  "value": {
+   "value_text": "Very safe: Canada 'normal security precautions'; crime rates extremely low; natural hazards (typhoons, earthquakes).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://travel.gc.ca/destinations/taiwan",
+    "quote": "The crime rate is low in Taiwan. Violent crime is rare.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/taiwan/safety-and-security",
+    "quote": "Crime rates are extremely low in Taiwan.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TW",
+  "attribute": "student_work_hours",
+  "value_uz": "Xalqaro talabalar Mehnat vazirligidan ish ruxsatnomasi olishi shart (kampus ichida ham); semestr davomida haftasiga ko'pi bilan 20 soat, yozgi va qishki ta'tilda cheklov yo'q. Ruxsatnoma to'lovi 100 NTD, o'quv yili oxirigacha amal qiladi. Ruxsatsiz ishlash – 30 000–150 000 NTD jarima va deportatsiya.",
+  "value": {
+   "value_text": "Work permit required; max 20 h/week in term, unlimited in summer/winter vacation; fee NT$100.",
+   "number_min": 20,
+   "number_max": null,
+   "unit": "h/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oge.tmu.edu.tw/student-work-permit/",
+    "quote": "The maximum working hours are 20 hours per week , except during summer and winter vacations",
+    "language": "en"
+   },
+   {
+    "url": "https://oge.tmu.edu.tw/student-work-permit/",
+    "quote": "Working without a work permit could lead to a fine between NT$30,000 to NT$150,000 and deportation.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TW",
+  "attribute": "post_study_work_visa",
+  "value_uz": "2024-yil 1-yanvardan bitiruvchilar ARC (yashash kartasi)ni ish izlash uchun bitirgandan keyin 2 yilgacha uzaytirishi mumkin. Ish uchun: chet ellik bitiruvchilar ish ruxsatnomasi (ball tizimi) yoki dunyoning top-200 universiteti bitiruvchilari uchun Taiwan Employment Gold Card.",
+  "value": {
+   "value_text": "ARC extendable up to 2 years after graduation to seek work (from 1 Jan 2024); work permit for foreign graduates; Gold Card for top-200 graduates.",
+   "number_min": 2,
+   "number_max": null,
+   "unit": "years",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://oia.ntu.edu.tw/en/internationalstudents/degreestudent/survivalguide/workpermit",
+    "quote": "STARTING FROM JANUARY 1, 2024, THE ARC OF INTERNATIONAL STUDENTS IN TAIWAN CAN BE EXTENDED UP TO 2 YEARS AFTER GRADUATION",
+    "language": "en"
+   },
+   {
+    "url": "https://ezworktaiwan.wda.gov.tw/en/",
+    "quote": "Overseas Chinese or Foreign Student Graduated in the R.O.C. to Work in Taiwan (SOP Manual)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TW",
+  "attribute": "residence_path",
+  "value_uz": "Doimiy yashash (APRC) uchun Tayvanda qonuniy va uzluksiz 5 yil, har yili kamida 183 kun yashash kerak (Immigratsiya qonuni 25-modda); talabalik yillari bu muddatga odatda kirmaydi – yo'l: ish/Gold Card bilan 5 yil → APRC.",
+  "value": {
+   "value_text": "APRC after 5 consecutive years of legal residence with ≥183 days/year (Immigration Act Art. 25).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=D0080132",
+    "quote": "An alien, who has legally and continuously resided in the State for consecutive five (5) years and for one hundred and eighty-three (183) days or up each year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TW",
+  "attribute": "rent_monthly",
+  "value_uz": "NTU yotoqxonasi semestriga (≈4–5 oy): oddiy yotoqxonalar 7 900–12 900 NTD, Guo Qing 11 900–12 900 NTD, Prince House 22 480–42 280 NTD (oyiga ~1 600–8 500 NTD). Kampusdan tashqari ijara ancha qimmat.",
+  "value": {
+   "value_text": "NTU dorms per semester: general TWD 7,900–12,900; Prince House TWD 22,480–42,280.",
+   "number_min": 7900,
+   "number_max": 42280,
+   "unit": "TWD/semester",
+   "currency": "TWD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ntu.edu.tw/fees-scholarships/cost-of-living/",
+    "quote": "General Dorms: TWD 7,900 – 12,900",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TW",
+  "attribute": "monthly_cost_total",
+  "value_uz": "NTU bahosi: yashash xarajatlari semestriga 48 000–72 000 NTD (oyiga ~10 000–15 000 NTD), yotoqxona, kitob va sug'urta bilan semestriga jami 66 000–157 000 NTD (to'lovsiz). Viza uchun moliyaviy ta'minot isboti talab qilinadi.",
+  "value": {
+   "value_text": "Living TWD 48,000–72,000 per semester; total TWD 66,000–157,000 per semester excl. tuition (NTU).",
+   "number_min": 48000,
+   "number_max": 72000,
+   "unit": "TWD/semester",
+   "currency": "TWD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ntu.edu.tw/fees-scholarships/cost-of-living/",
+    "quote": "Living expenses TWD 48,000 – 72,000 USD 1,600 – 2,400 Estimated total TWD 66,000 – 157,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TW",
+  "attribute": "tuition_range",
+  "value_uz": "Davlat universitetlarida xalqaro talabalar to'lovi past: NTU bakalavriat semestriga 50 460 (gumanitar/huquq) – 62 100 NTD (tibbiyot/sog'liqni saqlash), muhandislik/IT 58 940 NTD (yiliga ~100 000–125 000 NTD ≈ 3 300–4 100 USD).",
+  "value": {
+   "value_text": "NTU bachelor TWD 50,460–62,100 per semester (~TWD 100,000–125,000/yr).",
+   "number_min": 50460,
+   "number_max": 62100,
+   "unit": "TWD/semester",
+   "currency": "TWD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ntu.edu.tw/fees-scholarships/tuition-fees/",
+    "quote": "Liberal Arts, Social Sciences, Law 50,460 1,682 25,230 841",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.ntu.edu.tw/fees-scholarships/tuition-fees/",
+    "quote": "Tuition is billed each semester (one academic year consists of two semesters).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TW",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'qish uchun rezident viza (Resident Visa) kerak: ariza shakli, 2 ta foto, universitet qabul xati, oxirgi diplom va baholar (Tayvan vakolatxonasida tasdiqlangan), moliyaviy ta'minot isboti, 3 oy ichidagi tibbiy ma'lumotnoma. O'zbekiston fuqarolari uchun 2026-yil 30-martdan shartli vizasiz kirish sinovi (Shengen/AQSh vizasi bo'lsa, 2027-yil 31-martgacha) – lekin bu o'qish uchun emas. Kelgach ARC (yashash kartasi) olinadi.",
+  "value": {
+   "value_text": "Resident visa: application, photos, admission letter, authenticated diploma/transcripts, financial proof, health certificate. Conditional visa-free entry for Uzbeks (with Schengen/US visa) until 31 Mar 2027 – not for study.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.boca.gov.tw/cp-181-477-e95f0-2.html",
+    "quote": "An admission letter from the university. Diploma of your highest level of education and related academic records. These must be authenticated by ROC overseas missions. Proof of financial support.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Taiwan",
+    "quote": "30 March 2026: Armenia*, Colombia*, Kazakhstan*, Uzbekistan*(All conditional)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TW",
+  "attribute": "hidden_costs",
+  "value_uz": "Qo'shimcha xarajatlar: Milliy tibbiy sug'urta (NHI) semestriga ~4 956 NTD; kitoblar semestriga 5 000–8 000 NTD; ish ruxsatnomasi 100 NTD; hujjatlarni Tayvan vakolatxonasida tasdiqlash; tibbiy ma'lumotnoma.",
+  "value": {
+   "value_text": "NHI ~TWD 4,956/semester; books TWD 5,000–8,000/semester; work permit NT$100; document authentication; health certificate.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "National Health Insurance ~TWD 4,956/semester",
+    "Books TWD 5,000–8,000/semester",
+    "Work permit NT$100",
+    "Document authentication",
+    "Health certificate"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://admissions.ntu.edu.tw/fees-scholarships/cost-of-living/",
+    "quote": "National Health Insurance (degree students only) TWD 4,956",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.ntu.edu.tw/fees-scholarships/cost-of-living/",
+    "quote": "Books TWD 5,000 – 8,000",
+    "language": "en"
+   },
+   {
+    "url": "https://oge.tmu.edu.tw/student-work-permit/",
+    "quote": "NT$100 per application",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TW",
+  "attribute": "healthcare_students",
+  "value_uz": "Kelgach universitet sug'urta olishga yordam beradi: avval xususiy sug'urta, keyin (6 oydan so'ng) Milliy tibbiy sug'urta (NHI) – semestriga ~4 956 NTD; xarajatlar arzon.",
+  "value": {
+   "value_text": "Private insurance first, then National Health Insurance (~TWD 4,956/semester).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.studyintaiwan.org/plain-your-study/living-in-taiwan",
+    "quote": "Students typically begin with a private health insurance plan and later transition to the National Health Insurance plan. The costs associated with both are affordable.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "TW",
+  "attribute": "country_scholarships",
+  "value_uz": "Davlat stipendiyalari: MOE Taiwan Scholarship (to'lov semestriga 40 000 NTD gacha + oyiga 15 000 NTD bakalavr / 20 000 NTD magistr-PhD; ariza mamlakatni qamrab olgan Tayvan vakolatxonasi orqali); Huayu Enrichment (xitoy tili); TaiwanICDF (faqat hamkor mamlakatlar ro'yxati – O'zbekiston kirmagan).",
+  "value": {
+   "value_text": "MOE Taiwan Scholarship (tuition ≤NT$40,000/semester + NT$15,000–20,000/month); Huayu Enrichment; TaiwanICDF (partner countries only).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MOE Taiwan Scholarship",
+    "Huayu Enrichment Scholarship",
+    "TaiwanICDF Scholarship (partner countries)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://edu.law.moe.gov.tw/EngLawContent.aspx?id=20492&lan=E",
+    "quote": "The MOE provides each scholarship recipient undertaking a bachelor’s degree a monthly stipend of NTD 15,000; it provides each scholarship recipient undertaking a master's degree or doctorate studies a monthly stipend of NTD 20,000.",
+    "language": "en"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1109 @@
+[
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Sciences Po",
+  "name_uz": "Sciences Po (Parij siyosiy tadqiqotlar instituti)",
+  "city": "Paris",
+  "website": "https://www.sciencespo.fr/en/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.sciencespo.fr/en/; moliyaviy yordam: https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+  "value": {
+   "value_text": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+    "quote": "The Émile Boutmy scholarship entitles students to either a total exemption or an exemption of €9,500 from tuition fees.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "FR",
+  "name": "Sciences Po",
+  "name_uz": "Sciences Po (Parij siyosiy tadqiqotlar instituti)",
+  "city": "Paris",
+  "website": "https://www.sciencespo.fr/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Ijtimoiy va siyosiy fanlar, xalqaro munosabatlar, huquq, iqtisod, jurnalistika, davlat boshqaruvi.",
+  "value": {
+   "value_text": "Social & political sciences, IR, law, economics, journalism.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "social_sciences",
+    "law",
+    "business",
+    "humanities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sciences_Po",
+    "quote": "This system was seen to favor students from prestigious high schools.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+    "quote": "Candidates for the Joint Master's in Journalism and International Affairs and for the Master's in journalism",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "France Excellence Eiffel Scholarship",
+  "name_uz": "Eyfel a'lochilar stipendiyasi (France Excellence Eiffel)",
+  "website": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+  "provider": "French Ministry for Europe and Foreign Affairs (Campus France)",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Fransiya Yevropa va tashqi ishlar vazirligi; Campus France boshqaradi.",
+  "value": {
+   "value_text": "French Ministry for Europe and Foreign Affairs / Campus France",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ouzbekistan.campusfrance.org/programma-stipendiy-eyfel",
+    "quote": "Программа стипендий Эйфель для наиболее выдающихся студентов, учреждена в январе 1999 года Министерством иностранных дел Франции.",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "France Excellence Eiffel Scholarship",
+  "name_uz": "Eyfel a'lochilar stipendiyasi (France Excellence Eiffel)",
+  "website": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+  "provider": "French Ministry for Europe and Foreign Affairs (Campus France)",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+  "value": {
+   "value_text": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+    "quote": "France Excellence Eiffel scholarship program",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "France Excellence Eiffel Scholarship",
+  "name_uz": "Eyfel a'lochilar stipendiyasi (France Excellence Eiffel)",
+  "website": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+  "provider": "French Ministry for Europe and Foreign Affairs (Campus France)",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: oylik stipendiya + aviachipta, sug'urta, yotoqxona yordami, madaniy tadbirlar (o'qish to'lovi qoplanmaydi — lekin davlat vuzlarida past).",
+  "value": {
+   "value_text": "full",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ouzbekistan.campusfrance.org/programma-stipendiy-eyfel",
+    "quote": "оплата проезда; оплата записи в университет и социальной страховки; предоставление комнаты в общежитии университета",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "France Excellence Eiffel Scholarship",
+  "name_uz": "Eyfel a'lochilar stipendiyasi (France Excellence Eiffel)",
+  "website": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+  "provider": "French Ministry for Europe and Foreign Affairs (Campus France)",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Magistratura: oyiga 1 181 EUR (12–36 oy); doktorantura (co-tutelle): oyiga 1 700 EUR (10 oy). Qo'shimcha: aviachipta, sug'urta, madaniy tadbirlar.",
+  "value": {
+   "value_text": "EUR 1,181/month (master); EUR 1,700/month (PhD)",
+   "number_min": 1181,
+   "number_max": 1700,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ouzbekistan.campusfrance.org/programma-stipendiy-eyfel",
+    "quote": "магистратура: стипендия в размере 1 181 евро; срок обучения от 12 до 36 месяцев",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "France Excellence Eiffel Scholarship",
+  "name_uz": "Eyfel a'lochilar stipendiyasi (France Excellence Eiffel)",
+  "website": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+  "provider": "French Ministry for Europe and Foreign Affairs (Campus France)",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura va doktorantura (co-tutelle).",
+  "value": {
+   "value_text": "master, phd",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+    "quote": "encourages applicants from foreign countries up to 29 years old at master’s level, and applicants up to 35 years old at PhD level.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "France Excellence Eiffel Scholarship",
+  "name_uz": "Eyfel a'lochilar stipendiyasi (France Excellence Eiffel)",
+  "website": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+  "provider": "French Ministry for Europe and Foreign Affairs (Campus France)",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Biologiya va sog'liq, ekologik o'tish, matematika va raqamli texnologiyalar, muhandislik, fransuz tili/tarixi/sivilizatsiyasi, huquq va siyosatshunoslik, iqtisod va menejment.",
+  "value": {
+   "value_text": "Priority areas",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine",
+    "natural_sciences",
+    "it",
+    "engineering",
+    "humanities",
+    "law",
+    "social_sciences",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ouzbekistan.campusfrance.org/programma-stipendiy-eyfel",
+    "quote": "- Биология и здоровье - Экологический переход - Математика и цифровые технологии - Инженерные науки - История, язык и французская цивилизация - Право и политология - Экономика и менеджмент",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "France Excellence Eiffel Scholarship",
+  "name_uz": "Eyfel a'lochilar stipendiyasi (France Excellence Eiffel)",
+  "website": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+  "provider": "French Ministry for Europe and Foreign Affairs (Campus France)",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — barcha xorijiy davlatlar fuqarolari (shu jumladan O'zbekiston), magistratura uchun 29 yoshgacha, PhD 35 yoshgacha.",
+  "value": {
+   "value_text": "Open to foreign nationals (age limits)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+    "quote": "encourages applicants from foreign countries up to 29 years old at master’s level",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "France Excellence Eiffel Scholarship",
+  "name_uz": "Eyfel a'lochilar stipendiyasi (France Excellence Eiffel)",
+  "website": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+  "provider": "French Ministry for Europe and Foreign Affairs (Campus France)",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Arizani talaba emas, fransuz OTMi topshiradi: Campus France arizalarni qabul qilish muddati — 2027-yil 6-yanvar; natijalar 2027-yil 12-apreldan. Har yili: oktabrda ochiladi, yanvar boshida yopiladi (OTMning ichki muddati ertaroq — noyabr/dekabr).",
+  "value": {
+   "value_text": "Institutions submit by 6 Jan 2027; results from 12 Apr 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-06",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+    "quote": "Deadline for the reception of applications by Campus France: January 6, 2027 included .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "France Excellence Eiffel Scholarship",
+  "name_uz": "Eyfel a'lochilar stipendiyasi (France Excellence Eiffel)",
+  "website": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+  "provider": "French Ministry for Europe and Foreign Affairs (Campus France)",
+  "recurring": true,
+  "attribute": "selection_process",
+  "value_uz": "Talaba fransuz OTMiga hujjat topshiradi; OTM nomzodni tanlab Campus France'ga yuboradi; 3 qo'mitali komissiya: akademik natijalar, OTMning xalqaro siyosati, nomzodning loyihasi bo'yicha baholaydi.",
+  "value": {
+   "value_text": "Nominated by French institution; committee review",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+    "quote": "Only applications submitted by French higher education institutions are accepted.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "France Excellence Scholarship (French Embassy in Uzbekistan)",
+  "name_uz": "Fransiya elchixonasining «France Excellence» stipendiyasi (O'zbekiston)",
+  "website": "https://www.ouzbekistan.campusfrance.org/grant-france-excellence",
+  "provider": "Embassy of France in Uzbekistan",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Fransiyaning O'zbekistondagi elchixonasi (Fransiya hukumati stipendiyasi, sobiq BGF); Campus France O'zbekiston.",
+  "value": {
+   "value_text": "Embassy of France in Uzbekistan",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ouzbekistan.campusfrance.org/grant-france-excellence",
+    "quote": "Стипендия Посольства «France Excellence» (прежняя программа BGF – bourse du gouvernement français) присуждается на конкурсной основе студентам, желающим поступить в магистратуру во Франции",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "France Excellence Scholarship (French Embassy in Uzbekistan)",
+  "name_uz": "Fransiya elchixonasining «France Excellence» stipendiyasi (O'zbekiston)",
+  "website": "https://www.ouzbekistan.campusfrance.org/grant-france-excellence",
+  "provider": "Embassy of France in Uzbekistan",
+  "recurring": true,
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://www.ouzbekistan.campusfrance.org/grant-france-excellence",
+  "value": {
+   "value_text": "https://www.ouzbekistan.campusfrance.org/grant-france-excellence",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ouzbekistan.campusfrance.org/grant-france-excellence",
+    "quote": "Программа позволяет талантливым студентам получить стипендию на один учебный год.",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "France Excellence Scholarship (French Embassy in Uzbekistan)",
+  "name_uz": "Fransiya elchixonasining «France Excellence» stipendiyasi (O'zbekiston)",
+  "website": "https://www.ouzbekistan.campusfrance.org/grant-france-excellence",
+  "provider": "Embassy of France in Uzbekistan",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liqqa yaqin: oylik stipendiya, ikki tomonlama aviachipta, talabalar sug'urtasi (28 yoshgacha), viza yig'imidan ozod qilish, CROUS yotoqxonasida joy olishda yordam.",
+  "value": {
+   "value_text": "full",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ouzbekistan.campusfrance.org/grant-france-excellence",
+    "quote": "ежемесячная стипендия на период обучения; авиабилет в две стороны; студенческая страховка (для лиц, не достигших 28 лет); освобождение от оплаты визового сбора",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "France Excellence Scholarship (French Embassy in Uzbekistan)",
+  "name_uz": "Fransiya elchixonasining «France Excellence» stipendiyasi (O'zbekiston)",
+  "website": "https://www.ouzbekistan.campusfrance.org/grant-france-excellence",
+  "provider": "Embassy of France in Uzbekistan",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Oylik stipendiya (miqdori har yilgi e'londa belgilanadi; Fransiya hukumati stipendiyalari odatda oyiga ~700–1 100 EUR) — 1 o'quv yili uchun, aviachipta va sug'urta bilan.",
+  "value": {
+   "value_text": "Monthly stipend for one academic year (amount set in annual call)",
+   "number_min": null,
+   "number_max": null,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ouzbekistan.campusfrance.org/grant-france-excellence",
+    "quote": "ежемесячная стипендия на период обучения",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "France Excellence Scholarship (French Embassy in Uzbekistan)",
+  "name_uz": "Fransiya elchixonasining «France Excellence» stipendiyasi (O'zbekiston)",
+  "website": "https://www.ouzbekistan.campusfrance.org/grant-france-excellence",
+  "provider": "Embassy of France in Uzbekistan",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Faqat magistratura (bakalavr, aspirantura, doktorantura uchun emas).",
+  "value": {
+   "value_text": "master",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ouzbekistan.campusfrance.org/grant-france-excellence",
+    "quote": "Данная стипендия не может быть получена для обучения на бакалавриате, аспирантуре и докторантуре .",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "France Excellence Scholarship (French Embassy in Uzbekistan)",
+  "name_uz": "Fransiya elchixonasining «France Excellence» stipendiyasi (O'zbekiston)",
+  "website": "https://www.ouzbekistan.campusfrance.org/grant-france-excellence",
+  "provider": "Embassy of France in Uzbekistan",
+  "recurring": true,
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha yo'nalishlar.",
+  "value": {
+   "value_text": "all",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ouzbekistan.campusfrance.org/grant-france-excellence",
+    "quote": "Студенты могут поступить на любую специальность из предложенных во французских университетах.",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "France Excellence Scholarship (French Embassy in Uzbekistan)",
+  "name_uz": "Fransiya elchixonasining «France Excellence» stipendiyasi (O'zbekiston)",
+  "website": "https://www.ouzbekistan.campusfrance.org/grant-france-excellence",
+  "provider": "Embassy of France in Uzbekistan",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — maxsus O'zbekiston fuqarolari uchun.",
+  "value": {
+   "value_text": "Uzbek citizens",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.ouzbekistan.campusfrance.org/grant-france-excellence",
+    "quote": "Национальность: в программе могут принять участие кандидаты с узбекским гражданством .",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "France Excellence Scholarship (French Embassy in Uzbekistan)",
+  "name_uz": "Fransiya elchixonasining «France Excellence» stipendiyasi (O'zbekiston)",
+  "website": "https://www.ouzbekistan.campusfrance.org/grant-france-excellence",
+  "provider": "Embassy of France in Uzbekistan",
+  "recurring": true,
+  "attribute": "min_ielts",
+  "value_uz": "Til darajasi kamida B2 (ayrim yo'nalishlarda C1): frantsuz tili uchun DELF/DALF/TCF/TEF, ingliz tili uchun IELTS/TOEFL/TOEIC. B2 ≈ IELTS 5.5–6.5.",
+  "value": {
+   "value_text": "B2 minimum (IELTS ~5.5-6.5)",
+   "number_min": 5.5,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ouzbekistan.campusfrance.org/grant-france-excellence",
+    "quote": "документ, подтверждающий уровень владения языком не ниже B2, при этом для некоторых специальностей уровень C1 может быть обязательным",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "France Excellence Scholarship (French Embassy in Uzbekistan)",
+  "name_uz": "Fransiya elchixonasining «France Excellence» stipendiyasi (O'zbekiston)",
+  "website": "https://www.ouzbekistan.campusfrance.org/grant-france-excellence",
+  "provider": "Embassy of France in Uzbekistan",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "Qabul e'loni Fransiya elchixonasi saytida noyabr–mart oralig'ida chiqadi; aniq muddat yillik e'londa. Har yili. Taxminiy keyingi muddat: 2027-yil mart.",
+  "value": {
+   "value_text": "Call published Nov-Mar each year",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-03-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ouzbekistan.campusfrance.org/grant-france-excellence",
+    "quote": "объявление об открытии приема заявок может быть опубликовано на сайте Посольства Франции в Узбекистане с ноября по март.",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "France Excellence Scholarship (French Embassy in Uzbekistan)",
+  "name_uz": "Fransiya elchixonasining «France Excellence» stipendiyasi (O'zbekiston)",
+  "website": "https://www.ouzbekistan.campusfrance.org/grant-france-excellence",
+  "provider": "Embassy of France in Uzbekistan",
+  "recurring": true,
+  "attribute": "required_documents",
+  "value_uz": "Motivatsion xat, CV, oxirgi diplom va baholar varaqasi (notarial tarjima bilan), B2 til sertifikati, qabul (yoki kutilayotgan qabul) hujjati.",
+  "value": {
+   "value_text": "Motivation letter, CV, diploma+transcript, B2 certificate",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Motivation letter",
+    "CV",
+    "Last diploma + transcripts with notarised translations",
+    "Language certificate B2+ (DELF/DALF/TCF/TEF or IELTS/TOEFL)",
+    "Admission or pending admission to a French master's"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ouzbekistan.campusfrance.org/grant-france-excellence",
+    "quote": "Требуемые документы мотивационное письмо; CV (Резюме); последний полученный диплом и копия зачетной книжки с оценками за весь период обучения и их нотариально заверенные переводы",
+    "language": "ru"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "Paris-Saclay International Master's Scholarships",
+  "name_uz": "Parij-Sakle xalqaro magistratura stipendiyasi",
+  "website": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+  "provider": "Université Paris-Saclay",
+  "recurring": true,
+  "university": "Paris-Saclay University",
+  "attribute": "provider",
+  "value_uz": "Parij-Sakle universiteti.",
+  "value": {
+   "value_text": "Université Paris-Saclay",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+    "quote": "The international master’s scholarship is 10 000 euros per year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "Paris-Saclay International Master's Scholarships",
+  "name_uz": "Parij-Sakle xalqaro magistratura stipendiyasi",
+  "website": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+  "provider": "Université Paris-Saclay",
+  "recurring": true,
+  "university": "Paris-Saclay University",
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+  "value": {
+   "value_text": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+    "quote": "All master’s programs of Université Paris-Saclay are eligible except vocational programs",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "Paris-Saclay International Master's Scholarships",
+  "name_uz": "Parij-Sakle xalqaro magistratura stipendiyasi",
+  "website": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+  "provider": "Université Paris-Saclay",
+  "recurring": true,
+  "university": "Paris-Saclay University",
+  "attribute": "amount",
+  "value_uz": "Yiliga 10 000 EUR (sentyabr–iyun oylik) + sayohat/viza uchun yiliga 900 EUR gacha; M2 uchun avtomatik uzaytiriladi.",
+  "value": {
+   "value_text": "EUR 10,000/year + up to EUR 900 travel",
+   "number_min": 10000,
+   "number_max": 10900,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+    "quote": "The international master’s scholarship is 10 000 euros per year.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+    "quote": "A yearly flat fee of up to 900 euros supporting travel and visa costs is paid to each laureate.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "Paris-Saclay International Master's Scholarships",
+  "name_uz": "Parij-Sakle xalqaro magistratura stipendiyasi",
+  "website": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+  "provider": "Université Paris-Saclay",
+  "recurring": true,
+  "university": "Paris-Saclay University",
+  "attribute": "coverage",
+  "value_uz": "Qisman: yashash uchun 10 000 EUR/yil (o'qish to'lovi past/ozod qilinadi).",
+  "value": {
+   "value_text": "partial",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "partial"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+    "quote": "The international master’s scholarship is 10 000 euros per year.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "Paris-Saclay International Master's Scholarships",
+  "name_uz": "Parij-Sakle xalqaro magistratura stipendiyasi",
+  "website": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+  "provider": "Université Paris-Saclay",
+  "recurring": true,
+  "university": "Paris-Saclay University",
+  "attribute": "eligible_levels",
+  "value_uz": "Magistratura (M1 va M2).",
+  "value": {
+   "value_text": "master",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+    "quote": "Both M1 (first year of master’s) and M2 (second year of master’s) are eligible.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "Paris-Saclay International Master's Scholarships",
+  "name_uz": "Parij-Sakle xalqaro magistratura stipendiyasi",
+  "website": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+  "provider": "Université Paris-Saclay",
+  "recurring": true,
+  "university": "Paris-Saclay University",
+  "attribute": "eligible_fields",
+  "value_uz": "Barcha akademik yo'nalishlar (kasbiy/apprentissage dasturlaridan tashqari).",
+  "value": {
+   "value_text": "all",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+    "quote": "All academic fields are eligible.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "Paris-Saclay International Master's Scholarships",
+  "name_uz": "Parij-Sakle xalqaro magistratura stipendiyasi",
+  "website": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+  "provider": "Université Paris-Saclay",
+  "recurring": true,
+  "university": "Paris-Saclay University",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — xorijiy fuqarolar (30 yoshgacha, Fransiyada avval o'qimagan, boshqa >600 EUR/oy moliyalashtirishsiz).",
+  "value": {
+   "value_text": "Foreign nationals under 30, first enrolment in France",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+    "quote": "Students of foreign nationality meeting the following cumulative criteria are eligible to apply",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "Paris-Saclay International Master's Scholarships",
+  "name_uz": "Parij-Sakle xalqaro magistratura stipendiyasi",
+  "website": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+  "provider": "Université Paris-Saclay",
+  "recurring": true,
+  "university": "Paris-Saclay University",
+  "attribute": "selection_process",
+  "value_uz": "Avval Paris-Saclay magistraturasiga stipendiya muddatigacha ariza (odatda yanvar o'rtasidan ochiladi); dastur koordinatorlari qabul qilinganlar orasidan nomzodlarni tanlaydi. Eiffel bilan birga berilmaydi.",
+  "value": {
+   "value_text": "Apply to master before scholarship deadline; coordinators select",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+    "quote": "However, only students who have applied and have been admitted before the set deadline for the international master’s scholarship program can be selected by course coordinators.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "Sciences Po Émile Boutmy Scholarship",
+  "name_uz": "Sciences Po Emil Butmi stipendiyasi",
+  "website": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+  "provider": "Sciences Po",
+  "recurring": true,
+  "university": "Sciences Po",
+  "attribute": "provider",
+  "value_uz": "Sciences Po (Parij).",
+  "value": {
+   "value_text": "Sciences Po",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+    "quote": "The Émile Boutmy scholarship is awarded to students arriving at Sciences Po for their first year of studies .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "Sciences Po Émile Boutmy Scholarship",
+  "name_uz": "Sciences Po Emil Butmi stipendiyasi",
+  "website": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+  "provider": "Sciences Po",
+  "recurring": true,
+  "university": "Sciences Po",
+  "attribute": "official_url",
+  "value_uz": "Rasmiy sahifa: https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+  "value": {
+   "value_text": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+    "quote": "Amount and length of the scholarship",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "Sciences Po Émile Boutmy Scholarship",
+  "name_uz": "Sciences Po Emil Butmi stipendiyasi",
+  "website": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+  "provider": "Sciences Po",
+  "recurring": true,
+  "university": "Sciences Po",
+  "attribute": "coverage",
+  "value_uz": "O'qish to'lovidan ozod qilish (to'liq yoki qisman).",
+  "value": {
+   "value_text": "tuition",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "tuition"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+    "quote": "The Émile Boutmy scholarship entitles students to either a total exemption or an exemption of €9,500 from tuition fees.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "Sciences Po Émile Boutmy Scholarship",
+  "name_uz": "Sciences Po Emil Butmi stipendiyasi",
+  "website": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+  "provider": "Sciences Po",
+  "recurring": true,
+  "university": "Sciences Po",
+  "attribute": "amount",
+  "value_uz": "Bakalavr: to'lovdan to'liq ozod qilish yoki 9 500 EUR chegirma; magistratura: 2 yilning har biri uchun 18 500 EUR chegirma.",
+  "value": {
+   "value_text": "Bachelor: full or EUR 9,500 exemption; Master: EUR 18,500/year",
+   "number_min": 9500,
+   "number_max": 18500,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+    "quote": "The Émile Boutmy scholarship entitles the recipient to a €18,500 exemption from tuition fees for each of the two years of the Master's programme.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "Sciences Po Émile Boutmy Scholarship",
+  "name_uz": "Sciences Po Emil Butmi stipendiyasi",
+  "website": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+  "provider": "Sciences Po",
+  "recurring": true,
+  "university": "Sciences Po",
+  "attribute": "eligible_levels",
+  "value_uz": "Bakalavr (1-kurs) va 2 yillik magistratura.",
+  "value": {
+   "value_text": "bachelor, master",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "bachelor",
+    "master"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+    "quote": "who have been admitted to the Undergraduate or Master's programme.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "Sciences Po Émile Boutmy Scholarship",
+  "name_uz": "Sciences Po Emil Butmi stipendiyasi",
+  "website": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+  "provider": "Sciences Po",
+  "recurring": true,
+  "university": "Sciences Po",
+  "attribute": "eligible_fields",
+  "value_uz": "Sciences Po dasturlari: ijtimoiy-siyosiy fanlar, xalqaro munosabatlar, huquq, iqtisod.",
+  "value": {
+   "value_text": "Sciences Po programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "social_sciences",
+    "law",
+    "business",
+    "humanities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+    "quote": "who have been admitted to the Undergraduate or Master's programme.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "FR",
+  "name": "Sciences Po Émile Boutmy Scholarship",
+  "name_uz": "Sciences Po Emil Butmi stipendiyasi",
+  "website": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+  "provider": "Sciences Po",
+  "recurring": true,
+  "university": "Sciences Po",
+  "attribute": "open_to_uzbek",
+  "value_uz": "Ha — EI dan tashqari davlat fuqarolari (oila soliqni EIda to'lamasa), Sciences Po'ga birinchi marta ariza beruvchilar.",
+  "value": {
+   "value_text": "Non-EU first-time applicants",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": true
+  },
+  "sources": [
+   {
+    "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+    "quote": "first time applicants to Sciences Po , from a non-European Union state , whose household does not file taxes within the European Union",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "FR",
+  "attribute": "country_scholarships",
+  "value_uz": "Asosiy stipendiyalar: France Excellence Eiffel (magistratura 1 181 EUR/oy, PhD 1 700 EUR/oy; ariza OTM orqali, yanvar boshida); Fransiya elchixonasining O'zbekiston uchun «France Excellence» stipendiyasi (magistratura, oylik stipendiya + aviachipta + sug'urta); universitet stipendiyalari: Paris-Saclay IMSP (10 000 EUR/yil), Sciences Po Émile Boutmy, IDEX stipendiyalari.",
+  "value": {
+   "value_text": "Eiffel; France Excellence (Embassy in Uzbekistan); university scholarships",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "France Excellence Eiffel",
+    "France Excellence (French Embassy in Uzbekistan)",
+    "Paris-Saclay International Master's Scholarships",
+    "Sciences Po Émile Boutmy"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ouzbekistan.campusfrance.org/grant-france-excellence",
+    "quote": "Стипендия Посольства «France Excellence» (прежняя программа BGF – bourse du gouvernement français) присуждается на конкурсной основе студентам, желающим поступить в магистратуру во Франции",
+    "language": "ru"
+   },
+   {
+    "url": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+    "quote": "France Excellence Eiffel scholarship program",
+    "language": "en"
+   }
+  ]
+ }
+]

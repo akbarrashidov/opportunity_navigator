@@ -1,0 +1,2190 @@
+[
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Khalifa University of Science and Technology",
+  "name_uz": "Xalifa fan va texnologiya universiteti",
+  "city": "Abu Dhabi",
+  "website": "https://www.ku.ac.ae/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy qabul sahifasi: https://www.ku.ac.ae/bachelor/ (xalqaro talabalar KU portali orqali topshiradi).",
+  "value": {
+   "value_text": "https://www.ku.ac.ae/bachelor/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ku.ac.ae/bachelor/",
+    "quote": "All international students should use the KU web portal to apply.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Khalifa University of Science and Technology",
+  "name_uz": "Xalifa fan va texnologiya universiteti",
+  "city": "Abu Dhabi",
+  "website": "https://www.ku.ac.ae/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 147-o'rin (QS 2026 da 177-o'rin) – BAAdagi eng yuqori o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 147,
+   "number_max": 147,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Khalifa_University",
+    "quote": "In the QS World University Rankings 2027, released in June 2026, it was placed 147th globally",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Khalifa University of Science and Technology",
+  "name_uz": "Xalifa fan va texnologiya universiteti",
+  "city": "Abu Dhabi",
+  "website": "https://www.ku.ac.ae/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, IT/kompyuter fanlari, tabiiy fanlar (matematika, fizika, biologiya, yer fanlari), tibbiyot va sog'liqni saqlash.",
+  "value": {
+   "value_text": "Engineering, computing/IT, natural sciences, medicine & health sciences.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ku.ac.ae/bachelor/",
+    "quote": "Bachelor of Science in Computer Engineering B.Sc. In Robotics And Artificial Intelligence (AI) (New) Bachelor of Science in Computer Science",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ku.ac.ae/?p=117840",
+    "quote": "Medicine College of Medicine & Health Sciences Medicine, Biomedical Sciences, Nursing",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Khalifa University of Science and Technology",
+  "name_uz": "Xalifa fan va texnologiya universiteti",
+  "city": "Abu Dhabi",
+  "website": "https://www.ku.ac.ae/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (EN): Aerokosmik, Kimyo, Qurilish, Elektr, Mexanika, Energetika, Neft muhandisligi; Kompyuter muhandisligi; Robototexnika va sun'iy intellekt; Kompyuter fanlari (AI, kiberxavfsizlik); Amaliy matematika, statistika va ma'lumotlar fani; Biotibbiyot muhandisligi; Hujayra va molekulyar biologiya; Yer va sayyora fanlari. Magistratura/PhD: muhandislik va fanlar bo'yicha MSc/PhD.",
+  "value": {
+   "value_text": "English-taught BSc programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Aerospace Engineering (EN)",
+    "BSc Chemical Engineering (EN)",
+    "BSc Civil Engineering (EN)",
+    "BSc Electrical Engineering (EN)",
+    "BSc Mechanical Engineering (EN)",
+    "BSc Petroleum Engineering (EN)",
+    "BSc Energy Engineering (EN)",
+    "BSc Computer Engineering (EN)",
+    "BSc Robotics and Artificial Intelligence (EN)",
+    "BSc Computer Science (EN)",
+    "BSc Applied Mathematics, Statistics and Data Science (EN)",
+    "BSc Biomedical Engineering (EN)",
+    "BSc Cell and Molecular Biology (EN)",
+    "BSc Earth and Planetary Sciences (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ku.ac.ae/bachelor/",
+    "quote": "College of Engineering and Physical Sciences Bachelor of Science in Aerospace Engineering Bachelor of Science in Chemical Engineering Bachelor of Science in Civil Engineering Bachelor of Science in Electrical Engineering",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ku.ac.ae/bachelor/",
+    "quote": "Bachelor of Science in Biomedical Engineering Bachelor of Science in Cell and Molecular Biology",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Khalifa University of Science and Technology",
+  "name_uz": "Xalifa fan va texnologiya universiteti",
+  "city": "Abu Dhabi",
+  "website": "https://www.ku.ac.ae/",
+  "attribute": "tuition",
+  "value_uz": "O'qish narxi kredit soati bo'yicha: bakalavr 2 500 AED/kredit (~81 250 AED/yil), magistratura 5 000 AED/kredit (~155 000 AED, 1 yil), PhD 6 666 AED/kredit (~95 000–100 000 AED/yil). Ko'pchilik xalqaro talabalar grant (25–100%) oladi.",
+  "value": {
+   "value_text": "BSc AED 2,500/credit (~AED 81,250/yr); MSc AED 5,000/credit (~AED 155,000); PhD AED 6,666/credit (~AED 95,000-100,000/yr).",
+   "number_min": 81250,
+   "number_max": 155000,
+   "unit": "AED/year",
+   "currency": "AED",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ku.ac.ae/?p=101609",
+    "quote": "Bachelor of Science (BSc): AED 2,500 per credit hour Master's (MSc): AED 5,000 per credit hour Doctor of Philosophy (PhD): AED 6,666 per credit hour",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ku.ac.ae/?p=101609",
+    "quote": "Bachelor of Science (BSc) 81,250 AED 4 Years",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Khalifa University of Science and Technology",
+  "name_uz": "Xalifa fan va texnologiya universiteti",
+  "city": "Abu Dhabi",
+  "website": "https://www.ku.ac.ae/",
+  "attribute": "university_scholarships",
+  "value_uz": "Xalqaro bakalavrlar uchun: Prezident granti (to'liq, CGPA ≥3.3 da 100% o'qish to'lovi; 3.0–3.29 da 75%); KU qisman granti (CGPA ≥3.0 da 50–75%); o'z hisobidan o'qiganlar uchun 1-kursdan keyin CGPA ≥3.8 bo'lsa 20–30%.",
+  "value": {
+   "value_text": "International UG: President's Scholarship (full; 100% tuition at CGPA ≥3.3, 75% at 3.0-3.29); KU partial scholarship (50-75% at CGPA ≥3.0); self-pay scholarship 20-30% if first-year CGPA ≥3.8.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "President's Scholarship (100% tuition)",
+    "Khalifa University Scholarship (partial)",
+    "Self-pay Scholarship (20-30%)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ku.ac.ae/bachelor/",
+    "quote": "A limited number of full scholarships are available for international students with outstanding academic performance and personal qualities.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ku.ac.ae/bachelor/",
+    "quote": "International with CGPA >= 3.3 100% of tuition fees 100% of tuition fees International with CGPA 3.0 –3.29 75% of tuition fees 75% of tuition fees",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Khalifa University of Science and Technology",
+  "name_uz": "Xalifa fan va texnologiya universiteti",
+  "city": "Abu Dhabi",
+  "website": "https://www.ku.ac.ae/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: 12-sinf (o'rta maktab) yoki ekvivalenti, tan olingan dastur bo'yicha; xalqaro maktablar uchun ekvivalentlik sertifikati; Khalifa University qabul testi (KUAT – matematika/fanlar), ingliz tili sertifikati (IELTS/TOEFL/EmSAT). Tanlov raqobatli.",
+  "value": {
+   "value_text": "UG: Grade 12 or equivalent from recognised curriculum, equivalency certificate, KU Admission Test, English proficiency; competitive.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ku.ac.ae/?p=117840",
+    "quote": "Successful completion of Grade 12 or equivalent → Must be from a recognised curriculum → Equivalency certificate required for private UAE & international schools",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Khalifa University of Science and Technology",
+  "name_uz": "Xalifa fan va texnologiya universiteti",
+  "city": "Abu Dhabi",
+  "website": "https://www.ku.ac.ae/",
+  "attribute": "application_deadlines",
+  "value_uz": "Asosiy qabul – kuzgi (sentyabr). Kuz 2026 uchun ariza muddati 2026-yil 2-mart edi; ariza oktyabr oxirida ochiladi. Kuz 2027 muddati odatda mart boshida bo'ladi (rasmiy saytdan tekshiring).",
+  "value": {
+   "value_text": "Main Fall intake; Fall 2026 deadline 2 March 2026 (applications open late October).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-03-02",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ku.ac.ae/?p=117840",
+    "quote": "The application will close on 2 March 2026 - Apply before this date to be considered for admission.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Mohamed bin Zayed University of Artificial Intelligence",
+  "name_uz": "Muhammad bin Zayed sun'iy intellekt universiteti (MBZUAI)",
+  "city": "Abu Dhabi",
+  "website": "https://mbzuai.ac.ae/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy qabul sahifasi: https://mbzuai.ac.ae/study/admissions/",
+  "value": {
+   "value_text": "https://mbzuai.ac.ae/study/admissions/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mohamed_bin_Zayed_University_of_Artificial_Intelligence",
+    "quote": "It was granted a university license by the UAE Ministry of Education in April 2020.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Mohamed bin Zayed University of Artificial Intelligence",
+  "name_uz": "Muhammad bin Zayed sun'iy intellekt universiteti (MBZUAI)",
+  "city": "Abu Dhabi",
+  "website": "https://mbzuai.ac.ae/",
+  "attribute": "fields_offered",
+  "value_uz": "IT (sun'iy intellekt, kompyuter fanlari, kompyuter ko'rish, mashinali o'qitish, NLP, robototexnika), tabiiy fanlar (statistika va ma'lumotlar fani, hisoblash biologiyasi), muhandislik va biznes (bakalavr AI dasturi yo'nalishlari).",
+  "value": {
+   "value_text": "AI-focused: IT/computer science, natural sciences (statistics & data science), engineering & business tracks of BSc AI.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "it",
+    "natural_sciences",
+    "engineering",
+    "business"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mohamed_bin_Zayed_University_of_Artificial_Intelligence",
+    "quote": "MBZUAI provides undergraduate, master's, and Ph.D. programs in artificial intelligence, computer science, computer vision, machine learning , natural language processing , robotics, and statistics & data science.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mohamed_bin_Zayed_University_of_Artificial_Intelligence",
+    "quote": "The first undergraduate program at MBZUAI, the \"Bachelor of Science in Artificial Intelligence (Engineering/Business)\" degree program, was introduced in March 2025.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Mohamed bin Zayed University of Artificial Intelligence",
+  "name_uz": "Muhammad bin Zayed sun'iy intellekt universiteti (MBZUAI)",
+  "city": "Abu Dhabi",
+  "website": "https://mbzuai.ac.ae/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (EN): BSc Artificial Intelligence (Engineering / Business). Magistratura (EN): MSc Computer Science, Computer Vision, Machine Learning, Natural Language Processing, Robotics, Statistics and Data Science, Computational Biology; Master in Applied AI (pullik). PhD (EN): xuddi shu yo'nalishlarda.",
+  "value": {
+   "value_text": "English-taught AI programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Artificial Intelligence – Engineering/Business (EN)",
+    "MSc Computer Science (EN)",
+    "MSc Computer Vision (EN)",
+    "MSc Machine Learning (EN)",
+    "MSc Natural Language Processing (EN)",
+    "MSc Robotics (EN)",
+    "MSc Statistics and Data Science (EN)",
+    "Master in Applied Artificial Intelligence (EN, fee-based)",
+    "PhD Machine Learning (EN)",
+    "PhD Computer Vision (EN)",
+    "PhD Natural Language Processing (EN)",
+    "PhD Robotics (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://greatyop.com/mohamed-bin-zayed-university-scholarship",
+    "quote": "Master’s: Master in Applied Artificial Intelligence (MAAI), MSc in Computer Science, MSc in Computational Biology (pending regulatory approval), MSc in Computer Vision, MSc in Machine Learning, MSc in Natural Language Processing, MSc in Robotics, MSc in Statistics and Data Science.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Mohamed bin Zayed University of Artificial Intelligence",
+  "name_uz": "Muhammad bin Zayed sun'iy intellekt universiteti (MBZUAI)",
+  "city": "Abu Dhabi",
+  "website": "https://mbzuai.ac.ae/",
+  "attribute": "tuition",
+  "value_uz": "Grant oluvchilar uchun o'qish to'lovi 100% qoplanadi (PhD – 1-yil universitet, keyin ilmiy rahbar hisobidan). MSc uchun moliyalashtirish avtomatik emas (ilmiy/o'qituvchi assistentligi orqali). Master in Applied AI (MAAI) – pullik dastur (narxi rasmiy saytda).",
+  "value": {
+   "value_text": "Funded students: 100% tuition covered. MSc funding not automatic (via faculty-sponsored assistantship). MAAI is fee-based.",
+   "number_min": 0,
+   "number_max": 0,
+   "unit": "AED/year",
+   "currency": "AED",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://greatyop.com/mohamed-bin-zayed-university-scholarship",
+    "quote": "100% tuition coverage for funded students.",
+    "language": "en"
+   },
+   {
+    "url": "https://greatyop.com/mohamed-bin-zayed-university-scholarship",
+    "quote": "For MSc students, funding is not automatic; it is secured through a faculty-sponsored research or teaching assistantship or an approved government scholarship for UAE nationals.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Mohamed bin Zayed University of Artificial Intelligence",
+  "name_uz": "Muhammad bin Zayed sun'iy intellekt universiteti (MBZUAI)",
+  "city": "Abu Dhabi",
+  "website": "https://mbzuai.ac.ae/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampus yotoqxonasi (Masdar City) yoki uy-joy yordami grant paketiga kiradi; xalqaro talabalar uchun oylik stipendiya MSc 15 500 AED, PhD 17 500 AED (uy-joy shundan to'lanadi).",
+  "value": {
+   "value_text": "On-campus housing or housing support included for funded students; stipend MSc AED 15,500/PhD AED 17,500 per month.",
+   "number_min": 0,
+   "number_max": 0,
+   "unit": "AED/month",
+   "currency": "AED",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://greatyop.com/mohamed-bin-zayed-university-scholarship",
+    "quote": "Monthly stipend : International and UAE resident students: MSc AED 15,500 ; PhD AED 17,500 .",
+    "language": "en"
+   },
+   {
+    "url": "https://greatyop.com/mohamed-bin-zayed-university-scholarship",
+    "quote": "On-campus housing or housing support.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Mohamed bin Zayed University of Artificial Intelligence",
+  "name_uz": "Muhammad bin Zayed sun'iy intellekt universiteti (MBZUAI)",
+  "city": "Abu Dhabi",
+  "website": "https://mbzuai.ac.ae/",
+  "attribute": "university_scholarships",
+  "value_uz": "MBZUAI graduate grant: 100% o'qish to'lovi, oylik stipendiya (xalqaro: MSc 15 500 AED, PhD 17 500 AED), uy-joy, tibbiy sug'urta, viza, yiliga 1 marta aviachipta. Bakalavrlar uchun meritga asoslangan to'liq grantlar.",
+  "value": {
+   "value_text": "Graduate scholarship: full tuition, monthly stipend (intl MSc AED 15,500, PhD AED 17,500), housing, insurance, visa, annual flight.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MBZUAI Graduate Scholarship (full)",
+    "Undergraduate merit scholarships"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://greatyop.com/mohamed-bin-zayed-university-scholarship",
+    "quote": "Monthly stipend : International and UAE resident students: MSc AED 15,500 ; PhD AED 17,500 .",
+    "language": "en"
+   },
+   {
+    "url": "https://propakistani.pk/edunation/?p=6678",
+    "quote": "Receive one return airfare to your home country each year. Receive health insurance during the approved funding period.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mohamed_bin_Zayed_University_of_Artificial_Intelligence",
+    "quote": "The university provides graduate students with a full scholarship support package, including a monthly stipend, health insurance, and accommodations",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Mohamed bin Zayed University of Artificial Intelligence",
+  "name_uz": "Muhammad bin Zayed sun'iy intellekt universiteti (MBZUAI)",
+  "city": "Abu Dhabi",
+  "website": "https://mbzuai.ac.ae/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura/PhD: tegishli STEM bakalavr (PhD uchun bakalavr+magistr), CGPA kamida 3.0 yoki 3.5 (4.0 shkala, dasturga qarab), ingliz tili sertifikati (IELTS ~6.5), CV, motivatsion xat, 2–3 tavsiyanoma, PhD uchun ilmiy reja; onlayn skrining imtihoni va texnik intervyu; ariza to'lovi 200 AED.",
+  "value": {
+   "value_text": "MSc/PhD: relevant STEM degree, min CGPA 3.0 or 3.5/4.0, English certificate, CV, SOP, 2-3 references, research statement (PhD), screening exam + technical interview, AED 200 fee.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://greatyop.com/mohamed-bin-zayed-university-scholarship",
+    "quote": "Have a minimum CGPA of 3.0 or 3.5 (on a 4.0 scale) depending on the programme.",
+    "language": "en"
+   },
+   {
+    "url": "https://greatyop.com/mohamed-bin-zayed-university-scholarship",
+    "quote": "Pass the screening exam and, if shortlisted, a technical interview (for most programs).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Mohamed bin Zayed University of Artificial Intelligence",
+  "name_uz": "Muhammad bin Zayed sun'iy intellekt universiteti (MBZUAI)",
+  "city": "Abu Dhabi",
+  "website": "https://mbzuai.ac.ae/",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuz 2027 magistratura/PhD: ariza 2026-yil 7-sentyabrda ochiladi, yakuniy muddat 2026-yil 15-dekabr (17:00 GST); natijalar 2027-yil 31-mart. Har yili dekabr.",
+  "value": {
+   "value_text": "Fall 2027 graduate intake: final deadline 15 Dec 2026; decisions 31 Mar 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://greatyop.com/mohamed-bin-zayed-university-scholarship",
+    "quote": "All graduate programs except MSc & PhD Computational Biology 7 September 2026 (8 a.m. GST) 15 December 2026 (5 p.m. GST)",
+    "language": "en"
+   },
+   {
+    "url": "https://propakistani.pk/edunation/?p=6678",
+    "quote": "Final Application Deadline: December 15, 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "New York University Abu Dhabi",
+  "name_uz": "Nyu-York universiteti Abu-Dabi (NYUAD)",
+  "city": "Abu Dhabi",
+  "website": "https://nyuad.nyu.edu/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy qabul sahifasi: https://nyuad.nyu.edu/admissions (Common Application orqali).",
+  "value": {
+   "value_text": "https://nyuad.nyu.edu/admissions",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://bulletins.nyu.edu/undergraduate/abu-dhabi/admissions/",
+    "quote": "Students must apply using the Common Application.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "New York University Abu Dhabi",
+  "name_uz": "Nyu-York universiteti Abu-Dabi (NYUAD)",
+  "city": "Abu Dhabi",
+  "website": "https://nyuad.nyu.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "26 bakalavr yo'nalishi: san'at va gumanitar fanlar, muhandislik, tabiiy fanlar, ijtimoiy fanlar (iqtisod, siyosatshunoslik), biznes, IT (kompyuter fanlari), huquqshunoslik asoslari (Legal Studies).",
+  "value": {
+   "value_text": "26 majors across Arts & Humanities, Engineering, Science, Social Science.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "arts",
+    "humanities",
+    "engineering",
+    "natural_sciences",
+    "social_sciences",
+    "business",
+    "it",
+    "law"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nyuad.nyu.edu/en/academics/undergraduate/majors-and-minors.html",
+    "quote": "NYU Abu Dhabi offers 26 undergraduate majors across Arts and Humanities , Engineering , Science , and Social Science , and numerous multidisciplinary minors and specializations.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "New York University Abu Dhabi",
+  "name_uz": "Nyu-York universiteti Abu-Dabi (NYUAD)",
+  "city": "Abu Dhabi",
+  "website": "https://nyuad.nyu.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (EN, BA/BS): Computer Science, Computer Engineering, Electrical Engineering, Mechanical Engineering, Civil Engineering, Bioengineering, Economics, Business Organizations and Society, Political Science, Mathematics, Physics, Biology, Chemistry, Psychology, Interactive Media, Film and New Media, Legal Studies, Social Research and Public Policy.",
+  "value": {
+   "value_text": "English-taught undergraduate majors",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BS Computer Science (EN)",
+    "BS Computer Engineering (EN)",
+    "BS Electrical Engineering (EN)",
+    "BS Mechanical Engineering (EN)",
+    "BS Civil Engineering (EN)",
+    "BS Bioengineering (EN)",
+    "BA Economics (EN)",
+    "BA Business, Organizations and Society (EN)",
+    "BA Political Science (EN)",
+    "BS Mathematics (EN)",
+    "BS Physics (EN)",
+    "BS Biology (EN)",
+    "BS Chemistry (EN)",
+    "BA Psychology (EN)",
+    "BA Interactive Media (EN)",
+    "BA Legal Studies (EN)",
+    "BA Social Research and Public Policy (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nyuad.nyu.edu/en/academics/undergraduate/majors-and-minors.html",
+    "quote": "Computer Engineering Major Engineering Computer Science Major Science",
+    "language": "en"
+   },
+   {
+    "url": "https://nyuad.nyu.edu/en/academics/undergraduate/majors-and-minors.html",
+    "quote": "Economics Major Social Science",
+    "language": "en"
+   },
+   {
+    "url": "https://nyuad.nyu.edu/en/academics/undergraduate/majors-and-minors.html",
+    "quote": "Mechanical Engineering Major Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "New York University Abu Dhabi",
+  "name_uz": "Nyu-York universiteti Abu-Dabi (NYUAD)",
+  "city": "Abu Dhabi",
+  "website": "https://nyuad.nyu.edu/",
+  "attribute": "tuition",
+  "value_uz": "2026–2027: o'qish to'lovi 68 574 USD/yil; umumiy taxminiy xarajat (yotoqxona, ovqat, sug'urta, yo'l bilan) 90 434 USD. Moliyaviy yordam ehtiyojga qarab beriladi va ko'pincha xarajatning katta qismini qoplaydi.",
+  "value": {
+   "value_text": "2026-27 tuition USD 68,574; total cost of attendance USD 90,434; need-based aid.",
+   "number_min": 68574,
+   "number_max": 68574,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nyuad.nyu.edu/en/admissions/undergraduate/scholarships-and-financial-aid/cost-of-attendance.html",
+    "quote": "Tuition $68,574 Student Health Insurance *^ $2,416 Books and Supplies $1,730 Food* $5,800 Housing $6,000",
+    "language": "en"
+   },
+   {
+    "url": "https://nyuad.nyu.edu/en/admissions/undergraduate/scholarships-and-financial-aid/cost-of-attendance.html",
+    "quote": "Total Estimated Cost of Attendance $90,434",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "New York University Abu Dhabi",
+  "name_uz": "Nyu-York universiteti Abu-Dabi (NYUAD)",
+  "city": "Abu Dhabi",
+  "website": "https://nyuad.nyu.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Kampusda yashash (2026–27): yotoqxona ~6 000 USD/yil (~500 USD/oy), ovqat ~5 800 USD/yil.",
+  "value": {
+   "value_text": "Housing USD 6,000/yr (~USD 500/month); food USD 5,800/yr.",
+   "number_min": 500,
+   "number_max": 500,
+   "unit": "USD/month",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nyuad.nyu.edu/en/admissions/undergraduate/scholarships-and-financial-aid/cost-of-attendance.html",
+    "quote": "Food* $5,800 Housing $6,000",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "New York University Abu Dhabi",
+  "name_uz": "Nyu-York universiteti Abu-Dabi (NYUAD)",
+  "city": "Abu Dhabi",
+  "website": "https://nyuad.nyu.edu/",
+  "attribute": "university_scholarships",
+  "value_uz": "Moliyaviy yordam fuqarolikdan qat'i nazar barcha talabalar uchun ochiq; chet elliklarga grantlar oilaning moliyaviy ehtiyojiga qarab (CSS Profile asosida) beriladi va 4 yil davomida saqlanadi.",
+  "value": {
+   "value_text": "Need-based financial aid open to all regardless of citizenship (CSS Profile).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "NYUAD need-based financial aid"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://nyuad.nyu.edu/en/admissions/undergraduate/scholarships-and-financial-aid.html",
+    "quote": "NYU Abu Dhabi accepts applications for financial support from all students, regardless of citizenship.",
+    "language": "en"
+   },
+   {
+    "url": "https://nyuad.nyu.edu/en/admissions/undergraduate/scholarships-and-financial-aid.html",
+    "quote": "Financial Aid at NYUAD is based on a student's and family’s demonstrated financial need.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "New York University Abu Dhabi",
+  "name_uz": "Nyu-York universiteti Abu-Dabi (NYUAD)",
+  "city": "Abu Dhabi",
+  "website": "https://nyuad.nyu.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Common Application, maktab attestati va baholar, o'zi kiritgan akademik ma'lumot, tavsiyanomalar; 2026–2027 siklda SAT/ACT ixtiyoriy (test-optional); ingliz tili (IELTS 7.0 / TOEFL 100 tavsiya). Juda raqobatli.",
+  "value": {
+   "value_text": "Common App, school records, recommendation letters; test-optional 2026-27; highly selective.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://bulletins.nyu.edu/undergraduate/abu-dhabi/admissions/",
+    "quote": "NYU has extended the test-optional policy for the 2026-2027 cycle.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "New York University Abu Dhabi",
+  "name_uz": "Nyu-York universiteti Abu-Dabi (NYUAD)",
+  "city": "Abu Dhabi",
+  "website": "https://nyuad.nyu.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Early Decision I: 1-noyabr; Early Decision II: 1-yanvar; Regular Decision: 5-yanvar (natija 1-aprel), moliyaviy yordam arizasi 1-fevral. Kuz 2027 uchun keyingi asosiy muddat: 2027-01-05.",
+  "value": {
+   "value_text": "ED I Nov 1; ED II Jan 1; Regular Decision Jan 5 (financial aid Feb 1).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-05",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://bulletins.nyu.edu/undergraduate/abu-dhabi/admissions/",
+    "quote": "Regular Decision Application deadline: January 5 Decision: April 1 Financial Aid Application due: February 1",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "United Arab Emirates University",
+  "name_uz": "Birlashgan Arab Amirliklari universiteti (UAEU)",
+  "city": "Al Ain",
+  "website": "https://www.uaeu.ac.ae/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.uaeu.ac.ae/en/admission/ (xalqaro talabalar bo'limi: Program and Housing Rates).",
+  "value": {
+   "value_text": "https://www.uaeu.ac.ae/en/admission/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uaeu.ac.ae/en/student-services/iso/program_and_housing_rates.shtml",
+    "quote": "The housing Rate for undergraduate (international students) 5,000 per semester.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "United Arab Emirates University",
+  "name_uz": "Birlashgan Arab Amirliklari universiteti (UAEU)",
+  "city": "Al Ain",
+  "website": "https://www.uaeu.ac.ae/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 217-o'rin (QS 2026 da 229).",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 217,
+   "number_max": 217,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/United_Arab_Emirates_University",
+    "quote": "the 217th in the world in the 2027 QS World University Rankings",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/United_Arab_Emirates_University",
+    "quote": "QS World [ 7 ] 229 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "United Arab Emirates University",
+  "name_uz": "Birlashgan Arab Amirliklari universiteti (UAEU)",
+  "city": "Al Ain",
+  "website": "https://www.uaeu.ac.ae/",
+  "attribute": "fields_offered",
+  "value_uz": "Gumanitar va ijtimoiy fanlar, ta'lim, huquq, biznes va iqtisod, tabiiy fanlar, IT, muhandislik, oziq-ovqat va qishloq xo'jaligi (veterinariya), tibbiyot va sog'liqni saqlash fanlari.",
+  "value": {
+   "value_text": "Humanities & social sciences, education, law, business, science, IT, engineering, food & agriculture, medicine & health sciences.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "social_sciences",
+    "education",
+    "law",
+    "business",
+    "natural_sciences",
+    "it",
+    "engineering",
+    "agriculture",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uaeu.ac.ae/en/student-services/iso/program_and_housing_rates.shtml",
+    "quote": "Humanities & Social Sciences 120 1,900 200 Education 126 1,900 200 Law 130 1,900 200 Business & Economics 120 2.300 200 Science 120 2.500 200",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "United Arab Emirates University",
+  "name_uz": "Birlashgan Arab Amirliklari universiteti (UAEU)",
+  "city": "Al Ain",
+  "website": "https://www.uaeu.ac.ae/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (asosan EN, ba'zilari AR): Muhandislik (BSc), Kompyuter muhandisligi (BSc), Axborot texnologiyalari (BSc), Biznes va iqtisod (BBA), Fanlar (BSc), Huquq (LLB, arab tilida), Ta'lim, Gumanitar/ijtimoiy fanlar, Veterinariya (DVM), Sog'liqni saqlash fanlari. Magistratura/PhD: muhandislik, fanlar, biznes va boshqalar.",
+  "value": {
+   "value_text": "Undergraduate colleges open to internationals",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Engineering (EN)",
+    "BSc Computer Engineering (EN)",
+    "BSc Information Technology (EN)",
+    "Bachelor of Business & Economics (EN)",
+    "BSc Science programmes (EN)",
+    "Doctor of Veterinary Medicine (EN)",
+    "BSc Health Sciences (EN)",
+    "LLB Law (AR)",
+    "Bachelor Education",
+    "Bachelor Humanities & Social Sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uaeu.ac.ae/en/student-services/iso/program_and_housing_rates.shtml",
+    "quote": "Information Technology (B.Sc. in Computer Engineering Only) 144 2.500 200 Engineering 147 2,500 200 Food & Agriculture (Except Bachelor of Veterinary Medicine Only) 120 2,500 200",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "United Arab Emirates University",
+  "name_uz": "Birlashgan Arab Amirliklari universiteti (UAEU)",
+  "city": "Al Ain",
+  "website": "https://www.uaeu.ac.ae/",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro bakalavrlar uchun kredit soati narxi: gumanitar/ta'lim/huquq 1 900 AED, biznes 2 300 AED, fanlar/IT/muhandislik/sog'liqni saqlash 2 500 AED, veterinariya 3 000 AED (yiliga ~30 kredit ≈ 57 000–90 000 AED). Ariza to'lovi 200 AED.",
+  "value": {
+   "value_text": "Per credit hour: 1,900 (humanities/education/law), 2,300 (business), 2,500 (science/IT/engineering/health), 3,000 (vet). ~AED 57,000-90,000/yr at 30 credits.",
+   "number_min": 57000,
+   "number_max": 90000,
+   "unit": "AED/year",
+   "currency": "AED",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uaeu.ac.ae/en/student-services/iso/program_and_housing_rates.shtml",
+    "quote": "Engineering 147 2,500 200",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-uae/costs-and-funding",
+    "quote": "UAE University (federal) 50,000-80,000 13,600-21,800",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "United Arab Emirates University",
+  "name_uz": "Birlashgan Arab Amirliklari universiteti (UAEU)",
+  "city": "Al Ain",
+  "website": "https://www.uaeu.ac.ae/",
+  "attribute": "dorm_cost",
+  "value_uz": "Xalqaro bakalavrlar uchun yotoqxona: semestriga 5 000 AED (~1 000–1 250 AED/oy).",
+  "value": {
+   "value_text": "Undergraduate international housing AED 5,000 per semester.",
+   "number_min": 1000,
+   "number_max": 1250,
+   "unit": "AED/month",
+   "currency": "AED",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uaeu.ac.ae/en/student-services/iso/program_and_housing_rates.shtml",
+    "quote": "The housing Rate for undergraduate (international students) 5,000 per semester.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "United Arab Emirates University",
+  "name_uz": "Birlashgan Arab Amirliklari universiteti (UAEU)",
+  "city": "Al Ain",
+  "website": "https://www.uaeu.ac.ae/",
+  "attribute": "admission_requirements",
+  "value_uz": "Xalqaro talabalar joylar soni va siyosatga qarab qabul qilinadi (BAA fuqarolariga ustunlik). Odatda: 12-sinf attestati (kamida ~80%), BAA ta'lim vazirligi ekvivalentligi, ingliz tili (IELTS 5.5 yoki EmSAT/TOEFL ekvivalenti); talablar har yili e'lon qilinadi.",
+  "value": {
+   "value_text": "Internationals admitted subject to capacity (priority to Emiratis); requirements announced annually (grade 12 equivalency, English proficiency).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uaeu.ac.ae/en/about/pdfs/policies/2_undergraduate_admissions-en.pdf",
+    "quote": "Qualified international students will be considered for admission, subject to capacity and",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uaeu.ac.ae/en/about/pdfs/policies/2_undergraduate_admissions-en.pdf",
+    "quote": "The University issues and announces the requirement for admission and documentation",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "American University of Sharjah",
+  "name_uz": "Sharja Amerika universiteti (AUS)",
+  "city": "Sharjah",
+  "website": "https://www.aus.edu/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy qabul sahifasi: https://www.aus.edu/admissions/bachelors-degrees (ariza: apply.aus.edu).",
+  "value": {
+   "value_text": "https://www.aus.edu/admissions/bachelors-degrees",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aus.edu/admissions/bachelors-degrees",
+    "quote": "AUS maintains a highly competitive admissions process, accepting only the most qualified candidates.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "American University of Sharjah",
+  "name_uz": "Sharja Amerika universiteti (AUS)",
+  "city": "Sharjah",
+  "website": "https://www.aus.edu/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 258-o'rin (teng); QS 2026 da 272.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 258,
+   "number_max": 258,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/American_University_of_Sharjah",
+    "quote": "QS World [ 23 ] =258 (2027)",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/American_University_of_Sharjah",
+    "quote": "The American University of Sharjah is ranked 272nd according to the 2026 QS World University Rankings.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "American University of Sharjah",
+  "name_uz": "Sharja Amerika universiteti (AUS)",
+  "city": "Sharjah",
+  "website": "https://www.aus.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Muhandislik, IT (kompyuter fanlari, data science), tabiiy fanlar, biznes, ijtimoiy va gumanitar fanlar (media, xalqaro munosabatlar), arxitektura va dizayn (san'at).",
+  "value": {
+   "value_text": "Engineering, computing, sciences, business, arts & sciences, architecture & design.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business",
+    "social_sciences",
+    "humanities",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/American_University_of_Sharjah",
+    "quote": "American University of Sharjah is organized into four academic units: the College of Architecture, Art and Design, the College of Arts and Sciences, the College of Engineering, and the School of Business Administration.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "American University of Sharjah",
+  "name_uz": "Sharja Amerika universiteti (AUS)",
+  "city": "Sharjah",
+  "website": "https://www.aus.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (EN): Computer Engineering, Computer Science, Electrical, Mechanical, Civil, Chemical, Industrial Engineering, Data Science, Architecture, Interior Design, Business Administration (Finance, Accounting, Marketing), Economics, International Studies, Mass Communication. Magistratura (EN): MBA, MSc muhandislik yo'nalishlari.",
+  "value": {
+   "value_text": "33 undergraduate majors, 20 master's (EN)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Computer Engineering (EN)",
+    "BSc Computer Science (EN)",
+    "BSc Electrical Engineering (EN)",
+    "BSc Mechanical Engineering (EN)",
+    "BSc Civil Engineering (EN)",
+    "BSc Chemical Engineering (EN)",
+    "BSc Data Science (EN)",
+    "Bachelor of Architecture (EN)",
+    "BBA Business Administration (EN)",
+    "BA Economics (EN)",
+    "BA International Studies (EN)",
+    "BA Mass Communication (EN)",
+    "MBA (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aus.edu/admissions/bachelors-degrees",
+    "quote": "From media communication and architecture to computer engineering and business administration, AUS offers a wide range of choices for undergraduate students.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/American_University_of_Sharjah",
+    "quote": "In 2025, AUS announced that it offered 33 undergraduate majors, 48 undergraduate minors, 20 master's degree",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "American University of Sharjah",
+  "name_uz": "Sharja Amerika universiteti (AUS)",
+  "city": "Sharjah",
+  "website": "https://www.aus.edu/",
+  "attribute": "tuition",
+  "value_uz": "2026–2027 bakalavr: semestriga 12–16 kredit uchun 55 438 AED (yiliga ~110 876 AED); 12 kreditdan kam – 4 825 AED/kredit; laboratoriya to'lovlari alohida.",
+  "value": {
+   "value_text": "2026-27 UG: AED 55,438 per semester for 12-16 credits (~AED 110,876/yr); AED 4,825/credit below 12.",
+   "number_min": 110876,
+   "number_max": 110876,
+   "unit": "AED/year",
+   "currency": "AED",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aus.edu/sites/default/files/fall-2026-payment-of-fees-guide-undergraduate-students.pdf",
+    "quote": "12 to 16 credits 55,438.00",
+    "language": "en"
+   },
+   {
+    "url": "https://www.aus.edu/sites/default/files/fall-2026-payment-of-fees-guide-undergraduate-students.pdf",
+    "quote": "Less than 12 credits 4,825.00 per credit hour",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "American University of Sharjah",
+  "name_uz": "Sharja Amerika universiteti (AUS)",
+  "city": "Sharjah",
+  "website": "https://www.aus.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona (2026–27), semestriga: ikki kishilik xona 7 000 AED, yarim-xususiy 11 000 AED, xususiy 15 000 AED + kommunal 290 AED; 1 000 AED qaytariladigan depozit (~1 400–3 000 AED/oy).",
+  "value": {
+   "value_text": "Per semester: shared AED 7,000, semi-private AED 11,000, private AED 15,000 (~AED 1,400-3,000/month).",
+   "number_min": 1400,
+   "number_max": 3000,
+   "unit": "AED/month",
+   "currency": "AED",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aus.edu/sites/default/files/fall-2026-payment-of-fees-guide-undergraduate-students.pdf",
+    "quote": "Sharing Double occupancy with a shared bath and kitchenette AED 7,000*",
+    "language": "en"
+   },
+   {
+    "url": "https://www.aus.edu/sites/default/files/fall-2026-payment-of-fees-guide-undergraduate-students.pdf",
+    "quote": "Private Single occupancy with private bath and kitchenette AED 15,000*",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "American University of Sharjah",
+  "name_uz": "Sharja Amerika universiteti (AUS)",
+  "city": "Sharjah",
+  "website": "https://www.aus.edu/",
+  "attribute": "university_scholarships",
+  "value_uz": "Prezident granti (BAAdan tashqarida maktab bitirganlar uchun): 100% o'qish va laboratoriya to'lovi, oylik stipendiya, yotoqxona, 3 ta aviachipta, sug'urta; Fall 2027 muddati 2027-04-01. Shuningdek moliyaviy grant + merit stipendiya (jami 55% gacha), Sheikh Khalifa granti.",
+  "value": {
+   "value_text": "President's Scholarship (for applicants schooled outside UAE): 100% tuition+lab, stipend, housing, 3 flights, insurance; need/merit grants up to 55%.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "President's Scholarship (full)",
+    "Merit scholarship + financial grant (up to 55%)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aus.edu/admissions/financial-grants-and-scholarships",
+    "quote": "The President’s Scholarship is open to applicants who have completed their secondary education outside the UAE and covers 100 percent of tuition and lab fees and an application fee waiver.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.aus.edu/admissions/financial-grants-and-scholarships",
+    "quote": "to cover up to a total of 55 percent of tuition and fees.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "American University of Sharjah",
+  "name_uz": "Sharja Amerika universiteti (AUS)",
+  "city": "Sharjah",
+  "website": "https://www.aus.edu/",
+  "attribute": "admission_requirements",
+  "value_uz": "Raqobatli qabul: o'rta maktab attestati (BAA ekvivalentligi va attestatsiya), ingliz tili (IELTS 6.5 / TOEFL 79 / EmSAT 1250). Muhandislik va Data Science uchun matematika va fizika (kamida B), biznes uchun matematika, fanlar uchun matematika + fan fani majburiy.",
+  "value": {
+   "value_text": "Competitive; school certificate + equivalency; English (IELTS 6.5/TOEFL 79); mandatory subjects min grade B (Math+Physics for engineering).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aus.edu/admissions/bachelors-degrees",
+    "quote": "Engineering majors & Data Science Math and Physics Applicants must have completed math within the final three years of secondary education.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.study-abroad.org/study-in-uae/admissions-and-application",
+    "quote": "American University of Sharjah 6.5 79 EmSAT 1250",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "American University of Sharjah",
+  "name_uz": "Sharja Amerika universiteti (AUS)",
+  "city": "Sharjah",
+  "website": "https://www.aus.edu/",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuzgi qabul: erta muddat aprel oxiri (Fall 2026 uchun 30-aprel), yakuniy muddat iyul o'rtasi (Fall 2026 uchun 16-iyul). Prezident granti uchun Fall 2027 muddati – 2027-04-01.",
+  "value": {
+   "value_text": "Fall 2026: early deadline 30 Apr 2026, final 16 Jul 2026; President's Scholarship Fall 2027 deadline 1 Apr 2027.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uc3m.es/secretaria-virtual/media/secretaria-virtual/doc/archivo/doc_mne_sharjah-academic-calendar/aus_academic-calendar_25-26_.pdf",
+    "quote": "30 Thursday Early application deadline for Fall Semester 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uc3m.es/secretaria-virtual/media/secretaria-virtual/doc/archivo/doc_mne_sharjah-academic-calendar/aus_academic-calendar_25-26_.pdf",
+    "quote": "16  Thursday Admissions application deadline for Fall Semester 2026",
+    "language": "en"
+   },
+   {
+    "url": "https://www.aus.edu/admissions/financial-grants-and-scholarships",
+    "quote": "Fall 2027 application deadline: April 01, 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "University of Sharjah",
+  "name_uz": "Sharja universiteti",
+  "city": "Sharjah",
+  "website": "https://www.sharjah.ac.ae/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy qabul sahifasi: https://www.sharjah.ac.ae/Admissions",
+  "value": {
+   "value_text": "https://www.sharjah.ac.ae/Admissions",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sharjah.ac.ae/-/media/project/uos/sites/uos/admission/admissionpolicy_en.pdf",
+    "quote": "The University of Sharjah accepts students who are academically qualified and behaviorally",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "University of Sharjah",
+  "name_uz": "Sharja universiteti",
+  "city": "Sharjah",
+  "website": "https://www.sharjah.ac.ae/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2025 reytingida 328-o'rin (teng); THE 2025: 301–350.",
+  "value": {
+   "value_text": "QS 2025",
+   "number_min": 328,
+   "number_max": 328,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Sharjah",
+    "quote": "QS World [ 12 ] =328 (2025)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "University of Sharjah",
+  "name_uz": "Sharja universiteti",
+  "city": "Sharjah",
+  "website": "https://www.sharjah.ac.ae/",
+  "attribute": "fields_offered",
+  "value_uz": "Islomshunoslik, gumanitar va ijtimoiy fanlar, kommunikatsiya, san'at va dizayn, huquq, muhandislik, IT, biznes, tabiiy fanlar, sog'liqni saqlash, tibbiyot, stomatologiya, farmatsiya.",
+  "value": {
+   "value_text": "Sharia, humanities & social sciences, communication, fine arts & design, law, engineering, computing, business, sciences, health sciences, medicine, dentistry, pharmacy.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "social_sciences",
+    "arts",
+    "law",
+    "engineering",
+    "it",
+    "business",
+    "natural_sciences",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sharjah.ac.ae/-/media/project/uos/sites/uos/admission/admissionpolicy_en.pdf",
+    "quote": "6 College of Engineering 75% 80% 90% Not  Qualified",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sharjah.ac.ae/-/media/project/uos/sites/uos/admission/admissionpolicy_en.pdf",
+    "quote": "8 College of Business Administration 70% 70% 70% 70%",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sharjah.ac.ae/-/media/project/uos/sites/uos/admission/admissionpolicy_en.pdf",
+    "quote": "11 College of Medicine 95% 95% Not  Qualified Not  Qualified",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "University of Sharjah",
+  "name_uz": "Sharja universiteti",
+  "city": "Sharjah",
+  "website": "https://www.sharjah.ac.ae/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (asosan EN): Computer Engineering, Cybersecurity Engineering, Computer Science, Information Technology – Multimedia, Biomedical Informatics, Business Information Systems, Business Administration, Engineering (civil, electrical, mechanical va b.), Biotechnology, Health Sciences, Medicine (MBBS), Dental Medicine, Pharmacy, Law (AR/EN), Fine Arts & Design. Magistratura va PhD ham bor.",
+  "value": {
+   "value_text": "Undergraduate programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Computer Engineering (EN)",
+    "BSc Cybersecurity Engineering (EN)",
+    "BSc Computer Science (EN)",
+    "BSc Information Technology – Multimedia (EN)",
+    "BSc Biomedical Informatics (EN)",
+    "BSc Business Information Systems (EN)",
+    "BBA Business Administration (EN)",
+    "BSc Engineering programmes (EN)",
+    "BSc Biotechnology (EN)",
+    "MBBS Medicine (EN)",
+    "Doctor of Dental Medicine (EN)",
+    "BSc Pharmacy (EN)",
+    "LLB Law"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sharjah.ac.ae/-/media/project/uos/sites/uos/admission/admissionpolicy_en.pdf",
+    "quote": "Engineering and Cybersecurity Engineering 75% 80% 90% Not  Qualified",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sharjah.ac.ae/-/media/project/uos/sites/uos/admission/admissionpolicy_en.pdf",
+    "quote": "Science, and Information Technology-Multimedia 70% 70% 70% Not  Qualified",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "University of Sharjah",
+  "name_uz": "Sharja universiteti",
+  "city": "Sharjah",
+  "website": "https://www.sharjah.ac.ae/",
+  "attribute": "admission_requirements",
+  "value_uz": "O'rta maktab attestati (ekvivalentlik bilan) – minimal o'rtacha ball 70% dan (yo'nalishga qarab: muhandislik 75–90%, tibbiyot 95%); ingliz tili (IELTS Academic, TOEFL iBT, PTE, EmSAT); muhandislar uchun fizika/matematika test; ariza to'lovi 360 AED; o'rin band qilish 3 000 AED.",
+  "value": {
+   "value_text": "Secondary certificate avg from 70% (engineering 75-90%, medicine 95%); English test (IELTS/TOEFL/PTE/EmSAT); AED 360 application fee; AED 3,000 seat deposit.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.sharjah.ac.ae/Admissions/UFAQs",
+    "quote": "Admissions averages starting from 70% and it is different based on the desired",
+    "language": "en"
+   },
+   {
+    "url": "https://www.sharjah.ac.ae/-/media/project/uos/sites/uos/admission/admissionpolicy_en.pdf",
+    "quote": "the Admissions Department by the stated deadlines and pay the application fee of AED 360.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Abu Dhabi University",
+  "name_uz": "Abu-Dabi universiteti",
+  "city": "Abu Dhabi",
+  "website": "https://www.adu.ac.ae/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.adu.ac.ae/ (Abu-Dabi, Al-Ayn, Dubay kampuslari).",
+  "value": {
+   "value_text": "https://www.adu.ac.ae/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Abu_Dhabi_University",
+    "quote": "It currently has 8,000 students from 70 countries.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Abu Dhabi University",
+  "name_uz": "Abu-Dabi universiteti",
+  "city": "Abu Dhabi",
+  "website": "https://www.adu.ac.ae/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 391-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 391,
+   "number_max": 391,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Abu_Dhabi_University",
+    "quote": "QS World [ 22 ] 391 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Abu Dhabi University",
+  "name_uz": "Abu-Dabi universiteti",
+  "city": "Abu Dhabi",
+  "website": "https://www.adu.ac.ae/",
+  "attribute": "fields_offered",
+  "value_uz": "San'at va fanlar (media, xalqaro munosabatlar, psixologiya), biznes, muhandislik (shu jumladan AI muhandisligi), huquq, sog'liqni saqlash fanlari, o'yin dizayni.",
+  "value": {
+   "value_text": "Arts & sciences, business, engineering, law, health sciences.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "social_sciences",
+    "humanities",
+    "business",
+    "engineering",
+    "it",
+    "law",
+    "medicine",
+    "arts"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cdn.adu.ac.ae/flipbooks/ugcat/files/basic-html/page69.html",
+    "quote": "Business Administration           Per credit hour    1800      1435",
+    "language": "en"
+   },
+   {
+    "url": "https://cdn.adu.ac.ae/flipbooks/ugcat/files/basic-html/page69.html",
+    "quote": "Law  Per credit hour  1620  1340",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Abu Dhabi University",
+  "name_uz": "Abu-Dabi universiteti",
+  "city": "Abu Dhabi",
+  "website": "https://www.adu.ac.ae/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (EN): Business Administration, BSc Artificial Intelligence Engineering, BSc Renewable and Sustainable Energy, muhandislik yo'nalishlari, BA International Relations, BA Psychology, BA Video Game Design, BSc Clinical Psychology & Mental Health, Public Health, Mass Communication (EN/AR), Law, Architecture. Magistratura: MBA va boshqalar.",
+  "value": {
+   "value_text": "Undergraduate programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BBA Business Administration (EN)",
+    "BSc Artificial Intelligence Engineering (EN)",
+    "BSc Renewable and Sustainable Energy (EN)",
+    "BA International Relations (EN)",
+    "BA Psychology (EN)",
+    "BA Video Game Design (EN)",
+    "BSc Clinical Psychology & Mental Health (EN)",
+    "BSc Public Health (EN)",
+    "BA Mass Communication (EN/AR)",
+    "Bachelor of Law",
+    "Bachelor of Architecture (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cdn.adu.ac.ae/flipbooks/ugcat/files/basic-html/page69.html",
+    "quote": "BSc Artificial Intelligence Engineering  Per credit hour  2000  1605",
+    "language": "en"
+   },
+   {
+    "url": "https://cdn.adu.ac.ae/flipbooks/ugcat/files/basic-html/page69.html",
+    "quote": "BA International Relations  Per credit hour  1715  1555",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Abu Dhabi University",
+  "name_uz": "Abu-Dabi universiteti",
+  "city": "Abu Dhabi",
+  "website": "https://www.adu.ac.ae/",
+  "attribute": "tuition",
+  "value_uz": "2026–27 bakalavr, kredit soati (Abu-Dabi / Al-Ayn): san'at va fanlar 1 620 / 1 300 AED, biznes 1 800 / 1 435, muhandislik 2 000 / 1 605, huquq 1 620 / 1 340, sog'liqni saqlash 2 085 AED (+5% QQS). Yiliga ~30 kredit ≈ 39 000–63 000 AED.",
+  "value": {
+   "value_text": "2026-27 UG per credit (Abu Dhabi/Al Ain): A&S 1,620/1,300; Business 1,800/1,435; Engineering 2,000/1,605; Law 1,620/1,340; Health 2,085. ~AED 39,000-63,000/yr.",
+   "number_min": 39000,
+   "number_max": 63000,
+   "unit": "AED/year",
+   "currency": "AED",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://cdn.adu.ac.ae/flipbooks/ugcat/files/basic-html/page69.html",
+    "quote": "Engineering  Per credit hour  2000  1605",
+    "language": "en"
+   },
+   {
+    "url": "https://cdn.adu.ac.ae/flipbooks/ugcat/files/basic-html/page69.html",
+    "quote": "Health Sciences  Per credit hour  2085  2085",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Ajman University",
+  "name_uz": "Ajmon universiteti",
+  "city": "Ajman",
+  "website": "https://www.ajman.ac.ae/",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro talabalar uchun qabul sahifasi: https://www.ajman.ac.ae/en/admissions/undergraduate/international-students",
+  "value": {
+   "value_text": "https://www.ajman.ac.ae/en/admissions/undergraduate/international-students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ajman.ac.ae/en/admissions/undergraduate/international-students",
+    "quote": "Submit an online application with the required documents.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Ajman University",
+  "name_uz": "Ajmon universiteti",
+  "city": "Ajman",
+  "website": "https://www.ajman.ac.ae/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 397-o'rin (birinchi marta top-400).",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 397,
+   "number_max": 397,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Ajman_University",
+    "quote": "Ajman University was ranked (#397) among the top 400 universities in the world.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Ajman University",
+  "name_uz": "Ajmon universiteti",
+  "city": "Ajman",
+  "website": "https://www.ajman.ac.ae/",
+  "attribute": "fields_offered",
+  "value_uz": "Tibbiyot, stomatologiya, farmatsiya, muhandislik va arxitektura, IT, sun'iy intellekt va data analytics, axborot tizimlari, huquq, biznes, media.",
+  "value": {
+   "value_text": "Medicine, dentistry, pharmacy, engineering, architecture, IT/AI, information systems, law, business, mass communication.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine",
+    "engineering",
+    "it",
+    "law",
+    "business",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ajman.ac.ae/en/admissions/undergraduate/international-students",
+    "quote": "Information Technology, Bachelor of Science in Artificial Intelligence, and Data Analytics programs: A minimum score of 75% in Math.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ajman_University",
+    "quote": "It is a comprehensive, traditional university offering a wide range of academic disciplines, including a fully accredited College of Medicine and College of Law.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Ajman University",
+  "name_uz": "Ajmon universiteti",
+  "city": "Ajman",
+  "website": "https://www.ajman.ac.ae/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (EN): Doctor of Medicine, Bachelor of Dental Surgery, Bachelor of Pharmacy, muhandislik yo'nalishlari, Bachelor of Architectural Engineering, Information Technology, BSc Artificial Intelligence, Data Analytics, Information Systems, Bachelor of Law (AR/EN), Business Administration, Mass Communication.",
+  "value": {
+   "value_text": "Undergraduate programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Doctor of Medicine (EN)",
+    "Bachelor of Dental Surgery (EN)",
+    "Bachelor of Pharmacy (EN)",
+    "BSc Electrical Engineering (EN)",
+    "Bachelor of Architectural Engineering (EN)",
+    "BSc Information Technology (EN)",
+    "BSc Artificial Intelligence (EN)",
+    "BSc Data Analytics (EN)",
+    "Bachelor of Law",
+    "BBA Business Administration (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ajman.ac.ae/en/admissions/undergraduate/international-students",
+    "quote": "For Doctor of Medicine: A score of 6.0 IELTS Academic, a TOEFL (ITP) score of 550, IBT 79, or its equivalent.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ajman.ac.ae/en/admissions/undergraduate/international-students",
+    "quote": "College of Engineering, and Bachelor of Architectural Engineering: A minimum score of 80% in Math and Physics",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Ajman University",
+  "name_uz": "Ajmon universiteti",
+  "city": "Ajman",
+  "website": "https://www.ajman.ac.ae/",
+  "attribute": "admission_requirements",
+  "value_uz": "Xalqaro talabalar: o'z mamlakatining ta'lim organi, Tashqi ishlar vazirligi va BAA elchixonasida tasdiqlangan attestat; BAA ekvivalentlik sertifikati; ingliz tili – 12-sinf inglizchada 80% yoki IELTS 5.0 / TOEFL iBT 61 (tibbiyot: IELTS 6.0); fan baholari: tibbiyot/stomatologiya 90%, muhandislik 80%, IT/AI 75% matematika; tibbiy ma'lumotnoma, xulq-atvor guvohnomasi.",
+  "value": {
+   "value_text": "Attested school certificate (home MoE, MFA, UAE embassy) + UAE equivalency; English: 80% Grade 12 English or IELTS 5.0/TOEFL iBT 61 (Medicine IELTS 6.0); subject minimums by college.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.ajman.ac.ae/en/admissions/undergraduate/international-students",
+    "quote": "For International Students: Official secondary school certificate/transcripts certified by the authorized educational authority in the country of origin, the country’s Ministry of Foreign Affairs, and the UAE Embassy.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.ajman.ac.ae/en/admissions/undergraduate/international-students",
+    "quote": "A minimum score of 80% in Grade 12 English subject, or its equivalent (5.0 IELTS Academic, or a TOEFL (ITP) score of 500, IBT 61)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Zayed University",
+  "name_uz": "Zayed universiteti",
+  "city": "Abu Dhabi",
+  "website": "https://www.zu.ac.ae/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy sayt: https://www.zu.ac.ae/ (Abu-Dabi va Dubay kampuslari).",
+  "value": {
+   "value_text": "https://www.zu.ac.ae/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Zayed_University",
+    "quote": "Zayed University provides seventeen undergraduate majors, ten undergraduate minors, and ten master's degrees.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Zayed University",
+  "name_uz": "Zayed universiteti",
+  "city": "Abu Dhabi",
+  "website": "https://www.zu.ac.ae/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2024 reytingida 701–710 oralig'i (THE 2024: 401–500).",
+  "value": {
+   "value_text": "QS 2024",
+   "number_min": 701,
+   "number_max": 710,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Zayed_University",
+    "quote": "QS World [ 8 ] 701–710 (2024)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Zayed University",
+  "name_uz": "Zayed universiteti",
+  "city": "Abu Dhabi",
+  "website": "https://www.zu.ac.ae/",
+  "attribute": "fields_offered",
+  "value_uz": "San'at va ijodiy industriya, biznes, kommunikatsiya va media, ta'lim, gumanitar va ijtimoiy fanlar, tabiiy va sog'liqni saqlash fanlari, texnologik innovatsiyalar (IT).",
+  "value": {
+   "value_text": "Arts & creative enterprises, business, communication & media, education, humanities & social sciences, natural & health sciences, technological innovation.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "arts",
+    "business",
+    "social_sciences",
+    "education",
+    "humanities",
+    "natural_sciences",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Zayed_University",
+    "quote": "Zayed University has eight colleges: the College of Arts and Creative Enterprises, the College of Business, the College of Communication and Media Sciences, the College of Education, the College of Humanities and Social Sciences, the College of Natural and Health Sciences, the College of Technological Innovation, and the College of Interdisciplinary Studies.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Zayed University",
+  "name_uz": "Zayed universiteti",
+  "city": "Abu Dhabi",
+  "website": "https://www.zu.ac.ae/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (EN): 17 ta yo'nalish – biznes, kommunikatsiya va media, ta'lim, IT/kiberxavfsizlik (Technological Innovation), tabiiy va sog'liqni saqlash fanlari, gumanitar/ijtimoiy fanlar, san'at va dizayn. Magistratura: 10 ta (MBA va b.).",
+  "value": {
+   "value_text": "17 undergraduate majors, 10 master's",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BSc Business (EN)",
+    "BSc Communication and Media Sciences (EN)",
+    "BSc Education (EN)",
+    "BSc Technological Innovation / IT (EN)",
+    "BSc Natural and Health Sciences (EN)",
+    "BA Humanities and Social Sciences (EN)",
+    "BFA Arts and Creative Enterprises (EN)",
+    "MBA (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Zayed_University",
+    "quote": "Zayed University provides seventeen undergraduate majors, ten undergraduate minors, and ten master's degrees.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "Zayed University",
+  "name_uz": "Zayed universiteti",
+  "city": "Abu Dhabi",
+  "website": "https://www.zu.ac.ae/",
+  "attribute": "tuition",
+  "value_uz": "Taxminiy yillik o'qish narxi: 45 000–70 000 AED (federal universitet, xalqaro talabalar uchun).",
+  "value": {
+   "value_text": "Approx. AED 45,000-70,000/year.",
+   "number_min": 45000,
+   "number_max": 70000,
+   "unit": "AED/year",
+   "currency": "AED",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.study-abroad.org/study-in-uae/costs-and-funding",
+    "quote": "Zayed University (federal) 45,000-70,000 12,300-19,100",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "American University in Dubai",
+  "name_uz": "Dubay Amerika universiteti (AUD)",
+  "city": "Dubai",
+  "website": "https://www.aud.edu/",
+  "attribute": "official_website",
+  "value_uz": "Rasmiy qabul sahifasi: https://www.aud.edu/admissions/",
+  "value": {
+   "value_text": "https://www.aud.edu/admissions/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/American_University_in_Dubai",
+    "quote": "AUD is accredited in United States by the Southern Association of Colleges and Schools Commission on Colleges (SACSCOC) and the UAE Ministry of Higher Education and Scientific Research (MOHESR).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "American University in Dubai",
+  "name_uz": "Dubay Amerika universiteti (AUD)",
+  "city": "Dubai",
+  "website": "https://www.aud.edu/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 678-o'rin (teng).",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 678,
+   "number_max": 678,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/American_University_in_Dubai",
+    "quote": "QS World [ 6 ] =678 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "American University in Dubai",
+  "name_uz": "Dubay Amerika universiteti (AUD)",
+  "city": "Dubai",
+  "website": "https://www.aud.edu/",
+  "attribute": "fields_offered",
+  "value_uz": "Biznes, muhandislik, arxitektura, san'at va dizayn, kommunikatsiya, san'at va fanlar (xalqaro munosabatlar, psixologiya), ta'lim, IT (AI).",
+  "value": {
+   "value_text": "Business, engineering, architecture, art & design, communication, arts & sciences, education.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "engineering",
+    "arts",
+    "social_sciences",
+    "humanities",
+    "education",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/American_University_in_Dubai",
+    "quote": "AUD offers undergraduate and graduate programs through its school of Business Administration, Engineering, Architecture, Art and Design, Communication, Arts and Sciences, and Education.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "American University in Dubai",
+  "name_uz": "Dubay Amerika universiteti (AUD)",
+  "city": "Dubai",
+  "website": "https://www.aud.edu/",
+  "attribute": "programs",
+  "value_uz": "Bakalavr (EN): BBA, muhandislik (kompyuter, elektr, qurilish, mexanika), Architecture, Interior Design, Visual Communication, Communication and Information Studies, International Studies, Psychology. Magistratura (EN): MBA, MSc Artificial Intelligence, MSc Construction Management, MSc Innovation Management, MA International Affairs, MA Leadership and Innovation in Contemporary Media, Master of Education.",
+  "value": {
+   "value_text": "Programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "BBA (EN)",
+    "BSc Computer Engineering (EN)",
+    "BSc Electrical Engineering (EN)",
+    "BSc Civil Engineering (EN)",
+    "Bachelor of Architecture (EN)",
+    "Bachelor of Communication and Information Studies (EN)",
+    "MBA (EN)",
+    "MSc Artificial Intelligence (EN)",
+    "MSc Construction Management (EN)",
+    "MA International Affairs (EN)",
+    "Master of Education (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aud.edu/university-overview/administrative-offices/office-of-finance/tuition-and-fees/",
+    "quote": "Master of Science in Artificial Intelligence AED 14,490 per course of 3 credits (total 10 courses)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.aud.edu/university-overview/administrative-offices/office-of-finance/tuition-and-fees/",
+    "quote": "Master of Business Administration AED 14,490 per course of 3 credits (total 12 courses)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "American University in Dubai",
+  "name_uz": "Dubay Amerika universiteti (AUD)",
+  "city": "Dubai",
+  "website": "https://www.aud.edu/",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr: semestriga 53 025 AED (12–16 kredit), yiliga 106 050 AED + xizmat to'lovi 2 000 AED (jami 108 050 AED). Magistratura: 3 kreditlik kurs uchun 14 490 AED (MBA – 12 kurs ≈ 173 880 AED jami).",
+  "value": {
+   "value_text": "UG AED 106,050/yr tuition + AED 2,000 fee; master AED 14,490 per 3-credit course.",
+   "number_min": 108050,
+   "number_max": 108050,
+   "unit": "AED/year",
+   "currency": "AED",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aud.edu/university-overview/administrative-offices/office-of-finance/tuition-and-fees/",
+    "quote": "Tuition (12 - 16 credit) AED 53,025 AED 106,050 Services and Technology Fee AED 1,000 AED 2,000 Total AED 54,025* AED 108,050",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "AE",
+  "name": "American University in Dubai",
+  "name_uz": "Dubay Amerika universiteti (AUD)",
+  "city": "Dubai",
+  "website": "https://www.aud.edu/",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona (ixtiyoriy): ikki kishilik xona semestriga 8 500 AED (yiliga 17 000), bir kishilik 14 000 AED (yiliga 28 000); 1 000 AED depozit (~1 900–3 100 AED/oy).",
+  "value": {
+   "value_text": "Shared room AED 8,500/semester, single AED 14,000/semester.",
+   "number_min": 1900,
+   "number_max": 3100,
+   "unit": "AED/month",
+   "currency": "AED",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.aud.edu/university-overview/administrative-offices/office-of-finance/tuition-and-fees/",
+    "quote": "Shared Room AED 8,500 AED 17,000 Single Room (if available) AED 14,000 AED 28,000",
+    "language": "en"
+   }
+  ]
+ }
+]

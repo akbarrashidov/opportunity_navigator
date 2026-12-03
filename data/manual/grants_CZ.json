@@ -1,0 +1,175 @@
+[
+ {
+  "entity": "grant",
+  "iso2": "CZ",
+  "name": "Czech Government Scholarships for Developing Countries",
+  "name_uz": "Chexiya Hukumatining rivojlanayotgan davlatlar uchun stipendiyalari",
+  "website": "https://msmt.gov.cz/en/scholarships/government-scholarships-developing-countries",
+  "provider": "Ministry of Education, Youth and Sports of the Czech Republic (MEYS) and Ministry of Foreign Affairs",
+  "recurring": true,
+  "attribute": "provider",
+  "value_uz": "Chexiya Ta'lim, yoshlar va sport vazirligi (MŠMT) va Tashqi ishlar vazirligi (xorijiy rivojlanish hamkorligi dasturi).",
+  "value": {
+   "value_text": "MEYS and MFA of the Czech Republic",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://msmt.gov.cz/en/scholarships/government-scholarships-developing-countries",
+    "quote": "established as part of a joint foreign development cooperation program pursued by the Ministry of Education, Youth and Sports",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CZ",
+  "name": "Czech Government Scholarships for Developing Countries",
+  "name_uz": "Chexiya Hukumatining rivojlanayotgan davlatlar uchun stipendiyalari",
+  "website": "https://msmt.gov.cz/en/scholarships/government-scholarships-developing-countries",
+  "provider": "Ministry of Education, Youth and Sports of the Czech Republic (MEYS) and Ministry of Foreign Affairs",
+  "recurring": true,
+  "attribute": "open_to_uzbek",
+  "value_uz": "Yo'q — 2027/2028-o'quv yili uchun faqat 13 davlat fuqarolari: Bosniya va Gertsegovina, Gruziya, Ukraina, Belarus, Efiopiya, Gabon, Mavritaniya, Zambiya, Bangladesh, Kambodja, Falastin, Gvatemala, Gonduras. O'zbekiston ro'yxatda yo'q.",
+  "value": {
+   "value_text": "No, 2027/28 limited to 13 countries; Uzbekistan not included",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": false
+  },
+  "sources": [
+   {
+    "url": "https://msmt.gov.cz/en/scholarships/government-scholarships-developing-countries",
+    "quote": "Government scholarships for the academic year 2027/2028 are offered only to the citizens of the following countries : Bosnia and Herzegovina, Georgia, Ukraine, Belarus (democratic forces), Ethiopia, Gabon, Mauritania, Zambia, Bangladesh, Cambodia, Palestine, Guatemala, Honduras.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CZ",
+  "name": "Czech Government Scholarships for Developing Countries",
+  "name_uz": "Chexiya Hukumatining rivojlanayotgan davlatlar uchun stipendiyalari",
+  "website": "https://msmt.gov.cz/en/scholarships/government-scholarships-developing-countries",
+  "provider": "Ministry of Education, Youth and Sports of the Czech Republic (MEYS) and Ministry of Foreign Affairs",
+  "recurring": true,
+  "attribute": "coverage",
+  "value_uz": "To'liq: davlat universitetlarida bepul o'qish va oylik stipendiya (turar joy, ovqat, transport stipendiyadan qoplanadi).",
+  "value": {
+   "value_text": "Tuition-free study at public universities + monthly stipend",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "full"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://msmt.gov.cz/media/wp-content/uploads/2026/08/Guidelines_2026-1.pdf",
+    "quote": "The scholarship is intended to cover the necessary costs related to staying and studying in the Czech Republic.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CZ",
+  "name": "Czech Government Scholarships for Developing Countries",
+  "name_uz": "Chexiya Hukumatining rivojlanayotgan davlatlar uchun stipendiyalari",
+  "website": "https://msmt.gov.cz/en/scholarships/government-scholarships-developing-countries",
+  "provider": "Ministry of Education, Youth and Sports of the Czech Republic (MEYS) and Ministry of Foreign Affairs",
+  "recurring": true,
+  "attribute": "amount",
+  "value_uz": "Magistratura: oyiga 16 000 CZK; doktorantura: oyiga 24 960 CZK.",
+  "value": {
+   "value_text": "CZK 16,000/month (Master), CZK 24,960/month (PhD)",
+   "number_min": 16000,
+   "number_max": 24960,
+   "unit": "CZK/month",
+   "currency": "CZK",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://msmt.gov.cz/media/wp-content/uploads/2026/08/Guidelines_2026-1.pdf",
+    "quote": "Currently, it amounts to CZK 16,000 per month for students of a follow-up Master's study programme and CZK 24,960 for students of a Doctoral study programme.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CZ",
+  "name": "Czech Government Scholarships for Developing Countries",
+  "name_uz": "Chexiya Hukumatining rivojlanayotgan davlatlar uchun stipendiyalari",
+  "website": "https://msmt.gov.cz/en/scholarships/government-scholarships-developing-countries",
+  "provider": "Ministry of Education, Youth and Sports of the Czech Republic (MEYS) and Ministry of Foreign Affairs",
+  "recurring": true,
+  "attribute": "eligible_levels",
+  "value_uz": "Ikki yillik magistratura (follow-up Master) va doktorantura.",
+  "value": {
+   "value_text": "Follow-up Master's and Doctoral",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "master",
+    "phd"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://msmt.gov.cz/en/scholarships/government-scholarships-developing-countries",
+    "quote": "Selected follow-up Master's study programmes (two-year-long programmes), Selected Doctoral study programmes (three- to four-year-long programmes).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "grant",
+  "iso2": "CZ",
+  "name": "Czech Government Scholarships for Developing Countries",
+  "name_uz": "Chexiya Hukumatining rivojlanayotgan davlatlar uchun stipendiyalari",
+  "website": "https://msmt.gov.cz/en/scholarships/government-scholarships-developing-countries",
+  "provider": "Ministry of Education, Youth and Sports of the Czech Republic (MEYS) and Ministry of Foreign Affairs",
+  "recurring": true,
+  "attribute": "deadline",
+  "value_uz": "2027/2028 uchun ariza muddati: 2026-yil 21-avgust – 30-sentabr. Har yili avgust–sentabrda.",
+  "value": {
+   "value_text": "21 Aug - 30 Sep 2026 for 2027/28; yearly",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-09-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://msmt.gov.cz/en/scholarships/government-scholarships-developing-countries",
+    "quote": "The applications period for the academic year 2027/2028 is from 21 August until 30 September 2026.",
+    "language": "en"
+   }
+  ]
+ }
+]

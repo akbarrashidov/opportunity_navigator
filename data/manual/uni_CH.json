@@ -1,0 +1,1859 @@
+[
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "ETH Zurich",
+  "name_uz": "Syurix Federal texnologiya instituti (ETH Zurich)",
+  "city": "Zurich",
+  "website": "https://ethz.ch/en.html",
+  "attribute": "official_website",
+  "value_uz": "Magistratura qabuli: https://ethz.ch/en/studies/master/application.html",
+  "value": {
+   "value_text": "https://ethz.ch/en/studies/master/application.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ethz.ch/en/studies/master/application/dates.html",
+    "quote": "International Bachelor's degrees: 1 - 30 November 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "ETH Zurich",
+  "name_uz": "Syurix Federal texnologiya instituti (ETH Zurich)",
+  "city": "Zurich",
+  "website": "https://ethz.ch/en.html",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 8-o'rin (Shveytsariyada 1-o'rin); THE 2026 — 11-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 8,
+   "number_max": 8,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Swiss_Federal_Institute_of_Technology_in_Zurich",
+    "quote": "ETH Zurich is ranked 8th worldwide (first in Switzerland) in the QS World University Rankings 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "ETH Zurich",
+  "name_uz": "Syurix Federal texnologiya instituti (ETH Zurich)",
+  "city": "Zurich",
+  "website": "https://ethz.ch/en.html",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, IT, tabiiy fanlar, biznes, ijtimoiy fanlar, gumanitar fanlar, san'at, qishloq xo'jaligi, tibbiyot.",
+  "value": {
+   "value_text": "engineering, it, natural_sciences, business, social_sciences, humanities, arts, agriculture, medicine",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business",
+    "social_sciences",
+    "humanities",
+    "arts",
+    "agriculture",
+    "medicine"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ethz.ch/en/studies/master/degree-programmes.html",
+    "quote": "D-ARCH Architecture D-BAUG Civil, Environmental and Geomatic Engineering D-BIOL Biology D-BSSE Biosystems Science and Engineering D-CHAB Chemistry and Applied Biosciences D-EAPS Earth and Planetary Sciences D-GESS Humanities, Social and Political Sciences D-HEST Health Sciences and Technology D-INFK Computer Science",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "ETH Zurich",
+  "name_uz": "Syurix Federal texnologiya instituti (ETH Zurich)",
+  "city": "Zurich",
+  "website": "https://ethz.ch/en.html",
+  "attribute": "programs",
+  "value_uz": "Magistratura (asosan ingliz tilida): Computer Science, Data Science, Cyber Security, Robotics, Systems and Control, Electrical Engineering and Information Technology, Mechanical Engineering, Civil Engineering, Physics, Mathematics, Statistics, Quantitative Finance (UZH bilan), Management, Technology and Economics, Biotechnology, Energy Science and Technology. Bakalavr: nemis tilida.",
+  "value": {
+   "value_text": "Most master's programmes taught in English",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Computer Science (EN)",
+    "MSc Data Science (EN)",
+    "MSc Cyber Security (EN)",
+    "MSc Robotics, Systems and Control (EN)",
+    "MSc Electrical Engineering and Information Technology (EN)",
+    "MSc Mechanical Engineering (EN)",
+    "MSc Civil Engineering (EN)",
+    "MSc Physics (EN)",
+    "MSc Mathematics (EN)",
+    "MSc Statistics (EN)",
+    "MSc Quantitative Finance (EN)",
+    "MSc Management, Technology and Economics (EN)",
+    "MSc Biotechnology (EN)",
+    "MSc Energy Science and Technology (EN)",
+    "BSc programmes (DE)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ethz.ch/en/studies/master/application/language-requirements.html",
+    "quote": "Most Master’s degree programmes at ETH Zurich are taught in English; some require knowledge of both English and German",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "ETH Zurich",
+  "name_uz": "Syurix Federal texnologiya instituti (ETH Zurich)",
+  "city": "Zurich",
+  "website": "https://ethz.ch/en.html",
+  "attribute": "tuition",
+  "value_uz": "Xorijiy attestat/diplom bilan kirganlar uchun semestriga 2 190 CHF (yiliga 4 380 CHF) — 2025-yil kuzidan uch baravar oshirilgan; Shveytsariya rezidentlari uchun 730 CHF.",
+  "value": {
+   "value_text": "CHF 2,190/semester for students with foreign entrance qualification (CHF 4,380/year)",
+   "number_min": 4380,
+   "number_max": 4380,
+   "unit": "CHF/year",
+   "currency": "CHF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ethz.ch/students/en/studies/financial/tuition-fees.html",
+    "quote": "Threefold tuition fee: CHF 2190 / semester All students who do not fulfil the criteria for simple tuition fee will be assigned to the second group paying a threefold tuition fee.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "ETH Zurich",
+  "name_uz": "Syurix Federal texnologiya instituti (ETH Zurich)",
+  "city": "Zurich",
+  "website": "https://ethz.ch/en.html",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: tegishli sohada yuqori natijali bakalavr diplomi (dastur profili talablariga mos), ingliz tili sertifikati (TOEFL/IELTS/CAE — 2 yildan eski bo'lmagan), CV, motivatsion xat, tavsiyanomalar; ayrim dasturlarda GRE. Raqobat juda yuqori. Bakalavr: xorijiy attestat bilan qabul imtihoni (ETH entrance exam) va nemis tili C1.",
+  "value": {
+   "value_text": "Excellent relevant bachelor's, English certificate (TOEFL/IELTS/CAE ≤2 years old), CV, motivation, references; highly selective.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ethz.ch/en/studies/master/application/language-requirements.html",
+    "quote": "The English language certificates TOEFL, IELTS and C1 Advanced (CAE) must be no more than two years old.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "ETH Zurich",
+  "name_uz": "Syurix Federal texnologiya instituti (ETH Zurich)",
+  "city": "Zurich",
+  "website": "https://ethz.ch/en.html",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura (xorijiy bakalavr diplomi bilan): har yili 1–30-noyabr (keyingi muddat: 2026-yil 30-noyabr, CET 11:59); ESOP stipendiyasi uchun ham shu muddat. Bahorgi semestrga qabul yo'q.",
+  "value": {
+   "value_text": "International bachelor's holders: 1–30 November yearly (30 Nov 2026)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://ethz.ch/en/studies/master/application/dates.html",
+    "quote": "International Bachelor's degrees: 1 - 30 November 2026 This application window is mandatory for: students with a Bachelor's degree from outside Switzerland students who wish to apply for the Excellence & Opportunity Scholarship Programme (ESOP)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "EPFL",
+  "name_uz": "Lozanna Federal politexnika maktabi (EPFL)",
+  "city": "Lausanne",
+  "website": "https://www.epfl.ch/en/",
+  "attribute": "official_website",
+  "value_uz": "Magistratura qabuli: https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/",
+  "value": {
+   "value_text": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/",
+    "quote": "Applications can be filled online from mid-November to the 15th of December , or from the 16th of December to the 31st of March .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "EPFL",
+  "name_uz": "Lozanna Federal politexnika maktabi (EPFL)",
+  "city": "Lausanne",
+  "website": "https://www.epfl.ch/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2025 reytingida 26-o'rin.",
+  "value": {
+   "value_text": "QS 2025",
+   "number_min": 26,
+   "number_max": 26,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/EPFL",
+    "quote": "QS World [ 14 ] 26 (2025)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "EPFL",
+  "name_uz": "Lozanna Federal politexnika maktabi (EPFL)",
+  "city": "Lausanne",
+  "website": "https://www.epfl.ch/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: muhandislik, IT, tabiiy fanlar, biznes, san'at, gumanitar fanlar.",
+  "value": {
+   "value_text": "engineering, it, natural_sciences, business, arts, humanities",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "engineering",
+    "it",
+    "natural_sciences",
+    "business",
+    "arts",
+    "humanities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.epfl.ch/education/master/programs/",
+    "quote": "Applied Mathematics Applied Physics Architecture Chemical Engineering and Biotechnology Civil Engineering Computational Science and Engineering Computer Science Cyber Security Data Science Digital Humanities",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "EPFL",
+  "name_uz": "Lozanna Federal politexnika maktabi (EPFL)",
+  "city": "Lausanne",
+  "website": "https://www.epfl.ch/en/",
+  "attribute": "programs",
+  "value_uz": "29 ta magistratura (ingliz tilida): Computer Science, Data Science, Cyber Security, Robotics, Electrical and Electronic Engineering, Mechanical Engineering, Civil Engineering, Financial Engineering, Energy Science and Technology, Materials Science and Engineering, Life Sciences Engineering, Quantum Science and Engineering, Management, Technology and Entrepreneurship, Statistics, Architecture. Bakalavr: fransuz tilida.",
+  "value": {
+   "value_text": "29 master's programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Computer Science (EN)",
+    "MSc Data Science (EN)",
+    "MSc Cyber Security (EN)",
+    "MSc Robotics (EN)",
+    "MSc Electrical and Electronic Engineering (EN)",
+    "MSc Mechanical Engineering (EN)",
+    "MSc Civil Engineering (EN)",
+    "MSc Financial Engineering (EN)",
+    "MSc Energy Science and Technology (EN)",
+    "MSc Materials Science and Engineering (EN)",
+    "MSc Life Sciences Engineering (EN)",
+    "MSc Quantum Science and Engineering (EN)",
+    "MSc Management, Technology and Entrepreneurship (EN)",
+    "MSc Statistics (EN)",
+    "BSc programmes (FR)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.epfl.ch/education/master/programs/",
+    "quote": "29 Master’s programs are currently taught at EPFL.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.epfl.ch/education/master/programs/",
+    "quote": "Financial Engineering Life Sciences Engineering Management, Technology and Entrepreneurship Materials Science and Engineering Mathematics Mechanical Engineering Microengineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "EPFL",
+  "name_uz": "Lozanna Federal politexnika maktabi (EPFL)",
+  "city": "Lausanne",
+  "website": "https://www.epfl.ch/en/",
+  "attribute": "tuition",
+  "value_uz": "Xorijiy talabalar uchun semestriga 2 190 CHF o'qish to'lovi (umumiy hisob 2 240 CHF, 2025-yil kuzidan); Shveytsariya rezidentlari uchun 730 CHF. Ariza to'lovi — 150 CHF.",
+  "value": {
+   "value_text": "CHF 2,190 tuition (CHF 2,240 total) per semester for foreign students",
+   "number_min": 4480,
+   "number_max": 4480,
+   "unit": "CHF/year",
+   "currency": "CHF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.epfl.ch/education/studies/tuition-fee-other-fees/",
+    "quote": "only the CHF 730 semester tuition fee is tripled by this measure (it is thus raised to CHF 2190 per semester)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "EPFL",
+  "name_uz": "Lozanna Federal politexnika maktabi (EPFL)",
+  "city": "Lausanne",
+  "website": "https://www.epfl.ch/en/",
+  "attribute": "dorm_cost",
+  "value_uz": "Turar joy (EPFL hisobi): oyiga ~900 CHF; ijara garovi talab qilinadi.",
+  "value": {
+   "value_text": "Housing ≈ CHF 900/month",
+   "number_min": 900,
+   "number_max": 900,
+   "unit": "CHF/month",
+   "currency": "CHF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.epfl.ch/education/studies/en/financing-study/cost-of-living/",
+    "quote": "Housing 900.- 10800.-",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "EPFL",
+  "name_uz": "Lozanna Federal politexnika maktabi (EPFL)",
+  "city": "Lausanne",
+  "website": "https://www.epfl.ch/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: tegishli bakalavr diplomi va yuqori baholar, tavsiyachilar (referees) ma'lumoti, CV, motivatsiya; qaror ariza sifati va oldingi bakalavr dasturining mosligiga asoslanadi. Qabul qilinganlarga intensiv fransuz tili kursi taklif etiladi.",
+  "value": {
+   "value_text": "Relevant bachelor's with strong grades, referees, CV, motivation; relevance of prior bachelor's.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/",
+    "quote": "The admission decision will be based amongst other things on the quality of the application, the relevance of the prior Bachelor’s program with regard to the chos",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "EPFL",
+  "name_uz": "Lozanna Federal politexnika maktabi (EPFL)",
+  "city": "Lausanne",
+  "website": "https://www.epfl.ch/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura: 1-bosqich — noyabr o'rtasidan 15-dekabrgacha (natija mart oxirida), 2-bosqich — 16-dekabrdan 31-martgacha (natija iyun o'rtasida). Viza talab qilinadiganlarga 15-dekabr muddati tavsiya etiladi. O'qish sentyabrda boshlanadi.",
+  "value": {
+   "value_text": "Master's: mid-Nov – 15 Dec (recommended for visa applicants) or 16 Dec – 31 Mar",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-12-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/",
+    "quote": "People who need a visa are strongly advised to apply by the December deadline in order to have an answer earlier and have enough time for the visa procedure (which can take up to 3 months).",
+    "language": "en"
+   },
+   {
+    "url": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/",
+    "quote": "Applications can be filled online from mid-November to the 15th of December , or from the 16th of December to the 31st of March .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Zurich",
+  "name_uz": "Syurix universiteti",
+  "city": "Zurich",
+  "website": "https://www.uzh.ch/en.html",
+  "attribute": "official_website",
+  "value_uz": "Ariza va qabul: https://www.uzh.ch/cmsssl/en/studies/application.html",
+  "value": {
+   "value_text": "https://www.uzh.ch/cmsssl/en/studies/application.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uzh.ch/cmsssl/en/studies/application/deadlines.html",
+    "quote": "Prospective students who require a visa and are therefore dependent on receiving the admission decision in a timely manner for their visa application 1 January until 28 February",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Zurich",
+  "name_uz": "Syurix universiteti",
+  "city": "Zurich",
+  "website": "https://www.uzh.ch/en.html",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2027 reytingida 98-o'rin.",
+  "value": {
+   "value_text": "QS 2027",
+   "number_min": 98,
+   "number_max": 98,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Zurich",
+    "quote": "QS World [ 50 ] 98 (2027)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Zurich",
+  "name_uz": "Syurix universiteti",
+  "city": "Zurich",
+  "website": "https://www.uzh.ch/en.html",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: tibbiyot, tabiiy fanlar, biznes, huquq, gumanitar fanlar, ijtimoiy fanlar, IT, ta'lim.",
+  "value": {
+   "value_text": "medicine, natural_sciences, business, law, humanities, social_sciences, it, education",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine",
+    "natural_sciences",
+    "business",
+    "law",
+    "humanities",
+    "social_sciences",
+    "it",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Zurich",
+    "quote": "QS World University Rankings [ 55 ] (heavy emphasis on peer review) 91st overall and 56th in Medicine globally",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Zurich",
+  "name_uz": "Syurix universiteti",
+  "city": "Zurich",
+  "website": "https://www.uzh.ch/en.html",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilidagi magistraturalar: MSc Quantitative Finance (UZH–ETH qo'shma), Master «Global Futures: Development, Sustainability, Social Justice», Evolutionary Language Science, Tabiiy fanlar fakultetining ixtisoslashgan magistraturalari (masalan, biologiya, informatika). Bakalavr: nemis tilida (tibbiyot ham).",
+  "value": {
+   "value_text": "Selected English-taught specialized master's",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc UZH ETH Quantitative Finance (EN)",
+    "MA Global Futures: Development, Sustainability, Social Justice (EN)",
+    "MA Evolutionary Language Science (EN)",
+    "Specialized MSc programmes, Faculty of Science (EN)",
+    "BA/BSc programmes (DE)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uzh.ch/cmsssl/en/studies/application/deadlines.html",
+    "quote": "Master «Global Futures: Development, Sustainability, Social Justice» Master Evolutionary Language Science Master of Science UZH ETH in Quantitative Finance",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Zurich",
+  "name_uz": "Syurix universiteti",
+  "city": "Zurich",
+  "website": "https://www.uzh.ch/en.html",
+  "attribute": "tuition",
+  "value_uz": "Semestriga 720 CHF + xorijiy talabalar uchun qo'shimcha: bakalavrda 500 CHF (jami 1 220 CHF), magistratura/PhD da 100 CHF (jami 820 CHF) + majburiy badallar (~59 CHF). Ariza to'lovi (xorijiy diplom) — 150 CHF.",
+  "value": {
+   "value_text": "CHF 720 + surcharge for foreign students (bachelor +500, master +100) per semester",
+   "number_min": 1640,
+   "number_max": 2440,
+   "unit": "CHF/year",
+   "currency": "CHF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uzh.ch/cmsssl/en/studies/application/fees.html",
+    "quote": "Tuition Fee per Semester Amount in CHF Students 720.— PhD students 150.— Surcharge for foreign students at Bachelor level 500.— Surcharge for foreign students at Master, PhD level or in Teacher training 100.—",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Zurich",
+  "name_uz": "Syurix universiteti",
+  "city": "Zurich",
+  "website": "https://www.uzh.ch/en.html",
+  "attribute": "admission_requirements",
+  "value_uz": "Viza uchun: kantonga yiliga 21 000 CHF moliyaviy kafolat; agar shu darajadagi diplomingiz bo'lsa, viza odatda rad etiladi. Bakalavr: nemis tili C1/C2 va tan olinadigan attestat; magistratura: tegishli bakalavr diplomi + dastur tili sertifikati.",
+  "value": {
+   "value_text": "Relevant degree + language; for visa: CHF 21,000/year proof; same-level degree holders usually refused.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uzh.ch/cmsssl/en/studies/application/entry/guidelines.html",
+    "quote": "Visa applications are normally denied if the student already holds a degree at the same level for which a stay at UZH is planned.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Zurich",
+  "name_uz": "Syurix universiteti",
+  "city": "Zurich",
+  "website": "https://www.uzh.ch/en.html",
+  "attribute": "application_deadlines",
+  "value_uz": "Viza talab qilinadigan abituriyentlar: kuzgi semestr uchun 1-yanvar – 28-fevral; bahorgi semestr uchun 1–31-iyul. Ixtisoslashgan magistraturalar uchun avval kafedrada oldindan ro'yxatdan o'tish (o'z muddatlari bilan).",
+  "value": {
+   "value_text": "Visa applicants: fall semester 1 Jan – 28 Feb; spring 1–31 Jul",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-28",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uzh.ch/cmsssl/en/studies/application/deadlines.html",
+    "quote": "Prospective students who require a visa and are therefore dependent on receiving the admission decision in a timely manner for their visa application 1 January until 28 February",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Geneva",
+  "name_uz": "Jeneva universiteti",
+  "city": "Geneva",
+  "website": "https://www.unige.ch/en/",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://www.unige.ch/admissions/en/",
+  "value": {
+   "value_text": "https://www.unige.ch/admissions/en/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.expat.com/en/guide/europe/switzerland/geneva/20960-universities-in-geneva.html",
+    "quote": "Geneva is home to the public university UNIGE , founded in 1559, making it one of Switzerland's oldest universities.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Geneva",
+  "name_uz": "Jeneva universiteti",
+  "city": "Geneva",
+  "website": "https://www.unige.ch/en/",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida =155-o'rin; ARWU 2024 — 58-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 155,
+   "number_max": 155,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Geneva",
+    "quote": "QS World [ 54 ] =155 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Geneva",
+  "name_uz": "Jeneva universiteti",
+  "city": "Geneva",
+  "website": "https://www.unige.ch/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: tabiiy fanlar, tibbiyot, gumanitar fanlar, biznes, ijtimoiy fanlar, huquq, ta'lim, IT.",
+  "value": {
+   "value_text": "natural_sciences, medicine, humanities, business, social_sciences, law, education, it",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "natural_sciences",
+    "medicine",
+    "humanities",
+    "business",
+    "social_sciences",
+    "law",
+    "education",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Geneva",
+    "quote": "Faculty of Sciences [ 20 ] Faculty of Medicine [ 21 ] Faculty of Humanities [ 22 ] Geneva School of Economics and Management (GSEM) [ 23 ] Geneva School of Social Sciences (G3S) [ 24 ] Geneva Law School",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Geneva",
+  "name_uz": "Jeneva universiteti",
+  "city": "Geneva",
+  "website": "https://www.unige.ch/en/",
+  "attribute": "tuition",
+  "value_uz": "Semestriga 500 CHF (yiliga 1 000 CHF) — barcha talabalar uchun; ba'zi hollarda ozod qilinadi.",
+  "value": {
+   "value_text": "CHF 500 per semester",
+   "number_min": 1000,
+   "number_max": 1000,
+   "unit": "CHF/year",
+   "currency": "CHF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.expat.com/en/guide/europe/switzerland/geneva/20960-universities-in-geneva.html",
+    "quote": "Tuition fees are CHF 500 per semester, payable in one lump sum. In some instances, tuition fees may be waived.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Geneva",
+  "name_uz": "Jeneva universiteti",
+  "city": "Geneva",
+  "website": "https://www.unige.ch/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: tan olinadigan attestat + fransuz tili (odatda B2/C1); magistratura: tegishli bakalavr; ingliz tilidagi magistraturalar uchun ingliz tili sertifikati. Hujjatlar asl tilida va tarjimasi bilan.",
+  "value": {
+   "value_text": "Recognised diploma + French (bachelor); relevant bachelor's + language (master).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.expat.com/en/guide/europe/switzerland/geneva/20960-universities-in-geneva.html",
+    "quote": "The deadlines for applying are as follows (may vary depending on your academic profile and situation)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Geneva",
+  "name_uz": "Jeneva universiteti",
+  "city": "Geneva",
+  "website": "https://www.unige.ch/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuzgi semestr: 15-yanvardan 28-fevralgacha (vaziyatga qarab 30-aprelgacha; viza kerak bo'lsa 28-fevral); bahorgi semestr: 15–30-sentyabr (yoki 30-noyabrgacha).",
+  "value": {
+   "value_text": "Fall: 15 Jan – 28 Feb (or 30 Apr); spring: 15–30 Sep (or 30 Nov)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-02-28",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.expat.com/en/guide/europe/switzerland/geneva/20960-universities-in-geneva.html",
+    "quote": "Apply for the fall semester: January 15 to February 28 (or until April 30, depending on your situation)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Basel",
+  "name_uz": "Bazel universiteti",
+  "city": "Basel",
+  "website": "https://www.unibas.ch/en.html",
+  "attribute": "official_website",
+  "value_uz": "Ariza va qabul: https://www.unibas.ch/en/Studies/Before-My-Studies/Application-Admission.html",
+  "value": {
+   "value_text": "https://www.unibas.ch/en/Studies/Before-My-Studies/Application-Admission.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibas.ch/en/Studies/Before-My-Studies/Application-Admission/Application.html",
+    "quote": "Applications for the fall semester 2027 are possible from 1 February 2027 (application deadline: 30 April 2027).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Basel",
+  "name_uz": "Bazel universiteti",
+  "city": "Basel",
+  "website": "https://www.unibas.ch/en.html",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida 158-o'rin; ARWU 2024 — 95-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 158,
+   "number_max": 158,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Basel",
+    "quote": "QS World [ 22 ] 158 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Basel",
+  "name_uz": "Bazel universiteti",
+  "city": "Basel",
+  "website": "https://www.unibas.ch/en.html",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: huquq, tibbiyot, gumanitar fanlar, ijtimoiy fanlar, tabiiy fanlar, biznes, IT.",
+  "value": {
+   "value_text": "law, medicine, humanities, social_sciences, natural_sciences, business, it",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "law",
+    "medicine",
+    "humanities",
+    "social_sciences",
+    "natural_sciences",
+    "business",
+    "it"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Basel",
+    "quote": "The university hosts the faculties of theology, law, medicine, humanities and social sciences , science, psychology , and business and economics",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Basel",
+  "name_uz": "Bazel universiteti",
+  "city": "Basel",
+  "website": "https://www.unibas.ch/en.html",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ko'pchiligi ingliz tilida): Computer Science, Molecular Biology, Chemistry, Physics, Mathematics, Geography, Epidemiology, Business and Economics, European Global Studies; bakalavr: nemis tilida.",
+  "value": {
+   "value_text": "Master's incl. Computer Science, Biology, Chemistry, Physics, Mathematics, Geography",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Computer Science",
+    "MSc Molecular Biology",
+    "MSc Chemistry",
+    "MSc Physics",
+    "MSc Mathematics",
+    "MSc Geography",
+    "MSc Epidemiology",
+    "MA European Global Studies"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibas.ch/en/Studies/Before-My-Studies/Application-Admission/Application.html",
+    "quote": "Master programs (except for Medicine and Science in Nursing): Application deadline for the spring semester 2027: 30 November 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Basel",
+  "name_uz": "Bazel universiteti",
+  "city": "Basel",
+  "website": "https://www.unibas.ch/en.html",
+  "attribute": "tuition",
+  "value_uz": "Barcha fakultetlar uchun semestriga 850 CHF (yiliga 1 700 CHF); PhD — 350 CHF; ariza to'lovi 100 CHF.",
+  "value": {
+   "value_text": "CHF 850 per semester",
+   "number_min": 1700,
+   "number_max": 1700,
+   "unit": "CHF/year",
+   "currency": "CHF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibas.ch/en/Studies/Before-My-Studies/Application-Admission/Tuition-Fees-.html",
+    "quote": "Students enrolled at the university are charged a fee of CHF 850 each semester.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.unibas.ch/dam/jcr:b97ffeb1-f0f2-4806-8ad2-7772ccac6292/FRM_gh_Lebenskostenbudget-aktuelle_Version_E_20260101.pdf",
+    "quote": "Tuition fees are CHF 850 per semester for all faculties.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Basel",
+  "name_uz": "Bazel universiteti",
+  "city": "Basel",
+  "website": "https://www.unibas.ch/en.html",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: tan olinadigan attestat + nemis tili; magistratura: tegishli bakalavr (xorijiy diplom uchun qo'shimcha talablar) + dastur tili; tibbiyot — swissuniversities orqali, 15-fevralgacha.",
+  "value": {
+   "value_text": "Recognised qualifications + language; extra requirements for foreign degrees.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibas.ch/en/Studies/Before-My-Studies/Application-Admission/Application.html",
+    "quote": "Additional requirements for the admission to master’s studies with degrees from foreign higher education institutions",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Basel",
+  "name_uz": "Bazel universiteti",
+  "city": "Basel",
+  "website": "https://www.unibas.ch/en.html",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura: kuzgi semestr 2027 — 2027-yil 1-fevraldan 30-aprelgacha; bahorgi semestr 2027 — 2026-yil 30-noyabrgacha. Bakalavr (xorijiy attestat): kuzgi semestr — 30-aprel.",
+  "value": {
+   "value_text": "Master's fall 2027: 1 Feb – 30 Apr 2027; spring 2027: 30 Nov 2026",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibas.ch/en/Studies/Before-My-Studies/Application-Admission/Application.html",
+    "quote": "Applications for the fall semester 2027 are possible from 1 February 2027 (application deadline: 30 April 2027).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Bern",
+  "name_uz": "Bern universiteti",
+  "city": "Bern",
+  "website": "https://www.unibe.ch/index_eng.html",
+  "attribute": "official_website",
+  "value_uz": "Magistratura dasturlari: https://www.unibe.ch/studies/programs/masters/programs/index_eng.html",
+  "value": {
+   "value_text": "https://www.unibe.ch/studies/programs/masters/programs/index_eng.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibe.ch/studies/dates/students/fall/index_eng.html",
+    "quote": "Medicine, Dental Medicine and Veterinary Medicine February 15 not possible",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Bern",
+  "name_uz": "Bern universiteti",
+  "city": "Bern",
+  "website": "https://www.unibe.ch/index_eng.html",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida =184-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 184,
+   "number_max": 184,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Bern",
+    "quote": "QS World [ 34 ] =184 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Bern",
+  "name_uz": "Bern universiteti",
+  "city": "Bern",
+  "website": "https://www.unibe.ch/index_eng.html",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: tibbiyot, tabiiy fanlar, huquq, biznes, gumanitar fanlar, ijtimoiy fanlar, ta'lim.",
+  "value": {
+   "value_text": "medicine, natural_sciences, law, business, humanities, social_sciences, education",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "medicine",
+    "natural_sciences",
+    "law",
+    "business",
+    "humanities",
+    "social_sciences",
+    "education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibe.ch/studies/programs/masters/programs/index_eng.html",
+    "quote": "Economics (Mono) Editorial Studies (Major) Educational Science (Mono, Major) English (Major) French Linguistics and Literature (Major) Geography (Mono, Major)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Bern",
+  "name_uz": "Bern universiteti",
+  "city": "Bern",
+  "website": "https://www.unibe.ch/index_eng.html",
+  "attribute": "programs",
+  "value_uz": "Magistratura: Economics, International and Monetary Economics, Mathematics, Physics, Earth Sciences, Ecology and Evolution, Molecular Life Sciences, Law, Medicine, Pharmacy, Digital Humanities, Political, Legal and Economic Philosophy (ko'pchilik tabiiy fanlar dasturlari ingliz tilida).",
+  "value": {
+   "value_text": "Master's programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Economics",
+    "MSc International and Monetary Economics",
+    "MSc Mathematics",
+    "MSc Physics",
+    "MSc Earth Sciences",
+    "MSc Ecology and Evolution",
+    "MSc Molecular Life Sciences",
+    "MLaw Law",
+    "MMed Medicine",
+    "MSc Pharmacy"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibe.ch/studies/programs/masters/programs/index_eng.html",
+    "quote": "International and Monetary Economics (Mono) Interreligious Studies Italian Linguistics and Literature (Major) Latin American Studies (Mono, Major) Law (Mono) Linguistics (Major) Mathematics (Mono)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Bern",
+  "name_uz": "Bern universiteti",
+  "city": "Bern",
+  "website": "https://www.unibe.ch/index_eng.html",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: tegishli bakalavr diplomi + dastur tili (nemis yoki ingliz); tibbiyot uchun alohida tartib (15-fevral). Viza talab qilinadiganlar oddiy muddatdan kechikmasligi kerak (kech ariza faqat vizasizlar uchun).",
+  "value": {
+   "value_text": "Relevant bachelor's + language; visa applicants must meet regular deadline.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibe.ch/studies/dates/students/fall/index_eng.html",
+    "quote": "Pharmaceutical Sciences and Social Anthropology with special aerea CREOLE April 30 not possible",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Bern",
+  "name_uz": "Bern universiteti",
+  "city": "Bern",
+  "website": "https://www.unibe.ch/index_eng.html",
+  "attribute": "application_deadlines",
+  "value_uz": "Kuzgi semestr: bakalavr va magistratura — 30-aprel (kech ariza 31-avgustgacha, faqat vizasizlar uchun); tibbiyot — 15-fevral. Keyingi: 2027-yil 30-aprel.",
+  "value": {
+   "value_text": "Fall: 30 April (late 31 Aug, not for visa applicants); medicine 15 Feb",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unibe.ch/studies/dates/students/fall/index_eng.html",
+    "quote": "Non-medical study programs; but without Pharmaceutical Sciences and Social Anthropology with special aerea CREOLE April 30 August 31",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Lausanne",
+  "name_uz": "Lozanna universiteti (UNIL)",
+  "city": "Lausanne",
+  "website": "https://www.unil.ch/central/en/home.html",
+  "attribute": "official_website",
+  "value_uz": "Qabul (immatrikulyatsiya): https://www.unil.ch/immat/en/home.html",
+  "value": {
+   "value_text": "https://www.unil.ch/immat/en/home.html",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Lausanne",
+    "quote": "The University of Lausanne comprises seven faculties",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Lausanne",
+  "name_uz": "Lozanna universiteti (UNIL)",
+  "city": "Lausanne",
+  "website": "https://www.unil.ch/central/en/home.html",
+  "attribute": "world_ranking",
+  "value_uz": "QS 2026 reytingida =212-o'rin.",
+  "value": {
+   "value_text": "QS 2026",
+   "number_min": 212,
+   "number_max": 212,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Lausanne",
+    "quote": "QS World [ 11 ] =212 (2026)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of Lausanne",
+  "name_uz": "Lozanna universiteti (UNIL)",
+  "city": "Lausanne",
+  "website": "https://www.unil.ch/central/en/home.html",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: gumanitar fanlar, tibbiyot, tabiiy fanlar, biznes, huquq, ijtimoiy fanlar.",
+  "value": {
+   "value_text": "humanities, medicine, natural_sciences, business, law, social_sciences",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "humanities",
+    "medicine",
+    "natural_sciences",
+    "business",
+    "law",
+    "social_sciences"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_Lausanne",
+    "quote": "The University of Lausanne comprises seven faculties : Faculty of Arts ( Faculté des lettres ) Faculty of Biology and Medicine (FBM) Faculty of Business and Economics (HEC)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of St. Gallen",
+  "name_uz": "Sankt-Gallen universiteti (HSG)",
+  "city": "St. Gallen",
+  "website": "https://www.unisg.ch/en/",
+  "attribute": "official_website",
+  "value_uz": "Magistratura qabuli: https://www.unisg.ch/en/studying/admission/",
+  "value": {
+   "value_text": "https://www.unisg.ch/en/studying/admission/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unisg.ch/en/studying/admission/admission-master/international-law/",
+    "quote": "Autumn semester application period: 1 October - 30 April Spring semester application period: 1 October – 30 November",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of St. Gallen",
+  "name_uz": "Sankt-Gallen universiteti (HSG)",
+  "city": "St. Gallen",
+  "website": "https://www.unisg.ch/en/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: biznes, huquq, ijtimoiy fanlar, IT, gumanitar fanlar.",
+  "value": {
+   "value_text": "business, law, social_sciences, it, humanities",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "business",
+    "law",
+    "social_sciences",
+    "it",
+    "humanities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_St._Gallen",
+    "quote": "there are five schools at the University of St. Gallen: the School of Management (SoM-HSG), the School of Finance (SoF-HSG), the Law School (LS-HSG), the School of Economics and Political Science (SEPS-HSG), and the School of Humanities and Social Sciences (SHSS-HSG)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of St. Gallen",
+  "name_uz": "Sankt-Gallen universiteti (HSG)",
+  "city": "St. Gallen",
+  "website": "https://www.unisg.ch/en/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz tilida): Strategy and International Management (SIM), Banking and Finance, Quantitative Economics and Finance, Computer Science (MCS), International Affairs and Governance, International Law (MIL), International Management (CEMS); Bakalavr: Business Administration, Economics, International Affairs (nemis/ingliz).",
+  "value": {
+   "value_text": "English-taught master's",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MA Strategy and International Management (EN)",
+    "MA Banking and Finance (EN)",
+    "MA Quantitative Economics and Finance (EN)",
+    "MSc Computer Science (EN)",
+    "MA International Affairs and Governance (EN)",
+    "MA International Law (EN)",
+    "CEMS Master in International Management (EN)",
+    "BA Business Administration (DE/EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/University_of_St._Gallen",
+    "quote": "economics , law , international affairs , and computer science",
+    "language": "en"
+   },
+   {
+    "url": "https://unisg.ch/en/studying/admission/admission-master/international-law/",
+    "quote": "The application fee is CHF 268.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of St. Gallen",
+  "name_uz": "Sankt-Gallen universiteti (HSG)",
+  "city": "St. Gallen",
+  "website": "https://www.unisg.ch/en/",
+  "attribute": "tuition",
+  "value_uz": "Xorijiy talabalar uchun: magistratura — semestriga 3 557,50 CHF (yiliga 7 115 CHF). Ariza to'lovi — 268 CHF.",
+  "value": {
+   "value_text": "Foreign students: Master CHF 3,557.50/semester from autumn 2026",
+   "number_min": 7115,
+   "number_max": 7115,
+   "unit": "CHF/year",
+   "currency": "CHF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.unisg.ch/en/newsdetail/news/accumulated-inflation-cantonal-council-approves-increase-in-tuition-fees-at-hsg/",
+    "quote": "fees at the Master's degree level (Master level) for foreign students will now be CHF 3,557.50 (instead of CHF 3,329). The new fees will be applicable starting on 1 August 2026",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of St. Gallen",
+  "name_uz": "Sankt-Gallen universiteti (HSG)",
+  "city": "St. Gallen",
+  "website": "https://www.unisg.ch/en/",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: bakalavr diplomi, onlayn ariza, transkriptlar, pasport, ingliz tili sertifikati; ko'pchilik dasturlarda GMAT/GRE va tanlov (xorijliklar uchun kvota). Ariza to'lovi 268 CHF.",
+  "value": {
+   "value_text": "Bachelor's, documents, English proof, GMAT/GRE for most master's; quota for foreigners.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unisg.ch/en/studying/admission/admission-master/international-law/",
+    "quote": "Valid passport or ID card",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "University of St. Gallen",
+  "name_uz": "Sankt-Gallen universiteti (HSG)",
+  "city": "St. Gallen",
+  "website": "https://www.unisg.ch/en/",
+  "attribute": "application_deadlines",
+  "value_uz": "Magistratura (masalan, International Law): kuzgi semestr — 1-oktabrdan 30-aprelgacha; bahorgi semestr — 1-oktabrdan 30-noyabrgacha. Dasturga qarab farq qiladi.",
+  "value": {
+   "value_text": "Autumn: 1 Oct – 30 Apr; spring: 1 Oct – 30 Nov",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://unisg.ch/en/studying/admission/admission-master/international-law/",
+    "quote": "Autumn semester application period: 1 October - 30 April Spring semester application period: 1 October – 30 November",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "Università della Svizzera italiana",
+  "name_uz": "Shveytsariya italyan universiteti (USI)",
+  "city": "Lugano",
+  "website": "https://www.usi.ch/en",
+  "attribute": "official_website",
+  "value_uz": "Magistratura: https://www.usi.ch/en/education/master",
+  "value": {
+   "value_text": "https://www.usi.ch/en/education/master",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.usi.ch/en/education/master",
+    "quote": "Università della Svizzera italiana (USI) offers 29 Master's programmes",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "Università della Svizzera italiana",
+  "name_uz": "Shveytsariya italyan universiteti (USI)",
+  "city": "Lugano",
+  "website": "https://www.usi.ch/en",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: san'at, tibbiyot, ijtimoiy fanlar, biznes, IT, gumanitar fanlar.",
+  "value": {
+   "value_text": "arts, medicine, social_sciences, business, it, humanities",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "arts",
+    "medicine",
+    "social_sciences",
+    "business",
+    "it",
+    "humanities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.usi.ch/en/education/master",
+    "quote": "Academy of Architecture Master in Architecture Master in Storia e teoria dell’arte e dell’architettura Faculty of Biomedical Sciences Master in Cognitive Psychology in Health Communication Master of Medicine",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "Università della Svizzera italiana",
+  "name_uz": "Shveytsariya italyan universiteti (USI)",
+  "city": "Lugano",
+  "website": "https://www.usi.ch/en",
+  "attribute": "programs",
+  "value_uz": "29 ta magistratura (ko'pchiligi ingliz tilida): Artificial Intelligence, Data Science, Informatics, Software Engineering with AI, Financial Technology and Computing, Economics, Finance, Management, Public Management and Policy, Corporate Communication, Media Management, International Tourism, Architecture (italyan/ingliz).",
+  "value": {
+   "value_text": "29 master's programmes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MSc Artificial Intelligence (EN)",
+    "MSc Data Science (EN)",
+    "MSc Informatics (EN)",
+    "MSc Software Engineering with AI (EN)",
+    "MSc Financial Technology and Computing (EN)",
+    "MSc Economics (EN)",
+    "MSc Finance (EN)",
+    "MSc Management (EN)",
+    "MA Corporate Communication (EN)",
+    "MSc Media Management (EN)",
+    "MA International Tourism (EN)",
+    "Master in Architecture (IT/EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.usi.ch/en/education/master",
+    "quote": "Artificial Intelligence Data Science Informatics Financial Technology and Computing Management and Informatics Software Engineering with AI",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "Università della Svizzera italiana",
+  "name_uz": "Shveytsariya italyan universiteti (USI)",
+  "city": "Lugano",
+  "website": "https://www.usi.ch/en",
+  "attribute": "tuition",
+  "value_uz": "2027/28 o'quv yilidan yangi talabalar uchun: semestriga 5 000 CHF (yiliga 10 000 CHF); Shveytsariya fuqarolari/rezidentlari uchun 2 000 CHF.",
+  "value": {
+   "value_text": "CHF 5,000/semester for new international students from 2027–28",
+   "number_min": 10000,
+   "number_max": 10000,
+   "unit": "CHF/year",
+   "currency": "CHF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.usi.ch/en/feeds/35942",
+    "quote": "Starting from the 2027–28 academic year, the semester fee for Bachelor's (undergraduate) and Master's (graduate) programmes will be CHF 5,000.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "Università della Svizzera italiana",
+  "name_uz": "Shveytsariya italyan universiteti (USI)",
+  "city": "Lugano",
+  "website": "https://www.usi.ch/en",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura: tegishli bakalavr (180 ECTS), dastur tili sertifikati (ingliz tilida — B2/C1), CV, motivatsion xat. Dasturlar 3–4 semestr, 90–120 ECTS.",
+  "value": {
+   "value_text": "Relevant bachelor's, language certificate, CV, motivation; 90–120 ECTS programmes.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.usi.ch/en/education/master",
+    "quote": "The Master of Science or Master of Arts degrees are full-time graduate-level specialisation programmes (3 or 4 semesters) awarded 90-120 ECTS points.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "Geneva Graduate Institute",
+  "name_uz": "Jeneva xalqaro va rivojlanish tadqiqotlari instituti (IHEID)",
+  "city": "Geneva",
+  "website": "https://www.graduateinstitute.ch/",
+  "attribute": "official_website",
+  "value_uz": "Qabul: https://www.graduateinstitute.ch/admissions",
+  "value": {
+   "value_text": "https://www.graduateinstitute.ch/admissions",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.graduateinstitute.ch/admissions",
+    "quote": "14 January (CHF 100) – All programmes. This is the only deadline when master programme applicants can submit financial aid requests.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "Geneva Graduate Institute",
+  "name_uz": "Jeneva xalqaro va rivojlanish tadqiqotlari instituti (IHEID)",
+  "city": "Geneva",
+  "website": "https://www.graduateinstitute.ch/",
+  "attribute": "fields_offered",
+  "value_uz": "Yo'nalishlar: ijtimoiy fanlar, huquq, biznes, gumanitar fanlar.",
+  "value": {
+   "value_text": "social_sciences, law, business, humanities",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "social_sciences",
+    "law",
+    "business",
+    "humanities"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.graduateinstitute.ch/master-phd-programmes",
+    "quote": "INTERDISCIPLINARY MASTER ANTHROPOLOGY & SOCIOLOGY INTERNATIONAL ECONOMICS INTERNATIONAL HISTORY & POLITICS INTERNATIONAL LAW INT. RELATIONS & POLITICAL SCIENCE",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "Geneva Graduate Institute",
+  "name_uz": "Jeneva xalqaro va rivojlanish tadqiqotlari instituti (IHEID)",
+  "city": "Geneva",
+  "website": "https://www.graduateinstitute.ch/",
+  "attribute": "programs",
+  "value_uz": "Magistratura (ingliz/fransuz tilida, 2 yil): Interdisciplinary Master in International and Development Studies, Anthropology and Sociology, International Economics, International History and Politics, International Law, International Relations and Political Science; shuningdek PhD dasturlari.",
+  "value": {
+   "value_text": "Interdisciplinary master + 5 disciplinary master/PhD",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "MA Interdisciplinary Master in International and Development Studies (EN)",
+    "MA Anthropology and Sociology (EN)",
+    "MA International Economics (EN)",
+    "MA International History and Politics (EN)",
+    "LLM/MA International Law (EN)",
+    "MA International Relations and Political Science (EN)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.graduateinstitute.ch/master-phd-programmes",
+    "quote": "The Geneva Graduate Institute offers a interdisciplinary master programme and five disciplinary master and PhD programmes",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "Geneva Graduate Institute",
+  "name_uz": "Jeneva xalqaro va rivojlanish tadqiqotlari instituti (IHEID)",
+  "city": "Geneva",
+  "website": "https://www.graduateinstitute.ch/",
+  "attribute": "tuition",
+  "value_uz": "Magistratura: Shveytsariya rezidentlari uchun yiliga 5 000 CHF, norezidentlar uchun yiliga 8 000 CHF.",
+  "value": {
+   "value_text": "Master's: non-residents CHF 8,000/year",
+   "number_min": 8000,
+   "number_max": 8000,
+   "unit": "CHF/year",
+   "currency": "CHF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.graduateinstitute.ch/fees-financial-aid",
+    "quote": "FOR MASTER PROGRAMMES Swiss-Residents: CHF 5'000 per year Non-Residents: CHF 8'000 per y",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "Geneva Graduate Institute",
+  "name_uz": "Jeneva xalqaro va rivojlanish tadqiqotlari instituti (IHEID)",
+  "city": "Geneva",
+  "website": "https://www.graduateinstitute.ch/",
+  "attribute": "dorm_cost",
+  "value_uz": "Institut yotoqxonalari: umumiy kvartirada xona — 720 CHF, studiya — 870–1 020 CHF, bir xonali kvartira — 1 887 CHF oyiga.",
+  "value": {
+   "value_text": "Student residences CHF 720–1,887/month",
+   "number_min": 720,
+   "number_max": 1887,
+   "unit": "CHF/month",
+   "currency": "CHF",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.graduateinstitute.ch/fees-financial-aid",
+    "quote": "CHF 720 for a room in a shared apartment CHF 870 for a private studio CHF 1'020 for a private studio with kitchen",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "Geneva Graduate Institute",
+  "name_uz": "Jeneva xalqaro va rivojlanish tadqiqotlari instituti (IHEID)",
+  "city": "Geneva",
+  "website": "https://www.graduateinstitute.ch/",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr diplomi, ingliz tili: TOEFL iBT kamida 100 (bo'limlar bo'yicha minimal ballar) yoki ekvivalent IELTS; ariza to'lovi 100 CHF (yanvar muddati). Moliyaviy yordam faqat yanvar muddatida so'raladi; qabul qarori moliyaviy holatga bog'liq emas.",
+  "value": {
+   "value_text": "Bachelor's; TOEFL iBT ≥100 or equivalent; application fee CHF 100 (January)",
+   "number_min": 100,
+   "number_max": 100,
+   "unit": "TOEFL iBT",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.graduateinstitute.ch/admissions",
+    "quote": "either A single iBT TOEFL test with a total score of at least 100",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "CH",
+  "name": "Geneva Graduate Institute",
+  "name_uz": "Jeneva xalqaro va rivojlanish tadqiqotlari instituti (IHEID)",
+  "city": "Geneva",
+  "website": "https://www.graduateinstitute.ch/",
+  "attribute": "application_deadlines",
+  "value_uz": "Asosiy muddat: har yili 14-yanvar (barcha dasturlar; magistratura uchun moliyaviy yordam faqat shu muddatda); kechki muddatlar mart (200 CHF) va aprel (300 CHF). Keyingi: 2027-yil 14-yanvar.",
+  "value": {
+   "value_text": "14 January (main, with financial aid); March and April late rounds",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-14",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.graduateinstitute.ch/admissions",
+    "quote": "14 January (CHF 100) – All programmes. This is the only deadline when master programme applicants can submit financial aid requests.",
+    "language": "en"
+   }
+  ]
+ }
+]

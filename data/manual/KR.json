@@ -1,0 +1,691 @@
+[
+ {
+  "entity": "country",
+  "iso2": "KR",
+  "attribute": "safety",
+  "value_uz": "Janubiy Koreya xalqaro talabalar uchun xavfsiz davlat: xorijliklarga qarshi jinoyat kam, asosan mayda o'g'irlik (cho'ntakkesarlik) va tungi hordiq joylarida (bar, Itaewon) ehtiyot bo'lish kerak. Kanada va Buyuk Britaniya ogohlantirishlari: odatiy ehtiyot choralari yetarli (2026). Politsiya — 112, xorijliklar uchun ishonch telefoni — 1345/182.",
+  "value": {
+   "value_text": "Low crime against foreigners; petty theft and nightlife-area harassment are the main risks; Canada advises 'normal security precautions' (Nov 2026).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://travel.gc.ca/destinations/south-korea",
+    "quote": "Take normal security precautions in South Korea.",
+    "language": "en"
+   },
+   {
+    "url": "https://travel.gc.ca/destinations/south-korea",
+    "quote": "Crime against foreigners is generally low. Petty crime, such as pickpocketing, occurs in major metropolitan areas, tourist sites and public markets.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.gov.uk/foreign-travel-advice/south-korea/safety-and-security",
+    "quote": "Crime against foreigners is rare but there are occasional thefts.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KR",
+  "attribute": "student_work_hours",
+  "value_uz": "D-2 talabalar faqat immigratsiya idorasining oldindan ruxsati bilan ishlay oladi (6 oydan keyin, GPA kamida 2.0). Bakalavr: TOPIK 3/4 bo'lsa o'quv davrida haftasiga 25 soatgacha (a'lochi/sertifikatlangan universitetlarda 30), TOPIKsiz — 10 soat; magistr/doktorant: 30 soat (TOPIKsiz 15). Dam olish kunlari va ta'tilda — cheklovsiz (2026).",
+  "value": {
+   "value_text": "Part-time work permit required. Bachelor: 25 h/week in term with TOPIK 3-4 (30 h at accredited universities), 10 h without; Master/PhD: 30 h (15 h without TOPIK 4). Weekends/vacations unlimited.",
+   "number_min": 10,
+   "number_max": 35,
+   "unit": "hours/week",
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinkorea.go.kr/ko/life/residenceAndStayInfo.do",
+    "quote": "학사 Bachelor's degree 1st–2nd Year Immediately available X 10 Hours 10 Hours O 25 Hours Unlimited time allowed 30 Hours",
+    "language": "en"
+   },
+   {
+    "url": "https://gsc.korea.ac.kr/gsc/ExchangeVisitingProgram/Visa_Immigration/Part-timeWork/Part-timeWork.do",
+    "quote": "It is only possible for international students with a student visa to apply for part-time work if permission is granted by the immigration office.",
+    "language": "en"
+   },
+   {
+    "url": "https://masonkorea.gmu.edu/international-students/immigration-processes/work-permit",
+    "quote": "Work Hour Limit 25 hours during weekdays in academic semesters There is no hour limit during weekends & semester breaks",
+    "language": "en"
+   },
+   {
+    "url": "https://sites.google.com/hufs.ac.kr/issc/visa/part-time-work-permits",
+    "quote": "International students holding a D-2 visa must receive approval from the immigration office prior to beginning any part-time work",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KR",
+  "attribute": "part_time_wage",
+  "value_uz": "2026-yilda Koreyada eng kam soatbay ish haqi 10 320 von (oyiga 2 156 880 von, 209 soat). 2027-yil uchun 10 700 von tasdiqlangan. Talabalarning yarim stavka ishlari odatda shu minimal stavka atrofida to'lanadi.",
+  "value": {
+   "value_text": "Statutory minimum wage 2026: KRW 10,320/hour (KRW 10,700 from 2027); student part-time jobs are typically paid around this rate.",
+   "number_min": 10320,
+   "number_max": 10320,
+   "unit": "hour",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=18144",
+    "quote": "2026년도 적용 최저임금을 올해보다 290원, 2.9% 인상된 시간급 10,320원으로 확정",
+    "language": "ko"
+   },
+   {
+    "url": "https://www.minimumwage.go.kr/english/main.do",
+    "quote": "2026 Minimum Wage Hourly 10,320won",
+    "language": "en"
+   },
+   {
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148956812",
+    "quote": "2026년 시간당 최저임금 10,320원",
+    "language": "ko"
+   },
+   {
+    "url": "https://www.daeryunlaw.com/newsletter/news/188",
+    "quote": "최저임금위원회가 2026년 적용 최저임금을 시간급 10,320원으로 의결하였습니다.",
+    "language": "ko"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KR",
+  "attribute": "post_study_work_visa",
+  "value_uz": "D-10-1 (ish qidirish vizasi): Koreya universitetini (kamida bakalavr/kollej) tugatganlar uchun. 2025-yil 29-oktabrdan boshlab dastlab 1 yilgacha beriladi va jami 3 yilgacha uzaytiriladi; E-1–E-7 sohalarida ish qidirish va amaliyot (intern) mumkin. D-2 dan birinchi marta o'tishda ballar tizimi va moliyaviy isbot talab qilinmaydi. Ish topilgach E-7 kabi ish vizasiga o'tiladi.",
+  "value": {
+   "value_text": "D-10-1 Job Seeker visa for graduates of Korean universities: initial stay up to 1 year, extendable to a total of 3 years (since 29 Oct 2025); job-seeking/internships in E-1–E-7 fields; then change to E-7 etc.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/govt-extends-d-10-job-seeker-visa-to-three-years-introduces-another-intern-option/12397151",
+    "quote": "According to the Ministry of Justice, starting from Oct. 29, the D-10 job seeker visa can be extended for up to three years.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinkorea.go.kr/ko/life/residenceAndStayInfo.do",
+    "quote": "This visa allows international students who have completed their studies in Korea or foreigners seeking new employment to legally stay in Korea.",
+    "language": "en"
+   },
+   {
+    "url": "https://oia.cau.ac.kr/cauoie/life/after.do",
+    "quote": "국내 대학에서 전문학사 이상 학위과정(D-2)을 졸업하고 학위를 취득한 후, 최초로 구직활동 비자(D-10)로 체류자격을 변경하는 경우에는 점수제가 적용되지 않습니다.",
+    "language": "ko"
+   },
+   {
+    "url": "https://masonkorea.gmu.edu/international-students/immigration-processes/visa-after-graduation",
+    "quote": "Students are expected to eventually obtain E1 – E7 status after the D-10 visa period.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KR",
+  "attribute": "residence_path",
+  "value_uz": "Yo'l: D-2 (o'qish) → D-10 (ish qidirish) → E-7 (ish vizasi) → F-2-7 (ballar asosidagi yashash vizasi, 80+ ball) → F-2-7 da kamida 3 yil uzluksiz yashagandan so'ng F-5-16 (doimiy yashash). F-5-16 uchun oldingi yil daromadi aholi jon boshiga YaMDning 2 baravari, KIIP 5-bosqich yoki 60+ ball imtihon talab qilinadi.",
+  "value": {
+   "value_text": "D-2 → D-10 → E-7 → F-2-7 points-based residence (80+ points) → after 3 years continuous F-2-7 stay, F-5-16 permanent residence (income ≥2× per-capita GNI, KIIP level 5 or 60+ on PR test).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://immikorea.com/f-5-16-%EC%98%81%EC%A3%BC%EA%B6%8C-f-2-7-%EB%B9%84%EC%9E%90%EC%97%90%EC%84%9C-f-5-%EB%B9%84%EC%9E%90%EB%A1%9C-%EB%B3%80%EA%B2%BD/",
+    "quote": "F-2-7비자 자격으로 3년이상 대한민국에 계속 체류",
+    "language": "ko"
+   },
+   {
+    "url": "https://www.korvia.com/support/f2-7-long-term-residency-visa",
+    "quote": "Eligible to apply for a permanent residency visa (F-5) after 3 years of having an F-2-7 visa.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.haniseoul.com/blogs/wealth-korea-f27-point-based-visa-renewal-and-f5-transition",
+    "quote": "Continuous residence in F-2-7 status for at least three years",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinkorea.go.kr/ko/work/aboutForeignerEmploymentSystem.do",
+    "quote": "Individuals legally residing in Korea with Job-Seeking (D-10) status or Study (D-2) status",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KR",
+  "attribute": "rent_monthly",
+  "value_uz": "Talaba uchun turar joy oyiga taxminan 500 000–700 000 von (rasmiy Study in Korea, 2026); universitet yotoqxonalari arzonroq — masalan, Yeungnam: ikki kishilik xona oyiga 267 000 von; mintaqaviy universitetlar hisobida 180 000–500 000 von.",
+  "value": {
+   "value_text": "Student housing approx. KRW 180,000–700,000/month; dorm double room e.g. KRW 267,000/month; private housing KRW 500,000–700,000/month.",
+   "number_min": 180000,
+   "number_max": 700000,
+   "unit": "month",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinkorea.go.kr/ko/life/livingExpense.do",
+    "quote": "Housing Costs Estimated Cost (1 Month, in KRW) | 500,000–700,000 KRW",
+    "language": "en"
+   },
+   {
+    "url": "https://sgee.sch.ac.kr/inter/inter0206.php",
+    "quote": "Accommodation KRW  180,000 ~ 500,000 / Month",
+    "language": "en"
+   },
+   {
+    "url": "https://english.kookmin.ac.kr/study/living",
+    "quote": "Accommodation KRW 180,000 ~ 500,000/Month",
+    "language": "en"
+   },
+   {
+    "url": "https://www.yu.ac.kr/ic/exchange/student.do",
+    "quote": "Double (KRW 267,000/1 month)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KR",
+  "attribute": "food_monthly",
+  "value_uz": "Oziq-ovqat oyiga taxminan 200 000–400 000 von (Study in Korea: 200–300 ming von; universitet oshxonasida bir mahal ovqat 5 000–15 000 von).",
+  "value": {
+   "value_text": "Food approx. KRW 200,000–400,000/month; campus cafeteria meal KRW 5,000–15,000.",
+   "number_min": 200000,
+   "number_max": 400000,
+   "unit": "month",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinkorea.go.kr/ko/life/livingExpense.do",
+    "quote": "Food Expenses Estimated Cost (1 Month, in KRW) | 200,000–300,000 KRW",
+    "language": "en"
+   },
+   {
+    "url": "https://sgee.sch.ac.kr/inter/inter0206.php",
+    "quote": "Food KRW  200,000 ~ 400,000 / Month",
+    "language": "en"
+   },
+   {
+    "url": "https://english.kookmin.ac.kr/study/living",
+    "quote": "Food KRW 220,000 ~ 450,000/Month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KR",
+  "attribute": "transport_monthly",
+  "value_uz": "Jamoat transporti oyiga 50 000–100 000 von. Seulda cheksiz 30 kunlik 'Climate Card' (기후동행카드) 62 000 von, 19–39 yoshlilar uchun 55 000 von; Seul oylik yo'l kartasi o'rtacha 61 300 von.",
+  "value": {
+   "value_text": "Public transport KRW 50,000–100,000/month; Seoul 30-day Climate Card KRW 62,000 (KRW 55,000 for ages 19–39).",
+   "number_min": 50000,
+   "number_max": 100000,
+   "unit": "month",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinkorea.go.kr/ko/life/livingExpense.do",
+    "quote": "Transportation Costs Estimated Cost (1 Month, in KRW) | 50,000~100,000 KRW",
+    "language": "en"
+   },
+   {
+    "url": "https://mediahub.seoul.go.kr/archives/2013046",
+    "quote": "해당 연령대 청년들은 30일권 기후동행카드를 7,000원 할인된 5만5,000원(따릉이 포함시 5만8,000원)에 이용할 수 있다.",
+    "language": "ko"
+   },
+   {
+    "url": "https://sgee.sch.ac.kr/inter/inter0206.php",
+    "quote": "Public Transportation KRW  50,000 / Month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KR",
+  "attribute": "monthly_cost_total",
+  "value_uz": "Oylik umumiy xarajat taxminan 750 000–1 000 000 von (Study in Korea, 2026). Viza uchun moliyaviy isbot: bir yillik o'qish va yashash xarajatiga teng, kamida 20 000 000 von (SNU); mintaqalarda o'rtacha oyiga ~580 000 von.",
+  "value": {
+   "value_text": "Living costs approx. KRW 750,000–1,000,000/month; D-2 visa proof of funds at least KRW 20,000,000 (tuition + one year living).",
+   "number_min": 750000,
+   "number_max": 1000000,
+   "unit": "month",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinkorea.go.kr/ko/life/livingExpense.do",
+    "quote": "Average Living Expenses Average Living Expenses Total Approx. 750,000–1,000,000 KRW",
+    "language": "en"
+   },
+   {
+    "url": "https://oga.snu.ac.kr/?p=7449",
+    "quote": "Documented proof of your financial ability (amount of money equivalent to the tuition fee and living expenses for a year: KRW 20,000,000*)",
+    "language": "en"
+   },
+   {
+    "url": "https://sgee.sch.ac.kr/inter/inter0206.php",
+    "quote": "Average Total Costs per Month KRW  580,000 / Month",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KR",
+  "attribute": "tuition_range",
+  "value_uz": "Yillik o'qish to'lovi (bakalavr): davlat universitetlari o'rtacha ~4,27 mln von, xususiy ~7,63 mln von; magistratura o'rtacha ~4,2 mln von (Study in Korea). Yetakchi xususiy universitetlarda semestr uchun 4,6–9 mln von (Yonsei 2026: 4 556 000–9 221 000 von; Korea University: 5,8–7,8 mln von/semestr).",
+  "value": {
+   "value_text": "Annual undergraduate average: KRW ~4.27M (national/public) to ~7.63M (private); graduate average ~KRW 4.2M/yr. Top private universities: KRW ~4.6–9.2M per semester (2026).",
+   "number_min": 4265841,
+   "number_max": 18442000,
+   "unit": "year",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinkorea.go.kr/ko/plan/abroadExpenses.do",
+    "quote": "National and Public Average KRW 4,265,841.8 Private Average KRW 7,625,335.6",
+    "language": "en"
+   },
+   {
+    "url": "https://oia.korea.ac.kr/oia2026/Tuition.do",
+    "quote": "Humanities & Social Sciences Approx. 5,800,000 Approx. 4,000 - Natural Sciences Approx. 6,700,000 Approx. 4,600 - Engineering Approx. 7,700,000",
+    "language": "en"
+   },
+   {
+    "url": "https://www.yonsei.ac.kr/sites/en_sc/down/2026_fee1.pdf",
+    "quote": "College of Engineering 1 6,218,000",
+    "language": "en"
+   },
+   {
+    "url": "https://handong.edu/eng_v1/student_life/costs/",
+    "quote": "Humanities & Social Science 3,019,000 KRW Engineering & Arts 3,874,000 KRW",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KR",
+  "attribute": "visa_requirements_uz",
+  "value_uz": "O'zbekiston fuqarolari uchun D-2 (talaba) vizasi: Toshkentdagi Koreya Respublikasi elchixonasining konsullik bo'limiga topshiriladi. Hujjatlar: pasport, ariza, 3,5×4,5 sm surat, universitetning qabul xati (Standard Admission Letter), universitet ro'yxat guvohnomasi nusxasi, oxirgi ma'lumot hujjati, sil tekshiruvi (zarur bo'lsa), moliyaviy isbot — KDB Bank Uzbekistan'dan abituriyent nomiga ko'chirma (kamida ~20 mln von, SNU bo'yicha). Konsullik yig'imi: 91+ kunlik bir martalik viza ~60 AQSh dollari. Ko'rib chiqish: 15 ish kunigacha.",
+  "value": {
+   "value_text": "D-2 visa via the Korean Embassy consular section in Tashkent; admission letter, passport, photo, education documents, TB test, proof of funds via KDB Bank Uzbekistan statement (~KRW 20M); fee ~USD 60; up to 15 working days.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kun.uz/en/news/2026/02/03/how-citizens-of-uzbekistan-can-obtain-a-visa-to-south-korea",
+    "quote": "For student visas (D-2 and D-4), financial capacity must be confirmed by a statement issued specifically by KDB Bank Uzbekistan, in the applicant’s name",
+    "language": "en"
+   },
+   {
+    "url": "https://kun.uz/en/news/2026/02/03/how-citizens-of-uzbekistan-can-obtain-a-visa-to-south-korea",
+    "quote": "Student and work visas (D and E categories): up to 15 working days.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinkorea.go.kr/ko/plan/visaAndStay.do",
+    "quote": "Study (D-2) 1. Copy of Passport 2. One Photo (passport-size, taken within the last 6 months) 3. Copy of Business Registration Certificate (or Certificate of Registration Number) of the Educational Institution 4. Standard Admission Letter",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinkorea.go.kr/ko/plan/visaAndStay.do",
+    "quote": "For stays of 91 days or more: approximately $60 USD.",
+    "language": "en"
+   },
+   {
+    "url": "https://oga.snu.ac.kr/?p=7449",
+    "quote": "The financial proof is no less than KRW 20,000,000 but may increase depending on tuition fee.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KR",
+  "attribute": "visa_refusal_reasons",
+  "value_uz": "Asosiy rad sabablari: safar maqsadi yetarli tasdiqlanmagan; moliyaviy hujjatlar zaif yoki shubhali (bank ko'chirmasi); migratsion xavf (vatanga qaytish niyati isbotlanmagan); ariza formasidagi xatolar; e'lon qilingan maqsad va hujjatlar o'rtasidagi nomuvofiqlik.",
+  "value": {
+   "value_text": "Weak proof of purpose, weak/questionable financial evidence, migration risk (no intent to return), form errors, inconsistent documents.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "insufficient confirmation of travel purpose",
+    "weak or questionable bank statements",
+    "migration risk / intent to return not shown",
+    "errors in the application form",
+    "inconsistency between declared purpose and documents"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://kun.uz/en/news/2026/02/03/how-citizens-of-uzbekistan-can-obtain-a-visa-to-south-korea",
+    "quote": "Most often, refusals are due to insufficient confirmation of travel purpose, weak financial evidence, or migration risk concerns.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinkorea.go.kr/ko/plan/visaAndStay.do",
+    "quote": "Demonstrating intent to return to the home country within the permitted duration of stay.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KR",
+  "attribute": "language_requirements",
+  "value_uz": "Koreys tilidagi dasturlar uchun odatda TOPIK sertifikati (ko'pincha 3-daraja va undan yuqori) yoki KIIP/King Sejong institutining sertifikati; ingliz tilidagi dasturlar uchun TOEFL iBT 71–80 / IELTS 5.5 yoki undan yuqori. Talablar universitet va fakultetga qarab farq qiladi; TOPIK natijasi 2 yil amal qiladi.",
+  "value": {
+   "value_text": "Korean-taught: TOPIK (commonly level 3+) or KIIP/King Sejong certificate; English-taught: TOEFL iBT ~71–80 / IELTS 5.5+. Varies by university; TOPIK valid 2 years.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinkorea.go.kr/ko/plan/examAndKoreanStudy.do",
+    "quote": "For Korean-taught programs, applicants typically submit a TOPIK score report (PBT or IBT).",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinkorea.go.kr/ko/plan/examAndKoreanStudy.do",
+    "quote": "Validity Period 2 years from the date of score announcement",
+    "language": "en"
+   },
+   {
+    "url": "https://masonkorea.gmu.edu/international-students/immigration-processes/work-permit",
+    "quote": "TOEFL PBT 530, CBT 197, iBT 71 / IELTS 5.5 / TEPS 600 / CEFR B2 or above.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KR",
+  "attribute": "hidden_costs",
+  "value_uz": "Majburiy qo'shimcha xarajatlar: Milliy tibbiy sug'urta oyiga 79 320 von (2026); viza yig'imi 60–90 AQSh dollari; yotoqxona depoziti (masalan, 100 000 von); ariza yig'imi (masalan, Korea University 150 000 von); talabalar tashkiloti va boshqa to'lovlar (~30 000 von); orientatsiya to'lovi (~340 000 von, Handong); kvartira ijarasida katta depozit (wolse).",
+  "value": {
+   "value_text": "NHI KRW 79,320/month (2026); visa fee USD 60–90; dorm deposit (e.g. KRW 100,000); application fee; misc. fees; private rental deposit.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "National Health Insurance KRW 79,320/month (2026)",
+    "Visa application fee USD 60–90",
+    "Dormitory deposit (e.g. KRW 100,000)",
+    "Miscellaneous university fees (~KRW 30,000)",
+    "Orientation fee (e.g. ~KRW 340,000 at Handong)",
+    "Rental deposit for private housing (wolse)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://sungshin.ac.kr/bbs/main_eng/4941/152421/artclView.do",
+    "quote": "2026 Health Insurance Premium Monthly fee: 79,320 KRW",
+    "language": "en"
+   },
+   {
+    "url": "https://gsc.korea.ac.kr/gsc/DegreeGraduate/Visa_Immigration/Visa/Visa.do",
+    "quote": "Application fee 60 ~ 90 (USD)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.yu.ac.kr/ic/exchange/student.do",
+    "quote": "Deposit KRW 100,000 Dormitory expences KRW 1,068,000",
+    "language": "en"
+   },
+   {
+    "url": "https://handong.edu/eng_v1/student_life/costs/",
+    "quote": "Orientation Fee Approx. 340,000 KRW",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinkorea.go.kr/ko/life/livingAndHousing.do",
+    "quote": "A housing type where tenants provide a certain amount as a deposit upfront and pay a fixed monthly rent (rental fee).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KR",
+  "attribute": "healthcare_students",
+  "value_uz": "D-2 talabalar chet ellik sifatida ro'yxatdan o'tgan kundan Milliy tibbiy sug'urtaga (NHI) avtomatik ravishda a'zo bo'ladi; badal oyiga 79 320 von (2026). Koreya fuqarolari bilan bir xil imtiyozlar: ambulator davolanishning ~40–70%, statsionarning ~80% qoplanadi. To'lov har oy 25-sanagacha; to'lanmasa vizani uzaytirishda muammo bo'lishi mumkin.",
+  "value": {
+   "value_text": "D-2 students are automatically enrolled in National Health Insurance from foreigner registration; premium KRW 79,320/month (2026); same benefits as Koreans (~40–70% outpatient, ~80% inpatient covered).",
+   "number_min": 79320,
+   "number_max": 79320,
+   "unit": "month",
+   "currency": "KRW",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinkorea.go.kr/ko/life/livingAndHousing.do",
+    "quote": "All international students residing in Korea for more than six months are automatically enrolled as local subscribers to the National Health Insurance (NHI).",
+    "language": "en"
+   },
+   {
+    "url": "https://sungshin.ac.kr/bbs/main_eng/4941/152421/artclView.do",
+    "quote": "건강보험 가입 시 한국 국민과 동일한 의료 혜택을 받을 수 있습니다. 예) 외래 진료비 약 40~70% 지원 입원 진료비 약 80% 지원 등",
+    "language": "ko"
+   },
+   {
+    "url": "https://english.kookmin.ac.kr/study/living",
+    "quote": "Students with D-2 visa will automatically enrolled in the National Health Insurance at the time of their Foreign resident registration.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KR",
+  "attribute": "graduate_job_market",
+  "value_uz": "Koreyadagi xalqaro talabalarning 10 tadan 8 tasidan ko'pi shu yerda ishlashni xohlaydi. Eng ko'p tanlanadigan sohalar: xizmat ko'rsatish (41,3%), ta'lim (32,3%), savdo (24,5%), IT (18,1%), moliya (17,4%). Bitiruvchilar E-7 vizasiga o'tishi mumkin (koreys universiteti bitiruvchisi uchun mutaxassislikka mos ishda tajriba talab qilinmaydi), lekin oylik maosh kamida 1,5 mln von va o'xshash lavozimdagi koreyslar o'rtacha maoshining 60%idan kam bo'lmasligi kerak. Koreys tilini bilish (TOPIK) katta ustunlik.",
+  "value": {
+   "value_text": "Over 80% of international students want to work in Korea; desired sectors: services 41.3%, education 32.3%, sales 24.5%, IT 18.1%, finance 17.4%. E-7 requires wage ≥KRW 1.5M/month and ≥60% of comparable nationals' average.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://studyinkorea.go.kr/ko/work/aboutKoreaEmployment.do",
+    "quote": "Top 5 Desired Employment Sectors for International Students Services 41.3% Education 32.3% Sales 24.5% IT Industry 18.1% Finance 17.4%",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinkorea.go.kr/ko/work/aboutForeignerEmploymentSystem.do",
+    "quote": "changes in visa status are generally restricted if the employment contract offers less than 60% of the average wage of nationals with similar roles",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinkorea.go.kr/ko/work/aboutForeignerEmploymentSystem.do",
+    "quote": "Holders of a bachelor’s degree or higher level from a Korean university are allowed changes without career requirements if the field of employment is related to their major.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KR",
+  "attribute": "top_universities_by_field",
+  "value_uz": "Umumiy/ko'p tarmoqli: Seul milliy universiteti, Korea University, Yonsei University ('SKY'); fan va muhandislik: KAIST (Daejeon, 1971-yildan davlat tadqiqot universiteti), POSTECH (Pohang, xususiy tadqiqot universiteti).",
+  "value": {
+   "value_text": "Comprehensive: Seoul National University, Korea University, Yonsei University (SKY); science & engineering: KAIST, POSTECH.",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Seoul National University (comprehensive)",
+    "Korea University (comprehensive)",
+    "Yonsei University (comprehensive)",
+    "KAIST (science & engineering)",
+    "POSTECH (science & engineering)"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/SKY_(universities)",
+    "quote": "It consists of Seoul National University , Korea University , and Yonsei University .",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/KAIST",
+    "quote": "was established by the Korean government in 1971 as the nation's first public, research-oriented science and engineering institution.",
+    "language": "en"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Pohang_University_of_Science_and_Technology",
+    "quote": "is a private research university in Pohang , South Korea.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KR",
+  "attribute": "country_scholarships",
+  "value_uz": "Global Korea Scholarship (GKS, NIIED): o'qish to'lovi, aviachipta, oylik stipendiya, koreys tili kursi, sug'urta va joylashish puli. GKS-G 2026 (magistr/doktorantura): O'zbekiston uchun elchixona kvotasi 13 o'rin, universitet yo'li 12 o'rin; o'qish to'lovi yiliga 16 560 000 vongacha. GKS-U (bakalavr): oylik stipendiya yiliga 14,4 mln von. Ariza Toshkentdagi Koreya elchixonasi yoki universitet orqali; rasmiy sayt: studyinkorea.go.kr.",
+  "value": {
+   "value_text": "Global Korea Scholarship (GKS, NIIED): tuition, airfare, monthly allowance, Korean language course, insurance; GKS-G 2026 quota for Uzbekistan: 13 (embassy track) + 12 (university track).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "GKS-G (graduate) — embassy/university tracks, Uzbekistan quota 13 + 12 (2026)",
+    "GKS-U (undergraduate) — allowance KRW 14.4M/year in degree program"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf",
+    "quote": "139 Uzbekistan 13",
+    "language": "en"
+   },
+   {
+    "url": "https://www.koreajoongangdaily.com/korea/gksu-2027-what-international-students-need-to-know-before-applying/12878569",
+    "quote": "The scholarship covers tuition, the Korean language program fee and airfare. Scholars also receive a monthly allowance.",
+    "language": "en"
+   },
+   {
+    "url": "https://studyinkorea.go.kr/ko/work/aboutKoreaEmployment.do",
+    "quote": "The Global Korea Scholarship (GKS) program invites outstanding young individuals from around the world, providing tuition and living expenses to help them complete",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "country",
+  "iso2": "KR",
+  "attribute": "uzbek_community",
+  "value_uz": "Koreyada o'zbek talabalari soni ortib bormoqda: 2025-yilda Koreya 204 ming xalqaro talabani qabul qildi, ulardan ~5 000 nafari O'zbekistondan (Markaziy Osiyoda yetakchi). O'zbekiston statistikasi bo'yicha 2025-yilda 3 513 o'zbek fuqarosi o'qish uchun Koreyaga ketgan (4-o'rin). Toshkentda Koreya elchixonasi faoliyat yuritadi (uzkoremb@mofa.go.kr).",
+  "value": {
+   "value_text": "~5,000 Uzbek students in Korea (2025, of 204,000 international students); 3,513 Uzbeks left for study in Korea in 2025 (4th destination).",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://daryo.uz/en/2025/12/21/uzbekistan-among-top-contributors-to-growth-of-international-students-in-south-korea/",
+    "quote": "South Korea welcomed a record 204,000 international students, a 50.6% increase from the previous year with Uzbekistan emerging as a leading contributor among Central Asian countries, sending 5,000 students.",
+    "language": "en"
+   },
+   {
+    "url": "https://kun.uz/news/2026/02/12/statistics-committee-reports-decline-in-overseas-study-trips",
+    "quote": "South Korea ranked fourth, drawing 3,513 Uzbek citizens for study purposes",
+    "language": "en"
+   }
+  ]
+ }
+]

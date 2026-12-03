@@ -1,0 +1,1960 @@
+[
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Eötvös Loránd University",
+  "name_uz": "Etvyosh Lorand universiteti (ELTE)",
+  "website": "https://www.elte.hu/en/",
+  "city": "Budapest",
+  "attribute": "official_website",
+  "value_uz": "Qabul sahifasi: https://www.elte.hu/en/prospective-students (onlayn ariza: https://apply.elte.hu/)",
+  "value": {
+   "value_text": "https://www.elte.hu/en/prospective-students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.elte.hu/en/content/for-self-funded-applicants",
+    "quote": "All information about the degree programs available for international students are published on the university website.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Eötvös Loránd University",
+  "name_uz": "Etvyosh Lorand universiteti (ELTE)",
+  "website": "https://www.elte.hu/en/",
+  "city": "Budapest",
+  "attribute": "programs",
+  "value_uz": "100 dan ortiq ingliz tilidagi dastur (bakalavr, magistratura, doktorantura): kompyuter fanlari, sun'iy intellekt MSc, Data Science, kimyo BSc, Law, Politics and Economics MA, psixologiya, gumanitar va ijtimoiy fanlar. Venger tili talab qilinmaydi.",
+  "value": {
+   "value_text": "100+ English-taught programmes; new: Chemistry BSc, Law, Politics and Economics MA, Artificial Intelligence MSc",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Computer Science BSc/MSc",
+    "Artificial Intelligence MSc",
+    "Data Science MSc",
+    "Chemistry BSc",
+    "Law, Politics and Economics MA",
+    "Humanities and social sciences BA/MA",
+    "Doctoral programmes"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.elte.hu/en/applications-open-for-september-2026",
+    "quote": "With more than 100 English-taught degree programmes across a wide range of academic fields",
+    "language": "en"
+   },
+   {
+    "url": "https://www.elte.hu/en/applications-open-for-september-2026",
+    "quote": "This year, ELTE is launching three new international degree programmes for the first time: the Chemistry BSc the Law, Politics and Economics MA and the Artificial Intelligence MSc .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Eötvös Loránd University",
+  "name_uz": "Etvyosh Lorand universiteti (ELTE)",
+  "website": "https://www.elte.hu/en/",
+  "city": "Budapest",
+  "attribute": "tuition",
+  "value_uz": "O'z hisobidan o'qiydigan xalqaro talabalar uchun (Gumanitar fanlar fakulteti, 2026/27 dan): bakalavr — semestriga 2 000 EUR (yiliga 4 000 EUR; ayrim dasturlar 2 300–4 300 EUR/semestr), magistratura — semestriga 2 500 EUR (ba'zilari 3 500 EUR), tayyorlov kursi — 3 000 EUR/semestr. Narx fakultet va dasturga qarab farq qiladi.",
+  "value": {
+   "value_text": "Faculty of Humanities 2026/27: BA EUR 2,000/semester, MA EUR 2,500-3,500/semester; varies by faculty",
+   "number_min": 4000,
+   "number_max": 8600,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.btk.elte.hu/en/fees-and-finances",
+    "quote": "English and American Studies BA 2.300 EUR Motion Pictures BA 4.300 EUR All other BA programmes 2.000 EUR American Studies MA 3.500 EUR",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Eötvös Loránd University",
+  "name_uz": "Etvyosh Lorand universiteti (ELTE)",
+  "website": "https://www.elte.hu/en/",
+  "city": "Budapest",
+  "attribute": "admission_requirements",
+  "value_uz": "Har bir dastur o'z talablariga ega: onlayn ariza, hujjatlar (diplom, til sertifikati, CV, motivatsion xat), ayrim dasturlarda ariza to'lovi; ko'pchilik dasturlarda kirish imtihoni/suhbat (yuzma-yuz yoki onlayn). Muvaffaqiyatli bo'lsa — Letter of Acceptance.",
+  "value": {
+   "value_text": "Program-specific: online application, documents, application fee for some programmes, entrance exam/interview for most",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.elte.hu/en/content/for-self-funded-applicants",
+    "quote": "For most programs, there is an entrance examination organized in person (if possible) or online.",
+    "language": "en"
+   },
+   {
+    "url": "https://www.elte.hu/en/content/for-self-funded-applicants",
+    "quote": "Note that fees, deadlines, admission requirements, application procedures, and the procedure of the entrance examination are all specified separately for each degree program",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Eötvös Loránd University",
+  "name_uz": "Etvyosh Lorand universiteti (ELTE)",
+  "website": "https://www.elte.hu/en/",
+  "city": "Budapest",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/28 (Gumanitar fanlar fakulteti, o'z hisobidan): 1-davr 2026-yil 1-oktabr – 30-noyabr (erta chegirma), 2-davr 2027-yil 1-fevral – 31-mart (erta chegirma), 3-davr 2027-yil 1-aprel – 31-may. Umuman ELTEda o'z hisobidan arizalar aprel oxiri – iyul o'rtasigacha; Stipendium Hungaricum — noyabr – yanvar o'rtasi.",
+  "value": {
+   "value_text": "2027/28 Humanities: periods ending 30 Nov 2026, 31 Mar 2027, 31 May 2027; other programmes end April-mid July",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://btk.elte.hu/academic-calendar",
+    "quote": "30. Monday 23 59 Last day of the application period at ELTE Faculty of Humanities for self-paying full-time BA/MA students for the 2027/2028 academic year",
+    "language": "en"
+   },
+   {
+    "url": "https://www.elte.hu/en/how-to-apply",
+    "quote": "For self-funded applicants, depending on the program, the application deadlines are between the end of April and mid-July.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Eötvös Loránd University",
+  "name_uz": "Etvyosh Lorand universiteti (ELTE)",
+  "website": "https://www.elte.hu/en/",
+  "city": "Budapest",
+  "attribute": "university_scholarships",
+  "value_uz": "Stipendium Hungaricum (to'liq davlat stipendiyasi), Christian Young People va Diaspora stipendiyalari, Students at Risk dasturi qabul qilinadi.",
+  "value": {
+   "value_text": "Stipendium Hungaricum, Scholarship for Christian Young People, Hungarian Diaspora Scholarship",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Stipendium Hungaricum",
+    "Scholarship Programme for Christian Young People",
+    "Hungarian Diaspora Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.elte.hu/en/funding",
+    "quote": "The Stipendium Hungaricum Program , funded by the Hungarian government offers full scholarships for applicants from almost 80 countries and sending partners.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Debrecen",
+  "name_uz": "Debretsen universiteti",
+  "website": "https://edu.unideb.hu/",
+  "city": "Debrecen",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://edu.unideb.hu/page.php?id=186",
+  "value": {
+   "value_text": "https://edu.unideb.hu/page.php?id=186",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://edu.unideb.hu/page.php?id=186",
+    "quote": "The Admissions Team is here for you to guide you through the application process .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Debrecen",
+  "name_uz": "Debretsen universiteti",
+  "website": "https://edu.unideb.hu/",
+  "city": "Debrecen",
+  "attribute": "tuition",
+  "value_uz": "2026/27: bakalavr 6 500–7 500 USD/yil (kompyuter fanlari 7 000, muhandislik 7 500), magistratura 5 500–8 000 USD/yil, tibbiyot (MD) 16 900 USD/yil, stomatologiya 17 500 USD/yil, farmatsiya 8 000 USD/yil, tayyorlov yili 6 000 USD. Ariza to'lovi 150 USD, kirish imtihoni 350 USD.",
+  "value": {
+   "value_text": "2026/27: BSc USD 6,500-7,500/yr; MSc USD 5,500-8,000/yr; MD USD 16,900/yr; Dentistry USD 17,500/yr",
+   "number_min": 5500,
+   "number_max": 17500,
+   "unit": "USD/year",
+   "currency": "USD",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.edu.unideb.hu/p/tuition-fee-application-entrance-fee",
+    "quote": "Computer Science * 6 semesters 7,000 USD/year",
+    "language": "en"
+   },
+   {
+    "url": "https://www.edu.unideb.hu/p/tuition-fee-application-entrance-fee",
+    "quote": "Dentistry Faculty of Dentistry DMD 10 semesters 17,500 USD /year Biology, Chemistry, Physics (written test and oral exam) Medicine Faculty of Medicine MD 12 semesters 16,900 USD /year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Debrecen",
+  "name_uz": "Debretsen universiteti",
+  "website": "https://edu.unideb.hu/",
+  "city": "Debrecen",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: tibbiyot, stomatologiya, farmatsiya, hamshiralik, jamoat salomatligi; kompyuter fanlari, muhandislik (mexatronika, elektr, qurilish, kimyo), biznes, agrar, biologiya, kimyo, psixologiya, musiqa; magistratura va PhD; tayyorlov yili.",
+  "value": {
+   "value_text": "English-taught medical, engineering, IT, business, agriculture, sciences, humanities, music",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Medicine MD",
+    "Dentistry",
+    "Pharmacy",
+    "Computer Science BSc/MSc",
+    "Engineering BSc/MSc",
+    "Business Administration",
+    "Agricultural engineering",
+    "Biology/Chemistry",
+    "Psychology",
+    "International Foundation Year"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.edu.unideb.hu/p/tuition-fee-application-entrance-fee",
+    "quote": "Business Administration and Management * Commerce and Marketing * Business Informatics * Computer Science Engineering * Food Engineering",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Debrecen",
+  "name_uz": "Debretsen universiteti",
+  "website": "https://edu.unideb.hu/",
+  "city": "Debrecen",
+  "attribute": "admission_requirements",
+  "value_uz": "Onlayn ariza; attestat/diplom (ingliz tilida yoki tarjima bilan); bitiruvchilar uchun oxirgi 2–3 yil baholari; pasport; CV; tibbiy ma'lumotnoma; 150 USD ariza to'lovi. Ingliz tili kamida B2 (sertifikat). O'qishdagi tanaffus bakalavr uchun 4 yildan, magistratura uchun 6 yildan oshmasligi kerak. Kirish imtihoni/suhbat.",
+  "value": {
+   "value_text": "Online form, diploma/transcripts, passport, CV, medical certificate, USD 150 fee; English B2 certificate; entrance exam/interview",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://edu.unideb.hu/page.php?id=186",
+    "quote": "The language proficiency of applicants must be proven with a standardized, at least upper-intermediate (B2) level language certificate, obtained at a proctored exam.",
+    "language": "en"
+   },
+   {
+    "url": "https://edu.unideb.hu/page.php?id=186",
+    "quote": "Bank receipt about the transfer of the application fee of 150 USD (non-refundable)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Debrecen",
+  "name_uz": "Debretsen universiteti",
+  "website": "https://edu.unideb.hu/",
+  "city": "Debrecen",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil yanvar/fevral qabuli uchun: 2026-yil 1-noyabr; 2027-yil sentabr qabuli uchun: 2027-yil 15-may (barcha dasturlar).",
+  "value": {
+   "value_text": "Feb 2027 intake: 1 Nov 2026; Sept 2027 intake: 15 May 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-05-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://edu.unideb.hu/page.php?id=186",
+    "quote": "for January/February 2027 intake (all programs): 1st November 2026 for September 2027 intake (all programs): 15th May 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Szeged",
+  "name_uz": "Seged universiteti (SZTE)",
+  "website": "https://u-szeged.hu/english/",
+  "city": "Szeged",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://u-szeged.hu/prospective-students (ariza: apply.u-szeged.hu — DreamApply)",
+  "value": {
+   "value_text": "https://u-szeged.hu/prospective-students",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://u-szeged.hu/prospective-students/szte-programmes-240927/szte-programs?objectParentFolderId=71370",
+    "quote": "The process of Application at the University of Szeged happens via an online application platform called the DreamApply .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Szeged",
+  "name_uz": "Seged universiteti (SZTE)",
+  "website": "https://u-szeged.hu/english/",
+  "city": "Szeged",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro dasturlar (semestr uchun): bakalavr 1 800–3 500 EUR (Computer Science BSc 3 200 EUR, Business 2 700 EUR), magistratura 2 200–4 100 EUR (Computer Science MSc 4 100 EUR), umumiy tibbiyot (MD, ingliz) 7 900 EUR, stomatologiya 8 000 EUR, farmatsiya 5 420 EUR, PhD 3 500–5 000 EUR. Yiliga: taxminan 3 600–16 000 EUR.",
+  "value": {
+   "value_text": "Per semester: BSc EUR 1,800-3,500; MSc EUR 2,200-4,100; MD EUR 7,900; DMD EUR 8,000; PhD EUR 3,500-5,000",
+   "number_min": 3600,
+   "number_max": 16000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://u-szeged.hu/english/tuition-fees/tuition-and-fees-2026-03",
+    "quote": "BSc Computer Science 3200 EUR",
+    "language": "en"
+   },
+   {
+    "url": "https://u-szeged.hu/english/tuition-fees/tuition-and-fees-2026-03",
+    "quote": "DMD Dental Medicine 8000 EUR D Pharm Pharmacy 5420 EUR MD General Medicine in English 7900 EUR",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Szeged",
+  "name_uz": "Seged universiteti (SZTE)",
+  "website": "https://u-szeged.hu/english/",
+  "city": "Szeged",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: umumiy tibbiyot, stomatologiya, farmatsiya, hamshiralik, fizioterapiya, psixologiya, kompyuter fanlari BSc/MSc, biznes, xalqaro munosabatlar, biologiya, kimyo, matematika, agrar muhandislik, ko'plab PhD dasturlari; tayyorlov kurslari.",
+  "value": {
+   "value_text": "English-taught medicine, dentistry, pharmacy, computer science, business, IR, sciences, PhD",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "General Medicine MD",
+    "Dental Medicine",
+    "Pharmacy",
+    "Computer Science BSc/MSc",
+    "Business Administration BSc",
+    "International Relations MA",
+    "Psychology BA",
+    "Biology/Chemistry MSc",
+    "PhD programmes"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://u-szeged.hu/english/tuition-fees/tuition-and-fees-2026-03",
+    "quote": "MSc Computer Science 4100 EUR",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Szeged",
+  "name_uz": "Seged universiteti (SZTE)",
+  "website": "https://u-szeged.hu/english/",
+  "city": "Szeged",
+  "attribute": "admission_requirements",
+  "value_uz": "Onlayn ariza (DreamApply), ariza va/yoki kirish imtihoni to'lovi, ta'lim hujjatlari, til sertifikati, tibbiy ma'lumotnoma. Ayrim fakultetlar motivatsion xat, kirish imtihoni yoki onlayn suhbat talab qiladi. Tibbiyot: ariza to'lovi 300 EUR, imtihon 200 EUR.",
+  "value": {
+   "value_text": "Online form, fees, academic documents, language proficiency, health certificate; faculty-specific motivation letter/exam/interview",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://u-szeged.hu/prospective-students/szte-programmes-240927/szte-programs?objectParentFolderId=71370",
+    "quote": "Submit in an online application form, paying application and/or entrance exam fees, uploading documents presenting applicants academic background and the required language proficiency and a general health certificate.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Szeged",
+  "name_uz": "Seged universiteti (SZTE)",
+  "website": "https://u-szeged.hu/english/",
+  "city": "Szeged",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/28: ariza 2026-yil 1-dekabrdan; umumiy tibbiyot — 2027-yil 1-iyun; sog'liqni saqlash fanlari uchun tayyorlov yili — 2027-yil 30-iyun. Boshqa dasturlar uchun muddatlar dastur sahifasida (odatda bahor–yoz).",
+  "value": {
+   "value_text": "2027/28: applications from 1 Dec 2026; General Medicine deadline 1 June 2027; Foundation Year 30 June 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-06-01",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.med.u-szeged.hu/english/online-application",
+    "quote": "Application deadline for the General Medicine Programme: June 1, 2027 (23:59 CET)",
+    "language": "en"
+   },
+   {
+    "url": "https://www.med.u-szeged.hu/english/online-application",
+    "quote": "Application is available from December 1, 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Szeged",
+  "name_uz": "Seged universiteti (SZTE)",
+  "website": "https://u-szeged.hu/english/",
+  "city": "Szeged",
+  "attribute": "university_scholarships",
+  "value_uz": "SZTE Start Scholarship — 900 EUR bir martalik (12 nafar a'lochi, 30-aprelgacha ariza); Stipendium Hungaricum, Diaspora, Milliy oliy ta'lim stipendiyasi.",
+  "value": {
+   "value_text": "SZTE Start Scholarship EUR 900 one-off; Stipendium Hungaricum; Diaspora",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "SZTE Start Scholarship (EUR 900)",
+    "Stipendium Hungaricum",
+    "Hungarian Diaspora Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://u-szeged.hu/startscholarship",
+    "quote": "SZTE Start Scholarship 900 EUR contribution to the start of your studies at the University of Szeged in one instalment.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Szeged",
+  "name_uz": "Seged universiteti (SZTE)",
+  "website": "https://u-szeged.hu/english/",
+  "city": "Szeged",
+  "attribute": "research_strengths",
+  "value_uz": "ShanghaiRanking bo'yicha 5 sohada jahon reytingida: inson biologiyasi fanlari, klinik tibbiyot, stomatologiya (top-300), farmatsiya, ta'lim.",
+  "value": {
+   "value_text": "ShanghaiRanking subjects: Human Biological Sciences, Clinical Medicine, Dentistry (top 300), Pharmacy, Education",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Human Biological Sciences",
+    "Clinical Medicine",
+    "Dentistry",
+    "Pharmacy",
+    "Education"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://u-szeged.hu/prospective-students",
+    "quote": "SZTE ranks among the world’s top 300 in Human Biological Sciences, Clinical Medicine, and Dentistry & Oral Sciences",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Pécs",
+  "name_uz": "Pech universiteti",
+  "website": "https://international.pte.hu/",
+  "city": "Pécs",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://international.pte.hu/study-programs (ariza: apply.pte.hu)",
+  "value": {
+   "value_text": "https://international.pte.hu/study-programs",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.pte.hu/sites/international.pte.hu/files/2025-12/University_of_Pecs_Admission_Guide_Compliant.pdf",
+    "quote": "Applications are processed directly by the University of Pécs through its own admission procedure (apply.pte.hu).",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Pécs",
+  "name_uz": "Pech universiteti",
+  "website": "https://international.pte.hu/",
+  "city": "Pécs",
+  "attribute": "tuition",
+  "value_uz": "Xalqaro talabalar: Computer Science BSc — 3 000 EUR/semestr; Business Administration BSc — 2 750 EUR/semestr (EIdan tashqari); 2027/28 dan umumiy tibbiyot — 16 750 USD/yil, stomatologiya — 17 350 USD/yil, farmatsiya — 8 400 EUR/yil, biotexnologiya BSc — 7 000 EUR/yil. Ariza to'lovi 150–200 EUR/USD.",
+  "value": {
+   "value_text": "CS BSc EUR 3,000/sem; Business BSc EUR 2,750/sem; Medicine USD 16,750/yr; Dentistry USD 17,350/yr; Pharmacy EUR 8,400/yr (2027/28)",
+   "number_min": 5500,
+   "number_max": 17350,
+   "unit": "EUR/USD per year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.pte.hu/study-programs/bsc-computer-science",
+    "quote": "Tuition fee: EUR 3000/sem. Application fee: EUR 200",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.medschool.pte.hu/en/menupont/65",
+    "quote": "The tuition fee for the students starting their studies in the academic year 2027/2028 is: 16750 USD per year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Pécs",
+  "name_uz": "Pech universiteti",
+  "website": "https://international.pte.hu/",
+  "city": "Pécs",
+  "attribute": "admission_requirements",
+  "value_uz": "Onlayn ariza (apply.pte.hu); malaka hujjati (attestat/diplom), shaxsni tasdiqlovchi hujjat, fotosuratli CV. O'qish tilida kamida B2 (CEFR). Fakultet kirish imtihoni (yozma/og'zaki, onlayn bo'lishi mumkin) o'tkazadi; tibbiyotda biologiya/kimyo imtihoni (mart–iyul).",
+  "value": {
+   "value_text": "Online application; qualification document, ID, CV with photo; min CEFR B2 in language of instruction; faculty entrance exam",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.pte.hu/sites/international.pte.hu/files/2025-12/University_of_Pecs_Admission_Guide_Compliant.pdf",
+    "quote": "Applicants must demonstrate at least CEFR B2 level proficiency in the language of instruction, verified during the admission process.",
+    "language": "en"
+   },
+   {
+    "url": "https://international.pte.hu/sites/international.pte.hu/files/2025-12/University_of_Pecs_Admission_Guide_Compliant.pdf",
+    "quote": "Applicants must submit the following documents: • A document certifying the qualification required for admission; • A document suitable for personal identification; • A curriculum vitae with a photograph.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Pécs",
+  "name_uz": "Pech universiteti",
+  "website": "https://international.pte.hu/",
+  "city": "Pécs",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil sentabr qabuli: Business Administration BSc — 2027-yil 31-may; Computer Science BSc — 2027-yil 20-iyun; tibbiyot fakulteti — 2026-yil 1-noyabrdan 2027-yil 30-iyungacha. Umumiy qoida: viza talab qilinadigan davlatlar uchun ariza davri 1-fevral – 15-iyul.",
+  "value": {
+   "value_text": "Sept 2027: Business BSc 31 May 2027; CS BSc 20 Jun 2027; Medical School 30 Jun 2027; visa countries window Feb 1 - Jul 15",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-05-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.pte.hu/study-programs/bsc-business-administration-and-management",
+    "quote": "Deadline of Application 05/31/2027 Next Starting Date 09/01/2027",
+    "language": "en"
+   },
+   {
+    "url": "https://admissions.medschool.pte.hu/en/menupont/77",
+    "quote": "the application deadline is 30th June 2027 for the academic year 2027/2028 beginning from September 2027.",
+    "language": "en"
+   },
+   {
+    "url": "https://international.pte.hu/sites/international.pte.hu/files/2025-12/University_of_Pecs_Admission_Guide_Compliant.pdf",
+    "quote": "Generally, the application period must fall between February 1 and August 15, and for visa-required countries, between February 1 and July 15.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Pécs",
+  "name_uz": "Pech universiteti",
+  "website": "https://international.pte.hu/",
+  "city": "Pécs",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: umumiy tibbiyot, stomatologiya, farmatsiya, biotexnologiya; kompyuter fanlari, kompyuter muhandisligi, mexanika, qurilish, arxitektura; biznes (EFMD akkreditatsiyali), xalqaro munosabatlar, psixologiya, biologiya, kimyo, fizika, musiqa va san'at.",
+  "value": {
+   "value_text": "English-taught medicine, dentistry, pharmacy, CS, engineering, architecture, business (EFMD), IR, psychology, sciences, arts",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "General Medicine",
+    "Dentistry",
+    "Pharmacy",
+    "Computer Science BSc",
+    "Mechanical/Civil Engineering BSc",
+    "Architecture",
+    "Business Administration BSc (EFMD)",
+    "International Relations BA",
+    "Psychology BA"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.pte.hu/study-programs/bsc-business-administration-and-management",
+    "quote": "The Business Administration bachelor program is accredited by EFMD Global, a leading international organization of business schools.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Semmelweis University",
+  "name_uz": "Zemmelvays universiteti",
+  "website": "https://semmelweis.hu/admission/",
+  "city": "Budapest",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://semmelweis.hu/admission/ (SEMAPHOR onlayn ariza portali)",
+  "value": {
+   "value_text": "https://semmelweis.hu/admission/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://semmelweis.hu/admission/programs/medicine/",
+    "quote": "If you have a question, contact us: admissions@semmelweis.hu get more information!",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Semmelweis University",
+  "name_uz": "Zemmelvays universiteti",
+  "website": "https://semmelweis.hu/admission/",
+  "city": "Budapest",
+  "attribute": "tuition",
+  "value_uz": "2027/28: umumiy tibbiyot va stomatologiya — 9 340 EUR/semestr (18 680 EUR/yil), farmatsiya — 5 820 EUR/semestr, hamshiralik BSc — 4 050 EUR/semestr, + bir martalik to'lovlar.",
+  "value": {
+   "value_text": "2027/28: Medicine & Dentistry EUR 9,340/semester; Pharmacy EUR 5,820/sem; Nursing BSc EUR 4,050/sem",
+   "number_min": 8100,
+   "number_max": 18680,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://semmelweis.hu/admission/programs/medicine/",
+    "quote": "Doctor of General Medicine MD / One-tier MSc 9340 EUR / semester + one time fees Academic Year starts: September 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://semmelweis.hu/admission/programs/pharmaceutical-sciences/",
+    "quote": "Doctor of Pharmaceutical Sciences / One-tier MSc 5820 EUR / semester + one time fees",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Semmelweis University",
+  "name_uz": "Zemmelvays universiteti",
+  "website": "https://semmelweis.hu/admission/",
+  "city": "Budapest",
+  "attribute": "admission_requirements",
+  "value_uz": "Tibbiyot/stomatologiya/farmatsiya: onlayn yozma imtihon (tibbiy biologiya, tibbiy kimyo, umumiy ingliz tili, biotibbiy ingliz tili — har biri 20 savol) + suhbat (yuzma-yuz yoki Zoom). Hujjatlar: attestat (21-avgustgacha yuklash mumkin), ingliz tilidagi CV, motivatsion xat, pasport, foto; qabul qilinganda tibbiy ma'lumotnoma.",
+  "value": {
+   "value_text": "Online written exam (biology, chemistry, English, biomedical English) + interview; school certificate, CV, motivation letter, passport",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://semmelweis.hu/admission/programs/medicine/",
+    "quote": "The written examination is an online test in Medical Biology, Medical Chemistry, General English and Biomedical English. Each part consists of 20 questions.",
+    "language": "en"
+   },
+   {
+    "url": "https://semmelweis.hu/admission/programs/medicine/",
+    "quote": "CV (Resume) in English. A personal statement (motivation letter) Copy of passport",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Semmelweis University",
+  "name_uz": "Zemmelvays universiteti",
+  "website": "https://semmelweis.hu/admission/",
+  "city": "Budapest",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil sentabr qabuli: ariza 2026-yil 1-dekabrdan; tibbiyot, stomatologiya, farmatsiya — 2027-yil 31-may; hamshiralik BSc — 2027-yil 31-iyul. Imtihonlar yanvardan iyun oxirigacha haftada 1–2 marta.",
+  "value": {
+   "value_text": "Sept 2027: opens 1 Dec 2026; Medicine/Dentistry/Pharmacy 31 May 2027; Nursing 31 Jul 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-05-31",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://semmelweis.hu/admission/programs/medicine/",
+    "quote": "Application starts: 1 December 2026 Application deadline: 31 May, 2027",
+    "language": "en"
+   },
+   {
+    "url": "https://semmelweis.hu/admission/programs/nursing/",
+    "quote": "Application starts: 1 December 2026 Application deadline: 31 July, 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Semmelweis University",
+  "name_uz": "Zemmelvays universiteti",
+  "website": "https://semmelweis.hu/admission/",
+  "city": "Budapest",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: umumiy tibbiyot, stomatologiya, farmatsiya, hamshiralik, fizioterapiya, dietologiya, optometriya, akusherlik, sog'liqni saqlash menejmenti; magistratura: klinik-translatsion tibbiyot, psixobiologiya, tizimli psixologiya; PhD.",
+  "value": {
+   "value_text": "English-taught Medicine, Dentistry, Pharmacy, Nursing, Physiotherapy, Dietetics, Optometry, MSc and PhD",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "General Medicine",
+    "Dentistry",
+    "Pharmaceutical Sciences",
+    "Nursing BSc/MSc",
+    "Physiotherapy",
+    "Optometry",
+    "Clinical Translational Medicine MSc",
+    "PhD"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://semmelweis.hu/admission/programs/dentistry/",
+    "quote": "Doctor of Medicine in Dentistry DMD / One-tier MSc 9340 EUR / semester + one time fees",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Semmelweis University",
+  "name_uz": "Zemmelvays universiteti",
+  "website": "https://semmelweis.hu/admission/",
+  "city": "Budapest",
+  "attribute": "university_scholarships",
+  "value_uz": "Stipendium Hungaricum (bepul o'qish, oylik stipendiya, sug'urta, turar joy yordami) qabul qilinadi.",
+  "value": {
+   "value_text": "Stipendium Hungaricum",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Stipendium Hungaricum"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://semmelweis.hu/admission/scholarships/",
+    "quote": "Apart from the tuition-free education, the Program provides monthly stipend, medical insurance and housing allowance for the scholarship holders.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Semmelweis University",
+  "name_uz": "Zemmelvays universiteti",
+  "website": "https://semmelweis.hu/admission/",
+  "city": "Budapest",
+  "attribute": "dorm_cost",
+  "value_uz": "Budapest markazida ijara: xona taxminan 300 EUR/oy, studiya taxminan 500 EUR/oy.",
+  "value": {
+   "value_text": "Private rent ~EUR 300/room, ~EUR 500/studio per month",
+   "number_min": 300,
+   "number_max": 500,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://semmelweis.hu/admission/life-at/housing/",
+    "quote": "Prices range from about 300 Euro/room and about 500 Euros/studio in the central districts of Budapest.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Budapest University of Technology and Economics",
+  "name_uz": "Budapesht texnologiya va iqtisodiyot universiteti (BME)",
+  "website": "https://www.bme.hu/en",
+  "city": "Budapest",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://xplore.bme.hu/admission/ (ariza: e-admission.bme.hu)",
+  "value": {
+   "value_text": "https://xplore.bme.hu/admission/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://xplore.bme.hu/admission/",
+    "quote": "On this page, you will find detailed application guidelines and admissions information.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Budapest University of Technology and Economics",
+  "name_uz": "Budapesht texnologiya va iqtisodiyot universiteti (BME)",
+  "website": "https://www.bme.hu/en",
+  "city": "Budapest",
+  "attribute": "programs",
+  "value_uz": "50 dan ortiq ingliz tilidagi bakalavr, magistr va doktorlik dasturlari: muhandislik (mexanika, qurilish, elektr, kompyuter muhandisligi, kimyo, transport), arxitektura, tabiiy fanlar, iqtisodiyot va menejment; Pre-Engineering tayyorlov dasturi.",
+  "value": {
+   "value_text": "50+ English-taught BSc/MSc/PhD in engineering, natural sciences, economics and management",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Computer Science Engineering BSc/MSc",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Civil/Structural Engineering",
+    "Architecture",
+    "Chemical Engineering",
+    "Mathematics/Physics",
+    "Engineering Management",
+    "Pre-Engineering programme"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://xplore.bme.hu/admission/",
+    "quote": "At BME, we offer over 50 English-language Bachelor’s, Master’s, and Doctoral programs in engineering, natural sciences, economics, and management.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Budapest University of Technology and Economics",
+  "name_uz": "Budapesht texnologiya va iqtisodiyot universiteti (BME)",
+  "website": "https://www.bme.hu/en",
+  "city": "Budapest",
+  "attribute": "tuition",
+  "value_uz": "2026/27, EIdan tashqari talabalar: bakalavr — semestriga 3 200 EUR (mexanika muhandisligi 3 500 EUR), qurilish MSc — 3 800 EUR/semestr, Pre-Engineering — 3 200–3 800 EUR/semestr; yiliga taxminan 6 400–7 600 EUR. Professional uchuvchi dasturi 14 650 EUR/semestr. Ariza to'lovi 150 EUR.",
+  "value": {
+   "value_text": "2026/27 non-EU: BSc EUR 3,200/semester (Mechanical 3,500); Civil MSc EUR 3,800/semester",
+   "number_min": 6400,
+   "number_max": 7600,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://xplore.bme.hu/tuition-fees/",
+    "quote": "Faculty of Electrical Engineering and Informatics - Computer Science Engineering / Non-EU citizens 3200 EUR/ semester",
+    "language": "en"
+   },
+   {
+    "url": "https://xplore.bme.hu/tuition-fees/",
+    "quote": "Faculty of Mechanical Engineering /Non-EU citizens 3500 EUR/ semester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Budapest University of Technology and Economics",
+  "name_uz": "Budapesht texnologiya va iqtisodiyot universiteti (BME)",
+  "website": "https://www.bme.hu/en",
+  "city": "Budapest",
+  "attribute": "admission_requirements",
+  "value_uz": "BSc: CV va motivatsion xat, pasport, attestat, ingliz tili sertifikati (B2: IELTS 5.5, TOEFL iBT 72, Duolingo...), 150 EUR ariza to'lovi. MSc: qo'shimcha BSc diplomi, transkript, 2 ta tavsiyanoma. Barcha arizachilar elektron e-admission imtihoni/placement testini topshiradi. Tayyorlov dasturi uchun B1 (IELTS 4.5).",
+  "value": {
+   "value_text": "CV, motivation letter, passport, certificate, English B2 (IELTS 5.5 / TOEFL iBT 72), EUR 150 fee; MSc: 2 recommendation letters; e-admission exam",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://xplore.bme.hu/admission/",
+    "quote": "Students applying for BSc or MSc Programmes are required to submit one of the following documents of English language proficiency (minimum level B2): IELTS & IELTS Online min. 5.5",
+    "language": "en"
+   },
+   {
+    "url": "https://xplore.bme.hu/admission/",
+    "quote": "When applying to our programmes, you are required to complete an electronic e-admission exam or placement test.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Budapest University of Technology and Economics",
+  "name_uz": "Budapesht texnologiya va iqtisodiyot universiteti (BME)",
+  "website": "https://www.bme.hu/en",
+  "city": "Budapest",
+  "attribute": "application_deadlines",
+  "value_uz": "Keyingi davr (2027-yil fevral qabuli): 2026-yil 15-oktabr – 15-noyabr. 2027-yil sentabr qabuli muddatlari keyinroq e'lon qilinadi (odatda bahorda). PhD uchun muddatlar fakultetga bog'liq.",
+  "value": {
+   "value_text": "Feb 2027 intake: 15 Oct - 15 Nov 2026; Sept 2027 dates TBA",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2026-11-15",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://xplore.bme.hu/admission/",
+    "quote": "The next application period (for programmes starting in February 2027) for fee-paying students is 15 October – 15 November, 2026.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Budapest University of Technology and Economics",
+  "name_uz": "Budapesht texnologiya va iqtisodiyot universiteti (BME)",
+  "website": "https://www.bme.hu/en",
+  "city": "Budapest",
+  "attribute": "university_scholarships",
+  "value_uz": "Stipendium Hungaricum, Vengr diasporasi stipendiyasi, Christian Young People, Students at Risk — bepul o'qish, oylik stipendiya, yotoqxona yoki turar joy yordami.",
+  "value": {
+   "value_text": "Stipendium Hungaricum, Diaspora, SCYP, Students at Risk",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Stipendium Hungaricum",
+    "Hungarian Diaspora Scholarship",
+    "Scholarship for Christian Young People",
+    "Students at Risk"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://xplore.bme.hu/scholarships/",
+    "quote": "The Stipendium Hungaricum Scholarship is a programme for international students.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Corvinus University of Budapest",
+  "name_uz": "Budapesht Korvinus universiteti",
+  "website": "https://www.uni-corvinus.hu/main-page/?lang=en",
+  "city": "Budapest",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://www.uni-corvinus.hu/post/landing-page/application/?lang=en (DreamApply)",
+  "value": {
+   "value_text": "https://www.uni-corvinus.hu/post/landing-page/application/?lang=en",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-corvinus.hu/post/landing-page/application/application-information/?lang=en",
+    "quote": "To apply as an international student, choose your application route and apply online on the dedicated platform as per below.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Corvinus University of Budapest",
+  "name_uz": "Budapesht Korvinus universiteti",
+  "website": "https://www.uni-corvinus.hu/main-page/?lang=en",
+  "city": "Budapest",
+  "attribute": "tuition",
+  "value_uz": "EEAdan tashqari talabalar (yiliga, o'qish davomida o'zgarmaydi): bakalavr 6 600–7 000 EUR (Business and Management, Data Science, International Business 7 000 EUR), magistratura 7 000–12 000 EUR, MBA 12 000 EUR, PhD 8 000 EUR, tayyorlov dasturi 6 000 EUR. Ariza to'lovi 100 EUR.",
+  "value": {
+   "value_text": "Non-EEA per year: BA EUR 6,600-7,000; MA EUR 7,000-12,000; PhD EUR 8,000",
+   "number_min": 6600,
+   "number_max": 12000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-corvinus.hu/post/landing-page/application/fees-and-costs/?lang=en",
+    "quote": "Applied Economics 1 980 000 Ft 7 000 € Business and Management 1 980 000 Ft 7 000 €",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-corvinus.hu/post/landing-page/application/fees-and-costs/?lang=en",
+    "quote": "Corvinus offers affordable tuition fees for self-funded degree seeking international students, which remain the same for the duration of studies.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Corvinus University of Budapest",
+  "name_uz": "Budapesht Korvinus universiteti",
+  "website": "https://www.uni-corvinus.hu/main-page/?lang=en",
+  "city": "Budapest",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: bakalavr — Applied Economics, Business and Management, Business Informatics, Data Science in Business, International Business, International Relations, PPE; magistratura — Finance (CEMS), Management, AI in Business, Digital Innovation, Supply Chain va boshqalar; International MBA; PhD.",
+  "value": {
+   "value_text": "English-taught business, economics, IR, data science; CEMS masters; MBA; PhD",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Business and Management BA",
+    "Applied Economics BA",
+    "Data Science in Business BA",
+    "International Relations BA/MA",
+    "Finance MSc (CEMS)",
+    "Artificial Intelligence in Business MSc",
+    "International MBA",
+    "PhD"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-corvinus.hu/post/landing-page/application/fees-and-costs/?lang=en",
+    "quote": "Data Science in Business 1 980 000 Ft 7 000 € International Business 1 980 000 Ft 7 000 €",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Corvinus University of Budapest",
+  "name_uz": "Budapesht Korvinus universiteti",
+  "website": "https://www.uni-corvinus.hu/main-page/?lang=en",
+  "city": "Budapest",
+  "attribute": "admission_requirements",
+  "value_uz": "Bakalavr: pasport, o'rta ma'lumot hujjati va baholar (o'qiyotganlar uchun 'in-progress'), 100 EUR ariza to'lovi, kirish imtihonlari (yozma, ayrim dasturlarda og'zaki) yoki imtihondan ozod qilish hujjati. Ingliz tili kamida B2: IELTS 6.0, TOEFL iBT 72, Cambridge FCE (1-avgustgacha).",
+  "value": {
+   "value_text": "Passport, secondary certificate & transcripts, EUR 100 fee, entrance exams or exemption; English B2 (IELTS 6.0, TOEFL iBT 72)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-corvinus.hu/post/landing-page/application/admissions-requirements/?lang=en",
+    "quote": "IELTS language certificate, minimum score: 6.0",
+    "language": "en"
+   },
+   {
+    "url": "https://www.uni-corvinus.hu/post/landing-page/application/admissions-requirements/?lang=en",
+    "quote": "Valid passport or national ID (EU applicants) Proof of secondary education: original and translated transcripts and final certificate.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Corvinus University of Budapest",
+  "name_uz": "Budapesht Korvinus universiteti",
+  "website": "https://www.uni-corvinus.hu/main-page/?lang=en",
+  "city": "Budapest",
+  "attribute": "application_deadlines",
+  "value_uz": "2027 qabuli: erta ariza (early bird) — 2027-yil 20-yanvar; vizaga muhtoj davlatlar (O'zbekiston ham) fuqarolari uchun yakuniy muddat — 2027-yil 24-may; vizasiz davlatlar — 2027-yil 12-avgust. Rolling admission.",
+  "value": {
+   "value_text": "2027: early bird 20 Jan 2027; visa nationals final 24 May 2027; non-visa 12 Aug 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-01-20",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-corvinus.hu/post/landing-page/application/application-information/?lang=en",
+    "quote": "Early bird applications: 20 January 2027 Visa-bearing nationals final deadline: 24 May 2027 Non-visa bearing nationals final deadline: 12 August 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Corvinus University of Budapest",
+  "name_uz": "Budapesht Korvinus universiteti",
+  "website": "https://www.uni-corvinus.hu/main-page/?lang=en",
+  "city": "Budapest",
+  "attribute": "university_scholarships",
+  "value_uz": "Stipendium Hungaricum arizachilari, agar grant olmasa, o'z hisobidan o'qishga o'tsa birinchi yil to'lovidan 20% chegirma oladi; boshqa chegirmalar va stipendiyalar mavjud.",
+  "value": {
+   "value_text": "20% first-year tuition discount for unsuccessful Stipendium Hungaricum applicants; Stipendium Hungaricum",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Stipendium Hungaricum",
+    "20% first-year discount for SH applicants switching to self-funded"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-corvinus.hu/post/landing-page/application/application-information/?lang=en",
+    "quote": "You will be eligible for a 20% discount on your first year’s tuition fee",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Óbuda University",
+  "name_uz": "Obuda universiteti",
+  "website": "https://uni-obuda.hu/en/",
+  "city": "Budapest",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://uni-obuda.hu/how-to-apply/",
+  "value": {
+   "value_text": "https://uni-obuda.hu/how-to-apply/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uni-obuda.hu/how-to-apply/",
+    "quote": "Your Future Starts Here APPLY NOW",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Óbuda University",
+  "name_uz": "Obuda universiteti",
+  "website": "https://uni-obuda.hu/en/",
+  "city": "Budapest",
+  "attribute": "tuition",
+  "value_uz": "EEAdan tashqari talabalar, semestr uchun: bakalavr 2 700–3 200 EUR (Computer Science Engineering 3 200 EUR, Business 2 900 EUR, Electrical Engineering 3 000 EUR), magistratura 3 200–3 600 EUR (AI MSc 3 600 EUR). Ariza to'lovi 150 EUR.",
+  "value": {
+   "value_text": "Non-EEA per semester: BSc EUR 2,700-3,200; MSc EUR 3,200-3,600",
+   "number_min": 5400,
+   "number_max": 7200,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uni-obuda.hu/tuition-fees/",
+    "quote": "Computer Science Engineering Cloud Service Technologies 2,000 EUR 3,200 EUR",
+    "language": "en"
+   },
+   {
+    "url": "https://uni-obuda.hu/tuition-fees/",
+    "quote": "1. Application fee: 150 EUR This fee is required for every application, is paid during the application process, and is non-refundable .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Óbuda University",
+  "name_uz": "Obuda universiteti",
+  "website": "https://uni-obuda.hu/en/",
+  "city": "Budapest",
+  "attribute": "admission_requirements",
+  "value_uz": "Kamida 18 yosh (o'qish boshlanishigacha); STEM fanlariga qiziqish va yaxshi ingliz tili; o'rta maktabni tugatgan yoki oxirgi sinfda bo'lish (attestat 1-avgustgacha yuklanadi); hujjatlar asl yoki tasdiqlangan nusxa, ingliz tiliga tarjima bilan; kirish imtihoni.",
+  "value": {
+   "value_text": "Age 18+, STEM background, good English, completed/final-year secondary school; certified documents; entrance exam",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uni-obuda.hu/application-deadlines/",
+    "quote": "Obuda University seeks students who possess a strong background and interest in STEM fields, a good command of English, and a strong motivation to study at Obuda University.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Óbuda University",
+  "name_uz": "Obuda universiteti",
+  "website": "https://uni-obuda.hu/en/",
+  "city": "Budapest",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil kuzgi semestr: ariza muddati 2027-yil may boshi (saytda '3st May, 2027' deb ko'rsatilgan — ehtimol 31-may; erta topshirish tavsiya etiladi).",
+  "value": {
+   "value_text": "Fall 2027 deadline shown as '3st May, 2027' (3 or 31 May)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-05-03",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uni-obuda.hu/how-to-apply/",
+    "quote": "Fall Semester Application deadline: 3st May, 2027",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Óbuda University",
+  "name_uz": "Obuda universiteti",
+  "website": "https://uni-obuda.hu/en/",
+  "city": "Budapest",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: Computer Science Engineering (bulut texnologiyalari, IT xavfsizlik), Electrical Engineering, Mechatronics, Engineering Management, Business Administration; MSc: Artificial Intelligence, Data Science, Cyber Security, Robotics, Applied Mathematics, Architect.",
+  "value": {
+   "value_text": "English-taught engineering, IT, business; MSc AI, Data Science, Cyber Security, Robotics",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Computer Science Engineering BSc/MSc",
+    "Electrical Engineering BSc",
+    "Engineering Management BSc",
+    "Business Administration BSc",
+    "Artificial Intelligence MSc",
+    "Data Science MSc",
+    "Cyber Security Engineering MSc"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://uni-obuda.hu/tuition-fees/",
+    "quote": "Artificial Intelligence This programme does not have specialisations 2,900 EUR 3,600 EUR",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Hungarian University of Agriculture and Life Sciences",
+  "name_uz": "Vengriya qishloq xo'jaligi va hayot fanlari universiteti (MATE)",
+  "website": "https://en.uni-mate.hu/",
+  "city": "Gödöllő",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://en.uni-mate.hu/application-procedure-for-bsc-msc (DreamApply: apply.uni-mate.hu)",
+  "value": {
+   "value_text": "https://en.uni-mate.hu/application-procedure-for-bsc-msc",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.uni-mate.hu/application-procedure-for-bsc-msc",
+    "quote": "Complete all sections of the APPLICATION FORM in the online DreamApply system",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Hungarian University of Agriculture and Life Sciences",
+  "name_uz": "Vengriya qishloq xo'jaligi va hayot fanlari universiteti (MATE)",
+  "website": "https://en.uni-mate.hu/",
+  "city": "Gödöllő",
+  "attribute": "tuition",
+  "value_uz": "Bakalavr: semestriga 1 500–2 500 EUR (agrar muhandislik 2 200, biznes 2 300, mexanika 2 500 EUR); magistratura: 2 500–3 000 EUR/semestr; ingliz tili tayyorlov kursi 4 100 EUR/yil. Birinchi ikki semestr to'lovi qabuldan oldin to'lanadi.",
+  "value": {
+   "value_text": "BSc EUR 1,500-2,500/semester; MSc EUR 2,500-3,000/semester; Foundation EUR 4,100/year",
+   "number_min": 3000,
+   "number_max": 6000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.uni-mate.hu/bsc-and-msc-programmes-in-english-tuition-fees",
+    "quote": "Agricultural Engineering Gödöllő 7 Stipendium Hungaricum, Scholarship for Christian Young People, Hungarian Diaspora Scholarship yes 2200 Euro/semester",
+    "language": "en"
+   },
+   {
+    "url": "https://en.uni-mate.hu/bsc-and-msc-programmes-in-english-tuition-fees",
+    "quote": "Foundation Course for Studies in English Gyöngyös 2 yes 4100 EUR/Academic year",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Hungarian University of Agriculture and Life Sciences",
+  "name_uz": "Vengriya qishloq xo'jaligi va hayot fanlari universiteti (MATE)",
+  "website": "https://en.uni-mate.hu/",
+  "city": "Gödöllő",
+  "attribute": "admission_requirements",
+  "value_uz": "DreamApply'da onlayn ariza; pasport; motivatsion xat; BSc uchun attestat, MSc uchun bakalavr diplomi va transkript; ingliz tili B2; qisqa CV; 100 EUR ariza to'lovi. Keyin suhbat; muvaffaqiyatli bo'lsa birinchi yil to'lovi va Letter of Acceptance.",
+  "value": {
+   "value_text": "Online form, passport, motivation letter, academic documents, English B2, CV, EUR 100 fee; interview",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.uni-mate.hu/application-procedure-for-bsc-msc",
+    "quote": "Upload evidence of their English ability - B2 level of English is required: Attach a brief Curriculum Vitae . Payment of 100 EUR Application Fee via SimplePay on the application platform .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Hungarian University of Agriculture and Life Sciences",
+  "name_uz": "Vengriya qishloq xo'jaligi va hayot fanlari universiteti (MATE)",
+  "website": "https://en.uni-mate.hu/",
+  "city": "Gödöllő",
+  "attribute": "application_deadlines",
+  "value_uz": "2027/2028 o'quv yili uchun ariza: 2027-yil 1-fevraldan 30-aprelgacha (23:59 CET). Suhbatlar 30-apreldan keyin.",
+  "value": {
+   "value_text": "2027/28: 1 Feb - 30 Apr 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.uni-mate.hu/application-procedure-for-bsc-msc",
+    "quote": "Application for academic year 2027/2028 will open on 1 February 2027 until 30 April 2027 (23.59 CET)",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Hungarian University of Agriculture and Life Sciences",
+  "name_uz": "Vengriya qishloq xo'jaligi va hayot fanlari universiteti (MATE)",
+  "website": "https://en.uni-mate.hu/",
+  "city": "Gödöllő",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: agrar muhandislik, oziq-ovqat muhandisligi, bog'dorchilik, ekologiya muhandisligi, mexanika, biznes, turizm, agrar biotexnologiya MSc, o'simlikshunoslik, akvakultura, moliya, PhD; Gödöllő, Budapesht, Gyöngyös, Kaposvár, Keszthely kampuslari.",
+  "value": {
+   "value_text": "English-taught agriculture, food, environmental, mechanical engineering, business, biotechnology",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Agricultural Engineering BSc",
+    "Food Engineering BSc",
+    "Horticultural Engineering BSc",
+    "Environmental Engineering BSc/MSc",
+    "Agricultural Biotechnology MSc",
+    "Crop Production Engineering MSc",
+    "Finance MSc",
+    "Foundation Course"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.uni-mate.hu/bsc-and-msc-programmes-in-english-tuition-fees",
+    "quote": "Food Engineering Budapest 7 Stipendium Hungaricum, Scholarship for Christian Young People, Hungarian Diaspora Scholarship yes 2100 Euro/semester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Hungarian University of Agriculture and Life Sciences",
+  "name_uz": "Vengriya qishloq xo'jaligi va hayot fanlari universiteti (MATE)",
+  "website": "https://en.uni-mate.hu/",
+  "city": "Gödöllő",
+  "attribute": "university_scholarships",
+  "value_uz": "Stipendium Hungaricum, Christian Young People, Vengr diasporasi stipendiyasi; MATE International Scholarship Program (MISP) — millat cheklovi yo'q; Pannónia stipendiyasi (almashinuv).",
+  "value": {
+   "value_text": "Stipendium Hungaricum, SCYP, Diaspora, MATE International Scholarship Program (MISP, no nationality limit)",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Stipendium Hungaricum",
+    "MATE International Scholarship Program (MISP)",
+    "Hungarian Diaspora Scholarship",
+    "Pannónia Scholarship"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://en.uni-mate.hu/faq-admissions",
+    "quote": "Is there any nationality limitation for the MISP scholarship? No, there is not any nationality limitation for MISP .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Miskolc",
+  "name_uz": "Mishkolts universiteti",
+  "website": "https://www.uni-miskolc.hu/en/",
+  "city": "Miskolc",
+  "attribute": "official_website",
+  "value_uz": "Xalqaro qabul: https://www.uni-miskolc.hu/en/admission/application-procedure/",
+  "value": {
+   "value_text": "https://www.uni-miskolc.hu/en/admission/application-procedure/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-miskolc.hu/en/admission/application-procedure/",
+    "quote": "The €150 application fee includes the following services: Administrative processing of the application",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Miskolc",
+  "name_uz": "Mishkolts universiteti",
+  "website": "https://www.uni-miskolc.hu/en/",
+  "city": "Miskolc",
+  "attribute": "tuition",
+  "value_uz": "Dasturlar narxi odatda semestriga 2 000–4 000 EUR (yiliga 4 000–8 000 EUR); aniq narx dastur sahifasida. Ariza to'lovi 150 EUR; ko'pchilik dasturlarda kirish imtihoni bepul.",
+  "value": {
+   "value_text": "Generally EUR 2,000-4,000 per semester; application fee EUR 150",
+   "number_min": 4000,
+   "number_max": 8000,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-miskolc.hu/en/admission/faq/finances/",
+    "quote": "In general, the price of study programmes at the University of Miskolc is between EUR 2,000 and EUR 4,000 per semester.",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Miskolc",
+  "name_uz": "Mishkolts universiteti",
+  "website": "https://www.uni-miskolc.hu/en/",
+  "city": "Miskolc",
+  "attribute": "dorm_cost",
+  "value_uz": "Universitet yotoqxonasi: semestriga taxminan 600 EUR (oyiga ~120 EUR). 2026/27 uchun joylar to'lgan.",
+  "value": {
+   "value_text": "Dormitory ~EUR 600 per semester (~EUR 120/month)",
+   "number_min": 120,
+   "number_max": 120,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-miskolc.hu/en/admission/faq/finances/",
+    "quote": "The provisional accommodation fee is 600 EUR/ semester .",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Miskolc",
+  "name_uz": "Mishkolts universiteti",
+  "website": "https://www.uni-miskolc.hu/en/",
+  "city": "Miskolc",
+  "attribute": "admission_requirements",
+  "value_uz": "Magistratura/PhD: Europass CV, motivatsion xat (3000–3500 belgi), bakalavr/magistr diplomi va transkript (tasdiqlangan tarjima), ingliz tili sertifikati (kamida B2) yoki ingliz tilida o'qiganlik haqida hujjat, tibbiy ma'lumotnoma, pasport, 150 EUR ariza to'lovi; kirish suhbati.",
+  "value": {
+   "value_text": "CV, motivation letter, diplomas/transcripts, English B2 certificate, medical certificate, passport, EUR 150 fee; entrance interview",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://www.uni-miskolc.hu/en/admission/application-procedure/",
+    "quote": "Official copy of the language examination certificate (minimum level: B2) OR an official document, issued by the previous university, confirming that the language of instruction was English",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Pannonia",
+  "name_uz": "Pannoniya universiteti",
+  "website": "https://international.uni-pannon.hu/",
+  "city": "Veszprém",
+  "attribute": "official_website",
+  "value_uz": "O'z hisobidan o'qiydiganlar uchun qabul: https://international.uni-pannon.hu/felvetelizoknek/application-for-self-funding-progammes (DreamApply)",
+  "value": {
+   "value_text": "https://international.uni-pannon.hu/felvetelizoknek/application-for-self-funding-progammes",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.uni-pannon.hu/felvetelizoknek/application-for-self-funding-progammes",
+    "quote": "This platform is designed specifically for self-funded applicants , guiding you step by step through every stage",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Pannonia",
+  "name_uz": "Pannoniya universiteti",
+  "website": "https://international.uni-pannon.hu/",
+  "city": "Veszprém",
+  "attribute": "application_deadlines",
+  "value_uz": "2027-yil sentabr qabuli uchun ariza davri: 2027-yil 1-fevral – 30-aprel. Fevral qabuli ham mavjud.",
+  "value": {
+   "value_text": "Sept 2027 intake: 1 Feb - 30 Apr 2027",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": "2027-04-30",
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.uni-pannon.hu/felvetelizoknek/application-for-self-funding-progammes",
+    "quote": "Autumn semester application period (2027 September Intake) 1st February - 30th April",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Pannonia",
+  "name_uz": "Pannoniya universiteti",
+  "website": "https://international.uni-pannon.hu/",
+  "city": "Veszprém",
+  "attribute": "admission_requirements",
+  "value_uz": "Pasport; attestat/diplom va transkriptlar (ingliz tiliga tasdiqlangan tarjima); ingliz tili sertifikati (TOEFL, IELTS yoki ingliz tilida o'qiganlik hujjati); motivatsion xat; CV; kerak bo'lsa tavsiyanomalar; 150 EUR ro'yxatdan o'tish to'lovi; kirish imtihoni/suhbat. Ikki semestr to'lovi oldindan to'lanadi.",
+  "value": {
+   "value_text": "Passport, transcripts/certificates, English proof (TOEFL/IELTS), motivation letter, CV, EUR 150 fee; entrance exam/interview; 2 semesters tuition upfront",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.uni-pannon.hu/felvetelizoknek/application-for-self-funding-progammes",
+    "quote": "Evidence of English language proficiency Including TOEFL, IELTS, or an equivalent test.",
+    "language": "en"
+   },
+   {
+    "url": "https://international.uni-pannon.hu/felvetelizoknek/application-for-self-funding-progammes",
+    "quote": "Registration fee: €150 (non-refundable) Tuition fee for 2 semesters: payable in full",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "University of Pannonia",
+  "name_uz": "Pannoniya universiteti",
+  "website": "https://international.uni-pannon.hu/",
+  "city": "Veszprém",
+  "attribute": "dorm_cost",
+  "value_uz": "Yotoqxona (ixtiyoriy): 2 oy uchun 370 EUR avans (oyiga taxminan 185 EUR).",
+  "value": {
+   "value_text": "Dormitory advance EUR 370 for 2 months (~EUR 185/month)",
+   "number_min": 185,
+   "number_max": 185,
+   "unit": "EUR/month",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://international.uni-pannon.hu/felvetelizoknek/application-for-self-funding-progammes",
+    "quote": "Optional dormitory fee: €370 as a 2-month advance, if requested",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Budapest Metropolitan University",
+  "name_uz": "Budapesht Metropoliten universiteti (METU)",
+  "website": "https://www.metropolitan.hu/en",
+  "city": "Budapest",
+  "attribute": "official_website",
+  "value_uz": "Ariza: https://apply.metropolitan.hu/ ; narxlar: https://metropolitan.hu/en/tuition-fees",
+  "value": {
+   "value_text": "https://apply.metropolitan.hu/",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://metropolitan.hu/en/tuition-fees",
+    "quote": "With METU, it’s possible - explore our discounts!",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Budapest Metropolitan University",
+  "name_uz": "Budapesht Metropoliten universiteti (METU)",
+  "website": "https://www.metropolitan.hu/en",
+  "city": "Budapest",
+  "attribute": "tuition",
+  "value_uz": "2026/27, EIdan tashqari talabalar (semestr uchun): biznes bakalavr dasturlari 3 500 EUR, xalqaro munosabatlar/kommunikatsiya 3 900 EUR, xalqaro biznes va iqtisodiyot 3 600 EUR, san'at/dizayn 4 990 EUR; magistratura 3 600–4 990 EUR, MBA 4 100 EUR; tayyorlov 2 990–3 200 EUR. Narx har yili inflyatsiyaga qarab oshishi mumkin.",
+  "value": {
+   "value_text": "2026/27 non-EU per semester: business BA EUR 3,500; IR EUR 3,900; art/design EUR 4,990; MA EUR 3,600-4,990; MBA EUR 4,100",
+   "number_min": 7000,
+   "number_max": 9980,
+   "unit": "EUR/year",
+   "currency": "EUR",
+   "date": null,
+   "items": null,
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://metropolitan.hu/en/tuition-fees",
+    "quote": "Business Administration and Management BSc, Finance and Accounting BA: EU students(*,**): 2800 EUR/semester Non- EU students(*): 3500 EUR/semester",
+    "language": "en"
+   },
+   {
+    "url": "https://metropolitan.hu/en/tuition-fees",
+    "quote": "Master of Business Administration (MBA): EU students(*,**): 3300 EUR/semester Non- EU students(*): 4100 EUR/semester",
+    "language": "en"
+   }
+  ]
+ },
+ {
+  "entity": "university",
+  "iso2": "HU",
+  "name": "Budapest Metropolitan University",
+  "name_uz": "Budapesht Metropoliten universiteti (METU)",
+  "website": "https://www.metropolitan.hu/en",
+  "city": "Budapest",
+  "attribute": "programs",
+  "value_uz": "Ingliz tilida: biznes boshqaruvi, moliya va buxgalteriya, turizm, xalqaro munosabatlar, kommunikatsiya, xalqaro biznes; san'at va dizayn (animatsiya, grafik dizayn, fotografiya, kino); magistratura va MBA.",
+  "value": {
+   "value_text": "English-taught business, IR, communication, art & design, MBA",
+   "number_min": null,
+   "number_max": null,
+   "unit": null,
+   "currency": null,
+   "date": null,
+   "items": [
+    "Business Administration and Management BSc",
+    "International Relations BA",
+    "International Business and Economics BA",
+    "Animation/Graphic Design BA/MA",
+    "Marketing MSc",
+    "MBA"
+   ],
+   "boolean": null
+  },
+  "sources": [
+   {
+    "url": "https://metropolitan.hu/en/tuition-fees",
+    "quote": "Animation BA, Environmental Design BA, Graphic Design BA, Design Culture BA, Media Design BA, Photography BA, Visual Representation BA, Film and Media Studies BA",
+    "language": "en"
+   }
+  ]
+ }
+]
